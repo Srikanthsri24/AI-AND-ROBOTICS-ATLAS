@@ -1,3 +1,4 @@
+import{balanceSupportStaging}from'./balance-fitting-support';
 import{balanceFrameAssembly}from'./balance-robot-frame';
 import{balanceDriveAssembly}from'./balance-robot-drive';
 import{balanceElectronicsAssembly}from'./balance-robot-electronics';
@@ -10,7 +11,7 @@ import{balanceI2cLinks}from'./balance-i2c-leads';
 import{balanceControlLinks}from'./balance-control-leads';
 import{balanceRigAssembly}from'./balance-support-rig';
 import{balanceOperatingInitial,type BalanceOperatingEvidence}from'./balance-operating-session';
-export type BalanceFittingKind='frame'|'drive'|'electronics'|'power'|'usb'|'motors'|'wheelSupply'|'distribution'|'logic'|'bus'|'control'|'support';
+export type BalanceFittingKind='frame'|'drive'|'electronics'|'power'|'usb'|'motors'|'wheelSupply'|'distribution'|'logic'|'bus'|'control'|'staging'|'support';
 export type BalanceFittingStep={kind:BalanceFittingKind;index:number;id:string;label:string;why:string};
 const assembly=(kind:BalanceFittingKind,rows:readonly{id:string;label:string;why:string}[]):BalanceFittingStep[]=>rows.map((r,index)=>({...r,kind,index}));
 const leads=(kind:BalanceFittingKind,rows:readonly{id:string;why:string;from:{label:string};to:{label:string}}[])=>rows.map((r,index)=>({kind,index,id:r.id,label:r.from.label+' → '+r.to.label,why:r.why}));
@@ -22,7 +23,7 @@ export const balanceFittingSteps:readonly BalanceFittingStep[]=[
  {kind:'usb',index:1,id:'source',label:'Seat the logic-source USB-A plug',why:'Keep USB output OFF while seating the second plug. Both physical plugs must be retained before logic power can be available.'},
  ...balanceMotorLinks.map((l,index)=>({kind:'motors'as const,index,id:l.id,label:l.pin+' → '+l.label,why:'Feed this prepared lead through its own base bore, carry the plug above earlier routes and seat it on '+l.pin+'. Keep its fixed motor joint and service loop clear.'})),
  ...balanceWheelSupplyLinks.map((l,index)=>({kind:'wheelSupply'as const,index,id:l.id,label:'Wheel source '+l.id+' → '+l.pin,why:'Keep the source OFF. Seat this separate motor-current lead on '+l.pin+'; do not route wheel current through the logic tie.'})),
- ...assembly('distribution',balanceDistributionAssembly),...leads('logic',balanceLogicLinks),...leads('bus',balanceI2cLinks),...leads('control',balanceControlLinks),...assembly('support',balanceRigAssembly),
+ ...assembly('distribution',balanceDistributionAssembly),...leads('logic',balanceLogicLinks),...leads('bus',balanceI2cLinks),...leads('control',balanceControlLinks),...assembly('staging',balanceSupportStaging),...assembly('support',balanceRigAssembly),
 ];
 export type BalanceFittingState={cursor:number;progress:number;playing:boolean;completed:readonly string[];notice:string};
 const key=(s:BalanceFittingStep)=>s.kind+':'+s.id;
