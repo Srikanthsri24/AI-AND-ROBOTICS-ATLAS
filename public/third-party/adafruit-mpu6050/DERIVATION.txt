@@ -1,0 +1,5 @@
+Source: https://github.com/adafruit/Adafruit-MPU6050-PCB
+Revision: 7158d89fb3f02c66a11a58ae016f29490d770d93
+License: CC BY-SA 3.0 (https://creativecommons.org/licenses/by-sa/3.0/)
+
+PCB pad, mounting-hole and copper coordinates adapted from Adafruit MPU6050.brd. Component bodies and heights are simplified educational package envelopes. Header population is an Atlas assembly choice, not a claim that loose boards ship with soldered headers. JSON layout and Mpu6050Board.tsx adaptation are distributed under CC BY-SA 3.0.
