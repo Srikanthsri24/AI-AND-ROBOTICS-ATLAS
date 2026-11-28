@@ -3,3 +3,5 @@ html body{background:#f5f3fb;color:#25314b}.balance-frame-preview{max-width:1440
 .balance-frame-preview header{display:block;position:static;height:auto;min-height:0;width:auto;padding:0;border:0;background:none;box-shadow:none;gap:0;overflow:visible}.balance-frame-preview header h1{display:block;width:auto;max-width:none;white-space:normal}.balance-frame-preview header p{margin:12px 0 0}.balance-frame-preview header .balance-frame-eyebrow{display:block}
 
 html,body,#root{min-height:100%;background:#f5f3fb}body{margin:0}#root{min-height:100vh}
+
+.balance-frame-preview .balance-frame-slider+.balance-frame-slider{margin-top:18px}
