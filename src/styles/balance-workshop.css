@@ -14,3 +14,5 @@
 .balance-floor-preview .balance-frame-canvas{height:480px}
 @media(max-width:760px){.balance-floor-preview .balance-frame-layout>section{position:static}.balance-floor-preview .balance-frame-canvas{height:420px}.balance-floor-readings{padding:12px;gap:6px}.balance-floor-readings strong{font-size:15px}}
 .balance-floor-preview select{width:100%;min-height:44px;border:1px solid #d8cbea;border-radius:10px;background:#f8f5ff;color:#3e2b61;padding:10px;font:inherit}
+
+.balance-frame-preview .balance-fitting-operate{width:100%;min-height:48px;padding:12px 16px;border:1px solid #7351b0;border-radius:10px;background:#6b44b4;color:#fff;font:inherit;font-weight:700}.balance-frame-preview .balance-fitting-operate:disabled{background:#eeeaf4;color:#83798f;border-color:#e0d9eb;cursor:not-allowed}.balance-frame-preview button:focus-visible,.balance-frame-preview input:focus-visible,.balance-frame-preview select:focus-visible{outline:3px solid #a98ad9;outline-offset:3px}
