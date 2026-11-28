@@ -56,12 +56,12 @@ export const pickBalance:Build={
  ['Switched-off 5 V USB source, USB-A → USB-B','Uno USB receptacle','Portable logic power only; substitute a computer for sketch upload'],
  ['Uno A4, A5, 5 V and GND in balance mode','MPU-6050 SDA, SCL, VIN and GND','Use the matched Uno-compatible IMU breakout on the separate balancing build'],
  ],
- test:'At 115200 baud, test p with the rover wheels raised and an empty gripper before moving foam. Send x to stop wheel motion or interrupt either routine. On the supported balance build, send x, enable VM and use l/r for separate 200 ms wheel checks; switch VM off afterwards. Confirm tilt polarity with motor power off, arm with b near upright, and check the wheels move under the lean. Tilting past 24° must disarm. Free-standing balance depends on hardware tuning.',
+ test:'At 115200 baud, test p with the rover wheels raised and an empty gripper before moving foam. Send x to stop wheel motion or interrupt either routine. On the supported balance build, send x, enable VM and use l/r for separate 200 ms wheel checks; switch VM off afterwards. Confirm tilt polarity with motor power off, arm with b near upright, and check the wheels move under the lean. The filtered tilt limit is 24°; a stationary, reliable tilt reading beyond 24° must also stop the wheel request. Free-standing balance depends on hardware tuning.',
  demo:['Test mode','Open loop','Balance feedback','Timed transfer','Corrects a small lean'],
 };
 export const pickBalanceProgram={
  filename:'pickup_and_balance.ino',
- setup:'Install Adafruit PWM Servo Driver Library and Adafruit MPU6050 with dependencies in Arduino IDE. Switch motor and servo outputs OFF, disconnect USB-A from the portable source and connect it to the computer for upload. Select the mode before reboot and use 115200 baud Serial Monitor. Check real servo pulse limits with both adapters removed before fitting; the supplied constants describe the virtual teaching example. Return the USB-A plug to the switched-off portable source for untethered trials. On the supported balancing build, send l or r for a 200 ms, PWM-60 individual wheel check; x cancels it. Keep the source switches accessible.',
+ setup:'Install Adafruit PWM Servo Driver Library and Adafruit MPU6050 with dependencies in Arduino IDE. Switch motor and servo outputs OFF, disconnect USB-A from the portable source and connect it to the computer for upload. Select the mode before reboot and use 115200 baud Serial Monitor. Check real servo pulse limits with both adapters removed before fitting; the supplied constants describe the virtual teaching example. Return the USB-A plug to the switched-off portable source for untethered trials. The example PID gains belong to the virtual frame; tune a real kit separately while supported. On the supported balancing build, send l or r for a 200 ms, PWM-60 individual wheel check; x cancels it. Keep the source switches accessible.',
  source:`#include <Wire.h>
 #include <Adafruit_MPU6050.h>
 #include <Adafruit_PWMServoDriver.h>
@@ -69,12 +69,13 @@ Adafruit_MPU6050 imu;
 Adafruit_PWMServoDriver servo;
 const byte PWM[]={5,6}, FIRST[]={4,8}, SECOND[]={7,12}, ENABLE=2;
 const int LIFT_LOW=1440,LIFT_UP=1560,JAW_OPEN=1450,JAW_CLOSED=1550;
-const float KP=8.0, KD=0.9, LIMIT=${balanceLimit};
+// Example virtual-kit gains: pitch deg, integral deg*s, rate deg/s.
+const float KP=40.0, KI=300.0, KD=0.9, LIMIT=${balanceLimit};
 const unsigned int waitMs[]={350,450,850,450,300};
 bool balance, armed=false, initialized=false, armRequested=false;
 int pick=-1, testMotor=-1;
 unsigned long testAt=0;
-float pitch=0, gyroBias=0, level=0;
+float pitch=0, gyroBias=0, level=0, integral=0;
 unsigned long stepAt=0,lastSample=0,reportAt=0;
 
 void motor(byte i,int speed){
@@ -109,10 +110,10 @@ void loop(){
   if(!initialized) return;
   const unsigned long now=millis();
   const char key=Serial.available()?Serial.read():0;
-  if(key=='x'){ armed=false; armRequested=false; pick=-1; testMotor=-1; drive(0); }
+  if(key=='x'){ integral=0; armed=false; armRequested=false; pick=-1; testMotor=-1; drive(0); }
   if(key=='b'&&balance&&!armed&&testMotor<0) armRequested=true;
   if(balance&&(key=='l'||key=='r')){
-    armed=false; armRequested=false; testMotor=key=='l'?0:1; testAt=now;
+    integral=0; armed=false; armRequested=false; testMotor=key=='l'?0:1; testAt=now;
     motor(0,testMotor==0?60:0); motor(1,testMotor==1?60:0);
     Serial.println(testMotor==0?"left wheel check: 200 ms":"right wheel check: 200 ms");
   }
@@ -135,21 +136,32 @@ void loop(){
   sensors_event_t a,g,t; imu.getEvent(&a,&g,&t);
   const float tilt=atan2(-a.acceleration.x,a.acceleration.z)*RAD_TO_DEG;
   const float gyro=g.gyro.y*RAD_TO_DEG;
+  const float norm=sqrt(a.acceleration.x*a.acceleration.x+a.acceleration.y*a.acceleration.y+a.acceleration.z*a.acceleration.z);
+  const bool gravityReliable=abs(norm-9.80665f)<1.0f;
   if(armRequested){
     armRequested=false;
-    if(abs(tilt)>=6) return;
+    if(abs(tilt)>=6||!gravityReliable) return;
     float total=0;
     for(byte i=0;i<30;++i){ imu.getEvent(&a,&g,&t); total+=g.gyro.y*RAD_TO_DEG; delay(10); }
     imu.getEvent(&a,&g,&t); // Fresh level check after the final 10 ms wait.
     level=atan2(-a.acceleration.x,a.acceleration.z)*RAD_TO_DEG;
     gyroBias=total/30;
-    pitch=0; lastSample=micros(); armed=abs(level)<6; return;
+    const float finalNorm=sqrt(a.acceleration.x*a.acceleration.x+a.acceleration.y*a.acceleration.y+a.acceleration.z*a.acceleration.z);
+    pitch=0; integral=0; lastSample=micros(); armed=abs(level)<6&&abs(finalNorm-9.80665f)<1.0f; return;
   }
   const float rate=gyro-gyroBias;
   if(elapsed>40000){ armed=false; pitch=tilt-level; }
-  else pitch=.98f*(pitch+rate*elapsed*.000001f)+.02f*(tilt-level);
-  if(abs(pitch)>LIMIT||abs(tilt-level)>LIMIT) armed=false;
-  drive(armed?constrain(int(KP*pitch+KD*rate),-155,155):0);
+  else {
+    const float predicted=pitch+rate*elapsed*.000001f;
+    pitch=gravityReliable?.98f*predicted+.02f*(tilt-level):predicted;
+  }
+  if(abs(pitch)>LIMIT||(gravityReliable&&abs(rate)<5&&abs(tilt-level)>LIMIT)) armed=false;
+  // Virtual kit tuning; real motors/frame need their own supported tuning.
+  const float candidate=constrain(integral+pitch*elapsed*.000001f,-.4f,.4f);
+  const float requested=KP*pitch+KI*candidate+KD*rate;
+  if(armed&&(abs(requested)<=155||requested*pitch<0)) integral=candidate;
+  if(!armed) integral=0;
+  drive(armed?constrain(int(KP*pitch+KI*integral+KD*rate),-155,155):0);
   if(now-reportAt>=100){ reportAt=now; Serial.print(pitch,1); Serial.println(armed?" active":" stopped"); }
 }
 `,
