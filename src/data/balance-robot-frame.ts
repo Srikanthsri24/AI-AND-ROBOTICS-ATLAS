@@ -1,3 +1,4 @@
+import{balanceCornerLabel}from'./balance-coordinates';
 /** Separate two-wheel balance frame, in mm. This is an authored teaching kit,
  * not a dimensioned claim about a commercially supplied balancing robot. */
 export const balanceFrame={wheelRadius:32.5,track:200,axleY:32.5,lowerY:35,middleY:102,upperY:180,thickness:3,postX:44,postZ:50,postRadius:3.5,postBore:2.1,motorPocketX:61.2,plateBore:2.2,studRadius:1.9} as const;
@@ -8,12 +9,12 @@ export const balanceFrameParts=[
  part('middle-plate','Middle electronics shelf','This separate bored shelf rests on four lower tubular spacers. Its open centre routes the loom between tiers. The upper spacer set clamps above it; it is not a solid block joining the boards.'),
  part('upper-plate','Upper balance shelf','The top shelf rests on four upper spacers. Keeping the electronic and battery masses above the axle creates the inverted-pendulum teaching layout; actual mass distribution must be measured before tuning.'),
  ...balanceFrameCorners.flatMap(c=>[
-  part(`lower-spacer-${c.key}`,`${c.key.replaceAll('-',' ')} lower spacer`,'The hollow aluminium tube seats between the base top and middle-shelf underside. Its 4.2 mm bore clears the nominal M4 stud. The spacer carries clamp load without filling the cable space.'),
-  part(`upper-spacer-${c.key}`,`${c.key.replaceAll('-',' ')} upper spacer`,'This longer hollow spacer seats between the middle-shelf top and upper-shelf underside. The same stud passes through its centre. Keep cables beside the spacer, not trapped under its ends.'),
-  part(`stud-${c.key}`,`${c.key.replaceAll('-',' ')} M4 tie stud`,'One continuous nominal M4 threaded rod passes through all three plates and both tubular spacers. Upper and lower nuts clamp the stack. Fine helical thread flanks and tightening torque are not simulated.'),
+  part(`lower-spacer-${c.key}`,`${balanceCornerLabel(c.key)} lower spacer`,'The hollow aluminium tube seats between the base top and middle-shelf underside. Its 4.2 mm bore clears the nominal M4 stud. The spacer carries clamp load without filling the cable space.'),
+  part(`upper-spacer-${c.key}`,`${balanceCornerLabel(c.key)} upper spacer`,'This longer hollow spacer seats between the middle-shelf top and upper-shelf underside. The same stud passes through its centre. Keep cables beside the spacer, not trapped under its ends.'),
+  part(`stud-${c.key}`,`${balanceCornerLabel(c.key)} M4 tie stud`,'One continuous nominal M4 threaded rod passes through all three plates and both tubular spacers. Upper and lower nuts clamp the stack. Fine helical thread flanks and tightening torque are not simulated.'),
   ...(['lower','upper']as const).flatMap(end=>[
-   part(`${end}-washer-${c.key}`,`${c.key.replaceAll('-',' ')} ${end} washer`,'A separate bored washer spreads nut pressure onto the acrylic shelf. Its central opening clears the tie stud; the washer must be seated before the nut.'),
-   part(`${end}-nut-${c.key}`,`${c.key.replaceAll('-',' ')} ${end} M4 nut`,'This hollow hex nut retains the tie-stud stack against its washer. It does not fill the stud bore. Tighten evenly for the real frame material; nominal mating envelopes omit the thread detail.'),
+   part(`${end}-washer-${c.key}`,`${balanceCornerLabel(c.key)} ${end} washer`,'A separate bored washer spreads nut pressure onto the acrylic shelf. Its central opening clears the tie stud; the washer must be seated before the nut.'),
+   part(`${end}-nut-${c.key}`,`${balanceCornerLabel(c.key)} ${end} M4 nut`,'This hollow hex nut retains the tie-stud stack against its washer. It does not fill the stud bore. Tighten evenly for the real frame material; nominal mating envelopes omit the thread detail.'),
   ]),
  ]),
 ]as const;

@@ -1,8 +1,9 @@
+import{balanceChannel,balanceMotorStation}from'./balance-coordinates';
 import{balanceFrame as F}from'./balance-robot-frame';
 /** Same 65 mm tyre / keyed TT component family as the rover, arranged on the
  * balancing robot's single axle. Shared component dimensions are intentional. */
 export const balanceDrive={motorX:75,motorY:F.axleY-3.5,collarZ:[8,22],prepareY:-45,wheelWithdrawal:50}as const;
-export const balanceDriveSides=[{side:-1,key:'left',label:'Left'},{side:1,key:'right',label:'Right'}]as const;
+export const balanceDriveSides=[{side:-1,key:'left',label:balanceChannel('left')},{side:1,key:'right',label:balanceChannel('right')}]as const;
 export const balanceDriveAnchors=balanceDriveSides.flatMap(s=>balanceDrive.collarZ.map((z,i)=>({id:`balance-drive-${s.key}-anchor-${i}`,side:s.side,key:s.key,x:s.side*54,z})));
 const p=(id:string,label:string,description:string)=>({id:'balance-drive-'+id,label,description});
 export const balanceDriveParts=[
@@ -13,12 +14,12 @@ export const balanceDriveParts=[
   p(s.key+'-wheel',s.label+' treaded drive wheel','The rubber tyre has raised tread and a five-spoke hub with an actual D bore. Slide it axially onto the matching shaft before adding its separate washer and recessed screw. Its geometric tread envelope has a 32.5 mm radius.'),
   p(s.key+'-washer',s.label+' wheel retaining washer','This bored washer seats on the outer hub face. The retaining screw passes through it into the shaft. It spreads the retaining load without covering the hub spokes or tyre.'),
   p(s.key+'-screw',s.label+' wheel retaining screw','The recessed cross-head screw enters the shaft blind bore through the wheel washer. It retains the hub axially. The D flat, rather than screw friction alone, transmits drive torque.'),
-  ...['front','rear'].map((key,i)=>p(`${s.key}-collar-${key}`,`${s.label} ${key} motor collar and foot`,`This closed hollow collar slides over the loose motor before it is raised into the base pocket. Its flat foot seats against the underside of the acrylic at the ${balanceDrive.collarZ[i]} mm station. A separate M4 stack clamps the bored foot to the deck.`)),
+  ...['front','rear'].map((key,i)=>p(`${s.key}-collar-${key}`,`${s.label} ${balanceMotorStation(i)} motor collar and foot`,`This closed hollow collar slides over the loose motor before it is raised into the base pocket. Its flat foot seats against the underside of the acrylic at the ${balanceDrive.collarZ[i]} mm station. A separate M4 stack clamps the bored foot to the deck.`)),
  ]),
  ...balanceDriveAnchors.flatMap(a=>[
-  p(a.id.replace('balance-drive-','')+'-washer',`${a.key} motor anchor washer · ${a.z} mm`,'The bored M4 washer seats on the base top. Its hole aligns with the acrylic bore and collar foot; the separate bolt passes through all three.'),
-  p(a.id.replace('balance-drive-','')+'-bolt',`${a.key} motor anchor bolt · ${a.z} mm`,'The nominal M4 shank passes downward through the top washer, acrylic and collar foot. Its hex head seats on the washer; the separate underside nut retains it. Fine helical thread flanks are omitted.'),
-  p(a.id.replace('balance-drive-','')+'-nut',`${a.key} motor anchor nut · ${a.z} mm`,'The hollow hex nut seats against the underside of the collar foot. Tightening this stack clamps the foot against the plate without filling either clearance bore. Match physical bolt length and torque to the kit.'),
+  p(a.id.replace('balance-drive-','')+'-washer',`${balanceChannel(a.key as 'left'|'right')} motor anchor washer · ${a.z} mm`,'The bored M4 washer seats on the base top. Its hole aligns with the acrylic bore and collar foot; the separate bolt passes through all three.'),
+  p(a.id.replace('balance-drive-','')+'-bolt',`${balanceChannel(a.key as 'left'|'right')} motor anchor bolt · ${a.z} mm`,'The nominal M4 shank passes downward through the top washer, acrylic and collar foot. Its hex head seats on the washer; the separate underside nut retains it. Fine helical thread flanks are omitted.'),
+  p(a.id.replace('balance-drive-','')+'-nut',`${balanceChannel(a.key as 'left'|'right')} motor anchor nut · ${a.z} mm`,'The hollow hex nut seats against the underside of the collar foot. Tightening this stack clamps the foot against the plate without filling either clearance bore. Match physical bolt length and torque to the kit.'),
  ]),
 ]as const;
 const motors=balanceDriveSides.flatMap(s=>[s.key+'-motor',s.key+'-shaft',s.key+'-terminal-1',s.key+'-terminal-2'].map(id=>'balance-drive-'+id));
