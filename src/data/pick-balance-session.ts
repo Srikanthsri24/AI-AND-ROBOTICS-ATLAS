@@ -41,7 +41,7 @@ export function pickBalanceSessionAdvance(previous:PickBalanceSession,input:Pick
  const total=previous.remainderMs+ms,whole=Math.floor(total+1e-9),remainderMs=Math.max(0,Math.round((total-whole)*1e9)/1e9);let s=previous.mode==='off'?boot(previous,input):previous;const end=s.clockMs+whole;
  if(!s.initialized)return{...s,clockMs:end,remainderMs};
  while(true){
-  if(s.calibration){const c=s.calibration;if(c.nextMs<=s.clockMs){if(c.count===30){s={...s,calibration:null,level:c.lastTilt,gyroBias:f(c.total/30),pitch:0,lastSampleUs:Math.round(s.clockMs*1000)>>>0,armed:Math.abs(c.lastTilt)<6,nextLoopMs:s.clockMs+1};}else{const r=reading(s.clockMs,input,probe);s={...s,calibration:{...c,nextMs:c.nextMs+10,count:c.count+1,total:f(c.total+r.gyroDegPerSec),lastTilt:r.tiltDeg}};}}}
+  if(s.calibration){const c=s.calibration;if(c.nextMs<=s.clockMs){if(c.count===30){const final=reading(s.clockMs,input,probe);s={...s,calibration:null,level:final.tiltDeg,gyroBias:f(c.total/30),pitch:0,lastSampleUs:Math.round(s.clockMs*1000)>>>0,armed:Math.abs(final.tiltDeg)<6,nextLoopMs:s.clockMs+1};}else{const r=reading(s.clockMs,input,probe);s={...s,calibration:{...c,nextMs:c.nextMs+10,count:c.count+1,total:f(c.total+r.gyroDegPerSec),lastTilt:r.tiltDeg}};}}}
   else if(s.nextLoopMs<=s.clockMs){s=loop(s,input,probe);s={...s,nextLoopMs:s.clockMs+1};}
   if(s.clockMs>=end)break;
   s={...s,clockMs:Math.min(end,s.calibration?.nextMs??s.nextLoopMs)};

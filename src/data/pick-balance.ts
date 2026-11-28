@@ -129,6 +129,7 @@ void loop(){
     if(abs(tilt)>=6) return;
     float total=0;
     for(byte i=0;i<30;++i){ imu.getEvent(&a,&g,&t); total+=g.gyro.y*RAD_TO_DEG; delay(10); }
+    imu.getEvent(&a,&g,&t); // Fresh level check after the final 10 ms wait.
     level=atan2(-a.acceleration.x,a.acceleration.z)*RAD_TO_DEG;
     gyroBias=total/30;
     pitch=0; lastSample=micros(); armed=abs(level)<6; return;
