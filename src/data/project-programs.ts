@@ -268,8 +268,8 @@ export const programWalkthroughs: Record<string, string[]> = {
   ],
   'directory-36': [
     'The open-loop transfer applies five timed commands to the lift, gripper and wheel driver.',
-    'The balance loop combines the accelerometer angle and gyroscope rate, then commands motor effort from both estimates.',
-    'A large tilt or delayed control loop disarms the motor output. The balancing gains must be tuned on the actual chassis.',
+    'After a fresh upright calibration, the balance loop combines gravity-reliable accelerometer readings with gyroscope prediction. Bounded PID effort drives both wheel channels.',
+    'Use l/r for separate 200 ms raised-wheel checks on the clamped jig. Power off before removing it; reacquire the floor reference with b while held. Large tilt or a delayed loop disarms the output; real hardware needs its own tuning.',
   ],
   'directory-35': [
     'The A2 jumper selects rover mode at startup. Without it, the Uno sends commands to the stationary servo driver.',

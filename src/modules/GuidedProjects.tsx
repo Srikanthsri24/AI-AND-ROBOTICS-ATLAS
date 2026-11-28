@@ -1,3 +1,4 @@
+import{balanceGuidePartModes}from'../data/balance-guide-kits';
 import{pickGuidePartModes}from'../data/pick-rover-guide-kits';
 import { recyclingVending } from '../data/recycling-vending';
 import { vendingMachine } from '../data/four-slot-vending';
@@ -271,6 +272,7 @@ const SolarSweeperDemo = lazy(() => import('./ProjectDemo').then(module => ({def
 const BeaconRoverDemo = lazy(() => import('./ProjectDemo').then(module => ({default:module.BeaconRoverDemo})));
 const BluetoothCarDemo = lazy(() => import('./ProjectDemo').then(module => ({default:module.BluetoothCarDemo})));
 const RoverArmGuidePartView=lazy(()=>import('./RoverArmGuidePartView'));
+const BalanceGuidePartView=lazy(()=>import('./BalanceGuidePartView'));
 const PickRoverGuidePartView=lazy(()=>import('./PickRoverGuidePartView'));
 const ProjectPartView = lazy(() => import('./ProjectDemo').then(module => ({ default: module.ProjectPartView })));
 const RoverWorkshop = lazy(() => import('./RoverWorkshop'));
@@ -3385,7 +3387,7 @@ export function Build({project, stage, art, expansion}: {project: Project;stage:
             <figure className="gp-assembly-model">
               <figcaption><strong>3D part view</strong><span>Drag to rotate · Scroll to zoom</span></figcaption>
               <Suspense fallback={<p role="status">Loading the 3D part…</p>}>
-                <>{isAutomaticTap?<TapGuidePartView index={currentPart}/>:project.id==='directory-35'?<RoverArmGuidePartView index={currentPart}/>:isPickBalance&&pickGuidePartModes[currentPart]?<PickRoverGuidePartView index={currentPart} name={partName}/>:<ProjectPartView name={partName}/>}</>
+                <>{isAutomaticTap?<TapGuidePartView index={currentPart}/>:project.id==='directory-35'?<RoverArmGuidePartView index={currentPart}/>:isPickBalance&&balanceGuidePartModes[currentPart]?<BalanceGuidePartView index={currentPart} name={partName}/>:isPickBalance&&pickGuidePartModes[currentPart]?<PickRoverGuidePartView index={currentPart} name={partName}/>:<ProjectPartView name={partName}/>}</>
               </Suspense>
             </figure>
             <div className="gp-part-preview">

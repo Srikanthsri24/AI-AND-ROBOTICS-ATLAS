@@ -44,8 +44,8 @@
 .gp-parts button svg { flex-shrink: 0; }
 .gp-parts p { margin: 0; }
 .gp-table { margin-top: 22px; overflow-x: auto; }
-.gp-table table { width: 100%; border-collapse: collapse; text-align: left; }
-.gp-table caption { text-align: left; font-weight: 800; padding: .5rem 0; }
+.gp-table table { color: #28344e; width: 100%; border-collapse: collapse; text-align: left; }
+.gp-table caption { color: #28344e; text-align: left; font-weight: 800; padding: .5rem 0; }
 .gp-table td,.gp-table th { padding: .65rem; border-bottom: 1px solid #dce3ee; }
 .gp-table th { background: #f2f4fa; }
 .gp-guide pre { max-height: 360px; overflow: auto; padding: 16px; border-radius: 10px; background: #192a3d; color: #eaf2ff; }

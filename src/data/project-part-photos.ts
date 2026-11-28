@@ -1,3 +1,4 @@
+import{balanceGuideKitPhotos}from'./balance-guide-kits';
 import{pickGuideKitPhotos}from'./pick-rover-guide-kits';
 import{raGuideKitPhotos}from'./rover-arm-guide-kits';
 type Photo = { path: string; label: string; product?: number; source?: string; reference?:boolean };
@@ -10,6 +11,7 @@ const atlas = (id: string, label: string, product: number): Photo => ({
 const photos: Record<string, Photo[]> = {
   ...raGuideKitPhotos,
   ...pickGuideKitPhotos,
+  ...balanceGuideKitPhotos,
   'Computer with USB and Arduino IDE': [{path:'./images/project-parts/laptop-voice-console.jpg',label:'USB computer reference · Allan Kibe, CC BY-SA 4.0',source:'https://commons.wikimedia.org/wiki/File:Dell_Laptop.jpg'}],
   'Recirculating basin and dry mounting kit':[{path:'./images/project-parts/tap-mounting-kit.png',label:'Authored 3D reference · basin, thin-wall reservoir, return, dry frame and insulated mounting hardware',reference:true}],
   'Dispenser stand and dry mounting kit':[{path:'./images/project-parts/soap-mounting-kit.png',label:'Authored 3D reference · weighted stand, dry deck and hollow Uno supports; fasteners are fitted in the workshop',reference:true}],
@@ -148,7 +150,7 @@ const photos: Record<string, Photo[]> = {
   'Adafruit PMSA003I I²C breakout': [catalog('pmsa003i','Adafruit PMSA003I optical particle sensor and I²C board',4632)],
   'SEN0193 capacitive soil probe': [{path:'./images/project-parts/sen0193.webp',label:'DFRobot SEN0193 capacitive soil moisture probe',source:'https://wiki.dfrobot.com/sen0193'}],
   '5 V two-wire cooling fan': [catalog('greenhouse-fan','Adafruit miniature 5 V fan',3368)],
-  'Adafruit MPU-6050 IMU': [catalog('mpu6050','Adafruit MPU-6050 accelerometer and gyroscope breakout',3886)],
+  'Adafruit MPU-6050 IMU': [...balanceGuideKitPhotos['Adafruit MPU-6050 IMU'], catalog('mpu6050','Adafruit MPU-6050 accelerometer and gyroscope breakout',3886)],
   'Six-channel metal robot arm kit': [{path:'./images/project-parts/six-channel-arm.webp',label:'Voltomni metal arm kit with PWM servos and gripper',source:'https://www.voltomni.com/p/robotic-arm-6dof-complete-kit'}],
   'PCA9685 PWM servo driver': [catalog('pca9685-servo','Adafruit PCA9685 servo driver',815)],
   'External regulated arm servo supply': [catalog('arm-power','Example high-current regulated 5 V supply',658)],
