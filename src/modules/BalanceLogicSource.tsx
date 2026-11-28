@@ -1,0 +1,15 @@
+import{useMemo,type ReactNode}from'react';import{Shape,Path}from'three';import{balancePower as P,balancePowerTravel,balancePowerVisible}from'../data/balance-robot-power';
+function rect(w:number,h:number){const s=new Shape();s.moveTo(-w/2,-h/2);s.lineTo(w/2,-h/2);s.lineTo(w/2,h/2);s.lineTo(-w/2,h/2);s.closePath();return s;}
+function cut(s:Shape,w:number,h:number){const p=new Path();p.moveTo(-w/2,-h/2);p.lineTo(-w/2,h/2);p.lineTo(w/2,h/2);p.lineTo(w/2,-h/2);p.closePath();s.holes.push(p);return s;}
+const wallOptions={depth:1,bevelEnabled:false},shieldOptions={depth:10,bevelEnabled:false};
+/** Project-specific rear-outlet source, with real shell openings and contacts.
+ * Source output is distinct from cable continuity and downstream logic power. */
+export default function BalanceLogicSource({selected,choose,on,onToggle,step=-1,progress=1}:{selected:string;choose:(id:string)=>void;on:boolean;onToggle:()=>void;step?:number;progress?:number}){const shapes=useMemo(()=>({wall:cut(rect(58,12),13,5.6),shield:cut(rect(12.8,5.4),12.1,4.7)}),[]),mat=(id:string,color:string,metalness=0)=>({color:selected===id?'#c4a2ff':color,metalness,roughness:metalness?.32:.6}),box=(id:string,at:readonly[number,number,number],size:readonly[number,number,number],color:string,metal=0)=><mesh position={[...at]} castShadow><boxGeometry args={[...size]}/><meshStandardMaterial {...mat(id,color,metal)}/></mesh>,part=(id:string,node:ReactNode,toggle=false)=><group key={id} name={id} userData={{partId:id}} visible={balancePowerVisible(id,step)} position={[0,balancePowerTravel(id,step,progress),0]} onClick={e=>{e.stopPropagation();choose(id);if(toggle)onToggle();}}>{node}</group>;
+ return <group name="balance-logic-source" position={[...P.logic]}>
+  {[0,1].map(i=>part('balance-logic-mount-'+i,box('balance-logic-mount-'+i,[i?18:-18,-.4,0],[8,.8,24],'#555660')))}
+  {part('balance-logic-case',<>{[.5,11.5].map(y=><group key={y}>{box('balance-logic-case',[0,y,0],[58,1,30],'#29334c')}</group>)}{[-1,1].map(side=><group key={side}>{box('balance-logic-case',[side*28.5,6,0],[1,10,28],'#29334c')}</group>)}{box('balance-logic-case',[0,6,14.5],[58,10,1],'#29334c')}<mesh position={[0,6,-15]}><extrudeGeometry args={[shapes.wall,wallOptions]}/><meshStandardMaterial {...mat('balance-logic-case','#394262')}/></mesh></>)}
+  {part('balance-logic-port',<group position={[0,6,-15]}><mesh><extrudeGeometry args={[shapes.shield,shieldOptions]}/><meshStandardMaterial {...mat('balance-logic-port','#b8c2cd',.8)}/></mesh>{box('balance-logic-port',[0,-1.2,4.5],[10,1.2,9],'#d6cdb7')}{[-3.75,-1.25,1.25,3.75].map(x=><group key={x}>{box('balance-logic-port',[x,-.55,3.25],[.8,.1,4.5],'#c6b27a',.8)}</group>)}</group>)}
+  {part('balance-logic-switch',box('balance-logic-switch',[20,12.3,0],[8,.6,6],on?'#9562d4':'#69748a'),true)}
+  {part('balance-logic-led',<mesh position={[10,12.1,0]}><boxGeometry args={[2,.2,1]}/><meshStandardMaterial color={selected==='balance-logic-led'?'#c4a2ff':on?'#71d6b0':'#344a48'} emissive={on?'#42b58b':'#000000'} emissiveIntensity={on?.7:0}/></mesh>)}
+ </group>;
+}

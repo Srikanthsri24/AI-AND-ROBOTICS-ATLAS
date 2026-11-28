@@ -1,0 +1,22 @@
+import{pickWheelBatteryParts,pickWheelBattery}from'./pick-rover-battery';
+export const balancePower={battery:[0,183.8,-20],logic:[0,105.8,-46],logicPort:[0,111.8,-61]}as const;
+export const balanceBatteryOriginalAt=pickWheelBattery.at;
+export const balanceBatteryParts=pickWheelBatteryParts.map(p=>({...p,id:p.id.replace(/^pick-/,'balance-'),description:p.id.includes('-mount-')?'This 0.8 mm mounting strip bonds the holder underside to the upper shelf. The two strips sit outside the shelf cable opening; check adhesion before a physical trial.':p.id.endsWith('-switch')?'Enables only the nominal 6 V wheel-source output. Logic has an independent source. No wheel harness is connected in this mounting preview, so enabling this output cannot drive the motors.':p.id.endsWith('-holder')?'Four alternating AA bays provide a nominal 6 V series source for motor-driver VM. The holder mounts above the axle on two separate strips, behind the IMU. Never connect this pack positive to Uno 5 V.':p.id.endsWith('-positive')?'The switched pack output will connect directly to TB6612 VM through its own prepared lead. It is not connected yet.':p.id.endsWith('-negative')?'The pack return will connect directly to the driver wheel-current ground, separate from the logic distribution path. It is not connected yet.':p.description}));
+export const balanceLogicParts=[
+ {id:'balance-logic-case',label:'5 V logic source enclosure',description:'This separate teaching source will power the Uno through USB. The rear-facing outlet leaves room for the cable to clear the frame posts. Internal energy storage and output regulation are enclosed.'},
+ {id:'balance-logic-port',label:'Rear-facing USB-A outlet',description:'The hollow shield surrounds an insulated tongue with four separate contacts. The two outer contacts carry 5 V and ground; this source does not upload code.'},
+ {id:'balance-logic-switch',label:'Logic-source output button',description:'Switches this source output independently of the wheel pack. With no USB cable fitted in this preview, enabling the source does not power the Uno or IMU.'},
+ {id:'balance-logic-led',label:'Logic-source output indicator',description:'Indicates that the source output is enabled. It is separate from the Uno ON LED and does not prove a cable is connected.'},
+ ...[0,1].map(i=>({id:'balance-logic-mount-'+i,label:'Logic-source mounting strip '+(i+1),description:'This 0.8 mm strip bonds the logic source to the unused rear of the middle shelf. It stays clear of the Uno mounting nuts and the central opening. Adhesive strength is not simulated.'})),
+]as const;
+export const balancePowerParts=[...balanceBatteryParts,...balanceLogicParts];
+const cellIds=[0,1,2,3].map(i=>'balance-wheel-cell-'+i),batteryPads=[0,1].map(i=>'balance-wheel-battery-mount-'+i),bodyIds=balanceBatteryParts.map(p=>p.id).filter(id=>!cellIds.includes(id)&&!batteryPads.includes(id));
+export const balancePowerAssembly=[
+ {id:'battery-pads',label:'Seat the battery mounting strips',parts:batteryPads,from:30,why:'Place the two strips on the upper shelf outside the central opening. Clean and dry the physical contact surfaces before bonding.'},
+ {id:'battery-holder',label:'Lower the empty AA holder',parts:bodyIds,from:40,why:'Keep the wheel switch OFF. Lower the empty holder onto its strips with the positive and return lugs accessible. The cells are fitted individually next.'},
+ ...cellIds.map((id,i)=>({id:'cell-'+i,label:'Fit AA cell '+(i+1),parts:[id],from:35,why:'Follow this bay’s alternating polarity. The raised button is positive and the flat end is negative. The wheel output remains OFF while fitting cells.'})),
+ {id:'logic-pads',label:'Seat the logic-source mounting strips',parts:[0,1].map(i=>'balance-logic-mount-'+i),from:25,why:'Use the rear of the middle shelf, clear of the controller, its nuts and the open cable route.'},
+ {id:'logic-source',label:'Lower the disconnected logic source',parts:balanceLogicParts.filter(p=>!p.id.includes('-mount-')).map(p=>p.id),from:30,why:'Keep its output OFF and leave the rear outlet unplugged. Seat the enclosure on both strips; the rear-facing cable path avoids the corner posts.'},
+];
+export function balancePowerTravel(id:string,step:number,progress:number){const s=balancePowerAssembly[step];return s&&s.parts.includes(id)?s.from*(1-Math.max(0,Math.min(1,progress))):0;}
+export function balancePowerVisible(id:string,step:number){return step<0||balancePowerAssembly.findIndex(s=>s.parts.includes(id))<=step;}
