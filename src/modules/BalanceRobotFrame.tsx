@@ -3,6 +3,7 @@ import type{ThreeEvent}from'@react-three/fiber';
 import{Shape,Path}from'three';
 import{balanceFrame as F,balanceFrameCorners as corners,balanceFrameAssembly as assembly}from'../data/balance-robot-frame';
 import{balanceBoardMounts,balanceBoards}from'../data/balance-robot-electronics';
+import{balanceMotorHoles}from'../data/balance-motor-leads';
 const plateOptions={depth:F.thickness,bevelEnabled:false,curveSegments:48},lowerOptions={depth:F.middleY-F.lowerY-F.thickness,bevelEnabled:false,curveSegments:48},upperOptions={depth:F.upperY-F.middleY-F.thickness,bevelEnabled:false,curveSegments:48},washerOptions={depth:.8,bevelEnabled:false,curveSegments:48},nutOptions={depth:3.2,bevelEnabled:false,curveSegments:48};
 function circleHole(s:Shape,x:number,y:number,r:number){const p=new Path();p.absarc(x,y,r,0,Math.PI*2,true);s.holes.push(p);}
 function polygon(points:readonly(readonly[number,number])[]){const s=new Shape();points.forEach(([x,y],i)=>i?s.lineTo(x,y):s.moveTo(x,y));s.closePath();return s;}
@@ -15,6 +16,7 @@ export default function BalanceRobotFrame({selected='',choose=()=>{},step=-1,pro
   for(const plate of[lower,middle,upper])for(const c of corners)circleHole(plate,c.x,-c.z,F.plateBore);
   for(const x of[-54,54])for(const z of[8,22])circleHole(lower,x,-z,2.2);
   for(const m of balanceBoardMounts)circleHole({lower,middle,upper}[balanceBoards[m.board].tier],m.x,-m.z,1.1);
+  for(const h of balanceMotorHoles)circleHole(lower,h.x,-h.z,h.radius);
   for(const[plate,w,h]of[[middle,32,38],[upper,18,30]]as const){const cut=new Path();cut.moveTo(-w/2,-h/2);cut.lineTo(-w/2,h/2);cut.lineTo(w/2,h/2);cut.lineTo(w/2,-h/2);cut.closePath();plate.holes.push(cut);}
   const nut=polygon(Array.from({length:6},(_,i)=>[3.9*Math.cos(i*Math.PI/3),3.9*Math.sin(i*Math.PI/3)]as const));circleHole(nut,0,0,2.05);
   return{lower,middle,upper,tube:ring(F.postRadius,F.postBore),washer:ring(4.5,2.05),nut};
