@@ -56,12 +56,12 @@ export const pickBalance:Build={
  ['Switched-off 5 V USB source, USB-A → USB-B','Uno USB receptacle','Portable logic power only; substitute a computer for sketch upload'],
  ['Uno A4, A5, 5 V and GND in balance mode','MPU-6050 SDA, SCL, VIN and GND','Use the matched Uno-compatible IMU breakout on the separate balancing build'],
  ],
- test:'At 115200 baud, test p with the rover wheels raised and an empty gripper before moving foam. Send x to stop wheel motion or interrupt either routine. In balance mode confirm tilt polarity with motor power off, arm with b near upright, and check the wheels move under the lean. Tilting past 24° must disarm. Free-standing balance depends on hardware tuning.',
+ test:'At 115200 baud, test p with the rover wheels raised and an empty gripper before moving foam. Send x to stop wheel motion or interrupt either routine. On the supported balance build, send x, enable VM and use l/r for separate 200 ms wheel checks; switch VM off afterwards. Confirm tilt polarity with motor power off, arm with b near upright, and check the wheels move under the lean. Tilting past 24° must disarm. Free-standing balance depends on hardware tuning.',
  demo:['Test mode','Open loop','Balance feedback','Timed transfer','Corrects a small lean'],
 };
 export const pickBalanceProgram={
  filename:'pickup_and_balance.ino',
- setup:'Install Adafruit PWM Servo Driver Library and Adafruit MPU6050 with dependencies in Arduino IDE. Switch motor and servo outputs OFF, disconnect USB-A from the portable source and connect it to the computer for upload. Select the mode before reboot and use 115200 baud Serial Monitor. Check real servo pulse limits with both adapters removed before fitting; the supplied constants describe the virtual teaching example. Return the USB-A plug to the switched-off portable source for untethered trials. Start wheel-direction checks on supports and keep the source switches accessible.',
+ setup:'Install Adafruit PWM Servo Driver Library and Adafruit MPU6050 with dependencies in Arduino IDE. Switch motor and servo outputs OFF, disconnect USB-A from the portable source and connect it to the computer for upload. Select the mode before reboot and use 115200 baud Serial Monitor. Check real servo pulse limits with both adapters removed before fitting; the supplied constants describe the virtual teaching example. Return the USB-A plug to the switched-off portable source for untethered trials. On the supported balancing build, send l or r for a 200 ms, PWM-60 individual wheel check; x cancels it. Keep the source switches accessible.',
  source:`#include <Wire.h>
 #include <Adafruit_MPU6050.h>
 #include <Adafruit_PWMServoDriver.h>
@@ -72,13 +72,15 @@ const int LIFT_LOW=1440,LIFT_UP=1560,JAW_OPEN=1450,JAW_CLOSED=1550;
 const float KP=8.0, KD=0.9, LIMIT=${balanceLimit};
 const unsigned int waitMs[]={350,450,850,450,300};
 bool balance, armed=false, initialized=false, armRequested=false;
-int pick=-1;
+int pick=-1, testMotor=-1;
+unsigned long testAt=0;
 float pitch=0, gyroBias=0, level=0;
 unsigned long stepAt=0,lastSample=0,reportAt=0;
 
 void motor(byte i,int speed){
   digitalWrite(FIRST[i],speed>0); digitalWrite(SECOND[i],speed<0);
-  analogWrite(PWM[i],abs(speed));
+  // IN1=IN2=LOW, PWM=HIGH selects the documented high-impedance stop.
+  analogWrite(PWM[i],speed==0?255:abs(speed));
 }
 void drive(int speed){ motor(0,speed); motor(1,speed); }
 void motion(){
@@ -101,14 +103,23 @@ void setup(){
   }
   if(!initialized){ Serial.println("I2C device unavailable"); return; }
   digitalWrite(ENABLE,HIGH);
-  Serial.println(balance?"b = arm upright, x = stop":"p = transfer, x = stop");
+  Serial.println(balance?"b = arm upright, l/r = raised-wheel check, x = stop":"p = transfer, x = stop");
 }
 void loop(){
   if(!initialized) return;
   const unsigned long now=millis();
   const char key=Serial.available()?Serial.read():0;
-  if(key=='x'){ armed=false; armRequested=false; pick=-1; drive(0); }
-  if(key=='b'&&balance&&!armed) armRequested=true;
+  if(key=='x'){ armed=false; armRequested=false; pick=-1; testMotor=-1; drive(0); }
+  if(key=='b'&&balance&&!armed&&testMotor<0) armRequested=true;
+  if(balance&&(key=='l'||key=='r')){
+    armed=false; armRequested=false; testMotor=key=='l'?0:1; testAt=now;
+    motor(0,testMotor==0?60:0); motor(1,testMotor==1?60:0);
+    Serial.println(testMotor==0?"left wheel check: 200 ms":"right wheel check: 200 ms");
+  }
+  if(testMotor>=0){
+    if(now-testAt>=200){ testMotor=-1; drive(0); }
+    return;
+  }
   if(!balance){
     if(key=='p'&&pick<0){ pick=0; stepAt=now; motion(); }
     if(pick>=0&&now-stepAt>=waitMs[pick]){

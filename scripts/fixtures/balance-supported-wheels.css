@@ -1,0 +1,4 @@
+.balance-supported-wheel-preview .balance-frame-layout{align-items:start}
+.balance-supported-wheel-preview .balance-frame-layout>section{position:sticky;top:16px}
+.balance-supported-wheel-preview .balance-frame-canvas{height:420px}
+@media(max-width:760px){.balance-supported-wheel-preview .balance-frame-layout>section{position:static}}
