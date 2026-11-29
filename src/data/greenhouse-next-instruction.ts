@@ -20,7 +20,7 @@ export function greenhouseNextInstruction(s:GreenhouseLesson,i:GreenhouseLessonI
   if(s.receiver.receiverCursor!==0||s.receiver.probeCursor!==0||i.fittings.soil.plug!==0){
    if(i.usbOn||i.loadOn)return off();
    if(i.fittings.soil.plug!==0)return disconnect();
-   if(s.receiver.probeCursor!==0)return removeProbe();
+   if(s.receiver.probeCursor!==0||s.probeTransit!==0)return removeProbe();
    return step('Prepare the calibration cup','Choose Cup and plant, then reverse the carrying steps until the plant is staged and the cup sits beneath the fixed outlet. Keep the hose and collected water in place.','receiver','greenhouse-catch-cup',{carryKind:'receiver'});
   }
   if(s.program.kind!=='pump-calibration')return step('Load the Pump flow example','Enable USB logic with load power OFF. In Program, select Pump flow and load it into the model; this sketch keeps the fan command OFF.','program','greenhouse-uno-mcu');
@@ -31,7 +31,7 @@ export function greenhouseNextInstruction(s:GreenhouseLesson,i:GreenhouseLessonI
  if(s.receiver.receiverCursor!==12||s.receiver.probeCursor!==7){
   if(i.usbOn||i.loadOn)return off();
   if(i.fittings.soil.plug!==0)return disconnect();
-  if(s.receiver.receiverCursor!==12){if(s.receiver.probeCursor!==0)return removeProbe();return step('Fit the plant beneath the outlet','Open the service pane fully. Animate Cup and plant forward one instruction at a time; the cup keeps its measured water on the dry bench.','receiver','greenhouse-plant-pot',{carryKind:'receiver'});}
+  if(s.receiver.receiverCursor!==12){if(s.receiver.probeCursor!==0||s.probeTransit!==0)return removeProbe();return step('Fit the plant beneath the outlet','Open the service pane fully. Animate Cup and plant forward one instruction at a time; the cup keeps its measured water on the dry bench.','receiver','greenhouse-plant-pot',{carryKind:'receiver'});}
   return step('Insert the loose soil probe','Animate Soil probe forward. Follow the carrying angle and depth mark; its upper circuit and connector stay above the soil.','receiver','greenhouse-soil-pcb',{carryKind:'probe'});
  }
  if(i.fittings.soil.plug!==1){if(i.usbOn||i.loadOn)return off();return step('Reconnect the keyed soil cable','The probe and plant are seated. With both sources OFF, animate the keyed plug into the upper connector to restore supply, ground and A0.','receiver','greenhouse-soil-plug');}
