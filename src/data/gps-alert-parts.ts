@@ -56,8 +56,8 @@ const benchParts:[string,string,string,string][]=[
  ['gps-uno-leds','Uno board indicators','The ON indicator shows board power; RX/TX relate to the USB serial interface.','The separate red breadboard LED indicates the active test alert.'],
 ];
 const ledParts:[string,string,string][]=[
- ['anode','LED anode lead','Receives current from D6 through the 220 Ω resistor in column 12 positive bank.'],
- ['cathode','LED cathode lead','Returns through column 13 positive bank and its separate ground jumper.'],
+ ['anode','LED anode lead','Receives current from D6 through the 220 Ω resistor in column 12 front bank.'],
+ ['cathode','LED cathode lead','Returns through column 13 front bank and its separate ground jumper.'],
  ['lens','Red LED lens','The transparent dome spreads light from the semiconductor die. It lights only when the alert output and return circuit are complete.'],
  ['reflector','LED reflector cup','Supports the semiconductor die and reflects light toward the lens. It connects internally to the cathode structure.'],
  ['die','Light-emitting die','Converts a small forward current into red light. The resistor prevents excessive current.'],
