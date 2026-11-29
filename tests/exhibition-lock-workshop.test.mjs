@@ -13,3 +13,19 @@ test('compiled downloadable sketch matches the controller across debounce, codes
  const binary=join(dir,'actual');execFileSync('/usr/bin/c++',['-std=c++17','-I',dir,join(dir,'actual.cpp'),'-o',binary]);const rows=execFileSync(binary,[],{input:events.map(e=>`${e.now} ${e.key?e.key.charCodeAt(0):0} ${+e.reed}`).join('\n')+'\n',encoding:'utf8',maxBuffer:8e6}).trim().split('\n');let state=d.exhibitLogicInitial();for(const[n,e]of events.entries()){const before=state.reportCount;state=d.exhibitLogicLoop(state,e.now,e.key,e.reed);assert.equal(rows[n],`${state.digits.length},${+state.released},${+state.rejected},${+state.closed},${+state.candidate},${state.keyAt},${state.doorAt},${state.closedAt},${state.angle},${+(state.rejected&&!state.released)},${+state.released}|${state.reportCount>before?state.rows.at(-1)+'~':''}`,'native loop '+n);}assert.equal(rows.length,events.length);
  }finally{rmSync(dir,{recursive:true,force:true});}
 });
+
+test('unfitted-link calibration moves only the shaft and rejects a misaligned refit',()=>{
+ let locked=advance(d.exhibitWorkshopInitial(),3400);
+ let loose=advance(locked,500,{linkageConnected:false,calibrationAngle:35});
+ assert.equal(loose.servoAngle,35);assert.equal(loose.boltAngle,78);assert.equal(loose.linkageConnected,false);
+ loose=advance(loose,500,{linkageConnected:false,calibrationAngle:35,requestedDoorAngle:75});
+ assert.equal(loose.doorAngle,0,'the parked extended bolt still blocks the door');
+ const mismatch=advance(loose,1,{linkageConnected:true});
+ assert.equal(mismatch.linkageConnected,false);assert.equal(mismatch.boltAngle,78);
+ const aligned=advance(loose,500,{linkageConnected:false,calibrationAngle:78});
+ assert.equal(aligned.servoAngle,78);assert.equal(aligned.linkageConnected,false);
+ const fitted=advance(aligned,1,{linkageConnected:true});assert.equal(fitted.linkageConnected,true);
+ const linkedCalibration=advance(fitted,500,{calibrationAngle:35});
+ assert.equal(linkedCalibration.servoAngle,78,'manual calibration cannot override a fitted linkage');
+ assert.throws(()=>advance(loose,1,{linkageConnected:false,calibrationAngle:180}),RangeError);
+});
