@@ -1,0 +1,285 @@
+{
+  "status": "Private greenhouse checkpoint; unregistered",
+  "completedWorkshops": 85,
+  "scope": "Actual soil plug/contact geometry and three cable jackets against visible fixed hardware, plus jacket-to-own-plug and jacket-to-jacket, at 33 carrying poses with retained far ends. Only matching mating metal contact pairs are excluded. Sampled clearance is not a continuous swept-volume proof.",
+  "command": "node scripts/inspect-greenhouse-probe-parking.cjs",
+  "exitCode": 0,
+  "sourceSha256": {
+    "src/data/greenhouse-soil-harness.ts": "9a4b270916a1d82badc4726d62f59435386337dfa518ca10ecdd796ecf85d69e",
+    "src/modules/GreenhouseSoilHarness.tsx": "afe80f35cf2eb9f43fa0352d8d385066d494187129ac0a65b60a663fde55ad5d",
+    "src/modules/GreenhouseSoilPlugRest.tsx": "43c7b42752559e7856a3a6b724dfe22d20cba8e9153235267339c7becda2cba5",
+    "src/modules/GreenhouseWorkingWorkbench.tsx": "0b6834257eceb458179f9e441044cd70b55d0f063c38d75174d84db773be64c0",
+    "scripts/inspect-greenhouse-probe-parking.cjs": "93ee552209a3e6f236ec17ff5809f7a02da9fb195a641c1f338f83e0d20319ed"
+  },
+  "poses": [
+    {
+      "hit": null,
+      "samples": 1,
+      "phase": 0,
+      "configuration": "retained-ends",
+      "plugOnly": false,
+      "elapsedMs": 19357
+    },
+    {
+      "hit": null,
+      "samples": 2,
+      "phase": 0.03125,
+      "configuration": "retained-ends",
+      "plugOnly": false,
+      "elapsedMs": 20526
+    },
+    {
+      "hit": null,
+      "samples": 3,
+      "phase": 0.0625,
+      "configuration": "retained-ends",
+      "plugOnly": false,
+      "elapsedMs": 21332
+    },
+    {
+      "hit": null,
+      "samples": 4,
+      "phase": 0.09375,
+      "configuration": "retained-ends",
+      "plugOnly": false,
+      "elapsedMs": 21715
+    },
+    {
+      "hit": null,
+      "samples": 5,
+      "phase": 0.125,
+      "configuration": "retained-ends",
+      "plugOnly": false,
+      "elapsedMs": 19706
+    },
+    {
+      "hit": null,
+      "samples": 6,
+      "phase": 0.15625,
+      "configuration": "retained-ends",
+      "plugOnly": false,
+      "elapsedMs": 23104
+    },
+    {
+      "hit": null,
+      "samples": 7,
+      "phase": 0.1875,
+      "configuration": "retained-ends",
+      "plugOnly": false,
+      "elapsedMs": 24570
+    },
+    {
+      "hit": null,
+      "samples": 8,
+      "phase": 0.21875,
+      "configuration": "retained-ends",
+      "plugOnly": false,
+      "elapsedMs": 19767
+    },
+    {
+      "hit": null,
+      "samples": 9,
+      "phase": 0.25,
+      "configuration": "retained-ends",
+      "plugOnly": false,
+      "elapsedMs": 19396
+    },
+    {
+      "hit": null,
+      "samples": 10,
+      "phase": 0.28125,
+      "configuration": "retained-ends",
+      "plugOnly": false,
+      "elapsedMs": 21004
+    },
+    {
+      "hit": null,
+      "samples": 11,
+      "phase": 0.3125,
+      "configuration": "retained-ends",
+      "plugOnly": false,
+      "elapsedMs": 19600
+    },
+    {
+      "hit": null,
+      "samples": 12,
+      "phase": 0.34375,
+      "configuration": "retained-ends",
+      "plugOnly": false,
+      "elapsedMs": 20577
+    },
+    {
+      "hit": null,
+      "samples": 13,
+      "phase": 0.375,
+      "configuration": "retained-ends",
+      "plugOnly": false,
+      "elapsedMs": 20148
+    },
+    {
+      "hit": null,
+      "samples": 14,
+      "phase": 0.40625,
+      "configuration": "retained-ends",
+      "plugOnly": false,
+      "elapsedMs": 22728
+    },
+    {
+      "hit": null,
+      "samples": 15,
+      "phase": 0.4375,
+      "configuration": "retained-ends",
+      "plugOnly": false,
+      "elapsedMs": 26592
+    },
+    {
+      "hit": null,
+      "samples": 16,
+      "phase": 0.46875,
+      "configuration": "retained-ends",
+      "plugOnly": false,
+      "elapsedMs": 33215
+    },
+    {
+      "hit": null,
+      "samples": 17,
+      "phase": 0.5,
+      "configuration": "retained-ends",
+      "plugOnly": false,
+      "elapsedMs": 36745
+    },
+    {
+      "hit": null,
+      "samples": 18,
+      "phase": 0.53125,
+      "configuration": "retained-ends",
+      "plugOnly": false,
+      "elapsedMs": 28190
+    },
+    {
+      "hit": null,
+      "samples": 19,
+      "phase": 0.5625,
+      "configuration": "retained-ends",
+      "plugOnly": false,
+      "elapsedMs": 25258
+    },
+    {
+      "hit": null,
+      "samples": 20,
+      "phase": 0.59375,
+      "configuration": "retained-ends",
+      "plugOnly": false,
+      "elapsedMs": 31248
+    },
+    {
+      "hit": null,
+      "samples": 21,
+      "phase": 0.625,
+      "configuration": "retained-ends",
+      "plugOnly": false,
+      "elapsedMs": 39206
+    },
+    {
+      "hit": null,
+      "samples": 22,
+      "phase": 0.65625,
+      "configuration": "retained-ends",
+      "plugOnly": false,
+      "elapsedMs": 38647
+    },
+    {
+      "hit": null,
+      "samples": 23,
+      "phase": 0.6875,
+      "configuration": "retained-ends",
+      "plugOnly": false,
+      "elapsedMs": 30376
+    },
+    {
+      "hit": null,
+      "samples": 24,
+      "phase": 0.71875,
+      "configuration": "retained-ends",
+      "plugOnly": false,
+      "elapsedMs": 23149
+    },
+    {
+      "hit": null,
+      "samples": 25,
+      "phase": 0.75,
+      "configuration": "retained-ends",
+      "plugOnly": false,
+      "elapsedMs": 25064
+    },
+    {
+      "hit": null,
+      "samples": 26,
+      "phase": 0.78125,
+      "configuration": "retained-ends",
+      "plugOnly": false,
+      "elapsedMs": 30064
+    },
+    {
+      "hit": null,
+      "samples": 27,
+      "phase": 0.8125,
+      "configuration": "retained-ends",
+      "plugOnly": false,
+      "elapsedMs": 37677
+    },
+    {
+      "hit": null,
+      "samples": 28,
+      "phase": 0.84375,
+      "configuration": "retained-ends",
+      "plugOnly": false,
+      "elapsedMs": 41987
+    },
+    {
+      "hit": null,
+      "samples": 29,
+      "phase": 0.875,
+      "configuration": "retained-ends",
+      "plugOnly": false,
+      "elapsedMs": 37565
+    },
+    {
+      "hit": null,
+      "samples": 30,
+      "phase": 0.90625,
+      "configuration": "retained-ends",
+      "plugOnly": false,
+      "elapsedMs": 25821
+    },
+    {
+      "hit": null,
+      "samples": 31,
+      "phase": 0.9375,
+      "configuration": "retained-ends",
+      "plugOnly": false,
+      "elapsedMs": 24625
+    },
+    {
+      "hit": null,
+      "samples": 32,
+      "phase": 0.96875,
+      "configuration": "retained-ends",
+      "plugOnly": false,
+      "elapsedMs": 24250
+    },
+    {
+      "hit": null,
+      "samples": 33,
+      "phase": 1,
+      "configuration": "retained-ends",
+      "plugOnly": false,
+      "elapsedMs": 24580
+    }
+  ],
+  "pending": [
+    "Controller mechanical assembly integration and rendered verification",
+    "Receiver route repeat against final cable path",
+    "Final canonical commissioning and whole workshop verification"
+  ]
+}
