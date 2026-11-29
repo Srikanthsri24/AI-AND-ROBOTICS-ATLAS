@@ -18,7 +18,7 @@ class ExitRamp extends Curve<Vector3>{
  constructor(private x:number,private y:number,private z:number,private radius:number,private angle:number){super();this.arcLengthDivisions=500;}
  getPoint(t:number,target=new Vector3()){const angle=this.angle+t*Math.PI/2,r=this.radius+(15.5-this.radius)*t*t*(3-2*t);return target.set(this.x+r*Math.cos(angle),this.y+r*Math.sin(angle),this.z+.5*t);}
 }
-function source(kind:GreenhouseLoomKind,channel:GreenhouseSoilChannel,plug:number){const curve=kind==='soil'?greenhouseSoilSource(channel,plug):greenhouseTemperatureSource(channel);curve.arcLengthDivisions=2400;curve.updateArcLengths();return curve;}
+function source(kind:GreenhouseLoomKind,channel:GreenhouseSoilChannel,plug:number,parkSoilPlug=false){const curve=kind==='soil'?greenhouseSoilSource(channel,plug,parkSoilPlug):greenhouseTemperatureSource(channel);curve.arcLengthDivisions=2400;curve.updateArcLengths();return curve;}
 function endPoint(kind:GreenhouseLoomKind,channel:GreenhouseSoilChannel,phase:number){const d=(kind==='soil'?greenhouseSoilDestinations:greenhouseTemperatureDestinations)[channel];return new Vector3(d.at[0],d.tip+14+greenhouseSoilWithdrawal(phase),d.at[2]);}
 function route(prefix:Curve<Vector3>,key:GreenhouseLoomKey,end:Vector3,sag:number){
  const angle=4*Math.PI,s=greenhouseLoomSpools[key],r=s.drumRadius+s.jacket+.05,start=prefix.getPoint(1),order=greenhouseLoomChannels.indexOf(s.channel),busY=(s.kind==='soil'?143:180)+(start.y-150),busZ=(s.kind==='soil'?-45:-25)+order*2,combX=s.kind==='soil'?-35:-45,combY=start.y+(s.kind==='soil'?0:32),combZ=s.kind==='soil'?-100:-110;
@@ -36,8 +36,8 @@ const cutLengths=new Map<GreenhouseLoomKey,number>();
 /** Each example lead is cut for its own route, to the nearest 10 mm, before
  * either end is fitted. Its length then stays fixed throughout inspection. */
 export function greenhouseLoomCutLength(kind:GreenhouseLoomKind,channel:GreenhouseSoilChannel){const key:GreenhouseLoomKey=`${kind}-${channel}`;let length=cutLengths.get(key);if(length===undefined){length=Math.round(route(source(kind,channel,1),key,endPoint(kind,channel,1),20).getLength()/10)*10;cutLengths.set(key,length);}return length;}
-export function greenhouseLoomLead(kind:GreenhouseLoomKind,channel:GreenhouseSoilChannel,plug:number,phase:number){
- const key:GreenhouseLoomKey=`${kind}-${channel}`,prefix=source(kind,channel,plug),end=endPoint(kind,channel,phase),length=greenhouseLoomCutLength(kind,channel);let lo=8,hi=42;
+export function greenhouseLoomLead(kind:GreenhouseLoomKind,channel:GreenhouseSoilChannel,plug:number,phase:number,parkSoilPlug=false){
+ const key:GreenhouseLoomKey=`${kind}-${channel}`,prefix=source(kind,channel,plug,parkSoilPlug),end=endPoint(kind,channel,phase),length=greenhouseLoomCutLength(kind,channel);let lo=8,hi=42;
  if(route(prefix,key,end,lo).getLength()>length||route(prefix,key,end,hi).getLength()<length)throw new RangeError('Prepared loom lead cannot reach: '+key);
  for(let i=0;i<36;i++){const mid=(lo+hi)/2;if(route(prefix,key,end,mid).getLength()<length)lo=mid;else hi=mid;}
  return {curve:route(prefix,key,end,(lo+hi)/2),angle:4*Math.PI,length,sag:(lo+hi)/2};

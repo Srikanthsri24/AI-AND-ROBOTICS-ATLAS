@@ -2,20 +2,20 @@ import{memo,useMemo,useEffect,type ReactNode}from'react';
 import{Path,Shape,TubeGeometry}from'three';
 import type{ThreeEvent}from'@react-three/fiber';
 import{greenhouseSoilPins}from'../data/greenhouse-sensors';
-import{greenhouseSoilLead,greenhouseSoilWithdrawal,greenhouseSoilHarnessOrigin as origin,greenhouseSoilDestinations,type GreenhouseSoilHarnessState}from'../data/greenhouse-soil-harness';
+import{greenhouseSoilLead,greenhouseSoilPlugOffset,greenhouseSoilWithdrawal,greenhouseSoilHarnessOrigin as origin,greenhouseSoilDestinations,type GreenhouseSoilHarnessState}from'../data/greenhouse-soil-harness';
 import{greenhouseLoomLead,greenhouseLoomCutLength}from'../data/greenhouse-loom-routing';
 type P=[number,number,number];
 function annulus(outer:number,inner:number){const s=new Shape();s.absarc(0,0,outer,0,Math.PI*2,false);const h=new Path();h.absarc(0,0,inner,0,Math.PI*2,true);s.holes.push(h);return s;}
-function GreenhouseSoilHarness({state,selected,choose,loom=false}:{state:GreenhouseSoilHarnessState;selected:string;choose:(id:string)=>void;loom?:boolean}){
+function GreenhouseSoilHarness({state,selected,choose,loom=false,parkLoose=false}:{state:GreenhouseSoilHarnessState;selected:string;choose:(id:string)=>void;loom?:boolean;parkLoose?:boolean}){
  const shapes=useMemo(()=>{const s=new Shape();s.moveTo(-3.55,-2.3);s.lineTo(3.55,-2.3);s.lineTo(3.55,1.7);s.lineTo(-3.55,1.7);s.closePath();for(const pin of greenhouseSoilPins){const h=new Path();h.moveTo(pin.x-.425,-.425);h.lineTo(pin.x-.425,.425);h.lineTo(pin.x+.425,.425);h.lineTo(pin.x+.425,-.425);h.closePath();s.holes.push(h);}return{shell:s,crimp:annulus(.29,.175),grommet:annulus(3.35,3),flange:annulus(4.2,3)};},[]);
- const curves=useMemo(()=>greenhouseSoilPins.map(p=>loom?greenhouseLoomLead('soil',p.id,state.plug,state.ends[p.id]).curve:greenhouseSoilLead(p.id,state)),[state.plug,state.ends.ground,state.ends.power,state.ends.signal,loom]);
+ const curves=useMemo(()=>greenhouseSoilPins.map(p=>loom?greenhouseLoomLead('soil',p.id,state.plug,state.ends[p.id],parkLoose).curve:greenhouseSoilLead(p.id,state,parkLoose)),[state.plug,state.ends.ground,state.ends.power,state.ends.signal,loom,parkLoose]);
  const wires=useMemo(()=>curves.map((curve,i)=>({jacket:new TubeGeometry(curve,loom?Math.ceil(greenhouseLoomCutLength('soil',greenhouseSoilPins[i].id)*3.5):600,.45,12,false),core:new TubeGeometry(curve,loom?Math.ceil(greenhouseLoomCutLength('soil',greenhouseSoilPins[i].id)*3.5):600,.18,10,false)})),[curves,loom]);useEffect(()=>()=>wires.forEach(g=>{g.jacket.dispose();g.core.dispose();}),[wires]);
  const c=(id:string,color:string)=>selected===id?'#c4a2ff':color;
  const tag=(id:string,node:ReactNode)=><group name={id} userData={{partId:id}} onClick={(e:ThreeEvent<MouseEvent>)=>{e.stopPropagation();choose(id);}}>{node}</group>;
  const box=(id:string,p:P,size:P,color:string,metal=0)=><mesh key={p.join(',')} position={p} castShadow><boxGeometry args={size}/><meshStandardMaterial color={c(id,color)} metalness={metal} roughness={metal?.32:.6}/></mesh>;
- const withdrawn=greenhouseSoilWithdrawal(state.plug);
+ const offset=greenhouseSoilPlugOffset(state.plug,parkLoose);
  return <group name="greenhouse-soil-harness">
- <group name="greenhouse-soil-plug-placement" position={[origin[0],origin[1],origin[2]+withdrawn]}>
+ <group name="greenhouse-soil-plug-placement" position={[origin[0]+offset[0],origin[1],origin[2]+offset[2]]}>
  {tag('greenhouse-soil-plug',<mesh position={[0,0,2.4]}><extrudeGeometry args={[shapes.shell,{depth:8,bevelEnabled:false,curveSegments:16}]}/><meshStandardMaterial color={c('greenhouse-soil-plug','#e7e0ce')} roughness={.6}/></mesh>)}
  {tag('greenhouse-soil-plug-key',box('greenhouse-soil-plug-key',[0,2,8.5],[4.5,.6,2.2],'#ded6c1'))}
  {greenhouseSoilPins.map(pin=>{const id='greenhouse-soil-contact-'+pin.id;return <group key={id}>{tag(id,<>{[-1,1].map(side=>box(id,[pin.x,side*.285,5.7],[.56,.08,4.8],'#b9a86f',.8))}{box(id,[pin.x,0,8.4],[.56,.65,.6],'#b9a86f',.8)}<mesh position={[pin.x,0,8.7]}><extrudeGeometry args={[shapes.crimp,{depth:1.9,bevelEnabled:false,curveSegments:24}]}/><meshStandardMaterial color={c(id,'#b9a86f')} metalness={.8} roughness={.32}/></mesh><mesh position={[pin.x,0,9.65]} rotation={[Math.PI/2,0,0]}><cylinderGeometry args={[.18,.18,1.9,16]}/><meshStandardMaterial color={c(id,'#b97e4e')} metalness={.8} roughness={.32}/></mesh></>)}</group>;})}
