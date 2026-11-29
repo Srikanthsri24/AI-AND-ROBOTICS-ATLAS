@@ -1,8 +1,8 @@
 {
   "project": "directory-38",
-  "status": "private-workbench-review",
-  "published": false,
-  "completedWorkshops": 86,
+  "status": "registered-verified-workshop",
+  "published": true,
+  "completedWorkshops": 87,
   "verification": {
     "targetedStrictTypeScript": "passed",
     "focusedTests": {
@@ -61,16 +61,40 @@
       "Arduino C++ explanation, hardware setup and six-step physical test sequence",
       "native sketch download filename checked",
       "expanded code and use-case lesson reviewed at 390px"
+    ],
+    "configuredTypeScriptBuild": "node node_modules/typescript/bin/tsc -b \u00b7 exit 0",
+    "productionBundle": "node node_modules/vite/bin/vite.js build \u00b7 exit 0; existing chunk-size advisory remains",
+    "releaseCommand": "node scripts/inspect-classroom-air-release.cjs",
+    "releaseExitCode": 0,
+    "releaseEvidence": "/tmp/atlas-air-release-native.log",
+    "navigationCommand": "node scripts/inspect-classroom-air-navigation.cjs",
+    "navigationExitCode": 0,
+    "navigationEvidence": "/tmp/atlas-air-navigation-native.log",
+    "integratedVerification": [
+      "all 25 fitting actions through the registered sixth stage",
+      "virtual inspection opens/closes source CAD cover groups",
+      "four component image groups loaded and readiness control toggled",
+      "all six exact stage headings and active links checked after navigation settled",
+      "actual sketch filename present in Program & test",
+      "Finished demo reuses detailed workbench with retained physical connections",
+      "low/high four-sample response and actual red/green lens material state",
+      "missing-frame OFF, run/pause and workshop/demo canvas ownership",
+      "desktop and 390px overflow/header bounds; screenshots visually reviewed"
+    ],
+    "finishVerification": "24 sensor owners passed actual desktop surface click, highlight and triangle anchoring after source-derived artwork/photo-based finish; /tmp/atlas-air-sensor-finish-native.log \u00b7 exit 0",
+    "releaseScreenshots": [
+      "/tmp/atlas-air-release-workshop-desktop.png",
+      "/tmp/atlas-air-release-demo-desktop.png",
+      "/tmp/atlas-air-release-demo-phone.png"
     ]
   },
-  "remainingBeforeRegistration": [
-    "sensor external finish and air-opening presentation",
-    "final in-application route and responsive verification"
-  ],
+  "remainingBeforeRegistration": [],
   "limitations": [
     "browser uses authored practice and room sample frames, not live physical measurements",
     "35 ug/m3 is an exercise threshold, not an air-safety assessment",
     "desktop pointer verification does not prove all mobile pointer targets",
-    "workbench preview is not yet a completed published guide"
+    "source-derived silkscreen uses a substitute font; exterior recess overlays are photo-based finish, not measured through-holes",
+    "the supplied reference build does not claim an unverified separate RoboGenius 20-in-1 kit curriculum",
+    "no physical sensor/Arduino upload test or AWS deployment was performed"
   ]
 }

@@ -2,9 +2,9 @@
 
 ## Phase 1 — 150 published Guided Builds
 
-Current verified total: **86 / 150 workshops**. **64** remain in Phase 1; **61** additional guides remain in Phase 2. Counts and in-progress descriptions in earlier checkpoint notes describe those earlier states.
+Current verified total: **87 / 150 workshops**. **63** remain in Phase 1; **61** additional guides remain in Phase 2. Counts and in-progress descriptions in earlier checkpoint notes describe those earlier states.
 
-Latest completed: **Smart greenhouse system (`directory-37`)**. Next in catalog order: **Air quality monitor (`directory-38`)**; its controller and source PCB-layout foundations remain unregistered.
+Latest completed: **Air quality monitor (`directory-38`)**. Next in catalog order: **Smart Door Lock exhibition model (`directory-39`)**.
 
 Use the user-approved obstacle-avoiding car as the visual and interaction benchmark. Add and verify a project-specific sixth 3D Workshop for each of the 150 published guides, continuing in catalog order.
 
@@ -2914,3 +2914,12 @@ The final full native run exits 0 for four-action playback, actual click-to-paus
 - Native Chrome runner exited 0: average sequence 19/31/42/54, actual red lens ON with green lens OFF, missing-frame OFF, run/pause, power cutoff, final USB fitting reverse/forward, 12 actual desktop surface clicks with material highlights/triangle anchors, 390px overflow and zero runtime errors. Desktop/circuit/phone screenshots visually reviewed. Evidence: `docs/qa/classroom-air-workbench.json`.
 - Preview: `/scripts/fixtures/classroom-air-workbench.html`. It remains unregistered: full 25-action learner verification, programming/use-case chapter, sensor finish and final app-route checks remain. Count stays **86/150**; overall goal remains active. No AWS deployment.
 - Follow-up assembly runner also exited 0: all **25** fitting actions completed from the empty bench through the real learner UI; actual seven mechanical and sixteen jumper-end homes matched data, USB fitting completed, native Arduino sketch download succeeded, and the expanded 390px programming lesson had no overflow/runtime errors. Added Arduino C++ explanation, six physical setup/test steps, source download and a classroom use-case explanation. LED close-up and expanded mobile screenshots visually reviewed. Sensor finish and final application integration remain before registration.
+
+
+### Air-quality monitor completed and registered — 2026-11-30
+- Registered `directory-38` with a sixth 3D Workshop and reused the detailed workbench in Finished demo. Normal learner views contain no private-preview labels or developer assembly bypass. The reference guide now has a precise air-monitor title rather than implying a verified separate 20-in-1 kit curriculum.
+- Finished the source CAD sensor with independently extracted Eagle top artwork: 164 copper segments, 44 silk segments, 84 pads, 29 vias and 14 strings. The top face has source-derived labels; sides/underside use a separate material. Added explicitly photo-based seam/recess finish without modifying the manufacturer GLB. Source/license and reproduction notes are retained.
+- After finishing, all 24 sensor owners again passed actual desktop surface selection, triangle anchors and material highlights, plus power-driven blower/indicator and mobile overflow/runtime checks; sensor runner exit 0.
+- Registered learner runner exit 0: all 25 actual UI fitting actions, virtual cover inspection, four loaded component-image groups, readiness toggle, model controller/window/actual LED emission, missing-frame outputs OFF, demo run/pause, one current canvas, desktop/390px bounds and no runtime errors. An additional navigation runner waited for all six exact stage headings and active links, verified the sketch filename and captured settled desktop/phone views; exit 0. Screenshots visually reviewed. Details: `docs/qa/classroom-air-workbench.json`.
+- Nine focused tests, targeted strict TypeScript, repository `tsc -b`, and production Vite bundle passed. Vite retains its existing large-chunk advisory. `dist` refreshed locally; no AWS deployment.
+- Verified total is now **87/150**. **63** existing workshops remain in Phase 1 and **61** further guides in Phase 2; overall goal remains active.

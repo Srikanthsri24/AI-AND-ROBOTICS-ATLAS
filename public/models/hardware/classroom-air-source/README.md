@@ -14,3 +14,9 @@ https://github.com/adafruit/Adafruit_CAD_Parts/tree/main/4632%20PMSA003I
 (Git blob `06ac4f56dbafd8f0df272982906aa9b2fbbb1005`). This mechanical CAD is distributed under the separate MIT license in `LICENSE-CAD-MIT.txt`, copyright Adafruit Industries. The PCB source above retains its own CC BY-SA license.
 
 The derived `../classroom-air/pmsa003i.glb` preserves the manufacturer shapes with authored teaching materials. Regenerate with `node scripts/importers/classroom-air-cad.mjs`; use `occt-import-js@0.0.23` as an offline development tool and set `ATLAS_OCCT_MODULE` to its absolute package directory. The converter/WASM is not a frontend runtime dependency.
+
+## Runtime visual finish
+
+`src/data/classroom-air-board-finish.json` is a separate CC BY-SA 3.0 adaptation of the unchanged Eagle source. Regenerate it with `python3 scripts/importers/classroom-air-finish.py`. It contains 164 top-copper segments, 44 silkscreen segments, 84 pads, 29 vias and 14 silkscreen strings in board coordinates. Mirrored bottom artwork is omitted. The renderer substitutes a local system font; this visual finish is not fabrication output. Source-derived artwork is applied only to the top PCB face; side and underside faces retain a separate plain material.
+
+The application also adds photo-based exterior seam and dark vent-recess surface details and adjusts the shell teaching material. These are authored visual overlays, not measured through-holes or changes to the vendored CAD/GLB shapes. They inherit their shell's selection and virtual inspection motion.

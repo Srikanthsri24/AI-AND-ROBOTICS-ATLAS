@@ -4,7 +4,7 @@ export const airWindow=4;
 export const airExerciseThreshold=35;
 
 export const classroomAir:Build={
- id:'directory-38',title:'Air quality monitor & RoboGenius 20-in-1 Master Kit',
+ id:'directory-38',title:'Air quality monitor',
  outcome:'Build a USB-powered particle monitor. Compare real PM2.5 samples with a scripted practice trace and see how a moving average responds.',
  parts:[
  ['Arduino Uno R3','1','Reads the optical sensor over I²C and computes a four-sample average.'],

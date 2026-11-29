@@ -1,0 +1,29 @@
+import {CanvasTexture,SRGBColorSpace,Float32BufferAttribute,BoxGeometry,Mesh,MeshStandardMaterial,type Group,type BufferGeometry} from 'three';
+import artwork from '../data/classroom-air-board-finish.json';
+type P=readonly number[];
+/** Source-derived Eagle artwork, rendered offline in the browser with a substitute font.
+ * A visual carrier-board finish; it is not Gerber/fabrication output. */
+export function airBoardFinishTexture(){
+ const canvas=document.createElement('canvas');canvas.width=1024;canvas.height=Math.round(1024*50.8/35.56);const c=canvas.getContext('2d')!,s=canvas.width/35.56,point=(p:P)=>[p[0]*s,canvas.height-p[1]*s];
+ c.fillStyle='#202529';c.fillRect(0,0,canvas.width,canvas.height);c.lineCap='round';c.lineJoin='round';
+ const wire=(w:typeof artwork.wires[number])=>{const a=point(w.a),b=point(w.b);c.beginPath();c.moveTo(...a as [number,number]);if(Math.abs(w.curve)>.001){const theta=w.curve*Math.PI/180,dx=w.b[0]-w.a[0],dy=w.b[1]-w.a[1],k=1/(2*Math.tan(theta/2)),centre=[(w.a[0]+w.b[0])/2-dy*k,(w.a[1]+w.b[1])/2+dx*k],at=point(centre),radius=Math.hypot(w.a[0]-centre[0],w.a[1]-centre[1])*s,start=Math.atan2(a[1]-at[1],a[0]-at[0]);c.arc(at[0],at[1],radius,start,start-theta,theta>0);}else c.lineTo(...b as [number,number]);c.lineWidth=Math.max(.055,w.width)*s;c.stroke();};
+ c.strokeStyle='#30443e';for(const w of artwork.wires.filter(w=>w.kind==='copper'))wire(w);
+ for(const pad of artwork.pads){const p=point(pad.at);c.save();c.translate(p[0],p[1]);c.rotate(-pad.angle*Math.PI/180);c.fillStyle=pad.drill?'#c6ab66':'#bcc1c0';c.beginPath();if(pad.shape==='square')c.rect(-pad.width*s/2,-pad.height*s/2,pad.width*s,pad.height*s);else if(pad.shape==='octagon'){for(let i=0;i<8;i++){const t=(i+.5)*Math.PI/4,x=Math.cos(t)*pad.width*s/2,y=Math.sin(t)*pad.height*s/2;i?c.lineTo(x,y):c.moveTo(x,y);}c.closePath();}else c.ellipse(0,0,pad.width*s/2,pad.height*s/2,0,0,Math.PI*2);c.fill();if(pad.drill){c.fillStyle='#1b1f23';c.beginPath();c.arc(0,0,pad.drill*s/2,0,Math.PI*2);c.fill();}c.restore();}
+ for(const via of artwork.vias){const p=point(via.at);c.fillStyle='#8b9977';c.beginPath();c.arc(p[0],p[1],via.diameter*s/2,0,Math.PI*2);c.fill();c.fillStyle='#121b1b';c.beginPath();c.arc(p[0],p[1],via.drill*s/2,0,Math.PI*2);c.fill();}
+ c.strokeStyle='#d8ded3';for(const w of artwork.wires.filter(w=>w.kind==='silk'))wire(w);for(const circle of artwork.circles){const p=point(circle.at);c.beginPath();c.arc(p[0],p[1],circle.radius*s,0,Math.PI*2);c.lineWidth=Math.max(.06,circle.width)*s;c.stroke();}
+ c.fillStyle='#e0e4d9';for(const text of artwork.texts){const p=point(text.at);c.save();c.translate(p[0],p[1]);c.rotate(-text.angle*Math.PI/180);c.font=`600 ${text.size*s}px sans-serif`;c.textAlign=text.align.includes('center')?'center':'left';c.textBaseline=text.align==='center'?'middle':'bottom';c.fillText(text.text,0,0);c.restore();}
+ const texture=new CanvasTexture(canvas);texture.colorSpace=SRGBColorSpace;texture.anisotropy=4;texture.name='Adafruit PMSA003I source-derived top artwork';return texture;
+}
+/** Adds photo-based surface details to unchanged manufacturer CAD. Recess decals
+ * describe the exterior, not measured through-hole geometry or fabrication dimensions. */
+export function applyAirExteriorFinish(model:Group,texture:CanvasTexture){
+ const pcb=model.getObjectByName('air-pcb') as Mesh<BufferGeometry>;pcb.geometry=pcb.geometry.clone();pcb.userData.ownFinishGeometry=true;const positions=pcb.geometry.getAttribute('position'),uv=[];for(let i=0;i<positions.count;i++)uv.push((positions.getX(i)+17.78)/35.56,(25.4-positions.getZ(i))/50.8);pcb.geometry.setAttribute('uv',new Float32BufferAttribute(uv,2));for(const m of Array.isArray(pcb.material)?pcb.material:[pcb.material]){(m as MeshStandardMaterial).map=texture;(m as MeshStandardMaterial).color.set('#ffffff');m.userData.baseColor=0xffffff;}
+ const topMaterial=(Array.isArray(pcb.material)?pcb.material[0]:pcb.material) as MeshStandardMaterial,sideMaterial=topMaterial.clone();sideMaterial.map=null;sideMaterial.color.set('#202529');sideMaterial.userData.baseColor=0x202529;pcb.material=[topMaterial,sideMaterial];pcb.geometry.clearGroups();const normals=pcb.geometry.getAttribute('normal'),index=pcb.geometry.getIndex();const count=index?.count??positions.count;let runStart=0,last=-1;for(let i=0;i<count;i+=3){const v=index?index.getX(i):i,kind=normals.getY(v)>.9?0:1;if(kind!==last){if(last!==-1)pcb.geometry.addGroup(runStart,i-runStart,last);runStart=i;last=kind;}}if(last!==-1)pcb.geometry.addGroup(runStart,count-runStart,last);
+ for(const name of['air-lower-case','air-upper-case']){const shell=model.getObjectByName(name) as Mesh;for(const m of Array.isArray(shell.material)?shell.material:[shell.material]){(m as MeshStandardMaterial).color.set('#1ca8d0');(m as MeshStandardMaterial).roughness=.32;m.userData.baseColor=0x1ca8d0;}}
+ const detail=(owner:string,name:string,p:[number,number,number],size:[number,number,number],color:string)=>{const material=new MeshStandardMaterial({color,roughness:.72,metalness:.1});material.userData.baseColor=material.color.getHex();const mesh=new Mesh(new BoxGeometry(...size),material);mesh.name=name;mesh.position.set(...p);mesh.userData={partId:owner,ownFinishGeometry:true,photoBasedExterior:true};model.getObjectByName(owner)!.add(mesh);};
+ // Split between the two shell halves; the source CAD remains intact beneath it.
+ detail('air-upper-case','air-front-shell-seam',[-.021,7.785,12.606],[34.1,.22,.018],'#23323a');
+ detail('air-upper-case','air-side-shell-seam',[17.485,7.785,-6.4],[.018,.22,37.3],'#23323a');
+ for(const y of[4.5,11.25])for(const x of[-14.7,14.65])detail(y<7.77?'air-lower-case':'air-upper-case',`air-front-recess-${x}-${y}`,[x,y,12.612],[1.8,1.05,.025],'#17232b');
+ for(const y of[4.5,11.25])for(const z of[-22.7,9.7])detail(y<7.77?'air-lower-case':'air-upper-case',`air-side-recess-${z}-${y}`,[17.492,y,z],[.025,1.05,1.8],'#17232b');
+}
