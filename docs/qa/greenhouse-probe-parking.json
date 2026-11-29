@@ -1,0 +1,231 @@
+{
+  "status": "passed",
+  "recordedAt": "2026-11-29T12:56:30.268729+00:00",
+  "sceneRevision": "2c98870",
+  "sourceNotes": "Physical scene sources are unchanged from this revision. During the incremental run only the stylesheet was hot-updated; this changes HTML layout/camera sizing, not the inspected world geometry or fits. The current checker adds per-position reporting and optional first-position CPU profiling.",
+  "fixture": "/scripts/fixtures/greenhouse-probe-rest.html",
+  "scope": "Plant and probe seated; sources OFF; soil plug fitting and its three routed jackets against the full prepared workbench, including the staging cradle and roof retention.",
+  "contactExemptions": "Only matching soil-contact/soil-pin metal pairs; no plastic or jacket exemptions.",
+  "processExitCode": 0,
+  "checks": [
+    "plug meshes versus all other fixed visible hardware",
+    "three jacket meshes versus all other fixed visible hardware",
+    "each jacket versus the plug meshes",
+    "each pair of soil jackets"
+  ],
+  "notProven": [
+    "intermediate probe insertion clearance with this final parked route",
+    "roof panel lifting or complete mechanical kit assembly",
+    "commissioning UI, dynamic water and operating motion",
+    "production registration or completion of directory-37"
+  ],
+  "sourceHashes": {
+    "scripts/inspect-greenhouse-probe-parking.cjs": "ac2ef02011128e642626093c6d524430a37bca70197a87fc9ea051911f41e6df",
+    "src/data/greenhouse-soil-harness.ts": "381dab8dc568a803fdaf59b961362d5ad0e9e58e559c9c6cc5d26cc561d79339",
+    "src/data/greenhouse-loom-routing.ts": "7637c0c22fef4156e68de2a91b818f3138e5c449d7fae116820bbd69a4b3acab",
+    "src/modules/GreenhouseSoilHarness.tsx": "1c24e35bf50b14a63b40ed2fa15bb79819cc0406daa95203335c1279b495a3c6",
+    "src/modules/GreenhouseWorkingWorkbench.tsx": "a633d1adea676a2da727a7c72356499bb1c58e1acd443b783c33a3b58062461b",
+    "src/modules/rover-connector-intersection.ts": "0702b6df7ebe8ce03665197a579c6e815efb7174011f8fbcc468452e0aa3b91a",
+    "src/styles/greenhouse-lesson.css": "93ff010b68301514da2c650910a8af7a37f7ab085770d618d69f48d199b12e75"
+  },
+  "positions": [
+    {
+      "hit": null,
+      "samples": 1,
+      "phase": 0,
+      "elapsedMs": 21196
+    },
+    {
+      "hit": null,
+      "samples": 2,
+      "phase": 0.03125,
+      "elapsedMs": 21063
+    },
+    {
+      "hit": null,
+      "samples": 3,
+      "phase": 0.0625,
+      "elapsedMs": 20229
+    },
+    {
+      "hit": null,
+      "samples": 4,
+      "phase": 0.09375,
+      "elapsedMs": 21966
+    },
+    {
+      "hit": null,
+      "samples": 5,
+      "phase": 0.125,
+      "elapsedMs": 23520
+    },
+    {
+      "hit": null,
+      "samples": 6,
+      "phase": 0.15625,
+      "elapsedMs": 31338
+    },
+    {
+      "hit": null,
+      "samples": 7,
+      "phase": 0.1875,
+      "elapsedMs": 40481
+    },
+    {
+      "hit": null,
+      "samples": 8,
+      "phase": 0.21875,
+      "elapsedMs": 41218
+    },
+    {
+      "hit": null,
+      "samples": 9,
+      "phase": 0.25,
+      "elapsedMs": 39856
+    },
+    {
+      "hit": null,
+      "samples": 10,
+      "phase": 0.28125,
+      "elapsedMs": 38294
+    },
+    {
+      "hit": null,
+      "samples": 11,
+      "phase": 0.3125,
+      "elapsedMs": 27132
+    },
+    {
+      "hit": null,
+      "samples": 12,
+      "phase": 0.34375,
+      "elapsedMs": 23474
+    },
+    {
+      "hit": null,
+      "samples": 13,
+      "phase": 0.375,
+      "elapsedMs": 23332
+    },
+    {
+      "hit": null,
+      "samples": 14,
+      "phase": 0.40625,
+      "elapsedMs": 25071
+    },
+    {
+      "hit": null,
+      "samples": 15,
+      "phase": 0.4375,
+      "elapsedMs": 26980
+    },
+    {
+      "hit": null,
+      "samples": 16,
+      "phase": 0.46875,
+      "elapsedMs": 28382
+    },
+    {
+      "hit": null,
+      "samples": 17,
+      "phase": 0.5,
+      "elapsedMs": 23741
+    },
+    {
+      "hit": null,
+      "samples": 18,
+      "phase": 0.53125,
+      "elapsedMs": 23499
+    },
+    {
+      "hit": null,
+      "samples": 19,
+      "phase": 0.5625,
+      "elapsedMs": 21322
+    },
+    {
+      "hit": null,
+      "samples": 20,
+      "phase": 0.59375,
+      "elapsedMs": 20000
+    },
+    {
+      "hit": null,
+      "samples": 21,
+      "phase": 0.625,
+      "elapsedMs": 23343
+    },
+    {
+      "hit": null,
+      "samples": 22,
+      "phase": 0.65625,
+      "elapsedMs": 25783
+    },
+    {
+      "hit": null,
+      "samples": 23,
+      "phase": 0.6875,
+      "elapsedMs": 23002
+    },
+    {
+      "hit": null,
+      "samples": 24,
+      "phase": 0.71875,
+      "elapsedMs": 21070
+    },
+    {
+      "hit": null,
+      "samples": 25,
+      "phase": 0.75,
+      "elapsedMs": 21579
+    },
+    {
+      "hit": null,
+      "samples": 26,
+      "phase": 0.78125,
+      "elapsedMs": 20979
+    },
+    {
+      "hit": null,
+      "samples": 27,
+      "phase": 0.8125,
+      "elapsedMs": 20247
+    },
+    {
+      "hit": null,
+      "samples": 28,
+      "phase": 0.84375,
+      "elapsedMs": 21229
+    },
+    {
+      "hit": null,
+      "samples": 29,
+      "phase": 0.875,
+      "elapsedMs": 20947
+    },
+    {
+      "hit": null,
+      "samples": 30,
+      "phase": 0.90625,
+      "elapsedMs": 20172
+    },
+    {
+      "hit": null,
+      "samples": 31,
+      "phase": 0.9375,
+      "elapsedMs": 20837
+    },
+    {
+      "hit": null,
+      "samples": 32,
+      "phase": 0.96875,
+      "elapsedMs": 23788
+    },
+    {
+      "hit": null,
+      "samples": 33,
+      "phase": 1,
+      "elapsedMs": 31249
+    }
+  ]
+}

@@ -50,10 +50,11 @@ This is a frontend learning application. It does not provide multi-user classroo
 
 ```sh
 pnpm test
+node scripts/verify-styles.cjs
 pnpm build
 ```
 
-Automated tests cover the original lesson/audio/kinematics, catalogue links and prototype content coverage, circuit calculations and invalid circuits, and path-planner correctness. Browser checks for the current header/sidebar are recorded in `docs/HEADER-SIDEBAR-QA.md`.
+Automated tests cover the original lesson/audio/kinematics, catalogue links and prototype content coverage, circuit calculations and invalid circuits, and path-planner correctness. The stylesheet check includes private workshop CSS that may not yet be imported by the production build. Browser checks for the current header/sidebar are recorded in `docs/HEADER-SIDEBAR-QA.md`.
 
 ## Source map
 
