@@ -12,6 +12,7 @@ export type GreenhouseLessonInput=Omit<GreenhouseWorkingInput,'program'>&{servic
 export type GreenhouseLesson={working:GreenhouseWorkingTrial;program:GreenhouseModelProgram;soil:GreenhouseCalibration;sample:GreenhouseSoilReference;pump:Omit<GreenhousePumpCalibration,'fluid'>;receiver:Omit<GreenhouseReceiverTransition,'fluid'>;reason:string|null};
 const pumpState=(s:GreenhouseLesson):GreenhousePumpCalibration=>({...s.pump,fluid:s.working.operation.fluid});
 const receiverState=(s:GreenhouseLesson):GreenhouseReceiverTransition=>({...s.receiver,fluid:s.working.operation.fluid});
+export function greenhouseLessonSoilReady(s:GreenhouseLesson,i:GreenhouseLessonInput){return greenhouseReceiverTransitionStatus(receiverState(s)).plantReady&&i.fittings.soil.plug===1;}
 function pumpRecord({fluid:_,...record}:GreenhousePumpCalibration){return record;}
 const physical=(i:GreenhouseLessonInput)=>greenhousePhysicalCircuitInput(i.fittings,i);
 const isolation=(i:GreenhouseLessonInput)=>({usbOn:i.usbOn,loadOn:i.loadOn,soilPlug:i.fittings.soil.plug,serviceOpening:i.serviceOpening});
@@ -40,7 +41,8 @@ export function greenhouseLessonAdvance(s:GreenhouseLesson,i:GreenhouseLessonInp
  }else working=greenhouseWorkingAdvance(s.working,{...i,program:s.program},ms);
  const sampleInput={...physical(i),program:s.program.kind==='calibration'?'calibration' as const:'none' as const,kind:s.sample,soilAdc:i.soilAdc,atMs:working.operation.fluid.clockMs};
  let soil=s.soil;
- if(greenhouseCalibrationReason(sampleInput))soil=greenhouseCalibrationSample(soil,sampleInput);
+ if(!greenhouseLessonSoilReady(s,i))soil={...soil,clockMs:working.operation.fluid.clockMs,readings:[]};
+ else if(greenhouseCalibrationReason(sampleInput))soil=greenhouseCalibrationSample(soil,sampleInput);
  else for(let atMs=(Math.floor(s.working.operation.fluid.clockMs/250)+1)*250;atMs<=working.operation.fluid.clockMs;atMs+=250)soil=greenhouseCalibrationSample(soil,{...sampleInput,atMs});
  return{...s,working,pump,soil};
 }
@@ -49,6 +51,7 @@ export function greenhouseLessonSample(s:GreenhouseLesson,kind:GreenhouseSoilRef
  return{...s,sample:kind,soil:{...s.soil,kind,readings:[]},reason:null};
 }
 export function greenhouseLessonCapture(s:GreenhouseLesson,i:GreenhouseLessonInput):GreenhouseLesson{
+ if(!greenhouseLessonSoilReady(s,i))return{...s,soil:{...s.soil,readings:[]},reason:'Seat the plant and probe, then connect the keyed soil cable before recording a reference.'};
  const result=greenhouseCalibrationCapture(s.soil,{...physical(i),program:s.program.kind==='calibration'?'calibration':'none',kind:s.sample,soilAdc:i.soilAdc,atMs:s.working.operation.fluid.clockMs});
  return{...s,soil:result.state,reason:result.reason};
 }
