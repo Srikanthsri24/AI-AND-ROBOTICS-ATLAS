@@ -1,0 +1,338 @@
+{
+  "sourceHashes": {
+    "src/data/balance-control-leads.ts": "a3137e538fe81197013749978a157240dd52c9735b112ef4de48855037b62b66",
+    "src/data/balance-coordinates.ts": "92ac0c74bda2b293ee44ca92d21fba3b2a66c8fb255d9235e359481d5b3397b4",
+    "src/data/balance-distribution.ts": "0e9bbbdcf322234a4e0f192960d1f26d51d5f393c42b097da0c236ad9463ae2c",
+    "src/data/balance-fitting-session.ts": "b81eb3ce59e08442482d014e916f87af48784e62e63d6f538d57f3e7d0f5bc10",
+    "src/data/balance-fitting-support.ts": "0caf4c73aa50fb650a04423b4f097bea5dc8c64763c147c821c6ea1171555329",
+    "src/data/balance-floor-contact.json": "ae510194c4efc87d03dcb3fe8858d405755ac74b91a10a7830dc850a005dcef4",
+    "src/data/balance-floor-dynamics.ts": "3eb8cfce24c73c333ada958807712229a1d8daab27d1af3539097ae27be2cad7",
+    "src/data/balance-i2c-leads.ts": "6f1f5ee695774ea66cd904d1167b2b1f9aa75536fb3f68885be4bb9af43ed8f2",
+    "src/data/balance-logic-leads.ts": "fe168c7a0365c7282d5f5715e9b8cf57e929c503e32d11f6989966ff4b0f75d4",
+    "src/data/balance-motor-leads.ts": "8b083b05b448d4cbead0ef958ad1a0aa6566873e796410c9632b8bce97e8d8b5",
+    "src/data/balance-operating-session.ts": "e07a0c8ebd408997aaeb7acfda4ab355574f793dc03e60a3f66bafae0189a963",
+    "src/data/balance-rig-release.ts": "961f1530c59512d8d78a7f4f142f0c63770b3165969b7e95f64d9e44b0eea385",
+    "src/data/balance-robot-drive.ts": "278390a787b85d13d95aa22f384afb1ac80ad77efe9fa194cfccea4b3c8a8572",
+    "src/data/balance-robot-electronics.ts": "6b308248f8db9a6c18dd27121ea07b1d8347c24f1db79d250aca03d294123d4d",
+    "src/data/balance-robot-frame.ts": "0a6c9b9bb1786787791f9739bc7f8fabdea4b91910fad8cc7ce608b21e10f0fc",
+    "src/data/balance-robot-power.ts": "309789f9b7c634a81e1cc98b4c664cbc01a87d8374548d2862b5529a5fa0c70c",
+    "src/data/balance-support-rig.ts": "c43f1aee17cf04abe83b8ec2e598e6fdae04e72f8f5b74e67c471d81e1eb7b26",
+    "src/data/balance-supported-motion.ts": "ff6a6409fbb44e50d4437963193db0defd4a7f77f8329ab2c64100b55c789ae1",
+    "src/data/balance-usb.ts": "3d1cbcf8c6236508217c18cf583ad50c81a4f7465b1dd9d7d48f6da32b786c33",
+    "src/data/balance-wheel-supply.ts": "a56bbe31218c4d9e601c2bf6e2840d046d7917c6e7e45e32525b4be5872959a1",
+    "src/data/bluefruit-board-layout.json": "fc956a7a7c8573b0b138fbae2ed5bd3888c9045dfed62e19613ef9b9e7bc2c22",
+    "src/data/bluetooth-board-geometry.ts": "e22c210d0b2a51ebc2579e40870e7905629c821a3aa93ea2243a82f6445e43a4",
+    "src/data/mpu6050-board-layout.json": "7e01bc165f3b52d123c54a6c1387954bddbd63a291d8ef4c77fbc0f391d61035",
+    "src/data/mpu6050-board.ts": "7b079426ec813b5d062d7edeb208824eb7e9cafd5129b80a7ae6c8434a81dcc6",
+    "src/data/pick-balance-session.ts": "01845a04c1668d7f255baefa2ae27778208d4b2da5a7f28cb3776dc58015d36f",
+    "src/data/pick-rover-battery-circuit.ts": "de957c3f47ae4b17fe99e105f2bc739791192ab40a505c26a808bc2996ba8cf3",
+    "src/data/pick-rover-battery.ts": "ec5ecfddb787d24b5e9aa759b54fbe5d8eb409077936bc75f84bc2e2e41d0a67",
+    "src/data/pick-rover-control-leads.ts": "acbae0aa1f59a6ad42159f530e5cb6eb45a6e40a6b308405c2d739311d2aa629",
+    "src/data/pick-rover-distribution.ts": "3a51634cbe97547c7ef3252bd89537215122f09ae477835d17414d160e5f6531",
+    "src/data/pick-rover-electronics.ts": "17a9ae42d3ea2bc5b7e8515ae9f1d332ddfd48530f0327694ad54a2136fb45b0",
+    "src/data/rover-arm-pca.ts": "d838960e2934c2af037b55753670ab0c8fe40c197be7094c9c4015d9ac53b95a",
+    "src/data/tb6612-board-layout.json": "d071b0ffcc2810322ca065981dc76e80b4b56e51a6ccaa394bd3cda9ead4489b",
+    "src/data/uno-r3-board-layout.json": "39160d5f75c5394b600248b64ba2f7ca3ef5e21f264cdec0fb8bfe1c0bc51f45",
+    "src/modules/BalanceControlLeads.tsx": "b05c68198899e3b811ee25077d3e950f3236adeb70aae1b052cabda40718b1c6",
+    "src/modules/BalanceI2cLeads.tsx": "c01b1ba40c88f53a3c11dc2b18075cf24d93694723d882f0bc65079c61e102f6",
+    "src/modules/BalanceLogicLeads.tsx": "220193039d54f24ff19624f68304b72ce920dcf1ea104c8a48a8d7dc19a9e7d7",
+    "src/modules/BalanceMotorLeads.tsx": "8090aaf0be4cfc7263e1c2d805f50cc98605c30bd619aad0cb1a39071a1b8a07",
+    "src/modules/BalanceUsbCable.tsx": "f5866a44448d84be93dc0ab3000fd570a5cd291dddd694b66f1df61793a75c6a",
+    "src/modules/BalanceWheelSupplyLeads.tsx": "616d88f70001dd7e998c9cb5300492916421a46215ab50be83a5d3052a4507e0"
+  },
+  "units": "mm",
+  "intervals": 100,
+  "curveSamples": 400,
+  "marginMm": 2,
+  "scope": "Camera framing only; not a physical clearance certificate.",
+  "rows": {
+    "usb:uno": {
+      "low": [
+        -104.58894459963243,
+        83.8,
+        -117.81562788049075
+      ],
+      "high": [
+        28,
+        145.3,
+        16.57
+      ]
+    },
+    "usb:source": {
+      "low": [
+        -98.95322129120304,
+        83.8,
+        -117.81562788049075
+      ],
+      "high": [
+        28,
+        145.3,
+        16.57
+      ]
+    },
+    "motors:left-1": {
+      "low": [
+        -89.5,
+        7.175602435347164,
+        35.35
+      ],
+      "high": [
+        31.255000000000003,
+        103.15905175235368,
+        174.02388368347218
+      ]
+    },
+    "motors:left-2": {
+      "low": [
+        -82.5,
+        7.148886391574987,
+        32.81
+      ],
+      "high": [
+        34.255,
+        102.87212019211582,
+        174.78405578384772
+      ]
+    },
+    "motors:right-1": {
+      "low": [
+        -2.744999999999999,
+        7.836559091249409,
+        22.65
+      ],
+      "high": [
+        82.5,
+        102.56944897514452,
+        155.99394493026003
+      ]
+    },
+    "motors:right-2": {
+      "low": [
+        -2.744999999999999,
+        7.750110554213711,
+        25.189999999999998
+      ],
+      "high": [
+        89.5,
+        102.24715115480622,
+        158.26712440234047
+      ]
+    },
+    "wheelSupply:positive": {
+      "low": [
+        -76.92887134249919,
+        36.25,
+        -7.2684813256803835
+      ],
+      "high": [
+        4.015000000000002,
+        197.7265528966165,
+        135.59380890946545
+      ]
+    },
+    "wheelSupply:negative": {
+      "low": [
+        -86.22712999870504,
+        36.25,
+        -54.149730973252005
+      ],
+      "high": [
+        19.255000000000003,
+        198.16464435299497,
+        137.5298355491719
+      ]
+    },
+    "logic:uno-ground": {
+      "low": [
+        -4.649999999999999,
+        104.001,
+        13.130000000000003
+      ],
+      "high": [
+        31.32,
+        154.34023514805625,
+        59.31
+      ]
+    },
+    "logic:driver-ground": {
+      "low": [
+        -30.969516896189017,
+        36.25,
+        22.65
+      ],
+      "high": [
+        40.62899659584691,
+        143.27828424601915,
+        91.58861502727555
+      ]
+    },
+    "logic:imu-ground": {
+      "low": [
+        -12.27,
+        104.001,
+        20.35
+      ],
+      "high": [
+        36.19676041657868,
+        222.42513826874756,
+        83.27563747098002
+      ]
+    },
+    "logic:mode-ground": {
+      "low": [
+        9.32,
+        104.001,
+        13.130000000000003
+      ],
+      "high": [
+        32.59,
+        162.3532479749091,
+        69.02536680526303
+      ]
+    },
+    "logic:uno-five": {
+      "low": [
+        -31.32,
+        104.001,
+        13.130000000000003
+      ],
+      "high": [
+        14.810000000000002,
+        169.77788000805037,
+        41.53
+      ]
+    },
+    "logic:driver-five": {
+      "low": [
+        -39.10781517324031,
+        36.25,
+        20.11
+      ],
+      "high": [
+        4.0150000000000015,
+        170.7812196001457,
+        102.49788743704961
+      ]
+    },
+    "logic:imu-five": {
+      "low": [
+        -36.6423410739729,
+        104.001,
+        20.35
+      ],
+      "high": [
+        4.65,
+        226.40064443716707,
+        87.65563826915232
+      ]
+    },
+    "bus:sda": {
+      "low": [
+        -7.190000000000001,
+        109.301,
+        13.130000000000003
+      ],
+      "high": [
+        72.7065201811701,
+        229.821543544146,
+        62.009818959355556
+      ]
+    },
+    "bus:scl": {
+      "low": [
+        -9.73,
+        109.301,
+        13.130000000000003
+      ],
+      "high": [
+        76.57659062915403,
+        234.80189375867718,
+        72.35204456430291
+      ]
+    },
+    "control:pwma": {
+      "low": [
+        -17.985000000000003,
+        36.25,
+        -72.84276980423277
+      ],
+      "high": [
+        80.73984000000002,
+        156.66004701773434,
+        62.43
+      ]
+    },
+    "control:pwmb": {
+      "low": [
+        -17.985,
+        36.25,
+        -75.73363138106608
+      ],
+      "high": [
+        79.03984000000001,
+        159.6565857931481,
+        47.19
+      ]
+    },
+    "control:ain1": {
+      "low": [
+        -17.985,
+        36.25,
+        -78.6599914772539
+      ],
+      "high": [
+        77.33984000000001,
+        162.65319168594309,
+        57.35
+      ]
+    },
+    "control:ain2": {
+      "low": [
+        -17.985,
+        36.25,
+        -81.65561541078372
+      ],
+      "high": [
+        75.63984000000002,
+        165.64986557579525,
+        59.89
+      ]
+    },
+    "control:bin1": {
+      "low": [
+        -17.985,
+        36.25,
+        -84.64724988491312
+      ],
+      "high": [
+        73.93984000000002,
+        168.64660791088747,
+        52.269999999999996
+      ]
+    },
+    "control:bin2": {
+      "low": [
+        -17.985,
+        36.25,
+        -87.66217034138265
+      ],
+      "high": [
+        72.23984000000002,
+        171.67891860000003,
+        49.730000000000004
+      ]
+    },
+    "control:standby": {
+      "low": [
+        -17.985,
+        36.25,
+        -90.65767490720886
+      ],
+      "high": [
+        70.53984000000001,
+        174.737955,
+        54.81
+      ]
+    }
+  }
+}
