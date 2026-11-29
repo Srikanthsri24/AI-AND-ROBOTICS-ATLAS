@@ -1,0 +1,399 @@
+{
+  "status": "Private shared mounting checkpoint; greenhouse remains unregistered",
+  "completedWorkshops": 85,
+  "changes": [
+    "Compact M2 mounting hardware and 4 mm round upper insulating sleeves",
+    "Upper sleeves bear on actual mounting-pad rings; staged supports follow each board CAD mounting coordinates",
+    "2 mm greater shield spacing clears stock RJ45 solder tails above the Uno USB shell",
+    "Nominal exact bounds for greenhouse Uno stacking contacts and ICSP housing/pins; no collision exemption added",
+    "Same detailed stack and bored base shared by wiring and commissioning"
+  ],
+  "verified": {
+    "greenhouseCpuTests": 188,
+    "strictTypeScript": true,
+    "partSelectionChecks": [
+      "ACTUAL CONTROLLER PART CLICK / MATERIAL / CAPTION / EXPLANATION PASS 1440 greenhouse-controller-post-0",
+      "ACTUAL CONTROLLER PART CLICK / MATERIAL / CAPTION / EXPLANATION PASS 1440 greenhouse-controller-stud-0",
+      "ACTUAL CONTROLLER PART CLICK / MATERIAL / CAPTION / EXPLANATION PASS 1440 greenhouse-controller-base-screw-0",
+      "ACTUAL CONTROLLER PART CLICK / MATERIAL / CAPTION / EXPLANATION PASS 1440 greenhouse-controller-upper-spacer-0",
+      "ACTUAL CONTROLLER PART CLICK / MATERIAL / CAPTION / EXPLANATION PASS 1440 greenhouse-stack-fastener-0",
+      "ACTUAL CONTROLLER PART CLICK / MATERIAL / CAPTION / EXPLANATION PASS 1440 greenhouse-controller-washer-0",
+      "ACTUAL CONTROLLER PART CLICK / MATERIAL / CAPTION / EXPLANATION PASS 1440 greenhouse-controller-post-1",
+      "ACTUAL CONTROLLER PART CLICK / MATERIAL / CAPTION / EXPLANATION PASS 1440 greenhouse-controller-stud-1",
+      "ACTUAL CONTROLLER PART CLICK / MATERIAL / CAPTION / EXPLANATION PASS 1440 greenhouse-controller-base-screw-1",
+      "ACTUAL CONTROLLER PART CLICK / MATERIAL / CAPTION / EXPLANATION PASS 1440 greenhouse-controller-upper-spacer-1",
+      "ACTUAL CONTROLLER PART CLICK / MATERIAL / CAPTION / EXPLANATION PASS 1440 greenhouse-stack-fastener-1",
+      "ACTUAL CONTROLLER PART CLICK / MATERIAL / CAPTION / EXPLANATION PASS 1440 greenhouse-controller-washer-1",
+      "ACTUAL CONTROLLER PART CLICK / MATERIAL / CAPTION / EXPLANATION PASS 1440 greenhouse-controller-post-2",
+      "ACTUAL CONTROLLER PART CLICK / MATERIAL / CAPTION / EXPLANATION PASS 1440 greenhouse-controller-stud-2",
+      "ACTUAL CONTROLLER PART CLICK / MATERIAL / CAPTION / EXPLANATION PASS 1440 greenhouse-controller-base-screw-2",
+      "ACTUAL CONTROLLER PART CLICK / MATERIAL / CAPTION / EXPLANATION PASS 1440 greenhouse-controller-upper-spacer-2",
+      "ACTUAL CONTROLLER PART CLICK / MATERIAL / CAPTION / EXPLANATION PASS 1440 greenhouse-stack-fastener-2",
+      "ACTUAL CONTROLLER PART CLICK / MATERIAL / CAPTION / EXPLANATION PASS 1440 greenhouse-controller-washer-2",
+      "ACTUAL CONTROLLER PART CLICK / MATERIAL / CAPTION / EXPLANATION PASS 1440 greenhouse-controller-post-3",
+      "ACTUAL CONTROLLER PART CLICK / MATERIAL / CAPTION / EXPLANATION PASS 1440 greenhouse-controller-stud-3",
+      "ACTUAL CONTROLLER PART CLICK / MATERIAL / CAPTION / EXPLANATION PASS 1440 greenhouse-controller-base-screw-3",
+      "ACTUAL CONTROLLER PART CLICK / MATERIAL / CAPTION / EXPLANATION PASS 1440 greenhouse-controller-upper-spacer-3",
+      "ACTUAL CONTROLLER PART CLICK / MATERIAL / CAPTION / EXPLANATION PASS 1440 greenhouse-stack-fastener-3",
+      "ACTUAL CONTROLLER PART CLICK / MATERIAL / CAPTION / EXPLANATION PASS 1440 greenhouse-controller-washer-3",
+      "ACTUAL CONTROLLER PART CLICK / MATERIAL / CAPTION / EXPLANATION PASS 390 greenhouse-controller-post-0",
+      "ACTUAL CONTROLLER PART CLICK / MATERIAL / CAPTION / EXPLANATION PASS 390 greenhouse-controller-stud-0",
+      "ACTUAL CONTROLLER PART CLICK / MATERIAL / CAPTION / EXPLANATION PASS 390 greenhouse-controller-base-screw-0",
+      "ACTUAL CONTROLLER PART CLICK / MATERIAL / CAPTION / EXPLANATION PASS 390 greenhouse-controller-upper-spacer-0",
+      "ACTUAL CONTROLLER PART CLICK / MATERIAL / CAPTION / EXPLANATION PASS 390 greenhouse-stack-fastener-0",
+      "ACTUAL CONTROLLER PART CLICK / MATERIAL / CAPTION / EXPLANATION PASS 390 greenhouse-controller-washer-0",
+      "ACTUAL CONTROLLER PART CLICK / MATERIAL / CAPTION / EXPLANATION PASS 390 greenhouse-controller-post-1",
+      "ACTUAL CONTROLLER PART CLICK / MATERIAL / CAPTION / EXPLANATION PASS 390 greenhouse-controller-stud-1",
+      "ACTUAL CONTROLLER PART CLICK / MATERIAL / CAPTION / EXPLANATION PASS 390 greenhouse-controller-base-screw-1",
+      "ACTUAL CONTROLLER PART CLICK / MATERIAL / CAPTION / EXPLANATION PASS 390 greenhouse-controller-upper-spacer-1",
+      "ACTUAL CONTROLLER PART CLICK / MATERIAL / CAPTION / EXPLANATION PASS 390 greenhouse-stack-fastener-1",
+      "ACTUAL CONTROLLER PART CLICK / MATERIAL / CAPTION / EXPLANATION PASS 390 greenhouse-controller-washer-1",
+      "ACTUAL CONTROLLER PART CLICK / MATERIAL / CAPTION / EXPLANATION PASS 390 greenhouse-controller-post-2",
+      "ACTUAL CONTROLLER PART CLICK / MATERIAL / CAPTION / EXPLANATION PASS 390 greenhouse-controller-stud-2",
+      "ACTUAL CONTROLLER PART CLICK / MATERIAL / CAPTION / EXPLANATION PASS 390 greenhouse-controller-base-screw-2",
+      "ACTUAL CONTROLLER PART CLICK / MATERIAL / CAPTION / EXPLANATION PASS 390 greenhouse-controller-upper-spacer-2",
+      "ACTUAL CONTROLLER PART CLICK / MATERIAL / CAPTION / EXPLANATION PASS 390 greenhouse-stack-fastener-2",
+      "ACTUAL CONTROLLER PART CLICK / MATERIAL / CAPTION / EXPLANATION PASS 390 greenhouse-controller-washer-2",
+      "ACTUAL CONTROLLER PART CLICK / MATERIAL / CAPTION / EXPLANATION PASS 390 greenhouse-controller-post-3",
+      "ACTUAL CONTROLLER PART CLICK / MATERIAL / CAPTION / EXPLANATION PASS 390 greenhouse-controller-stud-3",
+      "ACTUAL CONTROLLER PART CLICK / MATERIAL / CAPTION / EXPLANATION PASS 390 greenhouse-controller-base-screw-3",
+      "ACTUAL CONTROLLER PART CLICK / MATERIAL / CAPTION / EXPLANATION PASS 390 greenhouse-controller-upper-spacer-3",
+      "ACTUAL CONTROLLER PART CLICK / MATERIAL / CAPTION / EXPLANATION PASS 390 greenhouse-stack-fastener-3",
+      "ACTUAL CONTROLLER PART CLICK / MATERIAL / CAPTION / EXPLANATION PASS 390 greenhouse-controller-washer-3"
+    ],
+    "sampledShieldAndTopScrewClearance": [
+      {
+        "index": 13,
+        "progress": 13,
+        "hit": null,
+        "pairs": 8,
+        "movingMeshes": 1126
+      },
+      {
+        "index": 13,
+        "progress": 13.125,
+        "hit": null,
+        "pairs": 0,
+        "movingMeshes": 1126
+      },
+      {
+        "index": 13,
+        "progress": 13.25,
+        "hit": null,
+        "pairs": 0,
+        "movingMeshes": 1126
+      },
+      {
+        "index": 13,
+        "progress": 13.375,
+        "hit": null,
+        "pairs": 0,
+        "movingMeshes": 1126
+      },
+      {
+        "index": 13,
+        "progress": 13.5,
+        "hit": null,
+        "pairs": 0,
+        "movingMeshes": 1126
+      },
+      {
+        "index": 13,
+        "progress": 13.625,
+        "hit": null,
+        "pairs": 0,
+        "movingMeshes": 1126
+      },
+      {
+        "index": 13,
+        "progress": 13.75,
+        "hit": null,
+        "pairs": 0,
+        "movingMeshes": 1126
+      },
+      {
+        "index": 13,
+        "progress": 13.875,
+        "hit": null,
+        "pairs": 0,
+        "movingMeshes": 1126
+      },
+      {
+        "index": 13,
+        "progress": 14,
+        "hit": null,
+        "pairs": 4,
+        "movingMeshes": 1126
+      },
+      {
+        "index": 14,
+        "progress": 14,
+        "hit": null,
+        "pairs": 0,
+        "movingMeshes": 4
+      },
+      {
+        "index": 14,
+        "progress": 14.125,
+        "hit": null,
+        "pairs": 0,
+        "movingMeshes": 4
+      },
+      {
+        "index": 14,
+        "progress": 14.25,
+        "hit": null,
+        "pairs": 0,
+        "movingMeshes": 4
+      },
+      {
+        "index": 14,
+        "progress": 14.375,
+        "hit": null,
+        "pairs": 0,
+        "movingMeshes": 4
+      },
+      {
+        "index": 14,
+        "progress": 14.5,
+        "hit": null,
+        "pairs": 0,
+        "movingMeshes": 4
+      },
+      {
+        "index": 14,
+        "progress": 14.625,
+        "hit": null,
+        "pairs": 0,
+        "movingMeshes": 4
+      },
+      {
+        "index": 14,
+        "progress": 14.75,
+        "hit": null,
+        "pairs": 8,
+        "movingMeshes": 4
+      },
+      {
+        "index": 14,
+        "progress": 14.875,
+        "hit": null,
+        "pairs": 8,
+        "movingMeshes": 4
+      },
+      {
+        "index": 14,
+        "progress": 15,
+        "hit": null,
+        "pairs": 8,
+        "movingMeshes": 4
+      },
+      {
+        "index": 15,
+        "progress": 15,
+        "hit": null,
+        "pairs": 0,
+        "movingMeshes": 4
+      },
+      {
+        "index": 15,
+        "progress": 15.125,
+        "hit": null,
+        "pairs": 0,
+        "movingMeshes": 4
+      },
+      {
+        "index": 15,
+        "progress": 15.25,
+        "hit": null,
+        "pairs": 0,
+        "movingMeshes": 4
+      },
+      {
+        "index": 15,
+        "progress": 15.375,
+        "hit": null,
+        "pairs": 0,
+        "movingMeshes": 4
+      },
+      {
+        "index": 15,
+        "progress": 15.5,
+        "hit": null,
+        "pairs": 0,
+        "movingMeshes": 4
+      },
+      {
+        "index": 15,
+        "progress": 15.625,
+        "hit": null,
+        "pairs": 0,
+        "movingMeshes": 4
+      },
+      {
+        "index": 15,
+        "progress": 15.75,
+        "hit": null,
+        "pairs": 8,
+        "movingMeshes": 4
+      },
+      {
+        "index": 15,
+        "progress": 15.875,
+        "hit": null,
+        "pairs": 8,
+        "movingMeshes": 4
+      },
+      {
+        "index": 15,
+        "progress": 16,
+        "hit": null,
+        "pairs": 8,
+        "movingMeshes": 4
+      },
+      {
+        "index": 16,
+        "progress": 16,
+        "hit": null,
+        "pairs": 0,
+        "movingMeshes": 4
+      },
+      {
+        "index": 16,
+        "progress": 16.125,
+        "hit": null,
+        "pairs": 0,
+        "movingMeshes": 4
+      },
+      {
+        "index": 16,
+        "progress": 16.25,
+        "hit": null,
+        "pairs": 0,
+        "movingMeshes": 4
+      },
+      {
+        "index": 16,
+        "progress": 16.375,
+        "hit": null,
+        "pairs": 0,
+        "movingMeshes": 4
+      },
+      {
+        "index": 16,
+        "progress": 16.5,
+        "hit": null,
+        "pairs": 0,
+        "movingMeshes": 4
+      },
+      {
+        "index": 16,
+        "progress": 16.625,
+        "hit": null,
+        "pairs": 0,
+        "movingMeshes": 4
+      },
+      {
+        "index": 16,
+        "progress": 16.75,
+        "hit": null,
+        "pairs": 8,
+        "movingMeshes": 4
+      },
+      {
+        "index": 16,
+        "progress": 16.875,
+        "hit": null,
+        "pairs": 8,
+        "movingMeshes": 4
+      },
+      {
+        "index": 16,
+        "progress": 17,
+        "hit": null,
+        "pairs": 8,
+        "movingMeshes": 4
+      },
+      {
+        "index": 17,
+        "progress": 17,
+        "hit": null,
+        "pairs": 0,
+        "movingMeshes": 4
+      },
+      {
+        "index": 17,
+        "progress": 17.125,
+        "hit": null,
+        "pairs": 0,
+        "movingMeshes": 4
+      },
+      {
+        "index": 17,
+        "progress": 17.25,
+        "hit": null,
+        "pairs": 0,
+        "movingMeshes": 4
+      },
+      {
+        "index": 17,
+        "progress": 17.375,
+        "hit": null,
+        "pairs": 0,
+        "movingMeshes": 4
+      },
+      {
+        "index": 17,
+        "progress": 17.5,
+        "hit": null,
+        "pairs": 0,
+        "movingMeshes": 4
+      },
+      {
+        "index": 17,
+        "progress": 17.625,
+        "hit": null,
+        "pairs": 0,
+        "movingMeshes": 4
+      },
+      {
+        "index": 17,
+        "progress": 17.75,
+        "hit": null,
+        "pairs": 8,
+        "movingMeshes": 4
+      },
+      {
+        "index": 17,
+        "progress": 17.875,
+        "hit": null,
+        "pairs": 8,
+        "movingMeshes": 4
+      },
+      {
+        "index": 17,
+        "progress": 18,
+        "hit": null,
+        "pairs": 8,
+        "movingMeshes": 4
+      }
+    ],
+    "nativeJobExitCode": 0
+  },
+  "sourceSha256": {
+    "src/data/greenhouse-controller-mounting.ts": "47f45db90e31b18ad6494aee39bab17a4fc08e0facc8d22ca7b3c7b18d959eae",
+    "src/data/greenhouse-bench-layout.ts": "04c923ddd0f0d624373529f49d7b42d246bcd3a1a1cdfbaa4ba63e6ed01e2277",
+    "src/modules/GreenhouseControllerStack.tsx": "06f052d1423c18b642ef08ae3d77e50ee93026a4833a8bf1e2e07eb716b9c76f",
+    "src/modules/BluetoothCarUno.tsx": "ca0c4c219f479a6a1be1508bd396f329f5d60d8c716aa017bb8d0049d1d1216e",
+    "src/modules/GreenhouseControllerMountingWorkspace.tsx": "7a1dab7e3d4748ebf1d3383f2c382d695b58f197a8de16fb1425e01f597a80fb",
+    "src/modules/GreenhouseBench.tsx": "5baf5259b7256d2199ccd15c3d366f5c2e5b50d6201b9804cd6ecc51d1c9c45d",
+    "src/modules/GreenhousePlumbing.tsx": "1cf9c9f857925d521cc30d6dd46ba08cd16f131d25de9a92df68bd78aeb66edb",
+    "scripts/inspect-greenhouse-controller-clearance.cjs": "21e7b12dd4d049cbcbbfd8ee0e19789478bda0c96af82cf59e30d9909232af8e",
+    "scripts/inspect-greenhouse-controller-parts.cjs": "387fac60d26190d35f4d3e194d6f37a1bb436be52ebf148773c9887f5ab4c836"
+  },
+  "pending": [
+    "Fresh complete 18-action sampled mounting sweep is running",
+    "Shared-bench wiring clearances and physical handoff repeat after stack replacement",
+    "Full mounting playback, remaining mechanical installation, receiver route repeat and final canonical commissioning"
+  ]
+}

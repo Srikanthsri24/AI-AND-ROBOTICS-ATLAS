@@ -1,6 +1,6 @@
 import uno from'./uno-r3-board-layout.json';
 import type{GreenhousePart}from'./greenhouse-ethernet';
-export const greenhouseBench={uno:[-215,30,-100],shield:[-215,43.6,-100],pumpDriver:[-235,25,-35],fanDriver:[-190,25,-35],breadboard:[-215,15,10],probe:[135,33,45],temperature:[215,185,10],fan:[150,210,-65]}as const;
+export const greenhouseBench={uno:[-215,30,-100],shield:[-215,45.6,-100],pumpDriver:[-235,25,-35],fanDriver:[-190,25,-35],breadboard:[-215,15,10],probe:[135,33,45],temperature:[215,185,10],fan:[150,210,-65]}as const;
 export const greenhouseUnoRotations=Object.fromEntries(uno.elements.filter(e=>['ICSP','ICSP1'].includes(e.name)).map(e=>[e.name,Number((('rot'in e?e.rot:'R0')??'R0').replace('R',''))*Math.PI/180]));
 export const greenhouseBenchMounts=uno.holes.map((h,i)=>({id:'greenhouse-stack-fastener-'+i,x:greenhouseBench.uno[0]+Number(h.x)-34.29,z:greenhouseBench.uno[2]+26.67-Number(h.y)}));
 export const greenhouseCabinetParts:readonly GreenhousePart[]=[
@@ -16,8 +16,6 @@ export const greenhouseCabinetParts:readonly GreenhousePart[]=[
  {id:'greenhouse-exhaust-screen',label:'Exhaust opening screen',description:'The outer screen spans the rear wall opening. The fan has its own closer guard inside the cabinet; this screen does not replace that rotor guard.'},
  {id:'greenhouse-fan-cradle',label:'Wall-mounted fan cradle',description:'Supports the fan by its fixed lower and side frame, leaving its rear cable and rotor clear. The four existing fan fasteners retain the rotor guard. The cradle connects separately to the rear wall.'},
  {id:'greenhouse-temperature-clip',label:'Ventilated temperature support clip',description:'Supports the back of the TMP36 package while leaving its flat labelled face exposed to the compartment air. Three separately insulated leads must connect supply, A1 output and ground; the clip is not an electrical terminal.'},
- {id:'greenhouse-stack-supports',label:'Uno and Ethernet stack spacers',description:'Insulating hollow spacers support the Uno and shield at their actual mounting bores. The upper spacing clears both ICSP header bodies and preserves the main six-pin SPI connection. Do not press boards together against their components.'},
- ...greenhouseBenchMounts.map((m,i)=>({id:m.id,label:'Controller stack screw '+(i+1),description:'A separate screw and washer passes through this real mounting bore into the insulating support. Fit with both sources OFF; the mounting screw does not replace a ground conductor.'})),
  {id:'greenhouse-driver-supports',label:'Separate driver board supports',description:'Two mounting positions support each driver above the dry bench. Each board controls one load and has its own positive supply, ground, signal and output pair.'},
  {id:'greenhouse-breadboard',label:'Dry 170-contact connection board',description:'Each numbered column has two separate five-contact strips. The four selected strips carry sensor 5 V, sensor ground, separate load 5 V and load ground. Only the negative strips join through the common-reference wire; the two positive strips stay separate.'},
 ];
