@@ -4,11 +4,11 @@
   "counts": {
     "catalog": 211,
     "publishedGuides": 150,
-    "registeredWorkshops": 85,
-    "registeredRenderBranches": 85,
+    "registeredWorkshops": 87,
+    "registeredRenderBranches": 87,
     "phase1Cohort": 150,
-    "phase1Registered": 85,
-    "phase1AwaitingWorkshop": 65,
+    "phase1Registered": 87,
+    "phase1AwaitingWorkshop": 63,
     "phase2Cohort": 61,
     "phase2Published": 0,
     "phase2Registered": 0,
@@ -16,6 +16,12 @@
     "phase2Unpublished": 61
   },
   "renderedWorkshopComponents": {
+    "directory-39": [
+      "ExhibitionLockWorkshop"
+    ],
+    "directory-37": [
+      "GreenhouseWorkshop"
+    ],
     "directory-36": [
       "PickBalanceWorkshop"
     ],
@@ -612,9 +618,7 @@
     {
       "id": "directory-36",
       "title": "Pick-and-place rover & Self-balancing robot"
-    }
-  ],
-  "phase1AwaitingWorkshop": [
+    },
     {
       "id": "directory-37",
       "title": "Smart greenhouse system (IoT Smart Greenhouse Kit)"
@@ -622,7 +626,9 @@
     {
       "id": "directory-39",
       "title": "Smart Door Lock project (Exhibition working model)"
-    },
+    }
+  ],
+  "phase1AwaitingWorkshop": [
     {
       "id": "directory-40",
       "title": "Women safety device with GPS Tracking and alert"

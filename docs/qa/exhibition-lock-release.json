@@ -1,0 +1,78 @@
+{
+  "project": "directory-39",
+  "title": "Smart Door Lock project (Exhibition working model)",
+  "status": "registered-verified-phase1-workshop",
+  "phase1Registered": 87,
+  "phase1AwaitingWorkshop": 63,
+  "phase2Unpublished": 61,
+  "routes": [
+    "#/project-builder/directory-39/overview",
+    "#/project-builder/directory-39/components",
+    "#/project-builder/directory-39/assembly",
+    "#/project-builder/directory-39/test",
+    "#/project-builder/directory-39/demo",
+    "#/project-builder/directory-39/workshop"
+  ],
+  "implementation": [
+    "src/modules/ExhibitionLockWorkshop.tsx",
+    "src/modules/ExhibitionLockMechanism.tsx",
+    "src/modules/ExhibitionLockWorkbench.tsx",
+    "src/data/exhibition-lock-runtime.ts",
+    "src/data/exhibition-lock-lesson.ts",
+    "src/data/exhibition-lock-demonstration.ts"
+  ],
+  "frameFinishing": [
+    "Keypad support block closes the gap between panel and deck",
+    "Four drilled deck angles with separate vertical/deck fixing screws",
+    "Eight independent hinge-leaf screws; moving-leaf screws parented to the actual moving door"
+  ],
+  "nativeFrame": {
+    "runner": "scripts/inspect-exhibition-lock-frame.cjs",
+    "exitCode": 0,
+    "cleanup": "none; natural exit",
+    "evidence": [
+      "All twenty new frame/hinge parts picked on actual triangles, materially highlighted and labelled",
+      "Twenty-four real angle/fixing meshes are X-axis separated from the rendered wooden panel at 76 sampled door poses",
+      "Minimum sampled gap 3.9330536592772893 mm",
+      "Actual application fifth-demo route with no review UI and no page errors"
+    ]
+  },
+  "nativeApplication": {
+    "runner": "scripts/inspect-exhibition-lock-app.cjs",
+    "exitCode": 0,
+    "cleanup": "none; natural exit",
+    "evidence": [
+      "All six registered stage routes and one active stage link",
+      "Published sketch filename present; one Canvas in demo/workshop; no private review/bypass controls",
+      "All thirty real lesson actions, completion conditions and Continue transitions",
+      "Actual fitting/connector/shaft triangle anchors; calibration mode and independent parked bolt",
+      "Wrong/correct code, pause/resume, actual open-door pose, stable-closed delayed relock and expected report sequence",
+      "Real practice keypad, 390px document overflow check and white-on-purple playback control colour",
+      "Replacement Finished Demo runs the same full mechanism; fixed hinge screw stays fixed while moving leaf screw follows the actual door",
+      "All projects back route and held Phase 2 directory-38 route unavailable without a Canvas",
+      "No page errors"
+    ],
+    "screenshotsReviewed": [
+      "/tmp/atlas-exhibit-app-desktop.png",
+      "/tmp/atlas-exhibit-app-open-door.png",
+      "/tmp/atlas-exhibit-app-phone.png"
+    ],
+    "screenshotScope": "Desktop and phone show actual application shell; paused-open element capture includes the fixed application header overlay."
+  },
+  "checks": {
+    "focusedTestsPassed": 30,
+    "focusedTestsFailed": 0,
+    "typescriptBuild": "node node_modules/typescript/bin/tsc -b exited 0",
+    "productionBuild": "node node_modules/vite/bin/vite.js build exited 0; current static output in dist",
+    "buildWarnings": "Existing large-chunk advisory remains for shared application assets; build succeeded.",
+    "inventory": "scripts/audit-workshop-progress.cjs --write passed without weakening the sequence/cohort guard"
+  },
+  "cohortCorrection": {
+    "originalPhase1CohortPreserved": 150,
+    "priorState": "151 published guides; directory-38 was outside the frozen Phase 1 cohort. Earlier total 87 included that premature Phase 2 entry, so true Phase 1 count before this release was 86.",
+    "correctedState": "150 published original-cohort guides, 87 verified Phase 1 workshops including directory-39. Air-quality code/verification retained for later Phase 2 publication.",
+    "phase2SourceWorkDeleted": false
+  },
+  "scope": "Prepared tabletop learning kit and authored reference geometry, not manufacturer CAD or physical hardware certification. This release verifies this project, not completion of the full 211-guide goal.",
+  "awsDeployment": false
+}

@@ -1,7 +1,7 @@
 {
   "project": "directory-39",
-  "status": "private-guided-workshop-verified",
-  "workshopRegistered": false,
+  "status": "registered-verified-phase1-workshop",
+  "workshopRegistered": true,
   "completedWorkshopCount": 87,
   "preview": "/scripts/fixtures/exhibition-lock-workshop.html",
   "sources": [
@@ -62,11 +62,7 @@
     "regressionNotes": "Earlier runs exposed genuine click fall-through from a wire to an underlying Uno/supply handler. The workbench now stops nearest-surface click propagation as well as pointer-down propagation. A dedicated above-socket regression and all eighteen wire interactions passed after the fix. Readiness now waits for the mounted workbench graph instead of a frame-sensitive renderer statistic. Failed-run reporter cleanup was not counted as a passing test.",
     "scope": "Historical initial wiring checkpoint. Later fitting and visual evidence is recorded below."
   },
-  "remaining": [
-    "Finish remaining frame/hinge fastening detail and structural fitting review; current ordered lesson starts from the explicitly prepared kit",
-    "Integrate and verify the sixth workshop route and replacement finished demo inside the actual Atlas application",
-    "Run final learner navigation/layout checks before registering this workshop completed"
-  ],
+  "remaining": [],
   "limitations": [
     "author-defined tabletop apparatus, connector cross-sections and representative servo details are not manufacturer CAD",
     "keypad dimensions and pin order apply to selected PID419; substituted kits need their own pinout/continuity check",
@@ -248,5 +244,7 @@
       "/tmp/atlas-exhibit-practice-open.png",
       "/tmp/atlas-exhibit-shaft-index-78.png"
     ]
-  }
+  },
+  "applicationReleaseEvidence": "exhibition-lock-release.json",
+  "learnerPreparedKitScope": "The frame, controller/LED board and controller ends of the loom are prepared as explicitly stated in the lesson. The workshop fits the eighteen loose ends and moving drive/retainers, with physical frame fastening visible and selectable."
 }

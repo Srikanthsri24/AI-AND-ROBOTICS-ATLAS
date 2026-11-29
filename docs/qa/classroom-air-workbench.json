@@ -1,8 +1,7 @@
 {
   "project": "directory-38",
-  "status": "registered-verified-workshop",
-  "published": true,
-  "completedWorkshops": 87,
+  "status": "verified-prepared-phase2-publication-held",
+  "published": false,
   "verification": {
     "targetedStrictTypeScript": "passed",
     "focusedTests": {
@@ -96,5 +95,22 @@
     "source-derived silkscreen uses a substitute font; exterior recess overlays are photo-based finish, not measured through-holes",
     "the supplied reference build does not claim an unverified separate RoboGenius 20-in-1 kit curriculum",
     "no physical sensor/Arduino upload test or AWS deployment was performed"
-  ]
+  ],
+  "priorReleaseCheckpoint": {
+    "status": "registered-verified-workshop",
+    "published": true,
+    "registeredWorkshopsIncludingPrematurePhase2": 87,
+    "commit": "65c6da7"
+  },
+  "publicationCorrection": {
+    "reason": "directory-38 is not in the frozen original 150-guide Phase 1 cohort. Preserve the existing verified implementation, but publish it during Phase 2 after Phase 1 is complete.",
+    "codePreserved": true,
+    "qualityVerificationPreserved": true,
+    "phase1CohortUnchanged": true,
+    "restoreAfterPhase1": [
+      "Add 38 to completedDirectoryNumbers",
+      "Restore directory-38 workshop registry entry and AirMonitorWorkshop render branch/import",
+      "Rerun its application navigation/working-demo checks before publication"
+    ]
+  }
 }

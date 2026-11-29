@@ -240,7 +240,7 @@ const PiClimateDemo = lazy(() => import('./PiClimateDemo'));
 const PrintedEnclosureDemo = lazy(() => import('./PrintedEnclosureDemo'));
 const FanInterlockDemo = lazy(() => import('./FanInterlockDemo'));
 const GpsAlertDemo = lazy(() => import('./GpsAlertDemo'));
-const ExhibitionLockDemo = lazy(() => import('./ExhibitionLockDemo'));
+const ExhibitionLockWorkshop = lazy(() => import('./ExhibitionLockWorkshop'));
 const ClassroomAirDemo = lazy(() => import('./ClassroomAirDemo'));
 const GreenhouseDemo = lazy(() => import('./GreenhouseDemo'));
 const PickBalanceDemo = lazy(() => import('./PickBalanceDemo'));
@@ -360,10 +360,9 @@ const ClaySoilWorkshop = lazy(() => import('./ClaySoilWorkshop'));
 const SandySoilWorkshop = lazy(() => import('./SandySoilWorkshop'));
 const SeedlingMoistureWorkshop = lazy(() => import('./SeedlingMoistureWorkshop'));
 const GreenhouseWorkshop=lazy(()=>import('./GreenhouseWorkshop'));
-const AirMonitorWorkshop=lazy(()=>import('./AirMonitorWorkshop'));
 const PickBalanceWorkshop=lazy(()=>import('./PickBalanceWorkshop'));
 const RoverArmCombinedWorkshop=lazy(()=>import('./RoverArmCombinedWorkshop'));
-const workshopProjectIds = new Set(['directory-38','directory-37','directory-36','directory-35','directory-27','directory-26','directory-25','directory-24','directory-23','directory-22','directory-21','directory-20','directory-19','directory-18','directory-17','directory-16','directory-15','directory-14','directory-13','directory-12','directory-11','directory-10','directory-9','directory-8','directory-7','directory-6','directory-5','directory-4','directory-3','directory-2','directory-1','rover-project','hand-project','soil-observer','home-project','ambient-light','traffic-sequencer','button-indicator','mechanism-study','desktop-arm','vision-counter','model-streetlight','wardrobe-light','reading-corner-indicator','greenhouse-shade-monitor','display-case-light','stair-model-marker','window-shadow-detector','school-diorama-night-mode','camping-model-lantern','tunnel-model-light','terrarium-temperature-flag','desk-comfort-monitor','seed-tray-temperature-flag','sunlit-window-monitor','model-incubator-temperature-alert','aquarium-model-temperature-alert','solar-oven-model-monitor','vent-outlet-temperature-indicator','cold-pack-warming-indicator','equipment-enclosure-monitor','basil-pot-moisture-flag','seedling-tray-moisture-check','sandy-soil-calibration','clay-soil-calibration','mulch-moisture-experiment','drainage-bottle-experiment','plant-pot-depth-comparison','capillary-watering-model','soil-drying-timer-study','window-box-comparison','library-help-button','quiz-desk-response-button','model-doorbell-panel','model-elevator-call-light','accessible-desk-switch','model-crossing-request','mailbox-test-flag','drawer-closed-indicator','handheld-signal-paddle','game-controller-input-tester','model-parking-barrier','cardboard-dial-gauge','mini-drawbridge-model','model-letter-sorter-flap','desktop-camera-pan-model','model-wind-vane-pointer']);
+const workshopProjectIds = new Set(['directory-39','directory-37','directory-36','directory-35','directory-27','directory-26','directory-25','directory-24','directory-23','directory-22','directory-21','directory-20','directory-19','directory-18','directory-17','directory-16','directory-15','directory-14','directory-13','directory-12','directory-11','directory-10','directory-9','directory-8','directory-7','directory-6','directory-5','directory-4','directory-3','directory-2','directory-1','rover-project','hand-project','soil-observer','home-project','ambient-light','traffic-sequencer','button-indicator','mechanism-study','desktop-arm','vision-counter','model-streetlight','wardrobe-light','reading-corner-indicator','greenhouse-shade-monitor','display-case-light','stair-model-marker','window-shadow-detector','school-diorama-night-mode','camping-model-lantern','tunnel-model-light','terrarium-temperature-flag','desk-comfort-monitor','seed-tray-temperature-flag','sunlit-window-monitor','model-incubator-temperature-alert','aquarium-model-temperature-alert','solar-oven-model-monitor','vent-outlet-temperature-indicator','cold-pack-warming-indicator','equipment-enclosure-monitor','basil-pot-moisture-flag','seedling-tray-moisture-check','sandy-soil-calibration','clay-soil-calibration','mulch-moisture-experiment','drainage-bottle-experiment','plant-pot-depth-comparison','capillary-watering-model','soil-drying-timer-study','window-box-comparison','library-help-button','quiz-desk-response-button','model-doorbell-panel','model-elevator-call-light','accessible-desk-switch','model-crossing-request','mailbox-test-flag','drawer-closed-indicator','handheld-signal-paddle','game-controller-input-tester','model-parking-barrier','cardboard-dial-gauge','mini-drawbridge-model','model-letter-sorter-flap','desktop-camera-pan-model','model-wind-vane-pointer']);
 const stages = ['Overview','Components','Assembly','Program & test','Finished demo'];
 const routes = ['overview','components','assembly','test','demo','workshop'];
 const image = (id: string) => `./images/blueprint-illustrations/${id}.webp`;
@@ -3183,7 +3182,7 @@ export function Build({project, stage, art, expansion}: {project: Project;stage:
       <a key={name} href={link(project.id,i)} aria-current={i===stage?'step':undefined}><span>{i+1}</span>{name}</a>)}</nav>
     <section className="gp-panel" aria-labelledby="gp-stage">
       <h2 id="gp-stage" ref={heading} tabIndex={-1}>{buildStages[stage]}</h2>
-      {stage===5 && isClassroomAir && <Suspense fallback={<p role="status">Preparing the air-quality workshop…</p>}><AirMonitorWorkshop/></Suspense>}
+      {stage===5 && isExhibitionLock && <Suspense fallback={<p role="status">Preparing the keypad door workshop…</p>}><ExhibitionLockWorkshop developerPreview={false}/></Suspense>}
       {stage===5 && isGreenhouse && <Suspense fallback={<p role="status">Preparing the greenhouse workshop…</p>}><GreenhouseWorkshop/></Suspense>}
       {stage===5 && isPickBalance && <Suspense fallback={<p role="status">Preparing the rover and balancing workshops…</p>}><PickBalanceWorkshop/></Suspense>}
       {stage===5 && isRoverArm && <Suspense fallback={<p role="status">Loading the rover and arm workshop…</p>}><RoverArmCombinedWorkshop/></Suspense>}
@@ -3683,7 +3682,7 @@ export function Build({project, stage, art, expansion}: {project: Project;stage:
       {stage===4 && isEnclosure && <Suspense fallback={<p role="status">Loading the printed enclosure…</p>}><PrintedEnclosureDemo/></Suspense>}
       {stage===4 && isFanInterlock && <Suspense fallback={<p role="status">Loading the fan interlock bench…</p>}><FanInterlockDemo/></Suspense>}
       {stage===4 && isGpsAlert && <Suspense fallback={<p role="status">Loading the GPS alert bench…</p>}><GpsAlertDemo/></Suspense>}
-      {stage===4 && isExhibitionLock && <Suspense fallback={<p role="status">Loading the keypad door…</p>}><ExhibitionLockDemo/></Suspense>}
+      {stage===4 && isExhibitionLock && <Suspense fallback={<p role="status">Loading the keypad door…</p>}><ExhibitionLockWorkshop developerPreview={false} finishedDemo/></Suspense>}
       {stage===4 && isClassroomAir && <Suspense fallback={<p role="status">Loading the air quality bench…</p>}><ClassroomAirDemo/></Suspense>}
       {stage===4 && isGreenhouse && <Suspense fallback={<p role="status">Loading the greenhouse…</p>}><GreenhouseDemo/></Suspense>}
       {stage===4 && isPickBalance && <Suspense fallback={<p role="status">Loading the two robot experiments…</p>}><PickBalanceDemo/></Suspense>}

@@ -1,0 +1,3 @@
+/** Authored prepared-frame hardware, in the mechanism's millimetre coordinates. */
+export const exhibitHingeScrews=[42,124].flatMap(station=>(['fixed','moving']as const).flatMap(leaf=>[-5,5].map(offset=>({id:`exhibit-hinge-${leaf}-screw-${station}-${offset<0?'lower':'upper'}`,leaf,station,at:[leaf==='fixed'?-3:7,station+offset,4.7] as [number,number,number],label:`${station===42?'Lower':'Upper'} hinge · ${leaf} leaf ${offset<0?'lower':'upper'} screw`}))));
+export const exhibitFrameBrackets=[{id:'left-jamb',x:-3,label:'Left jamb'},{id:'right-jamb',x:105,label:'Right jamb'},{id:'keypad-left',x:160,label:'Keypad panel left'},{id:'keypad-right',x:212,label:'Keypad panel right'}] as const;
