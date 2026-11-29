@@ -2,9 +2,9 @@
 
 ## Phase 1 — 150 published Guided Builds
 
-Current verified total: **87 / 150 workshops**. **63** remain in Phase 1; **61** additional guides remain in Phase 2. Counts and in-progress descriptions in earlier checkpoint notes describe those earlier states.
+Current verified total: **88 / 150 workshops**. **62** remain in Phase 1; **61** additional guides remain in Phase 2. Counts and in-progress descriptions in earlier checkpoint notes describe those earlier states.
 
-Latest completed: **Smart Door Lock exhibition model (`directory-39`)**. Next in catalog order: **Women safety device with GPS Tracking and alert (`directory-40`)**.
+Latest completed: **Women safety device with GPS Tracking and alert (`directory-40`)**. Next Phase 1 guide in catalog order: **3D printed custom enclosures and project packaging (`directory-42`)**.
 
 Cohort correction: earlier totals included Air Quality (`directory-38`), which is outside the frozen Phase 1 list. Its verified code is preserved for Phase 2; it is no longer prematurely published. True Phase 1 progress increased from 86 to 87 with the door-lock release. The original 150 + 61 scope is unchanged.
 
@@ -2998,3 +2998,6 @@ The final full native run exits 0 for four-action playback, actual click-to-paus
 - **30 focused tests passed**, full application `tsc -b` exited **0**, and Vite production build exited **0** (current static `dist/` created; existing large shared-chunk advisory remains). No AWS deployment. Release evidence: `docs/qa/exhibition-lock-release.json`.
 - **Corrected an earlier cohort mistake without changing the goal scope.** The inventory guard found `directory-38` had been added outside the frozen original 150-guide cohort in commit `65c6da7`, making 151 published guides and inflating the reported Phase 1 count by one. Kept all its verified code, assets and QA; held its publication and workshop branch for Phase 2. Did not weaken the audit or redefine the original cohort. True Phase 1 progress was **86** before this release and is **87** after adding `directory-39`. The published set is restored to the exact original **150**. The air-quality QA now records the deferred publication and restoration steps.
 - Regenerated `docs/workshop-inventory.json` using the unchanged audit: **211 catalog, 150 published, 87 registered Phase 1 workshops, 63 Phase 1 gaps, 61 Phase 2 guides unpublished**. One Phase 2 implementation is already prepared but awaits its permitted release phase and fresh route verification. Full goal remains active; this release completes only the current door-lock workshop.
+
+
+GPS alert release (`directory-40`): unique manufacturer-layout UART GPS carrier, detailed Uno, tactile switch, numbered breadboard, resistor/LED and USB receiver. Eleven ordered fits animate three loose components and eight wire ends; actual electrical contact follows seating. Prepared controller ends remain fixed while each rounded cable preserves its authored cut length. Twenty-four focused tests pass, including compiled Arduino sketch parity and continuous-curve jacket clearance at 104 fitting stops. Native checks cover 37 exposed owners, all eleven fitting motions, captioned tap/hold/fresh/stale/acknowledgement walkthrough, pause/resume, original assembly restoration, six public guide stages, navigation and mobile layout. Full TypeScript and production build pass; dist updated. QA: `docs/qa/gps-alert-workshop.json`. Phase 1 total 88/150; 62 workshops remain. Phase 2 remains 61 unpublished guides.

@@ -1,32 +1,35 @@
 {
   "project": "directory-40",
-  "status": "in-progress-private-guided-assembly-and-walkthrough",
-  "publishedWorkshop": false,
+  "status": "released-locally-verified",
+  "publishedWorkshop": true,
   "manufacturerBoardBlob": "b8504ec91cb26448a73c1e50f2e041a8a5cc4137",
   "modelScope": "Legacy FGPMMOPA6H UART board. Manufacturer XY placements and drilled mounting/header holes; heights and finishes are visual estimates, not manufacturer CAD.",
   "verified": [
-    "Six controller/layout tests pass, covering 650 ms hold, acknowledgement, inclusive 3500 ms freshness, invalid fixes, rollover, and nine-pin mapping.",
-    "Focused TypeScript check of GpsAlertBoard.tsx passes.",
-    "Private native Chrome WebGL fixture renders without page errors; clicking the actual ceramic antenna selects gps-antenna.",
-    "Rendered board screenshot visually reviewed: nine header pins, antenna, mounting holes, surface components and RF connector visible.",
-    "Render-independent event runtime passes six additional tests: sparse/dense time advance parity, held input edges, GPS/button/LED circuit faults, USB reset and hidden-tab pause.",
-    "Compiled downloadable Arduino sketch matches browser controller state and serial output across 16 event cases, including invalid NMEA, acknowledgement ordering and uint32 rollover.",
-    "Focused TypeScript check passes for board, component explanations and runtime.",
-    "Unique full scene renders: manufacturer-layout Uno and GPS, 170-contact breadboard, tactile button, 220 ohm resistor, detailed LED and USB receiver computer.",
-    "Three endpoint/mounting tests verify all eight distinct Uno sockets, GPS R180 header mapping, breadboard circuit strips and four exact Uno mounting drill positions.",
-    "scripts/inspect-gps-alert-workbench.cjs exited 0: native Space hold activates real model LED; acknowledgement stops alert; 18 actual surfaces (including every wire) picked, material-highlighted and triangle-anchored.",
-    "Private review screenshot inspected. Fixed private fixture base URL so all bundled fonts resolve locally.",
-    "Eleven guarded fitting actions: button, resistor, LED and eight receiver-side wire ends. Contacts become live only at the seated stop, with USB off during fitting.",
-    "Wire-motion geometry checks all 200 wire/withdrawal combinations: authored cut length preserved, Uno end fixed and loose end follows insertion axis.",
-    "scripts/inspect-gps-alert-assembly.cjs exited 0: all eleven actions showed intermediate motion in native Chrome, then completed circuit accepted a native hold and receiver acknowledgement.",
-    "Guided module focused TypeScript check passes. Initial 390 px private layout has scrollWidth 390 and no overflowing elements.",
-    "All 22 GPS-specific unit and compiled-sketch tests pass together.",
-    "scripts/inspect-gps-alert-demonstration.cjs exited 0 after responsive fix: real alert, pause/resume frozen time, stale fix output with LED still on, acknowledgement LED off, original learner assembly restored, and 390 px layout without overflow."
+    "Manufacturer board blob verified; 22 component placements, nine independently mapped header contacts and actual top-layer PCB routes extracted offline. Legacy FGPMMOPA6H revision explicitly documented.",
+    "Unique GPS/Uno/breadboard/button/resistor/LED/USB-host scene, separate socket-head mounting screws, numbered columns and lettered rows; physical close-ups visually reviewed.",
+    "Actual fitted geometry: 12 jumper housings clear 14 component-body meshes. D6 connection uses B12, sharing the resistor input strip without crowding the resistor body.",
+    "Eleven ordered fitting actions: components lift 24 mm, loose wire ends withdraw 12 mm. Contact starts only at the seated stop; power and dependency guards prevent unsafe fitting states.",
+    "All eight authored cable lengths and fixed Uno ends verified at 13 withdrawal positions. Convex-hull bounds cover each full continuous line/Bezier span and prove jacket separation at 104 ordered fitting configurations.",
+    "Compiled downloadable Arduino sketch matches controller state and serial output across 16 input cases, including hold timing, acknowledgement ordering, invalid fixes and uint32 rollover.",
+    "Expanded native surface checks pass for 37 exposed owners including electronics, underside holder, six screws, actual wire jackets and their housings. Revised routes rerun successfully for every wire: pointer selection, material highlight and triangle-anchored label.",
+    "Public-route native assembly rerun passes every fitting action with intermediate motion, physical electrical seating, native keyboard hold, LED output and receiver acknowledgement.",
+    "Captioned 14-second walkthrough passes tap rejection, qualifying hold, fresh/stale reporting, acknowledgement, pause/resume, and restoration of the original learner assembly state.",
+    "Six public guide stages, single-canvas demo/workshop, gallery and browser-back navigation, and 390 px layout pass native browser checks.",
+    "All 24 GPS tests pass together. Full tsc -b and production Vite build exit 0. Final dist checked for corrected B12 wiring."
   ],
-  "remaining": [
-    "Complete GPS board pin-label legibility, mechanical fixing details and all-part verification beyond the 18 checked surfaces.",
-    "Complete board finish, pin labelling and all-part picking/highlighting verification.",
-    "Complete native assembly, demonstration, responsive and public-route verification before registration.",
-    "Complete all-part and final public-route visual, responsive, build and walkthrough verification before registration."
-  ]
+  "remaining": [],
+  "verificationSummary": {
+    "focusedTests": 24,
+    "nativeExposedSurfaceOwners": 37,
+    "wireFitStopsChecked": 104,
+    "publicStages": 6,
+    "mobileWidth": 390,
+    "typescript": "Full tsc -b passed",
+    "productionBuild": "Vite build passed; dist updated. Existing shared chunk-size warning remains.",
+    "routes": [
+      "#/project-builder/directory-40/workshop",
+      "#/project-builder/directory-40/demo"
+    ]
+  },
+  "preparedKit": "Uno, GPS and breadboard are mounted and the Uno ends of the loom are fitted. Learner fits three breadboard components and eight receiver-side wire ends. Wires withdraw 12 mm; components lift 24 mm."
 }

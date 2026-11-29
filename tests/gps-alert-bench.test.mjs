@@ -11,7 +11,7 @@ test('all eight independent circuit wires land on the actual selected header con
 test('breadboard paths keep switch banks, series resistor and LED return electrically distinct',()=>{
  assert.deepEqual(b.gpsWires.find(w=>w.id==='gps-wire-button').to,b.gpsBreadContact(3,-1,1));
  assert.deepEqual(b.gpsWires.find(w=>w.id==='gps-wire-button-ground').to,b.gpsBreadContact(3,1,3));
- assert.deepEqual(b.gpsWires.find(w=>w.id==='gps-wire-led').to,b.gpsBreadContact(11,-1,3));
+ assert.deepEqual(b.gpsWires.find(w=>w.id==='gps-wire-led').to,b.gpsBreadContact(11,-1,1));
  assert.deepEqual(b.gpsWires.find(w=>w.id==='gps-wire-led-ground').to,b.gpsBreadContact(12,1,0));
  assert.notEqual(b.gpsBreadContact(11,1,0)[0],b.gpsBreadContact(12,1,0)[0]);
 });

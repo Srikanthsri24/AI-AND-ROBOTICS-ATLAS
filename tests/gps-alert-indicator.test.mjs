@@ -1,0 +1,4 @@
+import test from 'node:test';import assert from 'node:assert/strict';import {createRequire} from 'node:module';import {readFileSync} from 'node:fs';import ts from 'typescript';
+const require=createRequire(import.meta.url);require.extensions['.ts']=(m,f)=>m._compile(ts.transpileModule(readFileSync(f,'utf8'),{compilerOptions:{target:ts.ScriptTarget.ES2022,module:ts.ModuleKind.CommonJS}}).outputText,f);
+const {gpsFixIndicator:led}=require('../src/data/gps-alert-indicator.ts');
+test('GPS FIX pulses remain independent of the active alert lamp',()=>{assert.equal(led(false,true,0),false);assert.equal(led(true,false,0),true);assert.equal(led(true,false,199),true);assert.equal(led(true,false,200),false);assert.equal(led(true,false,1000),true);assert.equal(led(true,true,1000),false);assert.equal(led(true,true,14999),false);assert.equal(led(true,true,15000),true);assert.throws(()=>led(true,true,NaN),RangeError);});

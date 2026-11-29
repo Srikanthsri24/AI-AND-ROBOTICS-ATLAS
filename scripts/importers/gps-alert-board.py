@@ -25,7 +25,9 @@ header = {s['name']:c['pad'] for s in signals for c in s['contacts'] if c['eleme
 assert header == {'FIX':'6','GND':'3','3.3V':'9','ENABLE':'8','VIN':'2','VBACKUP':'7','TX':'5','RX':'4','1PPS':'1'}
 outline = [attrs(w) for w in board.findall('./plain/wire') if w.get('layer')=='20']
 assert len(outline)==8 and len(elements)==22
-layout = {'source':{'author':'Adafruit Industries','url':'https://github.com/adafruit/Adafruit-Ultimate-GPS','boardGitBlob':blob,'sha256':hashlib.sha256(raw).hexdigest(),'license':'CC BY-SA 3.0','revision':'Legacy FGPMMOPA6H UART breakout; not the current PA1616S revision or USB board.','changes':'Extracted Eagle placements and footprints. Heights and finishes require separately documented visual modelling.'},'units':'mm','outline':outline,'elements':elements,'packages':packages,'signals':signals,'header':header}
+tracks = [{key:w.get(key) for key in ['x1','y1','x2','y2','width']} for w in board.findall('./signals/signal/wire') if w.get('layer')=='1']
+assert all(not w.get('curve') for w in board.findall('./signals/signal/wire') if w.get('layer')=='1')
+layout = {'source':{'author':'Adafruit Industries','url':'https://github.com/adafruit/Adafruit-Ultimate-GPS','boardGitBlob':blob,'sha256':hashlib.sha256(raw).hexdigest(),'license':'CC BY-SA 3.0','revision':'Legacy FGPMMOPA6H UART breakout; not the current PA1616S revision or USB board.','changes':'Extracted Eagle placements and footprints. Heights and finishes require separately documented visual modelling.'},'units':'mm','outline':outline,'elements':elements,'packages':packages,'signals':signals,'header':header,'tracks':tracks}
 out = root / 'src/data/gps-alert-board-layout.json'
 out.write_text(json.dumps(layout,indent=2)+'\n')
 print('Extracted GPS UART board:',len(elements),'placements, nine independently mapped header contacts')

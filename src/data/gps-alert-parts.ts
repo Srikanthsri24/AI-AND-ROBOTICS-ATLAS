@@ -3,12 +3,13 @@ import uno from './uno-r3-board-layout.json';
 import {gpsWires} from './gps-alert-bench';
 export type GpsPart={id:string;label:string;description:string;connection:string};
 const descriptions:Record<string,[string,string,string]>={
+ 'gps-tracks':['GPS top-layer copper routes','The carrier’s actual top-layer paths connect its receiver, power circuitry and header. They are shown through the solder-mask finish.','Routes are extracted from the vendored manufacturer Eagle board; jumpers connect only to header contacts.'],
  'gps-pcb':['GPS carrier board','The insulating PCB supports the receiver and its power and signal components.','Copper connections join the nine header contacts to the receiver circuitry.'],
  'gps-antenna':['Ceramic GPS antenna','Receives very weak satellite radio signals. Its broad ceramic face points toward an unobstructed sky.','The receiver beneath the antenna converts satellite timing into serial location sentences.'],
  'gps-ufl':['External antenna socket','This miniature RF socket permits a compatible external GPS antenna. It is left unused in this classroom build.','It connects to the receiver radio input; it is not a power or jumper-wire socket.'],
  'gps-backup-holder':['Backup battery holder · underside','The optional CR1220 holder supports receiver backup memory. No battery is fitted in this scene.','Backup supply is separate from VIN; it does not power the Uno or keep an alert running.'],
  'gps-U2':['3.3 V regulator','Reduces the incoming supply to the receiver’s regulated rail.','VIN feeds the regulator; its output powers the receiver and the 3.3V header output.'],
- 'gps-LED1':['Receiver FIX indicator','Shows the receiver fix status. This is separate from the red alert LED on the breadboard.','The receiver FIX output drives this LED through its current-limiting resistor.'],
+ 'gps-LED1':['Receiver FIX indicator','Pulses frequently before a fix, then once per 15 seconds after a fix. The visible pulse width is an authored teaching animation. This is separate from the alert LED.','The receiver FIX output drives this LED through its current-limiting resistor.'],
  'gps-R1':['FIX LED resistor · 1 kΩ','Limits current in the small GPS status LED.','Works with LED1 and the receiver FIX output; it is not the external 220 Ω alert resistor.'],
  'gps-R2':['Enable pull-up resistor · 10 kΩ','Pulls the regulator enable input toward VIN for normal operation.','Connects VIN to ENABLE on the manufacturer board. Leave fitted; this keeps the regulator enabled when EN is unused.'],
  'gps-R3':['RX pull-up resistor · 10 kΩ','Pulls the receiver-side RX signal toward the regulated 3.3 V rail.','Connects 3.3V to RX_3V and works with D1 in the serial input circuit.'],
@@ -67,6 +68,7 @@ const usbLabels:Record<string,string>={
  'host-platform':'Receiver computer worktop','host-body':'USB receiver computer','host-input':'Receiver keyboard and touchpad','host-display':'Consenting test receiver display','host-port':'Computer USB-A port','usb-cable':'USB data and power cable','usb-b-shield':'USB-B plug shield','usb-b-grip':'USB-B strain relief','usb-b-contacts':'USB-B contact insert','usb-a-shield':'USB-A plug shield','usb-a-grip':'USB-A strain relief','usb-a-contacts':'USB-A contact insert',
 };
 export const gpsWorkbenchParts:GpsPart[]=[...gpsBoardParts,...gpsWires,
+ ...[...Array.from({length:4},(_,i)=>({id:'gps-uno-screw-'+i,label:`Uno mounting screw ${i+1}`,description:'Socket-head fixing passes through the manufacturer mounting hole into an insulating support.',connection:'This is a mechanical fixing, not a power or signal contact.'})),...Array.from({length:2},(_,i)=>({id:'gps-module-screw-'+i,label:`GPS mounting screw ${i+1}`,description:'A separate fixing retains the GPS carrier without touching its antenna.',connection:'The 2.2 mm shank clears the 2.5 mm plated mounting hole and enters the support below.'}))],
  ...benchParts.map(([id,label,description,connection])=>({id,label,description,connection})),
  ...ledParts.map(([suffix,label,description])=>({id:'gps-alert-led-'+suffix,label,description,connection:'External alert circuit: D6 → 220 Ω → anode → die → cathode → GND.'})),
  ...uno.headers.map(p=>({id:'gps-uno-socket-'+p.name,label:'Uno '+p.name,description:'An individual socket in the Uno header.',connection:gpsWires.find(w=>w.from.every((v,i)=>Math.abs(v-([ -215+p.x-34.29,39.3,-100+26.67-p.y][i]))<1e-8))?.connection??'This socket is left unused by the GPS alert circuit.'})),

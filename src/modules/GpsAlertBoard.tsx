@@ -2,12 +2,15 @@ import {useMemo,type ReactNode} from 'react';
 import {Text} from '@react-three/drei';
 import {Path,Shape} from 'three';
 import layout from '../data/gps-alert-board-layout.json';
+import Tracks from './FlatCopperTracks';
+import {gpsFixIndicator} from '../data/gps-alert-indicator';
 
 const font=new URL('./fonts/NotoSans-Regular.ttf',document.baseURI).href;
 
-type Props={selected:string;choose:(id:string)=>void;fix:boolean};
+type Props={selected:string;choose:(id:string)=>void;fix:boolean;powered?:boolean;clockMs?:number};
 /** Manufacturer XY becomes model X,-Z. Dimensions in mm; component heights are visual estimates. */
-export default function GpsAlertBoard({selected,choose,fix}:Props){
+export default function GpsAlertBoard({selected,choose,fix,powered=false,clockMs=0}:Props){
+ const statusOn=gpsFixIndicator(powered,fix,clockMs);
  const pcb=useMemo(()=>{
   const s=new Shape(),w=25.4,h=34.29,r=2.54;
   s.moveTo(r,0);s.lineTo(w-r,0);s.quadraticCurveTo(w,0,w,r);s.lineTo(w,h-r);s.quadraticCurveTo(w,h,w-r,h);s.lineTo(r,h);s.quadraticCurveTo(0,h,0,h-r);s.lineTo(0,r);s.quadraticCurveTo(0,0,r,0);
@@ -23,6 +26,7 @@ export default function GpsAlertBoard({selected,choose,fix}:Props){
  const pads=layout.packages['microbuilder:1X09_ROUND_70'].pad;
  return <group position={[-12.7,0,17.145]}>
   {part('gps-pcb',<mesh position={[0,-1.6,0]} rotation={[-Math.PI/2,0,0]} castShadow receiveShadow><extrudeGeometry args={[pcb,{depth:1.6,bevelEnabled:false,curveSegments:16}]}/><meshStandardMaterial color={c('gps-pcb','#125d89')} roughness={.47}/></mesh>)}
+  {part('gps-tracks',<Tracks tracks={layout.tracks} scale={1} centreX={0} centreY={0} height={.026} color={c('gps-tracks','#17688e')}/>)}
   {pads.map(p=>{const net=Object.entries(layout.header).find(([,pin])=>pin===p.name)![0],id='gps-pin-'+net,x=header.x-p.x,z=-header.y;return part(id,<>
    <mesh position={[x,.025,z]} rotation={[-Math.PI/2,0,0]}><ringGeometry args={[.5,.889,24]}/><meshStandardMaterial color={c(id,'#d5b765')} metalness={.8} roughness={.3}/></mesh>
    {box(id,[x,1.27,z],[2.5,2.54,2.5],'#25272f')}
@@ -35,7 +39,7 @@ export default function GpsAlertBoard({selected,choose,fix}:Props){
    return <group key={id} position={[e.x,0,-e.y]} rotation={[0,angle,0]}>{part(id,<>
     {p.smd.map((pad,i)=><mesh key={i} position={[pad.x,.12,-pad.y]}><boxGeometry args={[pad.dx,.24,pad.dy]}/><meshStandardMaterial color={c(id,'#c7c9c8')} metalness={.8} roughness={.3}/></mesh>)}
     {box(id,[0,.6,0],e.package==='SOT23-5'?[1.6,1.1,2.9]:[1.25,.65,1.7],e.name.startsWith('C')?'#c5ae87':'#303239')}
-    {e.name==='LED1'&&<mesh position={[0,1,0]}><boxGeometry args={[.9,.3,1.2]}/><meshStandardMaterial color="#e94845" emissive="#ff3939" emissiveIntensity={fix?1.8:.05}/></mesh>}
+    {e.name==='LED1'&&<mesh position={[0,1,0]}><boxGeometry args={[.9,.3,1.2]}/><meshStandardMaterial color="#e94845" emissive="#ff3939" emissiveIntensity={statusOn?1.8:.02}/></mesh>}
    </>)}</group>;
   })}
   {part('gps-antenna',<group position={[12.192,0,-17.526]} rotation={[0,Math.PI/2,0]}>

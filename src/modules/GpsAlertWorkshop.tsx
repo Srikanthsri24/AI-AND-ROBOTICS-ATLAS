@@ -3,6 +3,7 @@ import {Canvas,useFrame,useThree} from '@react-three/fiber';
 import {ContactShadows,OrbitControls} from '@react-three/drei';
 import {Box3,Vector3,type Group,type PerspectiveCamera} from 'three';
 import Workbench from './GpsAlertWorkbench';
+import Studio from './SchoolBellStudioLight';
 import Label from './CraneSurfaceLabel';
 import {inspectCraneSurface} from './crane-inspection';
 import {framePickGuidePoints} from './pick-rover-guide-view';
@@ -20,11 +21,11 @@ function Scene({snapshot,selected,choose,hold,focus}:{snapshot:GpsWorkshopRuntim
   if(root.current&&root.current.children.length&&seen.current!==focus.revision){
    const box=new Box3();root.current.updateWorldMatrix(true,true);
    if(focus.id){root.current.traverse(o=>{if((o as Group&{isMesh?:boolean}).isMesh&&floodOwner(o)===focus.id)box.expandByObject(o,true);});if(!box.isEmpty()){const hit=inspectCraneSurface(root.current,r.camera,r.controls as unknown as {target:Vector3;update:()=>void},focus.id,box.getCenter(new Vector3()),Math.max(.2,box.getSize(new Vector3()).length()*1.6),r.size.width,r.size.height,[[.5,1,1],[-1,.5,1],[0,1,.5]]);if(hit){anchor.current=hit;seen.current=focus.revision;}}}
-   else {box.setFromObject(root.current,true);if(!box.isEmpty()){const points=[];for(const x of[box.min.x,box.max.x])for(const y of[box.min.y,box.max.y])for(const z of[box.min.z,box.max.z])points.push(new Vector3(x,y,z));framePickGuidePoints(r.camera as PerspectiveCamera,r.controls as unknown as {target:Vector3;update:()=>void},points,r.size.width,r.size.height,new Vector3(.6,.85,1));anchor.current=null;seen.current=focus.revision;}}
+   else {box.setFromObject(root.current,true);if(!box.isEmpty()){const points=[];for(const x of[box.min.x,box.max.x])for(const y of[box.min.y,box.max.y])for(const z of[box.min.z,box.max.z])points.push(new Vector3(x,y,z));framePickGuidePoints(r.camera as PerspectiveCamera,r.controls as unknown as {target:Vector3;update:()=>void},points,r.size.width,r.size.height,new Vector3(.6,.85,1).normalize());anchor.current=null;seen.current=focus.revision;}}
   }
   Object.assign(window,{__gpsWorkshop:{...r,root:root.current,selected,anchor:anchor.current,...snapshot}});
  });
- return <><color attach="background" args={['#eee9f6']}/><ambientLight intensity={1.2}/><directionalLight position={[-1,6,4]} intensity={3} castShadow/><directionalLight position={[-5,2,-3]} color="#d0bcff" intensity={1.3}/><group ref={root} scale={.01} onPointerDown={e=>{anchor.current=floodSurfaceAnchor(e.object,e.point,e.face,e.instanceId);}}><Suspense fallback={null}><Workbench runtime={snapshot.runtime} assembly={snapshot.assembly} {...{selected,choose,hold}}/></Suspense></group><Label {...{selected,anchor}} name={parts.find(p=>p.id===selected)?.label??selected}/><ContactShadows position={[-2.6,0,-.5]} scale={7} opacity={.3} far={2} frames={40}/><OrbitControls makeDefault target={[-2.7,.25,-.65]} minDistance={.15} maxDistance={12}/></>;
+ return <><color attach="background" args={['#eee9f6']}/><Studio/><ambientLight intensity={1.2}/><directionalLight position={[-1,6,4]} intensity={3} castShadow/><directionalLight position={[-5,2,-3]} color="#d0bcff" intensity={1.3}/><group ref={root} scale={.01} onPointerDown={e=>{anchor.current=floodSurfaceAnchor(e.object,e.point,e.face,e.instanceId);}}><Suspense fallback={null}><Workbench runtime={snapshot.runtime} assembly={snapshot.assembly} {...{selected,choose,hold}}/></Suspense></group><Label {...{selected,anchor}} name={parts.find(p=>p.id===selected)?.label??selected}/><ContactShadows position={[-2.6,0,-.5]} scale={7} opacity={.3} far={2} frames={40}/><OrbitControls makeDefault target={[-2.7,.25,-.65]} minDistance={.15} maxDistance={12}/></>;
 }
 export default function GpsAlertWorkshop({developerPreview=true,finishedDemo=false}:{developerPreview?:boolean;finishedDemo?:boolean}){
  const beforeDemo=useRef<GpsWorkshopRuntime|null>(null),demo=useRef<GpsDemo|null>(null),playing=useRef(false),tickAt=useRef(performance.now()),captionAt=useRef(-1),[demoUi,setDemoUi]=useState({started:false,playing:false,elapsed:0});

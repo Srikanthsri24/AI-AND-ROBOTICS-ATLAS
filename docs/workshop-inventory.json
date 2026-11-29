@@ -4,11 +4,11 @@
   "counts": {
     "catalog": 211,
     "publishedGuides": 150,
-    "registeredWorkshops": 87,
-    "registeredRenderBranches": 87,
+    "registeredWorkshops": 88,
+    "registeredRenderBranches": 88,
     "phase1Cohort": 150,
-    "phase1Registered": 87,
-    "phase1AwaitingWorkshop": 63,
+    "phase1Registered": 88,
+    "phase1AwaitingWorkshop": 62,
     "phase2Cohort": 61,
     "phase2Published": 0,
     "phase2Registered": 0,
@@ -16,6 +16,9 @@
     "phase2Unpublished": 61
   },
   "renderedWorkshopComponents": {
+    "directory-40": [
+      "GpsAlertWorkshop"
+    ],
     "directory-39": [
       "ExhibitionLockWorkshop"
     ],
@@ -626,13 +629,13 @@
     {
       "id": "directory-39",
       "title": "Smart Door Lock project (Exhibition working model)"
-    }
-  ],
-  "phase1AwaitingWorkshop": [
+    },
     {
       "id": "directory-40",
       "title": "Women safety device with GPS Tracking and alert"
-    },
+    }
+  ],
+  "phase1AwaitingWorkshop": [
     {
       "id": "directory-42",
       "title": "3D printed custom enclosures and project packaging"

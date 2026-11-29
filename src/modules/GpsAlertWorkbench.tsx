@@ -5,6 +5,7 @@ import Uno from './BluetoothCarUno';
 import Mini from './BluetoothMiniBreadboard';
 import Usb from './GreenhouseUsbParts';
 import Board from './GpsAlertBoard';
+import Fixing from './GpsAlertFixing';
 import Button from './GpsAlertButton';
 import {AirIndicator,AirResistor} from './AirMonitorCircuitParts';
 import {gpsBench as at,gpsWires,gpsUnoMounts,type GpsPoint} from '../data/gps-alert-bench';
@@ -34,11 +35,13 @@ export default function GpsAlertWorkbench({selected,choose,runtime,hold,wireLift
  return <>
  {tag('gps-bench',<>{box('gps-bench',[-205,7.5,-45],[240,15,210],'#b6a083')}{box('gps-bench',[-205,15.2,-45],[234,.4,204],'#313b59')}<Text font={font} position={[-205,15.5,47]} rotation={[-Math.PI/2,0,0]} fontSize={4} color="#d6c2fb">GPS ALERT · CLASSROOM TEST</Text></>)}
  <group position={at.uno} scale={50}><Uno selected={selected} select={choose} powered={runtime.live} partPrefix="gps-" individualHeaders cpuGlyphs flatUsbContacts/></group>
- {tag('gps-uno-supports',<>{gpsUnoMounts.map(([x,z])=><group key={x+','+z}><mesh position={[x,22.2,z]}><cylinderGeometry args={[2.4,2.4,14,24]}/><meshStandardMaterial color={selected==='gps-uno-supports'?'#bd92ff':'#d6d0bf'}/></mesh><mesh position={[x,30,z]}><cylinderGeometry args={[1.4,1.4,3.2,24]}/><meshStandardMaterial color='#a7aeb6' metalness={.8}/></mesh><mesh position={[x,31.6,z]}><cylinderGeometry args={[2.3,2.3,1.2,24]}/><meshStandardMaterial color={selected==='gps-uno-supports'?'#bd92ff':'#a7aeb6'} metalness={.8}/></mesh></group>)}</>)}
- <group position={at.gps}><Board {...{selected,choose}} fix={runtime.logic.valid}/></group>
+ {tag('gps-uno-supports',<>{gpsUnoMounts.map(([x,z])=><mesh key={x+','+z} position={[x,22.2,z]}><cylinderGeometry args={[2.4,2.4,14,24]}/><meshStandardMaterial color={selected==='gps-uno-supports'?'#bd92ff':'#d6d0bf'}/></mesh>)}</>)}
+ {gpsUnoMounts.map(([x,z],i)=>tag('gps-uno-screw-'+i,<group position={[x,30.8,z]}><Fixing radius={1.4} selected={selected==='gps-uno-screw-'+i}/></group>))}
+ <group position={at.gps}><Board {...{selected,choose}} fix={runtime.logic.valid} powered={runtime.input.usbOn&&runtime.input.gpsPower} clockMs={runtime.clockMs}/></group>
  {tag('gps-module-supports',<>{[-10.16,10.16].map(x=><mesh key={x} position={[at.gps[0]+x,21.7,at.gps[2]-14.605]}><cylinderGeometry args={[2,2,13.4,24]}/><meshStandardMaterial color={selected==='gps-module-supports'?'#bd92ff':'#d6d0bf'}/></mesh>)}</>)}
+ {[-10.16,10.16].map((x,i)=>tag('gps-module-screw-'+i,<group position={[at.gps[0]+x,30,at.gps[2]-14.605]}><Fixing selected={selected==='gps-module-screw-'+i}/></group>))}
  <group position={at.breadboard}>
-  {tag('gps-breadboard',<group scale={50}><Mini selected={selected==='gps-breadboard'} supplyLabel="Separate five-hole strips" returnLabel="2.54 mm grid" flatBase cpuGlyphs/></group>)}
+  {tag('gps-breadboard',<><group scale={50}><Mini selected={selected==='gps-breadboard'} supplyLabel="" returnLabel="" flatBase cpuGlyphs/></group>{Array.from({length:17},(_,i)=><Text key={i} font={font} position={[(i-8)*2.54,10.06,15.9]} rotation={[-Math.PI/2,0,0]} fontSize={1.1} color="#4f5267">{i+1}</Text>)}{Array.from({length:10},(_,i)=><Text key={'row'+i} font={font} position={[-22.6,10.06,i<5?-13.97+i*2.54:3.81+(i-5)*2.54]} rotation={[-Math.PI/2,0,0]} fontSize={1.1} color="#4f5267">{String.fromCharCode(65+i)}</Text>)}</>)}
   <group position={[-10.16,assembly?.travel['gps-button']??0,0]}><Button {...{selected,choose,hold}} pressed={runtime.input.pressed}/></group>
   <group position={[7.62,assembly?.travel['gps-resistor']??0,0]}><AirResistor id="gps-resistor" {...{selected,choose}}/></group>
   <group position={[8.89,assembly?.travel['gps-led']??0,0]}><AirIndicator id="gps-alert-led" {...{selected,choose}} tint="#ec3f58" on={runtime.lamp}/></group>
