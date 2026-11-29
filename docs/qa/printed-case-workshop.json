@@ -1,0 +1,27 @@
+{
+  "project": "directory-42",
+  "status": "in-progress-private-hardware-review",
+  "publishedWorkshop": false,
+  "scope": "Actual downloadable OpenSCAD/STL base, lid and gauge; manufacturer-layout Uno R3; authored reference 6 mm adhesive support kit. This is not a manufacturing tolerance guarantee or a completed workshop.",
+  "verified": [
+    "Six tests pass: SCAD parameter agreement, closed outward STL solids and exact analytic volumes, actual notch/cavity/vent/gauge openings, real Uno socket and mounting-hole transforms, physical versus recommended plug clearance, and lift-before-slide lid path.",
+    "Reference 16 mm plug has 1 mm notch clearance per side, 3 mm below and 5.5 mm above. PCB minimum side/rear wall clearances exceed 1 mm; all four support pads fit inside the cavity.",
+    "Focused TypeScript check passes for the hardware module and private fixture.",
+    "Native Chrome verifies actual STL notch and vent openings, socket datum and supported PCB underside height.",
+    "Ten actual exposed owners pass native pointer selection, material highlighting and triangle-anchored labels: base, lid, gauge, Uno PCB/MCU/socket and four supports.",
+    "Closed-case private render visually reviewed. Procedural print-layer finish is local and requires no external texture downloads."
+  ],
+  "sources": {
+    "cad": "public/project-files/uno-enclosure.scad",
+    "baseSha256": "76f7402dcba14fdaf6ce550b251e099fffd49d19c4761a302fcb31e7097344f3",
+    "lidSha256": "6fc4a35f35209131335127fff2b02f0dcad19674c0370516ef0667990d358731",
+    "gaugeSha256": "12a536020ecf7dc8a4b32b1b90a43d028584817709a4e4ff292229ce0dadd5de",
+    "uno": "src/data/uno-r3-board-layout.json"
+  },
+  "remaining": [
+    "Detailed USB cable, molded shoulder and fit-gauge trial with physical stop and dimensional controls.",
+    "Measurement/caliper lesson, support/board fitting and guarded assembly animation.",
+    "Render-independent power/program/Blink runtime and compiled downloadable-sketch verification.",
+    "Captioned complete demonstration, final workbench layout, complete part explanations and public route/mobile/build checks before registration."
+  ]
+}
