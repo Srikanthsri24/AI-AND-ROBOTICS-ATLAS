@@ -2,9 +2,9 @@
 
 ## Phase 1 — 150 published Guided Builds
 
-Current verified total: **85 / 150 workshops**. **65** remain in Phase 1; **61** additional guides remain in Phase 2. Counts and in-progress descriptions in earlier checkpoint notes describe those earlier states.
+Current verified total: **86 / 150 workshops**. **64** remain in Phase 1; **61** additional guides remain in Phase 2. Counts and in-progress descriptions in earlier checkpoint notes describe those earlier states.
 
-Latest completed: **Pick-and-place rover & Self-balancing robot (`directory-36`)**. Next in catalog order: **Smart greenhouse system (`directory-37`)**.
+Latest completed: **Smart greenhouse system (`directory-37`)**. Next in catalog order: **Air quality monitor (`directory-38`)**; its controller and source PCB-layout foundations remain unregistered.
 
 Use the user-approved obstacle-avoiding car as the visual and interaction benchmark. Add and verify a project-specific sixth 3D Workshop for each of the 150 published guides, continuing in catalog order.
 
@@ -2885,3 +2885,11 @@ The final full native run exits 0 for four-action playback, actual click-to-paus
 - Final screenshot `/tmp/atlas-greenhouse-learner-journey-final.png` was visually reviewed. Retained flow result/reference snapshot and runtime assertions passed. No lesson state or measurements were injected by the test.
 - The browser child process has exited, but the Node runner is still present during cleanup (PID 13369; unified session 24568). Therefore the command's terminal exit code is not yet recorded and is NOT claimed as exit 0. Poll/resolve that specific cleanup state before starting another native browser job.
 - Release route review and registration remain pending; no workshop count increase yet.
+
+
+### Smart greenhouse workshop registered and verified — 2026-11-30
+- Registered `directory-37` as the sixth 3D Workshop tab using the shared release/preview chapter flow. Controller mounting, enclosure panels, guarded fan fitting, 37-movement wiring and earned commissioning/operation retain their state. Student-facing captions replace development-preview wording.
+- Full native learner assertions passed through actual UI actions, including earned roof retention, all reverse/forward carrying steps, measured 5.00 mL / 5 s flow, same-pot 690/606 dry/wet references, loaded measured values and fan response. Runner cleanup was manually stopped after the completed assertions and browser exit; its exit 143 remains explicitly recorded rather than reported as command exit 0.
+- Registered-route browser command exited 0 after six-tab/chapter checks, current Canvas ownership, 25 image groups, ready controls and runtime checks. Screenshot review caught inherited application-wide header/nav sizing; scoped semantic layout resets fixed clipped headings and stretched navigation. Stronger internal header/navigation bounds passed on desktop and 390px; final screenshots reviewed.
+- Repository-configured `node node_modules/typescript/bin/tsc -b` exited 0. The separate earlier extra `--noUnusedLocals` audit reported 22 pre-existing unused bindings outside greenhouse; that flag is not enabled by the repository configuration. No settings were weakened. Diff checks passed.
+- Completed count is now **86/150**, with **64** existing workshops left in Phase 1 and **61** subsequent guides in Phase 2. The overall 211-guide goal remains active. No AWS deployment was performed.

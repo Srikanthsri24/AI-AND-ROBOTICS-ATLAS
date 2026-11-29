@@ -1,6 +1,6 @@
 {
   "project": "directory-37",
-  "status": "private integration; not a completed published workshop",
+  "status": "registered and locally verified: Phase 1 workshop 86 of 150",
   "checkedAt": "2026-11-29",
   "sourceCommit": "a3776439a7b80010fd7ca5f2329047bb4db99e50",
   "automatedSuite": {
@@ -39,10 +39,7 @@
     "scripts/inspect-greenhouse-lesson-workspace.cjs": "af38c19688d62db0bd8eda8d0539157b9aae40a8c9406fd5290c01ccf39bb028",
     "tests/greenhouse-complete-journey.test.mjs": "c01f9354434802a0c35b1bddda2801963fb5573a110bca608f2a62ea25c2ba6c"
   },
-  "remaining": [
-    "Native student-facing full commissioning journey through measured calibration and operation",
-    "Production workshop registration and final routed visual review"
-  ],
+  "remaining": [],
   "nativeCommissioningControls": {
     "command": "node scripts/inspect-greenhouse-lesson-workspace.cjs",
     "exitCode": 0,
@@ -74,5 +71,71 @@
       "Warm/cool air starts and stops fan; private page becomes fresh"
     ],
     "scope": "State-machine integration with actual physical/fluid algorithms; not a native end-to-end learner UI playback"
+  },
+  "nativeLearnerJourney": {
+    "command": "node scripts/inspect-greenhouse-learner-journey.cjs",
+    "assertions": "passed",
+    "runnerExitCode": 143,
+    "cleanup": "After the final success marker and browser-child exit, the idle Node runner was manually terminated with SIGTERM. This is not reported as command exit 0.",
+    "sourceCommitForScript": "f7c89eb",
+    "scriptSha256": "5d5cdf5de521e3689b5f3c7cc4b928efc1c1288f0abc2a18ef42ee90aedf194b",
+    "log": "/tmp/atlas-greenhouse-learner-journey.log",
+    "screenshot": "/tmp/atlas-greenhouse-learner-journey-final.png",
+    "measuredFlow": {
+      "deliveredMl": 5.000000000000071,
+      "poweredMs": 5000,
+      "mlPerSecond": 1.0000000000000142
+    },
+    "capturedReferences": {
+      "dry": 690,
+      "wet": 606
+    },
+    "coverage": [
+      "Earned roof placement and both retaining clips through UI controls",
+      "All reverse/forward receiver and supported probe movements",
+      "Real priming and measured cup flow through UI controls",
+      "Dry capture from five fresh model readings",
+      "Same-pot physical watering and settled wet-reference capture",
+      "Loaded exact captured references and preserved pump-flow result",
+      "Working fan response to warm and cool air",
+      "All awaited assertions and runtime checks passed; final screenshot reviewed"
+    ]
+  },
+  "nativeRegisteredRoute": {
+    "command": "node scripts/inspect-greenhouse-release.cjs",
+    "exitCode": 0,
+    "log": "/tmp/atlas-greenhouse-release.log",
+    "screenshotsReviewed": [
+      "/tmp/atlas-greenhouse-release-desktop.png",
+      "/tmp/atlas-greenhouse-release-phone.png"
+    ],
+    "coverage": [
+      "Actual sixth-tab route for directory-37",
+      "Five chapter navigation and locked early commissioning",
+      "Exactly one current connected Canvas across chapter switches",
+      "Compact desktop and mobile chapter navigation",
+      "Hero children contained inside header bounds",
+      "25 component groups with loaded local images and no product/undefined links",
+      "Ready selection toggles and restores its prior value",
+      "No browser runtime errors"
+    ],
+    "sources": {
+      "src/modules/GreenhouseWorkshop.tsx": "81214bda00d65beb657a54fc707e12dca8095831195607fbbb2e66a1df478df5",
+      "src/modules/GreenhouseWorkshopAssembly.tsx": "7569d8beb000742bdaee90c4a0c289fd93b0c6605b217c714b84224c29d8446a",
+      "src/styles/greenhouse-workshop-assembly.css": "ffd201b36b00aa8f7c19cbfbbd771d89cd6be9affa2214047669eccab785be97",
+      "src/modules/GuidedProjects.tsx": "707b99c6c760ec38efad4b863a271169463d9338138be24ea74cb930cb27e139",
+      "scripts/inspect-greenhouse-release.cjs": "24961da2a5d1f69c83cbe868ae791b2d7c7c556a441d62db5e57115365185c93"
+    }
+  },
+  "configuredTypecheck": {
+    "command": "node node_modules/typescript/bin/tsc -b",
+    "exitCode": 0,
+    "log": "/tmp/atlas-configured-typecheck.log"
+  },
+  "extraUnusedAudit": {
+    "exitCode": 2,
+    "findings": 22,
+    "scope": "Pre-existing unused bindings outside greenhouse; extra noUnusedLocals flag is not enabled in repository config. No config options changed.",
+    "log": "/tmp/atlas-greenhouse-release-types.log"
   }
 }
