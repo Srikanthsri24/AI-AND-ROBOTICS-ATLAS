@@ -1,10 +1,11 @@
 {
   "scope": "Original 211 guides. Phase 1 is the frozen original 150-guide cohort; Phase 2 is the other 61 guides. Publication changes do not redefine either cohort.",
-  "evidence": "Registration/publication inventory only. It does not prove visual quality, physical correctness or browser verification.",
+  "evidence": "Registration, publication and render-branch inventory only. It does not prove visual quality, physical correctness or browser verification.",
   "counts": {
     "catalog": 211,
     "publishedGuides": 150,
     "registeredWorkshops": 84,
+    "registeredRenderBranches": 84,
     "phase1Cohort": 150,
     "phase1Registered": 84,
     "phase1AwaitingWorkshop": 66,
@@ -13,6 +14,260 @@
     "phase2Registered": 0,
     "phase2AwaitingWorkshop": 61,
     "phase2Unpublished": 61
+  },
+  "renderedWorkshopComponents": {
+    "directory-35": [
+      "RoverArmCombinedWorkshop"
+    ],
+    "button-indicator": [
+      "PushButtonWorkshop"
+    ],
+    "mechanism-study": [
+      "GearReducerWorkshop"
+    ],
+    "desktop-arm": [
+      "DesktopServoWorkshop"
+    ],
+    "vision-counter": [
+      "CameraCounterWorkshop"
+    ],
+    "model-streetlight": [
+      "ModelStreetlightWorkshop"
+    ],
+    "wardrobe-light": [
+      "WardrobeLightWorkshop"
+    ],
+    "reading-corner-indicator": [
+      "ReadingCornerWorkshop"
+    ],
+    "greenhouse-shade-monitor": [
+      "GreenhouseShadeWorkshop"
+    ],
+    "display-case-light": [
+      "DisplayCaseWorkshop"
+    ],
+    "stair-model-marker": [
+      "StairMarkerWorkshop"
+    ],
+    "window-shadow-detector": [
+      "WindowShadowWorkshop"
+    ],
+    "school-diorama-night-mode": [
+      "SchoolDioramaWorkshop"
+    ],
+    "camping-model-lantern": [
+      "CampingLanternWorkshop"
+    ],
+    "tunnel-model-light": [
+      "TunnelLightWorkshop"
+    ],
+    "terrarium-temperature-flag": [
+      "TerrariumWorkshop"
+    ],
+    "desk-comfort-monitor": [
+      "DeskComfortWorkshop"
+    ],
+    "seed-tray-temperature-flag": [
+      "SeedTrayWorkshop"
+    ],
+    "sunlit-window-monitor": [
+      "SunlitWindowWorkshop"
+    ],
+    "model-incubator-temperature-alert": [
+      "IncubatorWorkshop"
+    ],
+    "aquarium-model-temperature-alert": [
+      "AquariumWorkshop"
+    ],
+    "solar-oven-model-monitor": [
+      "SolarOvenWorkshop"
+    ],
+    "vent-outlet-temperature-indicator": [
+      "VentOutletWorkshop"
+    ],
+    "cold-pack-warming-indicator": [
+      "ColdPackWorkshop"
+    ],
+    "equipment-enclosure-monitor": [
+      "EquipmentEnclosureWorkshop"
+    ],
+    "basil-pot-moisture-flag": [
+      "BasilMoistureWorkshop"
+    ],
+    "drainage-bottle-experiment": [
+      "DrainageBottleWorkshop"
+    ],
+    "plant-pot-depth-comparison": [
+      "PlantPotDepthWorkshop"
+    ],
+    "capillary-watering-model": [
+      "CapillaryWateringWorkshop"
+    ],
+    "model-wind-vane-pointer": [
+      "WindVaneWorkshop"
+    ],
+    "desktop-camera-pan-model": [
+      "CameraPanWorkshop"
+    ],
+    "model-letter-sorter-flap": [
+      "LetterSorterWorkshop"
+    ],
+    "mini-drawbridge-model": [
+      "DrawbridgeWorkshop"
+    ],
+    "cardboard-dial-gauge": [
+      "DialGaugeWorkshop"
+    ],
+    "model-parking-barrier": [
+      "ParkingBarrierWorkshop"
+    ],
+    "game-controller-input-tester": [
+      "GamepadWorkshop"
+    ],
+    "handheld-signal-paddle": [
+      "PaddleWorkshop"
+    ],
+    "drawer-closed-indicator": [
+      "DrawerWorkshop"
+    ],
+    "mailbox-test-flag": [
+      "MailboxWorkshop"
+    ],
+    "model-crossing-request": [
+      "CrossingRequestWorkshop"
+    ],
+    "accessible-desk-switch": [
+      "AccessibleSwitchWorkshop"
+    ],
+    "model-elevator-call-light": [
+      "ElevatorCallWorkshop"
+    ],
+    "model-doorbell-panel": [
+      "DoorbellWorkshop"
+    ],
+    "quiz-desk-response-button": [
+      "QuizDeskWorkshop"
+    ],
+    "library-help-button": [
+      "LibraryHelpWorkshop"
+    ],
+    "window-box-comparison": [
+      "WindowBoxWorkshop"
+    ],
+    "soil-drying-timer-study": [
+      "SoilDryingTimerWorkshop"
+    ],
+    "mulch-moisture-experiment": [
+      "MulchMoistureWorkshop"
+    ],
+    "clay-soil-calibration": [
+      "ClaySoilWorkshop"
+    ],
+    "sandy-soil-calibration": [
+      "SandySoilWorkshop"
+    ],
+    "seedling-tray-moisture-check": [
+      "SeedlingMoistureWorkshop"
+    ],
+    "traffic-sequencer": [
+      "TrafficSignalWorkshop"
+    ],
+    "ambient-light": [
+      "NightLightWorkshop"
+    ],
+    "home-project": [
+      "RoomClimateWorkshop"
+    ],
+    "directory-27": [
+      "AutomaticTapWorkshop"
+    ],
+    "directory-26": [
+      "SoapDispenserWorkshop"
+    ],
+    "directory-25": [
+      "TrafficParkingWorkshop"
+    ],
+    "directory-24": [
+      "SchoolBellWorkshop"
+    ],
+    "directory-23": [
+      "RfidWorkshop"
+    ],
+    "directory-22": [
+      "RainWorkshop"
+    ],
+    "directory-21": [
+      "Mq2Workshop"
+    ],
+    "directory-20": [
+      "CraneWorkshop"
+    ],
+    "directory-19": [
+      "PianoWorkshop"
+    ],
+    "directory-18": [
+      "StreetSystemWorkshop"
+    ],
+    "directory-17": [
+      "RailwayWorkshop"
+    ],
+    "directory-16": [
+      "RadarWorkshop"
+    ],
+    "directory-15": [
+      "CubeSatWorkshop"
+    ],
+    "directory-14": [
+      "EmergencyWorkshop"
+    ],
+    "directory-13": [
+      "IndustrialWorkshop"
+    ],
+    "directory-12": [
+      "MineWorkshop"
+    ],
+    "directory-11": [
+      "SmartBinWorkshop"
+    ],
+    "directory-10": [
+      "AquacleanWorkshop"
+    ],
+    "directory-9": [
+      "FloodGateWorkshop"
+    ],
+    "directory-8": [
+      "FloodWorkshop"
+    ],
+    "directory-7": [
+      "RocketWorkshop"
+    ],
+    "directory-6": [
+      "VacuumWorkshop"
+    ],
+    "directory-5": [
+      "LidarWorkshop"
+    ],
+    "directory-4": [
+      "SolarSweeperWorkshop"
+    ],
+    "directory-3": [
+      "BeaconRoverWorkshop"
+    ],
+    "directory-2": [
+      "Esp32CarWorkshop"
+    ],
+    "directory-1": [
+      "BluetoothCarWorkshop"
+    ],
+    "soil-observer": [
+      "SoilMoistureWorkshop"
+    ],
+    "hand-project": [
+      "TendonHandWorkshop"
+    ],
+    "rover-project": [
+      "RoverWorkshop"
+    ]
   },
   "registeredWorkshops": [
     {
