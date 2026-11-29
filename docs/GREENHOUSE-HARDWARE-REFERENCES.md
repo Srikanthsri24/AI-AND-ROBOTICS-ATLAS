@@ -270,3 +270,6 @@ Working-trial indicator assumptions: the official [W5500 datasheet v1.1.0](https
 
 
 Roof retention teaching hardware: the two U-section polymer clips and matching rear-panel notches are authored for this workshop model, rather than a claimed catalog part. The rendered geometry uses a continuous 1 mm section, 12 mm width, 30 mm insertion travel and 14 × 6 mm open-edge sheet clearance. The nominal retained stack is the model's 8 mm rail plus 1.5 mm roof. Material flex, insertion force and friction are not simulated. The CPU mesh tests distinguish clearance from the overlap that would occur without the notch; complete native scene and wiring-position checks remain pending.
+
+
+Soil-conditioning operation: reuses the existing supervised Pump flow sketch's p command (15-second maximum) and x stop. Its plant-seating/priming/dry-reference gates are classroom workflow interlocks, not imagined Uno sensors. Water transport and retained volume use the same fluid state as commissioning. The procedural soil material maps retained pot water to an illustrative colour/roughness blend and grain bump detail; it is not an ADC response or soil-moisture-content model. The explicit raw-reading developer input remains until a clearly labelled probe/soil observation layer is completed and verified.

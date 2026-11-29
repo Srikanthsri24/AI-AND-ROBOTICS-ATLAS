@@ -1,0 +1,13 @@
+import {useMemo,useRef,useLayoutEffect,type RefObject} from 'react';
+import {useFrame} from '@react-three/fiber';
+import {Color,DataTexture,RGBAFormat,RepeatWrapping,LinearFilter,LinearMipmapLinearFilter,type Group,type Mesh,type MeshStandardMaterial,type Texture} from 'three';
+import {greenhousePotRetentionMl} from '../data/greenhouse-plumbing';
+type Saved={material:MeshStandardMaterial;map:Texture|null;bumpMap:Texture|null;bumpScale:number;roughness:number};
+/** Procedural soil grains belong to the actual lathed soil mesh, not a photo
+ * overlay. Wet appearance follows water physically retained in this pot. */
+export default function GreenhouseSoilSurface({world,potMl,selected}:{world:RefObject<Group|null>;potMl:number;selected:string}){
+ const saved=useRef<Saved[]>([]),{texture,dry,wet,highlight}=useMemo(()=>{const size=256,data=new Uint8Array(size*size*4),hash=(x:number,y:number)=>{let n=Math.imul(x+17,374761393)^Math.imul(y+31,668265263);n=Math.imul(n^(n>>>13),1274126177);return((n^(n>>>16))>>>0)/4294967295;};for(let y=0;y<size;y++)for(let x=0;x<size;x++){const noise=.6*hash(x,y)+.25*hash(x>>2,y>>2)+.15*hash(x>>4,y>>4),value=Math.round(150+105*noise),index=(y*size+x)*4;data[index]=data[index+1]=data[index+2]=value;data[index+3]=255;}const texture=new DataTexture(data,size,size,RGBAFormat);texture.wrapS=texture.wrapT=RepeatWrapping;texture.repeat.set(3,3);texture.minFilter=LinearMipmapLinearFilter;texture.magFilter=LinearFilter;texture.generateMipmaps=true;texture.anisotropy=4;texture.needsUpdate=true;return{texture,dry:new Color('#5e4531'),wet:new Color('#403026'),highlight:new Color('#c4a2ff')};},[]);
+ useFrame(()=>{if(!saved.current.length)world.current?.getObjectByName('greenhouse-pot-soil')?.traverse(o=>{const mesh=o as Mesh;if(!mesh.isMesh)return;for(const material of(Array.isArray(mesh.material)?mesh.material:[mesh.material])){const m=material as MeshStandardMaterial;if(!m.isMeshStandardMaterial)return;saved.current.push({material:m,map:m.map,bumpMap:m.bumpMap,bumpScale:m.bumpScale,roughness:m.roughness});m.map=texture;m.bumpMap=texture;m.bumpScale=.0015;m.needsUpdate=true;}});const moisture=Math.max(0,Math.min(1,potMl/greenhousePotRetentionMl));for(const {material}of saved.current){material.color.copy(selected==='greenhouse-pot-soil'?highlight:dry).lerp(selected==='greenhouse-pot-soil'?highlight:wet,moisture);material.roughness=1-.16*moisture;}},-1);
+ useLayoutEffect(()=>()=>{for(const {material,map,bumpMap,bumpScale,roughness}of saved.current){Object.assign(material,{map,bumpMap,bumpScale,roughness});material.needsUpdate=true;}texture.dispose();},[texture]);
+ return null;
+}
