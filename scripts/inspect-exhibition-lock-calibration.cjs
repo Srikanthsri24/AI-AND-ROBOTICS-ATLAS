@@ -1,0 +1,26 @@
+const assert=require('node:assert/strict'),{chromium}=require('playwright');
+(async()=>{const browser=await chromium.launch({channel:'chrome',args:['--enable-unsafe-swiftshader','--disable-crash-reporter']});try{
+ const page=await browser.newPage({viewport:{width:1440,height:1100}}),errors=[];page.on('pageerror',e=>errors.push(e.message));
+ await page.goto('http://127.0.0.1:5190/scripts/fixtures/exhibition-lock-wiring.html');
+ await page.waitForFunction(()=>!!window.__exhibitMechanism?.root?.getObjectByName('exhibit-link'),null,{timeout:120000,polling:100});
+ const click=name=>page.getByRole('button',{name,exact:true}).click();
+ const wait=fn=>page.waitForFunction(fn,null,{timeout:30000,polling:100});
+ await click('USB logic · OFF');await click('Servo supply · OFF');
+ await wait(()=>window.__exhibitMechanism.state.boltAngle===78);
+ await click('USB logic · ON');await click('Servo supply · ON');await click('Remove connecting rod');
+ await wait(()=>!window.__exhibitMechanism.state.linkageConnected);
+ await click('USB logic · OFF');await click('Servo supply · OFF');await click('Check shaft · 35°');
+ await wait(()=>{const s=window.__exhibitMechanism.state;return s.servoAngle===35&&s.boltAngle===78;});
+ await click('Pull model door open');await page.waitForTimeout(800);
+ const geometry=await page.evaluate(()=>{const p=window.__exhibitMechanism,link=p.root.getObjectByName('exhibit-link').children[0],horn=p.root.getObjectByName('exhibit-servo-horn-motion');return {bolt:p.state.boltAngle,door:p.state.doorAngle,linkZ:link.position.z,horn:horn.rotation.z};});
+ assert.equal(geometry.bolt,78);assert.equal(geometry.door,0);assert.ok(Math.abs(geometry.linkZ-67.7)<1e-6);assert.ok(Math.abs(geometry.horn-35*Math.PI/180)<1e-6);
+ await click('USB logic · ON');await click('Servo supply · ON');await click('Request aligned rod refit');await page.waitForTimeout(300);
+ assert.equal(await page.evaluate(()=>window.__exhibitMechanism.state.linkageConnected),false);
+ await page.getByRole('button',{name:'Door & keypad',exact:true}).click();await page.waitForTimeout(500);
+ await page.locator('canvas').screenshot({path:'/tmp/atlas-exhibit-calibration-detached.png',timeout:10000});
+ await click('Remove connecting rod');await click('USB logic · OFF');await click('Servo supply · OFF');await click('Check shaft · 78°');
+ await wait(()=>window.__exhibitMechanism.state.servoAngle===78);await click('USB logic · ON');await click('Servo supply · ON');await click('Request aligned rod refit');
+ await wait(()=>window.__exhibitMechanism.state.linkageConnected);await page.waitForTimeout(800);
+ assert.ok(await page.evaluate(()=>Math.abs(window.__exhibitMechanism.root.getObjectByName('exhibit-link').children[0].position.z-32.7)<1e-6));
+ assert.deepEqual(errors,[]);console.log('DETACHED ROD / SHAFT-ONLY CALIBRATION / PARKED BOLT / DOOR BLOCK / MISALIGNED REFIT / ALIGNED REFIT / REAL GEOMETRY PASS');
+ }finally{await browser.close();}})().then(()=>process.exit(0),e=>{console.error(e);process.exit(1);});
