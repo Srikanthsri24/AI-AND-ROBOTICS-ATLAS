@@ -150,6 +150,25 @@ The supply and sensor-return leads are authored prepared 140 mm jumpers; the com
 
 This inspection is an intermediate source-OFF wiring lesson. It neither completes the remaining twelve external conductors nor proves USB, load-source or Ethernet mating. The production workshop is still private and unregistered.
 
+### Separate pump and fan input harnesses (private inspection)
+
+Each MOSFET driver now has its own authored prepared three-position housing, upper orientation rib, three separate spring contacts/copper tails, insulated conductors and male jumper ends. The ground, V+ and SIG positions match the existing driver model's input pins. The pair of spring jaws engages the matching male pin; the individual channels keep them apart. Neither input harness is the separate two-position motor output connector. These are nominal classroom reconstructions, not certified connector CAD or a claim about a retail cable bundle.
+
+| Harness conductor | Destination | Prepared insulated length |
+| --- | --- | ---: |
+| Pump return | Breadboard B13, load-negative clip | 160 mm |
+| Pump V+ | Breadboard B10, separate load-positive clip | 190 mm |
+| Pump SIG | Shield D5 | 190 mm |
+| Fan return | Breadboard C13, load-negative clip | 100 mm |
+| Fan V+ | Breadboard E10, separate load-positive clip | 100 mm |
+| Fan SIG | Shield D6 | 140 mm |
+
+The existing common-negative jumper joins the negative clips at breadboard D6/D13. It never joins load positive to sensor 5 V. The plug moves straight along its input axis; each destination end then fits separately, making eight ordered actions across the two harnesses. Distinct dry-side approaches and a short fan-out at each plug retain conductor separation. The cut lengths remain constant as the ends move. These are authored flex paths, not gravity or strain simulations.
+
+Two focused tests pass: fixed cut lengths/endpoints/terminal assignments and separate jackets through 33 fitting states against the nine previously fitted sensor/reference conductors and the other five driver leads. Targeted strict TypeScript passes. Native verification passes all 33 rendered fitting poses for actual cable/bench/other-harness clearance, keyed housing clearance, measured male-pin/spring engagement and constant rendered cut length. All 22 housing/key/contact/jacket/end owners pass real pointer selection, material highlighting and attached labels. Complete eight-action replay, exact pause, final contact seating and desktop/390 px layout pass. Reviewed the shield-end close-up; both command leads enter their separately labelled D5/D6 sockets.
+
+The inspection keeps both sources disconnected and begins with sensor/reference wiring fitted. Output leads, regulated source connections, actual threading/dressing assembly and the complete operating workshop remain unfinished. Keep directory-37 hidden and the total at 85/150.
+
 ### Remaining complete workshop integration
 
-Roof/panel fastening details, sensor-harness threading, integration of the supported cable dressing and reference jumpers, the remaining 12 external circuit-wire geometries/endpoints, USB/load/network source mating, the complete assembly/calibration/program/operating UI and final production-route checks remain pending. Integrate the verified receiver and probe motions into that ordered workflow with actual connection/source conditions. Preserve physical water through source/sketch resets and receiver placement; delivery must not instantly overwrite the soil ADC. Directory-37 remains unregistered and excluded from completed counts until these remaining requirements pass.
+Roof/panel fastening details, sensor-harness threading, integration of the supported cable dressing, reference jumpers and driver input harnesses, the remaining 6 external circuit-wire geometries/endpoints, USB/load/network source mating, the complete assembly/calibration/program/operating UI and final production-route checks remain pending. Integrate the verified receiver and probe motions into that ordered workflow with actual connection/source conditions. Preserve physical water through source/sketch resets and receiver placement; delivery must not instantly overwrite the soil ADC. Directory-37 remains unregistered and excluded from completed counts until these remaining requirements pass.
