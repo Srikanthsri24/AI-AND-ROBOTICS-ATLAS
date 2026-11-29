@@ -1,0 +1,20 @@
+{
+  "project": "directory-40",
+  "status": "in-progress-private-board-review",
+  "publishedWorkshop": false,
+  "manufacturerBoardBlob": "b8504ec91cb26448a73c1e50f2e041a8a5cc4137",
+  "modelScope": "Legacy FGPMMOPA6H UART board. Manufacturer XY placements and drilled mounting/header holes; heights and finishes are visual estimates, not manufacturer CAD.",
+  "verified": [
+    "Six controller/layout tests pass, covering 650 ms hold, acknowledgement, inclusive 3500 ms freshness, invalid fixes, rollover, and nine-pin mapping.",
+    "Focused TypeScript check of GpsAlertBoard.tsx passes.",
+    "Private native Chrome WebGL fixture renders without page errors; clicking the actual ceramic antenna selects gps-antenna.",
+    "Rendered board screenshot visually reviewed: nine header pins, antenna, mounting holes, surface components and RF connector visible."
+  ],
+  "remaining": [
+    "Complete board finish, pin labelling and all-part picking/highlighting verification.",
+    "Build unique full Uno, GPS, tactile button, LED/resistor and USB receiver workbench with actual labelled wires.",
+    "Add guarded assembly animations, accessible continuous-hold controls and render-independent runtime.",
+    "Verify actual downloadable Arduino sketch parity with compiled harness.",
+    "Complete native assembly, demonstration, responsive and public-route verification before registration."
+  ]
+}
