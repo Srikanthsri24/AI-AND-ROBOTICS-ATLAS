@@ -8,7 +8,7 @@ export function greenhouseLessonViewReason(s:GreenhouseLesson,i:GreenhouseLesson
  if(view==='program')return null;
  if(view==='soil'){if(s.program.kind!=='calibration')return 'Load the soil-reference example to open its measurement lesson.';return greenhouseLessonSoilReady(s,i)?null:'Seat the plant and probe and reconnect the soil lead before measuring references.';}
  if(view==='pump')return s.program.kind==='pump-calibration'?null:'Load the pump-flow example to open the supervised trials.';
- if(view==='receiver')return s.pump.result?null:'Record a settled five-second flow trial before changing receivers.';
+ if(view==='receiver')return null; // Reverse fitting is needed to prepare the cup before the first flow trial.
  if(view!=='working')throw new RangeError('Unknown greenhouse lesson view');
  if(!greenhouseLoadedReferencesMatch(s.program,greenhouseCapturedReferences(s.soil)))return 'Load greenhouse logic with the current measured soil references.';
  if(!s.pump.result)return 'Complete the measured pump-flow trial first.';
