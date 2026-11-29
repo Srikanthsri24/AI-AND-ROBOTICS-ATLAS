@@ -9,8 +9,8 @@ const font=new URL('./fonts/NotoSans-Regular.ttf',document.baseURI).href;
 function rect(w:number,h:number){const s=new Shape();s.moveTo(-w/2,-h/2);s.lineTo(w/2,-h/2);s.lineTo(w/2,h/2);s.lineTo(-w/2,h/2);s.closePath();return s;}
 function hole(s:Shape,x:number,y:number,w:number,h:number){const p=new Path();p.moveTo(x-w/2,y-h/2);p.lineTo(x-w/2,y+h/2);p.lineTo(x+w/2,y+h/2);p.lineTo(x+w/2,y-h/2);p.closePath();s.holes.push(p);}
 function ring(w:number,h:number){const s=rect(w,h);hole(s,0,0,w-.7,h-.7);return s;}
-type Props={selected:string;choose:(id:string)=>void;powered:boolean;rows?:readonly string[];heading?:string;statusLabel?:string;idleMessage?:string;cableVisible?:boolean;motion?:RefObject<GreenhouseUsbMotion>};
-function GreenhouseUsbParts({selected,choose,powered,rows=[],motion,heading="Greenhouse · Serial Monitor",statusLabel,idleMessage="Connect USB after wiring.",cableVisible=true}:Props){
+type Props={selected:string;choose:(id:string)=>void;powered:boolean;rows?:readonly string[];heading?:string;statusLabel?:string;idleMessage?:string;cableVisible?:boolean;motion?:RefObject<GreenhouseUsbMotion>;plugWidth?:number;plugHeight?:number};
+function GreenhouseUsbParts({selected,choose,powered,rows=[],motion,heading="Greenhouse · Serial Monitor",statusLabel,idleMessage="Connect USB after wiring.",cableVisible=true,plugWidth=13,plugHeight=11}:Props){
  const shapes=useMemo(()=>{const side=rect(65,15);hole(side,-10,-2,13,5.6);const front=rect(108,14);hole(front,-20,.1,16,13.6);const b=new Shape();b.moveTo(-4.9,-4.4);b.lineTo(4.9,-4.4);b.lineTo(4.9,3);b.lineTo(3.5,4.4);b.lineTo(-3.5,4.4);b.lineTo(-4.9,3);b.closePath();const h=new Path();h.moveTo(-4.55,-4.05);h.lineTo(-4.55,2.86);h.lineTo(-3.36,4.05);h.lineTo(3.36,4.05);h.lineTo(4.55,2.86);h.lineTo(4.55,-4.05);h.closePath();b.holes.push(h);return{side,front,b,a:ring(11.8,4.4),port:ring(12.8,5.4)};},[]);
  const extrusionSettings=useMemo(()=>new Map([1,10].map(depth=>[depth,{depth,bevelEnabled:false,curveSegments:24} as const])),[]);
  const root=useRef<Group>(null),last=useRef('');
@@ -33,7 +33,7 @@ function GreenhouseUsbParts({selected,choose,powered,rows=[],motion,heading="Gre
  {owner('greenhouse-usb-cable',<mesh name="greenhouse-usb-cable-tube" castShadow><tubeGeometry args={[curve,120,1.5,12,false]}/>{mat('greenhouse-usb-cable','#35476b')}</mesh>)}
  <group name="greenhouse-usb-b-body" position={pose.uno}>
  {owner('greenhouse-usb-b-shield',extrude('greenhouse-usb-b-shield',shapes.b,[-6,0,0],10))}
- {owner('greenhouse-usb-b-grip',<>{box('greenhouse-usb-b-grip',[-12,0,0],[12,11,13],'#35476b')}<mesh position={[-21,0,0]} rotation={[0,0,Math.PI/2]}><cylinderGeometry args={[1.8,4,6,24]}/>{mat('greenhouse-usb-b-grip','#35476b')}</mesh></>)}
+ {owner('greenhouse-usb-b-grip',<>{box('greenhouse-usb-b-grip',[-12,0,0],[12,plugHeight,plugWidth],'#35476b')}<mesh position={[-21,0,0]} rotation={[0,0,Math.PI/2]}><cylinderGeometry args={[1.8,4,6,24]}/>{mat('greenhouse-usb-b-grip','#35476b')}</mesh></>)}
  {owner('greenhouse-usb-b-contacts',<>{box('greenhouse-usb-b-contacts',[-3.5,-.5,0],[5,5.9,7.5],'#d8d0b6')}{[-3.2,2.2].map(y=>box('greenhouse-usb-b-contacts',[1.4,y,0],[4.8,.5,7.5],'#d8d0b6'))}{[-2,2].flatMap(z=>[-2.85,1.85].map(y=>box('greenhouse-usb-b-contacts',[1.5,y,z],[4.6,.2,.9],'#c6b27a',.8)))}</>)}
  </group>
  <group name="greenhouse-usb-a-body" position={pose.host}>

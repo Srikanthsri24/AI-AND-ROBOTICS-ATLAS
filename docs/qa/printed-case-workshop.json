@@ -1,6 +1,6 @@
 {
   "project": "directory-42",
-  "status": "in-progress-private-hardware-review",
+  "status": "in-progress-private-fit-and-power-review",
   "publishedWorkshop": false,
   "scope": "Actual downloadable OpenSCAD/STL base, lid and gauge; manufacturer-layout Uno R3; authored reference 6 mm adhesive support kit. This is not a manufacturing tolerance guarantee or a completed workshop.",
   "verified": [
@@ -9,7 +9,12 @@
     "Focused TypeScript check passes for the hardware module and private fixture.",
     "Native Chrome verifies actual STL notch and vent openings, socket datum and supported PCB underside height.",
     "Ten actual exposed owners pass native pointer selection, material highlighting and triangle-anchored labels: base, lid, gauge, Uno PCB/MCU/socket and four supports.",
-    "Closed-case private render visually reviewed. Procedural print-layer finish is local and requires no external texture downloads."
+    "Closed-case private render visually reviewed. Procedural print-layer finish is local and requires no external texture downloads.",
+    "Fifteen focused tests now pass, including ordered assembly/power guards, wide and tight fit stops, exact one-second Blink phases, retained sketch after power cycling, paused motion and sparse/dense event clocks.",
+    "Compiled the actual downloadable enclosure_blink.ino and matched eight emitted HIGH/LOW transitions against the model.",
+    "Detailed USB host/cable/plug translated to the actual enclosure socket datum; fixed cable length verified at all 13 withdrawal positions. The shared USB part defaults remain unchanged; optional shoulder dimensions represent this project\u2019s measured plug.",
+    "Strict focused TypeScript check passes for the private control review and workbench.",
+    "Native Chrome control review passes real board/lid/USB actions, actual L-mesh emissive ON/OFF phases, power-off withdrawal and a physical 19 mm shoulder stopping at the outer wall with no power. Rendered envelope width and wall stop were measured from actual meshes."
   ],
   "sources": {
     "cad": "public/project-files/uno-enclosure.scad",
@@ -19,9 +24,8 @@
     "uno": "src/data/uno-r3-board-layout.json"
   },
   "remaining": [
-    "Detailed USB cable, molded shoulder and fit-gauge trial with physical stop and dimensional controls.",
-    "Measurement/caliper lesson, support/board fitting and guarded assembly animation.",
-    "Render-independent power/program/Blink runtime and compiled downloadable-sketch verification.",
-    "Captioned complete demonstration, final workbench layout, complete part explanations and public route/mobile/build checks before registration."
+    "Physical gauge-trial animation and clear caliper/measurement lesson.",
+    "Finished learner UI, guided support/board/lid fitting instructions and full motion/label verification.",
+    "Captioned complete demonstration and final public route/mobile/build checks before registration."
   ]
 }
