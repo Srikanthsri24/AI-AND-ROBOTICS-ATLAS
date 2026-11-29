@@ -19,3 +19,6 @@ export function greenhouseRoofPanelAdvance(s:GreenhouseRoofPanel,i:GreenhouseRoo
  const next=s.fit+Math.sign(target-s.fit)*Math.min(Math.abs(target-s.fit),ms/2400),fit=Math.abs(next-target)<1e-10?target:next,withdrawn=s.withdrawn||fit===0;
  return{fit,withdrawn,earned:fit===1&&withdrawn};
 }
+/** Authored frame cap locations and 0.3 mm radial clearance around their
+ * 2.3 mm outer radius. These are workshop-model dimensions, not a stock part. */
+export const greenhouseRoofCapClearances=[[24,-86,2.6],[24,126,2.6],[226,-86,2.6],[226,126,2.6]] as const;
