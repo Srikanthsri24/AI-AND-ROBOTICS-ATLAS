@@ -1,0 +1,2 @@
+import{createRoot}from'react-dom/client';import Workshop,{type PickBalanceWorkshopState}from'../../src/modules/PickBalanceWorkshop';import type{BalanceFittingSceneApi}from'../../src/modules/BalanceFittingScene';import '../../src/styles/app.css';
+const state=(value:PickBalanceWorkshopState)=>Object.assign(window,{__pickBalanceWorkshopState:value}),ready=(value:BalanceFittingSceneApi)=>Object.assign(window,{__balanceFittingApi:value});createRoot(document.getElementById('root')!).render(<Workshop onState={state} onBalanceReady={ready}/>);
