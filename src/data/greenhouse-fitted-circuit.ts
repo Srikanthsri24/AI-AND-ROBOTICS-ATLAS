@@ -1,3 +1,4 @@
+import {greenhouseUsbMated,type GreenhouseUsbMotion} from './greenhouse-usb';
 import {greenhouseCircuit,type GreenhouseCircuitInput,type GreenhouseWireId} from './greenhouse-circuit';
 import {greenhouseSoilHarnessContacts,type GreenhouseSoilHarnessState} from './greenhouse-soil-harness';
 import {greenhouseTemperatureHarnessContacts,type GreenhouseTemperatureHarnessState} from './greenhouse-temperature-harness';
@@ -42,3 +43,10 @@ export function greenhouseFittedCircuitInput(f:GreenhouseFittings,sources:Greenh
  return {...sources,wires:greenhouseFittedWires(f),barrelSeated:phase(f.supply.barrel)};
 }
 export const greenhouseFittedCircuit=(f:GreenhouseFittings,sources:GreenhouseFittedSources)=>greenhouseCircuit(greenhouseFittedCircuitInput(f,sources));
+
+/** UI source state must use the same two plug withdrawals as the rendered USB
+ * cable. A switch cannot turn a disconnected Uno on. */
+export type GreenhousePhysicalSources=Omit<GreenhouseFittedSources,'usbSeated'>&{usb:GreenhouseUsbMotion};
+export function greenhousePhysicalCircuitInput(f:GreenhouseFittings,sources:GreenhousePhysicalSources):GreenhouseCircuitInput{
+ return greenhouseFittedCircuitInput(f,{shieldSeated:sources.shieldSeated,usbOn:sources.usbOn,loadOn:sources.loadOn,usbSeated:greenhouseUsbMated(true,sources.usb)});
+}

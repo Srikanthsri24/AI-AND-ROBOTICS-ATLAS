@@ -43,3 +43,12 @@ test('fitting removal reaches physical pump/fan operation instead of only a stat
   [['supply','barrel'],false,false],
  ]){const f=fittings(true);set(f,path,.999);const result=run(f);assert.equal(result.pumpPowered,pump,path.join('.')+' pump');assert.equal(result.fanPowered,fan,path.join('.')+' fan');}
 });
+
+test('rendered USB plug withdrawal gates operating power independently of the host switch',()=>{
+ const{greenhouseOperationInitial,greenhouseOperationAdvance}=require('../src/data/greenhouse-operation.ts');
+ for(const unoWithdrawal of [0,.001,6,12])for(const hostWithdrawal of [0,.001,6,12]){
+  const input=d.greenhousePhysicalCircuitInput(fittings(true),{shieldSeated:true,usbOn:true,loadOn:true,usb:{unoWithdrawal,hostWithdrawal}});
+  const result=greenhouseOperationAdvance(greenhouseOperationInitial(100),{...input,program:'greenhouse',soilAdc:570,temperatureAdc:164,references:{dry:570,wet:300}},300),connected=unoWithdrawal===0&&hostWithdrawal===0;
+  assert.equal(input.usbSeated,connected);assert.equal(result.pumpPowered,connected);assert.equal(result.fanPowered,connected);
+ }
+});
