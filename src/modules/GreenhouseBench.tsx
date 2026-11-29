@@ -1,0 +1,24 @@
+import{type ReactNode}from'react';
+import{Path,Shape}from'three';
+import Uno from'./BluetoothCarUno';import Board from'./BluetoothMiniBreadboard';import Shield from'./GreenhouseEthernetShield';import Driver from'./GreenhouseDrivers';import Fan from'./GreenhouseFan';import Plumbing from'./GreenhousePlumbing';import Cabinet from'./GreenhouseCabinet';import{GreenhouseSoilProbe,GreenhouseTmp36}from'./GreenhouseSensors';
+import{greenhouseBench as b,greenhouseBenchMounts,greenhouseUnoRotations}from'../data/greenhouse-bench-layout';import driver from'../data/crane-driver-layout.json';import type{GreenhouseFluid}from'../data/greenhouse-fluid';
+type Props={selected:string;choose:(id:string)=>void;fluid:GreenhouseFluid;opening?:number;probeFitted?:boolean};type P=[number,number,number];
+function ring(outer:number,inner:number){const s=new Shape();s.absarc(0,0,outer,0,2*Math.PI,false);const h=new Path();h.absarc(0,0,inner,0,2*Math.PI,true);s.holes.push(h);return s;}
+export default function GreenhouseBench({selected,choose,fluid,opening=0,probeFitted=false}:Props){
+ const c=(id:string,color:string)=>selected===id?'#c4a2ff':color,tag=(id:string,node:ReactNode)=><group name={id} userData={{partId:id}} onClick={e=>{e.stopPropagation();choose(id);}}>{node}</group>;
+ const sleeve=(id:string,p:P,height:number,outer=2.3,inner=1.5)=><mesh key={p.join(',')} position={p} rotation={[-Math.PI/2,0,0]}><extrudeGeometry args={[ring(outer,inner),{depth:height,bevelEnabled:false,curveSegments:24}]}/><meshStandardMaterial color={c(id,'#cfc7da')} roughness={.7}/></mesh>;
+ return <group name="greenhouse-complete-bench">
+ <Plumbing {...{selected,choose,fluid}}/>
+ <Cabinet {...{selected,choose,opening}}/>
+ <group name="greenhouse-uno-placement" position={[...b.uno]} scale={50}><Uno selected={selected} select={choose} powered={false} partPrefix="greenhouse-" programmingRotations={greenhouseUnoRotations} individualHeaders flatUsbContacts stackingSockets/></group>
+ <group name="greenhouse-shield-placement" position={[...b.shield]}><Shield {...{selected,choose}}/></group>
+ {tag('greenhouse-stack-supports',<>{greenhouseBenchMounts.flatMap(m=>[sleeve('greenhouse-stack-supports',[m.x,15,m.z],14.2),sleeve('greenhouse-stack-supports',[m.x,30.8,m.z],12.8)])}</>)}
+ {greenhouseBenchMounts.map(m=><group key={m.id}>{tag(m.id,<><mesh position={[m.x,38.7,m.z]}><cylinderGeometry args={[1.4,1.4,14,20]}/><meshStandardMaterial color={c(m.id,'#b7b6c2')} metalness={.8} roughness={.3}/></mesh>{sleeve(m.id,[m.x,45.2,m.z],.5,2.7,1.45)}<mesh position={[m.x,46.3,m.z]}><cylinderGeometry args={[2.5,2.5,1.2,6]}/><meshStandardMaterial color={c(m.id,'#a8a6b5')} metalness={.8} roughness={.3}/></mesh></>)}</group>)}
+ <group position={[...b.pumpDriver]}><Driver {...{selected,choose}} channel="pump"/></group><group position={[...b.fanDriver]}><Driver {...{selected,choose}} channel="fan"/></group>
+ {tag('greenhouse-driver-supports',<>{[b.pumpDriver,b.fanDriver].flatMap(pos=>driver.holes.filter(h=>h.drill===2.5).map(h=><group key={pos[0]+':'+h.y}>{sleeve('greenhouse-driver-supports',[pos[0]+h.x,15,pos[2]-h.y],10,2.1,1.05)}<mesh position={[pos[0]+h.x,24,pos[2]-h.y]}><cylinderGeometry args={[1,1,7.2,20]}/><meshStandardMaterial color={c('greenhouse-driver-supports','#b2b2bd')} metalness={.8}/></mesh><mesh position={[pos[0]+h.x,27.2,pos[2]-h.y]}><cylinderGeometry args={[1.8,1.8,1.2,6]}/><meshStandardMaterial color={c('greenhouse-driver-supports','#b2b2bd')} metalness={.8}/></mesh></group>))}</>)}
+ {tag('greenhouse-breadboard',<group position={[...b.breadboard]} scale={50}><Board selected={selected==='greenhouse-breadboard'} flatBase supplyLabel="" returnLabel=""/></group>)}
+ <group name="greenhouse-fan-placement" position={[...b.fan]}><Fan {...{selected,choose}}/></group>
+ {probeFitted&&<group name="greenhouse-probe-placement" position={[...b.probe]}><GreenhouseSoilProbe {...{selected,choose}}/></group>}
+ <group name="greenhouse-temperature-placement" position={[...b.temperature]}><GreenhouseTmp36 {...{selected,choose}}/></group>
+ </group>;
+}
