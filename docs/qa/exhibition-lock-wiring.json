@@ -81,5 +81,41 @@
     "exitCode": 0,
     "cleanup": "Owned orphan Chrome crash reporter was terminated after browser child exit; ownership established through inherited Unix pipe and repo cwd.",
     "scope": "Private review only. Whole guided assembly, picked-surface tests for the new screw parts, motion-completion interlocks and final production integration still pending."
+  },
+  "fittingAndProgramLessonCheckpoint": {
+    "status": "Private review; not registered as completed",
+    "fittingController": "src/data/exhibition-lock-fitting.ts",
+    "focusedTests": 16,
+    "strictFixtureTypescript": "passed",
+    "nativeFitting": {
+      "runner": "scripts/inspect-exhibition-lock-calibration.cjs",
+      "exitCode": 0,
+      "cleanup": "none; natural exit",
+      "evidence": [
+        "Actual mesh picks, triangle anchors, highlight and label for both new mounting screws",
+        "Actual rod and screw transforms; stable screw axes during withdrawal",
+        "Power disabled after seat request until actual screw travel reaches zero",
+        "Independent shaft calibration, parked bolt blocking, misaligned refit rejection and aligned refit",
+        "390px document overflow check and no page errors"
+      ]
+    },
+    "nativeLesson": {
+      "runner": "scripts/inspect-exhibition-lock-lesson.cjs",
+      "exitCode": 0,
+      "evidence": [
+        "Both actual .ino downloads match complete source byte-for-byte",
+        "Both displayed source panels preserve the full sketch",
+        "Actual computed white-on-purple download button colours",
+        "Desktop and 390px lesson screenshots visually reviewed; no horizontal document overflow",
+        "No page errors"
+      ]
+    },
+    "compiledCalibrationSketch": "Native C++ harness compiled actual downloadable source; checked setup, D9, 115200 baud, both endpoints, ignored line endings and unknown command retention",
+    "remaining": [
+      "Complete guided assembly lesson and all component fitting animations",
+      "Initial horn fit and linkage pivot retainers",
+      "Narrated working demo and production workshop route integration",
+      "Full learner verification before completed registration"
+    ]
   }
 }
