@@ -11,6 +11,7 @@ export function greenhouseLessonViewReason(s:GreenhouseLesson,i:GreenhouseLesson
  if(view==='receiver')return null; // Reverse fitting is needed to prepare the cup before the first flow trial.
  if(view!=='working')throw new RangeError('Unknown greenhouse lesson view');
  if(!greenhouseLoadedReferencesMatch(s.program,greenhouseCapturedReferences(s.soil)))return 'Load greenhouse logic with the current measured soil references.';
+ if(!s.roof.earned.every(Boolean))return 'Inspect and refit both roof retaining clips before the working-system lesson.';
  if(!s.pump.result)return 'Complete the measured pump-flow trial first.';
  if(!greenhouseReceiverTransitionStatus({...s.receiver,fluid:s.working.operation.fluid}).plantReady)return 'Seat the plant and insert the probe before the working-system lesson.';
  if(i.fittings.soil.plug!==1)return 'Reconnect the keyed soil-probe cable with both sources OFF before the working trial.';
