@@ -378,7 +378,1180 @@
         "movingMeshes": 4
       }
     ],
-    "nativeJobExitCode": 0
+    "nativeJobExitCode": 0,
+    "sampledAllMountingActions": [
+      {
+        "index": 0,
+        "progress": 0,
+        "hit": null,
+        "pairs": 1,
+        "movingMeshes": 4
+      },
+      {
+        "index": 0,
+        "progress": 0.125,
+        "hit": null,
+        "pairs": 0,
+        "movingMeshes": 4
+      },
+      {
+        "index": 0,
+        "progress": 0.25,
+        "hit": null,
+        "pairs": 0,
+        "movingMeshes": 4
+      },
+      {
+        "index": 0,
+        "progress": 0.375,
+        "hit": null,
+        "pairs": 0,
+        "movingMeshes": 4
+      },
+      {
+        "index": 0,
+        "progress": 0.5,
+        "hit": null,
+        "pairs": 0,
+        "movingMeshes": 4
+      },
+      {
+        "index": 0,
+        "progress": 0.625,
+        "hit": null,
+        "pairs": 0,
+        "movingMeshes": 4
+      },
+      {
+        "index": 0,
+        "progress": 0.75,
+        "hit": null,
+        "pairs": 0,
+        "movingMeshes": 4
+      },
+      {
+        "index": 0,
+        "progress": 0.875,
+        "hit": null,
+        "pairs": 0,
+        "movingMeshes": 4
+      },
+      {
+        "index": 0,
+        "progress": 1,
+        "hit": null,
+        "pairs": 1,
+        "movingMeshes": 4
+      },
+      {
+        "index": 1,
+        "progress": 1,
+        "hit": null,
+        "pairs": 1,
+        "movingMeshes": 4
+      },
+      {
+        "index": 1,
+        "progress": 1.125,
+        "hit": null,
+        "pairs": 0,
+        "movingMeshes": 4
+      },
+      {
+        "index": 1,
+        "progress": 1.25,
+        "hit": null,
+        "pairs": 0,
+        "movingMeshes": 4
+      },
+      {
+        "index": 1,
+        "progress": 1.375,
+        "hit": null,
+        "pairs": 0,
+        "movingMeshes": 4
+      },
+      {
+        "index": 1,
+        "progress": 1.5,
+        "hit": null,
+        "pairs": 0,
+        "movingMeshes": 4
+      },
+      {
+        "index": 1,
+        "progress": 1.625,
+        "hit": null,
+        "pairs": 0,
+        "movingMeshes": 4
+      },
+      {
+        "index": 1,
+        "progress": 1.75,
+        "hit": null,
+        "pairs": 0,
+        "movingMeshes": 4
+      },
+      {
+        "index": 1,
+        "progress": 1.875,
+        "hit": null,
+        "pairs": 0,
+        "movingMeshes": 4
+      },
+      {
+        "index": 1,
+        "progress": 2,
+        "hit": null,
+        "pairs": 1,
+        "movingMeshes": 4
+      },
+      {
+        "index": 2,
+        "progress": 2,
+        "hit": null,
+        "pairs": 1,
+        "movingMeshes": 4
+      },
+      {
+        "index": 2,
+        "progress": 2.125,
+        "hit": null,
+        "pairs": 0,
+        "movingMeshes": 4
+      },
+      {
+        "index": 2,
+        "progress": 2.25,
+        "hit": null,
+        "pairs": 0,
+        "movingMeshes": 4
+      },
+      {
+        "index": 2,
+        "progress": 2.375,
+        "hit": null,
+        "pairs": 0,
+        "movingMeshes": 4
+      },
+      {
+        "index": 2,
+        "progress": 2.5,
+        "hit": null,
+        "pairs": 0,
+        "movingMeshes": 4
+      },
+      {
+        "index": 2,
+        "progress": 2.625,
+        "hit": null,
+        "pairs": 0,
+        "movingMeshes": 4
+      },
+      {
+        "index": 2,
+        "progress": 2.75,
+        "hit": null,
+        "pairs": 0,
+        "movingMeshes": 4
+      },
+      {
+        "index": 2,
+        "progress": 2.875,
+        "hit": null,
+        "pairs": 0,
+        "movingMeshes": 4
+      },
+      {
+        "index": 2,
+        "progress": 3,
+        "hit": null,
+        "pairs": 1,
+        "movingMeshes": 4
+      },
+      {
+        "index": 3,
+        "progress": 3,
+        "hit": null,
+        "pairs": 1,
+        "movingMeshes": 4
+      },
+      {
+        "index": 3,
+        "progress": 3.125,
+        "hit": null,
+        "pairs": 0,
+        "movingMeshes": 4
+      },
+      {
+        "index": 3,
+        "progress": 3.25,
+        "hit": null,
+        "pairs": 0,
+        "movingMeshes": 4
+      },
+      {
+        "index": 3,
+        "progress": 3.375,
+        "hit": null,
+        "pairs": 0,
+        "movingMeshes": 4
+      },
+      {
+        "index": 3,
+        "progress": 3.5,
+        "hit": null,
+        "pairs": 0,
+        "movingMeshes": 4
+      },
+      {
+        "index": 3,
+        "progress": 3.625,
+        "hit": null,
+        "pairs": 0,
+        "movingMeshes": 4
+      },
+      {
+        "index": 3,
+        "progress": 3.75,
+        "hit": null,
+        "pairs": 0,
+        "movingMeshes": 4
+      },
+      {
+        "index": 3,
+        "progress": 3.875,
+        "hit": null,
+        "pairs": 0,
+        "movingMeshes": 4
+      },
+      {
+        "index": 3,
+        "progress": 4,
+        "hit": null,
+        "pairs": 1,
+        "movingMeshes": 4
+      },
+      {
+        "index": 4,
+        "progress": 4,
+        "hit": null,
+        "pairs": 0,
+        "movingMeshes": 4
+      },
+      {
+        "index": 4,
+        "progress": 4.125,
+        "hit": null,
+        "pairs": 0,
+        "movingMeshes": 4
+      },
+      {
+        "index": 4,
+        "progress": 4.25,
+        "hit": null,
+        "pairs": 0,
+        "movingMeshes": 4
+      },
+      {
+        "index": 4,
+        "progress": 4.375,
+        "hit": null,
+        "pairs": 0,
+        "movingMeshes": 4
+      },
+      {
+        "index": 4,
+        "progress": 4.5,
+        "hit": null,
+        "pairs": 0,
+        "movingMeshes": 4
+      },
+      {
+        "index": 4,
+        "progress": 4.625,
+        "hit": null,
+        "pairs": 0,
+        "movingMeshes": 4
+      },
+      {
+        "index": 4,
+        "progress": 4.75,
+        "hit": null,
+        "pairs": 8,
+        "movingMeshes": 4
+      },
+      {
+        "index": 4,
+        "progress": 4.875,
+        "hit": null,
+        "pairs": 8,
+        "movingMeshes": 4
+      },
+      {
+        "index": 4,
+        "progress": 5,
+        "hit": null,
+        "pairs": 7,
+        "movingMeshes": 4
+      },
+      {
+        "index": 5,
+        "progress": 5,
+        "hit": null,
+        "pairs": 0,
+        "movingMeshes": 4
+      },
+      {
+        "index": 5,
+        "progress": 5.125,
+        "hit": null,
+        "pairs": 0,
+        "movingMeshes": 4
+      },
+      {
+        "index": 5,
+        "progress": 5.25,
+        "hit": null,
+        "pairs": 0,
+        "movingMeshes": 4
+      },
+      {
+        "index": 5,
+        "progress": 5.375,
+        "hit": null,
+        "pairs": 0,
+        "movingMeshes": 4
+      },
+      {
+        "index": 5,
+        "progress": 5.5,
+        "hit": null,
+        "pairs": 0,
+        "movingMeshes": 4
+      },
+      {
+        "index": 5,
+        "progress": 5.625,
+        "hit": null,
+        "pairs": 0,
+        "movingMeshes": 4
+      },
+      {
+        "index": 5,
+        "progress": 5.75,
+        "hit": null,
+        "pairs": 8,
+        "movingMeshes": 4
+      },
+      {
+        "index": 5,
+        "progress": 5.875,
+        "hit": null,
+        "pairs": 8,
+        "movingMeshes": 4
+      },
+      {
+        "index": 5,
+        "progress": 6,
+        "hit": null,
+        "pairs": 7,
+        "movingMeshes": 4
+      },
+      {
+        "index": 6,
+        "progress": 6,
+        "hit": null,
+        "pairs": 0,
+        "movingMeshes": 4
+      },
+      {
+        "index": 6,
+        "progress": 6.125,
+        "hit": null,
+        "pairs": 0,
+        "movingMeshes": 4
+      },
+      {
+        "index": 6,
+        "progress": 6.25,
+        "hit": null,
+        "pairs": 0,
+        "movingMeshes": 4
+      },
+      {
+        "index": 6,
+        "progress": 6.375,
+        "hit": null,
+        "pairs": 0,
+        "movingMeshes": 4
+      },
+      {
+        "index": 6,
+        "progress": 6.5,
+        "hit": null,
+        "pairs": 0,
+        "movingMeshes": 4
+      },
+      {
+        "index": 6,
+        "progress": 6.625,
+        "hit": null,
+        "pairs": 0,
+        "movingMeshes": 4
+      },
+      {
+        "index": 6,
+        "progress": 6.75,
+        "hit": null,
+        "pairs": 8,
+        "movingMeshes": 4
+      },
+      {
+        "index": 6,
+        "progress": 6.875,
+        "hit": null,
+        "pairs": 8,
+        "movingMeshes": 4
+      },
+      {
+        "index": 6,
+        "progress": 7,
+        "hit": null,
+        "pairs": 7,
+        "movingMeshes": 4
+      },
+      {
+        "index": 7,
+        "progress": 7,
+        "hit": null,
+        "pairs": 0,
+        "movingMeshes": 4
+      },
+      {
+        "index": 7,
+        "progress": 7.125,
+        "hit": null,
+        "pairs": 0,
+        "movingMeshes": 4
+      },
+      {
+        "index": 7,
+        "progress": 7.25,
+        "hit": null,
+        "pairs": 0,
+        "movingMeshes": 4
+      },
+      {
+        "index": 7,
+        "progress": 7.375,
+        "hit": null,
+        "pairs": 0,
+        "movingMeshes": 4
+      },
+      {
+        "index": 7,
+        "progress": 7.5,
+        "hit": null,
+        "pairs": 0,
+        "movingMeshes": 4
+      },
+      {
+        "index": 7,
+        "progress": 7.625,
+        "hit": null,
+        "pairs": 0,
+        "movingMeshes": 4
+      },
+      {
+        "index": 7,
+        "progress": 7.75,
+        "hit": null,
+        "pairs": 8,
+        "movingMeshes": 4
+      },
+      {
+        "index": 7,
+        "progress": 7.875,
+        "hit": null,
+        "pairs": 8,
+        "movingMeshes": 4
+      },
+      {
+        "index": 7,
+        "progress": 8,
+        "hit": null,
+        "pairs": 7,
+        "movingMeshes": 4
+      },
+      {
+        "index": 8,
+        "progress": 8,
+        "hit": null,
+        "pairs": 4,
+        "movingMeshes": 456
+      },
+      {
+        "index": 8,
+        "progress": 8.125,
+        "hit": null,
+        "pairs": 0,
+        "movingMeshes": 456
+      },
+      {
+        "index": 8,
+        "progress": 8.25,
+        "hit": null,
+        "pairs": 0,
+        "movingMeshes": 456
+      },
+      {
+        "index": 8,
+        "progress": 8.375,
+        "hit": null,
+        "pairs": 0,
+        "movingMeshes": 456
+      },
+      {
+        "index": 8,
+        "progress": 8.5,
+        "hit": null,
+        "pairs": 0,
+        "movingMeshes": 456
+      },
+      {
+        "index": 8,
+        "progress": 8.625,
+        "hit": null,
+        "pairs": 0,
+        "movingMeshes": 456
+      },
+      {
+        "index": 8,
+        "progress": 8.75,
+        "hit": null,
+        "pairs": 0,
+        "movingMeshes": 456
+      },
+      {
+        "index": 8,
+        "progress": 8.875,
+        "hit": null,
+        "pairs": 0,
+        "movingMeshes": 456
+      },
+      {
+        "index": 8,
+        "progress": 9,
+        "hit": null,
+        "pairs": 28,
+        "movingMeshes": 456
+      },
+      {
+        "index": 9,
+        "progress": 9,
+        "hit": null,
+        "pairs": 1,
+        "movingMeshes": 1
+      },
+      {
+        "index": 9,
+        "progress": 9.125,
+        "hit": null,
+        "pairs": 0,
+        "movingMeshes": 1
+      },
+      {
+        "index": 9,
+        "progress": 9.25,
+        "hit": null,
+        "pairs": 0,
+        "movingMeshes": 1
+      },
+      {
+        "index": 9,
+        "progress": 9.375,
+        "hit": null,
+        "pairs": 0,
+        "movingMeshes": 1
+      },
+      {
+        "index": 9,
+        "progress": 9.5,
+        "hit": null,
+        "pairs": 0,
+        "movingMeshes": 1
+      },
+      {
+        "index": 9,
+        "progress": 9.625,
+        "hit": null,
+        "pairs": 0,
+        "movingMeshes": 1
+      },
+      {
+        "index": 9,
+        "progress": 9.75,
+        "hit": null,
+        "pairs": 2,
+        "movingMeshes": 1
+      },
+      {
+        "index": 9,
+        "progress": 9.875,
+        "hit": null,
+        "pairs": 2,
+        "movingMeshes": 1
+      },
+      {
+        "index": 9,
+        "progress": 10,
+        "hit": null,
+        "pairs": 3,
+        "movingMeshes": 1
+      },
+      {
+        "index": 10,
+        "progress": 10,
+        "hit": null,
+        "pairs": 1,
+        "movingMeshes": 1
+      },
+      {
+        "index": 10,
+        "progress": 10.125,
+        "hit": null,
+        "pairs": 0,
+        "movingMeshes": 1
+      },
+      {
+        "index": 10,
+        "progress": 10.25,
+        "hit": null,
+        "pairs": 0,
+        "movingMeshes": 1
+      },
+      {
+        "index": 10,
+        "progress": 10.375,
+        "hit": null,
+        "pairs": 0,
+        "movingMeshes": 1
+      },
+      {
+        "index": 10,
+        "progress": 10.5,
+        "hit": null,
+        "pairs": 0,
+        "movingMeshes": 1
+      },
+      {
+        "index": 10,
+        "progress": 10.625,
+        "hit": null,
+        "pairs": 0,
+        "movingMeshes": 1
+      },
+      {
+        "index": 10,
+        "progress": 10.75,
+        "hit": null,
+        "pairs": 2,
+        "movingMeshes": 1
+      },
+      {
+        "index": 10,
+        "progress": 10.875,
+        "hit": null,
+        "pairs": 2,
+        "movingMeshes": 1
+      },
+      {
+        "index": 10,
+        "progress": 11,
+        "hit": null,
+        "pairs": 3,
+        "movingMeshes": 1
+      },
+      {
+        "index": 11,
+        "progress": 11,
+        "hit": null,
+        "pairs": 1,
+        "movingMeshes": 1
+      },
+      {
+        "index": 11,
+        "progress": 11.125,
+        "hit": null,
+        "pairs": 0,
+        "movingMeshes": 1
+      },
+      {
+        "index": 11,
+        "progress": 11.25,
+        "hit": null,
+        "pairs": 0,
+        "movingMeshes": 1
+      },
+      {
+        "index": 11,
+        "progress": 11.375,
+        "hit": null,
+        "pairs": 0,
+        "movingMeshes": 1
+      },
+      {
+        "index": 11,
+        "progress": 11.5,
+        "hit": null,
+        "pairs": 0,
+        "movingMeshes": 1
+      },
+      {
+        "index": 11,
+        "progress": 11.625,
+        "hit": null,
+        "pairs": 0,
+        "movingMeshes": 1
+      },
+      {
+        "index": 11,
+        "progress": 11.75,
+        "hit": null,
+        "pairs": 2,
+        "movingMeshes": 1
+      },
+      {
+        "index": 11,
+        "progress": 11.875,
+        "hit": null,
+        "pairs": 2,
+        "movingMeshes": 1
+      },
+      {
+        "index": 11,
+        "progress": 12,
+        "hit": null,
+        "pairs": 3,
+        "movingMeshes": 1
+      },
+      {
+        "index": 12,
+        "progress": 12,
+        "hit": null,
+        "pairs": 1,
+        "movingMeshes": 1
+      },
+      {
+        "index": 12,
+        "progress": 12.125,
+        "hit": null,
+        "pairs": 0,
+        "movingMeshes": 1
+      },
+      {
+        "index": 12,
+        "progress": 12.25,
+        "hit": null,
+        "pairs": 0,
+        "movingMeshes": 1
+      },
+      {
+        "index": 12,
+        "progress": 12.375,
+        "hit": null,
+        "pairs": 0,
+        "movingMeshes": 1
+      },
+      {
+        "index": 12,
+        "progress": 12.5,
+        "hit": null,
+        "pairs": 0,
+        "movingMeshes": 1
+      },
+      {
+        "index": 12,
+        "progress": 12.625,
+        "hit": null,
+        "pairs": 0,
+        "movingMeshes": 1
+      },
+      {
+        "index": 12,
+        "progress": 12.75,
+        "hit": null,
+        "pairs": 2,
+        "movingMeshes": 1
+      },
+      {
+        "index": 12,
+        "progress": 12.875,
+        "hit": null,
+        "pairs": 2,
+        "movingMeshes": 1
+      },
+      {
+        "index": 12,
+        "progress": 13,
+        "hit": null,
+        "pairs": 3,
+        "movingMeshes": 1
+      },
+      {
+        "index": 13,
+        "progress": 13,
+        "hit": null,
+        "pairs": 8,
+        "movingMeshes": 1126
+      },
+      {
+        "index": 13,
+        "progress": 13.125,
+        "hit": null,
+        "pairs": 0,
+        "movingMeshes": 1126
+      },
+      {
+        "index": 13,
+        "progress": 13.25,
+        "hit": null,
+        "pairs": 0,
+        "movingMeshes": 1126
+      },
+      {
+        "index": 13,
+        "progress": 13.375,
+        "hit": null,
+        "pairs": 0,
+        "movingMeshes": 1126
+      },
+      {
+        "index": 13,
+        "progress": 13.5,
+        "hit": null,
+        "pairs": 0,
+        "movingMeshes": 1126
+      },
+      {
+        "index": 13,
+        "progress": 13.625,
+        "hit": null,
+        "pairs": 0,
+        "movingMeshes": 1126
+      },
+      {
+        "index": 13,
+        "progress": 13.75,
+        "hit": null,
+        "pairs": 0,
+        "movingMeshes": 1126
+      },
+      {
+        "index": 13,
+        "progress": 13.875,
+        "hit": null,
+        "pairs": 0,
+        "movingMeshes": 1126
+      },
+      {
+        "index": 13,
+        "progress": 14,
+        "hit": null,
+        "pairs": 4,
+        "movingMeshes": 1126
+      },
+      {
+        "index": 14,
+        "progress": 14,
+        "hit": null,
+        "pairs": 0,
+        "movingMeshes": 4
+      },
+      {
+        "index": 14,
+        "progress": 14.125,
+        "hit": null,
+        "pairs": 0,
+        "movingMeshes": 4
+      },
+      {
+        "index": 14,
+        "progress": 14.25,
+        "hit": null,
+        "pairs": 0,
+        "movingMeshes": 4
+      },
+      {
+        "index": 14,
+        "progress": 14.375,
+        "hit": null,
+        "pairs": 0,
+        "movingMeshes": 4
+      },
+      {
+        "index": 14,
+        "progress": 14.5,
+        "hit": null,
+        "pairs": 0,
+        "movingMeshes": 4
+      },
+      {
+        "index": 14,
+        "progress": 14.625,
+        "hit": null,
+        "pairs": 0,
+        "movingMeshes": 4
+      },
+      {
+        "index": 14,
+        "progress": 14.75,
+        "hit": null,
+        "pairs": 8,
+        "movingMeshes": 4
+      },
+      {
+        "index": 14,
+        "progress": 14.875,
+        "hit": null,
+        "pairs": 8,
+        "movingMeshes": 4
+      },
+      {
+        "index": 14,
+        "progress": 15,
+        "hit": null,
+        "pairs": 8,
+        "movingMeshes": 4
+      },
+      {
+        "index": 15,
+        "progress": 15,
+        "hit": null,
+        "pairs": 0,
+        "movingMeshes": 4
+      },
+      {
+        "index": 15,
+        "progress": 15.125,
+        "hit": null,
+        "pairs": 0,
+        "movingMeshes": 4
+      },
+      {
+        "index": 15,
+        "progress": 15.25,
+        "hit": null,
+        "pairs": 0,
+        "movingMeshes": 4
+      },
+      {
+        "index": 15,
+        "progress": 15.375,
+        "hit": null,
+        "pairs": 0,
+        "movingMeshes": 4
+      },
+      {
+        "index": 15,
+        "progress": 15.5,
+        "hit": null,
+        "pairs": 0,
+        "movingMeshes": 4
+      },
+      {
+        "index": 15,
+        "progress": 15.625,
+        "hit": null,
+        "pairs": 0,
+        "movingMeshes": 4
+      },
+      {
+        "index": 15,
+        "progress": 15.75,
+        "hit": null,
+        "pairs": 8,
+        "movingMeshes": 4
+      },
+      {
+        "index": 15,
+        "progress": 15.875,
+        "hit": null,
+        "pairs": 8,
+        "movingMeshes": 4
+      },
+      {
+        "index": 15,
+        "progress": 16,
+        "hit": null,
+        "pairs": 8,
+        "movingMeshes": 4
+      },
+      {
+        "index": 16,
+        "progress": 16,
+        "hit": null,
+        "pairs": 0,
+        "movingMeshes": 4
+      },
+      {
+        "index": 16,
+        "progress": 16.125,
+        "hit": null,
+        "pairs": 0,
+        "movingMeshes": 4
+      },
+      {
+        "index": 16,
+        "progress": 16.25,
+        "hit": null,
+        "pairs": 0,
+        "movingMeshes": 4
+      },
+      {
+        "index": 16,
+        "progress": 16.375,
+        "hit": null,
+        "pairs": 0,
+        "movingMeshes": 4
+      },
+      {
+        "index": 16,
+        "progress": 16.5,
+        "hit": null,
+        "pairs": 0,
+        "movingMeshes": 4
+      },
+      {
+        "index": 16,
+        "progress": 16.625,
+        "hit": null,
+        "pairs": 0,
+        "movingMeshes": 4
+      },
+      {
+        "index": 16,
+        "progress": 16.75,
+        "hit": null,
+        "pairs": 8,
+        "movingMeshes": 4
+      },
+      {
+        "index": 16,
+        "progress": 16.875,
+        "hit": null,
+        "pairs": 8,
+        "movingMeshes": 4
+      },
+      {
+        "index": 16,
+        "progress": 17,
+        "hit": null,
+        "pairs": 8,
+        "movingMeshes": 4
+      },
+      {
+        "index": 17,
+        "progress": 17,
+        "hit": null,
+        "pairs": 0,
+        "movingMeshes": 4
+      },
+      {
+        "index": 17,
+        "progress": 17.125,
+        "hit": null,
+        "pairs": 0,
+        "movingMeshes": 4
+      },
+      {
+        "index": 17,
+        "progress": 17.25,
+        "hit": null,
+        "pairs": 0,
+        "movingMeshes": 4
+      },
+      {
+        "index": 17,
+        "progress": 17.375,
+        "hit": null,
+        "pairs": 0,
+        "movingMeshes": 4
+      },
+      {
+        "index": 17,
+        "progress": 17.5,
+        "hit": null,
+        "pairs": 0,
+        "movingMeshes": 4
+      },
+      {
+        "index": 17,
+        "progress": 17.625,
+        "hit": null,
+        "pairs": 0,
+        "movingMeshes": 4
+      },
+      {
+        "index": 17,
+        "progress": 17.75,
+        "hit": null,
+        "pairs": 8,
+        "movingMeshes": 4
+      },
+      {
+        "index": 17,
+        "progress": 17.875,
+        "hit": null,
+        "pairs": 8,
+        "movingMeshes": 4
+      },
+      {
+        "index": 17,
+        "progress": 18,
+        "hit": null,
+        "pairs": 8,
+        "movingMeshes": 4
+      }
+    ],
+    "allMountingActionsNativeExitCode": 0,
+    "fittedSharedWiring": {
+      "cursor": 37,
+      "jackets": 24,
+      "pairs": 69660,
+      "exact": 12643,
+      "changed": 2915,
+      "physicalOwners": 450,
+      "elapsedMs": 44857
+    },
+    "fittedSharedWiringExitCode": 0,
+    "fullPlayback": {
+      "committedActions": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15,
+        16,
+        17,
+        18
+      ],
+      "exitCode": 0,
+      "postPlaybackActualSelectionHighlightAndLabel": true,
+      "resetAndMobileOverflow": true,
+      "runtimeErrors": []
+    }
   },
   "sourceSha256": {
     "src/data/greenhouse-controller-mounting.ts": "47f45db90e31b18ad6494aee39bab17a4fc08e0facc8d22ca7b3c7b18d959eae",
@@ -389,11 +1562,12 @@
     "src/modules/GreenhouseBench.tsx": "5baf5259b7256d2199ccd15c3d366f5c2e5b50d6201b9804cd6ecc51d1c9c45d",
     "src/modules/GreenhousePlumbing.tsx": "1cf9c9f857925d521cc30d6dd46ba08cd16f131d25de9a92df68bd78aeb66edb",
     "scripts/inspect-greenhouse-controller-clearance.cjs": "21e7b12dd4d049cbcbbfd8ee0e19789478bda0c96af82cf59e30d9909232af8e",
-    "scripts/inspect-greenhouse-controller-parts.cjs": "387fac60d26190d35f4d3e194d6f37a1bb436be52ebf148773c9887f5ab4c836"
+    "scripts/inspect-greenhouse-controller-parts.cjs": "387fac60d26190d35f4d3e194d6f37a1bb436be52ebf148773c9887f5ab4c836",
+    "scripts/inspect-greenhouse-controller-mounting.cjs": "72cf2c25032217fef6a76ec3a0d819eb8a76e662658e2a652175892d95f6a556"
   },
   "pending": [
-    "Fresh complete 18-action sampled mounting sweep is running",
-    "Shared-bench wiring clearances and physical handoff repeat after stack replacement",
-    "Full mounting playback, remaining mechanical installation, receiver route repeat and final canonical commissioning"
-  ]
+    "Remaining shared-bench wiring poses and physical handoff repeat after stack replacement",
+    "Remaining mechanical installation, receiver route repeat and final canonical commissioning"
+  ],
+  "scope": "162 actor-versus-fixed-geometry checks across all 18 actions at eighth-action intervals. Intentional same-actor component joints are not checked against themselves. This is sampled geometry clearance, not a continuous swept-volume certificate."
 }
