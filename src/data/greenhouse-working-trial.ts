@@ -11,16 +11,22 @@ export type GreenhouseWorkingInput=GreenhousePhysicalSources&{fittings:Greenhous
 export function greenhouseWorkingInitial(operation:GreenhouseOperation):GreenhouseWorkingTrial{
  return {operation:{...operation,remainderMs:0},telemetry:{...greenhouseTelemetryInitial(),clockMs:operation.fluid.clockMs},remainderMs:operation.remainderMs};
 }
-export function greenhouseWorkingAdvance(previous:GreenhouseWorkingTrial,input:GreenhouseWorkingInput,elapsedMs:number):GreenhouseWorkingTrial{
- if(!Number.isFinite(elapsedMs)||elapsedMs<0||!Number.isSafeInteger(Math.floor(elapsedMs)))throw new RangeError('Invalid working-trial interval');
- const circuitInput=greenhousePhysicalCircuitInput(input.fittings,input),circuit=greenhouseCircuit(circuitInput),settings=greenhouseLoadedProgramSettings(input.program),operating={...circuitInput,...settings,soilAdc:input.soilAdc,temperatureAdc:input.temperatureAdc,flowMlPerSecond:input.physicalFlowMlPerSecond};
- const total=previous.remainderMs+elapsedMs,steps=Math.floor(total+1e-9),remainderMs=Math.max(0,Math.round((total-steps)*1e9)/1e9);
- let operation=greenhouseOperationAdvance(previous.operation,operating,0),telemetry=previous.telemetry;
- const remote=()=>({fitting:input.network,host:input.host,logicPowered:circuit.logic,programLoaded:input.program.kind==='greenhouse',pageOpen:input.pageOpen,controller:operation.controller});
- telemetry=greenhouseTelemetryAdvance(telemetry,remote(),0);
- for(let n=0;n<steps;n++){operation=greenhouseOperationAdvance(operation,operating,1);telemetry=greenhouseTelemetryAdvance(telemetry,remote(),1);}
- return{operation,telemetry,remainderMs};
+/** A synchronous frame snapshot, rebuilt from actual retained fits on every
+ * public advance. It is never a long-lived cache of mutable fitting objects. */
+export function greenhouseWorkingFrame(input:GreenhouseWorkingInput){
+ const circuitInput=greenhousePhysicalCircuitInput(input.fittings,input),circuit=greenhouseCircuit(circuitInput),settings=greenhouseLoadedProgramSettings(input.program);
+ const advance=(previous:GreenhouseWorkingTrial,elapsedMs:number,soilAdc=input.soilAdc):GreenhouseWorkingTrial=>{
+  if(!Number.isFinite(elapsedMs)||elapsedMs<0||!Number.isSafeInteger(Math.floor(elapsedMs)))throw new RangeError('Invalid working-trial interval');
+  const operating={...circuitInput,...settings,soilAdc,temperatureAdc:input.temperatureAdc,flowMlPerSecond:input.physicalFlowMlPerSecond},total=previous.remainderMs+elapsedMs,steps=Math.floor(total+1e-9),remainderMs=Math.max(0,Math.round((total-steps)*1e9)/1e9);
+  let operation=greenhouseOperationAdvance(previous.operation,operating,0),telemetry=previous.telemetry;
+  const remote=()=>({fitting:input.network,host:input.host,logicPowered:circuit.logic,programLoaded:input.program.kind==='greenhouse',pageOpen:input.pageOpen,controller:operation.controller});
+  telemetry=greenhouseTelemetryAdvance(telemetry,remote(),0);
+  for(let n=0;n<steps;n++){operation=greenhouseOperationAdvance(operation,operating,1);telemetry=greenhouseTelemetryAdvance(telemetry,remote(),1);}
+  return{operation,telemetry,remainderMs};
+ };
+ return{circuitInput,circuit,advance};
 }
+export function greenhouseWorkingAdvance(previous:GreenhouseWorkingTrial,input:GreenhouseWorkingInput,elapsedMs:number):GreenhouseWorkingTrial{return greenhouseWorkingFrame(input).advance(previous,elapsedMs);}
 export function greenhouseWorkingStatus(s:GreenhouseWorkingTrial,input:GreenhouseWorkingInput){
  const circuit=greenhouseCircuit(greenhousePhysicalCircuitInput(input.fittings,input)),channel=(name:'pump'|'fan')=>{
   const c=circuit[name],command=s.operation.controller[name],powered=name==='pump'?s.operation.pumpPowered:s.operation.fanPowered;

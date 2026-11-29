@@ -1,0 +1,51 @@
+{
+  "scope": "Prepared CPU scenarios, three repetitions of twenty 50 ms model frames; not browser rendering or completion evidence. Concurrent machine load may affect measurements.",
+  "before": [
+    {
+      "scenario": "calibration",
+      "modelMs": 1000,
+      "frames": 20,
+      "medianMs": 103.59,
+      "per50msFrameMs": 5.18
+    },
+    {
+      "scenario": "greenhouse",
+      "modelMs": 1000,
+      "frames": 20,
+      "medianMs": 115.46,
+      "per50msFrameMs": 5.773
+    },
+    {
+      "scenario": "conditioning",
+      "modelMs": 1000,
+      "frames": 20,
+      "medianMs": 171.67,
+      "per50msFrameMs": 8.583
+    }
+  ],
+  "after": [
+    {
+      "scenario": "calibration",
+      "modelMs": 1000,
+      "frames": 20,
+      "medianMs": 54.69,
+      "per50msFrameMs": 2.735
+    },
+    {
+      "scenario": "greenhouse",
+      "modelMs": 1000,
+      "frames": 20,
+      "medianMs": 72.25,
+      "per50msFrameMs": 3.612
+    },
+    {
+      "scenario": "conditioning",
+      "modelMs": 1000,
+      "frames": 20,
+      "medianMs": 96.55,
+      "per50msFrameMs": 4.827
+    }
+  ],
+  "functional_validation": "55 relevant tests passed; strict TypeScript passed for shared, working and roof fixtures.",
+  "native_status": "Pending behind the original live combined wiring audit."
+}

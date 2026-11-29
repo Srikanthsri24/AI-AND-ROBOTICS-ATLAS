@@ -1,7 +1,7 @@
 import {greenhouseSoilObservationInitial,greenhouseSoilObservationTick,greenhouseSoilObservedAdc,type GreenhouseSoilObservation} from './greenhouse-soil-observation';
 import {greenhouseSoilConditioningInitial,greenhouseSoilConditioningStart,greenhouseSoilConditioningStop,greenhouseSoilConditioningAdvance,type GreenhouseSoilConditioning} from './greenhouse-soil-conditioning';
 import {greenhouseRoofAssemblyInitial,type GreenhouseRoofAssembly} from './greenhouse-roof-assembly';
-import {greenhouseWorkingInitial,greenhouseWorkingAdvance,type GreenhouseWorkingTrial,type GreenhouseWorkingInput} from './greenhouse-working-trial';
+import {greenhouseWorkingInitial,greenhouseWorkingFrame,type GreenhouseWorkingTrial,type GreenhouseWorkingInput} from './greenhouse-working-trial';
 import {greenhouseOperationInitial} from './greenhouse-operation';
 import {greenhouseCalibrationInitial,greenhouseCalibrationReason,greenhouseCalibrationSample,greenhouseCalibrationCapture,greenhouseCapturedReferences,type GreenhouseCalibration,type GreenhouseSoilReference} from './greenhouse-calibration';
 import {greenhousePumpCalibrationInitial,greenhousePumpCalibrationStart,greenhousePumpCalibrationStop,greenhousePumpCalibrationAdvance,greenhousePumpInputFromPose,type GreenhousePumpCalibration,type GreenhousePumpTrial} from './greenhouse-pump-calibration';
@@ -9,7 +9,6 @@ import {greenhouseReceiverPose} from './greenhouse-receiver-fitting';
 import {greenhouseReceiverAnimate,greenhouseReceiverTransitionStatus,type GreenhouseReceiverTransition} from './greenhouse-receiver-transition';
 import {greenhouseModelProgramInitial,greenhouseLoadModelProgram,type GreenhouseModelProgram,type GreenhouseProgramKind} from './greenhouse-programming';
 import {greenhousePhysicalCircuitInput} from './greenhouse-fitted-circuit';
-import {greenhouseCircuit} from './greenhouse-circuit';
 import {greenhouseTelemetryAdvance} from './greenhouse-network';
 export type GreenhouseLessonInput=Omit<GreenhouseWorkingInput,'program'>&{serviceOpening:number;soilSignal?:'external'|'model'};
 export type GreenhouseLesson={observation:GreenhouseSoilObservation;conditioning:GreenhouseSoilConditioning;roof:GreenhouseRoofAssembly;working:GreenhouseWorkingTrial;program:GreenhouseModelProgram;soil:GreenhouseCalibration;sample:GreenhouseSoilReference;pump:Omit<GreenhousePumpCalibration,'fluid'>;receiver:Omit<GreenhouseReceiverTransition,'fluid'>;reason:string|null};
@@ -33,23 +32,29 @@ export function greenhouseLessonLoad(s:GreenhouseLesson,i:GreenhouseLessonInput,
  const result=greenhouseLoadModelProgram(s.program,s.working.operation,{...physical(i),atMs:s.working.operation.fluid.clockMs},kind,greenhouseCapturedReferences(s.soil));
  return{...s,program:result.program,working:{...s.working,operation:result.operation},reason:result.reason};
 }
-function advanceInput(s:GreenhouseLesson,i:GreenhouseLessonInput,ms:number):GreenhouseLesson{
- const sourceReason=greenhouseLessonSourceReason(s,i.usbOn,i.loadOn);if(sourceReason)throw new Error(sourceReason);
+/** Physical fits, poses, program and source switches cannot change inside
+ * this synchronous frame. Rebuild all of them before the next public call. */
+function lessonFrame(s:GreenhouseLesson,i:GreenhouseLessonInput){
+ const reason=greenhouseLessonSourceReason(s,i.usbOn,i.loadOn);if(reason)throw new Error(reason);
+ const working=greenhouseWorkingFrame({...i,program:s.program}),soilReady=greenhouseLessonSoilReady(s,i);
+ return{working,soilReady,pump:greenhousePumpInputFromPose({...working.circuitInput,program:s.program.kind,flowMlPerSecond:i.physicalFlowMlPerSecond},greenhouseReceiverPose(s.receiver.receiverCursor)),conditioning:{...working.circuitInput,program:s.program.kind,plantSeated:soilReady,flowMlPerSecond:i.physicalFlowMlPerSecond}};
+}
+function advanceInput(s:GreenhouseLesson,i:GreenhouseLessonInput,ms:number,frame=lessonFrame(s,i)):GreenhouseLesson{
  let working:GreenhouseWorkingTrial,pump=s.pump,conditioning=s.conditioning;
  if(s.conditioning.mode!=='idle'){
-  const after=greenhouseSoilConditioningAdvance({...s.conditioning,remainderMs:s.working.remainderMs},s.working.operation.fluid,greenhouseLessonConditioningInput(s,i),ms),circuit=greenhouseCircuit(physical(i)),reset=greenhouseWorkingAdvance(s.working,{...i,program:s.program},0).operation;
+  const after=greenhouseSoilConditioningAdvance({...s.conditioning,remainderMs:s.working.remainderMs},s.working.operation.fluid,frame.conditioning,ms),circuit=frame.working.circuit,reset=frame.working.advance(s.working,0,i.soilAdc).operation;
   const operation={...reset,fluid:after.fluid,pumpPowered:after.state.powered,fanPowered:false,pumpPoweredMs:reset.pumpPoweredMs+after.state.poweredMs-s.conditioning.poweredMs};
   working={operation,remainderMs:after.state.remainderMs,telemetry:greenhouseTelemetryAdvance(s.working.telemetry,{fitting:i.network,host:i.host,logicPowered:circuit.logic,programLoaded:false,pageOpen:i.pageOpen,controller:operation.controller},ms)};conditioning=after.state;
  }else if(s.program.kind==='pump-calibration'){
-  const before=pumpState(s),after=greenhousePumpCalibrationAdvance({...before,remainderMs:s.working.remainderMs},pumpInput(s,i),ms),circuit=greenhouseCircuit(physical(i));
-  const reset=greenhouseWorkingAdvance(s.working,{...i,program:s.program},0).operation;
+  const before=pumpState(s),after=greenhousePumpCalibrationAdvance({...before,remainderMs:s.working.remainderMs},frame.pump,ms),circuit=frame.working.circuit;
+  const reset=frame.working.advance(s.working,0,i.soilAdc).operation;
   const operation={...reset,fluid:after.fluid,pumpPowered:after.powered,fanPowered:false,pumpPoweredMs:reset.pumpPoweredMs+after.poweredMs-before.poweredMs};
   const telemetry=greenhouseTelemetryAdvance(s.working.telemetry,{fitting:i.network,host:i.host,logicPowered:circuit.logic,programLoaded:false,pageOpen:i.pageOpen,controller:operation.controller},ms);
   working={operation,telemetry,remainderMs:after.remainderMs};pump=pumpRecord(after);
- }else working=greenhouseWorkingAdvance(s.working,{...i,program:s.program},ms);
- const sampleInput={...physical(i),program:s.program.kind==='calibration'?'calibration' as const:'none' as const,kind:s.sample,soilAdc:i.soilAdc,atMs:working.operation.fluid.clockMs};
+ }else working=frame.working.advance(s.working,ms,i.soilAdc);
+ const sampleInput={...frame.working.circuitInput,program:s.program.kind==='calibration'?'calibration' as const:'none' as const,kind:s.sample,soilAdc:i.soilAdc,atMs:working.operation.fluid.clockMs};
  let soil=s.soil;
- if(!greenhouseLessonSoilReady(s,i))soil={...soil,clockMs:working.operation.fluid.clockMs,readings:[]};
+ if(!frame.soilReady)soil={...soil,clockMs:working.operation.fluid.clockMs,readings:[]};
  else if(greenhouseCalibrationReason(sampleInput))soil=greenhouseCalibrationSample(soil,sampleInput);
  else for(let atMs=(Math.floor(s.working.operation.fluid.clockMs/250)+1)*250;atMs<=working.operation.fluid.clockMs;atMs+=250)soil=greenhouseCalibrationSample(soil,{...sampleInput,atMs});
  return{...s,working,pump,soil,conditioning};
@@ -100,7 +105,8 @@ export function greenhouseLessonAdvance(s:GreenhouseLesson,i:GreenhouseLessonInp
  if(i.soilSignal!=='model')return advanceInput(s,i,ms);
  if(!Number.isFinite(ms)||ms<0||!Number.isSafeInteger(Math.floor(ms)))throw new RangeError('Invalid model observation interval');
  const total=s.working.remainderMs+ms,steps=Math.floor(total+1e-9),remainderMs=Math.max(0,Math.round((total-steps)*1e9)/1e9);
- let next=advanceInput({...s,working:{...s.working,remainderMs:0}},greenhouseLessonObservedInput(s,i),0);
- for(let n=0;n<steps;n++){next=advanceInput(next,greenhouseLessonObservedInput(next,i),1);next={...next,observation:greenhouseSoilObservationTick(next.observation,next.working.operation.fluid.potMl)};}
+ const frame=lessonFrame(s,i);
+ let next=advanceInput({...s,working:{...s.working,remainderMs:0}},greenhouseLessonObservedInput(s,i),0,frame);
+ for(let n=0;n<steps;n++){next=advanceInput(next,greenhouseLessonObservedInput(next,i),1,frame);next={...next,observation:greenhouseSoilObservationTick(next.observation,next.working.operation.fluid.potMl)};}
  return{...next,working:{...next.working,remainderMs}};
 }
