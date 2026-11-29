@@ -1,0 +1,1113 @@
+{
+  "scope": "Original 211 guides. Phase 1 is the frozen original 150-guide cohort; Phase 2 is the other 61 guides. Publication changes do not redefine either cohort.",
+  "evidence": "Registration/publication inventory only. It does not prove visual quality, physical correctness or browser verification.",
+  "counts": {
+    "catalog": 211,
+    "publishedGuides": 150,
+    "registeredWorkshops": 84,
+    "phase1Cohort": 150,
+    "phase1Registered": 84,
+    "phase1AwaitingWorkshop": 66,
+    "phase2Cohort": 61,
+    "phase2Published": 0,
+    "phase2Registered": 0,
+    "phase2AwaitingWorkshop": 61,
+    "phase2Unpublished": 61
+  },
+  "registeredWorkshops": [
+    {
+      "id": "rover-project",
+      "title": "Obstacle-avoiding robotic car"
+    },
+    {
+      "id": "hand-project",
+      "title": "Tendon-driven robotic hand"
+    },
+    {
+      "id": "soil-observer",
+      "title": "Soil moisture detector"
+    },
+    {
+      "id": "home-project",
+      "title": "Room climate monitor"
+    },
+    {
+      "id": "ambient-light",
+      "title": "Automatic night light"
+    },
+    {
+      "id": "traffic-sequencer",
+      "title": "Miniature traffic signal"
+    },
+    {
+      "id": "button-indicator",
+      "title": "Push-button status panel"
+    },
+    {
+      "id": "mechanism-study",
+      "title": "Hand-cranked gear reducer"
+    },
+    {
+      "id": "desktop-arm",
+      "title": "Desktop servo arm"
+    },
+    {
+      "id": "vision-counter",
+      "title": "Camera object counter"
+    },
+    {
+      "id": "model-streetlight",
+      "title": "Model streetlight"
+    },
+    {
+      "id": "wardrobe-light",
+      "title": "Wardrobe light"
+    },
+    {
+      "id": "reading-corner-indicator",
+      "title": "Reading corner indicator"
+    },
+    {
+      "id": "greenhouse-shade-monitor",
+      "title": "Greenhouse shade monitor"
+    },
+    {
+      "id": "display-case-light",
+      "title": "Display case light"
+    },
+    {
+      "id": "stair-model-marker",
+      "title": "Stair model marker"
+    },
+    {
+      "id": "window-shadow-detector",
+      "title": "Window shadow detector"
+    },
+    {
+      "id": "school-diorama-night-mode",
+      "title": "School diorama night mode"
+    },
+    {
+      "id": "camping-model-lantern",
+      "title": "Camping model lantern"
+    },
+    {
+      "id": "tunnel-model-light",
+      "title": "Tunnel model light"
+    },
+    {
+      "id": "terrarium-temperature-flag",
+      "title": "Terrarium temperature flag"
+    },
+    {
+      "id": "desk-comfort-monitor",
+      "title": "Desk comfort monitor"
+    },
+    {
+      "id": "seed-tray-temperature-flag",
+      "title": "Seed tray temperature flag"
+    },
+    {
+      "id": "sunlit-window-monitor",
+      "title": "Sunlit window monitor"
+    },
+    {
+      "id": "model-incubator-temperature-alert",
+      "title": "Model incubator temperature alert"
+    },
+    {
+      "id": "aquarium-model-temperature-alert",
+      "title": "Aquarium model temperature alert"
+    },
+    {
+      "id": "solar-oven-model-monitor",
+      "title": "Solar oven model monitor"
+    },
+    {
+      "id": "vent-outlet-temperature-indicator",
+      "title": "Vent outlet temperature indicator"
+    },
+    {
+      "id": "cold-pack-warming-indicator",
+      "title": "Cold pack warming indicator"
+    },
+    {
+      "id": "equipment-enclosure-monitor",
+      "title": "Equipment enclosure monitor"
+    },
+    {
+      "id": "basil-pot-moisture-flag",
+      "title": "Basil pot moisture flag"
+    },
+    {
+      "id": "seedling-tray-moisture-check",
+      "title": "Seedling tray moisture check"
+    },
+    {
+      "id": "sandy-soil-calibration",
+      "title": "Sandy soil calibration"
+    },
+    {
+      "id": "clay-soil-calibration",
+      "title": "Clay soil calibration"
+    },
+    {
+      "id": "mulch-moisture-experiment",
+      "title": "Mulch moisture experiment"
+    },
+    {
+      "id": "drainage-bottle-experiment",
+      "title": "Drainage bottle experiment"
+    },
+    {
+      "id": "plant-pot-depth-comparison",
+      "title": "Plant pot depth comparison"
+    },
+    {
+      "id": "capillary-watering-model",
+      "title": "Capillary watering model"
+    },
+    {
+      "id": "soil-drying-timer-study",
+      "title": "Soil drying timer study"
+    },
+    {
+      "id": "window-box-comparison",
+      "title": "Window box comparison"
+    },
+    {
+      "id": "library-help-button",
+      "title": "Library help button"
+    },
+    {
+      "id": "quiz-desk-response-button",
+      "title": "Quiz desk response button"
+    },
+    {
+      "id": "model-doorbell-panel",
+      "title": "Model doorbell panel"
+    },
+    {
+      "id": "model-elevator-call-light",
+      "title": "Model elevator call light"
+    },
+    {
+      "id": "accessible-desk-switch",
+      "title": "Accessible desk switch"
+    },
+    {
+      "id": "model-crossing-request",
+      "title": "Model crossing request"
+    },
+    {
+      "id": "mailbox-test-flag",
+      "title": "Mailbox test flag"
+    },
+    {
+      "id": "drawer-closed-indicator",
+      "title": "Drawer closed indicator"
+    },
+    {
+      "id": "handheld-signal-paddle",
+      "title": "Handheld signal paddle"
+    },
+    {
+      "id": "game-controller-input-tester",
+      "title": "Game controller input tester"
+    },
+    {
+      "id": "model-parking-barrier",
+      "title": "Model parking barrier"
+    },
+    {
+      "id": "model-wind-vane-pointer",
+      "title": "Model wind vane pointer"
+    },
+    {
+      "id": "desktop-camera-pan-model",
+      "title": "Desktop camera pan model"
+    },
+    {
+      "id": "model-letter-sorter-flap",
+      "title": "Model letter sorter flap"
+    },
+    {
+      "id": "mini-drawbridge-model",
+      "title": "Mini drawbridge model"
+    },
+    {
+      "id": "cardboard-dial-gauge",
+      "title": "Cardboard dial gauge"
+    },
+    {
+      "id": "directory-1",
+      "title": "DIY Bluetooth-Controlled RC Car"
+    },
+    {
+      "id": "directory-2",
+      "title": "ESP32 Wi-Fi and Bluetooth-Controlled RC Car"
+    },
+    {
+      "id": "directory-3",
+      "title": "Arduino-Based Autonomous Fire-Fighting Robot"
+    },
+    {
+      "id": "directory-4",
+      "title": "Solar-Powered Floor-Cleaning Robot"
+    },
+    {
+      "id": "directory-5",
+      "title": "LiDAR Micro Drone with Proximity Sensing"
+    },
+    {
+      "id": "directory-6",
+      "title": "DIY Vacuum Cleaner Using a Recycled Plastic Bottle"
+    },
+    {
+      "id": "directory-7",
+      "title": "DIY Water Rocket Launcher"
+    },
+    {
+      "id": "directory-8",
+      "title": "Smart Flood Rescue and Early Warning System"
+    },
+    {
+      "id": "directory-9",
+      "title": "Smart Flood Monitoring and Automatic Flood Gate System"
+    },
+    {
+      "id": "directory-10",
+      "title": "AQUACLEAN IoT — River Waste Cleaning & Monitoring"
+    },
+    {
+      "id": "directory-11",
+      "title": "IoT-Based Smart Waste Bin Monitoring System"
+    },
+    {
+      "id": "directory-12",
+      "title": "IoT-Based Coal Mine Safety Monitoring and Alerting System"
+    },
+    {
+      "id": "directory-13",
+      "title": "Industrial IoT Safety Monitoring System"
+    },
+    {
+      "id": "directory-14",
+      "title": "Emergency Warning and Lighting System"
+    },
+    {
+      "id": "directory-15",
+      "title": "Weather Imaging CubeSat"
+    },
+    {
+      "id": "directory-16",
+      "title": "DIY Ultrasonic Radar System"
+    },
+    {
+      "id": "directory-17",
+      "title": "Automatic Railway Gate System"
+    },
+    {
+      "id": "directory-18",
+      "title": "DIY Automatic Street Light System"
+    },
+    {
+      "id": "directory-19",
+      "title": "Arduino Electronic Piano"
+    },
+    {
+      "id": "directory-20",
+      "title": "Electromagnet Crane Working Model"
+    },
+    {
+      "id": "directory-21",
+      "title": "Arduino Gas and Perfume Detection System (MQ-2)"
+    },
+    {
+      "id": "directory-22",
+      "title": "Rain Detector and Automatic Clothes Protection System"
+    },
+    {
+      "id": "directory-23",
+      "title": "RFID-Based Door Lock System"
+    },
+    {
+      "id": "directory-24",
+      "title": "Smart Digital School Bell"
+    },
+    {
+      "id": "directory-25",
+      "title": "Smart Traffic Light & Parking Systems"
+    },
+    {
+      "id": "directory-26",
+      "title": "Automatic Liquid Soap Dispenser"
+    },
+    {
+      "id": "directory-27",
+      "title": "Arduino Automatic Tap System"
+    },
+    {
+      "id": "directory-35",
+      "title": "Obstacle-avoiding car & 6-axis robotic arm"
+    }
+  ],
+  "phase1AwaitingWorkshop": [
+    {
+      "id": "directory-36",
+      "title": "Pick-and-place rover & Self-balancing robot"
+    },
+    {
+      "id": "directory-37",
+      "title": "Smart greenhouse system (IoT Smart Greenhouse Kit)"
+    },
+    {
+      "id": "directory-39",
+      "title": "Smart Door Lock project (Exhibition working model)"
+    },
+    {
+      "id": "directory-40",
+      "title": "Women safety device with GPS Tracking and alert"
+    },
+    {
+      "id": "directory-42",
+      "title": "3D printed custom enclosures and project packaging"
+    },
+    {
+      "id": "directory-43",
+      "title": "Raspberry Pi 5 advanced hardware prototyping"
+    },
+    {
+      "id": "directory-44",
+      "title": "Interactive detection systems (Radar, ultrasonic, RFID)"
+    },
+    {
+      "id": "directory-45",
+      "title": "Advanced micro-controller setups (ESP32-CAM, MPU6050)"
+    },
+    {
+      "id": "directory-46",
+      "title": "Automated AI content generation & publishing workflows"
+    },
+    {
+      "id": "directory-47",
+      "title": "Python apps for computer vision and predictive modeling"
+    },
+    {
+      "id": "directory-48",
+      "title": "Multi-tenant school ERP and CRM web applications"
+    },
+    {
+      "id": "directory-49",
+      "title": "Custom web dashboards integrated with AI pipelines"
+    },
+    {
+      "id": "directory-50",
+      "title": "NEP 2020 aligned STEM & robotics laboratory setups"
+    },
+    {
+      "id": "directory-51",
+      "title": "Swadeshi AI initiative models (Toshali Mela)"
+    },
+    {
+      "id": "directory-52",
+      "title": "Smart Home Automation using Arduino and Bluetooth"
+    },
+    {
+      "id": "directory-53",
+      "title": "Gesture-Controlled Robot Using Arduino"
+    },
+    {
+      "id": "directory-54",
+      "title": "Smart Water Level Monitoring and Automatic Pump Control"
+    },
+    {
+      "id": "directory-55",
+      "title": "Arduino based Snake Robot Controlled via Android"
+    },
+    {
+      "id": "directory-56",
+      "title": "Arduino Based System To Measure Solar Power"
+    },
+    {
+      "id": "directory-58",
+      "title": "Fingerprint Based Bank Locker System"
+    },
+    {
+      "id": "directory-59",
+      "title": "Wearable Oscilloscope Smart Watch Arduino Nano"
+    },
+    {
+      "id": "directory-60",
+      "title": "Dual Axis Solar Tracking System with Weather Sensor"
+    },
+    {
+      "id": "directory-61",
+      "title": "Advanced Automatic Self-Car Parking"
+    },
+    {
+      "id": "directory-63",
+      "title": "Animatronic Hand mimicking human gestures"
+    },
+    {
+      "id": "directory-64",
+      "title": "Robotic Arm controlled via Bluetooth"
+    },
+    {
+      "id": "directory-65",
+      "title": "Smart energy meter using GSM and Arduino"
+    },
+    {
+      "id": "directory-66",
+      "title": "Automatic solar tracker using sensors"
+    },
+    {
+      "id": "directory-67",
+      "title": "GPS and GSM based location tracker"
+    },
+    {
+      "id": "directory-75",
+      "title": "Motion Controlled Pick & Place Obstacle Avoider Robot"
+    },
+    {
+      "id": "directory-76",
+      "title": "Smart Room Temperature Controller"
+    },
+    {
+      "id": "directory-77",
+      "title": "Autonomous Line Following Robot"
+    },
+    {
+      "id": "directory-78",
+      "title": "Bluetooth Gamepad for Android Gaming"
+    },
+    {
+      "id": "directory-79",
+      "title": "Smart Vehicle Headlight Auto Switching"
+    },
+    {
+      "id": "directory-80",
+      "title": "Contactless Gesture Controlled Study Lamp"
+    },
+    {
+      "id": "directory-81",
+      "title": "4 Slot Coin Operated Cola Vending Machine"
+    },
+    {
+      "id": "directory-82",
+      "title": "Waste and Garbage Recycling Vending Machine"
+    },
+    {
+      "id": "directory-84",
+      "title": "Women Safety Night Patrolling Robot"
+    },
+    {
+      "id": "directory-85",
+      "title": "Wireless Red Signal Alerting For Trains"
+    },
+    {
+      "id": "directory-86",
+      "title": "Voice Controlled Robotic Vehicle"
+    },
+    {
+      "id": "directory-87",
+      "title": "IR Wireless Underwater Communication System"
+    },
+    {
+      "id": "directory-88",
+      "title": "Advanced Footstep Power Generation System using RFID"
+    },
+    {
+      "id": "directory-89",
+      "title": "Prepaid Energy Meter With Theft Detection"
+    },
+    {
+      "id": "directory-90",
+      "title": "Programmable Omni Direction Robotic Arm Vehicle"
+    },
+    {
+      "id": "directory-91",
+      "title": "Smart Follower Shopping Trolley"
+    },
+    {
+      "id": "directory-92",
+      "title": "Earthquake Monitor with Alerting using Arduino"
+    },
+    {
+      "id": "directory-93",
+      "title": "Indoor Farming Hydroponic Plant Grow Chamber"
+    },
+    {
+      "id": "directory-94",
+      "title": "Fingerprint Vehicle Starter Project"
+    },
+    {
+      "id": "directory-95",
+      "title": "Multi Robot Coordination For Swarm Robotics"
+    },
+    {
+      "id": "directory-96",
+      "title": "IoT-Based Smart Home Automation Using ESP32"
+    },
+    {
+      "id": "directory-97",
+      "title": "ESP32-CAM-Based Smart Security and Surveillance System"
+    },
+    {
+      "id": "directory-98",
+      "title": "Face Recognition-Based Attendance System"
+    },
+    {
+      "id": "directory-99",
+      "title": "Voice-Controlled Home Automation Using ESP32"
+    },
+    {
+      "id": "directory-100",
+      "title": "IoT Fruit Sweetness Prediction System (ML & Flask)"
+    },
+    {
+      "id": "directory-101",
+      "title": "Blockchain-based e-voting system & organic agriculture"
+    },
+    {
+      "id": "directory-102",
+      "title": "Smart stand-up wheelchair using Raspberry Pi & RF"
+    },
+    {
+      "id": "directory-103",
+      "title": "Face Recognition Door Lock System Using Raspberry Pi"
+    },
+    {
+      "id": "directory-104",
+      "title": "IOT Garbage Monitoring Using Raspberry Pi"
+    },
+    {
+      "id": "directory-105",
+      "title": "Object Tracker & Follower Robot Using Raspberry Pi"
+    },
+    {
+      "id": "directory-106",
+      "title": "Voice Based Hot Cold-Water Dispenser System (Ras Pi)"
+    },
+    {
+      "id": "directory-107",
+      "title": "Web app job portal for freelancers in the IT sector"
+    },
+    {
+      "id": "directory-108",
+      "title": "Data analysis to improve public transport routes"
+    },
+    {
+      "id": "directory-109",
+      "title": "AI tool to detect phone user demographics"
+    },
+    {
+      "id": "directory-110",
+      "title": "Chat application with end-to-end encryption"
+    },
+    {
+      "id": "directory-111",
+      "title": "Social media trend analysis for stock market prediction"
+    },
+    {
+      "id": "directory-112",
+      "title": "Machine learning prediction app for customer attrition"
+    },
+    {
+      "id": "directory-113",
+      "title": "AI early prediction of forest fires using satellite imagery"
+    }
+  ],
+  "phase2AwaitingWorkshop": [
+    {
+      "id": "greenhouse-vent-model",
+      "title": "Greenhouse vent model"
+    },
+    {
+      "id": "puppet-head-turn",
+      "title": "Puppet head turn"
+    },
+    {
+      "id": "model-train-signal-arm",
+      "title": "Model train signal arm"
+    },
+    {
+      "id": "classroom-quiz-pointer",
+      "title": "Classroom quiz pointer"
+    },
+    {
+      "id": "parking-bay-stop-test",
+      "title": "Parking bay stop test"
+    },
+    {
+      "id": "tabletop-delivery-dock",
+      "title": "Tabletop delivery dock"
+    },
+    {
+      "id": "corridor-clearance-test",
+      "title": "Corridor clearance test"
+    },
+    {
+      "id": "museum-exhibit-boundary-model",
+      "title": "Museum exhibit boundary model"
+    },
+    {
+      "id": "model-warehouse-aisle-stop",
+      "title": "Model warehouse aisle stop"
+    },
+    {
+      "id": "reflective-surface-comparison",
+      "title": "Reflective surface comparison"
+    },
+    {
+      "id": "rover-slow-approach-study",
+      "title": "Rover slow approach study"
+    },
+    {
+      "id": "model-garage-approach",
+      "title": "Model garage approach"
+    },
+    {
+      "id": "sensor-mounting-height-trial",
+      "title": "Sensor mounting height trial"
+    },
+    {
+      "id": "missing-echo-rover-test",
+      "title": "Missing echo rover test"
+    },
+    {
+      "id": "gear-reduction-demonstration",
+      "title": "Gear reduction demonstration"
+    },
+    {
+      "id": "model-winch-gearbox",
+      "title": "Model winch gearbox"
+    },
+    {
+      "id": "rotating-display-gearbox",
+      "title": "Rotating display gearbox"
+    },
+    {
+      "id": "model-clock-train",
+      "title": "Model clock train"
+    },
+    {
+      "id": "hand-cranked-fan-transmission",
+      "title": "Hand-cranked fan transmission"
+    },
+    {
+      "id": "gear-direction-demonstrator",
+      "title": "Gear direction demonstrator"
+    },
+    {
+      "id": "model-conveyor-gearing",
+      "title": "Model conveyor gearing"
+    },
+    {
+      "id": "gear-backlash-investigation",
+      "title": "Gear backlash investigation"
+    },
+    {
+      "id": "model-turntable-speed-reducer",
+      "title": "Model turntable speed reducer"
+    },
+    {
+      "id": "gear-ratio-comparison-bench",
+      "title": "Gear ratio comparison bench"
+    },
+    {
+      "id": "bottle-cap-counter",
+      "title": "Bottle cap counter"
+    },
+    {
+      "id": "domino-counter",
+      "title": "Domino counter"
+    },
+    {
+      "id": "paper-disk-counter",
+      "title": "Paper disk counter"
+    },
+    {
+      "id": "model-tray-inspection",
+      "title": "Model tray inspection"
+    },
+    {
+      "id": "shape-separation-test",
+      "title": "Shape separation test"
+    },
+    {
+      "id": "lighting-variation-test",
+      "title": "Lighting variation test"
+    },
+    {
+      "id": "bright-background-false-alarm",
+      "title": "Bright background false alarm"
+    },
+    {
+      "id": "pencil-eraser-counter",
+      "title": "Pencil eraser counter"
+    },
+    {
+      "id": "size-filter-investigation",
+      "title": "Size filter investigation"
+    },
+    {
+      "id": "camera-crop-counter",
+      "title": "Camera crop counter"
+    },
+    {
+      "id": "model-road-junction",
+      "title": "Model road junction"
+    },
+    {
+      "id": "classroom-activity-timer",
+      "title": "Classroom activity timer"
+    },
+    {
+      "id": "model-railway-crossing-signal",
+      "title": "Model railway crossing signal"
+    },
+    {
+      "id": "assembly-line-station-signal",
+      "title": "Assembly line station signal"
+    },
+    {
+      "id": "model-car-wash-signal",
+      "title": "Model car wash signal"
+    },
+    {
+      "id": "model-delivery-bay-indicator",
+      "title": "Model delivery bay indicator"
+    },
+    {
+      "id": "practice-reaction-timer",
+      "title": "Practice reaction timer"
+    },
+    {
+      "id": "model-airport-boarding-signal",
+      "title": "Model airport boarding signal"
+    },
+    {
+      "id": "museum-exhibit-turn-timer",
+      "title": "Museum exhibit turn timer"
+    },
+    {
+      "id": "traffic-phase-tuning-study",
+      "title": "Traffic phase tuning study"
+    },
+    {
+      "id": "paper-finger-hinge",
+      "title": "Paper finger hinge"
+    },
+    {
+      "id": "two-joint-tendon-finger",
+      "title": "Two-joint tendon finger"
+    },
+    {
+      "id": "elastic-return-experiment",
+      "title": "Elastic return experiment"
+    },
+    {
+      "id": "finger-travel-limit-study",
+      "title": "Finger travel limit study"
+    },
+    {
+      "id": "paper-token-gripper",
+      "title": "Paper token gripper"
+    },
+    {
+      "id": "servo-horn-leverage-study",
+      "title": "Servo horn leverage study"
+    },
+    {
+      "id": "tendon-guide-friction-study",
+      "title": "Tendon guide friction study"
+    },
+    {
+      "id": "open-hand-position-marker",
+      "title": "Open-hand position marker"
+    },
+    {
+      "id": "finger-repeatability-test",
+      "title": "Finger repeatability test"
+    },
+    {
+      "id": "tendon-slack-test",
+      "title": "Tendon slack test"
+    },
+    {
+      "id": "directory-38",
+      "title": "Air quality monitor & RoboGenius 20-in-1 Master Kit"
+    },
+    {
+      "id": "directory-41",
+      "title": "Innovative ceiling fan based suicide prevention system"
+    },
+    {
+      "id": "directory-57",
+      "title": "Arduino Covid Disinfection Box"
+    },
+    {
+      "id": "directory-62",
+      "title": "DIY Ventilator using Arduino"
+    },
+    {
+      "id": "directory-73",
+      "title": "Sun Tracking Solar Panel & DIY Tricopter Selfie Drone"
+    },
+    {
+      "id": "directory-74",
+      "title": "Smart Solar Grass Cutter With Lawn Coverage"
+    },
+    {
+      "id": "directory-83",
+      "title": "Auto Temperature Detector for Entrance Safety"
+    }
+  ],
+  "phase2Unpublished": [
+    {
+      "id": "greenhouse-vent-model",
+      "title": "Greenhouse vent model"
+    },
+    {
+      "id": "puppet-head-turn",
+      "title": "Puppet head turn"
+    },
+    {
+      "id": "model-train-signal-arm",
+      "title": "Model train signal arm"
+    },
+    {
+      "id": "classroom-quiz-pointer",
+      "title": "Classroom quiz pointer"
+    },
+    {
+      "id": "parking-bay-stop-test",
+      "title": "Parking bay stop test"
+    },
+    {
+      "id": "tabletop-delivery-dock",
+      "title": "Tabletop delivery dock"
+    },
+    {
+      "id": "corridor-clearance-test",
+      "title": "Corridor clearance test"
+    },
+    {
+      "id": "museum-exhibit-boundary-model",
+      "title": "Museum exhibit boundary model"
+    },
+    {
+      "id": "model-warehouse-aisle-stop",
+      "title": "Model warehouse aisle stop"
+    },
+    {
+      "id": "reflective-surface-comparison",
+      "title": "Reflective surface comparison"
+    },
+    {
+      "id": "rover-slow-approach-study",
+      "title": "Rover slow approach study"
+    },
+    {
+      "id": "model-garage-approach",
+      "title": "Model garage approach"
+    },
+    {
+      "id": "sensor-mounting-height-trial",
+      "title": "Sensor mounting height trial"
+    },
+    {
+      "id": "missing-echo-rover-test",
+      "title": "Missing echo rover test"
+    },
+    {
+      "id": "gear-reduction-demonstration",
+      "title": "Gear reduction demonstration"
+    },
+    {
+      "id": "model-winch-gearbox",
+      "title": "Model winch gearbox"
+    },
+    {
+      "id": "rotating-display-gearbox",
+      "title": "Rotating display gearbox"
+    },
+    {
+      "id": "model-clock-train",
+      "title": "Model clock train"
+    },
+    {
+      "id": "hand-cranked-fan-transmission",
+      "title": "Hand-cranked fan transmission"
+    },
+    {
+      "id": "gear-direction-demonstrator",
+      "title": "Gear direction demonstrator"
+    },
+    {
+      "id": "model-conveyor-gearing",
+      "title": "Model conveyor gearing"
+    },
+    {
+      "id": "gear-backlash-investigation",
+      "title": "Gear backlash investigation"
+    },
+    {
+      "id": "model-turntable-speed-reducer",
+      "title": "Model turntable speed reducer"
+    },
+    {
+      "id": "gear-ratio-comparison-bench",
+      "title": "Gear ratio comparison bench"
+    },
+    {
+      "id": "bottle-cap-counter",
+      "title": "Bottle cap counter"
+    },
+    {
+      "id": "domino-counter",
+      "title": "Domino counter"
+    },
+    {
+      "id": "paper-disk-counter",
+      "title": "Paper disk counter"
+    },
+    {
+      "id": "model-tray-inspection",
+      "title": "Model tray inspection"
+    },
+    {
+      "id": "shape-separation-test",
+      "title": "Shape separation test"
+    },
+    {
+      "id": "lighting-variation-test",
+      "title": "Lighting variation test"
+    },
+    {
+      "id": "bright-background-false-alarm",
+      "title": "Bright background false alarm"
+    },
+    {
+      "id": "pencil-eraser-counter",
+      "title": "Pencil eraser counter"
+    },
+    {
+      "id": "size-filter-investigation",
+      "title": "Size filter investigation"
+    },
+    {
+      "id": "camera-crop-counter",
+      "title": "Camera crop counter"
+    },
+    {
+      "id": "model-road-junction",
+      "title": "Model road junction"
+    },
+    {
+      "id": "classroom-activity-timer",
+      "title": "Classroom activity timer"
+    },
+    {
+      "id": "model-railway-crossing-signal",
+      "title": "Model railway crossing signal"
+    },
+    {
+      "id": "assembly-line-station-signal",
+      "title": "Assembly line station signal"
+    },
+    {
+      "id": "model-car-wash-signal",
+      "title": "Model car wash signal"
+    },
+    {
+      "id": "model-delivery-bay-indicator",
+      "title": "Model delivery bay indicator"
+    },
+    {
+      "id": "practice-reaction-timer",
+      "title": "Practice reaction timer"
+    },
+    {
+      "id": "model-airport-boarding-signal",
+      "title": "Model airport boarding signal"
+    },
+    {
+      "id": "museum-exhibit-turn-timer",
+      "title": "Museum exhibit turn timer"
+    },
+    {
+      "id": "traffic-phase-tuning-study",
+      "title": "Traffic phase tuning study"
+    },
+    {
+      "id": "paper-finger-hinge",
+      "title": "Paper finger hinge"
+    },
+    {
+      "id": "two-joint-tendon-finger",
+      "title": "Two-joint tendon finger"
+    },
+    {
+      "id": "elastic-return-experiment",
+      "title": "Elastic return experiment"
+    },
+    {
+      "id": "finger-travel-limit-study",
+      "title": "Finger travel limit study"
+    },
+    {
+      "id": "paper-token-gripper",
+      "title": "Paper token gripper"
+    },
+    {
+      "id": "servo-horn-leverage-study",
+      "title": "Servo horn leverage study"
+    },
+    {
+      "id": "tendon-guide-friction-study",
+      "title": "Tendon guide friction study"
+    },
+    {
+      "id": "open-hand-position-marker",
+      "title": "Open-hand position marker"
+    },
+    {
+      "id": "finger-repeatability-test",
+      "title": "Finger repeatability test"
+    },
+    {
+      "id": "tendon-slack-test",
+      "title": "Tendon slack test"
+    },
+    {
+      "id": "directory-38",
+      "title": "Air quality monitor & RoboGenius 20-in-1 Master Kit"
+    },
+    {
+      "id": "directory-41",
+      "title": "Innovative ceiling fan based suicide prevention system"
+    },
+    {
+      "id": "directory-57",
+      "title": "Arduino Covid Disinfection Box"
+    },
+    {
+      "id": "directory-62",
+      "title": "DIY Ventilator using Arduino"
+    },
+    {
+      "id": "directory-73",
+      "title": "Sun Tracking Solar Panel & DIY Tricopter Selfie Drone"
+    },
+    {
+      "id": "directory-74",
+      "title": "Smart Solar Grass Cutter With Lawn Coverage"
+    },
+    {
+      "id": "directory-83",
+      "title": "Auto Temperature Detector for Entrance Safety"
+    }
+  ]
+}
