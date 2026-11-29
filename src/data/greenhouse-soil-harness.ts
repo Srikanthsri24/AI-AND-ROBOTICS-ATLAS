@@ -36,7 +36,7 @@ export function greenhouseSoilSource(channel:GreenhouseSoilChannel,plug:number,p
  const front=smooth(pose.dressing/.5),gather=smooth((pose.dressing-.5)/.5),back=smooth((t-.24)/.12),laneX=50+35*front+60*gather;
  const guide=(a:GreenhousePoint,b:GreenhousePoint,bow=false)=>new Vector3(...a).lerp(new Vector3(...b),t).add(new Vector3(0,bow?25*Math.sin(Math.PI*t):0,0)).toArray()as GreenhousePoint;
  const leg=((24.4-pose.withdrawal)*(1-front)+26*front)*(1-back)+18*back,first=start.clone().addScaledVector(rear,leg),low=126-4*front;
- const rise=smooth(t/.12),upper=low+(238-low)*smooth(t/.35)-18*Math.sin(Math.PI*t);first.y=low*(1-rise)+(p.y+18)*rise;
+ const rise=smooth(t/.12),upper=low+(238-low)*smooth(t/.35)-18*Math.sin(Math.PI*t);first.y=low*(1-rise)+Math.min(242,p.y+18)*rise;
  // Gather the bundle on the front side of the delivery hose before lifting.
  // Only move it rearward once the upper route is above the plant crown.
  const laneZ=(80+26*front)*(1-back)-20*back,spine=greenhouseRoundedPath([start.toArray()as GreenhousePoint,...(parkLoose?[start.clone().addScaledVector(rear,4).toArray()as GreenhousePoint]:[]),first.toArray()as GreenhousePoint,[laneX+(145-laneX)*t,upper,laneZ],guide([laneX,150+6*front,laneZ],[45,238,laneZ],true),guide([50-24*front,150,-20],[45,150,-20]),[0,150,-20]]);

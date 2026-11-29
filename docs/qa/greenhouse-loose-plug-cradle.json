@@ -148,5 +148,34 @@
       "Repeat dense supported-probe and receiver paths against corrected cable",
       "Final canonical workflow, mechanical installation and production registration"
     ]
+  },
+  "roofClearanceFollowup": {
+    "sourceSha256": {
+      "src/data/greenhouse-soil-harness.ts": "9a4b270916a1d82badc4726d62f59435386337dfa518ca10ecdd796ecf85d69e"
+    },
+    "correctedFailure": "The retained-end sweep found the ground lead crossing the roof at plug phase 0.21875. The carried rear bend is capped at 242 mm.",
+    "verified": {
+      "fullSceneParkingPhases": [
+        0.1875,
+        0.203125,
+        0.21875,
+        0.234375,
+        0.25
+      ],
+      "command": "node scripts/inspect-greenhouse-probe-parking.cjs --phases=0.1875,0.203125,0.21875,0.234375,0.25",
+      "cableRegressionTests": 5,
+      "sourceEndChannelCombinations": 2610,
+      "supportedProbePath": {
+        "command": "node scripts/inspect-greenhouse-probe-rest.cjs --geometry-only",
+        "positions": 649,
+        "minimumDryCircuitYmm": 101.63272543316853,
+        "receiverCradleSweptSegments": 12
+      }
+    },
+    "pending": [
+      "Full corrected 33-position retained-end sweep",
+      "Full receiver geometry repeat",
+      "Shared wiring/commissioning integration and final installation workflow"
+    ]
   }
 }
