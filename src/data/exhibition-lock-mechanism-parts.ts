@@ -2,6 +2,7 @@ import {exhibitKeypadPins} from './exhibition-lock-electronics';
 import {keypadKeys} from './exhibition-lock';
 export const exhibitMechanismParts=[
  ...[
+ ...[0,1].map(i=>['servo-mount-screw-'+i,(i?'Right':'Left')+' servo mounting screw','Passes through the servo flange, bracket and aligned bored standoff. With both power sources off and the rod removed, inspect the axial withdrawal and screw rotation. The bracket supports the case while the screws are inspected.']),
  ['base','Plywood exhibition base','Supports a tabletop door, its jamb and the separate keypad panel. This is an educational mechanism, not a building security product.'],
  ['frame','Fixed door frame & keypad panel','Keeps the servo and bolt guide on the fixed jamb while the door and its strike move together.'],
  ['door','Hinged model door','Moves by hand only after the actual bolt tip clears the moving strike. An electronic release command alone does not move a stalled or unpowered bolt.'],
