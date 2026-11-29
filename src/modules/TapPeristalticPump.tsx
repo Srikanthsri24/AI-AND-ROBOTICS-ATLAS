@@ -2,7 +2,7 @@ import {useEffect,useMemo,useLayoutEffect} from 'react';
 import type {ThreeEvent} from '@react-three/fiber';
 import {BufferGeometry,Float32BufferAttribute,Shape,Path} from 'three';
 import {tapRollerCenters,tapTubePoint,tapTubeLeadPoint} from '../data/tap-peristaltic-geometry';
-type Props={phase?:number;cutaway?:boolean;selected:string;choose:(id:string)=>void};
+type Props={phase?:number;cutaway?:boolean;selected:string;choose:(id:string)=>void;partPrefix?:string};
 export const tapPumpParts=[
  ['tap-pump-can','DC motor','Turns the pump rotor when the MOSFET completes the motor circuit. Its two terminals connect to driver OUT+ and OUT−.'],
  ['tap-pump-head','Pump housing','Holds the tube against a fixed circular track. The liquid stays inside the silicone tube, away from the motor.'],
@@ -26,7 +26,7 @@ function tubeGeometry(phase:number,side?:-1|1){
 }
 function updateTubeGeometry(g:BufferGeometry,phase:number,side?:-1|1){const positions=g.getAttribute('position'),rings=side?49:145,sides=24;let n=0;for(let layer=0;layer<2;layer++)for(let i=0;i<rings;i++)for(let j=0;j<=sides;j++){const p=side?tapTubeLeadPoint(side,i/(rings-1),j/sides*2*Math.PI,phase,layer===1):tapTubePoint(-3*Math.PI/4+i/(rings-1)*3*Math.PI/2,j/sides*2*Math.PI,phase,layer===1);positions.setXYZ(n++,...p);}positions.needsUpdate=true;g.computeVertexNormals();g.computeBoundingBox();g.computeBoundingSphere();}
 const fixedExtrusions=[{depth:3,bevelEnabled:false},{depth:13,bevelEnabled:false}];
-export default function TapPeristalticPump({phase=0,cutaway=false,selected,choose}:Props){
+export default function TapPeristalticPump({phase=0,cutaway=false,selected,choose,partPrefix='tap-'}:Props){
  const tube=useMemo(()=>tubeGeometry(0),[]),inlet=useMemo(()=>tubeGeometry(0,-1),[]),outlet=useMemo(()=>tubeGeometry(0,1),[]);
  useLayoutEffect(()=>{updateTubeGeometry(tube,phase);updateTubeGeometry(inlet,phase,-1);updateTubeGeometry(outlet,phase,1);},[tube,inlet,outlet,phase]);
  useEffect(()=>()=>{tube.dispose();inlet.dispose();outlet.dispose();},[tube,inlet,outlet]);
@@ -35,30 +35,31 @@ export default function TapPeristalticPump({phase=0,cutaway=false,selected,choos
   const ranges=cutaway?[[0,135],[170,180]]:[[-180,-170],[-135,135],[170,180]];
   return ranges.map(([start,end])=>{const shape=new Shape(),steps=Math.ceil((end-start)/3);for(let i=0;i<=steps;i++){const a=(start+(end-start)*i/steps)*Math.PI/180,x=23*Math.sin(a),y=23*Math.cos(a);if(i===0)shape.moveTo(x,y);else shape.lineTo(x,y);}for(let i=steps;i>=0;i--){const a=(start+(end-start)*i/steps)*Math.PI/180;shape.lineTo(20*Math.sin(a),20*Math.cos(a));}shape.closePath();return shape;});
  },[cutaway]);
- const event=(id:string)=>(e:ThreeEvent<MouseEvent>)=>{e.stopPropagation();choose(id);};
- const mat=(id:string,color:string,metalness=.1)=>({color:selected===id?'#c4a2ff':color,metalness,roughness:.35,emissive:selected===id?'#6e3ab5':'#000000',emissiveIntensity:selected===id?.35:0});
+ const scoped=(id:string)=>partPrefix+id.slice('tap-'.length);
+ const event=(id:string)=>(e:ThreeEvent<MouseEvent>)=>{e.stopPropagation();choose(scoped(id));};
+ const mat=(id:string,color:string,metalness=.1)=>({color:selected===scoped(id)?'#c4a2ff':color,metalness,roughness:.35,emissive:selected===scoped(id)?'#6e3ab5':'#000000',emissiveIntensity:selected===scoped(id)?.35:0});
  // All meshes use mm; parent workbench applies the shared 0.01 scale.
- return <group name="tap-peristaltic-pump">
-  <group name="tap-pump-can" userData={{partId:"tap-pump-can"}} onClick={event('tap-pump-can')}>
+ return <group name={scoped('tap-peristaltic-pump')}>
+  <group name={scoped('tap-pump-can')} userData={{partId:scoped('tap-pump-can')}} onClick={event('tap-pump-can')}>
    <mesh position={[0,0,-36.9]} rotation={[Math.PI/2,0,0]}><cylinderGeometry args={[13.9,13.9,45.8,64]}/><meshStandardMaterial {...mat('tap-pump-can','#b8bdc4',.8)}/></mesh>
    <mesh position={[0,0,-29]} rotation={[Math.PI/2,0,0]}><cylinderGeometry args={[14.02,14.02,24,64]}/><meshStandardMaterial {...mat('tap-pump-can','#f0f1ec')}/></mesh>
    {Array.from({length:10},(_,i)=><mesh key={i} position={[13.98*Math.sin(i*.32-1.44),13.98*Math.cos(i*.32-1.44),-28]} rotation={[0,0,-(i*.32-1.44)]}><boxGeometry args={[1.3,.35,12]}/><meshStandardMaterial {...mat('tap-pump-can','#222735')}/></mesh>)}
   </group>
-  <mesh name="tap-pump-mount" userData={{partId:"tap-pump-mount"}} position={[0,0,-12]} onClick={event('tap-pump-mount')}><extrudeGeometry args={[flange,fixedExtrusions[0]]}/><meshStandardMaterial {...mat('tap-pump-mount','#171b24')}/></mesh>
-  <group name="tap-pump-head" userData={{partId:"tap-pump-head"}} onClick={event('tap-pump-head')}>
+  <mesh name={scoped('tap-pump-mount')} userData={{partId:scoped('tap-pump-mount')}} position={[0,0,-12]} onClick={event('tap-pump-mount')}><extrudeGeometry args={[flange,fixedExtrusions[0]]}/><meshStandardMaterial {...mat('tap-pump-mount','#171b24')}/></mesh>
+  <group name={scoped('tap-pump-head')} userData={{partId:scoped('tap-pump-head')}} onClick={event('tap-pump-head')}>
    <mesh position={[0,0,-7.5]} rotation={[Math.PI/2,0,0]}><cylinderGeometry args={[23,23,1,72]}/><meshStandardMaterial {...mat('tap-pump-head','#131722')}/></mesh>
    {shell.map((shape,i)=><mesh key={i} position={[0,0,-7]}><extrudeGeometry args={[shape,fixedExtrusions[1]]}/><meshStandardMaterial {...mat('tap-pump-head','#202532')}/></mesh>)}
    <mesh position={[0,0,-11]} rotation={[Math.PI/2,0,0]}><cylinderGeometry args={[10,10,6,48]}/><meshStandardMaterial {...mat('tap-pump-head','#202532')}/></mesh>
   </group>
-  <group name="tap-pump-rotor" userData={{partId:"tap-pump-rotor"}} rotation={[0,0,-phase]} onClick={event('tap-pump-rotor')}>
+  <group name={scoped('tap-pump-rotor')} userData={{partId:scoped('tap-pump-rotor')}} rotation={[0,0,-phase]} onClick={event('tap-pump-rotor')}>
    <mesh position={[0,0,-6.3]} rotation={[Math.PI/2,0,0]}><cylinderGeometry args={[15,15,1,48]}/><meshStandardMaterial {...mat('tap-pump-rotor','#e2e3da')}/></mesh>
    <mesh position={[0,0,-4.3]} rotation={[Math.PI/2,0,0]}><cylinderGeometry args={[3,3,3,32]}/><meshStandardMaterial {...mat('tap-pump-rotor','#a0a8b3',.8)}/></mesh>
   </group>
-  <group name="tap-pump-rollers" userData={{partId:"tap-pump-rollers"}} onClick={event('tap-pump-rollers')}>{tapRollerCenters(phase).map(([x,y],i)=><group key={i} position={[x,y,0]}><mesh position={[0,0,-.7]} rotation={[Math.PI/2,0,0]}><cylinderGeometry args={[1.3,1.3,11.2,24]}/><meshStandardMaterial {...mat('tap-pump-rollers','#939aa5',.85)}/></mesh><mesh rotation={[Math.PI/2,0,0]}><cylinderGeometry args={[5,5,9,40]}/><meshStandardMaterial {...mat('tap-pump-rollers','#ece8dc')}/></mesh><mesh position={[0,0,4.7]} rotation={[Math.PI/2,0,0]}><cylinderGeometry args={[1.3,1.3,.4,24]}/><meshStandardMaterial {...mat('tap-pump-rollers','#939aa5',.85)}/></mesh></group>)}</group>
-  <mesh name="tap-pump-tube" userData={{partId:"tap-pump-tube"}} geometry={tube} onClick={event('tap-pump-tube')}><meshStandardMaterial {...mat('tap-pump-tube','#e4eff0')} transparent opacity={.82} side={2}/></mesh>
-  <mesh name="tap-pump-inlet" userData={{partId:'tap-pump-inlet'}} geometry={inlet} onClick={event('tap-pump-inlet')}><meshStandardMaterial {...mat('tap-pump-inlet','#e4eff0')} transparent opacity={.82} side={2}/></mesh>
-  <mesh name="tap-pump-outlet" userData={{partId:'tap-pump-outlet'}} geometry={outlet} onClick={event('tap-pump-outlet')}><meshStandardMaterial {...mat('tap-pump-outlet','#e4eff0')} transparent opacity={.82} side={2}/></mesh>
-  {!cutaway&&<mesh name="tap-pump-cover" userData={{partId:"tap-pump-cover"}} position={[0,0,6.25]} rotation={[Math.PI/2,0,0]} onClick={event('tap-pump-cover')}><cylinderGeometry args={[23,23,1.5,72]}/><meshStandardMaterial {...mat('tap-pump-cover','#161b24')}/></mesh>}
-  {[-1,1].map((side)=><mesh key={side} name={side===1?'tap-pump-positive':'tap-pump-negative'} userData={{partId:side===1?'tap-pump-positive':'tap-pump-negative'}} position={[side*7,0,-62]} onClick={event(side===1?'tap-pump-positive':'tap-pump-negative')}><boxGeometry args={[3,.6,4.4]}/><meshStandardMaterial {...mat(side===1?'tap-pump-positive':'tap-pump-negative',side===1?'#c95c48':'#a5aab3',.75)}/></mesh>)}
+  <group name={scoped('tap-pump-rollers')} userData={{partId:scoped('tap-pump-rollers')}} onClick={event('tap-pump-rollers')}>{tapRollerCenters(phase).map(([x,y],i)=><group key={i} position={[x,y,0]}><mesh position={[0,0,-.7]} rotation={[Math.PI/2,0,0]}><cylinderGeometry args={[1.3,1.3,11.2,24]}/><meshStandardMaterial {...mat('tap-pump-rollers','#939aa5',.85)}/></mesh><mesh rotation={[Math.PI/2,0,0]}><cylinderGeometry args={[5,5,9,40]}/><meshStandardMaterial {...mat('tap-pump-rollers','#ece8dc')}/></mesh><mesh position={[0,0,4.7]} rotation={[Math.PI/2,0,0]}><cylinderGeometry args={[1.3,1.3,.4,24]}/><meshStandardMaterial {...mat('tap-pump-rollers','#939aa5',.85)}/></mesh></group>)}</group>
+  <mesh name={scoped('tap-pump-tube')} userData={{partId:scoped('tap-pump-tube')}} geometry={tube} onClick={event('tap-pump-tube')}><meshStandardMaterial {...mat('tap-pump-tube','#e4eff0')} transparent opacity={.82} side={2}/></mesh>
+  <mesh name={scoped('tap-pump-inlet')} userData={{partId:scoped('tap-pump-inlet')}} geometry={inlet} onClick={event('tap-pump-inlet')}><meshStandardMaterial {...mat('tap-pump-inlet','#e4eff0')} transparent opacity={.82} side={2}/></mesh>
+  <mesh name={scoped('tap-pump-outlet')} userData={{partId:scoped('tap-pump-outlet')}} geometry={outlet} onClick={event('tap-pump-outlet')}><meshStandardMaterial {...mat('tap-pump-outlet','#e4eff0')} transparent opacity={.82} side={2}/></mesh>
+  {!cutaway&&<mesh name={scoped('tap-pump-cover')} userData={{partId:scoped('tap-pump-cover')}} position={[0,0,6.25]} rotation={[Math.PI/2,0,0]} onClick={event('tap-pump-cover')}><cylinderGeometry args={[23,23,1.5,72]}/><meshStandardMaterial {...mat('tap-pump-cover','#161b24')}/></mesh>}
+  {[-1,1].map((side)=><mesh key={side} name={scoped(side===1?'tap-pump-positive':'tap-pump-negative')} userData={{partId:scoped(side===1?'tap-pump-positive':'tap-pump-negative')}} position={[side*7,0,-62]} onClick={event(side===1?'tap-pump-positive':'tap-pump-negative')}><boxGeometry args={[3,.6,4.4]}/><meshStandardMaterial {...mat(side===1?'tap-pump-positive':'tap-pump-negative',side===1?'#c95c48':'#a5aab3',.75)}/></mesh>)}
  </group>;
 }
