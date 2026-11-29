@@ -2861,3 +2861,9 @@ The final full native run exits 0 for four-action playback, actual click-to-paus
 - Replaced the private assembly integration module with a thin developer-preview wrapper around that same flow; avoids separate release and test implementations drifting apart.
 - Targeted strict TypeScript for the release entry and diff whitespace checks passed. Browser/render review and route registration are still pending; no completion/count increase is claimed.
 - Current learner browser run remains session 24568. It loads the individual commissioning fixture, whose imported runtime sources were unchanged by this release-entry preparation. Do not launch a competing GPU test or restart it without terminal evidence.
+
+### Greenhouse release checks and local-render captions — 2026-11-30
+- Prepared `scripts/inspect-greenhouse-release.cjs` for the registered six-stage project route: actual current Canvas ownership during chapter switches, locked early commissioning, mobile overflow, all 25 component groups/images, ready-control toggling and runtime errors. Syntax passed; browser execution remains pending registration and the complete learner gate.
+- Found that custom render metadata without `reference:true` would make the existing photo-caption UI construct an invalid Adafruit `product/undefined` source link. Marked all 16 greenhouse kit renders as local references; retained genuine catalog/attribution links for ordinary product photos. Added the invalid-link check to release verification.
+- Targeted photo-metadata TypeScript and diff checks passed. Photo metadata is imported only by directory/project guide presentation, not by the active commissioning fixture; its runtime remains unchanged.
+- Corrected native learner run (session 24568) passed the real 5.00 mL / 5 s flow trial again and has begun forward receiver fitting. Calibration/final operation and the release browser check are not yet claimed complete. Published count remains 85/150.
