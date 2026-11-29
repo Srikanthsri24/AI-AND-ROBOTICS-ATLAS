@@ -5,3 +5,19 @@ function input(){const p=greenhouseWiringPose(37);return{fittings:p.fittings,usb
 test('handoff preserves the exact retained water and actual plant/probe arrangement',()=>{const i=input(),fluid=f.greenhouseFluidAdvance(f.greenhouseFluidInitial(90,'pot'),{powered:true},16000),settled=f.greenhouseFluidAdvance(fluid,{powered:false},500),s=handoff(37,i,settled);assert.equal(s.working.operation.fluid,settled);assert.deepEqual(s.receiver,{receiverCursor:12,probeCursor:7});assert.equal(s.working.telemetry.clockMs,settled.clockMs);assert.equal(s.program.kind,'none');assert.equal(s.soil.dry,null);assert.equal(s.pump.result,null);assert.equal('fluid' in s.pump,false);});
 test('incomplete, powered or mismatched physical handoffs are rejected',()=>{const i=input(),fluid=f.greenhouseFluidInitial(120,'pot');assert.throws(()=>handoff(36.99,i,fluid),/37/);for(const patch of[{usbOn:true},{loadOn:true},{shieldSeated:false},{network:{...i.network,host:.99}},{usb:{...i.usb,unoWithdrawal:.001}}])assert.throws(()=>handoff(37,{...i,...patch},fluid));const loose=structuredClone(i);loose.fittings.pump.positive[0]=.99;assert.throws(()=>handoff(37,loose,fluid),/Retain/);assert.throws(()=>handoff(37,i,{...fluid,receiver:'catch'}),/plant/);});
 test('the actual wired arrangement can reverse to prepare the cup before earning any flow result',()=>{const i=input(),fluid=f.greenhouseFluidInitial(120,'pot');let s=handoff(37,i,fluid);assert.equal(reason(s,i,'receiver'),null);i.fittings.soil.plug=0;for(let n=9;n>=0;n--)s=d.greenhouseLessonCarry(s,i,'probe',n,1800);for(let n=11;n>=0;n--)s=d.greenhouseLessonCarry(s,i,'receiver',n,1800);assert.deepEqual(s.receiver,{receiverCursor:0,probeCursor:0});assert.equal(s.working.operation.fluid.receiver,'catch');assert.equal(f.greenhouseFluidInventory(s.working.operation.fluid),120);assert.equal(s.pump.result,null);});
+
+const{greenhouseWiringHandoff:entry}=require('../src/data/greenhouse-wiring-handoff.ts'),{greenhouseFluidInitial:initial,greenhouseFluidAdvance:advance}=f,{greenhouseFittedWires}=require('../src/data/greenhouse-fitted-circuit.ts'),{greenhouseLessonAdvance}=d;
+test('commissioning cannot bypass unfinished physical wiring or import a moving receiver',()=>{
+ for(const cursor of[0,1,20,36,36.999])assert.throws(()=>entry({cursor,fluid:initial(120,'pot')}),/37/);
+ assert.throws(()=>entry({cursor:37,fluid:initial(120,'catch')}),/plant/);
+});
+test('handoff keeps the fitted plant, probe and all connections without earning calibration or power',()=>{
+ const {lesson,input}=entry({cursor:37,fluid:initial(120,'pot')});
+ assert.equal(greenhouseFittedWires(input.fittings).size,21);assert.equal(input.usbOn,false);assert.equal(input.loadOn,false);assert.equal(input.soilSignal,'model');
+ assert.deepEqual(lesson.receiver,{receiverCursor:12,probeCursor:7});assert.equal(lesson.probeTransit,3);assert.equal(lesson.program.kind,'none');assert.equal(lesson.soil.dry,null);assert.equal(lesson.soil.wet,null);assert.equal(lesson.roofPanel.earned,false);assert.deepEqual(lesson.roof.earned,[false,false]);
+});
+test('retained water and the physical clock survive entry and a source-off commissioning frame',()=>{
+ const fluid=advance(advance(initial(120,'pot'),{powered:true},15000),{powered:false},2000),before=structuredClone(fluid),{lesson,input}=entry({cursor:37,fluid});
+ assert.ok(fluid.potMl>0);assert.deepEqual(lesson.working.operation.fluid,before);assert.equal(lesson.working.telemetry.clockMs,fluid.clockMs);assert.equal(lesson.observation.clockMs,fluid.clockMs);
+ const next=greenhouseLessonAdvance(lesson,input,1000);assert.equal(next.working.operation.fluid.reservoirMl,before.reservoirMl);assert.equal(next.working.operation.fluid.potMl,before.potMl);assert.equal(next.program.kind,'none');assert.deepEqual(fluid,before);
+});

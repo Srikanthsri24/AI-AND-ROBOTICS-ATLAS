@@ -1,0 +1,58 @@
+{
+  "status": "private development integration; workshop unregistered",
+  "completedWorkshops": 85,
+  "phase1Target": 150,
+  "sourceSha256": {
+    "src/modules/GreenhouseWiringWorkspace.tsx": "3dfd8972ab91eafefb7a47036a30c58fda85cd1cb69cce66e5240b5977070dbd",
+    "src/modules/GreenhouseWorkingWorkbench.tsx": "a90452aae7b55d8d59d4726a469a3d7c697dff4e386df38327bd210fe463ed7c",
+    "src/data/greenhouse-wiring-handoff.ts": "37c12b64f7e3c16395a991b049e17a17f778d855d41dab0096ba0808a405e57f",
+    "src/data/greenhouse-soil-harness.ts": "9a4b270916a1d82badc4726d62f59435386337dfa518ca10ecdd796ecf85d69e",
+    "scripts/fixtures/greenhouse-handoff.tsx": "9eeaa6db10ad99b9304b6d815283ce4b8ddd473a7929dc641c79d3a4e02a14e9",
+    "scripts/fixtures/greenhouse-handoff.html": "0bfe60e7cc3943c1e5db83d0b1bc5ff8b16c2ae5691fcf96eec400a2b2e747b8",
+    "scripts/inspect-greenhouse-handoff.cjs": "bc61ac395fe61ae097f0b12b10013ad97cc04c491b887d36abc02f5d5474533c",
+    "tests/greenhouse-wiring-handoff.test.mjs": "470a8cdb66a95b32dc381ac5b150c00c162bdc8a704ed093481ab70221e70574",
+    "scripts/inspect-greenhouse-wiring-ui.cjs": "cc37d8eafeaa55c764603a91533fbc7aa7957e9b98ef0404c4aae5fa1bc429da"
+  },
+  "verified": {
+    "actualHandoff": {
+      "command": "node scripts/inspect-greenhouse-handoff.cjs",
+      "physicalMeshesCompared": 2903,
+      "comparison": "Visible non-text mesh world vertices, triangle connectivity and instance matrices, quantized to 1e-7 scene units, grouped by physical part owner. No physical mesh additions, removals or relocations on entry.",
+      "entryBlockedBeforeFinalFitting": true,
+      "actualFinalNetworkFittingAnimated": true,
+      "fittingsUsbAndNetworkPreserved": true,
+      "waterPreserved": true,
+      "plantAndProbePreserved": true,
+      "programReferencesAndRoofChecksNotEarned": true,
+      "phoneDocumentOverflow": false,
+      "runtimeErrors": 0
+    },
+    "handoffGuardsAndRelatedModelTests": {
+      "command": "node --test tests/greenhouse-wiring-handoff.test.mjs tests/greenhouse-next-instruction.test.mjs tests/greenhouse-soil-observation.test.mjs",
+      "passed": 16,
+      "existingAuditedEntryRetained": "greenhouseLessonFromWiring, including source isolation and all retained physical connector checks"
+    },
+    "targetedStrictTypes": true,
+    "allConnectorLabels": {
+      "command": "node scripts/inspect-greenhouse-wiring-ui.cjs",
+      "actualFocusTargets": 37,
+      "actualOwnerAnchors": 37,
+      "visibleCaptions": 37,
+      "stepPauseResumeReverse": true,
+      "finalNetworkReverse": true,
+      "reset": true,
+      "phoneOverflow": false,
+      "actualPointerSelectionAndCaption": true,
+      "runtimeErrors": 0,
+      "note": "Default view hid D13 common-reference connector. Fallback searches real exposed surfaces from alternate views; no diagram point or invented anchor is used."
+    }
+  },
+  "pending": [
+    "Reaudit combined wiring clearance with all common-bench parts present",
+    "Full corrected retained-end cable sweep and receiver geometry repeat",
+    "Mechanical assembly/installation sequence",
+    "Canonical calibration and working-system UI end-to-end",
+    "Final visual review and production registration"
+  ],
+  "evidenceScope": "The physical handoff pass precedes the camera-only visible-surface fallback. Current full wiring UI verification covers all 37 targets; the fallback changes camera/anchor state without changing physical meshes."
+}

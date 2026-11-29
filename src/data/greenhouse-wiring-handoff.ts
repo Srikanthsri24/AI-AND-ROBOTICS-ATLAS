@@ -16,3 +16,14 @@ export function greenhouseLessonFromWiring(cursor:number,input:GreenhouseLessonI
  const initial=greenhouseLessonInitial(0),{fluid:_,...pump}=greenhousePumpCalibrationInitial(fluid);
  return{...initial,probeTransit:3,observation:greenhouseSoilObservationInitial(fluid.potMl),working:{...initial.working,operation:{...initial.working.operation,fluid},telemetry:{...initial.working.telemetry,clockMs:fluid.clockMs}},receiver:{receiverCursor:12,probeCursor:7},pump};
 }
+
+import {greenhouseWiringPose} from './greenhouse-wiring-workflow';
+export type GreenhouseWiringCompletion={cursor:number;fluid:GreenhouseFluid};
+/** UI entry for the prepared wiring bench. Reuse the physical handoff audit;
+ * do not bypass its retained-connector or source-isolation checks. */
+export function greenhouseWiringHandoff({cursor,fluid}:GreenhouseWiringCompletion):{lesson:GreenhouseLesson;input:GreenhouseLessonInput}{
+ const pose=greenhouseWiringPose(cursor),input:GreenhouseLessonInput={...pose,shieldSeated:true,usbOn:false,loadOn:false,host:{address:'192.168.4.10',mask:'255.255.255.0'},pageOpen:false,soilAdc:690,temperatureAdc:153,soilSignal:'model',serviceOpening:1};
+ const lesson=greenhouseLessonFromWiring(cursor,input,fluid);
+ lesson.observation={...lesson.observation,clockMs:fluid.clockMs};
+ return{lesson,input};
+}
