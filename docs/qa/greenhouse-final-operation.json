@@ -36,10 +36,11 @@
     "scripts/inspect-greenhouse-working.cjs": "758cb309eab0a91bff5d2c9c073a3ba1216c87f7ec8fca809d7488a09e52345f",
     "src/modules/GreenhouseLessonWorkspace.tsx": "f42b478814daf6177eca7ccb704e282528b1de03a290cb4b9f2b6eed5aae79c6",
     "src/modules/GreenhouseLessonPanels.tsx": "455b07c28a57f0171c356256c40ee9ae7400d6e49234c28d167d1a0cdd1cf9c9",
-    "scripts/inspect-greenhouse-lesson-workspace.cjs": "af38c19688d62db0bd8eda8d0539157b9aae40a8c9406fd5290c01ccf39bb028"
+    "scripts/inspect-greenhouse-lesson-workspace.cjs": "af38c19688d62db0bd8eda8d0539157b9aae40a8c9406fd5290c01ccf39bb028",
+    "tests/greenhouse-complete-journey.test.mjs": "c01f9354434802a0c35b1bddda2801963fb5573a110bca608f2a62ea25c2ba6c"
   },
   "remaining": [
-    "Full user-facing integrated commissioning journey through actual measured calibration and operation",
+    "Native student-facing full commissioning journey through measured calibration and operation",
     "Production workshop registration and final routed visual review"
   ],
   "nativeCommissioningControls": {
@@ -54,5 +55,24 @@
       "Probe reverse movement, pause and retained water across lesson views",
       "390px layout and no browser runtime errors"
     ]
+  },
+  "completeCommissioningStateSequence": {
+    "command": "node --test tests/greenhouse-complete-journey.test.mjs",
+    "exitCode": 0,
+    "tests": 1,
+    "log": "/tmp/atlas-greenhouse-complete-journey.log",
+    "coverage": [
+      "Starts at actual 37-action wiring handoff with 120 mL and unearned references",
+      "Withdraw and refit roof clips; lift and reseat panel to earn physical records",
+      "Unplug probe, reverse each supported probe and receiver movement to cup arrangement",
+      "Load pump calibration, prime and measure actual settled collection cup flow",
+      "Isolate sources, restore plant and probe in ordered movements, reconnect while OFF then enable USB",
+      "Capture model dry reference before adding real water to the same pot",
+      "Condition soil through actual pump, settle probe response and capture watered reference",
+      "Retain cup measurement and physical water inventory through program changes",
+      "Load current captured references; working view guard clears",
+      "Warm/cool air starts and stops fan; private page becomes fresh"
+    ],
+    "scope": "State-machine integration with actual physical/fluid algorithms; not a native end-to-end learner UI playback"
   }
 }
