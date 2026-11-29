@@ -1,0 +1,97 @@
+{
+  "status": "development-only; workshop unregistered",
+  "completedWorkshops": 85,
+  "phase1Target": 150,
+  "phase2Pending": 61,
+  "sourceSha256": {
+    "src/data/greenhouse-soil-harness.ts": "7598ae467b229679511812add894951256ccd2df4ef252a49da3b1740923189d",
+    "src/data/greenhouse-loom-routing.ts": "3115089b825ff29e1520571ab54a39057421ef096feef81f3ec2f4fd992689b1",
+    "src/modules/GreenhouseSoilHarness.tsx": "afe80f35cf2eb9f43fa0352d8d385066d494187129ac0a65b60a663fde55ad5d",
+    "src/modules/GreenhouseSoilPlugRest.tsx": "da71719357610e15b4a08a1b32f56d00ec878c4ba728a365f56e238940125b08",
+    "src/modules/GreenhouseWorkingWorkbench.tsx": "9cb951afe505ccce816946361dab572f42ad850b373f10e81111fd2dc06387c4",
+    "scripts/fixtures/greenhouse-receiver-transition.tsx": "afe67c8f8d9d944520e78ec851a09372530216fdedec803fb64012440ba35c89"
+  },
+  "verified": {
+    "initialWiringParking": {
+      "positions": 5,
+      "command": "node scripts/inspect-greenhouse-probe-parking.cjs --initial-wiring",
+      "scope": "Actual plug/contact/jacket geometry versus full visible fixed hardware, jacket pairs and plug/jacket pairs; named matching metal contacts only exempted."
+    },
+    "sharedReceiver": {
+      "command": "node scripts/inspect-greenhouse-receiver-transition.cjs --geometry-only",
+      "segments": [
+        {
+          "segment": 0,
+          "positions": 14
+        },
+        {
+          "segment": 1,
+          "positions": 42
+        },
+        {
+          "segment": 2,
+          "positions": 86
+        },
+        {
+          "segment": 3,
+          "positions": 195
+        },
+        {
+          "segment": 4,
+          "positions": 199
+        },
+        {
+          "segment": 5,
+          "positions": 209
+        },
+        {
+          "segment": 6,
+          "positions": 14
+        },
+        {
+          "segment": 7,
+          "positions": 87
+        },
+        {
+          "segment": 8,
+          "positions": 106
+        },
+        {
+          "segment": 9,
+          "positions": 51
+        },
+        {
+          "segment": 10,
+          "positions": 50
+        },
+        {
+          "segment": 11,
+          "positions": 14
+        }
+      ],
+      "positionsIncludingSegmentEndpoints": 1067,
+      "scope": "Actual canonical scene: filled cup and plant meshes versus fixed visible hardware and one another, water containment, final corrected cable geometry."
+    },
+    "earlierSharedControls": {
+      "command": "node scripts/inspect-greenhouse-receiver-transition.cjs",
+      "instructions": 22,
+      "scope": "Actual UI pause/resume/reverse/source guards, water retention, programming handoff, phone layout. Precedes final cable-entry orientation correction; not a final geometry proof."
+    },
+    "cableRegression": {
+      "command": "node --test tests/greenhouse-probe-cable-parking.test.mjs",
+      "tests": 5,
+      "fixedLengthAndSourceEndpointCombinations": 1515,
+      "fixedEntryPoses": 101,
+      "jacketPairConfigurations": 15,
+      "scope": "Actual routed endpoints follow rotated plug contacts, fixed wall entry stays put, lengths remain fixed, contact release precedes carrying, and full rendered jacket meshes stay separate at sampled configurations."
+    }
+  },
+  "pending": [
+    "33-position retained-end parking sweep",
+    "Dense supported-probe path against revised parked cable and cradle",
+    "Cradle mounting and surrounding fixed hardware validation",
+    "Mechanical kit mounting and shared wiring handoff",
+    "Canonical model-driven calibration and operation workflow",
+    "Final visual review, performance checks and production registration"
+  ]
+}

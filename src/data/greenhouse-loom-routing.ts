@@ -38,9 +38,9 @@ const cutLengths=new Map<GreenhouseLoomKey,number>();
 export function greenhouseLoomCutLength(kind:GreenhouseLoomKind,channel:GreenhouseSoilChannel){const key:GreenhouseLoomKey=`${kind}-${channel}`;let length=cutLengths.get(key);if(length===undefined){length=Math.round(route(source(kind,channel,1),key,endPoint(kind,channel,1),20).getLength()/10)*10;cutLengths.set(key,length);}return length;}
 export function greenhouseLoomLead(kind:GreenhouseLoomKind,channel:GreenhouseSoilChannel,plug:number,phase:number,parkSoilPlug=false){
  const key:GreenhouseLoomKey=`${kind}-${channel}`,prefix=source(kind,channel,plug,parkSoilPlug),end=endPoint(kind,channel,phase),length=greenhouseLoomCutLength(kind,channel);
- // The parked source with a raised board end needs a deeper service loop,
- // rather than stretching or silently changing the prepared cut length.
- let lo=8,hi=kind==='soil'&&parkSoilPlug?54:42;
+ // The carried source releases or takes up slack in the dry-side service loop.
+ // The prepared cut length and two spool turns remain fixed.
+ let lo=kind==='soil'&&parkSoilPlug?0:8,hi=kind==='soil'&&parkSoilPlug?54:42;
  if(route(prefix,key,end,lo).getLength()>length||route(prefix,key,end,hi).getLength()<length)throw new RangeError('Prepared loom lead cannot reach: '+key);
  for(let i=0;i<36;i++){const mid=(lo+hi)/2;if(route(prefix,key,end,mid).getLength()<length)lo=mid;else hi=mid;}
  return {curve:route(prefix,key,end,(lo+hi)/2),angle:4*Math.PI,length,sag:(lo+hi)/2};
