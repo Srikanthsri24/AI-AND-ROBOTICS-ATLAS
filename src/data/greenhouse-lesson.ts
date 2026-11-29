@@ -1,3 +1,4 @@
+import {greenhouseSoilObservationInitial,greenhouseSoilObservationTick,greenhouseSoilObservedAdc,type GreenhouseSoilObservation} from './greenhouse-soil-observation';
 import {greenhouseSoilConditioningInitial,greenhouseSoilConditioningStart,greenhouseSoilConditioningStop,greenhouseSoilConditioningAdvance,type GreenhouseSoilConditioning} from './greenhouse-soil-conditioning';
 import {greenhouseRoofAssemblyInitial,type GreenhouseRoofAssembly} from './greenhouse-roof-assembly';
 import {greenhouseWorkingInitial,greenhouseWorkingAdvance,type GreenhouseWorkingTrial,type GreenhouseWorkingInput} from './greenhouse-working-trial';
@@ -10,8 +11,8 @@ import {greenhouseModelProgramInitial,greenhouseLoadModelProgram,type Greenhouse
 import {greenhousePhysicalCircuitInput} from './greenhouse-fitted-circuit';
 import {greenhouseCircuit} from './greenhouse-circuit';
 import {greenhouseTelemetryAdvance} from './greenhouse-network';
-export type GreenhouseLessonInput=Omit<GreenhouseWorkingInput,'program'>&{serviceOpening:number};
-export type GreenhouseLesson={conditioning:GreenhouseSoilConditioning;roof:GreenhouseRoofAssembly;working:GreenhouseWorkingTrial;program:GreenhouseModelProgram;soil:GreenhouseCalibration;sample:GreenhouseSoilReference;pump:Omit<GreenhousePumpCalibration,'fluid'>;receiver:Omit<GreenhouseReceiverTransition,'fluid'>;reason:string|null};
+export type GreenhouseLessonInput=Omit<GreenhouseWorkingInput,'program'>&{serviceOpening:number;soilSignal?:'external'|'model'};
+export type GreenhouseLesson={observation:GreenhouseSoilObservation;conditioning:GreenhouseSoilConditioning;roof:GreenhouseRoofAssembly;working:GreenhouseWorkingTrial;program:GreenhouseModelProgram;soil:GreenhouseCalibration;sample:GreenhouseSoilReference;pump:Omit<GreenhousePumpCalibration,'fluid'>;receiver:Omit<GreenhouseReceiverTransition,'fluid'>;reason:string|null};
 const pumpState=(s:GreenhouseLesson):GreenhousePumpCalibration=>({...s.pump,fluid:s.working.operation.fluid});
 const receiverState=(s:GreenhouseLesson):GreenhouseReceiverTransition=>({...s.receiver,fluid:s.working.operation.fluid});
 export function greenhouseLessonSoilReady(s:GreenhouseLesson,i:GreenhouseLessonInput){return greenhouseReceiverTransitionStatus(receiverState(s)).plantReady&&i.fittings.soil.plug===1;}
@@ -24,7 +25,7 @@ const pumpInput=(s:GreenhouseLesson,i:GreenhouseLessonInput)=>greenhousePumpInpu
  * starts after the physical kit is built, not a claim that assembly is earned. */
 export function greenhouseLessonInitial(reservoirMl=0):GreenhouseLesson{
  const working=greenhouseWorkingInitial(greenhouseOperationInitial(reservoirMl));
- return{conditioning:greenhouseSoilConditioningInitial(),roof:greenhouseRoofAssemblyInitial(),working,program:greenhouseModelProgramInitial(),soil:greenhouseCalibrationInitial(),sample:'dry',pump:pumpRecord(greenhousePumpCalibrationInitial(working.operation.fluid)),receiver:{receiverCursor:0,probeCursor:0},reason:null};
+ return{observation:greenhouseSoilObservationInitial(),conditioning:greenhouseSoilConditioningInitial(),roof:greenhouseRoofAssemblyInitial(),working,program:greenhouseModelProgramInitial(),soil:greenhouseCalibrationInitial(),sample:'dry',pump:pumpRecord(greenhousePumpCalibrationInitial(working.operation.fluid)),receiver:{receiverCursor:0,probeCursor:0},reason:null};
 }
 export function greenhouseLessonLoad(s:GreenhouseLesson,i:GreenhouseLessonInput,kind:GreenhouseProgramKind):GreenhouseLesson{
  if(s.conditioning.mode!=='idle')return{...s,reason:'Stop soil watering and let its drops settle before loading another program.'};
@@ -32,7 +33,7 @@ export function greenhouseLessonLoad(s:GreenhouseLesson,i:GreenhouseLessonInput,
  const result=greenhouseLoadModelProgram(s.program,s.working.operation,{...physical(i),atMs:s.working.operation.fluid.clockMs},kind,greenhouseCapturedReferences(s.soil));
  return{...s,program:result.program,working:{...s.working,operation:result.operation},reason:result.reason};
 }
-export function greenhouseLessonAdvance(s:GreenhouseLesson,i:GreenhouseLessonInput,ms:number):GreenhouseLesson{
+function advanceInput(s:GreenhouseLesson,i:GreenhouseLessonInput,ms:number):GreenhouseLesson{
  const sourceReason=greenhouseLessonSourceReason(s,i.usbOn,i.loadOn);if(sourceReason)throw new Error(sourceReason);
  let working:GreenhouseWorkingTrial,pump=s.pump,conditioning=s.conditioning;
  if(s.conditioning.mode!=='idle'){
@@ -58,6 +59,7 @@ export function greenhouseLessonSample(s:GreenhouseLesson,kind:GreenhouseSoilRef
  return{...s,sample:kind,soil:{...s.soil,kind,readings:[]},reason:null};
 }
 export function greenhouseLessonCapture(s:GreenhouseLesson,i:GreenhouseLessonInput):GreenhouseLesson{
+ i=greenhouseLessonObservedInput(s,i);
  if(!greenhouseLessonSoilReady(s,i))return{...s,soil:{...s.soil,readings:[]},reason:'Seat the plant and probe, then connect the keyed soil cable before recording a reference.'};
  const result=greenhouseCalibrationCapture(s.soil,{...physical(i),program:s.program.kind==='calibration'?'calibration':'none',kind:s.sample,soilAdc:i.soilAdc,atMs:s.working.operation.fluid.clockMs});
  return{...s,soil:result.state,reason:result.reason};
@@ -89,3 +91,16 @@ export function greenhouseLessonConditioningStart(s:GreenhouseLesson,i:Greenhous
  const conditioning=greenhouseSoilConditioningStart(s.conditioning,s.working.operation.fluid,greenhouseLessonConditioningInput(s,i));return{...s,conditioning,working:{...s.working,operation:{...s.working.operation,pumpPowered:conditioning.powered,fanPowered:false}},reason:conditioning.reason};
 }
 export function greenhouseLessonConditioningStop(s:GreenhouseLesson):GreenhouseLesson{const conditioning=greenhouseSoilConditioningStop(s.conditioning);return{...s,conditioning,working:{...s.working,operation:{...s.working.operation,pumpPowered:false}},reason:conditioning.reason};}
+
+export function greenhouseLessonObservedInput(s:GreenhouseLesson,i:GreenhouseLessonInput):GreenhouseLessonInput{return i.soilSignal==='model'?{...i,soilAdc:greenhouseSoilObservedAdc(s.observation)}:i;}
+/** In model mode, sample the independently evolving observation before each
+ * actual control/fluid millisecond, then let landed water affect the next one.
+ * A large browser frame therefore cannot apply its final wet state backwards. */
+export function greenhouseLessonAdvance(s:GreenhouseLesson,i:GreenhouseLessonInput,ms:number):GreenhouseLesson{
+ if(i.soilSignal!=='model')return advanceInput(s,i,ms);
+ if(!Number.isFinite(ms)||ms<0||!Number.isSafeInteger(Math.floor(ms)))throw new RangeError('Invalid model observation interval');
+ const total=s.working.remainderMs+ms,steps=Math.floor(total+1e-9),remainderMs=Math.max(0,Math.round((total-steps)*1e9)/1e9);
+ let next=advanceInput({...s,working:{...s.working,remainderMs:0}},greenhouseLessonObservedInput(s,i),0);
+ for(let n=0;n<steps;n++){next=advanceInput(next,greenhouseLessonObservedInput(next,i),1);next={...next,observation:greenhouseSoilObservationTick(next.observation,next.working.operation.fluid.potMl)};}
+ return{...next,working:{...next.working,remainderMs}};
+}

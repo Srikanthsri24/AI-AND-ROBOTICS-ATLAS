@@ -1,3 +1,4 @@
+import {greenhouseSoilObservationInitial} from './greenhouse-soil-observation';
 import {greenhouseLessonInitial,type GreenhouseLesson,type GreenhouseLessonInput} from './greenhouse-lesson';
 import {greenhouseFittedWires,greenhousePhysicalCircuitInput} from './greenhouse-fitted-circuit';
 import {greenhouseNetworkMated} from './greenhouse-network';
@@ -13,5 +14,5 @@ export function greenhouseLessonFromWiring(cursor:number,input:GreenhouseLessonI
  if(!circuit.shieldSeated||!circuit.usbSeated||!circuit.barrelSeated||greenhouseFittedWires(input.fittings).size!==21||!greenhouseNetworkMated(input.network))throw new Error('Retain all 21 wires, both USB ends, the load plug and both network ends before the wiring handoff.');
  if(fluid.receiver!=='pot'||fluid.drops.length)throw new Error('The wiring handoff requires the seated plant arrangement with no falling water.');
  const initial=greenhouseLessonInitial(0),{fluid:_,...pump}=greenhousePumpCalibrationInitial(fluid);
- return{...initial,working:{...initial.working,operation:{...initial.working.operation,fluid},telemetry:{...initial.working.telemetry,clockMs:fluid.clockMs}},receiver:{receiverCursor:12,probeCursor:7},pump};
+ return{...initial,observation:greenhouseSoilObservationInitial(fluid.potMl),working:{...initial.working,operation:{...initial.working.operation,fluid},telemetry:{...initial.working.telemetry,clockMs:fluid.clockMs}},receiver:{receiverCursor:12,probeCursor:7},pump};
 }
