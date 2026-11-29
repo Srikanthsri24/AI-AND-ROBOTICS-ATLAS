@@ -1,0 +1,25 @@
+import {Suspense,useEffect,useRef,useState} from 'react';
+import {createRoot} from 'react-dom/client';
+import {Canvas,useFrame,useThree} from '@react-three/fiber';
+import {OrbitControls,ContactShadows} from '@react-three/drei';
+import type {Group} from 'three';
+import Workbench from '../../src/modules/GpsAlertWorkbench';
+import Label from '../../src/modules/CraneSurfaceLabel';
+import {floodSurfaceAnchor,type FloodAnchor} from '../../src/data/flood-surface';
+import {gpsWorkbenchParts} from '../../src/data/gps-alert-parts';
+import {gpsRuntimeInitial,gpsRuntimeAdvance,gpsRuntimeInput,gpsRuntimeAcknowledge,gpsRuntimeResume,type GpsRuntime,type GpsRuntimeInput} from '../../src/data/gps-alert-runtime';
+const parts=gpsWorkbenchParts;
+function Scene({runtime,selected,choose,hold}:{runtime:GpsRuntime;selected:string;choose:(id:string)=>void;hold:(value:boolean)=>void}){
+ const root=useRef<Group>(null),anchor=useRef<FloodAnchor|null>(null),r=useThree();
+ useFrame(()=>Object.assign(window,{__gpsWorkbench:{...r,root:root.current,selected,anchor:anchor.current,runtime}}));
+ return <><color attach="background" args={['#eee9f6']}/><ambientLight intensity={1.2}/><directionalLight position={[-1,6,4]} intensity={3} castShadow/><directionalLight position={[-5,2,-3]} color="#d0bcff" intensity={1.3}/><group ref={root} scale={.01} onPointerDown={e=>{anchor.current=floodSurfaceAnchor(e.object,e.point,e.face,e.instanceId);}}><Suspense fallback={null}><Workbench {...{runtime,selected,choose,hold}}/></Suspense></group><Label {...{selected,anchor}} name={parts.find(p=>p.id===selected)?.label??selected}/><ContactShadows position={[-2.6,0,-.5]} scale={7} opacity={.3} far={2} frames={40}/><OrbitControls makeDefault target={[-2.7,.25,-.65]} minDistance={.4} maxDistance={12}/></>;
+}
+function Preview(){
+ const runtime=useRef(gpsRuntimeInitial(performance.now())),[snapshot,notify]=useState(runtime.current),[selected,choose]=useState('');
+ const set=(patch:Partial<GpsRuntimeInput>)=>{runtime.current=gpsRuntimeInput(runtime.current,patch,performance.now());notify(runtime.current);};
+ const hold=(pressed:boolean)=>set({pressed});
+ useEffect(()=>{let paused=document.hidden;const timer=window.setInterval(()=>{if(!paused){runtime.current=gpsRuntimeAdvance(runtime.current,performance.now());notify(runtime.current);}},25);const release=()=>hold(false);const visibility=()=>{paused=document.hidden;if(!paused){runtime.current=gpsRuntimeResume(runtime.current,performance.now());notify(runtime.current);}};window.addEventListener('pointerup',release);window.addEventListener('blur',release);document.addEventListener('visibilitychange',visibility);return()=>{clearInterval(timer);window.removeEventListener('pointerup',release);window.removeEventListener('blur',release);document.removeEventListener('visibilitychange',visibility);};},[]);
+ const part=parts.find(p=>p.id===selected);
+ return <main><header><small>PRIVATE WORKBENCH REVIEW · ASSEMBLY STILL PENDING</small><h1>Hold. Locate. Acknowledge.</h1><p>A USB-connected classroom alert prototype. All displayed coordinates are invented; no location access or messages are sent.</p></header><nav aria-label="Workshop practice"><button onClick={()=>set({usbOn:!snapshot.input.usbOn})}>USB {snapshot.input.usbOn?'on':'off'}</button><button aria-pressed={snapshot.input.pressed} onPointerDown={e=>{e.currentTarget.setPointerCapture(e.pointerId);hold(true);}} onPointerUp={()=>hold(false)} onPointerCancel={()=>hold(false)} onKeyDown={e=>{if([' ','Enter'].includes(e.key)){e.preventDefault();if(!e.repeat)hold(true);}}} onKeyUp={e=>{if([' ','Enter'].includes(e.key)){e.preventDefault();hold(false);}}} onBlur={()=>hold(false)}>Hold 650 ms · test alert</button><button onClick={()=>{runtime.current=gpsRuntimeAcknowledge(runtime.current,performance.now());notify(runtime.current);}}>Receiver: acknowledge</button><select aria-label="GPS reception" value={snapshot.input.reception} onChange={e=>set({reception:e.target.value as GpsRuntimeInput['reception']})}><option value="fresh">Fresh invented fixes</option><option value="silent">No GPS sentences</option><option value="invalid">Invalid fix sentences</option></select></nav><section className="scene"><Canvas shadows dpr={1} camera={{position:[.3,3.2,3.6],fov:38,near:.005,far:100}}><Scene runtime={snapshot} {...{selected,choose,hold}}/></Canvas></section><div className="panels"><article aria-live="polite"><small>SELECTED ACTUAL PART</small><h2>{part?.label??(selected||'Click a physical part or wire')}</h2><p>{part?.description}</p><p>{part?.connection}</p></article><article><small>TEST RECEIVER · 115200 BAUD</small><h2>{snapshot.lamp?'Alert LED on':snapshot.logic.active?'Alert active · LED circuit open':'No active alert'}</h2><p>Hold: {snapshot.logic.down?Math.min(650,((snapshot.clockMs-snapshot.logic.began)>>>0)).toFixed(0):0} / 650 ms · GPS fix {snapshot.logic.valid?'valid':'unavailable'}</p><pre>{snapshot.rows.slice(-7).map(r=>`${(r.at/1000).toFixed(2)}s  ${r.text}`).join('\n')||'Connect USB, then hold the test button.'}</pre></article></div></main>;
+}
+createRoot(document.getElementById('root')!).render(<Preview/>);

@@ -1,4 +1,6 @@
 import layout from './gps-alert-board-layout.json';
+import uno from './uno-r3-board-layout.json';
+import {gpsWires} from './gps-alert-bench';
 export type GpsPart={id:string;label:string;description:string;connection:string};
 const descriptions:Record<string,[string,string,string]>={
  'gps-pcb':['GPS carrier board','The insulating PCB supports the receiver and its power and signal components.','Copper connections join the nine header contacts to the receiver circuitry.'],
@@ -30,4 +32,43 @@ export const gpsBoardParts:GpsPart[]=[
  ...['C1','C2','C3'].map(name=>({id:'gps-'+name,label:`${name} · ${layout.elements.find(e=>e.name===name)!.value} capacitor`,description:'Stores a small local charge to smooth the receiver supply and absorb brief disturbances.',connection:'Connected within the manufacturer’s power circuitry. Keep fitted; do not attach student jumper leads here.'})),
  ...['U$8','U$9'].map((name,i)=>({id:'gps-mount-'+name,label:`Mounting hole ${i+1}`,description:'A plated 2.5 mm mounting hole secures the board without pressing on the antenna.',connection:'Use suitable nonconductive support and clearance. A mounting hole is not a UART connection.'})),
  ...Object.entries(pins).map(([net,[description,connection]])=>({id:'gps-pin-'+net,label:`GPS ${net==='VBACKUP'?'VBAT':net==='ENABLE'?'EN':net==='1PPS'?'PPS':net}`,description,connection})),
+];
+const benchParts:[string,string,string,string][]=[
+ ['gps-bench','Insulated electronics workbench','Supports the dry classroom prototype and keeps its parts visible.','The worktop is not an electrical ground. All returns use explicit wires.'],
+ ['gps-uno-supports','Uno mounting pillars and fixings','Four insulating pillars align with the Uno manufacturer mounting holes.','Keep the underside solder joints above the mat; the pillars do not supply power.'],
+ ['gps-module-supports','GPS mounting pillars','Support the two mounting holes without pressing on the ceramic antenna.','The optional underside backup holder stays clear of the worktop.'],
+ ['gps-breadboard','170-contact breadboard','Every numbered column contains two independent five-contact strips separated by the centre gap.','The button crosses the gap. Resistor and LED use separate strips; this mini board has no long supply rails.'],
+ ['gps-button-body','Tactile switch body','Supports the two contact banks and sprung contact mechanism.','The banks are normally separate and connect only while the cap is held.'],
+ ['gps-button-cover','Switch retaining cover','The metal cover retains the mechanism and has a real opening for the moving stem.','The cover is not one of the two circuit terminals.'],
+ ['gps-button-cap','TEST ALERT button cap','Hold continuously for 650 ms to start a test alert. A quick tap does not qualify.','Pressing bridges D2 to GND through the two switch banks. Release before attempting another hold.'],
+ ['gps-button-signal','Button signal bank','The two legs on this side are internally common.','The D2 jumper reaches this bank through column 4. The sketch uses INPUT_PULLUP.'],
+ ['gps-button-ground','Button return bank','The opposite pair of legs forms the second common bank.','This bank returns to Uno ground; pressing joins it to the signal bank.'],
+ ['gps-resistor','220 Ω series resistor','Limits current through the external red alert LED.','D6 → resistor → LED anode → LED cathode → GND. It is not in parallel with the LED.'],
+ ['gps-uno-pcb','Arduino Uno R3','Carries the controller, USB bridge and labelled GPIO headers.','The GPS uses D7/D8 SoftwareSerial, leaving hardware USB serial free for the receiver.'],
+ ['gps-uno-mcu','ATmega328P controller','Runs the actual downloaded Arduino C++ sketch: hold detection, fix freshness and alert reporting.','D2 reads the button, D6 drives the LED, and D7/D8 communicate with the GPS.'],
+ ['gps-uno-headers','Uno female headers','Open sockets accept the male jumper contacts.','Use the named GPIO and power contacts; two wires must not occupy one socket.'],
+ ['gps-uno-usb','Uno USB-B socket','Receives the computer data cable, supplying logic power and the upload/serial connection.','Only the host computer is the test receiver in this build. There is no cellular transmitter.'],
+ ['gps-uno-bridge','USB serial bridge','The ATmega16U2 transfers serial data between the Uno controller and USB host.','Serial Monitor uses 115200 baud; the separate GPS serial link uses 9600 baud.'],
+ ['gps-uno-power','Uno power conditioning','Regulators and capacitors support a stable logic supply.','The barrel jack remains unused. Supply this classroom circuit through USB after wiring.'],
+ ['gps-uno-reset','Uno reset button','Restarts the uploaded sketch and clears volatile alert state.','After reset a new continuous hold is required to start an alert.'],
+ ['gps-uno-tracks','Uno copper traces','The official PCB routes connect the controller, bridge and headers.','The external coloured wires add this project’s GPS, button and LED circuits.'],
+ ['gps-uno-programming','ICSP programming headers','Serve the main controller and USB interface for specialist programming.','Leave these unconnected; the guide uploads using the USB cable.'],
+ ['gps-uno-leds','Uno board indicators','The ON indicator shows board power; RX/TX relate to the USB serial interface.','The separate red breadboard LED indicates the active test alert.'],
+];
+const ledParts:[string,string,string][]=[
+ ['anode','LED anode lead','Receives current from D6 through the 220 Ω resistor in column 12 positive bank.'],
+ ['cathode','LED cathode lead','Returns through column 13 positive bank and its separate ground jumper.'],
+ ['lens','Red LED lens','The transparent dome spreads light from the semiconductor die. It lights only when the alert output and return circuit are complete.'],
+ ['reflector','LED reflector cup','Supports the semiconductor die and reflects light toward the lens. It connects internally to the cathode structure.'],
+ ['die','Light-emitting die','Converts a small forward current into red light. The resistor prevents excessive current.'],
+ ['bond','LED bond wire','A very fine internal wire completes the semiconductor connection to the other lead.'],
+];
+const usbLabels:Record<string,string>={
+ 'host-platform':'Receiver computer worktop','host-body':'USB receiver computer','host-input':'Receiver keyboard and touchpad','host-display':'Consenting test receiver display','host-port':'Computer USB-A port','usb-cable':'USB data and power cable','usb-b-shield':'USB-B plug shield','usb-b-grip':'USB-B strain relief','usb-b-contacts':'USB-B contact insert','usb-a-shield':'USB-A plug shield','usb-a-grip':'USB-A strain relief','usb-a-contacts':'USB-A contact insert',
+};
+export const gpsWorkbenchParts:GpsPart[]=[...gpsBoardParts,...gpsWires,
+ ...benchParts.map(([id,label,description,connection])=>({id,label,description,connection})),
+ ...ledParts.map(([suffix,label,description])=>({id:'gps-alert-led-'+suffix,label,description,connection:'External alert circuit: D6 → 220 Ω → anode → die → cathode → GND.'})),
+ ...uno.headers.map(p=>({id:'gps-uno-socket-'+p.name,label:'Uno '+p.name,description:'An individual socket in the Uno header.',connection:gpsWires.find(w=>w.from.every((v,i)=>Math.abs(v-([ -215+p.x-34.29,39.3,-100+26.67-p.y][i]))<1e-8))?.connection??'This socket is left unused by the GPS alert circuit.'})),
+ ...Object.entries(usbLabels).map(([suffix,label])=>({id:'greenhouse-'+suffix,label,description:suffix==='host-display'?'Displays the sketch’s simulated serial output using invented coordinates.':'A separately inspectable part of the authored USB host connection.',connection:'Computer USB-A → data cable → Uno USB-B → USB serial bridge. This frontend does not access real location or hardware.'})),
 ];

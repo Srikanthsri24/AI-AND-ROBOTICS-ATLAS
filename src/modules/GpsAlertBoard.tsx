@@ -18,7 +18,7 @@ export default function GpsAlertBoard({selected,choose,fix}:Props){
  },[]);
  const c=(id:string,normal:string)=>selected===id?'#bb91ff':normal;
  const part=(id:string,node:ReactNode)=><group key={id} name={id} userData={{partId:id}} onClick={e=>{e.stopPropagation();choose(id);}}>{node}</group>;
- const box=(id:string,at:[number,number,number],size:[number,number,number],color:string,metal=0)=><mesh position={at} castShadow><boxGeometry args={size}/><meshStandardMaterial color={c(id,color)} metalness={metal} roughness={metal?.3:.55}/></mesh>;
+ const box=(id:string,at:[number,number,number],size:[number,number,number],color:string,metal=0)=><mesh key={id+at.join(',')} position={at} castShadow><boxGeometry args={size}/><meshStandardMaterial color={c(id,color)} metalness={metal} roughness={metal?.3:.55}/></mesh>;
  const header=layout.elements.find(e=>e.name==='JP1')!;
  const pads=layout.packages['microbuilder:1X09_ROUND_70'].pad;
  return <group position={[-12.7,0,17.145]}>

@@ -1,6 +1,6 @@
 {
   "project": "directory-40",
-  "status": "in-progress-private-board-review",
+  "status": "in-progress-private-full-workbench",
   "publishedWorkshop": false,
   "manufacturerBoardBlob": "b8504ec91cb26448a73c1e50f2e041a8a5cc4137",
   "modelScope": "Legacy FGPMMOPA6H UART board. Manufacturer XY placements and drilled mounting/header holes; heights and finishes are visual estimates, not manufacturer CAD.",
@@ -11,11 +11,15 @@
     "Rendered board screenshot visually reviewed: nine header pins, antenna, mounting holes, surface components and RF connector visible.",
     "Render-independent event runtime passes six additional tests: sparse/dense time advance parity, held input edges, GPS/button/LED circuit faults, USB reset and hidden-tab pause.",
     "Compiled downloadable Arduino sketch matches browser controller state and serial output across 16 event cases, including invalid NMEA, acknowledgement ordering and uint32 rollover.",
-    "Focused TypeScript check passes for board, component explanations and runtime."
+    "Focused TypeScript check passes for board, component explanations and runtime.",
+    "Unique full scene renders: manufacturer-layout Uno and GPS, 170-contact breadboard, tactile button, 220 ohm resistor, detailed LED and USB receiver computer.",
+    "Three endpoint/mounting tests verify all eight distinct Uno sockets, GPS R180 header mapping, breadboard circuit strips and four exact Uno mounting drill positions.",
+    "scripts/inspect-gps-alert-workbench.cjs exited 0: native Space hold activates real model LED; acknowledgement stops alert; 18 actual surfaces (including every wire) picked, material-highlighted and triangle-anchored.",
+    "Private review screenshot inspected. Fixed private fixture base URL so all bundled fonts resolve locally."
   ],
   "remaining": [
+    "Complete GPS board pin-label legibility, mechanical fixing details and all-part verification beyond the 18 checked surfaces.",
     "Complete board finish, pin labelling and all-part picking/highlighting verification.",
-    "Build unique full Uno, GPS, tactile button, LED/resistor and USB receiver workbench with actual labelled wires.",
     "Add guarded assembly animations, accessible continuous-hold controls and render-independent runtime.",
     "Complete native assembly, demonstration, responsive and public-route verification before registration."
   ]
