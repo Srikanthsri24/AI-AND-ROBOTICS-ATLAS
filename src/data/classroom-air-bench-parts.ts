@@ -2,6 +2,10 @@ import uno from './uno-r3-board-layout.json';import board from './classroom-air-
 import{airSensorParts}from'./classroom-air-sensor-parts';import{airLeads}from'./classroom-air-bench-layout';
 type Part={id:string;label:string;description:string};
 const records:Part[]=[
+ ...uno.holes.map((_,i)=>({id:'air-uno-support-'+i,label:'Uno insulating support '+(i+1),description:'Supports the board at its factory mounting-hole position and keeps solder-side contacts clear of the workbench base.'})),
+ ...[0,1].map(i=>({id:'air-sensor-support-'+i,label:'Sensor carrier support '+(i+1),description:'Supports the front of the sensor carrier at its mounting-hole position. Keep the prepared module level while fitting its header connections.'})),
+ {id:'air-sensor-rear-rest',label:'Sensor housing support',description:'Supports the rear of the complete sensor module without separating its factory housing. Keep its air openings unobstructed.'},
+ ...[-65,-48].flatMap(x=>[75,98].map(z=>({id:'air-staging-pad-'+x+'-'+z,label:'Component staging pad',description:'Holds the prepared LED or resistor leads before fitting. This pad is storage, not an electrical connection.'}))),
  {id:'air-bench-base',label:'Insulated workbench base',description:'Keeps the prepared controller, sensor supports and connection board at fixed positions. The kit’s staging pads hold loose components before fitting.'},
  {id:'air-breadboard',label:'170-contact breadboard',description:'Each column has two independent banks of five sockets. The resistor joins the rear and front banks; the LED anode shares its front bank. The next column carries the separate cathode return.'},
  ...(['red','green']as const).flatMap((color,i)=>{const column=i?13:5,pin=i?'D7':'D6',id='air-'+color;return[

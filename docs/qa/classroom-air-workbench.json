@@ -1,0 +1,76 @@
+{
+  "project": "directory-38",
+  "status": "private-workbench-review",
+  "published": false,
+  "completedWorkshops": 86,
+  "verification": {
+    "targetedStrictTypeScript": "passed",
+    "focusedTests": {
+      "passed": 9,
+      "failed": 0
+    },
+    "nativeCommand": "node scripts/inspect-classroom-air-workbench.cjs",
+    "nativeExitCode": 0,
+    "nativeEvidence": "/tmp/atlas-air-workbench-native.log",
+    "controller": [
+      "low practice filled four-sample window",
+      "high practice transition 19, 31, 42, 54",
+      "actual red LED lens emission with actual green lens off at high mean",
+      "missing-frame outputs off",
+      "run and pause sampling",
+      "power cutoff"
+    ],
+    "assembly": [
+      "last USB-A fitting reversed and advanced using real UI",
+      "early rAF timestamp regression clamped in both animation directions",
+      "all 25 actions advanced through the real learner UI from an empty bench",
+      "seven actual mechanical poses and sixteen actual jumper-end poses match their completed homes"
+    ],
+    "actualDesktopPointerSelections": [
+      "air-red-resistor",
+      "air-green-resistor",
+      "air-red-led-lens",
+      "air-green-led-lens",
+      "air-wire-vin",
+      "air-wire-sensor-ground",
+      "air-wire-sda",
+      "air-wire-scl",
+      "air-wire-red-signal",
+      "air-wire-green-signal",
+      "air-wire-red-ground",
+      "air-wire-green-ground"
+    ],
+    "selectionChecks": [
+      "actual surface click",
+      "actual material highlight",
+      "selected triangle anchor"
+    ],
+    "responsive": "390px overflow passed; desktop, circuit close-up and phone screenshots visually reviewed",
+    "screenshots": [
+      "/tmp/atlas-air-workbench-desktop.png",
+      "/tmp/atlas-air-workbench-circuit.png",
+      "/tmp/atlas-air-workbench-phone.png",
+      "/tmp/atlas-air-assembly-led-closeup.png",
+      "/tmp/atlas-air-assembly-lesson-phone.png"
+    ],
+    "runtimeErrors": [],
+    "assemblyCommand": "node scripts/inspect-classroom-air-assembly.cjs",
+    "assemblyExitCode": 0,
+    "assemblyEvidence": "/tmp/atlas-air-assembly-native.log",
+    "programLesson": [
+      "Arduino C++ explanation, hardware setup and six-step physical test sequence",
+      "native sketch download filename checked",
+      "expanded code and use-case lesson reviewed at 390px"
+    ]
+  },
+  "remainingBeforeRegistration": [
+    "sensor external finish and air-opening presentation",
+    "final in-application route and responsive verification"
+  ],
+  "limitations": [
+    "browser uses authored practice and room sample frames, not live physical measurements",
+    "35 ug/m3 is an exercise threshold, not an air-safety assessment",
+    "desktop pointer verification does not prove all mobile pointer targets",
+    "workbench preview is not yet a completed published guide"
+  ]
+}
