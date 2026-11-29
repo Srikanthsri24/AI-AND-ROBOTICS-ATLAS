@@ -1,6 +1,6 @@
 {
   "project": "directory-39",
-  "status": "private-wired-workbench-foundation",
+  "status": "private-mechanical-commissioning-verified",
   "workshopRegistered": false,
   "completedWorkshopCount": 87,
   "preview": "/scripts/fixtures/exhibition-lock-wiring.html",
@@ -59,14 +59,15 @@
     ],
     "screenshotsReviewed": true,
     "runtimeErrors": [],
-    "regressionNotes": "Earlier runs exposed genuine click fall-through from a wire to an underlying Uno/supply handler. The workbench now stops nearest-surface click propagation as well as pointer-down propagation. A dedicated above-socket regression and all eighteen wire interactions passed after the fix. Readiness now waits for the mounted workbench graph instead of a frame-sensitive renderer statistic. Failed-run reporter cleanup was not counted as a passing test."
+    "regressionNotes": "Earlier runs exposed genuine click fall-through from a wire to an underlying Uno/supply handler. The workbench now stops nearest-surface click propagation as well as pointer-down propagation. A dedicated above-socket regression and all eighteen wire interactions passed after the fix. Readiness now waits for the mounted workbench graph instead of a frame-sensitive renderer statistic. Failed-run reporter cleanup was not counted as a passing test.",
+    "scope": "Historical initial wiring checkpoint. Later fitting and visual evidence is recorded below."
   },
   "remaining": [
-    "project-specific mechanical and connector assembly animations",
-    "servo calibration with horn/link unfitted and guarded commissioning handoff",
-    "final mechanical fastener/detail finish",
-    "professional programming/use-case lesson and narrated working-demo flow",
-    "registered sixth-stage and finished-demo integration with complete learner-route verification"
+    "Complete ordered assembly lesson, structural fitting and smooth connector insertion animations",
+    "Remaining frame/hinge fastener detail and full mechanical sweep review",
+    "Narrated working-demo flow and final workshop screen design",
+    "Registered sixth-stage and finished-demo integration with complete learner-route verification",
+    "Production clock/input handling review independent of render frame rate"
   ],
   "limitations": [
     "author-defined tabletop apparatus, connector cross-sections and representative servo details are not manufacturer CAD",
@@ -80,7 +81,7 @@
     "assertions": "Passed: independent servo/bolt transforms, rod lift and return, blocked door, rejected misaligned refit, aligned refit, both screw centres preserved during axial withdrawal/rotation, source-control disabled while screw inspection requested.",
     "exitCode": 0,
     "cleanup": "Owned orphan Chrome crash reporter was terminated after browser child exit; ownership established through inherited Unix pipe and repo cwd.",
-    "scope": "Private review only. Whole guided assembly, picked-surface tests for the new screw parts, motion-completion interlocks and final production integration still pending."
+    "scopeAtCheckpoint": "Private review only. Whole guided assembly, picked-surface tests for the new screw parts, motion-completion interlocks and final production integration still pending."
   },
   "fittingAndProgramLessonCheckpoint": {
     "status": "Private review; not registered as completed",
@@ -111,11 +112,43 @@
       ]
     },
     "compiledCalibrationSketch": "Native C++ harness compiled actual downloadable source; checked setup, D9, 115200 baud, both endpoints, ignored line endings and unknown command retention",
-    "remaining": [
+    "remainingAtCheckpoint": [
       "Complete guided assembly lesson and all component fitting animations",
       "Initial horn fit and linkage pivot retainers",
       "Narrated working demo and production workshop route integration",
       "Full learner verification before completed registration"
     ]
+  },
+  "hornAndPivotCommissioningCheckpoint": {
+    "focusedTests": 21,
+    "strictFixtureTypescript": "passed",
+    "mechanism": [
+      "26 mm connecting rod with bored eyes over actual 12 mm crank and slider pins",
+      "Rod plane clears the slider body; extended grooved pins, bored washers and open spring clips",
+      "Clips move radially clear before washers withdraw; reseating reverses the order",
+      "Independent horn centre screw withdrawal and horn lift; horn/hollow shaft have actual bores",
+      "Horn parks independently during bare-shaft calibration; initial refit requires the 35 degree reference",
+      "Parked horn rotates to the reference before approaching the shaft; removed hardware parks off the shaft sightline",
+      "All motion and fastener guards derive from fitting state; coupled power needs retained horn and rod",
+      "Interrupted fractional servo angles normalize before parking, avoiding exact-comparison deadlock"
+    ],
+    "nativeRunner": "scripts/inspect-exhibition-lock-calibration.cjs",
+    "nativeExitCode": 0,
+    "nativeCleanup": "none; natural exit",
+    "nativeEvidence": [
+      "Ten actual part picks, highlights and triangle anchors: both mounting screws, both washers, both clips, rod, horn, centre screw and shaft",
+      "Actual radial clip and axial washer transforms",
+      "Mount-screw reseating power interlock, bare-shaft versus parked-horn angle, independent bolt blocking, reference horn fitting and guarded rod refit",
+      "390px document overflow and empty page errors"
+    ],
+    "visualRunner": "scripts/inspect-exhibition-lock-bare-shaft.cjs",
+    "visualExitCode": 0,
+    "visualEvidence": "Final close-up reviewed after moving case lettering away from the hollow shaft; horn and centre screw park off-axis. No page errors.",
+    "screenshotsReviewed": [
+      "/tmp/atlas-exhibit-mount-screw-label.png",
+      "/tmp/atlas-exhibit-calibration-detached.png",
+      "/tmp/atlas-exhibit-bare-shaft-final.png"
+    ],
+    "scope": "Authored educational mechanisms, not manufacturing CAD or physical hardware certification. The lesson/workshop is still private and not registered completed."
   }
 }

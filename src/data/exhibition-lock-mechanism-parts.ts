@@ -2,6 +2,7 @@ import {exhibitKeypadPins} from './exhibition-lock-electronics';
 import {keypadKeys} from './exhibition-lock';
 export const exhibitMechanismParts=[
  ...[
+ ...['horn','slider'].flatMap(end=>[[end+'-thrust-washer',(end==='horn'?'Horn':'Slider')+' pivot thrust washer','A bored metal washer keeps the rod eye clear of the pivot clip. Withdraw the retainer before lifting the rod; refit it after both rod eyes sit on their pins.'],[end+'-pivot-clip',(end==='horn'?'Horn':'Slider')+' pivot retaining clip','An open spring clip retains the rod on its pivot pin. The virtual inspection withdraws it with its washer before rod removal. Both clips must be seated before the coupled drive can run.']]),
  ...[0,1].map(i=>['servo-mount-screw-'+i,(i?'Right':'Left')+' servo mounting screw','Passes through the servo flange, bracket and aligned bored standoff. With both power sources off and the rod removed, inspect the axial withdrawal and screw rotation. The bracket supports the case while the screws are inspected.']),
  ['base','Plywood exhibition base','Supports a tabletop door, its jamb and the separate keypad panel. This is an educational mechanism, not a building security product.'],
  ['frame','Fixed door frame & keypad panel','Keeps the servo and bolt guide on the fixed jamb while the door and its strike move together.'],
@@ -10,7 +11,7 @@ export const exhibitMechanismParts=[
  ['strike','Moving strike eye','The bolt enters this actual circular opening on the closed door. Two stand-offs attach the eye to the door; the whole eye moves with the hinge.'],
  ['bolt-guide','Fixed sliding-bolt guide','The bore constrains the rod to horizontal travel. The fixed metal bracket carries the guide on the jamb.'],
  ['bolt','Sliding bolt and pivot','The metal rod translates through the guide. Its left tip enters the strike to block the door; the linkage attaches to the pivot at its right end.'],
- ['link','26 mm connecting rod','Joins the horn’s 12 mm-radius crank pin to the sliding bolt pivot. Its length remains constant as the crank rotates.'],
+ ['link','26 mm connecting rod with bored eyes','Joins the horn’s 12 mm-radius crank pin to the sliding bolt pivot. Its two bored eyes sit over the actual pivot pins; washers and spring clips retain them. Its centre-to-centre length remains constant as the crank rotates.'],
  ['servo-bracket','Fixed servo bracket','Carries the micro servo on the jamb, independently of the moving door.'],
  ['servo-case','Micro-servo housing','Representative authored 23 × 12 mm micro-servo geometry, with a separate cover, shaft opening and flange holes. Internal dimensions and gear detail are illustrative.'],
  ['servo-ears','Servo mounting flange','Two actual flange bores locate the housing on its fixed bracket. The casing stays stationary when the output moves.'],
@@ -18,7 +19,7 @@ export const exhibitMechanismParts=[
  ['servo-gears','Servo reduction gears','Illustrative internal gearing carries motion toward the slower output shaft. The tooth count is not a measured gear ratio.'],
  ['servo-shaft','Servo output shaft','Carries the angular output requested on D9. This build uses 35° for retraction and 78° for extension.'],
  ['servo-horn','Servo horn & crank pin','The offset pin traces a circular arc. The connecting rod converts that arc into the bolt’s linear motion.'],
- ['servo-horn-screw','Horn retaining screw','Retains the horn after the shaft is checked at the retracted position. It is separate from the connecting-rod pivot.'],
+ ['servo-horn-screw','Horn retaining screw','Retains the horn after the shaft is checked at the retracted position. It is separate from the connecting-rod pivot. Withdraw it before lifting the horn. Seat it after fitting the horn to the checked 35 degree shaft reference.'],
  ['reed-switch','Fixed magnetic reed contact','The wired half stays on the frame. Its connection goes to D4 and ground; INPUT_PULLUP means an open circuit reads HIGH.'],
  ['reed-magnet','Door-mounted contact magnet','Moves with the door and approaches the fixed reed contact when closed. The model uses an aligned near-closed detection region.'],
  ['keypad-body','3 × 4 matrix keypad','The selected Adafruit PID419 membrane has a 70 × 77 × 1 mm face and seven contacts. Twelve labelled key faces are addressed using four row and three column circuits. Hold a key for at least 25 ms to pass the sketch’s debounce.'],
