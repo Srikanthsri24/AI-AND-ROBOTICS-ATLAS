@@ -1,6 +1,6 @@
 # Continuous balancing operating session
 
-`balance-operating-session.ts` owns the supported checks, sources-OFF manual release and fresh floor startup. `BalanceOperatingView.tsx` renders that state in one canvas with the same mounted hardware, rather than swapping independent prepared scenes. The private handoff fixture begins with the previously verified fitted rig; the eventual production fitting controller must supply its own completed evidence.
+`balance-operating-session.ts` owns the supported checks, sources-OFF manual release and fresh floor startup. `BalanceOperatingView.tsx` renders that state in one canvas with the same mounted hardware, rather than swapping independent prepared scenes. The private handoff fixture begins with the previously verified fitted rig; the production fitting controller supplies evidence derived from all 78 actual placement records. The fixture’s prepared state remains explicitly separate from learner completion.
 
 ## Entry and sources
 

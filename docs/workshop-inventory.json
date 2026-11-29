@@ -4,11 +4,11 @@
   "counts": {
     "catalog": 211,
     "publishedGuides": 150,
-    "registeredWorkshops": 84,
-    "registeredRenderBranches": 84,
+    "registeredWorkshops": 85,
+    "registeredRenderBranches": 85,
     "phase1Cohort": 150,
-    "phase1Registered": 84,
-    "phase1AwaitingWorkshop": 66,
+    "phase1Registered": 85,
+    "phase1AwaitingWorkshop": 65,
     "phase2Cohort": 61,
     "phase2Published": 0,
     "phase2Registered": 0,
@@ -16,6 +16,9 @@
     "phase2Unpublished": 61
   },
   "renderedWorkshopComponents": {
+    "directory-36": [
+      "PickBalanceWorkshop"
+    ],
     "directory-35": [
       "RoverArmCombinedWorkshop"
     ],
@@ -605,13 +608,13 @@
     {
       "id": "directory-35",
       "title": "Obstacle-avoiding car & 6-axis robotic arm"
-    }
-  ],
-  "phase1AwaitingWorkshop": [
+    },
     {
       "id": "directory-36",
       "title": "Pick-and-place rover & Self-balancing robot"
-    },
+    }
+  ],
+  "phase1AwaitingWorkshop": [
     {
       "id": "directory-37",
       "title": "Smart greenhouse system (IoT Smart Greenhouse Kit)"
