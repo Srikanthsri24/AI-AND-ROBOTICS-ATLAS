@@ -22,7 +22,7 @@ function GreenhouseUsbParts({selected,choose,powered,rows=[],motion}:Props){
  const extrude=(id:string,s:Shape,p:P,depth:number)=><mesh position={p} rotation={[0,Math.PI/2,0]} castShadow><extrudeGeometry args={[s,extrusionSettings.get(depth)!]}/>{mat(id,'#bac4d0',.8)}</mesh>;
  const owner=(id:string,node:ReactNode)=><group name={id} userData={{partId:id}} key={id} onClick={(e:ThreeEvent<MouseEvent>)=>{e.stopPropagation();choose(id);}}>{node}</group>;
  return <group ref={root} name="greenhouse-usb-hardware">
- {owner('greenhouse-host-platform',box('greenhouse-host-platform',[-375,7.5,-100],[190,15,190],'#b69b78'))}
+ {owner('greenhouse-host-platform',box('greenhouse-host-platform',[-375,7.5,-80],[190,15,230],'#b69b78'))}
  <group position={[-160,5,-100]}>
  {owner('greenhouse-host-body',<>{box('greenhouse-host-body',[-220,10.5,-20],[110,1,65],'#556078',.5)}{box('greenhouse-host-body',[-220,25.5,-20],[110,1,65],'#8491a6',.5)}{box('greenhouse-host-body',[-274.5,18,-20],[1,14,65],'#556078',.5)}{box('greenhouse-host-body',[-220,18,-52],[108,14,1],'#556078',.5)}<mesh position={[-220,18,12]}><extrudeGeometry args={[shapes.front,{depth:1,bevelEnabled:false}]}/>{mat('greenhouse-host-body','#556078',.5)}</mesh>{extrude('greenhouse-host-body',shapes.side,[-166,18,-20],1)}</>)}
  {owner('greenhouse-host-input',<>{Array.from({length:4},(_,r)=>Array.from({length:11},(_,col)=>box('greenhouse-host-input',[-265+col*9,26.7,-42+r*7],[7,.8,5],'#28364e')))}{box('greenhouse-host-input',[-220,26.2,-1],[30,.3,17],'#64738d')}</>)}
