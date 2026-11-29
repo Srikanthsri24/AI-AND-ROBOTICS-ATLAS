@@ -1,3 +1,4 @@
+import {greenhouseHeldPart} from './greenhouse-handling';
 import type {GreenhouseLesson,GreenhouseLessonInput} from './greenhouse-lesson';
 import type {GreenhouseLessonView} from './greenhouse-lesson-views';
 import {greenhouseLinePrimed} from './greenhouse-pump-calibration';
@@ -12,6 +13,7 @@ export function greenhouseNextInstruction(s:GreenhouseLesson,i:GreenhouseLessonI
  const disconnect=()=>step('Disconnect the keyed soil cable','Keep both sources OFF. Animate the cable removal before carrying the probe or plant; the installed loom stays in place.','receiver','greenhouse-soil-plug');
  const removeProbe=()=>step('Remove and stage the soil probe','Open the service pane fully, choose Soil probe and reverse one movement at a time. The loose probe clears the watering bar before the plant moves.','receiver','greenhouse-soil-pcb',{carryKind:'probe'});
  if(s.pump.mode!=='idle')return step(s.pump.mode==='settling'?'Let the last drops reach the cup':'Watch the supervised pump trial',s.pump.mode==='settling'?'The motor is OFF. Wait for the falling water before reading the additional collected volume.':'Follow water through the actual tubing. Stop pump now interrupts the trial and preserves water already in the line and cup.','pump','greenhouse-pump-rotor');
+ const held=greenhouseHeldPart(s,i);if(held)return step('Finish the held part movement',held.message,held.action.kind==='roof'?'program':'receiver',held.part,held.action.kind==='carry'?{carryKind:held.action.part}:{});
  if(!s.roof.earned.every(Boolean)){if(i.usbOn||i.loadOn)return off();return step('Inspect and refit both roof clips','Keep both sources OFF. Use the roof clip controls to withdraw and reinsert each clip. Watch its lower lip pass through the rear-panel notch and its upper lip retain the roof.','program',s.roof.earned[0]?'greenhouse-roof-retainer-right':'greenhouse-roof-retainer-left');}
  if(!s.pump.result){
   if(s.receiver.receiverCursor!==0||s.receiver.probeCursor!==0||i.fittings.soil.plug!==0){
