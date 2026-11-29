@@ -105,6 +105,10 @@ Two focused tests pass, including 33 routed states with closest-segment checks b
 
 The fixture deliberately starts **pre-threaded**, with the probe already positioned and sources disconnected. It does not prove feeding the individual jumper ends through the wall, earn learner assembly records, or operate the complete greenhouse. Threading, physical source/network connectors, the other circuit wires, calibration and full production integration remain pending. Directory-37 is still private and the completed count remains 85/150.
 
+### Fitting completion safeguard regression
+
+The same render-before-stop safeguard now applies to the earlier receiver and probe inspections. No path or physical geometry changed. UI regressions pass the complete 12-action receiver replay (about 41.6 seconds), all 22 probe-part selections and seven-action probe replay (about 24.2 seconds), exact pause retention, moving labels, pane/doorway guards, final placement and 390 px layouts. Targeted strict TypeScript passes for both fixtures. These results complement the earlier physical path sweeps; they do not replace those sweeps or certify full greenhouse completion.
+
 ### Remaining complete workshop integration
 
 Roof/panel fastening details, soil-harness threading, remaining sensor harnesses and external circuit-wire geometries/endpoints, USB/load/network source mating, the complete assembly/calibration/program/operating UI and final production-route checks remain pending. Integrate the verified receiver and probe motions into that ordered workflow with actual connection/source conditions. Preserve physical water through source/sketch resets and receiver placement; delivery must not instantly overwrite the soil ADC. Directory-37 remains unregistered and excluded from completed counts until these remaining requirements pass.
