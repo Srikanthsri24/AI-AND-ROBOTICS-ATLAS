@@ -13,6 +13,7 @@ import Supply from './GreenhouseLoadSupply';
 import Feeds from './GreenhouseLoadFeeds';
 import Usb from './GreenhouseUsbParts';
 import Network from './GreenhouseNetworkParts';
+import RoofRetention from './GreenhouseRoofRetention';
 import {greenhouseWorkingStatus,type GreenhouseWorkingTrial,type GreenhouseWorkingInput} from '../data/greenhouse-working-trial';
 import {greenhouseNetworkMated} from '../data/greenhouse-network';
 import {greenhousePumpClampPress} from '../data/greenhouse-pump-leads';
@@ -22,12 +23,12 @@ import {greenhouseSoilWithdrawal} from '../data/greenhouse-soil-harness';
 import {greenhouseReceiverPose,type GreenhouseReceiverPose} from '../data/greenhouse-receiver-fitting';
 import {greenhouseProbePose,type GreenhouseProbePose} from '../data/greenhouse-probe-fitting';
 import {floodOwner,floodSurfaceAnchor,type FloodAnchor} from '../data/flood-surface';
-type Props={state:GreenhouseWorkingTrial;input:GreenhouseWorkingInput;selected:string;choose:(id:string)=>void;receiverPose?:GreenhouseReceiverPose;probePose?:GreenhouseProbePose;opening?:number;pumpCutaway?:boolean;linkSpeedMbps?:10|100;onSurfacePick?:(anchor:FloodAnchor)=>void};
+type Props={state:GreenhouseWorkingTrial;input:GreenhouseWorkingInput;selected:string;choose:(id:string)=>void;receiverPose?:GreenhouseReceiverPose;probePose?:GreenhouseProbePose;opening?:number;pumpCutaway?:boolean;roofClipFit?:readonly[number,number];linkSpeedMbps?:10|100;onSurfacePick?:(anchor:FloodAnchor)=>void};
 /** Same authored physical components as the fitting lesson. Dynamics use the
  * operation's real water/rotor state; source indicators use retained connectors.
  * Link/activity are a teaching view of the powered bench peer and page packets,
  * not a frame-level PHY negotiation or carrier-traffic simulation. */
-export default function GreenhouseWorkingWorkbench({state,input,selected,choose,receiverPose,probePose,opening=0,pumpCutaway=false,linkSpeedMbps=100,onSurfacePick}:Props){
+export default function GreenhouseWorkingWorkbench({state,input,selected,choose,receiverPose,probePose,opening=0,pumpCutaway=false,roofClipFit,linkSpeedMbps=100,onSurfacePick}:Props){
  const root=useRef<Group>(null),motion=useRef(input.usb);motion.current=input.usb;
  const {operation,telemetry}=state,pose=receiverPose??greenhouseReceiverPose(operation.fluid.receiver==='pot'?12:0),probe=probePose??greenhouseProbePose(operation.fluid.receiver==='pot'?7:0),finalProbe=greenhouseProbePose(7),same=(a:readonly number[],b:readonly number[])=>a.length===3&&a.every((v,i)=>Math.abs(v-b[i])<=1e-6);
  if(input.fittings.soil.plug===1&&(!same(probe.position,finalProbe.position)||!same(probe.rotation,finalProbe.rotation)))throw new Error('Unplug the probe harness before moving the probe away from its fitted cable position');
@@ -39,5 +40,5 @@ export default function GreenhouseWorkingWorkbench({state,input,selected,choose,
   for(const [name,on]of [['LINK1',linked],['100M1',linked&&linkSpeedMbps===100],['ACT',activity]]as const)world.getObjectByName('greenhouse-ethernet-component-'+name)?.traverse(o=>{const mesh=o as Mesh;if(!mesh.isMesh)return;const geometry=mesh.geometry as Mesh['geometry']&{parameters?:{height?:number}};if(geometry.parameters?.height!==.16)return;const material=mesh.material as MeshStandardMaterial;material.emissive.set(on?'#4fbf6a':'#000000');material.emissiveIntensity=on?1.5:0;});
   world.updateWorldMatrix(true,true);
  },-1);
- return <group ref={root} name="greenhouse-working-world" scale={.01} onPointerDown={e=>{if(!floodOwner(e.object))return;const anchor=floodSurfaceAnchor(e.object,e.point,e.face,e.instanceId);if(anchor)onSurfacePick?.(anchor);}}><Bench {...{selected,choose,logicPowered,pumpOutputPress,fanOutputPress,opening}} fluid={operation.fluid} receiverPose={pose} probePose={probe}/><Loom {...{selected,choose}}/><Soil {...{selected,choose}} state={f.soil} loom/><Temperature {...{selected,choose}} state={f.temperature} loom/><Jumpers {...{selected,choose}} state={f.references}/><DriverHarness {...{selected,choose}} state={f.drivers}/><PumpLeads {...{selected,choose}} state={f.pump}/><FanOutput {...{selected,choose}} state={f.fan}/><Supply {...{selected,choose,clampRelease}} withdrawal={greenhouseSoilWithdrawal(f.supply.barrel)*4/3}/><Feeds {...{selected,choose}} state={f.supply}/><Usb {...{selected,choose,motion}} powered={logicPowered}/><Network {...{selected,choose}} state={input.network}/></group>;
+ return <group ref={root} name="greenhouse-working-world" scale={.01} onPointerDown={e=>{if(!floodOwner(e.object))return;const anchor=floodSurfaceAnchor(e.object,e.point,e.face,e.instanceId);if(anchor)onSurfacePick?.(anchor);}}><Bench {...{selected,choose,logicPowered,pumpOutputPress,fanOutputPress,opening}} fluid={operation.fluid} receiverPose={pose} probePose={probe}/><Loom {...{selected,choose}}/><Soil {...{selected,choose}} state={f.soil} loom/><Temperature {...{selected,choose}} state={f.temperature} loom/><Jumpers {...{selected,choose}} state={f.references}/><DriverHarness {...{selected,choose}} state={f.drivers}/><PumpLeads {...{selected,choose}} state={f.pump}/><FanOutput {...{selected,choose}} state={f.fan}/><Supply {...{selected,choose,clampRelease}} withdrawal={greenhouseSoilWithdrawal(f.supply.barrel)*4/3}/><Feeds {...{selected,choose}} state={f.supply}/><Usb {...{selected,choose,motion}} powered={logicPowered}/><Network {...{selected,choose}} state={input.network}/><RoofRetention world={root} {...{selected,choose}} fit={roofClipFit}/></group>;
 }

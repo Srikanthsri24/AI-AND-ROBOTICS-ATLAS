@@ -1,3 +1,4 @@
+import {greenhouseRoofRetainerParts} from '../data/greenhouse-roof-retention';
 import {greenhouseLoomParts} from './GreenhouseCableLoom';
 import {tapPumpParts} from './TapPeristalticPump';
 import {greenhouseUnoParts} from '../data/greenhouse-uno-parts';
@@ -23,7 +24,7 @@ const pump:Record<string,readonly[string,string]>={
  'tap-pump-outlet':['Pump delivery lead','Joins the fixed greenhouse delivery hose. Water must fill the upstream line before it can fall from the receiving outlet.'],
  'tap-pump-mount':['Pump mounting flange','Two mounting bores, 50 mm apart, fasten the pump to its raised greenhouse bracket. The flange supports the motor rather than carrying water.'],
 };
-export const greenhouseWorkbenchParts:readonly GreenhousePart[]=[
+export const greenhouseWorkbenchParts:readonly GreenhousePart[]=[...greenhouseRoofRetainerParts,
  ...greenhouseLoomParts,...greenhouseUnoParts,...greenhouseCabinetParts,...greenhouseSensorParts,...greenhouseDriverParts,...greenhouseFanParts,...greenhousePlumbingParts,...greenhouseEthernetParts,
  ...tapPumpParts.map(([id,label,description])=>({id:'greenhouse-'+id.slice(4),label:pump[id]?.[0]??label,description:pump[id]?.[1]??description})),
  ...greenhouseSoilHarnessParts,...greenhouseTemperatureHarnessParts,...greenhouseReferenceParts,...greenhouseDriverHarnessParts,...greenhousePumpLeadParts,...greenhouseFanOutputParts,...greenhouseSupplyParts,

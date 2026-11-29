@@ -267,3 +267,6 @@ The controlled programming panel provides language/board/baud information, sourc
 
 
 Working-trial indicator assumptions: the official [W5500 datasheet v1.1.0](https://docs.wiznet.io/assets/files/W5500_ds_v110e-226ffec190c588b69f88d629789585e1.pdf), pin descriptions on page 9 and PHYCFGR on page 42, distinguish link, speed and activity. The teaching model uses a powered, mated peer as link availability, an explicit default 100 Mbps peer profile, and a short ACT indication for dashboard responses. It does not simulate PHY negotiation timing or all Ethernet/ARP traffic. The pump inspection hides the virtual front cover only and is labelled as a model cutaway.
+
+
+Roof retention teaching hardware: the two U-section polymer clips and matching rear-panel notches are authored for this workshop model, rather than a claimed catalog part. The rendered geometry uses a continuous 1 mm section, 12 mm width, 30 mm insertion travel and 14 × 6 mm open-edge sheet clearance. The nominal retained stack is the model's 8 mm rail plus 1.5 mm roof. Material flex, insertion force and friction are not simulated. The CPU mesh tests distinguish clearance from the overlap that would occur without the notch; complete native scene and wiring-position checks remain pending.
