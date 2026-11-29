@@ -4,7 +4,7 @@ const assert=require('node:assert/strict'),{chromium}=require('playwright');
  try{
   const page=await browser.newPage({viewport:{width:1440,height:1100}}),errors=[];
   page.on('pageerror',e=>{errors.push(e.message);console.error(e.stack);});
-  await page.goto('http://127.0.0.1:5190/scripts/fixtures/greenhouse-temperature-harness.html');
+  await page.goto('http://127.0.0.1:5190/scripts/fixtures/greenhouse-temperature-harness.html'+(process.argv.includes('--loom')?'?loom=1':''));
   await page.waitForFunction(()=>!!window.__greenhouseTemperatureHarness,{},{timeout:60000});
   await page.waitForFunction(()=>{let ready=true;window.__greenhouseTemperatureHarness.root.traverse(o=>{if('text'in o&&!o.textRenderInfo)ready=false;});return ready;});
   await page.screenshot({path:'/tmp/atlas-greenhouse-temperature-harness-overview.png'});
@@ -12,12 +12,12 @@ const assert=require('node:assert/strict'),{chromium}=require('playwright');
    const {Box3,Vector3,Matrix4}=await import('/node_modules/three/build/three.module.js');
    const {roverConnectorMeshesIntersect:intersects}=await import('/src/modules/rover-connector-intersection.ts');
    const {floodVisible,floodOwner}=await import('/src/data/flood-surface.ts');
-   const {greenhouseTemperatureHarnessPose:pose,greenhouseTemperatureHarnessContacts:contacts}=await import('/src/data/greenhouse-temperature-harness.ts');
+   const {greenhouseTemperatureHarnessPose:pose,greenhouseTemperatureHarnessContacts:contacts}=await import('/src/data/greenhouse-temperature-harness.ts');const {greenhouseLoomCutLength}=await import('/src/data/greenhouse-loom-routing.ts');
    const r=window.__greenhouseTemperatureHarness.root;
    const mesh=(id,filter)=>{let found=null;r.getObjectByName(id).traverse(o=>{if(o.isMesh&&filter(o))found=o;});if(!found)throw Error('Missing physical mesh '+id);return found;};
    const bounds=m=>{const box=new Box3().setFromObject(m,true);return {min:r.worldToLocal(box.min.clone()),max:r.worldToLocal(box.max.clone())};};
    const fixed=[];
-   for(const name of ['greenhouse-complete-bench','greenhouse-soil-harness'])r.getObjectByName(name).traverse(m=>{
+   for(const name of ['greenhouse-complete-bench','greenhouse-soil-harness',...(r.getObjectByName('greenhouse-cable-loom')?['greenhouse-cable-loom']:[])])r.getObjectByName(name).traverse(m=>{
     if(m.isMesh&&floodVisible(m)&&m.text===undefined&&!(floodOwner(m)??'').includes('water'))fixed.push({mesh:m,box:new Box3().setFromObject(m,true),matrix:m.matrixWorld.clone(),geometry:m.geometry,version:m.geometry.attributes.position.version,parent:m.parent});
    });
    window.__temperatureHarnessPhysical=(checkEnvironment=true)=>{
@@ -41,7 +41,7 @@ const assert=require('node:assert/strict'),{chromium}=require('playwright');
      const jointCore=mesh('greenhouse-temperature-joint-'+id,o=>o.geometry.type==='CylinderGeometry'),jointPoint=r.worldToLocal(jointCore.localToWorld(new Vector3(0,-2,0))),endCore=mesh('greenhouse-temperature-end-'+id,o=>o.geometry.type==='BoxGeometry'&&o.geometry.parameters.height===6&&o.material.metalness>.5),endPoint=r.worldToLocal(endCore.localToWorld(new Vector3(0,3,0)));
      const cableBox=new Box3().setFromObject(cable,true);
      if(checkEnvironment)for(const s of [...fixed,...grommet])if(cableBox.intersectsBox(s.box)&&intersects(s.mesh,cable)){hits.push([id,floodOwner(s.mesh),s.mesh.geometry.type]);if(hits.length>=5)break;}
-     result.push({id,overlap,expected:expected.find(c=>c.channel===id),lateral:Math.min(endBox.max.x,target.max.x)-Math.max(endBox.min.x,target.min.x),grip:Math.min(endBox.max.z,target.max.z)-Math.max(endBox.min.z,target.min.z),length,jointError:ring(0).distanceTo(jointPoint),endError:ring(core.geometry.parameters.tubularSegments).distanceTo(endPoint)});
+     result.push({id,expectedLength:window.__greenhouseTemperatureHarness.loom?greenhouseLoomCutLength('temperature',id):800,overlap,expected:expected.find(c=>c.channel===id),lateral:Math.min(endBox.max.x,target.max.x)-Math.max(endBox.min.x,target.min.x),grip:Math.min(endBox.max.z,target.max.z)-Math.max(endBox.min.z,target.min.z),length,jointError:ring(0).distanceTo(jointPoint),endError:ring(core.geometry.parameters.tubularSegments).distanceTo(endPoint)});
     }
     return {result,hits};
    };
@@ -62,12 +62,12 @@ const assert=require('node:assert/strict'),{chromium}=require('playwright');
   for(let i=0;i<=((process.argv.includes('--ui-only')||process.argv.includes('--showcase-only'))?-1:process.argv.includes('--initial-only')?0:12);i++){
    const cursor=i/4;await page.evaluate(c=>window.__greenhouseTemperatureHarness.apply(c),cursor);await page.waitForFunction(c=>window.__greenhouseTemperatureHarness.cursor===c,cursor);
    const physical=await page.evaluate(()=>window.__temperatureHarnessPhysical());assert.deepEqual(physical.hits,[],'Actual cable clearance at '+cursor+': '+JSON.stringify(physical.hits));
-   for(const c of physical.result){assert.ok(Math.abs(c.overlap-c.expected.overlap)<1e-5&&c.lateral>0&&c.grip>0,JSON.stringify(c));assert.ok(Math.abs(c.length-800)<.2&&c.jointError<1e-5&&c.endError<1e-5,JSON.stringify(c));}
+   for(const c of physical.result){assert.ok(Math.abs(c.overlap-c.expected.overlap)<1e-5&&c.lateral>0&&c.grip>0,JSON.stringify(c));assert.ok(Math.abs(c.length-c.expectedLength)<.2&&c.jointError<1e-5&&c.endError<1e-5,JSON.stringify(c));}
    console.log('ACTUAL TEMPERATURE CONTACTS / COPPER CONTINUITY / ROUTING / LENGTH PASS',cursor);
   }
   if(process.argv.includes('--initial-only')){assert.deepEqual(errors,[]);return;}
   if(process.argv.includes('--showcase-only')){await page.evaluate(()=>window.__greenhouseTemperatureHarness.apply(3));await page.waitForFunction(()=>window.__greenhouseTemperatureHarness.cursor===3);}
-  const allParts=await page.evaluate(async()=>(await import('/src/data/greenhouse-temperature-harness.ts')).greenhouseTemperatureHarnessParts),parts=process.argv.includes('--showcase-only')?allParts.filter(p=>['greenhouse-temperature-joint-power','greenhouse-temperature-sleeve-power','greenhouse-temperature-end-signal'].includes(p.id)):allParts;
+  const allParts=await page.evaluate(async()=>window.__greenhouseTemperatureHarness.loom?window.__greenhouseTemperatureHarness.metadata.filter(p=>p.id.startsWith('greenhouse-temperature-')||p.id.startsWith('greenhouse-loom-')):(await import('/src/data/greenhouse-temperature-harness.ts')).greenhouseTemperatureHarnessParts),parts=process.argv.includes('--showcase-only')?allParts.filter(p=>['greenhouse-temperature-joint-power','greenhouse-temperature-sleeve-power','greenhouse-temperature-end-signal'].includes(p.id)):allParts;
   for(const {id,label}of parts){
    const inspect=id.startsWith('greenhouse-temperature-joint-');await page.evaluate(b=>window.__greenhouseTemperatureHarness.inspect(b),inspect);await page.waitForFunction(b=>window.__greenhouseTemperatureHarness.inspectJoints===b,inspect);
    const point=await page.evaluate(id=>window.__greenhouseTemperatureHarness.focus(id),id);assert.ok(point,'Visible actual part '+id);const canvas=await page.locator('canvas').boundingBox();await page.mouse.click(canvas.x+point.x,canvas.y+point.y);await page.waitForFunction(id=>window.__greenhouseTemperatureHarness.selected===id,id);await page.locator('.crane-surface-label').waitFor();assert.equal(await page.getByRole('heading',{level:3}).innerText(),label);

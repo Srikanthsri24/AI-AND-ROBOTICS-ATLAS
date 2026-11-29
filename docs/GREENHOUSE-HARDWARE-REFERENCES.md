@@ -121,6 +121,27 @@ All 13 temperature owners pass actual pointer picking, material highlighting, at
 
 **Still private and incomplete:** this inspection starts with the temperature harness prepared and pre-threaded, and both sources disconnected. It does not prove threading, source mating, the remaining 15 external circuit conductors or the complete operating lesson. The current sensor service-loop paths are authored inspection shapes, not gravity or restraint simulations. Their tall unsupported arches need tidy, supported final cable dressing before the complete workshop meets the approved visual standard. Keep directory-37 unregistered and the total at 85/150.
 
+### Supported cable-dressing revision (private inspection)
+
+The `?loom=1` harness inspections replace the earlier unsupported tall arches with a dry backboard, six fixed hollow cable drums, entry combs, paired service-bend guides and separate output eyelets. Each conductor has two fixed wraps; fitting movement changes a short hanging bend between supported straight landings instead of stretching the conductor or abruptly rewinding a drum. The route is authored, not a gravity simulation. The Atlas purple support kit is an additional classroom assembly, not a manufacturer accessory.
+
+| Prepared conductor | Route-cut insulated length |
+| --- | ---: |
+| Soil supply | 1230 mm |
+| Soil ground | 1210 mm |
+| Soil analog signal | 1080 mm |
+| Temperature supply | 1350 mm |
+| Temperature ground | 1310 mm |
+| Temperature analog signal | 1150 mm |
+
+These lengths supersede the legacy 600/800 mm inspection harnesses for the supported layout. Every cut length remains fixed during fitting. The six spool front flanges have open spokes so the real wound jacket remains visible. Separate shafts, rear nuts and washers seat against the actual panel and flange faces. The panel rests on the foot ledges with 0.2 mm clearance on each side of its slots. Four anchor fasteners pass through actual stand-foot bores; paired service supports prevent the short hanging bends from floating in space.
+
+Twenty focused routing/intersection tests pass, including all six wires checked against themselves and each other through 29 fitting states, fixed cut lengths, two retained wraps and smooth service-bend changes. Native hardware inspection passes all six panel bores, four stand-foot bores, twelve service-guide passages, seating planes and six front-flange windows. Positive material-control rays distinguish genuine openings from missing parts. The actual outer wire jacket is visible through each spool window. Targeted strict TypeScript passes.
+
+The supported temperature replay passes thirteen rendered contact/continuity/length/clearance poses, all 41 actual part selections with highlighting and attached explanations, full three-action playback, final metal seating, pause, moving-terminal labels, pane guards and phone layout. The matching soil replay and the independent deforming-wire label regression are still pending for this revision.
+
+Both inspections start with prepared, pre-threaded leads and disconnected sources. They do not yet teach installing/threading the support kit, earn ordered learner records or complete the greenhouse. Keep directory-37 private and the total at 85/150.
+
 ### Remaining complete workshop integration
 
-Roof/panel fastening details, sensor-harness threading, supported final cable dressing, the remaining 15 external circuit-wire geometries/endpoints, USB/load/network source mating, the complete assembly/calibration/program/operating UI and final production-route checks remain pending. Integrate the verified receiver and probe motions into that ordered workflow with actual connection/source conditions. Preserve physical water through source/sketch resets and receiver placement; delivery must not instantly overwrite the soil ADC. Directory-37 remains unregistered and excluded from completed counts until these remaining requirements pass.
+Roof/panel fastening details, sensor-harness threading, integration of the supported cable dressing, the remaining 15 external circuit-wire geometries/endpoints, USB/load/network source mating, the complete assembly/calibration/program/operating UI and final production-route checks remain pending. Integrate the verified receiver and probe motions into that ordered workflow with actual connection/source conditions. Preserve physical water through source/sketch resets and receiver placement; delivery must not instantly overwrite the soil ADC. Directory-37 remains unregistered and excluded from completed counts until these remaining requirements pass.

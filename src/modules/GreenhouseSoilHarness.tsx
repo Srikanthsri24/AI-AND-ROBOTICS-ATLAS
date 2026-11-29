@@ -3,12 +3,13 @@ import{Path,Shape,TubeGeometry}from'three';
 import type{ThreeEvent}from'@react-three/fiber';
 import{greenhouseSoilPins}from'../data/greenhouse-sensors';
 import{greenhouseSoilLead,greenhouseSoilWithdrawal,greenhouseSoilHarnessOrigin as origin,greenhouseSoilDestinations,type GreenhouseSoilHarnessState}from'../data/greenhouse-soil-harness';
+import{greenhouseLoomLead,greenhouseLoomCutLength}from'../data/greenhouse-loom-routing';
 type P=[number,number,number];
 function annulus(outer:number,inner:number){const s=new Shape();s.absarc(0,0,outer,0,Math.PI*2,false);const h=new Path();h.absarc(0,0,inner,0,Math.PI*2,true);s.holes.push(h);return s;}
-function GreenhouseSoilHarness({state,selected,choose}:{state:GreenhouseSoilHarnessState;selected:string;choose:(id:string)=>void}){
+function GreenhouseSoilHarness({state,selected,choose,loom=false}:{state:GreenhouseSoilHarnessState;selected:string;choose:(id:string)=>void;loom?:boolean}){
  const shapes=useMemo(()=>{const s=new Shape();s.moveTo(-3.55,-2.3);s.lineTo(3.55,-2.3);s.lineTo(3.55,1.7);s.lineTo(-3.55,1.7);s.closePath();for(const pin of greenhouseSoilPins){const h=new Path();h.moveTo(pin.x-.425,-.425);h.lineTo(pin.x-.425,.425);h.lineTo(pin.x+.425,.425);h.lineTo(pin.x+.425,-.425);h.closePath();s.holes.push(h);}return{shell:s,crimp:annulus(.29,.175),grommet:annulus(3.35,3),flange:annulus(4.2,3)};},[]);
- const curves=useMemo(()=>greenhouseSoilPins.map(p=>greenhouseSoilLead(p.id,state)),[state.plug,state.ends.ground,state.ends.power,state.ends.signal]);
- const wires=useMemo(()=>curves.map(curve=>({jacket:new TubeGeometry(curve,600,.45,12,false),core:new TubeGeometry(curve,600,.18,10,false)})),[curves]);useEffect(()=>()=>wires.forEach(g=>{g.jacket.dispose();g.core.dispose();}),[wires]);
+ const curves=useMemo(()=>greenhouseSoilPins.map(p=>loom?greenhouseLoomLead('soil',p.id,state.plug,state.ends[p.id]).curve:greenhouseSoilLead(p.id,state)),[state.plug,state.ends.ground,state.ends.power,state.ends.signal,loom]);
+ const wires=useMemo(()=>curves.map((curve,i)=>({jacket:new TubeGeometry(curve,loom?Math.ceil(greenhouseLoomCutLength('soil',greenhouseSoilPins[i].id)*3.5):600,.45,12,false),core:new TubeGeometry(curve,loom?Math.ceil(greenhouseLoomCutLength('soil',greenhouseSoilPins[i].id)*3.5):600,.18,10,false)})),[curves,loom]);useEffect(()=>()=>wires.forEach(g=>{g.jacket.dispose();g.core.dispose();}),[wires]);
  const c=(id:string,color:string)=>selected===id?'#c4a2ff':color;
  const tag=(id:string,node:ReactNode)=><group name={id} userData={{partId:id}} onClick={(e:ThreeEvent<MouseEvent>)=>{e.stopPropagation();choose(id);}}>{node}</group>;
  const box=(id:string,p:P,size:P,color:string,metal=0)=><mesh key={p.join(',')} position={p} castShadow><boxGeometry args={size}/><meshStandardMaterial color={c(id,color)} metalness={metal} roughness={metal?.32:.6}/></mesh>;

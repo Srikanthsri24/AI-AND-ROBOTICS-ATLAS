@@ -33,6 +33,7 @@ export const greenhouseTemperatureDestinations=Object.fromEntries(greenhouseTemp
  return [pin.id,{at,tip:at[1]-(pin.id==='signal'?5.1:6),label:pin.id==='ground'?'C6 · sensor ground clip':pin.id==='power'?'C3 · sensor 5 V clip':'Shield A1'}];
 })) as Record<GreenhouseTemperatureChannel,{at:GreenhousePoint;tip:number;label:string}>;
 
+export function greenhouseTemperatureSource(channel:GreenhouseTemperatureChannel){const pin=greenhouseTemperaturePins.find(p=>p.id===channel);if(!pin)throw new RangeError('Unknown temperature conductor');const z=b.temperature[2]+greenhouseTemperatureJoint.coreZ,spine=greenhouseRoundedPath([[215,171,z],[215,155,z],[180,155,z],[180,155,-40],[80,155,-40],[50,150,-40],[0,150,-40]]);return new GreenhouseOffsetSpine(spine,pin.x);}
 export function greenhouseTemperatureLead(channel:GreenhouseTemperatureChannel,phase:number){
  const pin=greenhouseTemperaturePins.find(p=>p.id===channel);if(!pin)throw new RangeError('Unknown temperature conductor');
  const z=b.temperature[2]+greenhouseTemperatureJoint.coreZ;
