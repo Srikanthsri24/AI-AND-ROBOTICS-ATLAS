@@ -1,10 +1,11 @@
 import type {GreenhouseLesson,GreenhouseLessonInput} from './greenhouse-lesson';
-export type GreenhouseHandlingAction={kind:'roof';clip:0|1}|{kind:'soil'|'pane'}|{kind:'carry';part:'receiver'|'probe'};
+export type GreenhouseHandlingAction={kind:'roof';clip:0|1}|{kind:'soil'|'pane'|'roof-panel'}|{kind:'carry';part:'receiver'|'probe'};
 export type GreenhouseHeldPart={action:GreenhouseHandlingAction;message:string;part:string};
 const partial=(v:number)=>v>0&&v<1;
 /** A paused carrying pose remains a held part, not a new supporting surface.
  * The cup/plant route has resting arrangements only at 0, 6 and 12. */
 export function greenhouseHeldPart(s:GreenhouseLesson,i:GreenhouseLessonInput):GreenhouseHeldPart|null{
+ if(s.roofPanel.fit!==1)return{action:{kind:'roof-panel'},message:'Lower the held roof panel onto its rails before handling another part.',part:'greenhouse-panel-roof'};
  for(const clip of[0,1] as const)if(partial(s.roof.fit[clip]))return{action:{kind:'roof',clip},message:'Finish withdrawing or inserting the '+(clip===0?'left':'right')+' roof clip before handling another part.',part:clip===0?'greenhouse-roof-retainer-left':'greenhouse-roof-retainer-right'};
  if(partial(i.fittings.soil.plug))return{action:{kind:'soil'},message:'Finish the keyed soil-cable movement before handling another part.',part:'greenhouse-soil-plug'};
  if(partial(i.serviceOpening))return{action:{kind:'pane'},message:'Finish the service-pane movement before handling another part.',part:'greenhouse-door-left'};

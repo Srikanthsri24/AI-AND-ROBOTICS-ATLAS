@@ -1,3 +1,5 @@
+import {greenhouseHandlingReason} from './greenhouse-handling';
+import {greenhouseRoofPanelInitial,greenhouseRoofPanelAdvance,greenhouseRoofPanelReason,type GreenhouseRoofPanel} from './greenhouse-roof-panel';
 import {greenhouseProbeWorkshopProgress,greenhouseProbeWorkshopPose} from './greenhouse-probe-workshop';
 import {greenhouseReferenceConditionReason} from './greenhouse-reference-condition';
 import {greenhouseSoilObservationInitial,greenhouseSoilObservationTick,greenhouseSoilObservedAdc,type GreenhouseSoilObservation} from './greenhouse-soil-observation';
@@ -13,7 +15,7 @@ import {greenhouseModelProgramInitial,greenhouseLoadModelProgram,type Greenhouse
 import {greenhousePhysicalCircuitInput} from './greenhouse-fitted-circuit';
 import {greenhouseTelemetryAdvance} from './greenhouse-network';
 export type GreenhouseLessonInput=Omit<GreenhouseWorkingInput,'program'>&{serviceOpening:number;soilSignal?:'external'|'model'};
-export type GreenhouseLesson={probeTransit:number;dryPotMl:number|null;observation:GreenhouseSoilObservation;conditioning:GreenhouseSoilConditioning;roof:GreenhouseRoofAssembly;working:GreenhouseWorkingTrial;program:GreenhouseModelProgram;soil:GreenhouseCalibration;sample:GreenhouseSoilReference;pump:Omit<GreenhousePumpCalibration,'fluid'>;receiver:Omit<GreenhouseReceiverTransition,'fluid'>;reason:string|null};
+export type GreenhouseLesson={roofPanel:GreenhouseRoofPanel;probeTransit:number;dryPotMl:number|null;observation:GreenhouseSoilObservation;conditioning:GreenhouseSoilConditioning;roof:GreenhouseRoofAssembly;working:GreenhouseWorkingTrial;program:GreenhouseModelProgram;soil:GreenhouseCalibration;sample:GreenhouseSoilReference;pump:Omit<GreenhousePumpCalibration,'fluid'>;receiver:Omit<GreenhouseReceiverTransition,'fluid'>;reason:string|null};
 const pumpState=(s:GreenhouseLesson):GreenhousePumpCalibration=>({...s.pump,fluid:s.working.operation.fluid});
 const receiverState=(s:GreenhouseLesson):GreenhouseReceiverTransition=>({...s.receiver,fluid:s.working.operation.fluid});
 export function greenhouseLessonSoilReady(s:GreenhouseLesson,i:GreenhouseLessonInput){return greenhouseReceiverTransitionStatus(receiverState(s)).plantReady&&i.fittings.soil.plug===1;}
@@ -26,7 +28,7 @@ const pumpInput=(s:GreenhouseLesson,i:GreenhouseLessonInput)=>greenhousePumpInpu
  * starts after the physical kit is built, not a claim that assembly is earned. */
 export function greenhouseLessonInitial(reservoirMl=0):GreenhouseLesson{
  const working=greenhouseWorkingInitial(greenhouseOperationInitial(reservoirMl));
- return{probeTransit:0,dryPotMl:null,observation:greenhouseSoilObservationInitial(),conditioning:greenhouseSoilConditioningInitial(),roof:greenhouseRoofAssemblyInitial(),working,program:greenhouseModelProgramInitial(),soil:greenhouseCalibrationInitial(),sample:'dry',pump:pumpRecord(greenhousePumpCalibrationInitial(working.operation.fluid)),receiver:{receiverCursor:0,probeCursor:0},reason:null};
+ return{roofPanel:greenhouseRoofPanelInitial(),probeTransit:0,dryPotMl:null,observation:greenhouseSoilObservationInitial(),conditioning:greenhouseSoilConditioningInitial(),roof:greenhouseRoofAssemblyInitial(),working,program:greenhouseModelProgramInitial(),soil:greenhouseCalibrationInitial(),sample:'dry',pump:pumpRecord(greenhousePumpCalibrationInitial(working.operation.fluid)),receiver:{receiverCursor:0,probeCursor:0},reason:null};
 }
 export function greenhouseLessonLoad(s:GreenhouseLesson,i:GreenhouseLessonInput,kind:GreenhouseProgramKind):GreenhouseLesson{
  if(s.conditioning.mode!=='idle')return{...s,reason:'Stop soil watering and let its drops settle before loading another program.'};
@@ -95,6 +97,7 @@ export function greenhouseLessonCarry(s:GreenhouseLesson,i:GreenhouseLessonInput
  return{...s,receiver:{receiverCursor:after.receiverCursor,probeCursor:after.probeCursor},working:{...s.working,operation:{...s.working.operation,fluid:after.fluid}}};
 }
 export function greenhouseLessonSourceReason(s:GreenhouseLesson,usbOn:boolean,loadOn:boolean){
+ if((usbOn||loadOn)&&s.roofPanel.fit!==1)return 'Lower the held roof panel onto its rails before enabling a source.';
  if((usbOn||loadOn)&&s.receiver.probeCursor===0&&s.probeTransit!==0)return 'Return the held probe to its rest or finish inserting it before enabling a source.';
  if((usbOn||loadOn)&&s.roof.fit.some(v=>v!==1))return 'Seat both roof retaining clips before enabling a source.';
  const status=greenhouseReceiverTransitionStatus(receiverState(s));
@@ -122,4 +125,10 @@ export function greenhouseLessonAdvance(s:GreenhouseLesson,i:GreenhouseLessonInp
  let next=advanceInput({...s,working:{...s.working,remainderMs:0}},greenhouseLessonObservedInput(s,i),0,frame);
  for(let n=0;n<steps;n++){next=advanceInput(next,greenhouseLessonObservedInput(next,i),1,frame);next={...next,observation:greenhouseSoilObservationTick(next.observation,next.working.operation.fluid.potMl)};}
  return{...next,working:{...next.working,remainderMs}};
+}
+
+export function greenhouseLessonRoofPanelMove(s:GreenhouseLesson,i:GreenhouseLessonInput,target:0|1,ms:number):GreenhouseLesson{
+ const physical={usbOn:i.usbOn,loadOn:i.loadOn,airborneDrops:s.working.operation.fluid.drops.length,clips:s.roof.fit},reason=greenhouseHandlingReason(s,i,{kind:'roof-panel'})??greenhouseRoofPanelReason(physical);
+ if(reason)return{...s,reason};
+ return{...s,roofPanel:greenhouseRoofPanelAdvance(s.roofPanel,physical,target,ms),reason:null};
 }
