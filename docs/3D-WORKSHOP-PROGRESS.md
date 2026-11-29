@@ -2855,3 +2855,9 @@ The final full native run exits 0 for four-action playback, actual click-to-paus
 - Failure was Playwright strict selector ambiguity: the disabled lesson tab and the program choice both have the accessible name “Soil references”. No calibration completion or full journey success is inferred from that partial run.
 - Scoped program selection to the existing `Example program` group and final load control to the working panel. Added automatic screenshot/state/error capture on failure. Script syntax passed.
 - Restarted the corrected complete native journey only after the previous browser process terminated. Current session 24568; log `/tmp/atlas-greenhouse-learner-journey.log`. Runtime source files have not changed during either verification run. Published count remains 85/150.
+
+### Greenhouse release-entry preparation — 2026-11-30
+- Added unregistered `GreenhouseWorkshop.tsx` release entry, with student-facing overview, chapter wording and commissioning handoff explanation. Developer diagnostics default OFF.
+- Replaced the private assembly integration module with a thin developer-preview wrapper around that same flow; avoids separate release and test implementations drifting apart.
+- Targeted strict TypeScript for the release entry and diff whitespace checks passed. Browser/render review and route registration are still pending; no completion/count increase is claimed.
+- Current learner browser run remains session 24568. It loads the individual commissioning fixture, whose imported runtime sources were unchanged by this release-entry preparation. Do not launch a competing GPU test or restart it without terminal evidence.
