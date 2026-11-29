@@ -1,0 +1,1887 @@
+{
+  "status": "Private fan installation checkpoint; greenhouse remains unregistered",
+  "completedWorkshops": 85,
+  "scope": "Complete guarded fan, all fixing stacks and fixed-length pigtail travel as one prepared unit. The growing compartment is empty and roof removed. Sampled clearance is not a continuous swept-volume certificate; own-unit internal joints are not checked against themselves.",
+  "verified": {
+    "nativeExitCode": 0,
+    "sampledFanPoses": [
+      {
+        "progress": 0,
+        "hit": null,
+        "pairs": 2
+      },
+      {
+        "progress": 0.08333333333333333,
+        "hit": null,
+        "pairs": 0
+      },
+      {
+        "progress": 0.16666666666666666,
+        "hit": null,
+        "pairs": 0
+      },
+      {
+        "progress": 0.25,
+        "hit": null,
+        "pairs": 0
+      },
+      {
+        "progress": 0.3333333333333333,
+        "hit": null,
+        "pairs": 0
+      },
+      {
+        "progress": 0.4166666666666667,
+        "hit": null,
+        "pairs": 0
+      },
+      {
+        "progress": 0.5,
+        "hit": null,
+        "pairs": 0
+      },
+      {
+        "progress": 0.5833333333333334,
+        "hit": null,
+        "pairs": 0
+      },
+      {
+        "progress": 0.6666666666666666,
+        "hit": null,
+        "pairs": 0
+      },
+      {
+        "progress": 0.75,
+        "hit": null,
+        "pairs": 0
+      },
+      {
+        "progress": 0.8333333333333334,
+        "hit": null,
+        "pairs": 0
+      },
+      {
+        "progress": 0.9166666666666666,
+        "hit": null,
+        "pairs": 0
+      },
+      {
+        "progress": 1,
+        "hit": null,
+        "pairs": 0
+      },
+      {
+        "progress": 1.0833333333333333,
+        "hit": null,
+        "pairs": 0
+      },
+      {
+        "progress": 1.1666666666666667,
+        "hit": null,
+        "pairs": 0
+      },
+      {
+        "progress": 1.25,
+        "hit": null,
+        "pairs": 0
+      },
+      {
+        "progress": 1.3333333333333333,
+        "hit": null,
+        "pairs": 0
+      },
+      {
+        "progress": 1.4166666666666667,
+        "hit": null,
+        "pairs": 0
+      },
+      {
+        "progress": 1.5,
+        "hit": null,
+        "pairs": 0
+      },
+      {
+        "progress": 1.5833333333333333,
+        "hit": null,
+        "pairs": 0
+      },
+      {
+        "progress": 1.6666666666666667,
+        "hit": null,
+        "pairs": 0
+      },
+      {
+        "progress": 1.75,
+        "hit": null,
+        "pairs": 0
+      },
+      {
+        "progress": 1.8333333333333333,
+        "hit": null,
+        "pairs": 0
+      },
+      {
+        "progress": 1.9166666666666667,
+        "hit": null,
+        "pairs": 0
+      },
+      {
+        "progress": 2,
+        "hit": null,
+        "pairs": 0
+      },
+      {
+        "progress": 2.0833333333333335,
+        "hit": null,
+        "pairs": 0
+      },
+      {
+        "progress": 2.1666666666666665,
+        "hit": null,
+        "pairs": 0
+      },
+      {
+        "progress": 2.25,
+        "hit": null,
+        "pairs": 0
+      },
+      {
+        "progress": 2.3333333333333335,
+        "hit": null,
+        "pairs": 0
+      },
+      {
+        "progress": 2.4166666666666665,
+        "hit": null,
+        "pairs": 0
+      },
+      {
+        "progress": 2.5,
+        "hit": null,
+        "pairs": 0
+      },
+      {
+        "progress": 2.5833333333333335,
+        "hit": null,
+        "pairs": 0
+      },
+      {
+        "progress": 2.6666666666666665,
+        "hit": null,
+        "pairs": 0
+      },
+      {
+        "progress": 2.75,
+        "hit": null,
+        "pairs": 0
+      },
+      {
+        "progress": 2.8333333333333335,
+        "hit": null,
+        "pairs": 0
+      },
+      {
+        "progress": 2.9166666666666665,
+        "hit": null,
+        "pairs": 0
+      },
+      {
+        "progress": 3,
+        "hit": null,
+        "pairs": 0
+      },
+      {
+        "progress": 3.0104166666666665,
+        "hit": null,
+        "pairs": 0
+      },
+      {
+        "progress": 3.0208333333333335,
+        "hit": null,
+        "pairs": 0
+      },
+      {
+        "progress": 3.03125,
+        "hit": null,
+        "pairs": 0
+      },
+      {
+        "progress": 3.0416666666666665,
+        "hit": null,
+        "pairs": 0
+      },
+      {
+        "progress": 3.0520833333333335,
+        "hit": null,
+        "pairs": 0
+      },
+      {
+        "progress": 3.0625,
+        "hit": null,
+        "pairs": 0
+      },
+      {
+        "progress": 3.0729166666666665,
+        "hit": null,
+        "pairs": 0
+      },
+      {
+        "progress": 3.0833333333333335,
+        "hit": null,
+        "pairs": 0
+      },
+      {
+        "progress": 3.09375,
+        "hit": null,
+        "pairs": 0
+      },
+      {
+        "progress": 3.1041666666666665,
+        "hit": null,
+        "pairs": 0
+      },
+      {
+        "progress": 3.1145833333333335,
+        "hit": null,
+        "pairs": 0
+      },
+      {
+        "progress": 3.125,
+        "hit": null,
+        "pairs": 0
+      },
+      {
+        "progress": 3.1354166666666665,
+        "hit": null,
+        "pairs": 0
+      },
+      {
+        "progress": 3.1458333333333335,
+        "hit": null,
+        "pairs": 0
+      },
+      {
+        "progress": 3.15625,
+        "hit": null,
+        "pairs": 0
+      },
+      {
+        "progress": 3.1666666666666665,
+        "hit": null,
+        "pairs": 0
+      },
+      {
+        "progress": 3.1770833333333335,
+        "hit": null,
+        "pairs": 0
+      },
+      {
+        "progress": 3.1875,
+        "hit": null,
+        "pairs": 0
+      },
+      {
+        "progress": 3.1979166666666665,
+        "hit": null,
+        "pairs": 0
+      },
+      {
+        "progress": 3.2083333333333335,
+        "hit": null,
+        "pairs": 0
+      },
+      {
+        "progress": 3.21875,
+        "hit": null,
+        "pairs": 0
+      },
+      {
+        "progress": 3.2291666666666665,
+        "hit": null,
+        "pairs": 0
+      },
+      {
+        "progress": 3.2395833333333335,
+        "hit": null,
+        "pairs": 0
+      },
+      {
+        "progress": 3.25,
+        "hit": null,
+        "pairs": 0
+      },
+      {
+        "progress": 3.2604166666666665,
+        "hit": null,
+        "pairs": 0
+      },
+      {
+        "progress": 3.2708333333333335,
+        "hit": null,
+        "pairs": 0
+      },
+      {
+        "progress": 3.28125,
+        "hit": null,
+        "pairs": 0
+      },
+      {
+        "progress": 3.2916666666666665,
+        "hit": null,
+        "pairs": 0
+      },
+      {
+        "progress": 3.3020833333333335,
+        "hit": null,
+        "pairs": 0
+      },
+      {
+        "progress": 3.3125,
+        "hit": null,
+        "pairs": 0
+      },
+      {
+        "progress": 3.3229166666666665,
+        "hit": null,
+        "pairs": 0
+      },
+      {
+        "progress": 3.3333333333333335,
+        "hit": null,
+        "pairs": 0
+      },
+      {
+        "progress": 3.34375,
+        "hit": null,
+        "pairs": 0
+      },
+      {
+        "progress": 3.3541666666666665,
+        "hit": null,
+        "pairs": 0
+      },
+      {
+        "progress": 3.3645833333333335,
+        "hit": null,
+        "pairs": 0
+      },
+      {
+        "progress": 3.375,
+        "hit": null,
+        "pairs": 0
+      },
+      {
+        "progress": 3.3854166666666665,
+        "hit": null,
+        "pairs": 0
+      },
+      {
+        "progress": 3.3958333333333335,
+        "hit": null,
+        "pairs": 0
+      },
+      {
+        "progress": 3.40625,
+        "hit": null,
+        "pairs": 0
+      },
+      {
+        "progress": 3.4166666666666665,
+        "hit": null,
+        "pairs": 0
+      },
+      {
+        "progress": 3.4270833333333335,
+        "hit": null,
+        "pairs": 0
+      },
+      {
+        "progress": 3.4375,
+        "hit": null,
+        "pairs": 0
+      },
+      {
+        "progress": 3.4479166666666665,
+        "hit": null,
+        "pairs": 0
+      },
+      {
+        "progress": 3.4583333333333335,
+        "hit": null,
+        "pairs": 0
+      },
+      {
+        "progress": 3.46875,
+        "hit": null,
+        "pairs": 0
+      },
+      {
+        "progress": 3.4791666666666665,
+        "hit": null,
+        "pairs": 0
+      },
+      {
+        "progress": 3.4895833333333335,
+        "hit": null,
+        "pairs": 0
+      },
+      {
+        "progress": 3.5,
+        "hit": null,
+        "pairs": 0
+      },
+      {
+        "progress": 3.5104166666666665,
+        "hit": null,
+        "pairs": 0
+      },
+      {
+        "progress": 3.5208333333333335,
+        "hit": null,
+        "pairs": 0
+      },
+      {
+        "progress": 3.53125,
+        "hit": null,
+        "pairs": 0
+      },
+      {
+        "progress": 3.5416666666666665,
+        "hit": null,
+        "pairs": 0
+      },
+      {
+        "progress": 3.5520833333333335,
+        "hit": null,
+        "pairs": 0
+      },
+      {
+        "progress": 3.5625,
+        "hit": null,
+        "pairs": 0
+      },
+      {
+        "progress": 3.5729166666666665,
+        "hit": null,
+        "pairs": 0
+      },
+      {
+        "progress": 3.5833333333333335,
+        "hit": null,
+        "pairs": 0
+      },
+      {
+        "progress": 3.59375,
+        "hit": null,
+        "pairs": 0
+      },
+      {
+        "progress": 3.6041666666666665,
+        "hit": null,
+        "pairs": 0
+      },
+      {
+        "progress": 3.6145833333333335,
+        "hit": null,
+        "pairs": 0
+      },
+      {
+        "progress": 3.625,
+        "hit": null,
+        "pairs": 0
+      },
+      {
+        "progress": 3.6354166666666665,
+        "hit": null,
+        "pairs": 0
+      },
+      {
+        "progress": 3.6458333333333335,
+        "hit": null,
+        "pairs": 0
+      },
+      {
+        "progress": 3.65625,
+        "hit": null,
+        "pairs": 0
+      },
+      {
+        "progress": 3.6666666666666665,
+        "hit": null,
+        "pairs": 0
+      },
+      {
+        "progress": 3.6770833333333335,
+        "hit": null,
+        "pairs": 0
+      },
+      {
+        "progress": 3.6875,
+        "hit": null,
+        "pairs": 0
+      },
+      {
+        "progress": 3.6979166666666665,
+        "hit": null,
+        "pairs": 0
+      },
+      {
+        "progress": 3.7083333333333335,
+        "hit": null,
+        "pairs": 0
+      },
+      {
+        "progress": 3.71875,
+        "hit": null,
+        "pairs": 0
+      },
+      {
+        "progress": 3.7291666666666665,
+        "hit": null,
+        "pairs": 0
+      },
+      {
+        "progress": 3.7395833333333335,
+        "hit": null,
+        "pairs": 0
+      },
+      {
+        "progress": 3.75,
+        "hit": null,
+        "pairs": 0
+      },
+      {
+        "progress": 3.7604166666666665,
+        "hit": null,
+        "pairs": 0
+      },
+      {
+        "progress": 3.7708333333333335,
+        "hit": null,
+        "pairs": 2
+      },
+      {
+        "progress": 3.78125,
+        "hit": null,
+        "pairs": 2
+      },
+      {
+        "progress": 3.7916666666666665,
+        "hit": null,
+        "pairs": 4
+      },
+      {
+        "progress": 3.8020833333333335,
+        "hit": null,
+        "pairs": 6
+      },
+      {
+        "progress": 3.8125,
+        "hit": null,
+        "pairs": 6
+      },
+      {
+        "progress": 3.8229166666666665,
+        "hit": null,
+        "pairs": 6
+      },
+      {
+        "progress": 3.8333333333333335,
+        "hit": null,
+        "pairs": 6
+      },
+      {
+        "progress": 3.84375,
+        "hit": null,
+        "pairs": 6
+      },
+      {
+        "progress": 3.8541666666666665,
+        "hit": null,
+        "pairs": 6
+      },
+      {
+        "progress": 3.8645833333333335,
+        "hit": null,
+        "pairs": 6
+      },
+      {
+        "progress": 3.875,
+        "hit": null,
+        "pairs": 6
+      },
+      {
+        "progress": 3.8854166666666665,
+        "hit": null,
+        "pairs": 6
+      },
+      {
+        "progress": 3.8958333333333335,
+        "hit": null,
+        "pairs": 6
+      },
+      {
+        "progress": 3.90625,
+        "hit": null,
+        "pairs": 6
+      },
+      {
+        "progress": 3.9166666666666665,
+        "hit": null,
+        "pairs": 8
+      },
+      {
+        "progress": 3.9270833333333335,
+        "hit": null,
+        "pairs": 8
+      },
+      {
+        "progress": 3.9375,
+        "hit": null,
+        "pairs": 8
+      },
+      {
+        "progress": 3.9479166666666665,
+        "hit": null,
+        "pairs": 8
+      },
+      {
+        "progress": 3.9583333333333335,
+        "hit": null,
+        "pairs": 10
+      },
+      {
+        "progress": 3.96875,
+        "hit": null,
+        "pairs": 10
+      },
+      {
+        "progress": 3.9791666666666665,
+        "hit": null,
+        "pairs": 10
+      },
+      {
+        "progress": 3.9895833333333335,
+        "hit": null,
+        "pairs": 10
+      },
+      {
+        "progress": 4,
+        "hit": null,
+        "pairs": 10
+      }
+    ],
+    "actualFullPlaybackActions": [
+      1,
+      2,
+      3,
+      4
+    ],
+    "earnedSeatingAndReverseInvalidation": true,
+    "actualClickPausesAnimationAndRetainsSurfaceLabel": true,
+    "actualPartSelectionHighlightLabelAndExplanation": [
+      {
+        "width": 1440,
+        "id": "greenhouse-fan-frame"
+      },
+      {
+        "width": 1440,
+        "id": "greenhouse-fan-stator"
+      },
+      {
+        "width": 1440,
+        "id": "greenhouse-fan-hub"
+      },
+      {
+        "width": 1440,
+        "id": "greenhouse-fan-blades"
+      },
+      {
+        "width": 1440,
+        "id": "greenhouse-fan-label"
+      },
+      {
+        "width": 1440,
+        "id": "greenhouse-fan-wire-negative"
+      },
+      {
+        "width": 1440,
+        "id": "greenhouse-fan-wire-positive"
+      },
+      {
+        "width": 1440,
+        "id": "greenhouse-fan-plug"
+      },
+      {
+        "width": 1440,
+        "id": "greenhouse-fan-contact-negative"
+      },
+      {
+        "width": 1440,
+        "id": "greenhouse-fan-contact-positive"
+      },
+      {
+        "width": 1440,
+        "id": "greenhouse-fan-guard"
+      },
+      {
+        "width": 1440,
+        "id": "greenhouse-fan-guard-spacers"
+      },
+      {
+        "width": 1440,
+        "id": "greenhouse-fan-fastener-0"
+      },
+      {
+        "width": 1440,
+        "id": "greenhouse-fan-fastener-1"
+      },
+      {
+        "width": 1440,
+        "id": "greenhouse-fan-fastener-2"
+      },
+      {
+        "width": 1440,
+        "id": "greenhouse-fan-fastener-3"
+      },
+      {
+        "width": 390,
+        "id": "greenhouse-fan-frame"
+      },
+      {
+        "width": 390,
+        "id": "greenhouse-fan-stator"
+      },
+      {
+        "width": 390,
+        "id": "greenhouse-fan-hub"
+      },
+      {
+        "width": 390,
+        "id": "greenhouse-fan-blades"
+      },
+      {
+        "width": 390,
+        "id": "greenhouse-fan-label"
+      },
+      {
+        "width": 390,
+        "id": "greenhouse-fan-wire-negative"
+      },
+      {
+        "width": 390,
+        "id": "greenhouse-fan-wire-positive"
+      },
+      {
+        "width": 390,
+        "id": "greenhouse-fan-plug"
+      },
+      {
+        "width": 390,
+        "id": "greenhouse-fan-contact-negative"
+      },
+      {
+        "width": 390,
+        "id": "greenhouse-fan-contact-positive"
+      },
+      {
+        "width": 390,
+        "id": "greenhouse-fan-guard"
+      },
+      {
+        "width": 390,
+        "id": "greenhouse-fan-guard-spacers"
+      },
+      {
+        "width": 390,
+        "id": "greenhouse-fan-fastener-0"
+      },
+      {
+        "width": 390,
+        "id": "greenhouse-fan-fastener-1"
+      },
+      {
+        "width": 390,
+        "id": "greenhouse-fan-fastener-2"
+      },
+      {
+        "width": 390,
+        "id": "greenhouse-fan-fastener-3"
+      }
+    ],
+    "phoneOverflowAndRuntimeErrors": true,
+    "unitTests": 5,
+    "strictTypeScript": true,
+    "seatedFanDesktopVisuallyReviewed": true,
+    "sharedMountAuditExitCode": 0,
+    "cradleAndRelocatedExhaustScreenVsAllWiringPoses": [
+      {
+        "cursor": 0,
+        "hit": null,
+        "pairs": 89111,
+        "exact": 228,
+        "mountMeshes": 36
+      },
+      {
+        "cursor": 0.25,
+        "hit": null,
+        "pairs": 828,
+        "exact": 216,
+        "mountMeshes": 36
+      },
+      {
+        "cursor": 0.5,
+        "hit": null,
+        "pairs": 828,
+        "exact": 0,
+        "mountMeshes": 36
+      },
+      {
+        "cursor": 0.75,
+        "hit": null,
+        "pairs": 828,
+        "exact": 0,
+        "mountMeshes": 36
+      },
+      {
+        "cursor": 1,
+        "hit": null,
+        "pairs": 828,
+        "exact": 0,
+        "mountMeshes": 36
+      },
+      {
+        "cursor": 1.25,
+        "hit": null,
+        "pairs": 288,
+        "exact": 0,
+        "mountMeshes": 36
+      },
+      {
+        "cursor": 1.5,
+        "hit": null,
+        "pairs": 288,
+        "exact": 0,
+        "mountMeshes": 36
+      },
+      {
+        "cursor": 1.75,
+        "hit": null,
+        "pairs": 288,
+        "exact": 0,
+        "mountMeshes": 36
+      },
+      {
+        "cursor": 2,
+        "hit": null,
+        "pairs": 288,
+        "exact": 0,
+        "mountMeshes": 36
+      },
+      {
+        "cursor": 2.25,
+        "hit": null,
+        "pairs": 288,
+        "exact": 0,
+        "mountMeshes": 36
+      },
+      {
+        "cursor": 2.5,
+        "hit": null,
+        "pairs": 288,
+        "exact": 0,
+        "mountMeshes": 36
+      },
+      {
+        "cursor": 2.75,
+        "hit": null,
+        "pairs": 288,
+        "exact": 0,
+        "mountMeshes": 36
+      },
+      {
+        "cursor": 3,
+        "hit": null,
+        "pairs": 288,
+        "exact": 0,
+        "mountMeshes": 36
+      },
+      {
+        "cursor": 3.25,
+        "hit": null,
+        "pairs": 288,
+        "exact": 0,
+        "mountMeshes": 36
+      },
+      {
+        "cursor": 3.5,
+        "hit": null,
+        "pairs": 288,
+        "exact": 0,
+        "mountMeshes": 36
+      },
+      {
+        "cursor": 3.75,
+        "hit": null,
+        "pairs": 288,
+        "exact": 0,
+        "mountMeshes": 36
+      },
+      {
+        "cursor": 4,
+        "hit": null,
+        "pairs": 1584,
+        "exact": 24,
+        "mountMeshes": 36
+      },
+      {
+        "cursor": 4.25,
+        "hit": null,
+        "pairs": 288,
+        "exact": 8,
+        "mountMeshes": 36
+      },
+      {
+        "cursor": 4.5,
+        "hit": null,
+        "pairs": 288,
+        "exact": 8,
+        "mountMeshes": 36
+      },
+      {
+        "cursor": 4.75,
+        "hit": null,
+        "pairs": 288,
+        "exact": 8,
+        "mountMeshes": 36
+      },
+      {
+        "cursor": 5,
+        "hit": null,
+        "pairs": 288,
+        "exact": 8,
+        "mountMeshes": 36
+      },
+      {
+        "cursor": 5.25,
+        "hit": null,
+        "pairs": 288,
+        "exact": 8,
+        "mountMeshes": 36
+      },
+      {
+        "cursor": 5.5,
+        "hit": null,
+        "pairs": 288,
+        "exact": 8,
+        "mountMeshes": 36
+      },
+      {
+        "cursor": 5.75,
+        "hit": null,
+        "pairs": 288,
+        "exact": 8,
+        "mountMeshes": 36
+      },
+      {
+        "cursor": 6,
+        "hit": null,
+        "pairs": 288,
+        "exact": 8,
+        "mountMeshes": 36
+      },
+      {
+        "cursor": 6.25,
+        "hit": null,
+        "pairs": 288,
+        "exact": 8,
+        "mountMeshes": 36
+      },
+      {
+        "cursor": 6.5,
+        "hit": null,
+        "pairs": 288,
+        "exact": 8,
+        "mountMeshes": 36
+      },
+      {
+        "cursor": 6.75,
+        "hit": null,
+        "pairs": 288,
+        "exact": 8,
+        "mountMeshes": 36
+      },
+      {
+        "cursor": 7,
+        "hit": null,
+        "pairs": 1800,
+        "exact": 8,
+        "mountMeshes": 36
+      },
+      {
+        "cursor": 7.25,
+        "hit": null,
+        "pairs": 288,
+        "exact": 0,
+        "mountMeshes": 36
+      },
+      {
+        "cursor": 7.5,
+        "hit": null,
+        "pairs": 288,
+        "exact": 0,
+        "mountMeshes": 36
+      },
+      {
+        "cursor": 7.75,
+        "hit": null,
+        "pairs": 288,
+        "exact": 0,
+        "mountMeshes": 36
+      },
+      {
+        "cursor": 8,
+        "hit": null,
+        "pairs": 288,
+        "exact": 0,
+        "mountMeshes": 36
+      },
+      {
+        "cursor": 8.25,
+        "hit": null,
+        "pairs": 288,
+        "exact": 0,
+        "mountMeshes": 36
+      },
+      {
+        "cursor": 8.5,
+        "hit": null,
+        "pairs": 288,
+        "exact": 0,
+        "mountMeshes": 36
+      },
+      {
+        "cursor": 8.75,
+        "hit": null,
+        "pairs": 288,
+        "exact": 0,
+        "mountMeshes": 36
+      },
+      {
+        "cursor": 9,
+        "hit": null,
+        "pairs": 288,
+        "exact": 0,
+        "mountMeshes": 36
+      },
+      {
+        "cursor": 9.25,
+        "hit": null,
+        "pairs": 288,
+        "exact": 0,
+        "mountMeshes": 36
+      },
+      {
+        "cursor": 9.5,
+        "hit": null,
+        "pairs": 288,
+        "exact": 0,
+        "mountMeshes": 36
+      },
+      {
+        "cursor": 9.75,
+        "hit": null,
+        "pairs": 288,
+        "exact": 0,
+        "mountMeshes": 36
+      },
+      {
+        "cursor": 10,
+        "hit": null,
+        "pairs": 288,
+        "exact": 0,
+        "mountMeshes": 36
+      },
+      {
+        "cursor": 10.25,
+        "hit": null,
+        "pairs": 288,
+        "exact": 0,
+        "mountMeshes": 36
+      },
+      {
+        "cursor": 10.5,
+        "hit": null,
+        "pairs": 288,
+        "exact": 0,
+        "mountMeshes": 36
+      },
+      {
+        "cursor": 10.75,
+        "hit": null,
+        "pairs": 288,
+        "exact": 0,
+        "mountMeshes": 36
+      },
+      {
+        "cursor": 11,
+        "hit": null,
+        "pairs": 288,
+        "exact": 0,
+        "mountMeshes": 36
+      },
+      {
+        "cursor": 11.25,
+        "hit": null,
+        "pairs": 288,
+        "exact": 0,
+        "mountMeshes": 36
+      },
+      {
+        "cursor": 11.5,
+        "hit": null,
+        "pairs": 288,
+        "exact": 0,
+        "mountMeshes": 36
+      },
+      {
+        "cursor": 11.75,
+        "hit": null,
+        "pairs": 288,
+        "exact": 0,
+        "mountMeshes": 36
+      },
+      {
+        "cursor": 12,
+        "hit": null,
+        "pairs": 288,
+        "exact": 0,
+        "mountMeshes": 36
+      },
+      {
+        "cursor": 12.25,
+        "hit": null,
+        "pairs": 288,
+        "exact": 0,
+        "mountMeshes": 36
+      },
+      {
+        "cursor": 12.5,
+        "hit": null,
+        "pairs": 288,
+        "exact": 0,
+        "mountMeshes": 36
+      },
+      {
+        "cursor": 12.75,
+        "hit": null,
+        "pairs": 288,
+        "exact": 0,
+        "mountMeshes": 36
+      },
+      {
+        "cursor": 13,
+        "hit": null,
+        "pairs": 3384,
+        "exact": 0,
+        "mountMeshes": 36
+      },
+      {
+        "cursor": 13.25,
+        "hit": null,
+        "pairs": 900,
+        "exact": 0,
+        "mountMeshes": 36
+      },
+      {
+        "cursor": 13.5,
+        "hit": null,
+        "pairs": 900,
+        "exact": 0,
+        "mountMeshes": 36
+      },
+      {
+        "cursor": 13.75,
+        "hit": null,
+        "pairs": 900,
+        "exact": 0,
+        "mountMeshes": 36
+      },
+      {
+        "cursor": 14,
+        "hit": null,
+        "pairs": 900,
+        "exact": 0,
+        "mountMeshes": 36
+      },
+      {
+        "cursor": 14.25,
+        "hit": null,
+        "pairs": 288,
+        "exact": 0,
+        "mountMeshes": 36
+      },
+      {
+        "cursor": 14.5,
+        "hit": null,
+        "pairs": 288,
+        "exact": 0,
+        "mountMeshes": 36
+      },
+      {
+        "cursor": 14.75,
+        "hit": null,
+        "pairs": 288,
+        "exact": 0,
+        "mountMeshes": 36
+      },
+      {
+        "cursor": 15,
+        "hit": null,
+        "pairs": 288,
+        "exact": 0,
+        "mountMeshes": 36
+      },
+      {
+        "cursor": 15.25,
+        "hit": null,
+        "pairs": 288,
+        "exact": 0,
+        "mountMeshes": 36
+      },
+      {
+        "cursor": 15.5,
+        "hit": null,
+        "pairs": 288,
+        "exact": 0,
+        "mountMeshes": 36
+      },
+      {
+        "cursor": 15.75,
+        "hit": null,
+        "pairs": 288,
+        "exact": 0,
+        "mountMeshes": 36
+      },
+      {
+        "cursor": 16,
+        "hit": null,
+        "pairs": 288,
+        "exact": 0,
+        "mountMeshes": 36
+      },
+      {
+        "cursor": 16.25,
+        "hit": null,
+        "pairs": 288,
+        "exact": 0,
+        "mountMeshes": 36
+      },
+      {
+        "cursor": 16.5,
+        "hit": null,
+        "pairs": 288,
+        "exact": 0,
+        "mountMeshes": 36
+      },
+      {
+        "cursor": 16.75,
+        "hit": null,
+        "pairs": 288,
+        "exact": 0,
+        "mountMeshes": 36
+      },
+      {
+        "cursor": 17,
+        "hit": null,
+        "pairs": 288,
+        "exact": 0,
+        "mountMeshes": 36
+      },
+      {
+        "cursor": 17.25,
+        "hit": null,
+        "pairs": 900,
+        "exact": 0,
+        "mountMeshes": 36
+      },
+      {
+        "cursor": 17.5,
+        "hit": null,
+        "pairs": 900,
+        "exact": 0,
+        "mountMeshes": 36
+      },
+      {
+        "cursor": 17.75,
+        "hit": null,
+        "pairs": 900,
+        "exact": 0,
+        "mountMeshes": 36
+      },
+      {
+        "cursor": 18,
+        "hit": null,
+        "pairs": 900,
+        "exact": 0,
+        "mountMeshes": 36
+      },
+      {
+        "cursor": 18.25,
+        "hit": null,
+        "pairs": 288,
+        "exact": 0,
+        "mountMeshes": 36
+      },
+      {
+        "cursor": 18.5,
+        "hit": null,
+        "pairs": 288,
+        "exact": 0,
+        "mountMeshes": 36
+      },
+      {
+        "cursor": 18.75,
+        "hit": null,
+        "pairs": 288,
+        "exact": 0,
+        "mountMeshes": 36
+      },
+      {
+        "cursor": 19,
+        "hit": null,
+        "pairs": 288,
+        "exact": 0,
+        "mountMeshes": 36
+      },
+      {
+        "cursor": 19.25,
+        "hit": null,
+        "pairs": 288,
+        "exact": 0,
+        "mountMeshes": 36
+      },
+      {
+        "cursor": 19.5,
+        "hit": null,
+        "pairs": 288,
+        "exact": 0,
+        "mountMeshes": 36
+      },
+      {
+        "cursor": 19.75,
+        "hit": null,
+        "pairs": 288,
+        "exact": 0,
+        "mountMeshes": 36
+      },
+      {
+        "cursor": 20,
+        "hit": null,
+        "pairs": 288,
+        "exact": 0,
+        "mountMeshes": 36
+      },
+      {
+        "cursor": 20.25,
+        "hit": null,
+        "pairs": 288,
+        "exact": 0,
+        "mountMeshes": 36
+      },
+      {
+        "cursor": 20.5,
+        "hit": null,
+        "pairs": 288,
+        "exact": 0,
+        "mountMeshes": 36
+      },
+      {
+        "cursor": 20.75,
+        "hit": null,
+        "pairs": 288,
+        "exact": 0,
+        "mountMeshes": 36
+      },
+      {
+        "cursor": 21,
+        "hit": null,
+        "pairs": 1008,
+        "exact": 0,
+        "mountMeshes": 36
+      },
+      {
+        "cursor": 21.25,
+        "hit": null,
+        "pairs": 288,
+        "exact": 0,
+        "mountMeshes": 36
+      },
+      {
+        "cursor": 21.5,
+        "hit": null,
+        "pairs": 288,
+        "exact": 0,
+        "mountMeshes": 36
+      },
+      {
+        "cursor": 21.75,
+        "hit": null,
+        "pairs": 288,
+        "exact": 0,
+        "mountMeshes": 36
+      },
+      {
+        "cursor": 22,
+        "hit": null,
+        "pairs": 288,
+        "exact": 0,
+        "mountMeshes": 36
+      },
+      {
+        "cursor": 22.25,
+        "hit": null,
+        "pairs": 180,
+        "exact": 0,
+        "mountMeshes": 36
+      },
+      {
+        "cursor": 22.5,
+        "hit": null,
+        "pairs": 108,
+        "exact": 0,
+        "mountMeshes": 36
+      },
+      {
+        "cursor": 22.75,
+        "hit": null,
+        "pairs": 108,
+        "exact": 0,
+        "mountMeshes": 36
+      },
+      {
+        "cursor": 23,
+        "hit": null,
+        "pairs": 180,
+        "exact": 0,
+        "mountMeshes": 36
+      },
+      {
+        "cursor": 23.25,
+        "hit": null,
+        "pairs": 288,
+        "exact": 0,
+        "mountMeshes": 36
+      },
+      {
+        "cursor": 23.5,
+        "hit": null,
+        "pairs": 288,
+        "exact": 0,
+        "mountMeshes": 36
+      },
+      {
+        "cursor": 23.75,
+        "hit": null,
+        "pairs": 288,
+        "exact": 0,
+        "mountMeshes": 36
+      },
+      {
+        "cursor": 24,
+        "hit": null,
+        "pairs": 288,
+        "exact": 0,
+        "mountMeshes": 36
+      },
+      {
+        "cursor": 24.25,
+        "hit": null,
+        "pairs": 180,
+        "exact": 0,
+        "mountMeshes": 36
+      },
+      {
+        "cursor": 24.5,
+        "hit": null,
+        "pairs": 108,
+        "exact": 0,
+        "mountMeshes": 36
+      },
+      {
+        "cursor": 24.75,
+        "hit": null,
+        "pairs": 108,
+        "exact": 0,
+        "mountMeshes": 36
+      },
+      {
+        "cursor": 25,
+        "hit": null,
+        "pairs": 1368,
+        "exact": 32,
+        "mountMeshes": 36
+      },
+      {
+        "cursor": 25.25,
+        "hit": null,
+        "pairs": 396,
+        "exact": 32,
+        "mountMeshes": 36
+      },
+      {
+        "cursor": 25.5,
+        "hit": null,
+        "pairs": 396,
+        "exact": 32,
+        "mountMeshes": 36
+      },
+      {
+        "cursor": 25.75,
+        "hit": null,
+        "pairs": 396,
+        "exact": 32,
+        "mountMeshes": 36
+      },
+      {
+        "cursor": 26,
+        "hit": null,
+        "pairs": 396,
+        "exact": 32,
+        "mountMeshes": 36
+      },
+      {
+        "cursor": 26.25,
+        "hit": null,
+        "pairs": 180,
+        "exact": 10,
+        "mountMeshes": 36
+      },
+      {
+        "cursor": 26.5,
+        "hit": null,
+        "pairs": 108,
+        "exact": 10,
+        "mountMeshes": 36
+      },
+      {
+        "cursor": 26.75,
+        "hit": null,
+        "pairs": 108,
+        "exact": 10,
+        "mountMeshes": 36
+      },
+      {
+        "cursor": 27,
+        "hit": null,
+        "pairs": 180,
+        "exact": 10,
+        "mountMeshes": 36
+      },
+      {
+        "cursor": 27.25,
+        "hit": null,
+        "pairs": 180,
+        "exact": 22,
+        "mountMeshes": 36
+      },
+      {
+        "cursor": 27.5,
+        "hit": null,
+        "pairs": 108,
+        "exact": 22,
+        "mountMeshes": 36
+      },
+      {
+        "cursor": 27.75,
+        "hit": null,
+        "pairs": 108,
+        "exact": 22,
+        "mountMeshes": 36
+      },
+      {
+        "cursor": 28,
+        "hit": null,
+        "pairs": 2988,
+        "exact": 22,
+        "mountMeshes": 36
+      },
+      {
+        "cursor": 28.25,
+        "hit": null,
+        "pairs": 504,
+        "exact": 0,
+        "mountMeshes": 36
+      },
+      {
+        "cursor": 28.5,
+        "hit": null,
+        "pairs": 360,
+        "exact": 0,
+        "mountMeshes": 36
+      },
+      {
+        "cursor": 28.75,
+        "hit": null,
+        "pairs": 360,
+        "exact": 0,
+        "mountMeshes": 36
+      },
+      {
+        "cursor": 29,
+        "hit": null,
+        "pairs": 504,
+        "exact": 0,
+        "mountMeshes": 36
+      },
+      {
+        "cursor": 29.25,
+        "hit": null,
+        "pairs": 360,
+        "exact": 0,
+        "mountMeshes": 36
+      },
+      {
+        "cursor": 29.5,
+        "hit": null,
+        "pairs": 360,
+        "exact": 0,
+        "mountMeshes": 36
+      },
+      {
+        "cursor": 29.75,
+        "hit": null,
+        "pairs": 360,
+        "exact": 0,
+        "mountMeshes": 36
+      },
+      {
+        "cursor": 30,
+        "hit": null,
+        "pairs": 360,
+        "exact": 0,
+        "mountMeshes": 36
+      },
+      {
+        "cursor": 30.25,
+        "hit": null,
+        "pairs": 504,
+        "exact": 0,
+        "mountMeshes": 36
+      },
+      {
+        "cursor": 30.5,
+        "hit": null,
+        "pairs": 360,
+        "exact": 0,
+        "mountMeshes": 36
+      },
+      {
+        "cursor": 30.75,
+        "hit": null,
+        "pairs": 360,
+        "exact": 0,
+        "mountMeshes": 36
+      },
+      {
+        "cursor": 31,
+        "hit": null,
+        "pairs": 504,
+        "exact": 0,
+        "mountMeshes": 36
+      },
+      {
+        "cursor": 31.25,
+        "hit": null,
+        "pairs": 360,
+        "exact": 0,
+        "mountMeshes": 36
+      },
+      {
+        "cursor": 31.5,
+        "hit": null,
+        "pairs": 360,
+        "exact": 0,
+        "mountMeshes": 36
+      },
+      {
+        "cursor": 31.75,
+        "hit": null,
+        "pairs": 360,
+        "exact": 0,
+        "mountMeshes": 36
+      },
+      {
+        "cursor": 32,
+        "hit": null,
+        "pairs": 360,
+        "exact": 0,
+        "mountMeshes": 36
+      },
+      {
+        "cursor": 32.25,
+        "hit": null,
+        "pairs": 468,
+        "exact": 0,
+        "mountMeshes": 36
+      },
+      {
+        "cursor": 32.5,
+        "hit": null,
+        "pairs": 468,
+        "exact": 0,
+        "mountMeshes": 36
+      },
+      {
+        "cursor": 32.75,
+        "hit": null,
+        "pairs": 468,
+        "exact": 0,
+        "mountMeshes": 36
+      },
+      {
+        "cursor": 33,
+        "hit": null,
+        "pairs": 3312,
+        "exact": 0,
+        "mountMeshes": 36
+      },
+      {
+        "cursor": 33.25,
+        "hit": null,
+        "pairs": 324,
+        "exact": 0,
+        "mountMeshes": 36
+      },
+      {
+        "cursor": 33.5,
+        "hit": null,
+        "pairs": 324,
+        "exact": 0,
+        "mountMeshes": 36
+      },
+      {
+        "cursor": 33.75,
+        "hit": null,
+        "pairs": 324,
+        "exact": 0,
+        "mountMeshes": 36
+      },
+      {
+        "cursor": 34,
+        "hit": null,
+        "pairs": 324,
+        "exact": 0,
+        "mountMeshes": 36
+      },
+      {
+        "cursor": 34.25,
+        "hit": null,
+        "pairs": 396,
+        "exact": 0,
+        "mountMeshes": 36
+      },
+      {
+        "cursor": 34.5,
+        "hit": null,
+        "pairs": 396,
+        "exact": 0,
+        "mountMeshes": 36
+      },
+      {
+        "cursor": 34.75,
+        "hit": null,
+        "pairs": 396,
+        "exact": 0,
+        "mountMeshes": 36
+      },
+      {
+        "cursor": 35,
+        "hit": null,
+        "pairs": 3816,
+        "exact": 0,
+        "mountMeshes": 36
+      },
+      {
+        "cursor": 35.25,
+        "hit": null,
+        "pairs": 1332,
+        "exact": 0,
+        "mountMeshes": 36
+      },
+      {
+        "cursor": 35.5,
+        "hit": null,
+        "pairs": 1332,
+        "exact": 0,
+        "mountMeshes": 36
+      },
+      {
+        "cursor": 35.75,
+        "hit": null,
+        "pairs": 1332,
+        "exact": 0,
+        "mountMeshes": 36
+      },
+      {
+        "cursor": 36,
+        "hit": null,
+        "pairs": 1332,
+        "exact": 0,
+        "mountMeshes": 36
+      },
+      {
+        "cursor": 36.25,
+        "hit": null,
+        "pairs": 1332,
+        "exact": 0,
+        "mountMeshes": 36
+      },
+      {
+        "cursor": 36.5,
+        "hit": null,
+        "pairs": 1332,
+        "exact": 0,
+        "mountMeshes": 36
+      },
+      {
+        "cursor": 36.75,
+        "hit": null,
+        "pairs": 1332,
+        "exact": 0,
+        "mountMeshes": 36
+      },
+      {
+        "cursor": 37,
+        "hit": null,
+        "pairs": 1332,
+        "exact": 0,
+        "mountMeshes": 36
+      }
+    ]
+  },
+  "sourceSha256": {
+    "src/data/greenhouse-fan-installation.ts": "54cf7949464189d3527b76e4822e212f4fb2441c87a00ca39412a971f2958dfb",
+    "src/modules/GreenhouseFanInstallationWorkbench.tsx": "9d08fc58ab9802357443fe7e81e9396525f1a135afbc654b00cb2541fe09da54",
+    "src/modules/GreenhouseFanInstallationWorkspace.tsx": "7a84da6481d694a6508cf39b82f66a14729429ea249cd2fb5c89de780aedc509",
+    "src/modules/greenhouse-fan-cradle-geometry.ts": "a882a65f21e853d061a49856c7e8eacea2418f9a26c685d5b910c544cc012751",
+    "src/modules/GreenhouseCabinet.tsx": "51cecd0d0cc498f8d1d89331dd201bfe0428990a743a508fb47bb831c8d1cf03",
+    "src/data/greenhouse-bench-layout.ts": "b3726be6e8b3efdfcabac817a926ae62de732d95a48d1dc8cac374c395b5dfc5",
+    "scripts/inspect-greenhouse-fan-installation.cjs": "94fcdf3c3b60477b43ee4c3aea8cad54f22064835c2189f6febdf8d8737aaea6",
+    "scripts/inspect-greenhouse-device-mount-clearance.cjs": "513f74f21fce4317ec2983b2d38b6918fc5b26298478a237f2d7ecdc81043da5",
+    "tests/greenhouse-fan-installation.test.mjs": "ea29cbd4ad5476a2e43f103ee62c8329b871f513045ebad87a4f84599ad28fce"
+  },
+  "implementationNotes": [
+    "Four handling actions: lift, carry over frame, lower through open roof and slide into cradle",
+    "Floor travel slots clear the rear washers throughout entry; open side channel clears the two wires while rear rib connects the support bands",
+    "Source, retained-plug, roof, occupied-compartment and airborne-water guards block movement",
+    "Viewport synchronization and fresh renderer snapshots avoid stale desktop coordinates in phone pointer checks",
+    "Low front inspection angle keeps upper frame rails out of the seated fan close-up"
+  ],
+  "pending": [
+    "Remaining kit/device preparation and complete workshop chapter integration",
+    "Guide component inventory, matching imagery and instructions reconciliation",
+    "Final shared wiring-to-commissioning handoff and canonical calibration/operating workflow verification",
+    "Final production route checks and registration"
+  ]
+}
