@@ -2849,3 +2849,9 @@ The final full native run exits 0 for four-action playback, actual click-to-paus
 - Covers earned roof handling, reverse probe/receiver fitting, actual priming/cup measurement, isolated return fitting, dry capture, same-pot watering, settled wet capture, program loading and final fan response.
 - Script syntax passed. Native run is active; current partial evidence includes earned roof placement/both retainers and all ten reverse probe movements. Final success is NOT claimed. Log `/tmp/atlas-greenhouse-learner-journey.log`; original unified-exec session 32775. Poll that existing process before restarting or editing imported runtime sources.
 - No registration/count change: still 85/150 published workshops.
+
+### Greenhouse native journey selector correction — 2026-11-30
+- Original session 32775 terminated with exit 1 after successful roof handling, all reverse probe/receiver moves, actual priming and a 5.00 mL/5 s measured flow trial, and every forward receiver/probe fitting step.
+- Failure was Playwright strict selector ambiguity: the disabled lesson tab and the program choice both have the accessible name “Soil references”. No calibration completion or full journey success is inferred from that partial run.
+- Scoped program selection to the existing `Example program` group and final load control to the working panel. Added automatic screenshot/state/error capture on failure. Script syntax passed.
+- Restarted the corrected complete native journey only after the previous browser process terminated. Current session 24568; log `/tmp/atlas-greenhouse-learner-journey.log`. Runtime source files have not changed during either verification run. Published count remains 85/150.
