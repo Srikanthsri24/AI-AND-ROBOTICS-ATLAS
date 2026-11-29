@@ -1,14 +1,15 @@
-import{type ReactNode}from'react';
+import{memo,type ReactNode}from'react';
 import{Path,Shape}from'three';
 import Uno from'./BluetoothCarUno';import Board from'./BluetoothMiniBreadboard';import Shield from'./GreenhouseEthernetShield';import Driver from'./GreenhouseDrivers';import Fan from'./GreenhouseFan';import Plumbing from'./GreenhousePlumbing';import Cabinet from'./GreenhouseCabinet';import{GreenhouseSoilProbe,GreenhouseTmp36}from'./GreenhouseSensors';
 import{greenhouseBench as b,greenhouseBenchMounts,greenhouseUnoRotations}from'../data/greenhouse-bench-layout';import driver from'../data/crane-driver-layout.json';import type{GreenhouseFluid}from'../data/greenhouse-fluid';
-type Props={selected:string;choose:(id:string)=>void;fluid:GreenhouseFluid;opening?:number;probeFitted?:boolean};type P=[number,number,number];
+import type{GreenhouseReceiverPose}from'../data/greenhouse-receiver-fitting';
+type Props={selected:string;choose:(id:string)=>void;fluid:GreenhouseFluid;opening?:number;probeFitted?:boolean;receiverPose?:GreenhouseReceiverPose};type P=[number,number,number];
 function ring(outer:number,inner:number){const s=new Shape();s.absarc(0,0,outer,0,2*Math.PI,false);const h=new Path();h.absarc(0,0,inner,0,2*Math.PI,true);s.holes.push(h);return s;}
-export default function GreenhouseBench({selected,choose,fluid,opening=0,probeFitted=false}:Props){
+function GreenhouseBench({selected,choose,fluid,opening=0,probeFitted=false,receiverPose}:Props){
  const c=(id:string,color:string)=>selected===id?'#c4a2ff':color,tag=(id:string,node:ReactNode)=><group name={id} userData={{partId:id}} onClick={e=>{e.stopPropagation();choose(id);}}>{node}</group>;
  const sleeve=(id:string,p:P,height:number,outer=2.3,inner=1.5)=><mesh key={p.join(',')} position={p} rotation={[-Math.PI/2,0,0]}><extrudeGeometry args={[ring(outer,inner),{depth:height,bevelEnabled:false,curveSegments:24}]}/><meshStandardMaterial color={c(id,'#cfc7da')} roughness={.7}/></mesh>;
  return <group name="greenhouse-complete-bench">
- <Plumbing {...{selected,choose,fluid}}/>
+ <Plumbing {...{selected,choose,fluid,receiverPose}}/>
  <Cabinet {...{selected,choose,opening}}/>
  <group name="greenhouse-uno-placement" position={[...b.uno]} scale={50}><Uno selected={selected} select={choose} powered={false} partPrefix="greenhouse-" programmingRotations={greenhouseUnoRotations} individualHeaders flatUsbContacts stackingSockets/></group>
  <group name="greenhouse-shield-placement" position={[...b.shield]}><Shield {...{selected,choose}}/></group>
@@ -22,3 +23,5 @@ export default function GreenhouseBench({selected,choose,fluid,opening=0,probeFi
  <group name="greenhouse-temperature-placement" position={[...b.temperature]}><GreenhouseTmp36 {...{selected,choose}}/></group>
  </group>;
 }
+
+export default memo(GreenhouseBench);
