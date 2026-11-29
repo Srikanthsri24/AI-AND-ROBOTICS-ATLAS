@@ -1,0 +1,32 @@
+{
+  "project": "directory-39",
+  "status": "private-wired-workbench-foundation",
+  "workshopRegistered": false,
+  "completedWorkshopCount": 87,
+  "preview": "/scripts/fixtures/exhibition-lock-wiring.html",
+  "sources": [
+    {"url": "https://www.adafruit.com/product/419", "usedFor": "selected membrane keypad nominal 70 × 77 × 1 mm body, 85 mm cable-plus-connector and seven 0.1-inch contacts"},
+    {"url": "https://learn.adafruit.com/matrix-keypad/pinouts", "usedFor": "PID419 upright-face row/column contact ordering; corroborated by manufacturer guide wiring and PID419 example"}
+  ],
+  "verification": {
+    "targetedStrictTypeScript": "passed for complete wired fixture and dependencies",
+    "focusedTests": {"passed": 10, "failed": 0},
+    "compiledSketchParity": "retained actual downloaded-sketch/native-harness coverage of debounce, serial reports, code validation, reopening and uint32 rollover",
+    "electricalTests": ["seven keypad contacts map to actual sketch GPIOs", "no servo-positive jumper feeds Uno 5V", "18 individual cables retain prepared length under independent endpoint withdrawal", "row and column faults affect their own keys", "servo power, command and common reference remain separate", "individual LED signal and ground paths gate their own indicator"],
+    "clearanceScope": "241 samples along each jumper at 1-degree door positions from 0–75 degrees, expanded by the 0.45 mm jacket radius, stay outside the wooden panel sweep; this is sampled visual clearance, not full mechanical certification",
+    "nativeCommand": "node scripts/inspect-exhibition-lock-wiring.cjs",
+    "nativeExitCode": 0,
+    "nativeEvidence": "/tmp/atlas-exhibit-wiring-native.log",
+    "nativeCoverage": ["all eighteen actual wire surfaces selected and materially highlighted", "all eighteen destination ends withdrawn and refitted through UI with corresponding electrical state", "wire directly above actual Uno socket remains selected after mouse-up/click", "disconnected Row 1 suppresses key 1 while key 5 still registers", "actual rejection LED lens emission", "unpowered bolt retention, actual crank/door movement, held-open release and delayed relocking", "17 updated mechanism/keypad owners selected with actual triangle anchors", "390px page overflow and no runtime errors"],
+    "visualCommand": "node scripts/inspect-exhibition-lock-keypad.cjs",
+    "visualExitCode": 0,
+    "visualEvidence": "/tmp/atlas-exhibit-keypad-native.log",
+    "visualCoverage": ["corrected rounded keypad, blue/white number keys, red special keys and dark retained tail", "printed borders use separate ring geometry and depth offset rather than overlapping solid planes", "actual green command emission with separate servo source OFF", "portrait whole-bench framing after increasing the camera's maximum distance"],
+    "screenshots": ["/tmp/atlas-exhibit-keypad-closeup.png", "/tmp/atlas-exhibit-wiring-electronics.png", "/tmp/atlas-exhibit-wiring-phone.png"],
+    "screenshotsReviewed": true,
+    "runtimeErrors": [],
+    "regressionNotes": "Earlier runs exposed genuine click fall-through from a wire to an underlying Uno/supply handler. The workbench now stops nearest-surface click propagation as well as pointer-down propagation. A dedicated above-socket regression and all eighteen wire interactions passed after the fix. Readiness now waits for the mounted workbench graph instead of a frame-sensitive renderer statistic. Failed-run reporter cleanup was not counted as a passing test."
+  },
+  "remaining": ["project-specific mechanical and connector assembly animations", "servo calibration with horn/link unfitted and guarded commissioning handoff", "final mechanical fastener/detail finish", "professional programming/use-case lesson and narrated working-demo flow", "registered sixth-stage and finished-demo integration with complete learner-route verification"],
+  "limitations": ["author-defined tabletop apparatus, connector cross-sections and representative servo details are not manufacturer CAD", "keypad dimensions and pin order apply to selected PID419; substituted kits need their own pinout/continuity check", "not every individual Uno contact, hidden spring face or component subpart was pointer-tested in this wiring run", "desktop pointer coverage does not prove equivalent mobile touch coverage", "no physical hardware validation, completed-workshop registration or AWS deployment was performed"]
+}

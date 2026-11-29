@@ -1,3 +1,4 @@
+import {exhibitKeypadPins} from './exhibition-lock-electronics';
 import {keypadKeys} from './exhibition-lock';
 export const exhibitMechanismParts=[
  ...[
@@ -19,11 +20,11 @@ export const exhibitMechanismParts=[
  ['servo-horn-screw','Horn retaining screw','Retains the horn after the shaft is checked at the retracted position. It is separate from the connecting-rod pivot.'],
  ['reed-switch','Fixed magnetic reed contact','The wired half stays on the frame. Its connection goes to D4 and ground; INPUT_PULLUP means an open circuit reads HIGH.'],
  ['reed-magnet','Door-mounted contact magnet','Moves with the door and approaches the fixed reed contact when closed. The model uses an aligned near-closed detection region.'],
- ['keypad-body','3 × 4 matrix keypad','Twelve labelled key faces are addressed using four row and three column circuits. Hold a key for at least 25 ms to pass the sketch’s debounce.'],
- ['keypad-ribbon','Seven-conductor keypad tail','Separate copper tracks carry four rows and three columns into the connector. Map the actual kit’s pin order by its documentation or a continuity test.'],
- ['keypad-plug','Seven-way keypad connector','Seven actual mating openings keep the individual contacts separate. This authored reference connector does not claim a manufacturer-specific pin ordering.'],
+ ['keypad-body','3 × 4 matrix keypad','The selected Adafruit PID419 membrane has a 70 × 77 × 1 mm face and seven contacts. Twelve labelled key faces are addressed using four row and three column circuits. Hold a key for at least 25 ms to pass the sketch’s debounce.'],
+ ['keypad-ribbon','Seven-conductor keypad tail','Seven separate tracks follow an authored 85 mm cable-plus-connector route with a 10 mm-radius bend. The selected PID419 has contacts 1–4 = R1–R4 and 5–7 = C1–C3, viewed from the upright key face. Check substitutions before wiring.'],
+ ['keypad-plug','Seven-way keypad connector','Seven actual mating openings keep the individual contacts separate. The selected PID419 pin order is marked on its top face; the connector cross-section is authored reference geometry.'],
  ].map(([id,label,description])=>({id:'exhibit-'+id,label,description})),
  ...[42,124].flatMap(y=>[['fixed','Fixed hinge leaf','Its two knuckles remain fixed on the frame.'],['moving','Moving hinge leaf','Its alternate knuckles move with the door.'],['pin','Hinge pin','Passes through the interleaved open knuckle bores and defines the door axis.']].map(([id,label,description])=>({id:`exhibit-hinge-${id}-${y}`,label:`${y===42?'Lower':'Upper'} ${label.toLowerCase()}`,description}))),
  ...keypadKeys.map(key=>({id:'exhibit-key-'+key,label:`Keypad · ${key==='*'?'* Clear':key==='#'?'# Submit':key}`,description:key==='*'?'Clears the typed digits and rejection indicator.':key==='#'?'Submits the entered four-digit exhibit code. The public demonstration code is 2580.':'This key closes one row/column intersection. Held keys register only once; release before entering the next digit.'})),
- ...Array.from({length:7},(_,i)=>({id:'exhibit-keypad-contact-'+(i+1),label:'Keypad connector contact '+(i+1),description:'One separate female spring contact receives its own male lead. The contact numbering is physical; row/column roles must be mapped for the actual kit.'})),
+ ...Array.from({length:7},(_,i)=>({id:'exhibit-keypad-contact-'+(i+1),label:'Keypad connector contact '+(i+1),description:`Pin ${i+1} is ${exhibitKeypadPins[i].role} on the selected PID419 membrane, joining Uno ${exhibitKeypadPins[i].uno}. The female spring contact receives its own male jumper. The upright keypad face establishes left-to-right contact numbering.`})),
 ];
