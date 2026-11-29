@@ -1,4 +1,4 @@
-Crane workshop driver layout derived from Adafruit MOSFET Driver STEMMA PCB.
+Crane and smart greenhouse driver layout derived from Adafruit MOSFET Driver STEMMA PCB.
 Source: https://github.com/adafruit/Adafruit-MOSFET-Driver-STEMMA-PCB
 Geometry adaptation: VisionariesAI Atlas workshop.
 

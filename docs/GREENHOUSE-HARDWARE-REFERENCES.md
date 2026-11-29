@@ -24,3 +24,17 @@ Rev. F pages 1 and 18 were rendered and visually reviewed for the bottom-view pi
 Three focused data/pin-role checks and targeted strict TypeScript pass. `scripts/inspect-greenhouse-sensors.cjs` verifies every one of the 26 selectable physical owners, actual-pointer selection, actual material highlighting, attached labels and the corresponding explanation. It also checks the probe PCB/header-floor openings, separated contacts, TMP36 lead centres and package envelope, plus desktop/390 px layout. The private fixture allows separately inspecting the long soil probe and the small temperature package without altering their physical proportions.
 
 The enclosure, guarded fan, pump, two driver paths, external wiring, sources, assembled physical poses, calibration interface, dashboard and complete working demo still require integration and verification before workshop publication.
+
+## Exhaust fan
+
+- Component reference already used in the guide: https://www.adafruit.com/product/3368
+
+The product specifies a 5 V brushless fan with a 30 × 30 × 8 mm envelope and 80 mm leads. The internal blade/stator geometry, mounting pitch, service-loop shape, two-position connector, guard and fastening set are authored reconstructions. They are not manufacturer mating CAD or a certified finger guard. Blade pitch varies along the authored blade; motion is deliberately displayed in slow motion rather than presented as measured RPM. The fixed rear motor support, label and leads do not rotate with the hub/blades.
+
+The two lead curves each retain their nominal length and stay separate. The rotor's measured radial envelope remains inside the frame aperture and its front remains behind the guard. Four bored mounting stacks support the guard on hollow sleeves. A selected blade's actual surface anchor follows its motion; pausing retains the phase and fixed cable position. Guard removal is disabled during the inspection playback, and playback is disabled with the inspection guard removed. This application rule is not a real electrical guard switch.
+
+## Separate MOSFET drivers
+
+Both loads use separate instances of the purchased Adafruit STEMMA MOSFET board already reconstructed for the crane. The retained Eagle layout and hardware attribution remain in `public/licenses/adafruit-mosfet-driver.txt`.
+
+The renderer now accepts optional part-ID and highlight-colour settings; the original crane settings remain its defaults. New pump/fan instances have independent owner IDs, supply indicators and command indicators. Pump explanations identify D5; fan explanations identify D6. Each instance has ten selectable component groups. The native check compares geometry buffers and board-local transforms with the default crane instance, checks all 30 labelled groups across the three boards, and tests independent signal/supply LED emission. This is a component compatibility check; the greenhouse fitting/session must still supply real connection and source validity.

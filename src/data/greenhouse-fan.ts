@@ -1,0 +1,24 @@
+import{CatmullRomCurve3,Vector3}from'three';
+import type{GreenhousePart}from'./greenhouse-ethernet';
+/** Published envelope/lead length: Adafruit 3368. Guard, mounting pitch,
+ * connector and internal envelopes are authored, not manufacturer CAD. */
+export const greenhouseFanDimensions={width:30,height:30,depth:8,leadLength:80,mountPitch:24,mountDrill:3.2,aperture:13.2,wireRadius:.42}as const;
+export const greenhouseFanReference='https://www.adafruit.com/product/3368';
+export const greenhouseFanMounts=[[-12,-12],[-12,12],[12,-12],[12,12]]as const;
+export function greenhouseFanLead(side:-1|1){
+ const curve=(height:number)=>new CatmullRomCurve3([new Vector3(7,side*.75,-5.2+side*.6),new Vector3(14,side*.75,-5.2+side*.6),new Vector3(23,height+side*.75,-5.2+side*.6),new Vector3(43,height+side*.75,-3+side*.6),new Vector3(54,side*1.27,0),new Vector3(58,side*1.27,0)],false,'centripetal');
+ let lo=0,hi=50;for(let i=0;i<36;i++){const mid=(lo+hi)/2;if(curve(mid).getLength()<80)lo=mid;else hi=mid;}return curve((lo+hi)/2);
+}
+export const greenhouseFanParts:readonly GreenhousePart[]=[
+ {id:'greenhouse-fan-frame',label:'30 mm fan frame and mounting bores',description:'The fixed 30 × 30 × 8 mm square frame supports the fan and has four open mounting bores. Mount high on the greenhouse wall so air exits through the guarded vent.'},
+ {id:'greenhouse-fan-stator',label:'Fixed motor support and bearing',description:'The stationary rear supports carry the brushless motor and bearing. The two supply leads stay attached here; they do not rotate with the blades. Keep this side and the cable clear of the plant and water path.'},
+ {id:'greenhouse-fan-hub',label:'Rotating fan hub',description:'The rotor bell turns with the blades around the fixed motor axis. It moves only when the fan’s own power and switched return path are complete. A HIGH D6 command alone cannot supply motor current.'},
+ {id:'greenhouse-fan-blades',label:'Seven pitched rotor blades',description:'The curved blades have a changing axial pitch and turn together inside the circular frame opening. Rotation is shown in slow motion for inspection, not as a measured RPM. Fit the guard before the complete greenhouse operating trial.'},
+ {id:'greenhouse-fan-label',label:'Fixed rear voltage label',description:'The rear label belongs to the stationary motor support. This is a 5 V brushless fan; follow positive and negative polarity. It is not powered from the Uno’s D6 signal pin.'},
+ ...([-1,1]as const).map(side=>({id:'greenhouse-fan-wire-'+(side===1?'positive':'negative'),label:side===1?'Red fan supply lead':'Black fan return lead',description:side===1?'The fixed red lead connects the positive fan contact to its driver OUT+. The separate regulated 5 V load supply provides its current. Its authored service loop remains behind the frame, clear of the rotor.':'The fixed black lead connects the fan’s return to its own driver OUT−. The MOSFET switches this path. It is separate from the pump return and does not carry current through the Uno pin.'})),
+ {id:'greenhouse-fan-plug',label:'Two-position insulated fan plug',description:'The two-position housing keeps the recessed contacts apart. Fit the matching adapter, follow the red positive and black return leads, and never force an unmatched connector. Isolate both sources before changing this connection.'},
+ ...([-1,1]as const).map(side=>({id:'greenhouse-fan-contact-'+(side===1?'positive':'negative'),label:side===1?'Fan plug positive contact':'Fan plug switched-return contact',description:side===1?'This recessed female contact joins the red lead to the mating positive adapter pin. Keep it isolated from the neighbouring return contact and connect it to driver OUT+.':'This recessed female contact joins the black lead to the mating return adapter pin. Connect it to the fan driver OUT−, which is switched by the D6-controlled MOSFET.'})),
+ {id:'greenhouse-fan-guard',label:'Removable front mesh guard',description:'The metal guard stands in front of the rotor with open airflow passages. It attaches through the four corner mounts. Disconnect both sources before fitting or removing it, and keep it fitted when running the greenhouse fan.'},
+ {id:'greenhouse-fan-guard-spacers',label:'Four guard stand-off sleeves',description:'The hollow sleeves keep the guard clear of the frame and spinning hub. Each 1.1 mm sleeve sits between the fan face and its guard mounting ear; the screw passes through the open centre.'},
+ ...greenhouseFanMounts.map((_,i)=>({id:'greenhouse-fan-fastener-'+i,label:'Guard mounting stack '+(i+1),description:'The front screw head, shaft, rear washer and hex nut clamp this corner through the guard ear, sleeve and fan mounting bore. The shaft is narrower than the drilled opening. Keep the sleeve seated so tightening the corner does not pull the guard into the rotor. Tighten the corners evenly.'})),
+];
