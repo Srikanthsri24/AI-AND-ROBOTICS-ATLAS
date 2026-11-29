@@ -196,3 +196,10 @@ The remaining external circuit conductors are the two independent load-supply le
 ### Remaining complete workshop integration
 
 Roof/panel fastening details, sensor-harness threading, integration of the supported cable dressing, reference jumpers and driver input harnesses, the remaining 2 external circuit-wire geometries/endpoints, USB/load/network source mating, the complete assembly/calibration/program/operating UI and final production-route checks remain pending. Integrate the verified receiver and probe motions into that ordered workflow with actual connection/source conditions. Preserve physical water through source/sketch resets and receiver placement; delivery must not instantly overwrite the soil ADC. Directory-37 remains unregistered and excluded from completed counts until these remaining requirements pass.
+
+
+### Load-supply development checkpoint — private, verification in progress
+
+The authored sealed 5 V / 2 A example source connects through a centre-positive barrel pair to separate clamp terminals. Red and black fixed-length leads fit the breadboard load strips at A10 and A13, independently of the sensor-positive strip. This is nominal classroom geometry, not manufacturer connector CAD. Screw release, prepared male ends, copper continuity, a strain-relieved cord and independent source/board fitting states are represented. No internal mains parts are exposed.
+
+Three focused tests pass routing, cut lengths, separation from the nineteen existing conductors and the boot end-face joint versus real intrusion. Targeted strict TypeScript and the initial rendered clearance/contact/length pose pass. Full native pose, pointer and replay checks are in progress; do not treat this checkpoint as completed physical assembly or an operational greenhouse. Directory-37 remains unregistered, with the completed total at 85/150.
