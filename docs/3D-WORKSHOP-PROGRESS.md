@@ -2843,3 +2843,9 @@ The final full native run exits 0 for four-action playback, actual click-to-paus
 - Preserves measured cup flow and collected water through program changes; checks total physical water inventory. During test construction the existing input guard correctly rejected reconnecting the cable and enabling USB in one change; corrected the scenario to reconnect with both sources OFF and only then enable USB, matching the UI.
 - New test passed (1/1, about 6 seconds). Combined with the previously recorded 201-test suite this adds coverage; the broad suite has not been rerun as a 202-test batch. Log `/tmp/atlas-greenhouse-complete-journey.log`.
 - This proves the complete state-machine sequence, not a full native student UI journey. Native commissioning journey and production registration remain pending. Workshop remains private; count unchanged at 85/150.
+
+### Greenhouse complete native learner journey — started 2026-11-29
+- Added `scripts/inspect-greenhouse-learner-journey.cjs`, which operates the existing student-facing controls from the retained wiring arrangement. It does not mutate lesson state, inject measured values, skip carrying instructions or advance the simulation through test hooks.
+- Covers earned roof handling, reverse probe/receiver fitting, actual priming/cup measurement, isolated return fitting, dry capture, same-pot watering, settled wet capture, program loading and final fan response.
+- Script syntax passed. Native run is active; current partial evidence includes earned roof placement/both retainers and all ten reverse probe movements. Final success is NOT claimed. Log `/tmp/atlas-greenhouse-learner-journey.log`; original unified-exec session 32775. Poll that existing process before restarting or editing imported runtime sources.
+- No registration/count change: still 85/150 published workshops.
