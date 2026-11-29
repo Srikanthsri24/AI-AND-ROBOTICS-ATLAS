@@ -1,9 +1,9 @@
 import {memo,useMemo,useRef,type ReactNode,type RefObject} from 'react';
 import {useFrame,type ThreeEvent} from '@react-three/fiber';
 import {Text} from '@react-three/drei';
-import {Shape,Path,Vector3,CatmullRomCurve3,Group,type Mesh,type TubeGeometry} from 'three';
+import {Shape,Path,Group,type Mesh,type TubeGeometry} from 'three';
 import {rewriteCubeSatTube} from './cubesat-tube-motion';
-import {greenhouseUsbPose,type GreenhouseUsbMotion} from '../data/greenhouse-usb';
+import {greenhouseUsbPose,greenhouseUsbCurve,type GreenhouseUsbMotion} from '../data/greenhouse-usb';
 import type {GreenhousePoint as P} from '../data/greenhouse-plumbing';
 const font=new URL('./fonts/NotoSans-Regular.ttf',document.baseURI).href;
 function rect(w:number,h:number){const s=new Shape();s.moveTo(-w/2,-h/2);s.lineTo(w/2,-h/2);s.lineTo(w/2,h/2);s.lineTo(-w/2,h/2);s.closePath();return s;}
@@ -14,8 +14,8 @@ function GreenhouseUsbParts({selected,choose,powered,rows=[],motion}:Props){
  const shapes=useMemo(()=>{const side=rect(65,15);hole(side,-10,-2,13,5.6);const front=rect(108,14);hole(front,-20,.1,16,13.6);const b=new Shape();b.moveTo(-4.9,-4.4);b.lineTo(4.9,-4.4);b.lineTo(4.9,3);b.lineTo(3.5,4.4);b.lineTo(-3.5,4.4);b.lineTo(-4.9,3);b.closePath();const h=new Path();h.moveTo(-4.55,-4.05);h.lineTo(-4.55,2.86);h.lineTo(-3.36,4.05);h.lineTo(3.36,4.05);h.lineTo(4.55,2.86);h.lineTo(4.55,-4.05);h.closePath();b.holes.push(h);return{side,front,b,a:ring(11.8,4.4),port:ring(12.8,5.4)};},[]);
  const extrusionSettings=useMemo(()=>new Map([1,10].map(depth=>[depth,{depth,bevelEnabled:false,curveSegments:24} as const])),[]);
  const root=useRef<Group>(null),last=useRef('');
- const pose=useMemo(()=>greenhouseUsbPose(12),[]),curve=useMemo(()=>new CatmullRomCurve3(pose.points.map(p=>new Vector3(...p)),false,'centripetal'),[pose]);
- useFrame(()=>{if(!root.current)return;const m=motion?.current??{unoWithdrawal:powered?0:12,hostWithdrawal:0},key=m.unoWithdrawal+'/'+m.hostWithdrawal;if(last.current===key)return;const p=greenhouseUsbPose(m.unoWithdrawal,m.hostWithdrawal);root.current.getObjectByName('greenhouse-usb-b-body')!.position.set(...p.uno);root.current.getObjectByName('greenhouse-usb-a-body')!.position.set(...p.host);rewriteCubeSatTube((root.current.getObjectByName('greenhouse-usb-cable-tube') as Mesh<TubeGeometry>).geometry,new CatmullRomCurve3(p.points.map(p=>new Vector3(...p)),false,'centripetal'));last.current=key;},-2);
+ const pose=useMemo(()=>greenhouseUsbPose(12),[]),curve=useMemo(()=>greenhouseUsbCurve(pose.points),[pose]);
+ useFrame(()=>{if(!root.current)return;const m=motion?.current??{unoWithdrawal:powered?0:12,hostWithdrawal:0},key=m.unoWithdrawal+'/'+m.hostWithdrawal;if(last.current===key)return;const p=greenhouseUsbPose(m.unoWithdrawal,m.hostWithdrawal);root.current.getObjectByName('greenhouse-usb-b-body')!.position.set(...p.uno);root.current.getObjectByName('greenhouse-usb-a-body')!.position.set(...p.host);rewriteCubeSatTube((root.current.getObjectByName('greenhouse-usb-cable-tube') as Mesh<TubeGeometry>).geometry,greenhouseUsbCurve(p.points));last.current=key;},-2);
  const c=(id:string,color:string)=>selected===id?'#c4a2ff':color;
  const mat=(id:string,color:string,metal=0)=><meshStandardMaterial color={c(id,color)} metalness={metal} roughness={metal?.33:.6}/>;
  const box=(id:string,p:P,size:P,color:string,metal=0)=><mesh key={id+p.join(',')} position={p} castShadow><boxGeometry args={[...size]}/>{mat(id,color,metal)}</mesh>;

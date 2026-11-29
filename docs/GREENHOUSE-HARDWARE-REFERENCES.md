@@ -276,3 +276,8 @@ Soil-conditioning operation: reuses the existing supervised Pump flow sketch's p
 
 
 Authored soil observation profile: the model-mode fixture uses ADC 690 at the dry example and ADC 340 at the saturated illustrative retained-water endpoint (60 mL), with an exponential time scale of 5000 ms. These values are chosen teaching parameters, not facts about SEN0193 response, a particular potting mix or volumetric water content. The same millisecond timeline feeds landed water into the profile after controller sampling, preserving causality. Recorded references and loaded firmware are downstream interpretations and cannot rewrite that profile. External raw-input fixtures are separate. Native appearance, interaction and performance verification remain pending.
+
+
+Model reference-capture condition thresholds are authored classroom gates: dry pot tolerance 0.05 mL, wet observation within 3 ADC of the illustrative response target, at least 30 ADC below the saved dry reading, settled drops and no excess volume awaiting drainage above the model's retained-water limit. They are not SEN0193 accuracy, response-time or soil-calibration specifications. The original generic external-observation calibration retains its own validation.
+
+USB route correction: the host plug remains on its mating axis until withdrawal clears the port, then lifts and moves toward the front for inspection. A rounded 210 mm service path stays outside the host/display rather than bowing behind its screen. The expanded local gate includes cross-plug bodies and cable-versus-host/plug checks omitted by its earlier version; native tail verification is still in progress.
