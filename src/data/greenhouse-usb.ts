@@ -11,7 +11,7 @@ export function greenhouseUsbPose(withdrawal:number,hostWithdrawal=0){
  if(![withdrawal,hostWithdrawal].every(n=>Number.isFinite(n)&&n>=0&&n<=12))throw new RangeError('USB withdrawal must be 0–12 mm.');
  const liftFraction=Math.max(0,Math.min(1,(hostWithdrawal-6)/6)),lift=20*liftFraction*liftFraction*(3-2*liftFraction);
  const uno:P=[greenhouseUsbUnoFace[0]-withdrawal,greenhouseUsbUnoFace[1],greenhouseUsbUnoFace[2]],host:P=[greenhouseUsbHostFace[0]+hostWithdrawal,greenhouseUsbHostFace[1]+lift,greenhouseUsbHostFace[2]];
- const path=(height:number):readonly P[]=>[[uno[0]-24,uno[1],uno[2]],[uno[0]-29,uno[1],uno[2]],[-294,height,-135],[-301,height,-151],[-309,height-7,-150],[-310,25,-130],[host[0]+30,host[1],host[2]],[host[0]+24,host[1],host[2]]];
+ const path=(height:number):readonly P[]=>[[uno[0]-24,uno[1],uno[2]],[-315,uno[1],uno[2]],[-325,height,-140],[-325,height,-161],[-315,height-7,-161],[-310,25,-130],[host[0]+30,host[1],host[2]],[host[0]+24,host[1],host[2]]];
  const length=(height:number)=>new CatmullRomCurve3(path(height).map(p=>new Vector3(...p)),false,'centripetal').getLength();
  let lo=42,hi=150;if(length(lo)>greenhouseUsbCableLength||length(hi)<greenhouseUsbCableLength)throw new RangeError('USB service loop cannot retain its cut length');
  for(let i=0;i<35;i++){const mid=(lo+hi)/2;if(length(mid)<greenhouseUsbCableLength)lo=mid;else hi=mid;}
