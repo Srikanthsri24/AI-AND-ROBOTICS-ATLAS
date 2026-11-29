@@ -4,8 +4,8 @@ import type {Group,Mesh} from 'three';
 import {greenhouseRoofGeometry} from './greenhouse-roof-geometry';
 import {greenhouseRoofRetainers,greenhouseRoofRetainerOffset} from '../data/greenhouse-roof-retention';
 type Props={world:RefObject<Group|null>;selected:string;choose:(id:string)=>void;fit?:readonly[number,number]};
-/** Extends the working/commissioning world only. The frozen base wiring audit
- * retains its original geometry; new clip/notch clearance needs its own gate. */
+/** Reapply the canonical rear sheet after reconciliation, preserving both
+ * the roof-retainer passages and the perpendicular wall-retainer notches. */
 export default function GreenhouseRoofRetention({world,selected,choose,fit=[1,1]}:Props){
  const {clip,rear}=useMemo(greenhouseRoofGeometry,[]);
  const patched=useRef<{mesh:Mesh;original:Mesh['geometry']}|null>(null);

@@ -13,4 +13,4 @@ export function greenhouseWallRetainerPose(id:string,fit:number){
  const d=-greenhouseWallClip.withdrawal*(1-fit)*(1-fit)*(1+2*fit);
  return{position:[part.position[0]+Math.sin(part.rotationY)*d,part.position[1],part.position[2]+Math.cos(part.rotationY)*d] as Point,rotationY:part.rotationY};
 }
-export const greenhouseWallRetainerParts=greenhouseWallRetainers.map(p=>({id:p.id,label:p.label,description:'The open channel wraps the 8 mm frame member and the 1.5 mm clear wall together. Its two jaws hold the panel against the frame without covering the ventilation or cable entries. Fit the back-wall retainers before the side walls so their inner jaws can pass the corner.'}));
+export const greenhouseWallRetainerParts=greenhouseWallRetainers.map(p=>({id:p.id,label:p.label,description:'The open channel wraps the 8 mm frame member and the 1.5 mm clear wall together. Its two jaws hold the panel against the frame without covering the ventilation or cable entries. The matching panel-edge notches clear perpendicular clips at the corners. Fit the back-wall retainers before the side walls so their inner jaws can pass the corner.'}));

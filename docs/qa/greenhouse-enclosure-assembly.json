@@ -1,0 +1,2056 @@
+{
+  "status": "Private greenhouse enclosure checkpoint; not registered",
+  "completedWorkshops": 85,
+  "scope": "Prepared back wall carries its guard and fan cradle; right wall carries its sensor support. Native actor checks include every carried component against the other actual rendered hardware. Internal joints of these prepared units are outside the motion-clearance scope. Samples do not certify continuous swept volumes.",
+  "verified": {
+    "nativeExitCodes": [
+      0,
+      0,
+      0
+    ],
+    "enclosureActionSamples": [
+      {
+        "index": 0,
+        "progress": 0,
+        "hit": null,
+        "pairs": 0
+      },
+      {
+        "index": 0,
+        "progress": 0.125,
+        "hit": null,
+        "pairs": 0
+      },
+      {
+        "index": 0,
+        "progress": 0.25,
+        "hit": null,
+        "pairs": 0
+      },
+      {
+        "index": 0,
+        "progress": 0.375,
+        "hit": null,
+        "pairs": 0
+      },
+      {
+        "index": 0,
+        "progress": 0.5,
+        "hit": null,
+        "pairs": 0
+      },
+      {
+        "index": 0,
+        "progress": 0.625,
+        "hit": null,
+        "pairs": 0
+      },
+      {
+        "index": 0,
+        "progress": 0.75,
+        "hit": null,
+        "pairs": 0
+      },
+      {
+        "index": 0,
+        "progress": 0.875,
+        "hit": null,
+        "pairs": 0
+      },
+      {
+        "index": 0,
+        "progress": 1,
+        "hit": null,
+        "pairs": 2
+      },
+      {
+        "index": 1,
+        "progress": 1,
+        "hit": null,
+        "pairs": 0
+      },
+      {
+        "index": 1,
+        "progress": 1.125,
+        "hit": null,
+        "pairs": 0
+      },
+      {
+        "index": 1,
+        "progress": 1.25,
+        "hit": null,
+        "pairs": 0
+      },
+      {
+        "index": 1,
+        "progress": 1.375,
+        "hit": null,
+        "pairs": 0
+      },
+      {
+        "index": 1,
+        "progress": 1.5,
+        "hit": null,
+        "pairs": 0
+      },
+      {
+        "index": 1,
+        "progress": 1.625,
+        "hit": null,
+        "pairs": 1
+      },
+      {
+        "index": 1,
+        "progress": 1.75,
+        "hit": null,
+        "pairs": 2
+      },
+      {
+        "index": 1,
+        "progress": 1.875,
+        "hit": null,
+        "pairs": 2
+      },
+      {
+        "index": 1,
+        "progress": 2,
+        "hit": null,
+        "pairs": 3
+      },
+      {
+        "index": 2,
+        "progress": 2,
+        "hit": null,
+        "pairs": 0
+      },
+      {
+        "index": 2,
+        "progress": 2.125,
+        "hit": null,
+        "pairs": 0
+      },
+      {
+        "index": 2,
+        "progress": 2.25,
+        "hit": null,
+        "pairs": 0
+      },
+      {
+        "index": 2,
+        "progress": 2.375,
+        "hit": null,
+        "pairs": 0
+      },
+      {
+        "index": 2,
+        "progress": 2.5,
+        "hit": null,
+        "pairs": 0
+      },
+      {
+        "index": 2,
+        "progress": 2.625,
+        "hit": null,
+        "pairs": 1
+      },
+      {
+        "index": 2,
+        "progress": 2.75,
+        "hit": null,
+        "pairs": 2
+      },
+      {
+        "index": 2,
+        "progress": 2.875,
+        "hit": null,
+        "pairs": 2
+      },
+      {
+        "index": 2,
+        "progress": 3,
+        "hit": null,
+        "pairs": 3
+      },
+      {
+        "index": 3,
+        "progress": 3,
+        "hit": null,
+        "pairs": 0
+      },
+      {
+        "index": 3,
+        "progress": 3.125,
+        "hit": null,
+        "pairs": 0
+      },
+      {
+        "index": 3,
+        "progress": 3.25,
+        "hit": null,
+        "pairs": 0
+      },
+      {
+        "index": 3,
+        "progress": 3.375,
+        "hit": null,
+        "pairs": 0
+      },
+      {
+        "index": 3,
+        "progress": 3.5,
+        "hit": null,
+        "pairs": 0
+      },
+      {
+        "index": 3,
+        "progress": 3.625,
+        "hit": null,
+        "pairs": 1
+      },
+      {
+        "index": 3,
+        "progress": 3.75,
+        "hit": null,
+        "pairs": 2
+      },
+      {
+        "index": 3,
+        "progress": 3.875,
+        "hit": null,
+        "pairs": 2
+      },
+      {
+        "index": 3,
+        "progress": 4,
+        "hit": null,
+        "pairs": 3
+      },
+      {
+        "index": 4,
+        "progress": 4,
+        "hit": null,
+        "pairs": 0
+      },
+      {
+        "index": 4,
+        "progress": 4.125,
+        "hit": null,
+        "pairs": 0
+      },
+      {
+        "index": 4,
+        "progress": 4.25,
+        "hit": null,
+        "pairs": 0
+      },
+      {
+        "index": 4,
+        "progress": 4.375,
+        "hit": null,
+        "pairs": 0
+      },
+      {
+        "index": 4,
+        "progress": 4.5,
+        "hit": null,
+        "pairs": 0
+      },
+      {
+        "index": 4,
+        "progress": 4.625,
+        "hit": null,
+        "pairs": 1
+      },
+      {
+        "index": 4,
+        "progress": 4.75,
+        "hit": null,
+        "pairs": 2
+      },
+      {
+        "index": 4,
+        "progress": 4.875,
+        "hit": null,
+        "pairs": 2
+      },
+      {
+        "index": 4,
+        "progress": 5,
+        "hit": null,
+        "pairs": 3
+      },
+      {
+        "index": 5,
+        "progress": 5,
+        "hit": null,
+        "pairs": 0
+      },
+      {
+        "index": 5,
+        "progress": 5.125,
+        "hit": null,
+        "pairs": 0
+      },
+      {
+        "index": 5,
+        "progress": 5.25,
+        "hit": null,
+        "pairs": 0
+      },
+      {
+        "index": 5,
+        "progress": 5.375,
+        "hit": null,
+        "pairs": 0
+      },
+      {
+        "index": 5,
+        "progress": 5.5,
+        "hit": null,
+        "pairs": 0
+      },
+      {
+        "index": 5,
+        "progress": 5.625,
+        "hit": null,
+        "pairs": 0
+      },
+      {
+        "index": 5,
+        "progress": 5.75,
+        "hit": null,
+        "pairs": 0
+      },
+      {
+        "index": 5,
+        "progress": 5.875,
+        "hit": null,
+        "pairs": 0
+      },
+      {
+        "index": 5,
+        "progress": 6,
+        "hit": null,
+        "pairs": 8
+      },
+      {
+        "index": 6,
+        "progress": 6,
+        "hit": null,
+        "pairs": 0
+      },
+      {
+        "index": 6,
+        "progress": 6.125,
+        "hit": null,
+        "pairs": 0
+      },
+      {
+        "index": 6,
+        "progress": 6.25,
+        "hit": null,
+        "pairs": 0
+      },
+      {
+        "index": 6,
+        "progress": 6.375,
+        "hit": null,
+        "pairs": 0
+      },
+      {
+        "index": 6,
+        "progress": 6.5,
+        "hit": null,
+        "pairs": 0
+      },
+      {
+        "index": 6,
+        "progress": 6.625,
+        "hit": null,
+        "pairs": 2
+      },
+      {
+        "index": 6,
+        "progress": 6.75,
+        "hit": null,
+        "pairs": 3
+      },
+      {
+        "index": 6,
+        "progress": 6.875,
+        "hit": null,
+        "pairs": 4
+      },
+      {
+        "index": 6,
+        "progress": 7,
+        "hit": null,
+        "pairs": 4
+      },
+      {
+        "index": 7,
+        "progress": 7,
+        "hit": null,
+        "pairs": 0
+      },
+      {
+        "index": 7,
+        "progress": 7.125,
+        "hit": null,
+        "pairs": 0
+      },
+      {
+        "index": 7,
+        "progress": 7.25,
+        "hit": null,
+        "pairs": 0
+      },
+      {
+        "index": 7,
+        "progress": 7.375,
+        "hit": null,
+        "pairs": 0
+      },
+      {
+        "index": 7,
+        "progress": 7.5,
+        "hit": null,
+        "pairs": 0
+      },
+      {
+        "index": 7,
+        "progress": 7.625,
+        "hit": null,
+        "pairs": 2
+      },
+      {
+        "index": 7,
+        "progress": 7.75,
+        "hit": null,
+        "pairs": 3
+      },
+      {
+        "index": 7,
+        "progress": 7.875,
+        "hit": null,
+        "pairs": 4
+      },
+      {
+        "index": 7,
+        "progress": 8,
+        "hit": null,
+        "pairs": 4
+      },
+      {
+        "index": 8,
+        "progress": 8,
+        "hit": null,
+        "pairs": 0
+      },
+      {
+        "index": 8,
+        "progress": 8.125,
+        "hit": null,
+        "pairs": 0
+      },
+      {
+        "index": 8,
+        "progress": 8.25,
+        "hit": null,
+        "pairs": 0
+      },
+      {
+        "index": 8,
+        "progress": 8.375,
+        "hit": null,
+        "pairs": 0
+      },
+      {
+        "index": 8,
+        "progress": 8.5,
+        "hit": null,
+        "pairs": 0
+      },
+      {
+        "index": 8,
+        "progress": 8.625,
+        "hit": null,
+        "pairs": 1
+      },
+      {
+        "index": 8,
+        "progress": 8.75,
+        "hit": null,
+        "pairs": 2
+      },
+      {
+        "index": 8,
+        "progress": 8.875,
+        "hit": null,
+        "pairs": 2
+      },
+      {
+        "index": 8,
+        "progress": 9,
+        "hit": null,
+        "pairs": 3
+      },
+      {
+        "index": 9,
+        "progress": 9,
+        "hit": null,
+        "pairs": 0
+      },
+      {
+        "index": 9,
+        "progress": 9.125,
+        "hit": null,
+        "pairs": 0
+      },
+      {
+        "index": 9,
+        "progress": 9.25,
+        "hit": null,
+        "pairs": 0
+      },
+      {
+        "index": 9,
+        "progress": 9.375,
+        "hit": null,
+        "pairs": 0
+      },
+      {
+        "index": 9,
+        "progress": 9.5,
+        "hit": null,
+        "pairs": 0
+      },
+      {
+        "index": 9,
+        "progress": 9.625,
+        "hit": null,
+        "pairs": 1
+      },
+      {
+        "index": 9,
+        "progress": 9.75,
+        "hit": null,
+        "pairs": 2
+      },
+      {
+        "index": 9,
+        "progress": 9.875,
+        "hit": null,
+        "pairs": 2
+      },
+      {
+        "index": 9,
+        "progress": 10,
+        "hit": null,
+        "pairs": 3
+      },
+      {
+        "index": 10,
+        "progress": 10,
+        "hit": null,
+        "pairs": 0
+      },
+      {
+        "index": 10,
+        "progress": 10.125,
+        "hit": null,
+        "pairs": 0
+      },
+      {
+        "index": 10,
+        "progress": 10.25,
+        "hit": null,
+        "pairs": 0
+      },
+      {
+        "index": 10,
+        "progress": 10.375,
+        "hit": null,
+        "pairs": 0
+      },
+      {
+        "index": 10,
+        "progress": 10.5,
+        "hit": null,
+        "pairs": 0
+      },
+      {
+        "index": 10,
+        "progress": 10.625,
+        "hit": null,
+        "pairs": 0
+      },
+      {
+        "index": 10,
+        "progress": 10.75,
+        "hit": null,
+        "pairs": 0
+      },
+      {
+        "index": 10,
+        "progress": 10.875,
+        "hit": null,
+        "pairs": 0
+      },
+      {
+        "index": 10,
+        "progress": 11,
+        "hit": null,
+        "pairs": 8
+      },
+      {
+        "index": 11,
+        "progress": 11,
+        "hit": null,
+        "pairs": 0
+      },
+      {
+        "index": 11,
+        "progress": 11.125,
+        "hit": null,
+        "pairs": 0
+      },
+      {
+        "index": 11,
+        "progress": 11.25,
+        "hit": null,
+        "pairs": 0
+      },
+      {
+        "index": 11,
+        "progress": 11.375,
+        "hit": null,
+        "pairs": 0
+      },
+      {
+        "index": 11,
+        "progress": 11.5,
+        "hit": null,
+        "pairs": 0
+      },
+      {
+        "index": 11,
+        "progress": 11.625,
+        "hit": null,
+        "pairs": 2
+      },
+      {
+        "index": 11,
+        "progress": 11.75,
+        "hit": null,
+        "pairs": 3
+      },
+      {
+        "index": 11,
+        "progress": 11.875,
+        "hit": null,
+        "pairs": 4
+      },
+      {
+        "index": 11,
+        "progress": 12,
+        "hit": null,
+        "pairs": 4
+      },
+      {
+        "index": 12,
+        "progress": 12,
+        "hit": null,
+        "pairs": 0
+      },
+      {
+        "index": 12,
+        "progress": 12.125,
+        "hit": null,
+        "pairs": 0
+      },
+      {
+        "index": 12,
+        "progress": 12.25,
+        "hit": null,
+        "pairs": 0
+      },
+      {
+        "index": 12,
+        "progress": 12.375,
+        "hit": null,
+        "pairs": 0
+      },
+      {
+        "index": 12,
+        "progress": 12.5,
+        "hit": null,
+        "pairs": 0
+      },
+      {
+        "index": 12,
+        "progress": 12.625,
+        "hit": null,
+        "pairs": 2
+      },
+      {
+        "index": 12,
+        "progress": 12.75,
+        "hit": null,
+        "pairs": 3
+      },
+      {
+        "index": 12,
+        "progress": 12.875,
+        "hit": null,
+        "pairs": 4
+      },
+      {
+        "index": 12,
+        "progress": 13,
+        "hit": null,
+        "pairs": 4
+      },
+      {
+        "index": 13,
+        "progress": 13,
+        "hit": null,
+        "pairs": 0
+      },
+      {
+        "index": 13,
+        "progress": 13.125,
+        "hit": null,
+        "pairs": 0
+      },
+      {
+        "index": 13,
+        "progress": 13.25,
+        "hit": null,
+        "pairs": 0
+      },
+      {
+        "index": 13,
+        "progress": 13.375,
+        "hit": null,
+        "pairs": 0
+      },
+      {
+        "index": 13,
+        "progress": 13.5,
+        "hit": null,
+        "pairs": 0
+      },
+      {
+        "index": 13,
+        "progress": 13.625,
+        "hit": null,
+        "pairs": 1
+      },
+      {
+        "index": 13,
+        "progress": 13.75,
+        "hit": null,
+        "pairs": 2
+      },
+      {
+        "index": 13,
+        "progress": 13.875,
+        "hit": null,
+        "pairs": 2
+      },
+      {
+        "index": 13,
+        "progress": 14,
+        "hit": null,
+        "pairs": 3
+      },
+      {
+        "index": 14,
+        "progress": 14,
+        "hit": null,
+        "pairs": 0
+      },
+      {
+        "index": 14,
+        "progress": 14.125,
+        "hit": null,
+        "pairs": 0
+      },
+      {
+        "index": 14,
+        "progress": 14.25,
+        "hit": null,
+        "pairs": 0
+      },
+      {
+        "index": 14,
+        "progress": 14.375,
+        "hit": null,
+        "pairs": 0
+      },
+      {
+        "index": 14,
+        "progress": 14.5,
+        "hit": null,
+        "pairs": 0
+      },
+      {
+        "index": 14,
+        "progress": 14.625,
+        "hit": null,
+        "pairs": 1
+      },
+      {
+        "index": 14,
+        "progress": 14.75,
+        "hit": null,
+        "pairs": 2
+      },
+      {
+        "index": 14,
+        "progress": 14.875,
+        "hit": null,
+        "pairs": 2
+      },
+      {
+        "index": 14,
+        "progress": 15,
+        "hit": null,
+        "pairs": 3
+      },
+      {
+        "index": 15,
+        "progress": 15,
+        "hit": null,
+        "pairs": 0
+      },
+      {
+        "index": 15,
+        "progress": 15.125,
+        "hit": null,
+        "pairs": 0
+      },
+      {
+        "index": 15,
+        "progress": 15.25,
+        "hit": null,
+        "pairs": 0
+      },
+      {
+        "index": 15,
+        "progress": 15.375,
+        "hit": null,
+        "pairs": 0
+      },
+      {
+        "index": 15,
+        "progress": 15.5,
+        "hit": null,
+        "pairs": 0
+      },
+      {
+        "index": 15,
+        "progress": 15.625,
+        "hit": null,
+        "pairs": 0
+      },
+      {
+        "index": 15,
+        "progress": 15.75,
+        "hit": null,
+        "pairs": 0
+      },
+      {
+        "index": 15,
+        "progress": 15.875,
+        "hit": null,
+        "pairs": 1
+      },
+      {
+        "index": 15,
+        "progress": 16,
+        "hit": null,
+        "pairs": 2
+      },
+      {
+        "index": 16,
+        "progress": 16,
+        "hit": null,
+        "pairs": 0
+      },
+      {
+        "index": 16,
+        "progress": 16.125,
+        "hit": null,
+        "pairs": 0
+      },
+      {
+        "index": 16,
+        "progress": 16.25,
+        "hit": null,
+        "pairs": 0
+      },
+      {
+        "index": 16,
+        "progress": 16.375,
+        "hit": null,
+        "pairs": 0
+      },
+      {
+        "index": 16,
+        "progress": 16.5,
+        "hit": null,
+        "pairs": 0
+      },
+      {
+        "index": 16,
+        "progress": 16.625,
+        "hit": null,
+        "pairs": 0
+      },
+      {
+        "index": 16,
+        "progress": 16.75,
+        "hit": null,
+        "pairs": 1
+      },
+      {
+        "index": 16,
+        "progress": 16.875,
+        "hit": null,
+        "pairs": 2
+      },
+      {
+        "index": 16,
+        "progress": 17,
+        "hit": null,
+        "pairs": 2
+      }
+    ],
+    "actualFullPlayback": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12,
+      13,
+      14,
+      15,
+      16,
+      17
+    ],
+    "actualSelectedHighlightedLabelledParts": [
+      "greenhouse-panel-back",
+      "greenhouse-back-wall-clip-0",
+      "greenhouse-back-wall-clip-1",
+      "greenhouse-back-wall-clip-2",
+      "greenhouse-back-wall-clip-3",
+      "greenhouse-panel-left",
+      "greenhouse-left-wall-clip-0",
+      "greenhouse-left-wall-clip-1",
+      "greenhouse-left-wall-clip-2",
+      "greenhouse-left-wall-clip-3",
+      "greenhouse-panel-right",
+      "greenhouse-right-wall-clip-0",
+      "greenhouse-right-wall-clip-1",
+      "greenhouse-right-wall-clip-2",
+      "greenhouse-right-wall-clip-3",
+      "greenhouse-door-right",
+      "greenhouse-door-left"
+    ],
+    "pauseResumeReverse": true,
+    "resetPhoneOverflowAndRuntimeErrors": true,
+    "sharedWallCanonicalParity": {
+      "meshes": 78,
+      "owners": 18,
+      "worldVertexHashQuantization": 1e-07,
+      "indicesIncluded": true
+    },
+    "newWallRetainersVsSharedWiring": [
+      {
+        "cursor": 0,
+        "hit": null,
+        "pairs": 89406,
+        "exact": 96,
+        "retainers": 12
+      },
+      {
+        "cursor": 0.25,
+        "hit": null,
+        "pairs": 828,
+        "exact": 48,
+        "retainers": 12
+      },
+      {
+        "cursor": 0.5,
+        "hit": null,
+        "pairs": 828,
+        "exact": 12,
+        "retainers": 12
+      },
+      {
+        "cursor": 0.75,
+        "hit": null,
+        "pairs": 828,
+        "exact": 12,
+        "retainers": 12
+      },
+      {
+        "cursor": 1,
+        "hit": null,
+        "pairs": 828,
+        "exact": 12,
+        "retainers": 12
+      },
+      {
+        "cursor": 1.25,
+        "hit": null,
+        "pairs": 288,
+        "exact": 6,
+        "retainers": 12
+      },
+      {
+        "cursor": 1.5,
+        "hit": null,
+        "pairs": 288,
+        "exact": 12,
+        "retainers": 12
+      },
+      {
+        "cursor": 1.75,
+        "hit": null,
+        "pairs": 288,
+        "exact": 12,
+        "retainers": 12
+      },
+      {
+        "cursor": 2,
+        "hit": null,
+        "pairs": 288,
+        "exact": 12,
+        "retainers": 12
+      },
+      {
+        "cursor": 2.25,
+        "hit": null,
+        "pairs": 288,
+        "exact": 6,
+        "retainers": 12
+      },
+      {
+        "cursor": 2.5,
+        "hit": null,
+        "pairs": 288,
+        "exact": 12,
+        "retainers": 12
+      },
+      {
+        "cursor": 2.75,
+        "hit": null,
+        "pairs": 288,
+        "exact": 12,
+        "retainers": 12
+      },
+      {
+        "cursor": 3,
+        "hit": null,
+        "pairs": 288,
+        "exact": 12,
+        "retainers": 12
+      },
+      {
+        "cursor": 3.25,
+        "hit": null,
+        "pairs": 288,
+        "exact": 6,
+        "retainers": 12
+      },
+      {
+        "cursor": 3.5,
+        "hit": null,
+        "pairs": 288,
+        "exact": 6,
+        "retainers": 12
+      },
+      {
+        "cursor": 3.75,
+        "hit": null,
+        "pairs": 288,
+        "exact": 6,
+        "retainers": 12
+      },
+      {
+        "cursor": 4,
+        "hit": null,
+        "pairs": 1584,
+        "exact": 18,
+        "retainers": 12
+      },
+      {
+        "cursor": 4.25,
+        "hit": null,
+        "pairs": 288,
+        "exact": 6,
+        "retainers": 12
+      },
+      {
+        "cursor": 4.5,
+        "hit": null,
+        "pairs": 288,
+        "exact": 12,
+        "retainers": 12
+      },
+      {
+        "cursor": 4.75,
+        "hit": null,
+        "pairs": 288,
+        "exact": 12,
+        "retainers": 12
+      },
+      {
+        "cursor": 5,
+        "hit": null,
+        "pairs": 288,
+        "exact": 12,
+        "retainers": 12
+      },
+      {
+        "cursor": 5.25,
+        "hit": null,
+        "pairs": 288,
+        "exact": 6,
+        "retainers": 12
+      },
+      {
+        "cursor": 5.5,
+        "hit": null,
+        "pairs": 288,
+        "exact": 12,
+        "retainers": 12
+      },
+      {
+        "cursor": 5.75,
+        "hit": null,
+        "pairs": 288,
+        "exact": 12,
+        "retainers": 12
+      },
+      {
+        "cursor": 6,
+        "hit": null,
+        "pairs": 288,
+        "exact": 12,
+        "retainers": 12
+      },
+      {
+        "cursor": 6.25,
+        "hit": null,
+        "pairs": 288,
+        "exact": 6,
+        "retainers": 12
+      },
+      {
+        "cursor": 6.5,
+        "hit": null,
+        "pairs": 288,
+        "exact": 6,
+        "retainers": 12
+      },
+      {
+        "cursor": 6.75,
+        "hit": null,
+        "pairs": 288,
+        "exact": 6,
+        "retainers": 12
+      },
+      {
+        "cursor": 7,
+        "hit": null,
+        "pairs": 1800,
+        "exact": 6,
+        "retainers": 12
+      },
+      {
+        "cursor": 7.25,
+        "hit": null,
+        "pairs": 288,
+        "exact": 0,
+        "retainers": 12
+      },
+      {
+        "cursor": 7.5,
+        "hit": null,
+        "pairs": 288,
+        "exact": 0,
+        "retainers": 12
+      },
+      {
+        "cursor": 7.75,
+        "hit": null,
+        "pairs": 288,
+        "exact": 0,
+        "retainers": 12
+      },
+      {
+        "cursor": 8,
+        "hit": null,
+        "pairs": 288,
+        "exact": 0,
+        "retainers": 12
+      },
+      {
+        "cursor": 8.25,
+        "hit": null,
+        "pairs": 288,
+        "exact": 0,
+        "retainers": 12
+      },
+      {
+        "cursor": 8.5,
+        "hit": null,
+        "pairs": 288,
+        "exact": 0,
+        "retainers": 12
+      },
+      {
+        "cursor": 8.75,
+        "hit": null,
+        "pairs": 288,
+        "exact": 0,
+        "retainers": 12
+      },
+      {
+        "cursor": 9,
+        "hit": null,
+        "pairs": 288,
+        "exact": 0,
+        "retainers": 12
+      },
+      {
+        "cursor": 9.25,
+        "hit": null,
+        "pairs": 288,
+        "exact": 0,
+        "retainers": 12
+      },
+      {
+        "cursor": 9.5,
+        "hit": null,
+        "pairs": 288,
+        "exact": 0,
+        "retainers": 12
+      },
+      {
+        "cursor": 9.75,
+        "hit": null,
+        "pairs": 288,
+        "exact": 0,
+        "retainers": 12
+      },
+      {
+        "cursor": 10,
+        "hit": null,
+        "pairs": 288,
+        "exact": 0,
+        "retainers": 12
+      },
+      {
+        "cursor": 10.25,
+        "hit": null,
+        "pairs": 288,
+        "exact": 0,
+        "retainers": 12
+      },
+      {
+        "cursor": 10.5,
+        "hit": null,
+        "pairs": 288,
+        "exact": 0,
+        "retainers": 12
+      },
+      {
+        "cursor": 10.75,
+        "hit": null,
+        "pairs": 288,
+        "exact": 0,
+        "retainers": 12
+      },
+      {
+        "cursor": 11,
+        "hit": null,
+        "pairs": 288,
+        "exact": 0,
+        "retainers": 12
+      },
+      {
+        "cursor": 11.25,
+        "hit": null,
+        "pairs": 288,
+        "exact": 0,
+        "retainers": 12
+      },
+      {
+        "cursor": 11.5,
+        "hit": null,
+        "pairs": 288,
+        "exact": 0,
+        "retainers": 12
+      },
+      {
+        "cursor": 11.75,
+        "hit": null,
+        "pairs": 288,
+        "exact": 0,
+        "retainers": 12
+      },
+      {
+        "cursor": 12,
+        "hit": null,
+        "pairs": 288,
+        "exact": 0,
+        "retainers": 12
+      },
+      {
+        "cursor": 12.25,
+        "hit": null,
+        "pairs": 288,
+        "exact": 0,
+        "retainers": 12
+      },
+      {
+        "cursor": 12.5,
+        "hit": null,
+        "pairs": 288,
+        "exact": 0,
+        "retainers": 12
+      },
+      {
+        "cursor": 12.75,
+        "hit": null,
+        "pairs": 288,
+        "exact": 0,
+        "retainers": 12
+      },
+      {
+        "cursor": 13,
+        "hit": null,
+        "pairs": 3384,
+        "exact": 0,
+        "retainers": 12
+      },
+      {
+        "cursor": 13.25,
+        "hit": null,
+        "pairs": 900,
+        "exact": 0,
+        "retainers": 12
+      },
+      {
+        "cursor": 13.5,
+        "hit": null,
+        "pairs": 900,
+        "exact": 0,
+        "retainers": 12
+      },
+      {
+        "cursor": 13.75,
+        "hit": null,
+        "pairs": 900,
+        "exact": 0,
+        "retainers": 12
+      },
+      {
+        "cursor": 14,
+        "hit": null,
+        "pairs": 900,
+        "exact": 0,
+        "retainers": 12
+      },
+      {
+        "cursor": 14.25,
+        "hit": null,
+        "pairs": 288,
+        "exact": 0,
+        "retainers": 12
+      },
+      {
+        "cursor": 14.5,
+        "hit": null,
+        "pairs": 288,
+        "exact": 0,
+        "retainers": 12
+      },
+      {
+        "cursor": 14.75,
+        "hit": null,
+        "pairs": 288,
+        "exact": 0,
+        "retainers": 12
+      },
+      {
+        "cursor": 15,
+        "hit": null,
+        "pairs": 288,
+        "exact": 0,
+        "retainers": 12
+      },
+      {
+        "cursor": 15.25,
+        "hit": null,
+        "pairs": 288,
+        "exact": 0,
+        "retainers": 12
+      },
+      {
+        "cursor": 15.5,
+        "hit": null,
+        "pairs": 288,
+        "exact": 0,
+        "retainers": 12
+      },
+      {
+        "cursor": 15.75,
+        "hit": null,
+        "pairs": 288,
+        "exact": 0,
+        "retainers": 12
+      },
+      {
+        "cursor": 16,
+        "hit": null,
+        "pairs": 288,
+        "exact": 0,
+        "retainers": 12
+      },
+      {
+        "cursor": 16.25,
+        "hit": null,
+        "pairs": 288,
+        "exact": 0,
+        "retainers": 12
+      },
+      {
+        "cursor": 16.5,
+        "hit": null,
+        "pairs": 288,
+        "exact": 0,
+        "retainers": 12
+      },
+      {
+        "cursor": 16.75,
+        "hit": null,
+        "pairs": 288,
+        "exact": 0,
+        "retainers": 12
+      },
+      {
+        "cursor": 17,
+        "hit": null,
+        "pairs": 288,
+        "exact": 0,
+        "retainers": 12
+      },
+      {
+        "cursor": 17.25,
+        "hit": null,
+        "pairs": 900,
+        "exact": 0,
+        "retainers": 12
+      },
+      {
+        "cursor": 17.5,
+        "hit": null,
+        "pairs": 900,
+        "exact": 0,
+        "retainers": 12
+      },
+      {
+        "cursor": 17.75,
+        "hit": null,
+        "pairs": 900,
+        "exact": 0,
+        "retainers": 12
+      },
+      {
+        "cursor": 18,
+        "hit": null,
+        "pairs": 900,
+        "exact": 0,
+        "retainers": 12
+      },
+      {
+        "cursor": 18.25,
+        "hit": null,
+        "pairs": 288,
+        "exact": 0,
+        "retainers": 12
+      },
+      {
+        "cursor": 18.5,
+        "hit": null,
+        "pairs": 288,
+        "exact": 0,
+        "retainers": 12
+      },
+      {
+        "cursor": 18.75,
+        "hit": null,
+        "pairs": 288,
+        "exact": 0,
+        "retainers": 12
+      },
+      {
+        "cursor": 19,
+        "hit": null,
+        "pairs": 288,
+        "exact": 0,
+        "retainers": 12
+      },
+      {
+        "cursor": 19.25,
+        "hit": null,
+        "pairs": 288,
+        "exact": 0,
+        "retainers": 12
+      },
+      {
+        "cursor": 19.5,
+        "hit": null,
+        "pairs": 288,
+        "exact": 0,
+        "retainers": 12
+      },
+      {
+        "cursor": 19.75,
+        "hit": null,
+        "pairs": 288,
+        "exact": 0,
+        "retainers": 12
+      },
+      {
+        "cursor": 20,
+        "hit": null,
+        "pairs": 288,
+        "exact": 0,
+        "retainers": 12
+      },
+      {
+        "cursor": 20.25,
+        "hit": null,
+        "pairs": 288,
+        "exact": 0,
+        "retainers": 12
+      },
+      {
+        "cursor": 20.5,
+        "hit": null,
+        "pairs": 288,
+        "exact": 0,
+        "retainers": 12
+      },
+      {
+        "cursor": 20.75,
+        "hit": null,
+        "pairs": 288,
+        "exact": 0,
+        "retainers": 12
+      },
+      {
+        "cursor": 21,
+        "hit": null,
+        "pairs": 1008,
+        "exact": 0,
+        "retainers": 12
+      },
+      {
+        "cursor": 21.25,
+        "hit": null,
+        "pairs": 288,
+        "exact": 0,
+        "retainers": 12
+      },
+      {
+        "cursor": 21.5,
+        "hit": null,
+        "pairs": 288,
+        "exact": 0,
+        "retainers": 12
+      },
+      {
+        "cursor": 21.75,
+        "hit": null,
+        "pairs": 288,
+        "exact": 0,
+        "retainers": 12
+      },
+      {
+        "cursor": 22,
+        "hit": null,
+        "pairs": 288,
+        "exact": 0,
+        "retainers": 12
+      },
+      {
+        "cursor": 22.25,
+        "hit": null,
+        "pairs": 180,
+        "exact": 0,
+        "retainers": 12
+      },
+      {
+        "cursor": 22.5,
+        "hit": null,
+        "pairs": 108,
+        "exact": 0,
+        "retainers": 12
+      },
+      {
+        "cursor": 22.75,
+        "hit": null,
+        "pairs": 108,
+        "exact": 0,
+        "retainers": 12
+      },
+      {
+        "cursor": 23,
+        "hit": null,
+        "pairs": 180,
+        "exact": 0,
+        "retainers": 12
+      },
+      {
+        "cursor": 23.25,
+        "hit": null,
+        "pairs": 288,
+        "exact": 0,
+        "retainers": 12
+      },
+      {
+        "cursor": 23.5,
+        "hit": null,
+        "pairs": 288,
+        "exact": 0,
+        "retainers": 12
+      },
+      {
+        "cursor": 23.75,
+        "hit": null,
+        "pairs": 288,
+        "exact": 0,
+        "retainers": 12
+      },
+      {
+        "cursor": 24,
+        "hit": null,
+        "pairs": 288,
+        "exact": 0,
+        "retainers": 12
+      },
+      {
+        "cursor": 24.25,
+        "hit": null,
+        "pairs": 180,
+        "exact": 0,
+        "retainers": 12
+      },
+      {
+        "cursor": 24.5,
+        "hit": null,
+        "pairs": 108,
+        "exact": 0,
+        "retainers": 12
+      },
+      {
+        "cursor": 24.75,
+        "hit": null,
+        "pairs": 108,
+        "exact": 0,
+        "retainers": 12
+      },
+      {
+        "cursor": 25,
+        "hit": null,
+        "pairs": 1368,
+        "exact": 28,
+        "retainers": 12
+      },
+      {
+        "cursor": 25.25,
+        "hit": null,
+        "pairs": 396,
+        "exact": 28,
+        "retainers": 12
+      },
+      {
+        "cursor": 25.5,
+        "hit": null,
+        "pairs": 396,
+        "exact": 28,
+        "retainers": 12
+      },
+      {
+        "cursor": 25.75,
+        "hit": null,
+        "pairs": 396,
+        "exact": 22,
+        "retainers": 12
+      },
+      {
+        "cursor": 26,
+        "hit": null,
+        "pairs": 396,
+        "exact": 22,
+        "retainers": 12
+      },
+      {
+        "cursor": 26.25,
+        "hit": null,
+        "pairs": 180,
+        "exact": 4,
+        "retainers": 12
+      },
+      {
+        "cursor": 26.5,
+        "hit": null,
+        "pairs": 108,
+        "exact": 4,
+        "retainers": 12
+      },
+      {
+        "cursor": 26.75,
+        "hit": null,
+        "pairs": 108,
+        "exact": 4,
+        "retainers": 12
+      },
+      {
+        "cursor": 27,
+        "hit": null,
+        "pairs": 180,
+        "exact": 4,
+        "retainers": 12
+      },
+      {
+        "cursor": 27.25,
+        "hit": null,
+        "pairs": 180,
+        "exact": 18,
+        "retainers": 12
+      },
+      {
+        "cursor": 27.5,
+        "hit": null,
+        "pairs": 108,
+        "exact": 18,
+        "retainers": 12
+      },
+      {
+        "cursor": 27.75,
+        "hit": null,
+        "pairs": 108,
+        "exact": 18,
+        "retainers": 12
+      },
+      {
+        "cursor": 28,
+        "hit": null,
+        "pairs": 2988,
+        "exact": 18,
+        "retainers": 12
+      },
+      {
+        "cursor": 28.25,
+        "hit": null,
+        "pairs": 504,
+        "exact": 0,
+        "retainers": 12
+      },
+      {
+        "cursor": 28.5,
+        "hit": null,
+        "pairs": 360,
+        "exact": 0,
+        "retainers": 12
+      },
+      {
+        "cursor": 28.75,
+        "hit": null,
+        "pairs": 360,
+        "exact": 0,
+        "retainers": 12
+      },
+      {
+        "cursor": 29,
+        "hit": null,
+        "pairs": 504,
+        "exact": 0,
+        "retainers": 12
+      },
+      {
+        "cursor": 29.25,
+        "hit": null,
+        "pairs": 360,
+        "exact": 0,
+        "retainers": 12
+      },
+      {
+        "cursor": 29.5,
+        "hit": null,
+        "pairs": 360,
+        "exact": 0,
+        "retainers": 12
+      },
+      {
+        "cursor": 29.75,
+        "hit": null,
+        "pairs": 360,
+        "exact": 0,
+        "retainers": 12
+      },
+      {
+        "cursor": 30,
+        "hit": null,
+        "pairs": 360,
+        "exact": 0,
+        "retainers": 12
+      },
+      {
+        "cursor": 30.25,
+        "hit": null,
+        "pairs": 504,
+        "exact": 0,
+        "retainers": 12
+      },
+      {
+        "cursor": 30.5,
+        "hit": null,
+        "pairs": 360,
+        "exact": 0,
+        "retainers": 12
+      },
+      {
+        "cursor": 30.75,
+        "hit": null,
+        "pairs": 360,
+        "exact": 0,
+        "retainers": 12
+      },
+      {
+        "cursor": 31,
+        "hit": null,
+        "pairs": 504,
+        "exact": 0,
+        "retainers": 12
+      },
+      {
+        "cursor": 31.25,
+        "hit": null,
+        "pairs": 360,
+        "exact": 0,
+        "retainers": 12
+      },
+      {
+        "cursor": 31.5,
+        "hit": null,
+        "pairs": 360,
+        "exact": 0,
+        "retainers": 12
+      },
+      {
+        "cursor": 31.75,
+        "hit": null,
+        "pairs": 360,
+        "exact": 0,
+        "retainers": 12
+      },
+      {
+        "cursor": 32,
+        "hit": null,
+        "pairs": 360,
+        "exact": 0,
+        "retainers": 12
+      },
+      {
+        "cursor": 32.25,
+        "hit": null,
+        "pairs": 468,
+        "exact": 0,
+        "retainers": 12
+      },
+      {
+        "cursor": 32.5,
+        "hit": null,
+        "pairs": 468,
+        "exact": 0,
+        "retainers": 12
+      },
+      {
+        "cursor": 32.75,
+        "hit": null,
+        "pairs": 468,
+        "exact": 0,
+        "retainers": 12
+      },
+      {
+        "cursor": 33,
+        "hit": null,
+        "pairs": 3312,
+        "exact": 0,
+        "retainers": 12
+      },
+      {
+        "cursor": 33.25,
+        "hit": null,
+        "pairs": 324,
+        "exact": 0,
+        "retainers": 12
+      },
+      {
+        "cursor": 33.5,
+        "hit": null,
+        "pairs": 324,
+        "exact": 0,
+        "retainers": 12
+      },
+      {
+        "cursor": 33.75,
+        "hit": null,
+        "pairs": 324,
+        "exact": 0,
+        "retainers": 12
+      },
+      {
+        "cursor": 34,
+        "hit": null,
+        "pairs": 324,
+        "exact": 0,
+        "retainers": 12
+      },
+      {
+        "cursor": 34.25,
+        "hit": null,
+        "pairs": 396,
+        "exact": 0,
+        "retainers": 12
+      },
+      {
+        "cursor": 34.5,
+        "hit": null,
+        "pairs": 396,
+        "exact": 0,
+        "retainers": 12
+      },
+      {
+        "cursor": 34.75,
+        "hit": null,
+        "pairs": 396,
+        "exact": 0,
+        "retainers": 12
+      },
+      {
+        "cursor": 35,
+        "hit": null,
+        "pairs": 3816,
+        "exact": 0,
+        "retainers": 12
+      },
+      {
+        "cursor": 35.25,
+        "hit": null,
+        "pairs": 1332,
+        "exact": 0,
+        "retainers": 12
+      },
+      {
+        "cursor": 35.5,
+        "hit": null,
+        "pairs": 1332,
+        "exact": 0,
+        "retainers": 12
+      },
+      {
+        "cursor": 35.75,
+        "hit": null,
+        "pairs": 1332,
+        "exact": 0,
+        "retainers": 12
+      },
+      {
+        "cursor": 36,
+        "hit": null,
+        "pairs": 1332,
+        "exact": 0,
+        "retainers": 12
+      },
+      {
+        "cursor": 36.25,
+        "hit": null,
+        "pairs": 1332,
+        "exact": 0,
+        "retainers": 12
+      },
+      {
+        "cursor": 36.5,
+        "hit": null,
+        "pairs": 1332,
+        "exact": 0,
+        "retainers": 12
+      },
+      {
+        "cursor": 36.75,
+        "hit": null,
+        "pairs": 1332,
+        "exact": 0,
+        "retainers": 12
+      },
+      {
+        "cursor": 37,
+        "hit": null,
+        "pairs": 1332,
+        "exact": 0,
+        "retainers": 12
+      }
+    ],
+    "broadGreenhouseTestsBeforeFinalRoofComposition": 195,
+    "focusedGeometrySequenceAndRoofTestsAfterComposition": 11,
+    "strictTypeScript": true,
+    "desktopRenderVisuallyReviewed": true
+  },
+  "sourceSha256": {
+    "src/data/greenhouse-enclosure-assembly.ts": "3d0a27bea74ef85a8f12e0a80838d39d1d6aea16a3d3c1011411e725043188ae",
+    "src/data/greenhouse-wall-retainers.ts": "e462eaac7ec9cedb152e6bce5c27da5d689694213189ee45512a9204693e406e",
+    "src/modules/GreenhouseEnclosureAssemblyWorkspace.tsx": "8a4d3526a450b4b44df2755f4f3bb6a5730f5cc8e016e9e455d3a43bcfda1a37",
+    "src/modules/GreenhouseEnclosureWorkbench.tsx": "c414e32d60a6b449eb69698315f549b45d180279b84fe27f80fc89d72ad26504",
+    "src/modules/GreenhouseWallRetainers.tsx": "56fdf33220b41fbedb4b4acac80c8000d9852e7f8b4f2db7fe3d621f978c5d2b",
+    "src/modules/GreenhouseCabinet.tsx": "65949f6351f29d391a89228f2d6bfa2970195597438e5c2fd75d2d8ea0d885bd",
+    "src/modules/greenhouse-back-wall-geometry.ts": "3216f046547b8bd92b2ed2ecbf42cd9bee870581872bfcddb1b63cd5f909498d",
+    "src/modules/greenhouse-side-wall-geometry.ts": "caf7392c4af69928d777798f41494ad87c9551da6f386e062d4e7c035fbdf98e",
+    "src/modules/greenhouse-roof-geometry.ts": "992efad0e36dcc6f22ebbd02204f6a8682c207849a5ef44c7f660b0fa4f3e80c",
+    "src/modules/GreenhouseRoofRetention.tsx": "d7a8eacfb68bcea659342fd4ec396f4e9f0a08ec3c6ee6d1ce1789820695be8e",
+    "scripts/inspect-greenhouse-enclosure.cjs": "e39f5e484adf2160d7cf198813afb0c8b879061f3bbf01e9b2b75d9f273c1d81",
+    "scripts/inspect-greenhouse-wall-retainer-clearance.cjs": "4b8dfb17c657e12ecf9645d16bcd0deaf007e9b00cf49854f317b272e61d41ab",
+    "scripts/inspect-greenhouse-shared-walls.cjs": "daec8fd767a1ea288e2e89eeb553c7c77b64ed298470fb334cab3f8019875b7e",
+    "tests/greenhouse-wall-geometry.test.mjs": "260f5447a99ebdbd29d4e4cf7432a9ecdd43f60eba64686bb9aa93efc9f13b29"
+  },
+  "integrationFixes": [
+    "Use edge notches for perpendicular clip webs while retaining original ventilation and cable entries",
+    "Lower prepared wall units clear of fixed frame before horizontal final approach",
+    "Keep exhaust ring behind its supporting panel surface",
+    "Canonical rear sheet includes both side-retainer reliefs and roof-retainer passages; roof reconciliation cannot erase either family"
+  ],
+  "pending": [
+    "Device installation sequence and combined mechanical-to-wiring handoff",
+    "Review relocated exhaust-screen clearance against cables and repeat final shared handoff",
+    "Receiver and retained-cable motion repeats in final world",
+    "Complete canonical calibration and working-system browser workflow",
+    "Guide component inventory and matching imagery, final route verification and registration"
+  ]
+}
