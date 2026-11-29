@@ -1,0 +1,3 @@
+import type{BalanceFittingKind}from'./balance-fitting-session';import type{BalanceOperatingSession}from'./balance-operating-session';
+export const balanceFittingGroupNames:Record<BalanceFittingKind,string>={frame:'Frame & structure',drive:'Drive & wheels',electronics:'Control boards',power:'Power sources',usb:'USB logic cable',motors:'Motor leads',wheelSupply:'Wheel power',distribution:'Logic distribution board',logic:'Power & ground',bus:'Sensor communication',control:'Motor control signals',staging:'Position the support jig',support:'Secure the frame'};
+export const balanceOperatingPhaseNames:Record<BalanceOperatingSession['phase'],string>={bench:'Raised-wheel checks',release:'Jig removal',floor:'Floor trial'};
