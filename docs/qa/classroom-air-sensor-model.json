@@ -1,0 +1,42 @@
+{
+  "project": "directory-38",
+  "status": "private sensor model only; complete workshop remains unregistered",
+  "manufacturerSource": "https://github.com/adafruit/Adafruit_CAD_Parts/tree/main/4632%20PMSA003I",
+  "sourceMeshes": 30,
+  "selectablePartOwners": 24,
+  "nativeCheck": {
+    "command": "node scripts/inspect-classroom-air-sensor.cjs",
+    "exitCode": 0,
+    "log": "/tmp/atlas-air-sensor-native.log",
+    "coverage": [
+      "24 actual CAD part clicks at desktop width",
+      "Actual clicked triangle anchors and material highlight",
+      "Power-driven blower rotation and board-LED response",
+      "Power cutoff holds rotor position",
+      "390px page overflow and no runtime errors"
+    ]
+  },
+  "standaloneGlbMetreEnvelope": [
+    0.03556,
+    0.01397,
+    0.0508
+  ],
+  "validation": [
+    "Targeted strict TypeScript passed",
+    "Standalone GLB bounds within 1e-7 metres",
+    "Normal and exploded screenshots visually reviewed"
+  ],
+  "remaining": [
+    "Full board finish and external hookup geometry",
+    "Complete project workbench and wiring/assembly stages",
+    "Controller/firmware integration and complete working lesson",
+    "Final desktop/mobile project route checks before registration"
+  ],
+  "sha256": {
+    "public/models/hardware/classroom-air/pmsa003i.glb": "f4283ac17124dda7d62946d1e7c7060d99616b8cc6bab9356fd94eac80005632",
+    "src/modules/Pmsa003iWorkshopPart.tsx": "68c2982d4d8e326bc70daf81f0f5352b2801d7d6a60503ba28946621f6c29a65",
+    "src/data/classroom-air-sensor-parts.ts": "753b468f5f5ba4bdc7e9ab44e402328f4928e2ee8c74c16abf186b739d89a280",
+    "scripts/importers/classroom-air-cad.mjs": "f1da8c2a059af7d8ff4ec1ec63e618cfea371f38f9f722ce349061f4d7b020c9",
+    "scripts/inspect-classroom-air-sensor.cjs": "f21c89277ff9d59163d27e471d11ee491f3bd202b5837d93ae4974b14f704bdd"
+  }
+}
