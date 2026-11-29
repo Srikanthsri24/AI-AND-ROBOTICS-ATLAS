@@ -54,5 +54,16 @@
     "Canonical calibration and working-system UI end-to-end",
     "Final visual review and production registration"
   ],
-  "evidenceScope": "The physical handoff pass precedes the camera-only visible-surface fallback. Current full wiring UI verification covers all 37 targets; the fallback changes camera/anchor state without changing physical meshes."
+  "evidenceScope": "The physical handoff pass precedes the camera-only visible-surface fallback. Current full wiring UI verification covers all 37 targets; the fallback changes camera/anchor state without changing physical meshes.",
+  "progressiveStagingFollowup": {
+    "scope": "Each prepared loose harness enters when its fitting section begins; installed parts remain. Commissioning still receives every completed part.",
+    "sourceSha256": {
+      "src/modules/GreenhouseWiringWorkspace.tsx": "960a3be4c14980ab6e081ab335b321f30e159db66b276d9f70b17ee6cf9ca9af",
+      "src/modules/GreenhouseWorkingWorkbench.tsx": "0b6834257eceb458179f9e441044cd70b55d0f063c38d75174d84db773be64c0"
+    },
+    "all37LabelsAndControlsRetested": true,
+    "handoffRetested": true,
+    "physicalMeshesIdentical": 2903,
+    "wiringClearanceEvidence": "greenhouse-progressive-wiring-clearance.json"
+  }
 }

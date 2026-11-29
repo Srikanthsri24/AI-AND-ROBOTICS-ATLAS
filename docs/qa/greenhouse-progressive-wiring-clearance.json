@@ -1,0 +1,1398 @@
+{
+  "status": "Private development checkpoint; greenhouse unregistered",
+  "completedWorkshops": 85,
+  "phase1Target": 150,
+  "scope": "Cable jacket versus visible fixed hardware, and jacket versus jacket, at every quarter-step of all 37 wiring actions. Installed physical owner IDs must persist. This is not a mechanical-solid assembly or completed commissioning proof.",
+  "sourceSha256": {
+    "src/modules/GreenhouseWorkingWorkbench.tsx": "0b6834257eceb458179f9e441044cd70b55d0f063c38d75174d84db773be64c0",
+    "src/modules/GreenhouseWiringWorkspace.tsx": "960a3be4c14980ab6e081ab335b321f30e159db66b276d9f70b17ee6cf9ca9af",
+    "scripts/lib/greenhouse-clearance-cache.ts": "6a3c90ead076f6a43d93ab3b7f1b25f466fe9972d5ee6601692c6ef6aedc59e6",
+    "scripts/inspect-greenhouse-wiring-clearance.cjs": "c84865de4a1c9a23365c3d4b0b17be99041a6d7483fab1e3869294e11600f235",
+    "tests/greenhouse-clearance-cache.test.mjs": "21484f42c09eaf9d1a128a029e35b878e68d7f6eb1523bfb5a68e98da030e535"
+  },
+  "verified": {
+    "uniquePoses": 149,
+    "finalJackets": 24,
+    "allPreviouslyIntroducedOwnersRetained": true,
+    "segments": [
+      {
+        "fromCursor": 0,
+        "throughCursor": 3.5,
+        "passedPoses": 15,
+        "status": "Deliberately stopped after these verified poses to improve identical-mesh detection",
+        "proof": [
+          {
+            "cursor": 0,
+            "jackets": 3,
+            "pairs": 7287,
+            "exact": 2623,
+            "changed": 2431,
+            "physicalOwners": 319,
+            "elapsedMs": 18992
+          },
+          {
+            "cursor": 0.25,
+            "jackets": 3,
+            "pairs": 7287,
+            "exact": 2663,
+            "changed": 111,
+            "physicalOwners": 319,
+            "elapsedMs": 20940
+          },
+          {
+            "cursor": 0.5,
+            "jackets": 3,
+            "pairs": 7287,
+            "exact": 2468,
+            "changed": 111,
+            "physicalOwners": 319,
+            "elapsedMs": 19494
+          },
+          {
+            "cursor": 0.75,
+            "jackets": 3,
+            "pairs": 7287,
+            "exact": 2468,
+            "changed": 111,
+            "physicalOwners": 319,
+            "elapsedMs": 19600
+          },
+          {
+            "cursor": 1,
+            "jackets": 3,
+            "pairs": 7287,
+            "exact": 2468,
+            "changed": 111,
+            "physicalOwners": 319,
+            "elapsedMs": 19868
+          },
+          {
+            "cursor": 1.25,
+            "jackets": 3,
+            "pairs": 7287,
+            "exact": 2516,
+            "changed": 104,
+            "physicalOwners": 319,
+            "elapsedMs": 19760
+          },
+          {
+            "cursor": 1.5,
+            "jackets": 3,
+            "pairs": 7287,
+            "exact": 2633,
+            "changed": 104,
+            "physicalOwners": 319,
+            "elapsedMs": 16958
+          },
+          {
+            "cursor": 1.75,
+            "jackets": 3,
+            "pairs": 7287,
+            "exact": 2698,
+            "changed": 104,
+            "physicalOwners": 319,
+            "elapsedMs": 18321
+          },
+          {
+            "cursor": 2,
+            "jackets": 3,
+            "pairs": 7287,
+            "exact": 2724,
+            "changed": 104,
+            "physicalOwners": 319,
+            "elapsedMs": 18474
+          },
+          {
+            "cursor": 2.25,
+            "jackets": 3,
+            "pairs": 7287,
+            "exact": 2775,
+            "changed": 104,
+            "physicalOwners": 319,
+            "elapsedMs": 19784
+          },
+          {
+            "cursor": 2.5,
+            "jackets": 3,
+            "pairs": 7287,
+            "exact": 2913,
+            "changed": 104,
+            "physicalOwners": 319,
+            "elapsedMs": 22680
+          },
+          {
+            "cursor": 2.75,
+            "jackets": 3,
+            "pairs": 7287,
+            "exact": 2994,
+            "changed": 104,
+            "physicalOwners": 319,
+            "elapsedMs": 22903
+          },
+          {
+            "cursor": 3,
+            "jackets": 3,
+            "pairs": 7287,
+            "exact": 3025,
+            "changed": 104,
+            "physicalOwners": 319,
+            "elapsedMs": 23187
+          },
+          {
+            "cursor": 3.25,
+            "jackets": 3,
+            "pairs": 7287,
+            "exact": 3027,
+            "changed": 104,
+            "physicalOwners": 319,
+            "elapsedMs": 29360
+          },
+          {
+            "cursor": 3.5,
+            "jackets": 3,
+            "pairs": 7287,
+            "exact": 3029,
+            "changed": 104,
+            "physicalOwners": 319,
+            "elapsedMs": 34195
+          }
+        ]
+      },
+      {
+        "fromCursor": 3.5,
+        "throughCursor": 37,
+        "passedPoses": 135,
+        "status": "Completed with exit 0",
+        "proof": [
+          {
+            "cursor": 3.5,
+            "jackets": 3,
+            "pairs": 7287,
+            "exact": 3029,
+            "changed": 2431,
+            "physicalOwners": 319,
+            "elapsedMs": 21055
+          },
+          {
+            "cursor": 3.75,
+            "jackets": 3,
+            "pairs": 2442,
+            "exact": 226,
+            "changed": 7,
+            "physicalOwners": 319,
+            "elapsedMs": 3890
+          },
+          {
+            "cursor": 4,
+            "jackets": 6,
+            "pairs": 9918,
+            "exact": 3049,
+            "changed": 40,
+            "physicalOwners": 332,
+            "elapsedMs": 22044
+          },
+          {
+            "cursor": 4.25,
+            "jackets": 6,
+            "pairs": 2493,
+            "exact": 1384,
+            "changed": 7,
+            "physicalOwners": 332,
+            "elapsedMs": 8808
+          },
+          {
+            "cursor": 4.5,
+            "jackets": 6,
+            "pairs": 2493,
+            "exact": 1520,
+            "changed": 7,
+            "physicalOwners": 332,
+            "elapsedMs": 9370
+          },
+          {
+            "cursor": 4.75,
+            "jackets": 6,
+            "pairs": 2493,
+            "exact": 1601,
+            "changed": 7,
+            "physicalOwners": 332,
+            "elapsedMs": 10159
+          },
+          {
+            "cursor": 5,
+            "jackets": 6,
+            "pairs": 2493,
+            "exact": 1623,
+            "changed": 7,
+            "physicalOwners": 332,
+            "elapsedMs": 10378
+          },
+          {
+            "cursor": 5.25,
+            "jackets": 6,
+            "pairs": 2493,
+            "exact": 1371,
+            "changed": 7,
+            "physicalOwners": 332,
+            "elapsedMs": 9909
+          },
+          {
+            "cursor": 5.5,
+            "jackets": 6,
+            "pairs": 2493,
+            "exact": 1507,
+            "changed": 7,
+            "physicalOwners": 332,
+            "elapsedMs": 9674
+          },
+          {
+            "cursor": 5.75,
+            "jackets": 6,
+            "pairs": 2493,
+            "exact": 1587,
+            "changed": 7,
+            "physicalOwners": 332,
+            "elapsedMs": 10046
+          },
+          {
+            "cursor": 6,
+            "jackets": 6,
+            "pairs": 2493,
+            "exact": 1608,
+            "changed": 7,
+            "physicalOwners": 332,
+            "elapsedMs": 10398
+          },
+          {
+            "cursor": 6.25,
+            "jackets": 6,
+            "pairs": 2493,
+            "exact": 189,
+            "changed": 7,
+            "physicalOwners": 332,
+            "elapsedMs": 3950
+          },
+          {
+            "cursor": 6.5,
+            "jackets": 6,
+            "pairs": 2493,
+            "exact": 191,
+            "changed": 7,
+            "physicalOwners": 332,
+            "elapsedMs": 3166
+          },
+          {
+            "cursor": 6.75,
+            "jackets": 6,
+            "pairs": 2493,
+            "exact": 198,
+            "changed": 7,
+            "physicalOwners": 332,
+            "elapsedMs": 3172
+          },
+          {
+            "cursor": 7,
+            "jackets": 9,
+            "pairs": 10212,
+            "exact": 485,
+            "changed": 46,
+            "physicalOwners": 341,
+            "elapsedMs": 3898
+          },
+          {
+            "cursor": 7.25,
+            "jackets": 9,
+            "pairs": 2550,
+            "exact": 96,
+            "changed": 7,
+            "physicalOwners": 341,
+            "elapsedMs": 755
+          },
+          {
+            "cursor": 7.5,
+            "jackets": 9,
+            "pairs": 2550,
+            "exact": 96,
+            "changed": 7,
+            "physicalOwners": 341,
+            "elapsedMs": 550
+          },
+          {
+            "cursor": 7.75,
+            "jackets": 9,
+            "pairs": 2550,
+            "exact": 96,
+            "changed": 7,
+            "physicalOwners": 341,
+            "elapsedMs": 763
+          },
+          {
+            "cursor": 8,
+            "jackets": 9,
+            "pairs": 2550,
+            "exact": 96,
+            "changed": 7,
+            "physicalOwners": 341,
+            "elapsedMs": 524
+          },
+          {
+            "cursor": 8.25,
+            "jackets": 9,
+            "pairs": 2550,
+            "exact": 97,
+            "changed": 7,
+            "physicalOwners": 341,
+            "elapsedMs": 731
+          },
+          {
+            "cursor": 8.5,
+            "jackets": 9,
+            "pairs": 2550,
+            "exact": 111,
+            "changed": 7,
+            "physicalOwners": 341,
+            "elapsedMs": 573
+          },
+          {
+            "cursor": 8.75,
+            "jackets": 9,
+            "pairs": 2550,
+            "exact": 124,
+            "changed": 7,
+            "physicalOwners": 341,
+            "elapsedMs": 803
+          },
+          {
+            "cursor": 9,
+            "jackets": 9,
+            "pairs": 2550,
+            "exact": 106,
+            "changed": 7,
+            "physicalOwners": 341,
+            "elapsedMs": 529
+          },
+          {
+            "cursor": 9.25,
+            "jackets": 9,
+            "pairs": 2550,
+            "exact": 109,
+            "changed": 7,
+            "physicalOwners": 341,
+            "elapsedMs": 1055
+          },
+          {
+            "cursor": 9.5,
+            "jackets": 9,
+            "pairs": 2550,
+            "exact": 109,
+            "changed": 7,
+            "physicalOwners": 341,
+            "elapsedMs": 1094
+          },
+          {
+            "cursor": 9.75,
+            "jackets": 9,
+            "pairs": 2550,
+            "exact": 109,
+            "changed": 7,
+            "physicalOwners": 341,
+            "elapsedMs": 1067
+          },
+          {
+            "cursor": 10,
+            "jackets": 9,
+            "pairs": 2550,
+            "exact": 109,
+            "changed": 7,
+            "physicalOwners": 341,
+            "elapsedMs": 1047
+          },
+          {
+            "cursor": 10.25,
+            "jackets": 9,
+            "pairs": 2550,
+            "exact": 121,
+            "changed": 7,
+            "physicalOwners": 341,
+            "elapsedMs": 1039
+          },
+          {
+            "cursor": 10.5,
+            "jackets": 9,
+            "pairs": 2550,
+            "exact": 139,
+            "changed": 7,
+            "physicalOwners": 341,
+            "elapsedMs": 1058
+          },
+          {
+            "cursor": 10.75,
+            "jackets": 9,
+            "pairs": 2550,
+            "exact": 156,
+            "changed": 7,
+            "physicalOwners": 341,
+            "elapsedMs": 1071
+          },
+          {
+            "cursor": 11,
+            "jackets": 9,
+            "pairs": 2550,
+            "exact": 130,
+            "changed": 7,
+            "physicalOwners": 341,
+            "elapsedMs": 948
+          },
+          {
+            "cursor": 11.25,
+            "jackets": 9,
+            "pairs": 2550,
+            "exact": 46,
+            "changed": 7,
+            "physicalOwners": 341,
+            "elapsedMs": 695
+          },
+          {
+            "cursor": 11.5,
+            "jackets": 9,
+            "pairs": 2550,
+            "exact": 40,
+            "changed": 7,
+            "physicalOwners": 341,
+            "elapsedMs": 1017
+          },
+          {
+            "cursor": 11.75,
+            "jackets": 9,
+            "pairs": 2550,
+            "exact": 41,
+            "changed": 7,
+            "physicalOwners": 341,
+            "elapsedMs": 1068
+          },
+          {
+            "cursor": 12,
+            "jackets": 9,
+            "pairs": 2550,
+            "exact": 10,
+            "changed": 7,
+            "physicalOwners": 341,
+            "elapsedMs": 914
+          },
+          {
+            "cursor": 12.25,
+            "jackets": 9,
+            "pairs": 2550,
+            "exact": 40,
+            "changed": 7,
+            "physicalOwners": 341,
+            "elapsedMs": 621
+          },
+          {
+            "cursor": 12.5,
+            "jackets": 9,
+            "pairs": 2550,
+            "exact": 34,
+            "changed": 7,
+            "physicalOwners": 341,
+            "elapsedMs": 1040
+          },
+          {
+            "cursor": 12.75,
+            "jackets": 9,
+            "pairs": 2550,
+            "exact": 34,
+            "changed": 7,
+            "physicalOwners": 341,
+            "elapsedMs": 955
+          },
+          {
+            "cursor": 13,
+            "jackets": 15,
+            "pairs": 18693,
+            "exact": 1837,
+            "changed": 87,
+            "physicalOwners": 363,
+            "elapsedMs": 3167
+          },
+          {
+            "cursor": 13.25,
+            "jackets": 15,
+            "pairs": 7971,
+            "exact": 1392,
+            "changed": 22,
+            "physicalOwners": 363,
+            "elapsedMs": 2252
+          },
+          {
+            "cursor": 13.5,
+            "jackets": 15,
+            "pairs": 7971,
+            "exact": 1394,
+            "changed": 22,
+            "physicalOwners": 363,
+            "elapsedMs": 2093
+          },
+          {
+            "cursor": 13.75,
+            "jackets": 15,
+            "pairs": 7971,
+            "exact": 1365,
+            "changed": 22,
+            "physicalOwners": 363,
+            "elapsedMs": 2107
+          },
+          {
+            "cursor": 14,
+            "jackets": 15,
+            "pairs": 7971,
+            "exact": 1356,
+            "changed": 22,
+            "physicalOwners": 363,
+            "elapsedMs": 2085
+          },
+          {
+            "cursor": 14.25,
+            "jackets": 15,
+            "pairs": 2666,
+            "exact": 90,
+            "changed": 7,
+            "physicalOwners": 363,
+            "elapsedMs": 1067
+          },
+          {
+            "cursor": 14.5,
+            "jackets": 15,
+            "pairs": 2666,
+            "exact": 85,
+            "changed": 7,
+            "physicalOwners": 363,
+            "elapsedMs": 1082
+          },
+          {
+            "cursor": 14.75,
+            "jackets": 15,
+            "pairs": 2666,
+            "exact": 82,
+            "changed": 7,
+            "physicalOwners": 363,
+            "elapsedMs": 1028
+          },
+          {
+            "cursor": 15,
+            "jackets": 15,
+            "pairs": 2666,
+            "exact": 57,
+            "changed": 7,
+            "physicalOwners": 363,
+            "elapsedMs": 922
+          },
+          {
+            "cursor": 15.25,
+            "jackets": 15,
+            "pairs": 2666,
+            "exact": 99,
+            "changed": 7,
+            "physicalOwners": 363,
+            "elapsedMs": 835
+          },
+          {
+            "cursor": 15.5,
+            "jackets": 15,
+            "pairs": 2666,
+            "exact": 93,
+            "changed": 7,
+            "physicalOwners": 363,
+            "elapsedMs": 1114
+          },
+          {
+            "cursor": 15.75,
+            "jackets": 15,
+            "pairs": 2666,
+            "exact": 89,
+            "changed": 7,
+            "physicalOwners": 363,
+            "elapsedMs": 1109
+          },
+          {
+            "cursor": 16,
+            "jackets": 15,
+            "pairs": 2666,
+            "exact": 59,
+            "changed": 7,
+            "physicalOwners": 363,
+            "elapsedMs": 1042
+          },
+          {
+            "cursor": 16.25,
+            "jackets": 15,
+            "pairs": 2666,
+            "exact": 1293,
+            "changed": 7,
+            "physicalOwners": 363,
+            "elapsedMs": 2401
+          },
+          {
+            "cursor": 16.5,
+            "jackets": 15,
+            "pairs": 2666,
+            "exact": 1293,
+            "changed": 7,
+            "physicalOwners": 363,
+            "elapsedMs": 2279
+          },
+          {
+            "cursor": 16.75,
+            "jackets": 15,
+            "pairs": 2666,
+            "exact": 1292,
+            "changed": 7,
+            "physicalOwners": 363,
+            "elapsedMs": 2622
+          },
+          {
+            "cursor": 17,
+            "jackets": 15,
+            "pairs": 2666,
+            "exact": 1292,
+            "changed": 7,
+            "physicalOwners": 363,
+            "elapsedMs": 3044
+          },
+          {
+            "cursor": 17.25,
+            "jackets": 15,
+            "pairs": 7971,
+            "exact": 213,
+            "changed": 22,
+            "physicalOwners": 363,
+            "elapsedMs": 1416
+          },
+          {
+            "cursor": 17.5,
+            "jackets": 15,
+            "pairs": 7971,
+            "exact": 219,
+            "changed": 22,
+            "physicalOwners": 363,
+            "elapsedMs": 1409
+          },
+          {
+            "cursor": 17.75,
+            "jackets": 15,
+            "pairs": 7971,
+            "exact": 265,
+            "changed": 22,
+            "physicalOwners": 363,
+            "elapsedMs": 1571
+          },
+          {
+            "cursor": 18,
+            "jackets": 15,
+            "pairs": 7971,
+            "exact": 285,
+            "changed": 22,
+            "physicalOwners": 363,
+            "elapsedMs": 1616
+          },
+          {
+            "cursor": 18.25,
+            "jackets": 15,
+            "pairs": 2666,
+            "exact": 66,
+            "changed": 7,
+            "physicalOwners": 363,
+            "elapsedMs": 1607
+          },
+          {
+            "cursor": 18.5,
+            "jackets": 15,
+            "pairs": 2666,
+            "exact": 61,
+            "changed": 7,
+            "physicalOwners": 363,
+            "elapsedMs": 1506
+          },
+          {
+            "cursor": 18.75,
+            "jackets": 15,
+            "pairs": 2666,
+            "exact": 59,
+            "changed": 7,
+            "physicalOwners": 363,
+            "elapsedMs": 1524
+          },
+          {
+            "cursor": 19,
+            "jackets": 15,
+            "pairs": 2666,
+            "exact": 34,
+            "changed": 7,
+            "physicalOwners": 363,
+            "elapsedMs": 1225
+          },
+          {
+            "cursor": 19.25,
+            "jackets": 15,
+            "pairs": 2666,
+            "exact": 79,
+            "changed": 7,
+            "physicalOwners": 363,
+            "elapsedMs": 1549
+          },
+          {
+            "cursor": 19.5,
+            "jackets": 15,
+            "pairs": 2666,
+            "exact": 72,
+            "changed": 7,
+            "physicalOwners": 363,
+            "elapsedMs": 1469
+          },
+          {
+            "cursor": 19.75,
+            "jackets": 15,
+            "pairs": 2666,
+            "exact": 71,
+            "changed": 7,
+            "physicalOwners": 363,
+            "elapsedMs": 1475
+          },
+          {
+            "cursor": 20,
+            "jackets": 15,
+            "pairs": 2666,
+            "exact": 38,
+            "changed": 7,
+            "physicalOwners": 363,
+            "elapsedMs": 1175
+          },
+          {
+            "cursor": 20.25,
+            "jackets": 15,
+            "pairs": 2666,
+            "exact": 245,
+            "changed": 7,
+            "physicalOwners": 363,
+            "elapsedMs": 1619
+          },
+          {
+            "cursor": 20.5,
+            "jackets": 15,
+            "pairs": 2666,
+            "exact": 245,
+            "changed": 7,
+            "physicalOwners": 363,
+            "elapsedMs": 1656
+          },
+          {
+            "cursor": 20.75,
+            "jackets": 15,
+            "pairs": 2666,
+            "exact": 245,
+            "changed": 7,
+            "physicalOwners": 363,
+            "elapsedMs": 1659
+          },
+          {
+            "cursor": 21,
+            "jackets": 17,
+            "pairs": 8105,
+            "exact": 3466,
+            "changed": 25,
+            "physicalOwners": 373,
+            "elapsedMs": 10398
+          },
+          {
+            "cursor": 21.25,
+            "jackets": 17,
+            "pairs": 2696,
+            "exact": 1577,
+            "changed": 7,
+            "physicalOwners": 373,
+            "elapsedMs": 5456
+          },
+          {
+            "cursor": 21.5,
+            "jackets": 17,
+            "pairs": 2696,
+            "exact": 1581,
+            "changed": 7,
+            "physicalOwners": 373,
+            "elapsedMs": 5356
+          },
+          {
+            "cursor": 21.75,
+            "jackets": 17,
+            "pairs": 2696,
+            "exact": 1559,
+            "changed": 7,
+            "physicalOwners": 373,
+            "elapsedMs": 5360
+          },
+          {
+            "cursor": 22,
+            "jackets": 17,
+            "pairs": 2696,
+            "exact": 1556,
+            "changed": 7,
+            "physicalOwners": 373,
+            "elapsedMs": 5014
+          },
+          {
+            "cursor": 22.25,
+            "jackets": 17,
+            "pairs": 2648,
+            "exact": 1565,
+            "changed": 4,
+            "physicalOwners": 373,
+            "elapsedMs": 4596
+          },
+          {
+            "cursor": 22.5,
+            "jackets": 17,
+            "pairs": 2616,
+            "exact": 1613,
+            "changed": 2,
+            "physicalOwners": 373,
+            "elapsedMs": 4612
+          },
+          {
+            "cursor": 22.75,
+            "jackets": 17,
+            "pairs": 2616,
+            "exact": 1648,
+            "changed": 2,
+            "physicalOwners": 373,
+            "elapsedMs": 4763
+          },
+          {
+            "cursor": 23,
+            "jackets": 17,
+            "pairs": 2648,
+            "exact": 1666,
+            "changed": 4,
+            "physicalOwners": 373,
+            "elapsedMs": 4716
+          },
+          {
+            "cursor": 23.25,
+            "jackets": 17,
+            "pairs": 2696,
+            "exact": 1641,
+            "changed": 7,
+            "physicalOwners": 373,
+            "elapsedMs": 4573
+          },
+          {
+            "cursor": 23.5,
+            "jackets": 17,
+            "pairs": 2696,
+            "exact": 1644,
+            "changed": 7,
+            "physicalOwners": 373,
+            "elapsedMs": 4562
+          },
+          {
+            "cursor": 23.75,
+            "jackets": 17,
+            "pairs": 2696,
+            "exact": 1623,
+            "changed": 7,
+            "physicalOwners": 373,
+            "elapsedMs": 4526
+          },
+          {
+            "cursor": 24,
+            "jackets": 17,
+            "pairs": 2696,
+            "exact": 1621,
+            "changed": 7,
+            "physicalOwners": 373,
+            "elapsedMs": 4537
+          },
+          {
+            "cursor": 24.25,
+            "jackets": 17,
+            "pairs": 2648,
+            "exact": 1589,
+            "changed": 4,
+            "physicalOwners": 373,
+            "elapsedMs": 4238
+          },
+          {
+            "cursor": 24.5,
+            "jackets": 17,
+            "pairs": 2616,
+            "exact": 1614,
+            "changed": 2,
+            "physicalOwners": 373,
+            "elapsedMs": 4281
+          },
+          {
+            "cursor": 24.75,
+            "jackets": 17,
+            "pairs": 2616,
+            "exact": 1640,
+            "changed": 2,
+            "physicalOwners": 373,
+            "elapsedMs": 4349
+          },
+          {
+            "cursor": 25,
+            "jackets": 19,
+            "pairs": 8402,
+            "exact": 2018,
+            "changed": 35,
+            "physicalOwners": 387,
+            "elapsedMs": 7419
+          },
+          {
+            "cursor": 25.25,
+            "jackets": 19,
+            "pairs": 5380,
+            "exact": 303,
+            "changed": 9,
+            "physicalOwners": 387,
+            "elapsedMs": 3387
+          },
+          {
+            "cursor": 25.5,
+            "jackets": 19,
+            "pairs": 5380,
+            "exact": 303,
+            "changed": 9,
+            "physicalOwners": 387,
+            "elapsedMs": 3414
+          },
+          {
+            "cursor": 25.75,
+            "jackets": 19,
+            "pairs": 5380,
+            "exact": 302,
+            "changed": 9,
+            "physicalOwners": 387,
+            "elapsedMs": 3389
+          },
+          {
+            "cursor": 26,
+            "jackets": 19,
+            "pairs": 5380,
+            "exact": 302,
+            "changed": 9,
+            "physicalOwners": 387,
+            "elapsedMs": 3453
+          },
+          {
+            "cursor": 26.25,
+            "jackets": 19,
+            "pairs": 2685,
+            "exact": 150,
+            "changed": 4,
+            "physicalOwners": 387,
+            "elapsedMs": 2113
+          },
+          {
+            "cursor": 26.5,
+            "jackets": 19,
+            "pairs": 2649,
+            "exact": 148,
+            "changed": 2,
+            "physicalOwners": 387,
+            "elapsedMs": 2102
+          },
+          {
+            "cursor": 26.75,
+            "jackets": 19,
+            "pairs": 2649,
+            "exact": 148,
+            "changed": 2,
+            "physicalOwners": 387,
+            "elapsedMs": 2111
+          },
+          {
+            "cursor": 27,
+            "jackets": 19,
+            "pairs": 2685,
+            "exact": 150,
+            "changed": 4,
+            "physicalOwners": 387,
+            "elapsedMs": 2087
+          },
+          {
+            "cursor": 27.25,
+            "jackets": 19,
+            "pairs": 2685,
+            "exact": 163,
+            "changed": 4,
+            "physicalOwners": 387,
+            "elapsedMs": 2184
+          },
+          {
+            "cursor": 27.5,
+            "jackets": 19,
+            "pairs": 2649,
+            "exact": 159,
+            "changed": 2,
+            "physicalOwners": 387,
+            "elapsedMs": 2211
+          },
+          {
+            "cursor": 27.75,
+            "jackets": 19,
+            "pairs": 2649,
+            "exact": 159,
+            "changed": 2,
+            "physicalOwners": 387,
+            "elapsedMs": 2171
+          },
+          {
+            "cursor": 28,
+            "jackets": 22,
+            "pairs": 12190,
+            "exact": 467,
+            "changed": 80,
+            "physicalOwners": 407,
+            "elapsedMs": 3189
+          },
+          {
+            "cursor": 28.25,
+            "jackets": 22,
+            "pairs": 2959,
+            "exact": 94,
+            "changed": 13,
+            "physicalOwners": 407,
+            "elapsedMs": 1084
+          },
+          {
+            "cursor": 28.5,
+            "jackets": 22,
+            "pairs": 2875,
+            "exact": 94,
+            "changed": 9,
+            "physicalOwners": 407,
+            "elapsedMs": 1071
+          },
+          {
+            "cursor": 28.75,
+            "jackets": 22,
+            "pairs": 2875,
+            "exact": 95,
+            "changed": 9,
+            "physicalOwners": 407,
+            "elapsedMs": 1078
+          },
+          {
+            "cursor": 29,
+            "jackets": 22,
+            "pairs": 2959,
+            "exact": 94,
+            "changed": 13,
+            "physicalOwners": 407,
+            "elapsedMs": 1067
+          },
+          {
+            "cursor": 29.25,
+            "jackets": 22,
+            "pairs": 2875,
+            "exact": 173,
+            "changed": 9,
+            "physicalOwners": 407,
+            "elapsedMs": 1365
+          },
+          {
+            "cursor": 29.5,
+            "jackets": 22,
+            "pairs": 2875,
+            "exact": 167,
+            "changed": 9,
+            "physicalOwners": 407,
+            "elapsedMs": 1341
+          },
+          {
+            "cursor": 29.75,
+            "jackets": 22,
+            "pairs": 2875,
+            "exact": 133,
+            "changed": 9,
+            "physicalOwners": 407,
+            "elapsedMs": 1168
+          },
+          {
+            "cursor": 30,
+            "jackets": 22,
+            "pairs": 2875,
+            "exact": 121,
+            "changed": 9,
+            "physicalOwners": 407,
+            "elapsedMs": 1080
+          },
+          {
+            "cursor": 30.25,
+            "jackets": 22,
+            "pairs": 2959,
+            "exact": 63,
+            "changed": 13,
+            "physicalOwners": 407,
+            "elapsedMs": 1027
+          },
+          {
+            "cursor": 30.5,
+            "jackets": 22,
+            "pairs": 2875,
+            "exact": 60,
+            "changed": 9,
+            "physicalOwners": 407,
+            "elapsedMs": 1033
+          },
+          {
+            "cursor": 30.75,
+            "jackets": 22,
+            "pairs": 2875,
+            "exact": 60,
+            "changed": 9,
+            "physicalOwners": 407,
+            "elapsedMs": 1044
+          },
+          {
+            "cursor": 31,
+            "jackets": 22,
+            "pairs": 2959,
+            "exact": 64,
+            "changed": 13,
+            "physicalOwners": 407,
+            "elapsedMs": 1115
+          },
+          {
+            "cursor": 31.25,
+            "jackets": 22,
+            "pairs": 2875,
+            "exact": 127,
+            "changed": 9,
+            "physicalOwners": 407,
+            "elapsedMs": 1361
+          },
+          {
+            "cursor": 31.5,
+            "jackets": 22,
+            "pairs": 2875,
+            "exact": 122,
+            "changed": 9,
+            "physicalOwners": 407,
+            "elapsedMs": 1319
+          },
+          {
+            "cursor": 31.75,
+            "jackets": 22,
+            "pairs": 2875,
+            "exact": 94,
+            "changed": 9,
+            "physicalOwners": 407,
+            "elapsedMs": 1145
+          },
+          {
+            "cursor": 32,
+            "jackets": 22,
+            "pairs": 2875,
+            "exact": 84,
+            "changed": 9,
+            "physicalOwners": 407,
+            "elapsedMs": 1114
+          },
+          {
+            "cursor": 32.25,
+            "jackets": 22,
+            "pairs": 2959,
+            "exact": 11,
+            "changed": 13,
+            "physicalOwners": 407,
+            "elapsedMs": 981
+          },
+          {
+            "cursor": 32.5,
+            "jackets": 22,
+            "pairs": 2959,
+            "exact": 11,
+            "changed": 13,
+            "physicalOwners": 407,
+            "elapsedMs": 620
+          },
+          {
+            "cursor": 32.75,
+            "jackets": 22,
+            "pairs": 2959,
+            "exact": 9,
+            "changed": 13,
+            "physicalOwners": 407,
+            "elapsedMs": 982
+          },
+          {
+            "cursor": 33,
+            "jackets": 23,
+            "pairs": 7461,
+            "exact": 32,
+            "changed": 92,
+            "physicalOwners": 419,
+            "elapsedMs": 885
+          },
+          {
+            "cursor": 33.25,
+            "jackets": 23,
+            "pairs": 2962,
+            "exact": 4,
+            "changed": 9,
+            "physicalOwners": 419,
+            "elapsedMs": 1039
+          },
+          {
+            "cursor": 33.5,
+            "jackets": 23,
+            "pairs": 2962,
+            "exact": 4,
+            "changed": 9,
+            "physicalOwners": 419,
+            "elapsedMs": 974
+          },
+          {
+            "cursor": 33.75,
+            "jackets": 23,
+            "pairs": 2962,
+            "exact": 3,
+            "changed": 9,
+            "physicalOwners": 419,
+            "elapsedMs": 603
+          },
+          {
+            "cursor": 34,
+            "jackets": 23,
+            "pairs": 2962,
+            "exact": 3,
+            "changed": 9,
+            "physicalOwners": 419,
+            "elapsedMs": 981
+          },
+          {
+            "cursor": 34.25,
+            "jackets": 23,
+            "pairs": 3006,
+            "exact": 25,
+            "changed": 11,
+            "physicalOwners": 419,
+            "elapsedMs": 817
+          },
+          {
+            "cursor": 34.5,
+            "jackets": 23,
+            "pairs": 3006,
+            "exact": 26,
+            "changed": 11,
+            "physicalOwners": 419,
+            "elapsedMs": 1181
+          },
+          {
+            "cursor": 34.75,
+            "jackets": 23,
+            "pairs": 3006,
+            "exact": 27,
+            "changed": 11,
+            "physicalOwners": 419,
+            "elapsedMs": 1170
+          },
+          {
+            "cursor": 35,
+            "jackets": 24,
+            "pairs": 8049,
+            "exact": 186,
+            "changed": 106,
+            "physicalOwners": 431,
+            "elapsedMs": 2183
+          },
+          {
+            "cursor": 35.25,
+            "jackets": 24,
+            "pairs": 3709,
+            "exact": 68,
+            "changed": 37,
+            "physicalOwners": 431,
+            "elapsedMs": 1064
+          },
+          {
+            "cursor": 35.5,
+            "jackets": 24,
+            "pairs": 3709,
+            "exact": 68,
+            "changed": 37,
+            "physicalOwners": 431,
+            "elapsedMs": 1071
+          },
+          {
+            "cursor": 35.75,
+            "jackets": 24,
+            "pairs": 3709,
+            "exact": 68,
+            "changed": 37,
+            "physicalOwners": 431,
+            "elapsedMs": 1129
+          },
+          {
+            "cursor": 36,
+            "jackets": 24,
+            "pairs": 3709,
+            "exact": 68,
+            "changed": 37,
+            "physicalOwners": 431,
+            "elapsedMs": 1105
+          },
+          {
+            "cursor": 36.25,
+            "jackets": 24,
+            "pairs": 3709,
+            "exact": 162,
+            "changed": 37,
+            "physicalOwners": 431,
+            "elapsedMs": 1889
+          },
+          {
+            "cursor": 36.5,
+            "jackets": 24,
+            "pairs": 3709,
+            "exact": 162,
+            "changed": 37,
+            "physicalOwners": 431,
+            "elapsedMs": 1945
+          },
+          {
+            "cursor": 36.75,
+            "jackets": 24,
+            "pairs": 3709,
+            "exact": 178,
+            "changed": 37,
+            "physicalOwners": 431,
+            "elapsedMs": 2059
+          },
+          {
+            "cursor": 37,
+            "jackets": 24,
+            "pairs": 3709,
+            "exact": 193,
+            "changed": 37,
+            "physicalOwners": 431,
+            "elapsedMs": 2088
+          }
+        ]
+      }
+    ],
+    "cacheTestsPassed": 6,
+    "cacheSemantics": "Immutable byte snapshots detect actual vertex/index/instance-buffer and world-transform changes, including unversioned edits. The first pose is exhaustive; any changed endpoint rechecks the exact pair. Only a zero-hit frame is committed. Newly allocated identical geometry does not trigger duplicate tests. Morphing/skinned meshes are conservatively rechecked. No contact exceptions or reduced triangle precision added.",
+    "resumedCommand": "node scripts/inspect-greenhouse-wiring-clearance.cjs --from=14",
+    "all37FocusLabelsAndControls": "node scripts/inspect-greenhouse-wiring-ui.cjs: passed after progressive staging",
+    "handoff": "node scripts/inspect-greenhouse-handoff.cjs: passed after progressive staging; all 2,903 physical meshes identical across stages"
+  },
+  "pending": [
+    "Corrected 33-position full retained-end probe-plug sweep",
+    "Full receiver geometry repeat",
+    "Controller and enclosure mechanical installation",
+    "End-to-end canonical model calibration and operation",
+    "Final visual/performance review and production registration"
+  ]
+}
