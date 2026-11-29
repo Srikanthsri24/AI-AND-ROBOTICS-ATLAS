@@ -17,7 +17,7 @@ export const exhibitMechanismParts=[
  ['servo-ears','Servo mounting flange','Two actual flange bores locate the housing on its fixed bracket. The casing stays stationary when the output moves.'],
  ['servo-motor','Servo motor','The internal motor drives the reduction train. A separate regulated servo supply is required; Uno D9 only carries the position command.'],
  ['servo-gears','Servo reduction gears','Illustrative internal gearing carries motion toward the slower output shaft. The tooth count is not a measured gear ratio.'],
- ['servo-shaft','Servo output shaft','Carries the angular output requested on D9. This build uses 35° for retraction and 78° for extension.'],
+ ['servo-shaft','Servo output shaft','Carries the angular output requested on D9. A painted index mark makes its bare-shaft rotation visible during calibration. This build uses 35° for retraction and 78° for extension.'],
  ['servo-horn','Servo horn & crank pin','The offset pin traces a circular arc. The connecting rod converts that arc into the bolt’s linear motion.'],
  ['servo-horn-screw','Horn retaining screw','Retains the horn after the shaft is checked at the retracted position. It is separate from the connecting-rod pivot. Withdraw it before lifting the horn. Seat it after fitting the horn to the checked 35 degree shaft reference.'],
  ['reed-switch','Fixed magnetic reed contact','The wired half stays on the frame. Its connection goes to D4 and ground; INPUT_PULLUP means an open circuit reads HIGH.'],

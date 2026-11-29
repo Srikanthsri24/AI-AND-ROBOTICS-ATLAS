@@ -1,9 +1,9 @@
 {
   "project": "directory-39",
-  "status": "private-mechanical-commissioning-verified",
+  "status": "private-guided-workshop-verified",
   "workshopRegistered": false,
   "completedWorkshopCount": 87,
-  "preview": "/scripts/fixtures/exhibition-lock-wiring.html",
+  "preview": "/scripts/fixtures/exhibition-lock-workshop.html",
   "sources": [
     {
       "url": "https://www.adafruit.com/product/419",
@@ -63,10 +63,9 @@
     "scope": "Historical initial wiring checkpoint. Later fitting and visual evidence is recorded below."
   },
   "remaining": [
-    "Complete ordered assembly lesson, structural fitting and complete ordered connector fitting lesson",
-    "Remaining frame/hinge fastener detail and full mechanical sweep review",
-    "Narrated working-demo flow and final workshop screen design",
-    "Registered sixth-stage and finished-demo integration with complete learner-route verification"
+    "Finish remaining frame/hinge fastening detail and structural fitting review; current ordered lesson starts from the explicitly prepared kit",
+    "Integrate and verify the sixth workshop route and replacement finished demo inside the actual Atlas application",
+    "Run final learner navigation/layout checks before registering this workshop completed"
   ],
   "limitations": [
     "author-defined tabletop apparatus, connector cross-sections and representative servo details are not manufacturer CAD",
@@ -193,5 +192,61 @@
       "regressionNote": "First run started sampling after click returned and missed intermediate poses on green-signal; that failed run was not counted. Capture now begins before the click, and fitting was extended to a clearer one-second movement. The complete rerun passed all eighteen."
     },
     "remaining": "Ordered assembly lesson, final workshop layout, remaining structural fitting details, narrated demo and production route/finished-demo integration with full learner verification."
+  },
+  "foundationPreview": "/scripts/fixtures/exhibition-lock-wiring.html",
+  "guidedLearnerWorkshopCheckpoint": {
+    "module": "src/modules/ExhibitionLockWorkshop.tsx",
+    "stepCount": 30,
+    "focusedTests": 30,
+    "strictFixtureTypescript": "passed for guided and foundation fixtures",
+    "scope": "Private learner review; explicitly prepared frame/controller/LED board and controller ends of loom. Structural finishing and app integration remain; no completed registration.",
+    "features": [
+      "Navy/lavender learner layout with how/why/result checks and real part selection",
+      "All eighteen destination fittings, bare-shaft commissioning, retained horn/rod and separate model-sketch loading",
+      "Calibration mode runs shaft endpoints without exhibit code scanning or red/green status outputs",
+      "23-second captioned walkthrough drives actual rejection, powered retraction, door opening, held-open contact and delayed relock",
+      "Play/pause controls above the visible 3D workbench; captions under the model and physical state beside it",
+      "Practice keypad uses ordinary button clicks and Enter/Space activation; queued contact pulses retain debounce and repeated digits",
+      "Actual painted shaft index makes axisymmetric bare-shaft rotation visible; calibration feedback reports real shaft angle and source flags"
+    ],
+    "nativeGuided": {
+      "runner": "scripts/inspect-exhibition-lock-guided.cjs",
+      "exitCode": 0,
+      "cleanup": "none; natural exit",
+      "evidence": [
+        "All thirty actual primary actions, completion conditions and Continue transitions",
+        "Actual surface triangle labels for fitting, wire and endpoint stages",
+        "Separate calibration-mode state, 78 degree bare shaft and unchanged 35 degree parked bolt",
+        "Rejection, pause clock hold, resume, actual 75 degree open door, final closed/78 degree locked outcome and exact serial report sequence",
+        "Real practice keypad controls, 390px overflow check and white-on-purple playback control colours",
+        "Desktop, calibration, paused-open and phone screenshots reviewed"
+      ],
+      "refinements": "First full run passed but visual review showed playback below the canvas and an open-door screenshot taken after later closure. Controls moved above the model, captions added and capture now pauses at the actual open pose. The revised full thirty-step run passed."
+    },
+    "nativePractice": {
+      "runner": "scripts/inspect-exhibition-lock-practice.cjs",
+      "exitCode": 0,
+      "cleanup": "none; natural exit",
+      "evidence": [
+        "Playback control is above canvas",
+        "Rapid native button clicks including repeated 1111 digits reject correctly",
+        "Rapid *2580# clicks release the actual door",
+        "Native Enter and Space keyboard activation enter and clear digits",
+        "Actual open-door desktop screenshot reviewed; no page errors"
+      ]
+    },
+    "nativeIndexMark": {
+      "runner": "scripts/inspect-exhibition-lock-bare-shaft.cjs",
+      "exitCode": 0,
+      "evidence": "Actual painted index mesh world position changes with the 35-to-78 degree shaft movement; close-up reviewed and no page errors. This focused run followed the final cosmetic mark/feedback changes."
+    },
+    "screenshotsReviewed": [
+      "/tmp/atlas-exhibit-guided-desktop.png",
+      "/tmp/atlas-exhibit-guided-calibration.png",
+      "/tmp/atlas-exhibit-guided-open-door.png",
+      "/tmp/atlas-exhibit-guided-phone.png",
+      "/tmp/atlas-exhibit-practice-open.png",
+      "/tmp/atlas-exhibit-shaft-index-78.png"
+    ]
   }
 }
