@@ -3,6 +3,8 @@ import {Text} from '@react-three/drei';
 import {Path,Shape} from 'three';
 import layout from '../data/gps-alert-board-layout.json';
 
+const font=new URL('./fonts/NotoSans-Regular.ttf',document.baseURI).href;
+
 type Props={selected:string;choose:(id:string)=>void;fix:boolean};
 /** Manufacturer XY becomes model X,-Z. Dimensions in mm; component heights are visual estimates. */
 export default function GpsAlertBoard({selected,choose,fix}:Props){
@@ -25,7 +27,7 @@ export default function GpsAlertBoard({selected,choose,fix}:Props){
    <mesh position={[x,.025,z]} rotation={[-Math.PI/2,0,0]}><ringGeometry args={[.5,.889,24]}/><meshStandardMaterial color={c(id,'#d5b765')} metalness={.8} roughness={.3}/></mesh>
    {box(id,[x,1.27,z],[2.5,2.54,2.5],'#25272f')}
    {box(id,[x,2,z],[.64,10,.64],'#cdb875',.8)}
-   <Text position={[x,.05,z-2.1]} rotation={[-Math.PI/2,0,Math.PI/2]} fontSize={.85} color="white" anchorX="left">{net==='VBACKUP'?'VBAT':net==='ENABLE'?'EN':net==='1PPS'?'PPS':net}</Text>
+   <Text font={font} position={[x,.05,z-2.1]} rotation={[-Math.PI/2,0,Math.PI/2]} fontSize={.85} color="white" anchorX="left">{net==='VBACKUP'?'VBAT':net==='ENABLE'?'EN':net==='1PPS'?'PPS':net}</Text>
   </>);})}
   {layout.elements.filter(e=>e.package==='MOUNTINGHOLE_2.5_PLATED').map(e=>part('gps-mount-'+e.name,<mesh position={[e.x,.025,-e.y]} rotation={[-Math.PI/2,0,0]}><ringGeometry args={[1.25,2.1,36]}/><meshStandardMaterial color={c('gps-mount-'+e.name,'#bca65c')} metalness={.8}/></mesh>))}
   {layout.elements.filter(e=>['0805-NO','SOD-323','SOT23-5','CHIPLED_0805'].includes(e.package)).map(e=>{
@@ -52,6 +54,6 @@ export default function GpsAlertBoard({selected,choose,fix}:Props){
    {box('gps-backup-holder',[0,-1.25,0],[13,.35,3.4],'#adb3b8',.85)}
    {[-8.22,8.22].map(x=>box('gps-backup-holder',[x,.6,0],[3.2,.4,3.2],'#bfc1c4',.8))}
   </group>)}
-  <Text position={[9,.08,-31.6]} rotation={[-Math.PI/2,0,0]} fontSize={1.1} color="white">ULTIMATE GPS</Text>
+  <Text font={font} position={[9,.08,-31.6]} rotation={[-Math.PI/2,0,0]} fontSize={1.1} color="white">ULTIMATE GPS</Text>
  </group>;
 }

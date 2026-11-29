@@ -8,13 +8,15 @@
     "Six controller/layout tests pass, covering 650 ms hold, acknowledgement, inclusive 3500 ms freshness, invalid fixes, rollover, and nine-pin mapping.",
     "Focused TypeScript check of GpsAlertBoard.tsx passes.",
     "Private native Chrome WebGL fixture renders without page errors; clicking the actual ceramic antenna selects gps-antenna.",
-    "Rendered board screenshot visually reviewed: nine header pins, antenna, mounting holes, surface components and RF connector visible."
+    "Rendered board screenshot visually reviewed: nine header pins, antenna, mounting holes, surface components and RF connector visible.",
+    "Render-independent event runtime passes six additional tests: sparse/dense time advance parity, held input edges, GPS/button/LED circuit faults, USB reset and hidden-tab pause.",
+    "Compiled downloadable Arduino sketch matches browser controller state and serial output across 16 event cases, including invalid NMEA, acknowledgement ordering and uint32 rollover.",
+    "Focused TypeScript check passes for board, component explanations and runtime."
   ],
   "remaining": [
     "Complete board finish, pin labelling and all-part picking/highlighting verification.",
     "Build unique full Uno, GPS, tactile button, LED/resistor and USB receiver workbench with actual labelled wires.",
     "Add guarded assembly animations, accessible continuous-hold controls and render-independent runtime.",
-    "Verify actual downloadable Arduino sketch parity with compiled harness.",
     "Complete native assembly, demonstration, responsive and public-route verification before registration."
   ]
 }
