@@ -1,0 +1,23 @@
+{
+  "project": "directory-39",
+  "status": "private-controller-and-mechanism-foundation",
+  "workshopRegistered": false,
+  "completedWorkshopCount": 87,
+  "preview": "/scripts/fixtures/exhibition-lock-mechanism.html",
+  "verification": {
+    "targetedStrictTypeScript": "passed for model and fixture",
+    "focusedTests": {"passed": 6, "failed": 0},
+    "compiledSketchParity": "downloadable exhibition_door_lock.ino compiled with a native Arduino API harness; controller state, debounce timestamps, angles, indicator commands and serial reports matched across code entries, reopening and uint32 rollover",
+    "nativeCommand": "node scripts/inspect-exhibition-lock-mechanism.cjs",
+    "nativeExitCode": 0,
+    "nativeEvidence": "/tmp/atlas-exhibit-mechanism-native.log",
+    "actualDesktopSelections": 46,
+    "selectionChecks": ["actual geometry pointer input", "selected material highlight", "triangle-anchored part label"],
+    "behavior": ["actual keypad faces enter wrong and correct codes", "held-key debounce follows sketch", "wrong code leaves bolt engaged", "release command with servo supply OFF retains actual bolt and blocks door opening", "restoring servo power moves actual crank/slider and opens requested door", "actual moving-door rotation reaches 75 degrees", "door held open beyond three seconds remains released", "closed door waits for stable-contact delay before actual bolt extension"],
+    "modelChecks": ["constant 26 mm connecting-rod span", "separate circular moving strike and fixed guide bores", "independent actual bolt and door positions", "open seven-way keypad connector with separate spring contacts"],
+    "responsive": "390px overflow and zero runtime errors passed; desktop and phone prototype screenshots visually reviewed",
+    "screenshots": ["/tmp/atlas-exhibit-mechanism-normal.png", "/tmp/atlas-exhibit-mechanism-phone.png"]
+  },
+  "remaining": ["complete Uno, indicator circuits, regulated servo source and real wire endpoints", "resolve/document the selected keypad's row-column pin mapping", "project-specific guided component and connector assembly animations", "programming, commissioning and real-use lesson interface", "servo inspection motion and final fastener/detail finish", "production workshop route and finished-demo integration with complete learner verification"],
+  "limitations": ["fixture currently supplies controller circuit connections rather than displaying a completed wired bench", "authored tabletop mechanism and representative servo details are not manufacturer CAD", "internal gear geometry and contact detection region are illustrative", "desktop selection coverage does not prove 46 mobile selections", "this is an exposed educational exhibit with a public code, not a building-security lock", "no physical-hardware validation, production registration or AWS deployment was performed"]
+}
