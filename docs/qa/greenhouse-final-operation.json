@@ -1,0 +1,58 @@
+{
+  "project": "directory-37",
+  "status": "private integration; not a completed published workshop",
+  "checkedAt": "2026-11-29",
+  "sourceCommit": "a3776439a7b80010fd7ca5f2329047bb4db99e50",
+  "automatedSuite": {
+    "command": "node --test tests/greenhouse*.test.mjs",
+    "files": 48,
+    "tests": 201,
+    "passed": 201,
+    "failed": 0,
+    "skipped": 0,
+    "log": "/tmp/atlas-greenhouse-suite.log"
+  },
+  "nativeWorkingCheck": {
+    "command": "node scripts/inspect-greenhouse-working.cjs",
+    "exitCode": 0,
+    "log": "/tmp/atlas-greenhouse-working-final.log",
+    "coverage": [
+      "Actual pump and fan rotor transforms follow powered operation",
+      "Physical water delivery and pause retention",
+      "Separate load source cutoff",
+      "Private network page and network loss independent of local control",
+      "Wet/cool sensor response",
+      "Actual pump-cover cutaway and inspection explanation",
+      "390px internal bounds and entire-model camera fit",
+      "No browser runtime errors"
+    ]
+  },
+  "sources": {
+    "src/modules/GreenhouseWorkingWorkbench.tsx": "0b6834257eceb458179f9e441044cd70b55d0f063c38d75174d84db773be64c0",
+    "src/modules/GreenhouseWorkingPanel.tsx": "2e3c4e7bbe51a77efdbe01427ad2cee19d102c4db82c80e6b9cad77df4071c9f",
+    "src/data/greenhouse-working-trial.ts": "4ff6afbaf946d9b1c253bfe0acd0b99de73ddb17d6e87834eb0a6974bf0222e7",
+    "src/data/greenhouse-operation.ts": "6166b9bb4ec54122b39b023a32fea6208a9590d530990a447146c74ccb2d0bed",
+    "src/data/greenhouse-workshop-controller.ts": "96ecfc3c7d47b65ab54c7277d2e5f031357d24d495c6748c9a83915a8eec9152",
+    "scripts/inspect-greenhouse-working.cjs": "758cb309eab0a91bff5d2c9c073a3ba1216c87f7ec8fca809d7488a09e52345f",
+    "src/modules/GreenhouseLessonWorkspace.tsx": "f42b478814daf6177eca7ccb704e282528b1de03a290cb4b9f2b6eed5aae79c6",
+    "src/modules/GreenhouseLessonPanels.tsx": "455b07c28a57f0171c356256c40ee9ae7400d6e49234c28d167d1a0cdd1cf9c9",
+    "scripts/inspect-greenhouse-lesson-workspace.cjs": "af38c19688d62db0bd8eda8d0539157b9aae40a8c9406fd5290c01ccf39bb028"
+  },
+  "remaining": [
+    "Full user-facing integrated commissioning journey through actual measured calibration and operation",
+    "Production workshop registration and final routed visual review"
+  ],
+  "nativeCommissioningControls": {
+    "command": "node scripts/inspect-greenhouse-lesson-workspace.cjs",
+    "exitCode": 0,
+    "log": "/tmp/atlas-greenhouse-lesson-final.log",
+    "coverage": [
+      "Actual themed controls and nonzero 3D viewport",
+      "Next instruction focuses and highlights actual part triangle",
+      "Actual roof clip withdrawal, roof lift, pause, source interlocks, reseat and retention",
+      "Actual keyed soil cable movement and blocked source enabling while held",
+      "Probe reverse movement, pause and retained water across lesson views",
+      "390px layout and no browser runtime errors"
+    ]
+  }
+}
