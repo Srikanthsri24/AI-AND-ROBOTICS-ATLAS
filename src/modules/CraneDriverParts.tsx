@@ -7,7 +7,7 @@ import layout from '../data/crane-driver-layout.json';
 // Component envelopes are authored reconstructions; copper/pad centres come from Eagle CAD.
 const font=new URL('./fonts/NotoSans-Regular.ttf',document.baseURI).href;
 type P=[number,number,number];
-function CraneDriverParts({selected,choose,powerLed=false,signalLed=false,partPrefix='crane-',highlightColor='#b78be8'}:{selected:string;choose:(id:string)=>void;powerLed?:boolean;signalLed?:boolean|null;partPrefix?:string;highlightColor?:string}){
+function CraneDriverParts({selected,choose,powerLed=false,signalLed=false,partPrefix='crane-',highlightColor='#b78be8',outputPress}:{selected:string;choose:(id:string)=>void;powerLed?:boolean;signalLed?:boolean|null;partPrefix?:string;highlightColor?:string;outputPress?:Readonly<Record<'positive'|'negative',number>>}){
  const board=useMemo(()=>{const s=new Shape();s.moveTo(0,15.24);s.lineTo(0,2.54);s.quadraticCurveTo(0,0,2.54,0);s.lineTo(22.733,0);s.quadraticCurveTo(25.4,0,25.4,2.54);s.lineTo(25.4,15.24);s.quadraticCurveTo(25.4,17.78,22.733,17.78);s.lineTo(2.54,17.78);s.quadraticCurveTo(0,17.78,0,15.24);for(const h of layout.holes){const p=new Path();p.absarc(h.x,h.y,h.drill/2,0,Math.PI*2,true);s.holes.push(p);}return s;},[]);
  const scoped=(id:string)=>partPrefix+id.slice('crane-'.length);
  const c=(id:string,color:string)=>scoped(id)===selected?highlightColor:color;
@@ -23,7 +23,7 @@ function CraneDriverParts({selected,choose,powerLed=false,signalLed=false,partPr
  {box('crane-driver-input',[0,.35,0],[10,.7,7.5],'#deded2')}{box('crane-driver-input',[0,3.25,3.5],[10,5.1,.5],'#e1e1d4')}{[-4.7,4.7].map(x=><group key={x}>{box('crane-driver-input',[x,3.25,0],[.6,5.1,7.5],'#e1e1d4')}</group>)}{box('crane-driver-input',[0,5.55,2.9],[10,.5,1.7],'#e1e1d4')}{[-2,0,2].map((x,n)=><group key={x}>{box('crane-driver-input',[x,2.9,.4],[.5,.5,4.3],'#b7bdc1',.8)}{box('crane-driver-input',[x,.05,2.7],[.6,.1,4.2],'#b7bdc1',.8)}<Text position={[x,.76,3.2]} rotation={[-Math.PI/2,0,0]} font={font} fontSize={.55} color="#34323d">{['G','V','S'][n]}</Text></group>)}
  </group>)}
  {tag('crane-driver-output',<group position={[17.653,1.76,-8.89]}>
- {box('crane-driver-output',[0,.5,0],[13.5,1,7.9],'#d9d8cf')}{box('crane-driver-output',[-6.35,3.2,0],[.8,4.4,7.9],'#e1e0d5')}{[-3.7,0,3.7].map(z=><group key={z}>{box('crane-driver-output',[0,3.4,z],[12.7,4.8,.5],'#e1e0d5')}</group>)}{box('crane-driver-output',[-1,5.5,0],[10.5,.5,7.9],'#e1e0d5')}{[-2,2].map(z=><group key={z}>{box('crane-driver-output',[4.5,1.7,z],[3.4,.4,2.5],'#b4bac1',.85)}{box('crane-driver-output',[1,4.7,z],[3,.6,2.5],'#e2a263')}{box('crane-driver-output',[.3,3.1,z],[3.5,.3,2.3],'#afb5bc',.8)}</group>)}
+ {box('crane-driver-output',[0,.5,0],[13.5,1,7.9],'#d9d8cf')}{box('crane-driver-output',[-6.35,3.2,0],[.8,4.4,7.9],'#e1e0d5')}{[-3.7,0,3.7].map(z=><group key={z}>{box('crane-driver-output',[0,3.4,z],[12.7,4.8,.5],'#e1e0d5')}</group>)}{box('crane-driver-output',[-1,5.5,0],[10.5,.5,7.9],'#e1e0d5')}{[-2,2].map(z=><group key={z}>{box('crane-driver-output',[4.5,1.7,z],[3.4,.4,2.5],'#b4bac1',.85)}{box('crane-driver-output',[1,4.7-(outputPress?.[z>0?'positive':'negative']??0)*.4,z],[3,.6,2.5],'#e2a263')}{box('crane-driver-output',[.3,3.1,z],[3.5,.3,2.3],'#afb5bc',.8)}</group>)}
  </group>)}
  </group>;
 }
