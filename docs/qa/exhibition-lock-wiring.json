@@ -63,11 +63,10 @@
     "scope": "Historical initial wiring checkpoint. Later fitting and visual evidence is recorded below."
   },
   "remaining": [
-    "Complete ordered assembly lesson, structural fitting and smooth connector insertion animations",
+    "Complete ordered assembly lesson, structural fitting and complete ordered connector fitting lesson",
     "Remaining frame/hinge fastener detail and full mechanical sweep review",
     "Narrated working-demo flow and final workshop screen design",
-    "Registered sixth-stage and finished-demo integration with complete learner-route verification",
-    "Production clock/input handling review independent of render frame rate"
+    "Registered sixth-stage and finished-demo integration with complete learner-route verification"
   ],
   "limitations": [
     "author-defined tabletop apparatus, connector cross-sections and representative servo details are not manufacturer CAD",
@@ -150,5 +149,49 @@
       "/tmp/atlas-exhibit-bare-shaft-final.png"
     ],
     "scope": "Authored educational mechanisms, not manufacturing CAD or physical hardware certification. The lesson/workshop is still private and not registered completed."
+  },
+  "runtimeAndConnectorCheckpoint": {
+    "status": "Private review; not registered completed",
+    "focusedTests": 26,
+    "strictFixtureTypescript": "passed",
+    "runtime": "src/data/exhibition-lock-runtime.ts",
+    "connectors": "src/data/exhibition-lock-connectors.ts",
+    "behaviour": [
+      "Independent monotonic event clock advances existing state before input changes; active gaps chunk rather than being discarded",
+      "Native pointer timestamps enter the keypad clock; render frames only display current state",
+      "Hidden tabs deliberately pause the teaching model and release held keys; resume resets the wall-clock origin",
+      "Each of eighteen connectors withdraws/refits 12 mm along its authored socket axis over one second",
+      "Electrical contact returns only when fully seated; power/fitting commands are guarded during motion",
+      "Only the moving cable rebuilds its rendered tube; replaced geometries are disposed"
+    ],
+    "nativeClock": {
+      "runner": "scripts/inspect-exhibition-lock-clock.cjs",
+      "exitCode": 0,
+      "cleanup": "none; natural exit",
+      "evidence": [
+        "R3F render loop explicitly stopped; wall-clock startup still locked the actual controller/bolt state",
+        "Actual keypad surfaces clicked while rendering remained stopped; correct code accepted and data-driven door opened",
+        "Held-open release continued; resumed renderer showed actual open-door rotation; closure delay relocked afterward",
+        "No page errors"
+      ]
+    },
+    "nativeConnectors": {
+      "runner": "scripts/inspect-exhibition-lock-connectors.cjs",
+      "exitCode": 0,
+      "cleanup": "none; natural exit",
+      "evidence": [
+        "All eighteen actual wire surfaces picked through native pointer controls",
+        "Sampling armed before each click captured actual intermediate drawn tube geometries for all eighteen wires",
+        "Actual jacket centre vertices and connector transforms match authored socket axes within 0.00005 mm numerical tolerance",
+        "Actual tube centreline polyline length remains within 2 percent tessellation tolerance of prepared cut length",
+        "Each wire fully withdrawn and refitted through the UI; no page errors"
+      ],
+      "screenshotsReviewed": [
+        "/tmp/atlas-exhibit-connector-fitted.png"
+      ],
+      "screenshotScope": "Magnified selected-wire inspection camera, not a full workshop layout review",
+      "regressionNote": "First run started sampling after click returned and missed intermediate poses on green-signal; that failed run was not counted. Capture now begins before the click, and fitting was extended to a clearer one-second movement. The complete rerun passed all eighteen."
+    },
+    "remaining": "Ordered assembly lesson, final workshop layout, remaining structural fitting details, narrated demo and production route/finished-demo integration with full learner verification."
   }
 }

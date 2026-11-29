@@ -6,7 +6,7 @@ import {exhibitKeypadTailStations,exhibitKeypadPlugBack,exhibitKeypadPins} from 
 import {keypadKeys} from '../data/exhibition-lock';import {exhibitBoltPose,exhibitMechanism} from '../data/exhibition-lock-workshop';
 import {floodOwner,floodSurfaceAnchor,type FloodAnchor} from '../data/flood-surface';
 type P=[number,number,number];export type ExhibitMotion={servoAngle:number;doorAngle:number;boltAngle?:number;linkageConnected?:boolean;mountScrewsWithdrawn?:boolean;rodLift?:number;mountScrewTravel?:number;retainerTravel?:number;hornLift?:number;hornAngle?:number;hornScrewTravel?:number};
-type Props={motion:RefObject<ExhibitMotion>;selected:string;choose:(id:string)=>void;heldKey?:string;onKey?:(key:string)=>void;onSurfacePick?:(a:FloodAnchor)=>void;cutaway?:boolean};
+type Props={motion:RefObject<ExhibitMotion>;selected:string;choose:(id:string)=>void;heldKey?:string;onKey?:(key:string,atMs?:number)=>void;onSurfacePick?:(a:FloodAnchor)=>void;cutaway?:boolean};
 const font=new URL('./fonts/NotoSans-Regular.ttf',document.baseURI).href;
 const rectangle=(w:number,h:number)=>{const s=new Shape();s.moveTo(-w/2,-h/2);s.lineTo(w/2,-h/2);s.lineTo(w/2,h/2);s.lineTo(-w/2,h/2);s.closePath();return s;};
 const bore=(s:Shape,x:number,y:number,r:number)=>{const p=new Path();p.absarc(x,y,r,0,Math.PI*2,true);s.holes.push(p);};
@@ -22,7 +22,7 @@ function ExhibitionLockMechanism({motion,selected,choose,heldKey='',onKey,onSurf
  const color=(id:string,c:string)=>selected===id?'#c4a2ff':c;
  const mat=(id:string,c:string,metal=0,printed=false)=><meshStandardMaterial polygonOffset={printed} polygonOffsetFactor={-1} polygonOffsetUnits={-2} color={color(id,c)} metalness={metal} roughness={metal?.3:.55}/>;
  const pick=(e:ThreeEvent<PointerEvent>)=>{const id=floodOwner(e.object),anchor=floodSurfaceAnchor(e.object,e.point,e.face,e.instanceId);if(!id||!anchor)return;e.stopPropagation();choose(id);onSurfacePick?.(anchor);};
- const tag=(id:string,node:ReactNode,key?:string)=><group key={id} name={id} userData={{partId:id}} onPointerDown={e=>{pick(e);if(key)onKey?.(key);}} onPointerUp={key?()=>onKey?.(''):undefined}>{node}</group>;
+ const tag=(id:string,node:ReactNode,key?:string)=><group key={id} name={id} userData={{partId:id}} onPointerDown={e=>{pick(e);if(key)onKey?.(key,e.nativeEvent.timeStamp);}} onPointerUp={key?e=>onKey?.('',e.nativeEvent.timeStamp):undefined}>{node}</group>;
  const box=(id:string,p:P,size:P,c:string,metal=0,wood=false)=><mesh key={id+p.join(',')} position={p} castShadow receiveShadow><boxGeometry args={size}/>{wood?<meshStandardMaterial color={color(id,'#ffffff')} map={texture} roughness={.66}/>:mat(id,c,metal)}</mesh>;
  const disc=(id:string,p:P,r:number,h:number,c:string,rot:P=[Math.PI/2,0,0])=><mesh position={p} rotation={rot} castShadow><cylinderGeometry args={[r,r,h,24]}/>{mat(id,c,.8)}</mesh>;
  const pivotPin=(id:string,p:P,height:number,groove:number)=><mesh position={p} rotation={[Math.PI/2,0,0]} castShadow><latheGeometry args={[[[0,-height/2],[.8,-height/2],[.8,groove],[.72,groove],[.72,groove+.45],[.8,groove+.45],[.8,height/2],[0,height/2]].map(([r,y])=>new Vector2(r,y)),32]}/>{mat(id,'#b7c2ca',.85)}</mesh>;
