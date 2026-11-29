@@ -22,19 +22,24 @@ export const greenhouseSoilDestinations=Object.fromEntries(greenhouseSoilPins.ma
 export class GreenhouseOffsetSpine extends Curve<Vector3>{private frames;private ax:number;private bx:number;private twist=0;constructor(private spine:Curve<Vector3>,private offset:number,axis=new Vector3(1,0,0),endAxis?:Vector3){super();this.frames=spine.computeFrenetFrames(300,false);this.ax=this.frames.normals[0].dot(axis);this.bx=this.frames.binormals[0].dot(axis);if(endAxis){const end=Math.atan2(this.frames.binormals[300].dot(endAxis),this.frames.normals[300].dot(endAxis)),start=Math.atan2(this.bx,this.ax);this.twist=Math.atan2(Math.sin(end-start),Math.cos(end-start));}}getPoint(t:number,target=new Vector3()){const u=Math.max(0,Math.min(1,t))*300,n=Math.min(299,Math.floor(u)),f=u-n,angle=Math.atan2(this.bx,this.ax)+this.twist*t*t*(3-2*t),normal=this.frames.normals[n].clone().lerp(this.frames.normals[n+1],f).multiplyScalar(Math.cos(angle)).add(this.frames.binormals[n].clone().lerp(this.frames.binormals[n+1],f).multiplyScalar(Math.sin(angle))).normalize();return this.spine.getPointAt(Math.max(0,Math.min(1,t)),target).addScaledVector(normal,this.offset);}}
 const smooth=(t:number)=>{const v=Math.max(0,Math.min(1,t));return v*v*(3-2*v);};
 /** Release the contacts axially, carry above the planting corridor, then lower
- * into the open support. Reversing the same path lifts before realignment. */
+ * into the open support. Rise above the outlet crossbar before moving back.
+ * Reversing the same path lifts before realignment. */
 export function greenhouseSoilPlugPose(plug:number,parkLoose=false){
  const withdrawal=greenhouseSoilWithdrawal(plug),s=parkLoose?smooth((withdrawal-8)/4):0,lift=smooth((s-.3)/.4),lower=smooth((s-.7)/.3),origin=greenhouseSoilHarnessOrigin;
- const right=22*smooth(s/.3),x=origin[0]+right+(190-origin[0]-22)*lift,y=origin[1]+(240-origin[1])*lift-20*lower,z=(origin[2]+withdrawal)*(1-lift)-20*lift;
- return{offset:[x-origin[0],y-origin[1],z-origin[2]]as GreenhousePoint,rotationY:-Math.PI/2*lift,lift,withdrawal};
+ const right=22*smooth(s/.3),x=origin[0]+right+(190-origin[0]-22)*lift,y=origin[1]+(240-origin[1])*lift-20*lower,rearward=smooth((lift-.22)/.78),z=(origin[2]+withdrawal)*(1-rearward)-20*rearward;
+ return{offset:[x-origin[0],y-origin[1],z-origin[2]]as GreenhousePoint,rotationY:-Math.PI/2*lift,lift,dressing:smooth(s/.3),withdrawal};
 }
 export function greenhouseSoilPlugOffset(plug:number,parkLoose=false):GreenhousePoint{return greenhouseSoilPlugPose(plug,parkLoose).offset;}
 export function greenhouseSoilSource(channel:GreenhouseSoilChannel,plug:number,parkLoose=false){
  const pin=greenhouseSoilPins.find(p=>p.id===channel);if(!pin)throw new RangeError('Unknown soil harness conductor');
  const pose=greenhouseSoilPlugPose(plug,parkLoose),origin=greenhouseSoilHarnessOrigin,p=new Vector3(...origin).add(new Vector3(...pose.offset)),rear=new Vector3(Math.sin(pose.rotationY),0,Math.cos(pose.rotationY)),axis=new Vector3(Math.cos(pose.rotationY),0,-Math.sin(pose.rotationY)),start=p.clone().addScaledVector(rear,10.6),t=pose.lift;
- const guide=(a:GreenhousePoint,b:GreenhousePoint,bow=false)=>new Vector3(...a).lerp(new Vector3(...b),t).add(new Vector3(0,bow?40*Math.sin(Math.PI*t):0,0)).toArray()as GreenhousePoint;
- const first=start.clone().addScaledVector(rear,(24.4-pose.withdrawal)*(1-t)+18*t).add(new Vector3(0,(126-origin[1])*(1-t),0));
- const spine=greenhouseRoundedPath([start.toArray()as GreenhousePoint,first.toArray()as GreenhousePoint,guide([50,126,80],[145,238,-20],true),guide([50,150,80],[45,238,-20],true),guide([50,150,-20],[45,150,-20]),[0,150,-20]]);
+ const front=smooth(pose.dressing/.5),gather=smooth((pose.dressing-.5)/.5),back=smooth((t-.24)/.12),laneX=50+35*front+60*gather;
+ const guide=(a:GreenhousePoint,b:GreenhousePoint,bow=false)=>new Vector3(...a).lerp(new Vector3(...b),t).add(new Vector3(0,bow?25*Math.sin(Math.PI*t):0,0)).toArray()as GreenhousePoint;
+ const leg=((24.4-pose.withdrawal)*(1-front)+26*front)*(1-back)+18*back,first=start.clone().addScaledVector(rear,leg),low=126-4*front;
+ const rise=smooth(t/.12),upper=low+(238-low)*smooth(t/.35)-18*Math.sin(Math.PI*t);first.y=low*(1-rise)+(p.y+18)*rise;
+ // Gather the bundle on the front side of the delivery hose before lifting.
+ // Only move it rearward once the upper route is above the plant crown.
+ const laneZ=(80+26*front)*(1-back)-20*back,spine=greenhouseRoundedPath([start.toArray()as GreenhousePoint,...(parkLoose?[start.clone().addScaledVector(rear,4).toArray()as GreenhousePoint]:[]),first.toArray()as GreenhousePoint,[laneX+(145-laneX)*t,upper,laneZ],guide([laneX,150+6*front,laneZ],[45,238,laneZ],true),guide([50-24*front,150,-20],[45,150,-20]),[0,150,-20]]);
  return new GreenhouseOffsetSpine(spine,pin.x,axis,parkLoose?new Vector3(0,1,0):undefined);
 }
 /** Prepared classroom harness: 600 mm insulated leads, not a claim about the

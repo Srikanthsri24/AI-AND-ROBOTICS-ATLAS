@@ -93,5 +93,60 @@
     "Mechanical kit mounting and shared wiring handoff",
     "Canonical model-driven calibration and operation workflow",
     "Final visual review, performance checks and production registration"
-  ]
+  ],
+  "outletClearanceFollowup": {
+    "scope": "Development checkpoint; original verified evidence above belongs to its original source hashes. This is not a completed-workshop registration.",
+    "sourceSha256": {
+      "src/data/greenhouse-soil-harness.ts": "ebc91d59fbb8c143df53deda28d3cc6f520e622dbab3597bc394a5274216a46e",
+      "src/data/greenhouse-loom-routing.ts": "3115089b825ff29e1520571ab54a39057421ef096feef81f3ec2f4fd992689b1",
+      "src/modules/GreenhouseWorkingWorkbench.tsx": "a90452aae7b55d8d59d4726a469a3d7c697dff4e386df38327bd210fe463ed7c",
+      "src/modules/GreenhouseSoilPlugRest.tsx": "43c7b42752559e7856a3a6b724dfe22d20cba8e9153235267339c7becda2cba5",
+      "src/modules/GreenhouseLessonWorkspace.tsx": "6c04c5cc476b900e7630f8c1c596a8556b08a20d77cace5d43ade3e8cc1ce26c",
+      "scripts/inspect-greenhouse-probe-parking.cjs": "93ee552209a3e6f236ec17ff5809f7a02da9fb195a641c1f338f83e0d20319ed",
+      "scripts/inspect-greenhouse-plug-rest.cjs": "3c863bcb3b5a646d63c8fc3b6f4ba6520e995634d96b7da6823f62e4b6511e9f",
+      "tests/greenhouse-probe-cable-parking.test.mjs": "5843fda2c3cfbeab209b5493e89fb49adb258d6706a97c9bd4511adbfce91ba5"
+    },
+    "correctedFailures": [
+      "Housing crossed the outlet crossbar during rotation",
+      "Ground lead brushed the delivery hose",
+      "An alternative rearward bundle route brushed plant leaves",
+      "Angled cable exit entered its own housing",
+      "Pointer-down events from rear geometry replaced the clicked label anchor"
+    ],
+    "verified": {
+      "cableRegression": {
+        "tests": 5,
+        "sourceEndChannelCombinations": 2610,
+        "sourcePoses": 174,
+        "entryPoses": 101,
+        "renderedJacketConfigurations": 15,
+        "command": "node --test tests/greenhouse-probe-cable-parking.test.mjs"
+      },
+      "focusedFullScene": {
+        "phases": [
+          0.265625,
+          0.28125,
+          0.296875
+        ],
+        "command": "node scripts/inspect-greenhouse-probe-parking.cjs --phases=0.265625,0.28125,0.296875",
+        "scope": "Full visible fixed hardware, housing/contact meshes, all three jackets, jacket pairs and housing/jacket pairs. Only named matching metal contact exceptions remain."
+      },
+      "cradle": {
+        "command": "node scripts/inspect-greenhouse-plug-rest.cjs",
+        "componentPairs": 11608,
+        "housingSupported": true,
+        "actualSurfaceClick": true,
+        "actualMaterialHighlight": true,
+        "visibleSurfaceCaption": true,
+        "captionAnchorMatchesClickedOwner": true,
+        "descriptionVisible": true
+      },
+      "targetedStrictTypes": true
+    },
+    "pending": [
+      "Complete corrected 33-position retained-end parking sweep",
+      "Repeat dense supported-probe and receiver paths against corrected cable",
+      "Final canonical workflow, mechanical installation and production registration"
+    ]
+  }
 }

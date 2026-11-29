@@ -1,6 +1,6 @@
 /** Open cradle on the inner wall: the unplugged housing rests on the arm,
  * leaving the measuring cup and planting corridor clear. Dimensions are mm. */
-export const greenhouseSoilPlugRestPart={id:'greenhouse-soil-plug-rest',label:'Disconnected probe-plug cradle',description:'With both sources OFF, withdraw the keyed plug straight off its pins. Carry the complete housing and leads above the planting corridor, then lower the housing onto this open support. Lift it out before returning to the probe; never pull the individual wires.'};
+export const greenhouseSoilPlugRestPart={id:'greenhouse-soil-plug-rest',label:'Disconnected probe-plug cradle',description:'With both sources OFF, withdraw the keyed plug straight off its pins. Gather the loose bundle in front of the delivery hose, lift it above the plant, then bring it back and lower the housing onto this open support. Lift it out before returning to the probe; never pull the individual wires.'};
 export default function GreenhouseSoilPlugRest({selected,choose}:{selected:string;choose:(id:string)=>void}){
  const id=greenhouseSoilPlugRestPart.id,color=selected===id?'#c4a2ff':'#766080';
  return <group name={id} userData={{partId:id}} onClick={e=>{e.stopPropagation();choose(id);}}>{[
