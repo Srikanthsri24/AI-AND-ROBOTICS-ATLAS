@@ -2900,3 +2900,9 @@ The final full native run exits 0 for four-action playback, actual click-to-paus
 - Added detailed component selection, actual triangle labels, power-driven slow-motion blower/board LED and virtual exploded viewing. The view separates the factory module and covers to inspect concealed components; it does not teach taking apart a physical classroom sensor.
 - Targeted strict TypeScript passed. Native Chrome check exited 0: all 24 owners passed actual desktop pointer selection, triangle anchoring and material highlights; actual blower/LED response and power cutoff passed, plus 390px overflow/runtime checks. Normal/exploded screenshots visually reviewed. Evidence in `docs/qa/classroom-air-sensor-model.json`.
 - This is a private component model foundation, not a complete workshop. PCB pad/silkscreen finish, external connections, complete assembly/wiring/controller lessons and final route verification remain pending. Do not register `directory-38` yet. Completed count remains 86/150.
+
+### Air-quality monitor workbench foundation — 2026-11-30
+- Added the private complete-bench composition: manufacturer sensor CAD, Uno, prepared sensor header, mini breadboard, separate 220-ohm resistors, red/green LEDs, eight individually connected jumpers and USB host hardware.
+- Added 25 assembly actions with component lift/carry/lower motion, separate plug travel and constant-length wire curves. Part metadata explains the actual I²C and individual LED connections.
+- Seven focused controller/bench tests passed, covering wire endpoints and lengths, physical power/circuit dependencies, mechanical homes, four-sample averaging and missing-frame behavior.
+- This checkpoint is source work in progress. Native bench visual review and complete learner flow remain pending; `directory-38` remains unregistered and the completed count stays 86/150. Source checkpoints are pushed periodically; this does not deploy AWS.
