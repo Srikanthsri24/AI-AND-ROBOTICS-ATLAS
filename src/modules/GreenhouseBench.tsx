@@ -7,16 +7,16 @@ import{greenhouseBench as b,greenhouseBenchMounts,greenhouseUnoRotations}from'..
 import type{GreenhouseReceiverPose}from'../data/greenhouse-receiver-fitting';
 import type{GreenhouseProbePose}from'../data/greenhouse-probe-fitting';
 const boardFont=new URL('./fonts/NotoSans-Regular.ttf',document.baseURI).href;
-type Props={selected:string;choose:(id:string)=>void;fluid:GreenhouseFluid;opening?:number;probeFitted?:boolean;receiverPose?:GreenhouseReceiverPose;probePose?:GreenhouseProbePose;pumpOutputPress?:Readonly<Record<'positive'|'negative',number>>;fanOutputPress?:Readonly<Record<'positive'|'negative',number>>};type P=[number,number,number];
+type Props={selected:string;choose:(id:string)=>void;fluid:GreenhouseFluid;opening?:number;probeFitted?:boolean;receiverPose?:GreenhouseReceiverPose;probePose?:GreenhouseProbePose;logicPowered?:boolean;pumpOutputPress?:Readonly<Record<'positive'|'negative',number>>;fanOutputPress?:Readonly<Record<'positive'|'negative',number>>};type P=[number,number,number];
 function ring(outer:number,inner:number){const s=new Shape();s.absarc(0,0,outer,0,2*Math.PI,false);const h=new Path();h.absarc(0,0,inner,0,2*Math.PI,true);s.holes.push(h);return s;}
-function GreenhouseBench({selected,choose,fluid,opening=0,probeFitted=false,receiverPose,probePose,pumpOutputPress,fanOutputPress}:Props){
+function GreenhouseBench({selected,choose,fluid,opening=0,probeFitted=false,receiverPose,probePose,logicPowered=false,pumpOutputPress,fanOutputPress}:Props){
  const c=(id:string,color:string)=>selected===id?'#c4a2ff':color,tag=(id:string,node:ReactNode)=><group name={id} userData={{partId:id}} onClick={e=>{e.stopPropagation();choose(id);}}>{node}</group>;
  const sleeve=(id:string,p:P,height:number,outer=2.3,inner=1.5)=><mesh key={p.join(',')} position={p} rotation={[-Math.PI/2,0,0]}><extrudeGeometry args={[ring(outer,inner),{depth:height,bevelEnabled:false,curveSegments:24}]}/><meshStandardMaterial color={c(id,'#cfc7da')} roughness={.7}/></mesh>;
  return <group name="greenhouse-complete-bench">
  <Plumbing {...{selected,choose,fluid,receiverPose}}/>
  <Cabinet {...{selected,choose,opening}}/>
- <group name="greenhouse-uno-placement" position={[...b.uno]} scale={50}><Uno selected={selected} select={choose} powered={false} partPrefix="greenhouse-" programmingRotations={greenhouseUnoRotations} individualHeaders flatUsbContacts stackingSockets/></group>
- <group name="greenhouse-shield-placement" position={[...b.shield]}><Shield {...{selected,choose}}/></group>
+ <group name="greenhouse-uno-placement" position={[...b.uno]} scale={50}><Uno selected={selected} select={choose} powered={logicPowered} partPrefix="greenhouse-" programmingRotations={greenhouseUnoRotations} individualHeaders flatUsbContacts stackingSockets/></group>
+ <group name="greenhouse-shield-placement" position={[...b.shield]}><Shield {...{selected,choose}} powered={logicPowered}/></group>
  {tag('greenhouse-stack-supports',<>{greenhouseBenchMounts.flatMap(m=>[sleeve('greenhouse-stack-supports',[m.x,15,m.z],14.2),sleeve('greenhouse-stack-supports',[m.x,30.8,m.z],12.8)])}</>)}
  {greenhouseBenchMounts.map(m=><group key={m.id}>{tag(m.id,<><mesh position={[m.x,38.7,m.z]}><cylinderGeometry args={[1.4,1.4,14,20]}/><meshStandardMaterial color={c(m.id,'#b7b6c2')} metalness={.8} roughness={.3}/></mesh>{sleeve(m.id,[m.x,45.2,m.z],.5,2.7,1.45)}<mesh position={[m.x,46.3,m.z]}><cylinderGeometry args={[2.5,2.5,1.2,6]}/><meshStandardMaterial color={c(m.id,'#a8a6b5')} metalness={.8} roughness={.3}/></mesh></>)}</group>)}
  <group position={[...b.pumpDriver]}><Driver {...{selected,choose}} channel="pump" outputPress={pumpOutputPress}/></group><group position={[...b.fanDriver]}><Driver {...{selected,choose}} channel="fan" outputPress={fanOutputPress}/></group>
