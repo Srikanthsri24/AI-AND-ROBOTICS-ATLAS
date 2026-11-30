@@ -67,8 +67,15 @@ void setup() {
   Wire.write(0x6B);
   Wire.write(0);
   if (Wire.endTransmission() == 0) {
-    delay(150);
-    calibrated = calibrate();
+    // ACCEL_CONFIG: select +/-2 g (16384 counts/g) explicitly, even if
+    // another sketch left a different accelerometer range in the IMU.
+    Wire.beginTransmission(IMU);
+    Wire.write(0x1C);
+    Wire.write(0);
+    if (Wire.endTransmission() == 0) {
+      delay(150);
+      calibrated = calibrate();
+    }
   }
   Serial.println(calibrated ? F("READY") : F("LEVEL PAD, RELEASE ENABLE, RESET"));
 }
