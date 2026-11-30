@@ -1,5 +1,5 @@
 const pumpParts=[
- ['pump-can','Pump DC motor','The motor remains outside the liquid path; its two terminals will connect to the separate driver output.'],
+ ['pump-can','Pump DC motor','The motor remains outside the liquid path; its two terminals connect through separate fitted leads to the driver output.'],
  ['pump-head','Fixed pump housing','Holds the silicone tube against a circular track. The external envelope follows the existing 3910 pump model.'],
  ['pump-rotor','Rotor carrier','Carries three rollers around the track. This cutaway is an authored teaching mechanism, not factory internal CAD.'],
  ['pump-rollers','Compression rollers','Successive moving contacts squeeze the tube to transport liquid. The preview shows illustrative 60 RPM, not measured motor speed.'],
