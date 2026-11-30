@@ -1,0 +1,58 @@
+{
+  "project": "directory-45",
+  "retrieved": "2026-11-30",
+  "manufacturerPages": [
+    "https://wiki.dfrobot.com/dfr0602/",
+    "https://www.dfrobot.com/product-1879.html"
+  ],
+  "references": [
+    {
+      "file": "dfr0602-dimensions.png",
+      "url": "https://dfimg.dfrobot.com/wiki/17577/DFR0602_esp32-qr_dimension_v1.png",
+      "sha256": "9e87b327506e95a8d5aa079c15c217bacacd6abe7ed73efcb65eb8281a29291d",
+      "use": "Private engineering reference; not served as a new product asset. Manufacturer image rights retained."
+    },
+    {
+      "file": "dfr0602-pinout.webp",
+      "url": "https://dfimg.dfrobot.com/497403c36c294453b52fdef733310c9b/wikien/d7f854e093b4add1d38fc81f1380f16c_0x0.png.webp",
+      "sha256": "127cdfb137095aa3c205322d732ca99e06d2324cef568fc9420d29e1bc588de0",
+      "use": "Private engineering reference; not served as a new product asset. Manufacturer image rights retained."
+    },
+    {
+      "file": "dfr0602-camera-face.webp",
+      "url": "https://dfimg.dfrobot.com/enshop/image/data/DFR0602/210826Update/DFR0602-detail-002_0x0.jpg.webp",
+      "sha256": "0100e2f0a327bd656fe827d99ca76a9ec16183dff665ca3710917a930cfe7a78",
+      "use": "Private engineering reference; not served as a new product asset. Manufacturer image rights retained."
+    },
+    {
+      "file": "dfr0602-rear-face.webp",
+      "url": "https://dfimg.dfrobot.com/enshop/image/data/DFR0602/210826Update/DFR0602-detail-004_0x0.JPG.webp",
+      "sha256": "1726a040c2647c61c721417b5253040222f80a4ddac5d7b80ea2869380fc0aa6",
+      "use": "Private engineering reference; not served as a new product asset. Manufacturer image rights retained."
+    },
+    {
+      "file": "dfr0602-pinout-alternate.webp",
+      "url": "https://dfimg.dfrobot.com/enshop/image/data/DFR0602/Intro%2001_0x0.jpg.webp",
+      "sha256": "321f5bad96ac6e8e5e57b133070e779b291e5e75d95ea6077dce12f21f0a7cf0",
+      "use": "Private engineering reference; not served as a new product asset. Manufacturer image rights retained."
+    }
+  ],
+  "geometryBasis": "Drawing: 27 × 40 mm carrier, 22.86 mm header-bank spacing, 2.54 mm pitch and 4.58 mm bottom-pin offset. Pin labels transcribed from the manufacturer pinout. Component positions/heights, ribbon, lens and contact geometry are authored photo-aligned teaching envelopes, not manufacturer CAD.",
+  "sourceDiscrepancies": [
+    "The dimension drawing states 40 mm length while the manufacturer text table states 40.5 mm. This model follows the drawing.",
+    "The existing guide calls for a 1 A external supply; DFRobot’s product note specifies 5 V 2 A. Align the completed workshop and public instructions before release."
+  ],
+  "firmwareReference": {
+    "file": "public/project-files/tilt_snapshot.ino",
+    "sha256": "30b07345c7c406d42775a55c834615d358322cbc145606afc701ff4c75335cec",
+    "pins": {
+      "sda": 13,
+      "scl": 14,
+      "cameraXclk": 0,
+      "sccbSda": 26,
+      "sccbScl": 27,
+      "pwdn": 32
+    },
+    "baud": 115200
+  }
+}

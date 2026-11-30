@@ -1,0 +1,50 @@
+{
+  "project": "directory-45",
+  "status": "in-progress-private-camera-board-verified",
+  "publishedWorkshop": false,
+  "scope": "ESP32-CAM / Adafruit MPU-6050 hinged tilt-snapshot bench. The original five-stage public guide/demo remains unchanged while the new workshop is incomplete.",
+  "verifiedTests": 7,
+  "verified": [
+    "Five reference-runtime tests cover 250 ms boot calibration, immediate first 100 ms-loop sample, float32 atan2/remainder/filter arithmetic, relative calibration, positive/negative capture thresholds, one-shot latching, return-to-rearm, invalid IMU frames, initialization latching, frame faults, power interruption and sparse/dense time agreement.",
+    "Compiled and executed the unchanged downloadable tilt_snapshot.ino with deterministic Arduino, camera and base64 adapters. Exact serial rows and final calibration/filter/latch state agree with the browser reference across ten scenarios: normal positive/negative captures, nonzero calibration, wraparound, three capture failures, three startup faults and a physical 20°/20.1° filter-boundary trial. Every capture first discards the queued frame; all non-null frame buffers are returned.",
+    "Executed the unchanged Python receiver with a real existing JPEG fixture under the firmware size bound. It saves byte-identical data once, rejects invalid base64 and non-JPEG framing, skips an incomplete line and preserves READY/TILT/ERROR text. The maximum firmware JPEG base64 line fits the receiver line limit. This proves the receiver protocol, not a rendered workshop snapshot.",
+    "Added a photo-aligned two-face ESP32-CAM model: drilled carrier, sixteen separate metal pins, open header collars, notched module shield, antenna/socket, regulator, reservoir capacitor, reset switch, memory package, support parts, distinct indicator/flash, open card socket, camera flex housing/latch/contacts, finite-thickness ribbon, insertion pads and separate optical head/holder/barrel/glass.",
+    "Native Chrome verifies all 41 actual part owners by real triangle clicking, surface-owner anchoring, material highlighting and a visible matching label. Seated flex contacts are inspected in an explicit exploded view; socket interiors are inspected with the camera removed. This static inspection is not an insertion animation.",
+    "Native geometry checks the actual rendered 27 × 40 × 1.6 mm carrier envelope and all sixteen pin-top contact datums, header clearance for reset/memory/module pads, nine rays through the RF shield notch footprint, and fitted ribbon gold/socket contact surfaces (coincident within the 1e-5 mm authored-model test tolerance). Board indicator emissions follow the authored power state; the flash is not activated by the sketch. Both face renders were visually compared with the source references.",
+    "Focused and final full strict project TypeScript pass. The earlier full check was intentionally stopped for a known contact-inspection refinement; the final refined component passes all native checks. Frozen-cohort inventory and staged whitespace audit pass. No workshop registration, production build or deployment was made."
+  ],
+  "sources": {
+    "manifest": "asset-sources/tilt-snapshot/sources.json",
+    "manufacturerWiki": "https://wiki.dfrobot.com/dfr0602/",
+    "manufacturerProduct": "https://www.dfrobot.com/product-1879.html",
+    "existingImuGeometry": "src/modules/Mpu6050Board.tsx",
+    "existingImuSource": "src/data/mpu6050-board-layout.json"
+  },
+  "limitations": [
+    "The manufacturer dimension drawing says 40 mm carrier length while the specification text says 40.5 mm. The model follows the drawing. Package footprints/heights, drill diameters, FPC/lens geometry and hardware clearances are authored estimates, not manufacturer CAD or manufacturing tolerances.",
+    "The runtime is a reference of sketch control logic. Sensor values are derived from an authored rigid gravity pose; vibration, noise, exposure, UART buffering/backpressure and camera driver timing are not emulated.",
+    "A successful controller capture is only a render request. No new workshop JPEG exists until the actual scene is rendered from its physical lens pose. Snapshot rendering, image downloads and receiver completion are pending.",
+    "The GPIO0 upload/run sequence, actual IMU supply/I²C wiring, separate supply, crossed UART and fitted connectors are not integrated yet. The full mechanical platform, jumper assembly, calibration controls, captioned lesson and public UI are pending.",
+    "The existing public guide mentions a 1 A supply. DFRobot guidance specifies 5 V 2 A; align the final workshop and public instructions before release.",
+    "The private exploded camera view moves the flex/head away for contact inspection. It does not claim a validated assembly trajectory or flexible-body physics."
+  ],
+  "remaining": [
+    "Build the actual hinged platform, edge-retained camera mount and source-based IMU mount.",
+    "Add the matched FTDI Friend, correct separate supply, actual connectors and routed leads, GPIO0 upload/run preparation and guarded physical assembly.",
+    "Integrate actual-pose controller inputs, level calibration, filtered threshold/rearm trials and real scene-camera JPEG captures; verify the downloaded images.",
+    "Build learner-facing instructions, labels and captioned workflow; verify all six public stages, mobile/runtime/production build before registration."
+  ],
+  "reproduce": [
+    "node --test tests/tilt-snapshot-*.test.mjs",
+    "node scripts/inspect-tilt-camera-board.cjs",
+    "node_modules/.bin/tsc -b"
+  ],
+  "layoutIntent": {
+    "status": "Planned, not implemented or verified.",
+    "platform": "Hinge about world Z with a level X/Z deck and world Y up. Mount the IMU so its X arrow maps to deck X, Y lies parallel to the hinge and Z points up. Derive accelerometer input from the actual transformed sensor axes at each sample; do not feed the requested slider angle directly.",
+    "camera": "Keep the source board coordinate convention (radio normal +Y, camera outward -Y). An upright edge-retained camera bracket on the hinged deck can rotate the board by -90° around X: camera outward becomes +Z, while its local +Z becomes world up. The PCB has no corner mounting bores; use edge clamps that clear the real pin, module and optical envelopes.",
+    "optics": "Use the actual transformed lens datum [0,-9.5,8], local forward [0,-1,0] and local up [0,0,1] to construct the capture camera in world coordinates. This avoids an upside-down camera from a guessed Euler rotation. Place a physical fixed toy/marker target ahead of the rig. Render the sketch QQVGA JPEG view at 160×120, with a declared authored field of view; verify actual output pixels and downloads.",
+    "imuContent": "Reuse source-based Adafruit MPU6050 geometry with project-specific explanations. Its existing balancing metadata mentions Uno 5 V/A4/A5 and gyro control; those explanations do not apply here. This project uses ESP32 3.3 V, GPIO13/14 and accelerometer X/Z only.",
+    "capturePipeline": "The current kernel tests only sketch control logic with instantaneous reference IO. Before the complete demo, resolve actual camera-render requests, enforce the 32768-byte JPEG bound, model/document serial transfer and blocking consistently, and add a saved file only after the actual image/receiver path completes. Holding a failed or successful capture must not create repeated files."
+  }
+}
