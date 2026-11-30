@@ -1,0 +1,7 @@
+# Tilt camera station wiring — private implementation checkpoint
+
+Eleven endpoint pairs are shared with the setup ledger. Camera and IMU positions/directions derive from their actual rig matrices; the fixed programmer uses its six-way socket datums. Authored station locations define the separate supply and five-contact ground tie. Unsupported adapter VCC/CTS and unused IMU pins are rejected.
+
+Routes enter contacts along their mating directions, include straight connector approaches and authored service loops. Camera-to-IMU routes transform as a whole with the deck so they retain their length. `TiltWorkshopWires.tsx` renders fitted leads only, separate metal tips/spring leaves and connector bodies, and actual-part selection ownership. No completed/public workshop uses these new wires yet.
+
+Evidence: three route tests pass across -35, -20, 0, 20, 35 degrees, checking exact contact endpoints, entry/exit directions, finite lengths, rigid moving loops and rejected unused contacts. Focused strict TypeScript passed for the data and renderer. These are mathematical/compile checks, not collision, native click or realism evidence. Full rendered station integration, retention hardware, ground/supply mating, physical clearance, insertion animation and interaction checks remain required. Fixed-to-moving loops are authored flexible shapes, not a constant-length cable mechanics solver. Published total remains 91/150.
