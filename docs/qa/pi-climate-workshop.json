@@ -1,6 +1,6 @@
 {
   "project": "directory-43",
-  "status": "in-progress-private-circuit-components-verified",
+  "status": "in-progress-private-wiring-and-lesson-controller-verified",
   "publishedWorkshop": false,
   "scope": "Raspberry Pi 5 climate/capture bench using the photographed Adafruit SHT31-D STEMMA QT revision. The new workshop remains unregistered. Browser inputs are reference values, not live sensor measurements.",
   "verified": [
@@ -30,7 +30,11 @@
     "Native Chrome checks all 400 rendered plastic openings. Two resistor tips, the unequal LED lead tips and four switch legs land in their separately reserved physical holes at the documented insertion depths.",
     "All 24 circuit owners pass actual pointer selection, material highlighting, matching triangle/instance anchor and a visible label. Includes seven used ties and each of four separate bus strips.",
     "Directly holding the real cap moves its mesh 0.65 mm and release restores it. Actual LED lens emission switches between zero and its lit level. A clearly labelled virtual optical cutaway exposes the sealed die/bond wire for inspection without teaching physical LED dismantling.",
-    "Native circuit render visually reviewed. All 21 focused tests and the full strict TypeScript project check pass. This remains a component review, not a claim that the unwired bench is a working circuit."
+    "Native circuit render visually reviewed. All 21 focused tests and the full strict TypeScript project check pass. This remains a component review, not a claim that the unwired bench is a working circuit.",
+    "Nine individually routed jumpers retain reference lengths through two-ended seating. Pure checks cover eighteen distinct endpoints, sequential contact engagement and sampled insulation clearance through insertion.",
+    "Native Chrome verifies all eighteen actual connector housings/pins seat on their real Pi/sensor headers or reserved breadboard holes. Actual fitted wire paths clear conservative bounds of other model hardware.",
+    "All twenty-seven jumper wire/end owners pass actual pointer clicking, matching surface anchor, material highlight and a visibly rendered label. Full fitted wiring render visually reviewed.",
+    "Composite nineteen-action lesson controller passes assembly ordering, exact power boundary, sparse/dense clocks, temperature threshold LED, capture button, CRC failure and independent CPU fan checks. All twenty-nine focused Pi tests pass. Supply/display geometry and public learner integration remain unfinished."
   ],
   "sources": {
     "piMechanical": "asset-sources/pi-climate/raspberry-pi-5-mechanical-drawing.pdf",
