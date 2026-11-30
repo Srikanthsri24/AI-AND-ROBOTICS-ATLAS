@@ -30,6 +30,28 @@ function partsOfAnd(n){n=unwrap(n);return ts.isBinaryExpression(n)&&n.operatorTo
 function importedId(n){assert.ok(ts.isPropertyAccessExpression(n)&&n.name.text==='id'&&ts.isIdentifier(n.expression),'Unknown imported ID condition');let found;for(const statement of workshopSource.statements)if(ts.isImportDeclaration(statement)&&statement.importClause?.namedBindings&&ts.isNamedImports(statement.importClause.namedBindings))for(const item of statement.importClause.namedBindings.elements)if(item.name.text===n.expression.text)found={module:statement.moduleSpecifier.text,name:item.propertyName?.text??item.name.text};assert.ok(found,'Missing workshop guide import');const file=path.posix.normalize(path.posix.join('src/modules',found.module+'.ts'));return property(variable(source(file),found.name),'id');}
 function conditionId(n,seen=new Set()){n=unwrap(n);if(ts.isIdentifier(n)){if(seen.has(n.text))throw Error('Cyclic workshop condition');seen.add(n.text);return conditionId(variable(workshopSource,n.text),seen);}if(!ts.isBinaryExpression(n)||n.operatorToken.kind!==ts.SyntaxKind.EqualsEqualsEqualsToken)return null;if(n.left.getText().replace(/\s/g,'')!=='project.id')return null;return ts.isStringLiteral(n.right)?n.right.text:importedId(n.right);}
 const renderRoutes=new Map();function renderVisit(n){if(ts.isJsxExpression(n)&&n.expression){const terms=partsOfAnd(n.expression),isWorkshop=terms.some(t=>ts.isBinaryExpression(t)&&t.operatorToken.kind===ts.SyntaxKind.EqualsEqualsEqualsToken&&t.left.getText()==='stage'&&ts.isNumericLiteral(t.right)&&t.right.text==='5'),last=terms[terms.length-1];if(isWorkshop&&(ts.isJsxElement(last)||ts.isJsxSelfClosingElement(last))){let id;for(const term of terms.slice(0,-1)){const found=conditionId(term);if(found){assert.ok(!id||id===found,'Conflicting workshop IDs');id=found;}}if(id){const components=new Set();function child(c){if(ts.isJsxElement(c)||ts.isJsxSelfClosingElement(c)){const name=(ts.isJsxElement(c)?c.openingElement:c).tagName.getText();if(/^[A-Z]/.test(name)&&name!=='Suspense')components.add(name);if(ts.isJsxElement(c))for(const nested of c.children)child(nested);return;}if(ts.isJsxFragment(c)){for(const nested of c.children)child(nested);return;}ts.forEachChild(c,child);}child(last);assert.ok(components.size,'Workshop branch has no component: '+id);assert.ok(!renderRoutes.has(id),'Duplicate workshop branch: '+id);renderRoutes.set(id,[...components]);}}}ts.forEachChild(n,renderVisit);}renderVisit(workshopSource);
+// The publishing guide owns its actual six-stage wrapper, outside generic Build.
+// Verify the reachable dispatch, stage prop, route slot and real lazy component.
+{
+ const wrapper=source('src/modules/PublishingWorkshop.tsx');
+ assert.deepEqual(array(variable(wrapper,'routes')).map(primitive),['overview','components','assembly','test','demo','workshop']);
+ assert.equal(array(variable(wrapper,'stages')).map(primitive)[5],'3D Workshop');
+ let dispatch=false;
+ function visitDispatch(n){if(ts.isIfStatement(n)&&n.expression.getText().replace(/\s/g,'')==='id===publishingProject.id'){
+  function find(c){if(ts.isJsxSelfClosingElement(c)&&c.tagName.getText()==='PublishingWorkshop'){
+   const prop=c.attributes.properties.find(p=>ts.isJsxAttribute(p)&&p.name.getText()==='stage');
+   assert.ok(prop&&ts.isJsxExpression(prop.initializer)&&prop.initializer.expression.getText()==='stage');dispatch=true;
+  }ts.forEachChild(c,find);}find(n.thenStatement);
+ }ts.forEachChild(n,visitDispatch);}visitDispatch(workshopSource);assert.ok(dispatch,'Publishing wrapper must be reached by actual project dispatch');
+ let branch=false;
+ function visitWrapper(n){if(ts.isJsxExpression(n)&&n.expression){const terms=partsOfAnd(n.expression);if(terms.some(t=>t.getText().replace(/\s/g,'')==='stage===5')){
+  function find(c){if(ts.isJsxSelfClosingElement(c)&&c.tagName.getText()==='PublishingStudio')branch=true;ts.forEachChild(c,find);}find(n.expression);
+ }}ts.forEachChild(n,visitWrapper);}visitWrapper(wrapper);assert.ok(branch,'Publishing sixth stage must render the real studio');
+ const lazy=variable(wrapper,'PublishingStudio');assert.ok(ts.isCallExpression(lazy)&&lazy.expression.getText()==='lazy');
+ assert.ok(lazy.getText().includes("import('./PublishingStudio')"),'Studio lazy import must resolve to actual module');
+ assert.ok(fs.existsSync(path.join(root,'src/modules/PublishingStudio.tsx')));
+ assert.ok(!renderRoutes.has('directory-46'),'Do not add a fake generic Build branch');renderRoutes.set('directory-46',['PublishingStudio']);
+}
 for(const id of registered)assert.ok(renderRoutes.has(id),'Registered workshop has no render branch: '+id);
 for(const id of renderRoutes.keys())assert.ok(registeredSet.has(id),'Public workshop branch is not registered: '+id);
 const phase1Registered=catalog.filter(p=>cohortSet.has(p.id)&&registeredSet.has(p.id)),phase2=catalog.filter(p=>!cohortSet.has(p.id));assert.equal(phase2.length,61);if(phase1Registered.length<150)assert.ok(published.every(id=>cohortSet.has(id)),'Finish Phase 1 before publishing Phase 2 guides');

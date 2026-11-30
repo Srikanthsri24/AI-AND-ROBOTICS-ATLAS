@@ -1,3 +1,5 @@
+> Historical private checkpoints; superseded by the completed release in [publishing-studio-release.md](publishing-studio-release.md).
+
 # Publishing studio — first private 3D checkpoint
 
 Target: directory-46, Automated AI Content Generation & Publishing Workflows. Phase 1 remains 92/150 registered workshops; this new studio is deliberately unregistered. The existing five-stage `PublishingWorkshop.tsx`, shared template engine and public pages are unchanged.

@@ -1,4 +1,4 @@
-import { useEffect, useRef, useState } from 'react';
+import { useEffect, useRef, useState, lazy, Suspense } from 'react';
 import { ArrowLeft, ArrowRight, Check, ClipboardCheck, Download, FileText, Send, WandSparkles } from 'lucide-react';
 import { generateDraft, publishHtml, reviewChecks, reviewProblems, unsupportedClaim, type Brief, type Checks, type Draft, type Tone } from '../data/publishing-engine.mjs';
 import engineSource from '../data/publishing-engine.mjs?raw';
@@ -6,8 +6,9 @@ import { publishingBriefs, publishingProject } from '../data/publishing-workflow
 import { download } from './state';
 import '../styles/publishing-workshop.css';
 
-const stages = ['Overview', 'Components', 'Assembly', 'Program & test', 'Finished demo'];
-const routes = ['overview', 'components', 'assembly', 'test', 'demo'];
+const PublishingStudio=lazy(()=>import('./PublishingStudio'));
+const stages = ['Overview', 'Components', 'Assembly', 'Program & test', 'Finished demo', '3D Workshop'];
+const routes = ['overview', 'components', 'assembly', 'test', 'demo', 'workshop'];
 const projectRoot = '#/project-builder';
 const link = (index:number) => `${projectRoot}/${publishingProject.id}/${routes[index]}`;
 const assets = [
@@ -251,6 +252,7 @@ export default function PublishingWorkshop({stage}:{stage:number}) {
           </section>
         </div>
       </div>}
+      {stage===5&&<Suspense fallback={<p role="status">Loading the publishing studio…</p>}><PublishingStudio/></Suspense>}
       {stage===4&&<div className="pub-workspace">
         <aside className="pub-sidebar gp-guide">
           {settings}
@@ -298,7 +300,7 @@ export default function PublishingWorkshop({stage}:{stage:number}) {
     </section>
     <nav className="gp-footer" aria-label="Stage navigation">
       {stage>0?<a className="gp-button gp-secondary" href={link(stage-1)}><ArrowLeft size={16}/>{stages[stage-1]}</a>:<span/>}
-      {stage<4&&<a className="gp-button" href={link(stage+1)}>{stages[stage+1]}<ArrowRight size={16}/></a>}
+      {stage<5&&<a className="gp-button" href={link(stage+1)}>{stages[stage+1]}<ArrowRight size={16}/></a>}
     </nav>
   </div>;
 }
