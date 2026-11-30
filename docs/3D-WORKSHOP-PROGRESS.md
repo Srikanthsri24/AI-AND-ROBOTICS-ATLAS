@@ -3057,3 +3057,9 @@ The circuit fixture explicitly remains unwired and unregistered. Next: four Pi/s
 Added nine distinct jumpers with real hollow sockets/male contacts, individually selectable insulation and both ends. All eighteen actual mating targets, fixed reference cable lengths and fitted clearance from other hardware pass native checks. All twenty-seven wire/end owners pass actual clicking, highlighting and visible surface labels. The assembled reference was visually reviewed. Insertion clearance is sampled, not a formal continuous collision proof.
 
 The nineteen-action composite lesson now enforces card, cooler, components, nine leads and checked model power order. Its tested runtime distinguishes room-temperature LED control from CPU fan control and preserves valid capture timing/CRC behaviour. All twenty-nine Pi tests and focused strict lesson TypeScript pass. This remains private and unregistered: supply/display hardware, learner-facing assembly interface and complete public demo are still pending. Totals remain 89/150 Phase 1 workshops; 61 Phase 1 and 61 Phase 2 guides remain.
+
+### Pi integrated assembly/runtime checkpoint (private, 2026-11-30)
+
+Native Chrome completes all nineteen actual interface actions from the new virtual kit through program start. The rendered lens switches on/off with room temperature, while the separate CPU reference controls the fan. Stop Python preserves the powered fan; supply-off stops both. A second native regression passes after memoizing unchanged boards and stabilizing switch callbacks. Focused strict TypeScript passes. Private preview: `scripts/fixtures/pi-climate-lesson.html`.
+
+The public workshop remains unregistered. Supply/display geometry and the final learner UI still require completion and browser verification. Counts remain 89/150 Phase 1 and 61 unpublished Phase 2 guides.
