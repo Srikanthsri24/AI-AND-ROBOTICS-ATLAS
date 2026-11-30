@@ -5,7 +5,7 @@ import {mpuPin,type mpuPrimaryNames} from './mpu6050-board';
 import {carMiniHole} from './bluetooth-mini-breadboard';
 import {gesturePadOrientation} from './gesture-rover-pad-pose';
 export type GP=[number,number,number];
-export const gestureRig={car:[95,20,0] as GP,pad:[-190,78,0] as GP,uno:[-36,52,0] as GP,driver:[38,52,15] as GP,imu:[0,14.2,-20] as GP,mini:[0,10,24] as GP,distribution:[-42,42.5,72] as GP,aa:[28,43,-62] as GP,bank:[28,43,73] as GP};
+export const gestureRig={car:[95,20,0] as GP,pad:[-190,78,0] as GP,uno:[-36,52,0] as GP,driver:[38,52,15] as GP,imu:[0,14.2,-20] as GP,mini:[0,10,24] as GP,distribution:[-42,42.5,72] as GP,aa:[28,43,-62] as GP,bank:[25,43,80] as GP};
 export const gestureMotorNeck={outerRadius:5.5,boreRadius:2.15,length:8.5};
 export const gesturePadJoint={ballRadius:5,socketInner:5.1,socketOuter:6,postTop:72,neckBottom:68,neckTop:73.2,neckRadius:1.2};
 const v=(p:readonly number[])=>new Vector3(p[0],p[1],p[2]),tuple=(p:Vector3)=>p.toArray() as GP;
