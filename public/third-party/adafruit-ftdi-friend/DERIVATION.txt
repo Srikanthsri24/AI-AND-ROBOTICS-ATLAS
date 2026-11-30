@@ -1,0 +1,7 @@
+Source: https://github.com/adafruit/Adafruit_FTDI-Friend-PCB
+Revision: 46ca96fff7e8e48b999d585ec85313cfc4ab9ec9
+License: CC BY-SA 3.0 (https://creativecommons.org/licenses/by-sa/3.0/)
+
+Designed by Limor Fried/Ladyada for Adafruit Industries. PCB outline, pad, via, copper and Pinguin silkscreen coordinates adapted by Atlas from the pinned Rev B Eagle layout. 3D package/connector envelopes and fitted-header geometry are authored teaching references.
+
+Original README and license are retained alongside this notice. The derived layout and 3D adaptation are distributed under CC BY-SA 3.0. Photographs remain reference materials with their respective original rights.
