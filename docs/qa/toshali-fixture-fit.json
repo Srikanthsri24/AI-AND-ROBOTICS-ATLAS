@@ -1,0 +1,760 @@
+{
+  "rows": [
+    {
+      "name": "Terminal base to table",
+      "measuredMm": -0.000010728836064515852,
+      "expectedMm": 0
+    },
+    {
+      "name": "Display support to base",
+      "measuredMm": -0.000008821487442038517,
+      "expectedMm": 0
+    },
+    {
+      "name": "Keyboard foot to table -1,-1",
+      "measuredMm": -0.000010728836064515852,
+      "expectedMm": 0
+    },
+    {
+      "name": "Keyboard body to foot -1,-1",
+      "measuredMm": -0.000010251998896280346,
+      "expectedMm": 0
+    },
+    {
+      "name": "Leg to table underside -1,-1",
+      "measuredMm": -0.000005722045911588596,
+      "expectedMm": 0
+    },
+    {
+      "name": "Keyboard foot to table -1,1",
+      "measuredMm": -0.000010728836064515852,
+      "expectedMm": 0
+    },
+    {
+      "name": "Keyboard body to foot -1,1",
+      "measuredMm": -0.000010251998896280346,
+      "expectedMm": 0
+    },
+    {
+      "name": "Leg to table underside -1,1",
+      "measuredMm": -0.000005722045911588596,
+      "expectedMm": 0
+    },
+    {
+      "name": "Keyboard foot to table 1,-1",
+      "measuredMm": -0.000010728836064515852,
+      "expectedMm": 0
+    },
+    {
+      "name": "Keyboard body to foot 1,-1",
+      "measuredMm": -0.000010251998896280346,
+      "expectedMm": 0
+    },
+    {
+      "name": "Leg to table underside 1,-1",
+      "measuredMm": -0.000005722045911588596,
+      "expectedMm": 0
+    },
+    {
+      "name": "Keyboard foot to table 1,1",
+      "measuredMm": -0.000010728836064515852,
+      "expectedMm": 0
+    },
+    {
+      "name": "Keyboard body to foot 1,1",
+      "measuredMm": -0.000010251998896280346,
+      "expectedMm": 0
+    },
+    {
+      "name": "Leg to table underside 1,1",
+      "measuredMm": -0.000005722045911588596,
+      "expectedMm": 0
+    },
+    {
+      "name": "Key seating 0",
+      "measuredMm": -0.000010251998902588433,
+      "expectedMm": 0
+    },
+    {
+      "name": "Key seating 1",
+      "measuredMm": -0.000010251998902588433,
+      "expectedMm": 0
+    },
+    {
+      "name": "Key seating 2",
+      "measuredMm": -0.000010251998902588433,
+      "expectedMm": 0
+    },
+    {
+      "name": "Key seating 3",
+      "measuredMm": -0.000010251998902588433,
+      "expectedMm": 0
+    },
+    {
+      "name": "Key seating 4",
+      "measuredMm": -0.000010251998902588433,
+      "expectedMm": 0
+    },
+    {
+      "name": "Key seating 5",
+      "measuredMm": -0.000010251998902588433,
+      "expectedMm": 0
+    },
+    {
+      "name": "Key seating 6",
+      "measuredMm": -0.000010251998902588433,
+      "expectedMm": 0
+    },
+    {
+      "name": "Key seating 7",
+      "measuredMm": -0.000010251998902588433,
+      "expectedMm": 0
+    },
+    {
+      "name": "Key seating 8",
+      "measuredMm": -0.000010251998902588433,
+      "expectedMm": 0
+    },
+    {
+      "name": "Key seating 9",
+      "measuredMm": -0.000010251998902588433,
+      "expectedMm": 0
+    },
+    {
+      "name": "Key seating 10",
+      "measuredMm": -0.000010251998902588433,
+      "expectedMm": 0
+    },
+    {
+      "name": "Key seating 11",
+      "measuredMm": -0.000010251998902588433,
+      "expectedMm": 0
+    },
+    {
+      "name": "Key seating 12",
+      "measuredMm": -0.000010251998902588433,
+      "expectedMm": 0
+    },
+    {
+      "name": "Key seating 13",
+      "measuredMm": -0.000010251998902588433,
+      "expectedMm": 0
+    },
+    {
+      "name": "Key seating 14",
+      "measuredMm": -0.000010251998902588433,
+      "expectedMm": 0
+    },
+    {
+      "name": "Key seating 15",
+      "measuredMm": -0.000010251998902588433,
+      "expectedMm": 0
+    },
+    {
+      "name": "Key seating 16",
+      "measuredMm": -0.000010251998902588433,
+      "expectedMm": 0
+    },
+    {
+      "name": "Key seating 17",
+      "measuredMm": -0.000010251998902588433,
+      "expectedMm": 0
+    },
+    {
+      "name": "Key seating 18",
+      "measuredMm": -0.000010251998902588433,
+      "expectedMm": 0
+    },
+    {
+      "name": "Key seating 19",
+      "measuredMm": -0.000010251998902588433,
+      "expectedMm": 0
+    },
+    {
+      "name": "Key seating 20",
+      "measuredMm": -0.000010251998902588433,
+      "expectedMm": 0
+    },
+    {
+      "name": "Key seating 21",
+      "measuredMm": -0.000010251998902588433,
+      "expectedMm": 0
+    },
+    {
+      "name": "Key seating 22",
+      "measuredMm": -0.000010251998902588433,
+      "expectedMm": 0
+    },
+    {
+      "name": "Key seating 23",
+      "measuredMm": -0.000010251998902588433,
+      "expectedMm": 0
+    },
+    {
+      "name": "Key seating 24",
+      "measuredMm": -0.000010251998902588433,
+      "expectedMm": 0
+    },
+    {
+      "name": "Key seating 25",
+      "measuredMm": -0.000010251998902588433,
+      "expectedMm": 0
+    },
+    {
+      "name": "Key seating 26",
+      "measuredMm": -0.000010251998902588433,
+      "expectedMm": 0
+    },
+    {
+      "name": "Key seating 27",
+      "measuredMm": -0.000010251998902588433,
+      "expectedMm": 0
+    },
+    {
+      "name": "Key seating 28",
+      "measuredMm": -0.000010251998902588433,
+      "expectedMm": 0
+    },
+    {
+      "name": "Key seating 29",
+      "measuredMm": -0.000010251998902588433,
+      "expectedMm": 0
+    },
+    {
+      "name": "Key seating 30",
+      "measuredMm": -0.000010251998902588433,
+      "expectedMm": 0
+    },
+    {
+      "name": "Key seating 31",
+      "measuredMm": -0.000010251998902588433,
+      "expectedMm": 0
+    },
+    {
+      "name": "Key seating 32",
+      "measuredMm": -0.000010251998902588433,
+      "expectedMm": 0
+    },
+    {
+      "name": "Key seating 33",
+      "measuredMm": -0.000010251998902588433,
+      "expectedMm": 0
+    },
+    {
+      "name": "Key seating 34",
+      "measuredMm": -0.000010251998902588433,
+      "expectedMm": 0
+    },
+    {
+      "name": "Key seating 35",
+      "measuredMm": -0.000010251998902588433,
+      "expectedMm": 0
+    },
+    {
+      "name": "Key seating 36",
+      "measuredMm": -0.000010251998902588433,
+      "expectedMm": 0
+    },
+    {
+      "name": "Key seating 37",
+      "measuredMm": -0.000010251998902588433,
+      "expectedMm": 0
+    },
+    {
+      "name": "Key seating 38",
+      "measuredMm": -0.000010251998902588433,
+      "expectedMm": 0
+    },
+    {
+      "name": "Key seating 39",
+      "measuredMm": -0.000010251998902588433,
+      "expectedMm": 0
+    },
+    {
+      "name": "Key seating 40",
+      "measuredMm": -0.000010251998902588433,
+      "expectedMm": 0
+    },
+    {
+      "name": "Key seating 41",
+      "measuredMm": -0.000010251998902588433,
+      "expectedMm": 0
+    },
+    {
+      "name": "Key seating 42",
+      "measuredMm": -0.000010251998902588433,
+      "expectedMm": 0
+    },
+    {
+      "name": "Key seating 43",
+      "measuredMm": -0.000010251998902588433,
+      "expectedMm": 0
+    },
+    {
+      "name": "Key seating 44",
+      "measuredMm": -0.000010251998902588433,
+      "expectedMm": 0
+    },
+    {
+      "name": "Key seating 45",
+      "measuredMm": -0.000010251998902588433,
+      "expectedMm": 0
+    },
+    {
+      "name": "Key seating 46",
+      "measuredMm": -0.000010251998902588433,
+      "expectedMm": 0
+    },
+    {
+      "name": "Key seating 47",
+      "measuredMm": -0.000010251998902588433,
+      "expectedMm": 0
+    },
+    {
+      "name": "Space bar seating",
+      "measuredMm": -0.000010251998902588433,
+      "expectedMm": 0
+    },
+    {
+      "name": "pattachitra foot to table",
+      "measuredMm": -0.000010728836064515852,
+      "expectedMm": 0
+    },
+    {
+      "name": "pattachitra mat to frame",
+      "measuredMm": 0,
+      "expectedMm": 0
+    },
+    {
+      "name": "pattachitra example card to holder",
+      "measuredMm": -0.000008821487423114261,
+      "expectedMm": 0
+    },
+    {
+      "name": "pattachitra front retaining lip",
+      "measuredMm": 1.2616170734376778e-14,
+      "expectedMm": 0
+    },
+    {
+      "name": "pattachitra rear retaining lip",
+      "measuredMm": 0,
+      "expectedMm": 0
+    },
+    {
+      "name": "pattachitra post to foot -1",
+      "measuredMm": -0.000008821487429422348,
+      "expectedMm": 0
+    },
+    {
+      "name": "pattachitra spacer to post -1,65",
+      "measuredMm": 1.2616170734376778e-14,
+      "expectedMm": 0
+    },
+    {
+      "name": "pattachitra spacer to frame -1,65",
+      "measuredMm": 0,
+      "expectedMm": 0
+    },
+    {
+      "name": "pattachitra rear head to post -1,65",
+      "measuredMm": -1.1920918797546743e-8,
+      "expectedMm": 0
+    },
+    {
+      "name": "pattachitra spacer to post -1,110",
+      "measuredMm": 1.2616170734376778e-14,
+      "expectedMm": 0
+    },
+    {
+      "name": "pattachitra spacer to frame -1,110",
+      "measuredMm": 0,
+      "expectedMm": 0
+    },
+    {
+      "name": "pattachitra rear head to post -1,110",
+      "measuredMm": -1.1920918797546743e-8,
+      "expectedMm": 0
+    },
+    {
+      "name": "pattachitra post to foot 1",
+      "measuredMm": -0.000008821487429422348,
+      "expectedMm": 0
+    },
+    {
+      "name": "pattachitra spacer to post 1,65",
+      "measuredMm": 1.2616170734376778e-14,
+      "expectedMm": 0
+    },
+    {
+      "name": "pattachitra spacer to frame 1,65",
+      "measuredMm": 0,
+      "expectedMm": 0
+    },
+    {
+      "name": "pattachitra rear head to post 1,65",
+      "measuredMm": -1.1920918797546743e-8,
+      "expectedMm": 0
+    },
+    {
+      "name": "pattachitra spacer to post 1,110",
+      "measuredMm": 1.2616170734376778e-14,
+      "expectedMm": 0
+    },
+    {
+      "name": "pattachitra spacer to frame 1,110",
+      "measuredMm": 0,
+      "expectedMm": 0
+    },
+    {
+      "name": "pattachitra rear head to post 1,110",
+      "measuredMm": -1.1920918797546743e-8,
+      "expectedMm": 0
+    },
+    {
+      "name": "chandua foot to table",
+      "measuredMm": -0.000010728836064515852,
+      "expectedMm": 0
+    },
+    {
+      "name": "chandua mat to frame",
+      "measuredMm": 0,
+      "expectedMm": 0
+    },
+    {
+      "name": "chandua example card to holder",
+      "measuredMm": -0.000008821487423114261,
+      "expectedMm": 0
+    },
+    {
+      "name": "chandua front retaining lip",
+      "measuredMm": 1.2616170734376778e-14,
+      "expectedMm": 0
+    },
+    {
+      "name": "chandua rear retaining lip",
+      "measuredMm": 0,
+      "expectedMm": 0
+    },
+    {
+      "name": "chandua post to foot -1",
+      "measuredMm": -0.000008821487429422348,
+      "expectedMm": 0
+    },
+    {
+      "name": "chandua spacer to post -1,65",
+      "measuredMm": 1.2616170734376778e-14,
+      "expectedMm": 0
+    },
+    {
+      "name": "chandua spacer to frame -1,65",
+      "measuredMm": 0,
+      "expectedMm": 0
+    },
+    {
+      "name": "chandua rear head to post -1,65",
+      "measuredMm": -1.1920918797546743e-8,
+      "expectedMm": 0
+    },
+    {
+      "name": "chandua spacer to post -1,110",
+      "measuredMm": 1.2616170734376778e-14,
+      "expectedMm": 0
+    },
+    {
+      "name": "chandua spacer to frame -1,110",
+      "measuredMm": 0,
+      "expectedMm": 0
+    },
+    {
+      "name": "chandua rear head to post -1,110",
+      "measuredMm": -1.1920918797546743e-8,
+      "expectedMm": 0
+    },
+    {
+      "name": "chandua post to foot 1",
+      "measuredMm": -0.000008821487429422348,
+      "expectedMm": 0
+    },
+    {
+      "name": "chandua spacer to post 1,65",
+      "measuredMm": 1.2616170734376778e-14,
+      "expectedMm": 0
+    },
+    {
+      "name": "chandua spacer to frame 1,65",
+      "measuredMm": 0,
+      "expectedMm": 0
+    },
+    {
+      "name": "chandua rear head to post 1,65",
+      "measuredMm": -1.1920918797546743e-8,
+      "expectedMm": 0
+    },
+    {
+      "name": "chandua spacer to post 1,110",
+      "measuredMm": 1.2616170734376778e-14,
+      "expectedMm": 0
+    },
+    {
+      "name": "chandua spacer to frame 1,110",
+      "measuredMm": 0,
+      "expectedMm": 0
+    },
+    {
+      "name": "chandua rear head to post 1,110",
+      "measuredMm": -1.1920918797546743e-8,
+      "expectedMm": 0
+    },
+    {
+      "name": "tarakasi foot to table",
+      "measuredMm": -0.000010728836064515852,
+      "expectedMm": 0
+    },
+    {
+      "name": "tarakasi mat to frame",
+      "measuredMm": 0,
+      "expectedMm": 0
+    },
+    {
+      "name": "tarakasi example card to holder",
+      "measuredMm": -0.000008821487423114261,
+      "expectedMm": 0
+    },
+    {
+      "name": "tarakasi front retaining lip",
+      "measuredMm": 1.2616170734376778e-14,
+      "expectedMm": 0
+    },
+    {
+      "name": "tarakasi rear retaining lip",
+      "measuredMm": 0,
+      "expectedMm": 0
+    },
+    {
+      "name": "tarakasi post to foot -1",
+      "measuredMm": -0.000008821487429422348,
+      "expectedMm": 0
+    },
+    {
+      "name": "tarakasi spacer to post -1,65",
+      "measuredMm": 1.2616170734376778e-14,
+      "expectedMm": 0
+    },
+    {
+      "name": "tarakasi spacer to frame -1,65",
+      "measuredMm": 0,
+      "expectedMm": 0
+    },
+    {
+      "name": "tarakasi rear head to post -1,65",
+      "measuredMm": -1.1920918797546743e-8,
+      "expectedMm": 0
+    },
+    {
+      "name": "tarakasi spacer to post -1,110",
+      "measuredMm": 1.2616170734376778e-14,
+      "expectedMm": 0
+    },
+    {
+      "name": "tarakasi spacer to frame -1,110",
+      "measuredMm": 0,
+      "expectedMm": 0
+    },
+    {
+      "name": "tarakasi rear head to post -1,110",
+      "measuredMm": -1.1920918797546743e-8,
+      "expectedMm": 0
+    },
+    {
+      "name": "tarakasi post to foot 1",
+      "measuredMm": -0.000008821487429422348,
+      "expectedMm": 0
+    },
+    {
+      "name": "tarakasi spacer to post 1,65",
+      "measuredMm": 1.2616170734376778e-14,
+      "expectedMm": 0
+    },
+    {
+      "name": "tarakasi spacer to frame 1,65",
+      "measuredMm": 0,
+      "expectedMm": 0
+    },
+    {
+      "name": "tarakasi rear head to post 1,65",
+      "measuredMm": -1.1920918797546743e-8,
+      "expectedMm": 0
+    },
+    {
+      "name": "tarakasi spacer to post 1,110",
+      "measuredMm": 1.2616170734376778e-14,
+      "expectedMm": 0
+    },
+    {
+      "name": "tarakasi spacer to frame 1,110",
+      "measuredMm": 0,
+      "expectedMm": 0
+    },
+    {
+      "name": "tarakasi rear head to post 1,110",
+      "measuredMm": -1.1920918797546743e-8,
+      "expectedMm": 0
+    },
+    {
+      "name": "Socket pad backing -3.5",
+      "measuredMm": -0.000010007619859071907,
+      "expectedMm": 0
+    },
+    {
+      "name": "Plug pad backing -3.5",
+      "measuredMm": -0.000010006874798493017,
+      "expectedMm": 0
+    },
+    {
+      "name": "Socket pad backing -1.17",
+      "measuredMm": -0.000010007619859071907,
+      "expectedMm": 0
+    },
+    {
+      "name": "Plug pad backing -1.17",
+      "measuredMm": -0.000010006874798493017,
+      "expectedMm": 0
+    },
+    {
+      "name": "Socket pad backing 1.17",
+      "measuredMm": -0.000010007619859071907,
+      "expectedMm": 0
+    },
+    {
+      "name": "Plug pad backing 1.17",
+      "measuredMm": -0.000010006874798493017,
+      "expectedMm": 0
+    },
+    {
+      "name": "Socket pad backing 3.5",
+      "measuredMm": -0.000010007619859071907,
+      "expectedMm": 0
+    },
+    {
+      "name": "Plug pad backing 3.5",
+      "measuredMm": -0.000010006874798493017,
+      "expectedMm": 0
+    }
+  ],
+  "photos": [
+    {
+      "id": "pattachitra",
+      "planeRatio": 1.3333333333333335,
+      "imageRatio": 1.3333333333333333,
+      "colorSpace": "srgb"
+    },
+    {
+      "id": "chandua",
+      "planeRatio": 2,
+      "imageRatio": 2,
+      "colorSpace": "srgb"
+    },
+    {
+      "id": "tarakasi",
+      "planeRatio": 3.2,
+      "imageRatio": 3.2,
+      "colorSpace": "srgb"
+    }
+  ],
+  "clearances": {
+    "bottomMm": 0.6499899953603773,
+    "topMm": 0.6499899953603835,
+    "leftMm": 1.249989947676646,
+    "rightMm": 1.249989947676646
+  },
+  "contacts": [
+    {
+      "x": -3.5,
+      "gapMm": -0.000010000914339094244,
+      "overlapXmm": 0.7000100016594436,
+      "overlapZmm": 5.999999999999995
+    },
+    {
+      "x": -1.17,
+      "gapMm": -0.000010000914339094244,
+      "overlapXmm": 0.7000100016594436,
+      "overlapZmm": 5.999999999999995
+    },
+    {
+      "x": 1.17,
+      "gapMm": -0.000010000914339094244,
+      "overlapXmm": 0.7000100016594436,
+      "overlapZmm": 5.999999999999995
+    },
+    {
+      "x": 3.5,
+      "gapMm": -0.000010000914339094244,
+      "overlapXmm": 0.7000100016594436,
+      "overlapZmm": 5.999999999999995
+    }
+  ],
+  "cordSweep": {
+    "poses": 81,
+    "samplesPerPose": 385,
+    "minimumBoundingSurfaceGapMm": 5.599994277954087,
+    "nearest": "tb-table-top",
+    "progress": 0.5375,
+    "scope": "Circular cable envelope against conservative actual other-mesh bounds; own prepared connectors excluded."
+  },
+  "assemblySweep": {
+    "minimumTableGapMm": -0.000010728836064515852,
+    "separations": [
+      {
+        "a": "terminal",
+        "b": "keyboard",
+        "horizontalSeparationMm": 90
+      },
+      {
+        "a": "terminal",
+        "b": "pattachitra",
+        "horizontalSeparationMm": 116.99999237060548
+      },
+      {
+        "a": "terminal",
+        "b": "chandua",
+        "horizontalSeparationMm": 306.99999237060547
+      },
+      {
+        "a": "terminal",
+        "b": "tarakasi",
+        "horizontalSeparationMm": 496.99999237060547
+      },
+      {
+        "a": "keyboard",
+        "b": "pattachitra",
+        "horizontalSeparationMm": 125.99998474121091
+      },
+      {
+        "a": "keyboard",
+        "b": "chandua",
+        "horizontalSeparationMm": 315.99998474121094
+      },
+      {
+        "a": "keyboard",
+        "b": "tarakasi",
+        "horizontalSeparationMm": 505.999984741211
+      },
+      {
+        "a": "pattachitra",
+        "b": "chandua",
+        "horizontalSeparationMm": 31.999984741210938
+      },
+      {
+        "a": "pattachitra",
+        "b": "tarakasi",
+        "horizontalSeparationMm": 221.99998474121094
+      },
+      {
+        "a": "chandua",
+        "b": "tarakasi",
+        "horizontalSeparationMm": 31.999984741210927
+      }
+    ],
+    "scope": "Vertical-only fixture paths: positive X/Z separation of actual rendered group bounds prevents inter-fixture contact regardless of lift."
+  }
+}

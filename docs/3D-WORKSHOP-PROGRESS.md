@@ -3328,3 +3328,9 @@ Added the shared explainPhrase API and a memoized student result trace: actual n
 Eleven tests and focused strict TypeScript pass, including the public five-stage wrapper’s import graph. Native desktop and final 390×844 checks validate all five explanations, actual surface controls and the extended JSON download. The final phone run also verifies 120-character and unsupported-script input, no horizontal overflow, no external or failed asset requests, interrupted departure, retained results and reset. The mixed-result decision render was reviewed. Exact scope and remaining fitting/release gates are in docs/qa/toshali-bench-checkpoint.md.
 
 Directory-51 remains unregistered; totals remain 97/150 Phase 1 with 53 pending and 61 unpublished Phase 2 guides. Next: physical seating/contact/clearance checks and final integrated release work.
+
+### Toshali prepared-fixture and cable checks (private)
+
+Added four keyboard feet, key legends, retained example-card holders and rear frame fixings. Extracted the 260 mm cable route for 81-pose length/endpoint/table checks. All twelve tests and focused strict TypeScript pass. Native actual-geometry checks pass 128 seating faces, four keyboard pad contacts and shell clearances, photo aspect/sRGB, sampled cable-to-body clearance (minimum about 5.600 mm) and separated vertical fixture paths. Final phone interactions, explanations, exports, interruption/retention/reset and offline assets pass. Details and actual measurements are in docs/qa/toshali-bench-checkpoint.md and toshali-fixture-fit.json.
+
+Directory-51 is still unregistered at this checkpoint. Public count stays 97/150, with 53 pending and 61 Phase 2 unpublished. Next: public six-stage/compiled release gates.
