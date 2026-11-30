@@ -1,0 +1,320 @@
+{
+  "checks": [
+    {
+      "name": "House floor / base",
+      "measured": -0.000010251998900564588,
+      "expected": 0
+    },
+    {
+      "name": "Breadboard / house floor",
+      "measured": -0.000005030632018510062,
+      "expected": 0
+    },
+    {
+      "name": "Phone / base",
+      "measured": -0.000010490417479714723,
+      "expected": 0
+    },
+    {
+      "name": "Uno standoff 0 / base",
+      "measured": -0.000005149841308602077,
+      "expected": 0
+    },
+    {
+      "name": "Uno PCB / standoff 0",
+      "measured": 9.536743217353205e-8,
+      "expected": 0
+    },
+    {
+      "name": "Uno standoff 1 / base",
+      "measured": -0.000005149841308602077,
+      "expected": 0
+    },
+    {
+      "name": "Uno PCB / standoff 1",
+      "measured": 9.536743217353205e-8,
+      "expected": 0
+    },
+    {
+      "name": "Uno standoff 2 / base",
+      "measured": -0.000005149841308602077,
+      "expected": 0
+    },
+    {
+      "name": "Uno PCB / standoff 2",
+      "measured": 9.536743217353205e-8,
+      "expected": 0
+    },
+    {
+      "name": "Uno standoff 3 / base",
+      "measured": -0.000005149841308602077,
+      "expected": 0
+    },
+    {
+      "name": "Uno PCB / standoff 3",
+      "measured": 9.536743217353205e-8,
+      "expected": 0
+    },
+    {
+      "name": "Radio support / base",
+      "measured": -0.000010395050048748558,
+      "expected": 0
+    },
+    {
+      "name": "Radio PCB / support",
+      "measured": -0.000005149841308060843,
+      "expected": 0
+    },
+    {
+      "name": "vin tip 0",
+      "measured": 0,
+      "expected": 0
+    },
+    {
+      "name": "vin tip 1",
+      "measured": 1.4210854715202004e-14,
+      "expected": 0
+    },
+    {
+      "name": "ground tip 0",
+      "measured": 0,
+      "expected": 0
+    },
+    {
+      "name": "ground tip 1",
+      "measured": 0,
+      "expected": 0
+    },
+    {
+      "name": "txo tip 0",
+      "measured": 0,
+      "expected": 0
+    },
+    {
+      "name": "txo tip 1",
+      "measured": 3.552713678800501e-15,
+      "expected": 0
+    },
+    {
+      "name": "rxi tip 0",
+      "measured": 0,
+      "expected": 0
+    },
+    {
+      "name": "rxi tip 1",
+      "measured": 7.105427357601002e-15,
+      "expected": 0
+    },
+    {
+      "name": "cts tip 0",
+      "measured": 0,
+      "expected": 0
+    },
+    {
+      "name": "cts tip 1",
+      "measured": 0,
+      "expected": 0
+    },
+    {
+      "name": "rts tip 0",
+      "measured": 0,
+      "expected": 0
+    },
+    {
+      "name": "rts tip 1",
+      "measured": 1.0658141036401503e-14,
+      "expected": 0
+    },
+    {
+      "name": "room-feed tip 0",
+      "measured": 0,
+      "expected": 0
+    },
+    {
+      "name": "room-feed tip 1",
+      "measured": 7.944109290391274e-15,
+      "expected": 0
+    },
+    {
+      "name": "room-link tip 0",
+      "measured": 0,
+      "expected": 0
+    },
+    {
+      "name": "room-link tip 1",
+      "measured": 3.552713678800501e-15,
+      "expected": 0
+    },
+    {
+      "name": "room-return tip 0",
+      "measured": 0,
+      "expected": 0
+    },
+    {
+      "name": "room-return tip 1",
+      "measured": 3.552713678800501e-15,
+      "expected": 0
+    },
+    {
+      "name": "porch-feed tip 0",
+      "measured": 0,
+      "expected": 0
+    },
+    {
+      "name": "porch-feed tip 1",
+      "measured": 7.105427357601002e-15,
+      "expected": 0
+    },
+    {
+      "name": "porch-link tip 0",
+      "measured": 0,
+      "expected": 0
+    },
+    {
+      "name": "porch-link tip 1",
+      "measured": 1.4210854715202004e-14,
+      "expected": 0
+    },
+    {
+      "name": "porch-return tip 0",
+      "measured": 0,
+      "expected": 0
+    },
+    {
+      "name": "porch-return tip 1",
+      "measured": 1.4210854715202004e-14,
+      "expected": 0
+    },
+    {
+      "name": "ground-bus tip 0",
+      "measured": 0,
+      "expected": 0
+    },
+    {
+      "name": "ground-bus tip 1",
+      "measured": 3.552713678800501e-15,
+      "expected": 0
+    }
+  ],
+  "female": [
+    {
+      "id": "vin",
+      "boreLeft": 0.3164949865390909,
+      "boreRight": 0.3164949865390696,
+      "boreFront": 0.3166666535039582,
+      "boreBack": 0.3166666535039866,
+      "bodyGap": -0.00017162859439956435,
+      "leftContactGap": -0.003505002434039284,
+      "rightContactGap": -0.0035050024340606,
+      "contactOverlapY": 2.500171426932015
+    },
+    {
+      "id": "ground",
+      "boreLeft": 0.3164949865390838,
+      "boreRight": 0.3164949865390838,
+      "boreFront": 0.3166666535039866,
+      "boreBack": 0.3166666535039724,
+      "bodyGap": -0.00017162859439956435,
+      "leftContactGap": -0.0035050024340463892,
+      "rightContactGap": -0.0035050024340463892,
+      "contactOverlapY": 2.500171426932015
+    },
+    {
+      "id": "txo",
+      "boreLeft": 0.3164949865390838,
+      "boreRight": 0.3164949865390838,
+      "boreFront": 0.3166666535039582,
+      "boreBack": 0.3166666535039866,
+      "bodyGap": -0.00017162859439956435,
+      "leftContactGap": -0.0035050024340463892,
+      "rightContactGap": -0.0035050024340463892,
+      "contactOverlapY": 2.500171426932015
+    },
+    {
+      "id": "rxi",
+      "boreLeft": 0.3164949865390696,
+      "boreRight": 0.316494986539098,
+      "boreFront": 0.3166666535039866,
+      "boreBack": 0.3166666535039724,
+      "bodyGap": -0.00017162859439956435,
+      "leftContactGap": -0.0035050024340677055,
+      "rightContactGap": -0.0035050024340321784,
+      "contactOverlapY": 2.500171426932015
+    },
+    {
+      "id": "cts",
+      "boreLeft": 0.316494986539098,
+      "boreRight": 0.3164949865390696,
+      "boreFront": 0.3166666535039582,
+      "boreBack": 0.3166666535039866,
+      "bodyGap": -0.00017162859439956435,
+      "leftContactGap": -0.003505002434039284,
+      "rightContactGap": -0.0035050024340606,
+      "contactOverlapY": 2.500171426932015
+    },
+    {
+      "id": "rts",
+      "boreLeft": 0.3164949865390767,
+      "boreRight": 0.3164949865390909,
+      "boreFront": 0.3166666535039866,
+      "boreBack": 0.3166666535039724,
+      "bodyGap": -0.00017162859439956435,
+      "leftContactGap": -0.0035050024340606,
+      "rightContactGap": -0.003505002434039284,
+      "contactOverlapY": 2.500171426932015
+    }
+  ],
+  "sockets": [
+    {
+      "hole": "A5",
+      "x": -7.629395781805215e-8,
+      "z": -2.670288097306184e-7,
+      "mouthDepth": 1.5
+    },
+    {
+      "hole": "A9",
+      "x": -2.2888183792701966e-7,
+      "z": -2.670288097306184e-7,
+      "mouthDepth": 1.5
+    },
+    {
+      "hole": "E13",
+      "x": 9.536742595628311e-8,
+      "z": 5.7220461258111754e-8,
+      "mouthDepth": 1.5
+    },
+    {
+      "hole": "E14",
+      "x": 5.7220461258111754e-8,
+      "z": 5.7220461258111754e-8,
+      "mouthDepth": 1.5
+    },
+    {
+      "hole": "A17",
+      "x": -5.722047546896647e-8,
+      "z": -2.670288097306184e-7,
+      "mouthDepth": 1.5
+    },
+    {
+      "hole": "A21",
+      "x": 2.670288097306184e-7,
+      "z": -2.670288097306184e-7,
+      "mouthDepth": 1.5
+    },
+    {
+      "hole": "E25",
+      "x": -8.392333938900265e-7,
+      "z": 5.7220461258111754e-8,
+      "mouthDepth": 1.5
+    },
+    {
+      "hole": "E26",
+      "x": 7.629394360719743e-8,
+      "z": 5.7220461258111754e-8,
+      "mouthDepth": 1.5
+    }
+  ],
+  "mountCount": 4,
+  "wallSampleCount": 102869,
+  "penetrations": []
+}

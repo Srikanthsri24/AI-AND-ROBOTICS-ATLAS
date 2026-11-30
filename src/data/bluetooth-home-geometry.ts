@@ -22,7 +22,7 @@ export const homeLeads:HomeLead[]=[
  {id:'rts',label:'RTS to D5',from:homeRadioPoint('RTS'),to:homeUnoPoint('D5'),color:'#67a28f',explanation:'Uno waits while radio RTS is HIGH. LOW permits the next reply byte.',lane:-108},
  ...homeLampSpecs.flatMap((lamp,i):HomeLead[]=>[
  {id:(lamp.id+'-feed') as HomeWire,label:`D${6+i} to ${lamp.feed}`,from:homeUnoPoint('D'+(6+i)),to:homeHole(lamp.feed),color:i?'#ce975f':'#b89b4c',explanation:`D${6+i} drives only the ${lamp.id} circuit through its own 220 ohm resistor.`,lane:35+i*8},
- {id:(lamp.id+'-link') as HomeWire,label:lamp.link.join(' to '),from:homeHole(lamp.link[0]),to:homeHole(lamp.link[1]),color:i?'#cd8c59':'#d3b651',explanation:`The resistor output strip connects to the ${lamp.id} LED anode strip.`,lane:-83-i*5},
+ {id:(lamp.id+'-link') as HomeWire,label:lamp.link.join(' to '),from:homeHole(lamp.link[0]),to:homeHole(lamp.link[1]),color:i?'#cd8c59':'#d3b651',explanation:`The resistor output strip connects to the ${lamp.id} LED anode strip.`,lane:-35-i*4},
  {id:(lamp.id+'-return') as HomeWire,label:lamp.back+' to GND bus',from:homeHole(lamp.back),to:homeGround(lamp.rail),color:'#424b60',explanation:`The ${lamp.id} cathode returns to the common ground rail, completing its series path.`,lane:10+i*6}]),
  {id:'ground-bus',label:'Uno GND to front GND rail',from:homeUnoPoint('GND-D'),to:homeGround(0),color:'#343d51',explanation:'The front ground bus joins both LED returns to Uno GND. Other rails are unused.',lane:53}
 ];
