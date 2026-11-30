@@ -3,7 +3,7 @@
   "status": "in-progress-private-guided-station",
   "publishedWorkshop": false,
   "scope": "ESP32-CAM / Adafruit MPU-6050 hinged tilt-snapshot bench. The original five-stage public guide/demo remains unchanged while the new workshop is incomplete.",
-  "verifiedTests": 31,
+  "verifiedTests": 33,
   "verified": [
     "Five reference-runtime tests cover 250 ms boot calibration, immediate first 100 ms-loop sample, float32 atan2/remainder/filter arithmetic, relative calibration, positive/negative capture thresholds, one-shot latching, return-to-rearm, invalid IMU frames, initialization latching, frame faults, power interruption and sparse/dense time agreement.",
     "Compiled and executed the unchanged downloadable tilt_snapshot.ino with deterministic Arduino, camera and base64 adapters. Exact serial rows and final calibration/filter/latch state agree with the browser reference across ten scenarios: normal positive/negative captures, nonzero calibration, wraparound, three capture failures, three startup faults and a physical 20\u00b0/20.1\u00b0 filter-boundary trial. Every capture first discards the queued frame; all non-null frame buffers are returned.",
@@ -25,7 +25,8 @@
     "Conservative serial pacing uses actual rendered JPEG size, base64 padding, prefix, CRLF and 115200/8N1 wire time. Sampling pauses, physical motion continues, reception waits for completion, host interruption invalidates the file and reconnect does not replay it. Timing, dense/sparse, fault/reset and native full-sequence tests pass.",
     "The private trial is now a reusable TiltSnapshotWorkshop component with Connect/Program/Experiment stages, per-lead why/how/check instructions, direct part inspector, actual capture gallery, diagnostics and responsive Atlas-themed styling. Desktop/mobile navigation, no horizontal overflow at 390 px and unprepared demo guards pass; screenshots reviewed. Not registered publicly.",
     "Native guided-station test now also verifies actual surface clicks, highlights and visible matching labels for all eleven wire owners plus the supply, ground tie and programmer cradle. Dedicated programmer/supply/ground views and per-lead source/destination focus actions pass desktop/mobile layout checks.",
-    "Authored USB host and actual-state data cable are now integrated. Native checks verify host/cable actual-part selection/highlight/labels, a real bored USB-A edge opening and cable disappearance/reappearance with receiver disconnect/reconnect. Host close-up and mobile layouts pass."
+    "Authored USB host and actual-state data cable are now integrated. Native checks verify host/cable actual-part selection/highlight/labels, a real bored USB-A edge opening and cable disappearance/reappearance with receiver disconnect/reconnect. Host close-up and mobile layouts pass.",
+    "Authored ribbon seating and locking-bar motion now replace logical-only camera-seat controls. Native tests verify in-flight disconnected/power-off state, actual in-plane head movement/open latch, final fitted transforms, all 41 board part interactions and sampled ribbon/card-shell, head and bar/floor clearance. Existing guide source rating aligned to regulated 5 V / at least 2 A."
   ],
   "sources": {
     "manifest": "asset-sources/tilt-snapshot/sources.json",
@@ -38,14 +39,13 @@
     "The manufacturer dimension drawing says 40 mm carrier length while the specification text says 40.5 mm. The model follows the drawing. Package footprints/heights, drill diameters, FPC/lens geometry and hardware clearances are authored estimates, not manufacturer CAD or manufacturing tolerances.",
     "The prepared trial derives a quasi-static gravity reading from the actual modeled sensor axes. Vibration, rotational/linear acceleration, exposure, physical loads and UART buffering/backpressure are not emulated. The control logic remains matched to the unchanged firmware under its deterministic reference adapters.",
     "The private trial now renders and downloads actual scene-camera JPEGs and verifies their pixels/receiver decoding. Browser JPEG quality .82 and the authored 55\u00b0 field of view are not bit-identical OV2640 optics/encoding. Conservative wire-time pacing and guarded setup are implemented in the private station; physical FIFO/exposure/host timing are not emulated.",
-    "The existing public guide mentions a 1 A supply. DFRobot guidance specifies 5 V 2 A; align the final workshop and public instructions before release.",
     "The private exploded camera view moves the flex/head away for contact inspection. It does not claim a validated assembly trajectory or flexible-body physics.",
     "Mechanical dimensions, clamp hardware, pointer/stop shapes and kinematic easing are authored teaching geometry, not a tested manufactured fixture, force/torque solver or print-ready kit. Integral ears belong to the prepared deck. Radial set-screw/thread details are reference envelopes rather than a full thread engagement model."
   ],
   "remaining": [
-    "Implement mechanical and camera FFC seating/latch assembly animations; current camera seating is a logical toggle and the rig starts mechanically prepared.",
+    "Implement mechanical rig assembly animations; the ribbon/latch and jumper lessons now animate, but the mechanical rig starts prepared.",
     "Refine station and cable realism, and verify all station part/wire selection labels and connector seating through movement. Sampled centreline checks do not prove full tube-radius/contact clearance.",
-    "Align the public guide supply rating with manufacturer 5 V / 2 A guidance, integrate the complete guided workshop into the sixth route, and verify all six public stages, mobile runtime, production build and frozen-cohort inventory before registration."
+    "Integrate the complete guided workshop into the sixth route, and verify all six public stages, mobile runtime, production build and frozen-cohort inventory before registration."
   ],
   "reproduce": [
     "node --test tests/tilt-snapshot-*.test.mjs",
@@ -69,5 +69,5 @@
     "imuContent": "Reuse source-based Adafruit MPU6050 geometry with project-specific explanations. Its existing balancing metadata mentions Uno 5 V/A4/A5 and gyro control; those explanations do not apply here. This project uses ESP32 3.3 V, GPIO13/14 and accelerometer X/Z only.",
     "capturePipeline": "The current kernel tests only sketch control logic with instantaneous reference IO. Before the complete demo, resolve actual camera-render requests, enforce the 32768-byte JPEG bound, model/document serial transfer and blocking consistently, and add a saved file only after the actual image/receiver path completes. Holding a failed or successful capture must not create repeated files."
   },
-  "verifiedTestsNote": "node --test --test-timeout=20000 tests/tilt*.test.mjs: 31 passed, zero failed for this private guided UI checkpoint."
+  "verifiedTestsNote": "node --test --test-timeout=20000 tests/tilt*.test.mjs: 33 passed, zero failed after camera ribbon insertion."
 }

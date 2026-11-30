@@ -9,7 +9,7 @@ export const tiltCamera: Build = {
     ['AI Thinker ESP32-CAM with OV2640', '1', 'Reads the IMU and captures a JPEG from the ribbon-connected camera. Use the AI Thinker pin layout.'],
     ['Adafruit MPU-6050 IMU', '1', 'Measures the gravity components on the X and Z axes once the platform settles. Use fitted headers or solder the header with instructor help.'],
     ['FTDI Friend USB-to-serial adapter', '1', 'Uploads the firmware and relays readings and JPEGs to the computer. Keep its logic at 3.3 V.'],
-    ['Regulated 5 V supply and adapter', '1 each', 'Power the ESP32-CAM at its 5 V pin from a regulated 5 V supply rated for at least 1 A. Match polarity at the terminal adapter.'],
+    ['Regulated 5 V supply and adapter', '1 each', 'Power the ESP32-CAM at its 5 V pin from a regulated 5 V supply rated for at least 2 A. Match polarity at the terminal adapter.'],
     ['Breadboard and jumper wires', '1 set', 'Join power grounds and carry I²C and serial signals. Add slack for the tilt platform.'],
   ],
   assembly: [
