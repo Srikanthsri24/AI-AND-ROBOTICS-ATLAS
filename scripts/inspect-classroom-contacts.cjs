@@ -1,6 +1,7 @@
 const{chromium}=require('playwright'),assert=require('node:assert/strict');
 (async()=>{const browser=await chromium.launch({channel:'chrome',args:['--enable-unsafe-swiftshader','--disable-crash-reporter']});try{
  const p=await browser.newPage({viewport:{width:1500,height:1100}}),errors=[];p.on('pageerror',e=>errors.push(e.message));await p.goto('http://127.0.0.1:5190/scripts/fixtures/classroom-workshop.html');await p.waitForFunction(()=>window.__classroomWorkshop?.root?.parent);
+ let placed=0;for(const id of['switch','range','route']){await p.getByRole('button',{name:'Place: '+id+' station',exact:true}).click();await p.waitForFunction(n=>window.__classroomWorkshop.state.fitted.length===n&&!window.__classroomWorkshop.state.motion,++placed);}await require('./lib/classroom-assembly.cjs')(p);
  const fit=await p.evaluate(async()=>{
  const{Box3,Matrix4,Vector3}=await import('/node_modules/three/build/three.module.js'),{classContact,classRailPoint,classBreadboardAt,classBoardTieId}=await import('/src/data/classroom-circuit.ts'),s=window.__classroomWorkshop;s.root.updateWorldMatrix(true,true);
  const tests=[

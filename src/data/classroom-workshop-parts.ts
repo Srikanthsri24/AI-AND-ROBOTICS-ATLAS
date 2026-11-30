@@ -17,7 +17,9 @@ export const classroomParts=[
  ['class-resistor','220 Ω series resistor','Red, red, brown, gold bands identify the teaching resistor.','The resistor is in series with the LED, not across the supply.'],
  ['class-switch-d2','D2 input jumper','Connects the first Uno D2 socket to B24 and the switch leg at E24.','The opposite switch pair at F24/F26 returns through J24 to the front GND bus.'],
  ['class-switch-d9','D9 output jumper','D9 enters B11. The resistor leads enter A11 and A15; the LED anode enters E15.','A11/B11 and A15/E15 are different five-contact strips, so the resistor remains in series.'],
- ['class-switch-return','Common ground and LED return','The Uno GND, B16 LED-cathode return and J24 switch return use three different sockets of the front GND bus.','This closes both low-voltage reference paths.'],
+ ['class-uno-ground','Uno ground supply jumper','Connects the first Uno GND to the first socket of the front blue bus.','The blue stripe is not grounded until this jumper is fitted.'],
+ ['class-led-ground','LED cathode return jumper','Connects B16 to front ground-bus socket 19.','B16 shares the same five-hole strip as the LED cathode at E16.'],
+ ['class-button-ground','Switch return jumper','Connects J24 to front ground-bus socket 24.','J24 shares the opposite switch pair at F24/F26, allowing the D2 input to reach ground when pressed.'],
  ['class-sonar-support','Sensor support','The prepared upright keeps the two acoustic faces level and facing the card.','The 25 and 60 cm marks start at the front face of the transducers.'],
  ['class-target','Movable flat card and stand','A wide perpendicular card provides the prepared reflector.','Move it to a mark, then measure; movement alone is not evidence.'],
  ['class-ruler','Centimetre ruler and distance marks','The two labelled trial positions are 25 and 60 cm from the transducer face.','Compare return-pulse durations; farther readings take longer.'],
@@ -31,5 +33,8 @@ export const classroomParts=[
  ['class-goal','Goal marker','The route finishes at row 3, column 4.','Reaching this square records route evidence; explaining the sequence remains the learner’s task.'],
  ].map(([id,label,description,connection])=>({id,label,description,connection})),
  ...[['sonar-pcb','HC-SR04 circuit board'],['sonar-transmitter','Ultrasonic transmitter'],['sonar-receiver','Ultrasonic receiver'],['sonar-controller','Timing electronics'],['sonar-vcc','VCC contact → 5 V'],['sonar-trigger','TRIG contact → D5'],['sonar-echo','ECHO contact → D6'],['sonar-ground','GND contact → GND']].map(([id,label])=>({id:'cr-'+id,label,description:'The prepared HC-SR04 belongs to the second Uno measurement station.',connection:'D5 triggers the burst; D6 measures the high ECHO pulse. Distance is pulse duration × 0.01715, displayed with one decimal. A timeout is No echo, never zero distance.'})),
- ...[['vcc','5 V supply'],['trigger','D5 trigger'],['echo','D6 echo'],['ground','Ground return']].map(([id,label])=>({id:'class-range-'+id,label:label+' jumper',description:'Two routed jumpers use separate holes of one dedicated breadboard strip to link this signal between the second Uno and HC-SR04.',connection:'The second Uno uses 5 V / GND / D5 / D6. These assignments are specific to classroom_range.ino.'})),
+ ...[['vcc','5 V supply',5,'5 V','VCC'],['trigger','D5 trigger',11,'D5','TRIG'],['echo','D6 echo',17,'D6','ECHO'],['ground','Ground return',23,'GND','GND']].flatMap(([id,label,column,uno,sensor])=>[
+ {id:'class-range-'+id+'-source',label:label+' · Uno-to-board jumper',description:'One physical male-to-male jumper connects the second Uno '+uno+' to B'+column+'.',connection:'B'+column+' shares a strip with D'+column+'. This is the source half of the '+sensor+' connection.'},
+ {id:'class-range-'+id+'-sensor',label:label+' · board-to-sensor jumper',description:'A separate male-to-female jumper connects D'+column+' to the sensor '+sensor+' pin.',connection:'Raise the hollow female housing onto the labelled sensor pin, then seat the board end in D'+column+'. The two plugs and flexible lead form this one jumper.'}
+ ]),
 ];

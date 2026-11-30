@@ -27,3 +27,5 @@ Whole switch/range/route and contact-interior renders were inspected. These chec
 ## Before publication
 
 Still required: learner-driven individual component/wire assembly and power-off preparation; further sensor mounting and USB contact/mating checks; explicit missing-echo fault presentation; complete six-stage integration and learner guidance; full application TypeScript/build and independent compiled desktop/phone flows. Separate LED polarity and switch contact-pair callouts can accompany those assembly steps. The new physical contact models are prepared references until that sequence is complete. No public registration, production build or deployment is included in this checkpoint.
+
+Subsequent assembly checkpoint: learner-driven eighteen-step placement, independent wire owners, assembly/power guards, staged moving labels and cancellation are implemented and documented in `classroom-assembly-checkpoint.md`. The previous remaining-work list above is historical; the current release gates are in the newer report.

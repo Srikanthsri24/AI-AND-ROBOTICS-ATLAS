@@ -1,3 +1,4 @@
+import{classAssemblyPoses}from'../data/classroom-assembly';
 import CircuitParts from'./ClassroomCircuitParts';
 import ClassroomUsbParts from'./ClassroomUsbParts';
 import unoLayout from'../data/uno-r3-board-layout.json';
@@ -13,6 +14,7 @@ type P=[number,number,number];const font=new URL('./fonts/NotoSans-Regular.ttf',
 export default function ClassroomWorkshopModel({state,selected,choose,cutaway=false}:{state:ClassroomWorkshop;selected:string;choose:(id:string)=>void;cutaway?:boolean}){
  const supportShape=useMemo(()=>{const shape=new Shape();shape.absarc(0,0,3,0,Math.PI*2,false);const h=new Path();h.absarc(0,0,1.6,0,Math.PI*2,true);shape.holes.push(h);return shape;},[]);
  const progress=classroomProgress(state),rover=classroomRoverPose(state),pulse=classroomPulse(state),target=classroomTargetCm(state),top=720;
+ const assembly=useMemo(()=>classAssemblyPoses(state),[state.assembled,state.motion?.kind==='assemble'?state.motion.id:null,state.motion?.kind==='assemble'?progress:0]);
  const colour=(id:string,c:string)=>selected===id?'#c4a2ff':c,mat=(id:string,c:string,metal=0)=><meshStandardMaterial color={colour(id,c)} roughness={metal?.3:.68} metalness={metal}/>;
  const part=(id:string,children:ReactNode)=><group key={id} name={id} userData={{partId:id}} onClick={e=>{e.stopPropagation();choose(id)}}>{children}</group>;
  const box=(id:string,name:string,at:P,size:P,c:string,metal=0)=><RoundedBox key={name} name={name} position={at} args={size} radius={Math.min(...size)/8} smoothness={2} castShadow receiveShadow>{mat(id,c,metal)}</RoundedBox>;
@@ -29,13 +31,13 @@ export default function ClassroomWorkshopModel({state,selected,choose,cutaway=fa
  {t.id!=='route'&&<ClassroomUsbParts state={state} station={t.id as 'switch'|'range'} selected={selected} choose={choose}/>}
  {t.id==='switch'&&<>
  <group scale={50}>{board('cs-',[-70/50,10/50,-70/50])}</group>
- <CircuitParts bench="switch" closed={classroomContact(state)} buttonTravel={classroomButtonTravel(state)} powered={state.powered.includes('switch')} selected={selected} choose={choose} cutaway={cutaway}/>
+ <CircuitParts assembly={assembly} bench="switch" closed={classroomContact(state)} buttonTravel={classroomButtonTravel(state)} powered={state.powered.includes('switch')} selected={selected} choose={choose} cutaway={cutaway}/>
  </>}
  {t.id==='range'&&<>
  <group scale={50}>{board('cr-',[-110/50,10/50,-250/50])}</group>
  {part('class-sonar-support',<>{box('class-sonar-support','class-sonar-foot',[0,3,-307],[65,6,45],'#69597a')}{[-20,20].map(x=>box('class-sonar-support','class-sonar-upright-'+x,[x,27,-305],[5,42,5],'#7f8495',.6))}</>)}
  <group name="class-sonar-placement" position={[0,45,-300]}><Sonar selected={selected} select={choose} partPrefix="cr-" cpuGlyphs/></group>
- <CircuitParts bench="range" selected={selected} choose={choose} cutaway={cutaway}/>
+ <CircuitParts assembly={assembly} bench="range" selected={selected} choose={choose} cutaway={cutaway}/>
  {part('class-ruler',<>{box('class-ruler','class-metric-rule',[65,.5,23.18],[18,1,620],'#d4c4a2')}{Array.from({length:61},(_,i)=><group key={i} position={[65,1.1,-286.82+i*10]}>{box('class-ruler','class-rule-tick-'+i,[0,0,0],[i%5===0?15:8,.15,.5],'#5d5363')}{[0,25,60].includes(i)&&text(i+' cm',[18,0,0],5,40,true,'#5d4567')}</group>)}</>)}
  {part('class-target',<group name="class-target-placement" position={[0,0,-286.82+target*10]}>{box('class-target','class-target-card',[0,49,1],[90,90,2],'#e0d2b4')}{box('class-target','class-target-foot',[0,2,15],[100,4,35],'#6e7181',.4)}<group rotation={[0,Math.PI,0]}>{text(target.toFixed(1)+' cm',[0,78,.1],7,85,false,'#56485d')}</group>{text(target.toFixed(1)+' cm',[0,78,2.1],7,85,false,'#56485d')}</group>)}
  {pulse&&part('class-pulse',<mesh name="class-sound-marker" position={[0,45,-286.82+pulse.distanceCm*10]}><sphereGeometry args={[5,24,16]}/>{mat('class-pulse',pulse.returning?'#b38cce':'#79b9ca')}</mesh>)}
