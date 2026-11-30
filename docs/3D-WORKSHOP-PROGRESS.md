@@ -3176,3 +3176,16 @@ Still private/unregistered: complete learner-facing assembly layout, captioned l
 Combined-world native replay passes, including concurrent expected fields, independent target outcomes, power-off recovery and no browser errors. The actual bench render was reviewed. Full strict TypeScript is still running.
 
 Combined-world checkpoint: full strict project TypeScript, all 51 detection tests and frozen-cohort inventory audit pass. Both final native motion and combined-world replays pass. No workshop registration, production build or deployment was made.
+
+
+### Detection learner guide and captioned workshop (private, 2026-11-30)
+
+Added 26 project-specific assembly instructions tied to the exact guarded world actions: five radar fits, four Uno/reader fits, three sonar fits, the keyed radar harness, nine leads, wiring check, two USB ends and sketch start. Each step explains what to do, why it matters and the visible expected result. The default v1.3 PN532 I²C selector state and reserved pins are explicit; the mini-board is explained as separate five-hole ties rather than continuous rails.
+
+The new private workshop UI has a 3D stage with camera presets, actual-part inspector, readable Atlas-purple controls, grouped step navigation, fresh three-field results, physical target experiments and a historical serial table. Program & test explains Arduino C++, IDE/library/board/port/upload steps, 115200 baud and the complete downloadable local sketch. A captioned build drives the same actual assembly actions and physical targets; pause, speed and return-to-practice controls preserve the student's own build.
+
+Three new guide/lesson tests pass, including every guarded assembly action, full captioned build, independent sensor outcomes, physical power shutdown and sparse/dense replay. All 54 detection tests pass. Desktop loose-kit layout was reviewed. Native learner UI and full project TypeScript are running. Workshop remains private and unregistered: Phase 1 is still 90/150, with 60 awaiting workshops; Phase 2 remains 61 unpublished.
+
+Native learner UI passes all 26 actions, independent fresh results, complete local sketch/download, visible captioned fitting, pause stability and exact restoration of practice hardware. The initial test request URL was corrected to resolve the actual anchor URL. Mobile at 390 px has no horizontal page overflow; the primary action has white text on Atlas purple and a 57 px tap height. Built desktop and mobile stage renders were reviewed. Full strict project TypeScript also passes. Complete native captioned replay is running.
+
+Complete native captioned lesson replay passes: actual controller inspection and connection explanation, visible support fitting, full assembly and sketch start, independent target experiments, physical USB power shutdown, and restoration of the original prepared practice hardware. The 147.4-second authored lesson has 67 caption/action events; the caption render was reviewed. All 54 detection tests, full strict TypeScript and whitespace checks pass. Public six-stage integration, route/mobile/runtime and production-build verification remain pending before registration. No production build, registration or deployment was made for this private UI checkpoint.
