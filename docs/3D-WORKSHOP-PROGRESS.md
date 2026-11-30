@@ -2,9 +2,9 @@
 
 ## Phase 1 — 150 published Guided Builds
 
-Current verified total: **88 / 150 workshops**. **62** remain in Phase 1; **61** additional guides remain in Phase 2. Counts and in-progress descriptions in earlier checkpoint notes describe those earlier states.
+Current verified total: **89 / 150 workshops**. **61** remain in Phase 1; **61** additional guides remain in Phase 2. Counts and in-progress descriptions in earlier checkpoint notes describe those earlier states.
 
-Latest completed: **Women safety device with GPS Tracking and alert (`directory-40`)**. Next Phase 1 guide in catalog order: **3D printed custom enclosures and project packaging (`directory-42`)**.
+Latest completed: **3D printed custom enclosures and project packaging (`directory-42`)**. Next Phase 1 guide in catalog order: **Raspberry Pi 5 Advanced Hardware Prototyping (`directory-43`)**.
 
 Cohort correction: earlier totals included Air Quality (`directory-38`), which is outside the frozen Phase 1 list. Its verified code is preserved for Phase 2; it is no longer prematurely published. True Phase 1 progress increased from 86 to 87 with the door-lock release. The original 150 + 61 scope is unchanged.
 
@@ -3015,3 +3015,11 @@ Added the nine-step learner layout, physical measurement and fitting actions, re
 
 Validation: 24 enclosure unit checks (including sparse/dense walkthrough parity and displayed/downloaded sketch equality); native Chrome private UI rendering, physical caliper zero, 390 px overflow check and no runtime errors. Full interaction and visual acceptance remain pending.
 Native Chrome also completed all nine learner actions through the actual interface and checked each milestone. Mobile framing and public-route acceptance remain part of release review.
+
+### Enclosure workshop release (2026-11-30)
+
+Registered `directory-42` as workshop 89 of the frozen 150; its Finished demo now uses the same detailed workbench. Nine learner actions and a 34-second captioned build follow the actual downloadable CAD, reference Uno supports and same measured USB cable. The working L indicator continues after the walkthrough ends; pause/resume and practice restoration are verified.
+
+Native public-route checks cover all six stages, actual clicked/material-highlighted/visibly labelled case, board, USB and metrology surfaces, oversized-plug gauge rejection and recovery, mobile action controls, no horizontal overflow and readable hover colours. All 24 focused tests, full TypeScript check and production build pass. Dist refreshed. Source QA: `docs/qa/printed-case-workshop.json`; reproducible native scripts: `scripts/inspect-printed-case-workshop.cjs` and `scripts/inspect-printed-case-routes.cjs`.
+
+Phase 1: 89 complete, 61 remaining. Phase 2: 61 unpublished guides, unchanged. Local Vite remains on 5190; no AWS deployment. Next: Raspberry Pi 5 climate/capture prototyping bench, `directory-43`.

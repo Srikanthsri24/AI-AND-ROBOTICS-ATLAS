@@ -1,8 +1,8 @@
 {
   "project": "directory-42",
-  "status": "in-progress-private-physical-measurement",
-  "publishedWorkshop": false,
-  "scope": "Actual downloadable OpenSCAD/STL base, lid and gauge; manufacturer-layout Uno R3; authored reference support kit, generic caliper/fixture and 300 mm inspection cable. Readings are nominal model dimensions, not real instrument data or manufacturing tolerance guarantees. Workshop not yet published.",
+  "status": "completed-locally-verified",
+  "publishedWorkshop": true,
+  "scope": "Actual downloadable OpenSCAD/STL base, lid and gauge; manufacturer-layout Uno R3; authored reference support kit, generic caliper/fixture and 300 mm inspection cable. Readings are nominal model dimensions, not real instrument data or manufacturing tolerance guarantees. Registered for local/public frontend routing; no AWS deployment performed.",
   "verified": [
     "Six tests pass: SCAD parameter agreement, closed outward STL solids and exact analytic volumes, actual notch/cavity/vent/gauge openings, real Uno socket and mounting-hole transforms, physical versus recommended plug clearance, and lift-before-slide lid path.",
     "Reference 16 mm plug has 1 mm notch clearance per side, 3 mm below and 5.5 mm above. PCB minimum side/rear wall clearances exceed 1 mm; all four support pads fit inside the cavity.",
@@ -21,7 +21,13 @@
     "Eleven measurement owners pass actual pointer selection, material highlighting and visibly displayed callouts in Chrome, not merely stored anchor checks.",
     "All 21 enclosure tests pass, including the composed measurement-to-closed-case-to-Blink flow and 202 fixed-length cable transfer/lowering samples.",
     "Existing default USB generator compared against pre-change source at all 169 withdrawal combinations: results remain exactly identical.",
-    "Full strict TypeScript project check and production Vite build exit 0 after the physical-measurement changes. Dist updated; existing shared chunk-size warning remains."
+    "Full strict TypeScript project check and production Vite build exit 0 after the physical-measurement changes. Dist updated; existing shared chunk-size warning remains.",
+    "Nine-step learner interface completed through actual native Chrome controls; each milestone is checked only after physical motion completes. Step history survives final lid removal.",
+    "34-second captioned walkthrough uses the same measurement, cable transfer, assembly and Blink controller. Sparse/dense event clocks agree; pause/resume and return-to-practice preserve the original lesson. The actual L mesh keeps blinking after the caption timeline ends.",
+    "Public workshop verifies actual selection, matching triangle anchor, highlighted material and a visible DOM callout for base, lid, Uno PCB/socket/indicators, USB grip/cable, caliper LCD/jaw and printed gauge.",
+    "All six public guide routes pass. Finished demo shares the detailed workbench with an assembled reference kit. Wider 19 mm practice fails the physical gauge, blocks the next step and recovers through a new 16 mm lesson.",
+    "390 px public layout has no horizontal page overflow. Model-side zero/next controls work. Purple button text remains white on hover; desktop/mobile renders visually inspected.",
+    "Displayed Arduino C++ source equals the downloadable enclosure_blink.ino. All 24 focused tests pass. Full strict TypeScript check and Vite production build pass; dist refreshed. Existing shared bundle-size warning remains."
   ],
   "sources": {
     "cad": "public/project-files/uno-enclosure.scad",
@@ -30,9 +36,12 @@
     "gaugeSha256": "12a536020ecf7dc8a4b32b1b90a43d028584817709a4e4ff292229ce0dadd5de",
     "uno": "src/data/uno-r3-board-layout.json"
   },
-  "remaining": [
-    "Finished learner interface with step-specific instructions, close-up framing and final assembly review.",
-    "Captioned complete walkthrough and final public-route/mobile/build verification before registration."
-  ],
-  "verifiedTests": 21
+  "remaining": [],
+  "verifiedTests": 24,
+  "reproduce": [
+    "node --test tests/printed-case-*.test.mjs",
+    "node scripts/inspect-printed-case-routes.cjs",
+    "CASE_WORKSHOP_URL=http://127.0.0.1:5190/#/project-builder/directory-42/workshop node scripts/inspect-printed-case-workshop.cjs",
+    "node scripts/audit-workshop-progress.cjs"
+  ]
 }
