@@ -21,7 +21,7 @@ export default function ClassroomWorkshop(){
  const tick=useCallback((ms:number)=>setState(s=>classroomAdvance(s,ms)),[]);
  function focus(id:string,keep=false){setView(id);setRevision(v=>v+1);if(!keep)choose('');}
  return <section className="classroom-workshop">
- <header className="classbench-hero"><span>PRIVATE 3D WORKSHOP · CLASSROOM ROTATION</span><h1>Predict. Try. Explain.</h1><p>Arrange three prepared classroom stations. Compare input and output, measure a round-trip echo, then move an unpowered chassis through a route. This classroom model lets you practise the connections and record what you observe.</p></header>
+ <header className="classbench-hero"><span>3D WORKSHOP · CLASSROOM ROTATION</span><h1>Predict. Try. Explain.</h1><p>Arrange three prepared classroom stations. Compare input and output, measure a round-trip echo, then move an unpowered chassis through a route. This classroom model lets you practise the connections and record what you observe.</p></header>
  <nav aria-label="Classroom activities">{[['switch','1 · Switch & LED'],['range','2 · Measure distance'],['route','3 · Manual route']].map(([id,label])=><button key={id} aria-pressed={activity===id} onClick={()=>{setActivity(id);focus(id);}}>{label}</button>)}</nav>
  <div className="classbench-layout"><aside className="classbench-controls">
  <button onClick={()=>{session=null;setState(classroomInitial());setNotes(classroomNotesInitial());setActivity('switch');setCutaway(false);focus('whole');setEpoch(v=>v+1);}}>Start a new classroom</button>

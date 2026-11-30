@@ -4,11 +4,11 @@
   "counts": {
     "catalog": 211,
     "publishedGuides": 150,
-    "registeredWorkshops": 96,
-    "registeredRenderBranches": 96,
+    "registeredWorkshops": 97,
+    "registeredRenderBranches": 97,
     "phase1Cohort": 150,
-    "phase1Registered": 96,
-    "phase1AwaitingWorkshop": 54,
+    "phase1Registered": 97,
+    "phase1AwaitingWorkshop": 53,
     "phase2Cohort": 61,
     "phase2Published": 0,
     "phase2Registered": 0,
@@ -16,6 +16,9 @@
     "phase2Unpublished": 61
   },
   "renderedWorkshopComponents": {
+    "directory-50": [
+      "ClassroomWorkshop"
+    ],
     "directory-45": [
       "TiltSnapshotWorkshop"
     ],
@@ -689,13 +692,13 @@
     {
       "id": "directory-49",
       "title": "Custom web dashboards integrated with AI pipelines"
-    }
-  ],
-  "phase1AwaitingWorkshop": [
+    },
     {
       "id": "directory-50",
       "title": "NEP 2020 aligned STEM & robotics laboratory setups"
-    },
+    }
+  ],
+  "phase1AwaitingWorkshop": [
     {
       "id": "directory-51",
       "title": "Swadeshi AI initiative models (Toshali Mela)"
