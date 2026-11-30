@@ -14,7 +14,8 @@ function TiltFtdiBoard({selected='',choose=()=>{},cutaway=false}:{selected?:stri
  const socket=new Shape();socket.moveTo(-7.62,-1.27);socket.lineTo(7.62,-1.27);socket.lineTo(7.62,1.27);socket.lineTo(-7.62,1.27);socket.closePath();for(const p of tiltFtdiContacts){const h=new Path(),x=p.mouth[0];h.moveTo(x-.55,-.55);h.lineTo(x-.55,.55);h.lineTo(x+.55,.55);h.lineTo(x+.55,-.55);h.closePath();socket.holes.push(h)}return{pcb,socket,top:silk(false),bottom:silk(true)}},[]);
  useEffect(()=>()=>{geometry.top.dispose();geometry.bottom.dispose()},[geometry]);
  const material=(id:string,c:string,metal=0)=><meshStandardMaterial color={selected===id?'#c4a2ff':c} metalness={metal} roughness={metal?.34:.62} side={DoubleSide}/>;
- const part=(id:string,node:ReactNode)=><group key={id} name={id} userData={{partId:id}} onClick={e=>{e.stopPropagation();choose(id)}}>{node}</group>;
+ const partCounts:Record<string,number>={};
+ const part=(id:string,node:ReactNode)=><group key={id+'-'+(partCounts[id]=(partCounts[id]??0)+1)} name={id} userData={{partId:id}} onClick={e=>{e.stopPropagation();choose(id)}}>{node}</group>;
  const box=(id:string,name:string,p:P,size:P,c:string,metal=0)=><mesh key={name} name={name} position={p} castShadow receiveShadow><boxGeometry args={size}/>{material(id,c,metal)}</mesh>;
  return <group name="tilt-ftdi-board" userData={{source:layout.source,revision:layout.revision,units:'mm'}}>
  {part('tilt-ftdi-pcb',<><mesh name="tilt-ftdi-pcb-solid" position={[0,-.8,0]} rotation={[-Math.PI/2,0,0]} castShadow><extrudeGeometry args={[geometry.pcb,{depth:1.6,bevelEnabled:false}]}/>{material('tilt-ftdi-pcb','#174c83')}</mesh>{[geometry.top,geometry.bottom].map((g,i)=><mesh key={i} name={'tilt-ftdi-silk-'+i} geometry={g}><meshStandardMaterial color="#eee9d9" side={DoubleSide} roughness={.9}/></mesh>)}</>)}
