@@ -24,10 +24,15 @@ The host is a control-flow reference, not an AVR binary emulator: it uses host l
 - [Arduino AVR Print](https://github.com/arduino/ArduinoCore-avr/blob/master/cores/arduino/Print.cpp): one-decimal rounding/CRLF behavior. Do not reuse the ESP32 printf helper's tie or negative-zero behavior.
 - Existing `mpu6050-board-layout.json` and its retained Adafruit attribution: printed X/Y arrow geometry and board-coordinate conversion.
 
-## Remaining workshop work
+## Original workshop implementation plan (historical)
 
 Build the project-specific chassis, two geared motors/treaded wheels/caster, insulated Uno/TB6612 mounts, switched 4xAA pack, USB bank, raised-wheel stand, labelled IMU/thumb-button pad, breadboard and short five-conductor strain-relieved tether. Separate VM positive from logic 5 V while sharing ground. Match the real board parts, source sockets and guide images. The shared MPU geometry currently has balance-specific IDs/descriptions: adapt IDs/material selection safely, and replace the balance text about gyro fusion/imu.begin() with this sketch's acceleration-only Wire reads.
 
 Show calibrated pad motion, held/released Enable, four wheel commands, neutral/diagonal/excessive stops, sensor fault/reset, raised-wheel checks and a short floor trial. Any pose interpolation must feed the same visible pose into sampled acceleration. Do not mark READY before the final startup wait or automatically recover a latched IMU fault. Keep the sampled-calibration lesson graph distinct from the sketch's actual serial output, which does not print every calibration frame.
 
 Then verify actual-part clicks/highlights and moving labels, support/connector/tether fit, drive/wheel direction and cable clearance, mobile controls and desktop/mobile render quality, all six application routes and retained return/reset behavior, actual compiled downloads and independent production flows. Run full build and inventory audit before registering/counting/releasing the sixth workshop. No cloud deployment is part of this checkpoint.
+
+
+## Release status
+
+The project-specific sixth stage is implemented and locally released as workshop100/150. Current physical-model, selection, assembly, runtime and compiled public-route verification are recorded in `gesture-rover-rig-preview.md`; the original plan above is retained as history.

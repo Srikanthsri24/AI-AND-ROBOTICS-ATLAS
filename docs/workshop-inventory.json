@@ -4,11 +4,11 @@
   "counts": {
     "catalog": 211,
     "publishedGuides": 150,
-    "registeredWorkshops": 99,
-    "registeredRenderBranches": 99,
+    "registeredWorkshops": 100,
+    "registeredRenderBranches": 100,
     "phase1Cohort": 150,
-    "phase1Registered": 99,
-    "phase1AwaitingWorkshop": 51,
+    "phase1Registered": 100,
+    "phase1AwaitingWorkshop": 50,
     "phase2Cohort": 61,
     "phase2Published": 0,
     "phase2Registered": 0,
@@ -16,6 +16,9 @@
     "phase2Unpublished": 61
   },
   "renderedWorkshopComponents": {
+    "directory-53": [
+      "GestureRoverRigPreview"
+    ],
     "directory-52": [
       "BluetoothHomeWorkbench"
     ],
@@ -710,13 +713,13 @@
     {
       "id": "directory-52",
       "title": "Smart Home Automation using Arduino and Bluetooth"
-    }
-  ],
-  "phase1AwaitingWorkshop": [
+    },
     {
       "id": "directory-53",
       "title": "Gesture-Controlled Robot Using Arduino"
-    },
+    }
+  ],
+  "phase1AwaitingWorkshop": [
     {
       "id": "directory-54",
       "title": "Smart Water Level Monitoring and Automatic Pump Control"
