@@ -3,3 +3,5 @@
 .classroom-workshop textarea{display:block;width:100%;resize:vertical;border:1px solid #d5c5e4;border-radius:8px;padding:10px;font:inherit;color:#293650;background:#faf8fd;margin:8px 0 16px}.classroom-workshop textarea:focus-visible{outline:3px solid #bb91dd;outline-offset:3px}.classroom-workshop .classbench-notes{margin-top:20px}.classbench-notes>button{margin-bottom:12px}
 
 .classbench-stage{position:relative;min-width:0}.classbench-stage .classbench-actions{margin:0;padding:10px;background:#fff;border:1px solid #ded3eb;border-top:0;border-radius:0 0 12px 12px}.classbench-stage .classbench-scene{border-radius:16px 16px 0 0}@media(max-width:850px){.classbench-stage{order:1;width:100%;position:sticky;top:calc(var(--atlas-header-height,0px) + 12px);z-index:5}.classbench-stage .classbench-scene{position:relative;top:auto;order:initial}.classbench-stage .classbench-actions{display:flex;flex-wrap:nowrap;gap:6px}.classbench-stage .classbench-actions button{flex:1;font-size:11px;padding:9px}}
+
+.classbench-cutaway{font-size:12px;padding:12px;background:#eae1f2;border-radius:9px}@media(max-width:850px){.classbench-cutaway{order:0;width:100%}}

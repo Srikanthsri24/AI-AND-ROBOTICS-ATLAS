@@ -1,0 +1,215 @@
+{
+  "scope": "Authored classroom teaching geometry; bounded rendered-mesh contact checks, not manufacturer CAD or a physical electrical/collision certification.",
+  "units": "mm",
+  "tolerance": 0.001,
+  "insertedTips": 23,
+  "rows": [
+    {
+      "name": "class-d2-jumper-to-pin",
+      "hole": "B24",
+      "axisErrorMm": 0,
+      "tipErrorMm": 1.4802973661668753e-13,
+      "barGapMm": 8.940685229201033e-08,
+      "leftContactGapMm": -6.85304405815638e-07,
+      "rightContactGapMm": -3.8012859526759257e-07
+    },
+    {
+      "name": "class-d9-jumper-to-pin",
+      "hole": "B11",
+      "axisErrorMm": 0,
+      "tipErrorMm": 1.4802973661668753e-13,
+      "barGapMm": 8.940685229201033e-08,
+      "leftContactGapMm": -2.2754072700100397e-07,
+      "rightContactGapMm": 1.1578197659882031e-07
+    },
+    {
+      "name": "class-led-ground-from-pin",
+      "hole": "B16",
+      "axisErrorMm": 0,
+      "tipErrorMm": 1.4802973661668753e-13,
+      "barGapMm": 8.940685229201033e-08,
+      "leftContactGapMm": 2.2798799885019132e-08,
+      "rightContactGapMm": 4.4256376341422765e-08
+    },
+    {
+      "name": "class-button-ground-from-pin",
+      "hole": "J24",
+      "axisErrorMm": 0,
+      "tipErrorMm": 1.4802973661668753e-13,
+      "barGapMm": 8.940685229201033e-08,
+      "leftContactGapMm": -6.85304405815638e-07,
+      "rightContactGapMm": -3.8012859526759257e-07
+    },
+    {
+      "name": "class-uno-ground-to-pin",
+      "hole": "rail:0",
+      "axisErrorMm": 7.401486830834377e-14,
+      "tipErrorMm": 1.4802973661668753e-13,
+      "barGapMm": 8.940685229201033e-08,
+      "leftContactGapMm": -1.0667740764821094e-06,
+      "rightContactGapMm": 1.3410753988788808e-09
+    },
+    {
+      "name": "class-led-ground-to-pin",
+      "hole": "rail:18",
+      "axisErrorMm": 7.401486830834377e-14,
+      "tipErrorMm": 1.4802973661668753e-13,
+      "barGapMm": 8.940685229201033e-08,
+      "leftContactGapMm": 6.879866306282641e-07,
+      "rightContactGapMm": 1.5392894366546747e-07
+    },
+    {
+      "name": "class-button-ground-to-pin",
+      "hole": "rail:23",
+      "axisErrorMm": 7.401486830834377e-14,
+      "tipErrorMm": 1.4802973661668753e-13,
+      "barGapMm": 8.940685229201033e-08,
+      "leftContactGapMm": 9.168685070430153e-07,
+      "rightContactGapMm": 1.8323957166425466e-06
+    },
+    {
+      "name": "class-led-anode",
+      "hole": "E15",
+      "axisErrorMm": 7.401486830834377e-14,
+      "tipErrorMm": 0,
+      "barGapMm": 8.940700032174694e-08,
+      "leftContactGapMm": 4.4256450356291076e-08,
+      "rightContactGapMm": 2.2798725870150822e-08
+    },
+    {
+      "name": "class-led-cathode",
+      "hole": "E16",
+      "axisErrorMm": 0,
+      "tipErrorMm": 0,
+      "barGapMm": 8.940700032174694e-08,
+      "leftContactGapMm": 2.2798799885019132e-08,
+      "rightContactGapMm": 4.4256376341422765e-08
+    },
+    {
+      "name": "class-resistor-lead-0",
+      "hole": "A11",
+      "axisErrorMm": 4.0550790230347713e-07,
+      "tipErrorMm": 0,
+      "barGapMm": 8.940700032174694e-08,
+      "leftContactGapMm": -5.327164635341811e-07,
+      "rightContactGapMm": 4.2095778714686577e-07
+    },
+    {
+      "name": "class-resistor-lead-1",
+      "hole": "A15",
+      "axisErrorMm": 5.299546219877566e-07,
+      "tipErrorMm": 0,
+      "barGapMm": 8.940700032174694e-08,
+      "leftContactGapMm": -4.13507228458343e-07,
+      "rightContactGapMm": 4.805624046847848e-07
+    },
+    {
+      "name": "class-tactile-leg--1-23",
+      "hole": "E24",
+      "axisErrorMm": 3.662633963825743e-06,
+      "tipErrorMm": 0,
+      "barGapMm": 8.940700032174694e-08,
+      "leftContactGapMm": -4.347413762317842e-06,
+      "rightContactGapMm": 3.2819807612346117e-06
+    },
+    {
+      "name": "class-tactile-leg--1-25",
+      "hole": "E26",
+      "axisErrorMm": 1.8321036305866722e-06,
+      "tipErrorMm": 0,
+      "barGapMm": 8.940700032174694e-08,
+      "leftContactGapMm": -2.440065112926012e-06,
+      "rightContactGapMm": 1.3746321118427811e-06
+    },
+    {
+      "name": "class-tactile-leg-1-23",
+      "hole": "F24",
+      "axisErrorMm": 3.662633963825743e-06,
+      "tipErrorMm": 0,
+      "barGapMm": 8.940700032174694e-08,
+      "leftContactGapMm": -4.347413762317842e-06,
+      "rightContactGapMm": 3.2819807612346117e-06
+    },
+    {
+      "name": "class-tactile-leg-1-25",
+      "hole": "F26",
+      "axisErrorMm": 1.8321036305866722e-06,
+      "tipErrorMm": 0,
+      "barGapMm": 8.940700032174694e-08,
+      "leftContactGapMm": -2.440065112926012e-06,
+      "rightContactGapMm": 1.3746321118427811e-06
+    },
+    {
+      "name": "class-range-vcc-uno-to-pin",
+      "hole": "B5",
+      "axisErrorMm": 0,
+      "tipErrorMm": 1.4802973661668753e-13,
+      "barGapMm": 8.940685229201033e-08,
+      "leftContactGapMm": -4.56422566408321e-07,
+      "rightContactGapMm": -6.090104346749096e-07
+    },
+    {
+      "name": "class-range-vcc-sensor-contact-pin",
+      "hole": "D5",
+      "axisErrorMm": 0,
+      "tipErrorMm": 1.4802973661668753e-13,
+      "barGapMm": 8.940685229201033e-08,
+      "leftContactGapMm": -4.56422566408321e-07,
+      "rightContactGapMm": -6.090104346749096e-07
+    },
+    {
+      "name": "class-range-trigger-uno-to-pin",
+      "hole": "B11",
+      "axisErrorMm": 0,
+      "tipErrorMm": 1.4802973661668753e-13,
+      "barGapMm": 8.940685229201033e-08,
+      "leftContactGapMm": -2.2754073625286253e-07,
+      "rightContactGapMm": 1.1578203210997154e-07
+    },
+    {
+      "name": "class-range-trigger-sensor-contact-pin",
+      "hole": "D11",
+      "axisErrorMm": 0,
+      "tipErrorMm": 1.4802973661668753e-13,
+      "barGapMm": 8.940685229201033e-08,
+      "leftContactGapMm": -2.2754073625286253e-07,
+      "rightContactGapMm": 1.1578203210997154e-07
+    },
+    {
+      "name": "class-range-echo-uno-to-pin",
+      "hole": "B17",
+      "axisErrorMm": 9.25185853854297e-15,
+      "tipErrorMm": 1.4802973661668753e-13,
+      "barGapMm": 8.940685229201033e-08,
+      "leftContactGapMm": 1.3411124063130349e-09,
+      "rightContactGapMm": -1.1309982580106255e-07
+    },
+    {
+      "name": "class-range-echo-sensor-contact-pin",
+      "hole": "D17",
+      "axisErrorMm": 9.25185853854297e-15,
+      "tipErrorMm": 1.4802973661668753e-13,
+      "barGapMm": 8.940685229201033e-08,
+      "leftContactGapMm": 1.3411124063130349e-09,
+      "rightContactGapMm": -1.1309982580106255e-07
+    },
+    {
+      "name": "class-range-ground-uno-to-pin",
+      "hole": "B23",
+      "axisErrorMm": 9.25185853854297e-15,
+      "tipErrorMm": 1.4802973661668753e-13,
+      "barGapMm": 8.940685229201033e-08,
+      "leftContactGapMm": 2.302229425617715e-07,
+      "rightContactGapMm": 6.116926594875357e-07
+    },
+    {
+      "name": "class-range-ground-sensor-contact-pin",
+      "hole": "D23",
+      "axisErrorMm": 9.25185853854297e-15,
+      "tipErrorMm": 1.4802973661668753e-13,
+      "barGapMm": 8.940685229201033e-08,
+      "leftContactGapMm": 2.302229425617715e-07,
+      "rightContactGapMm": 6.116926594875357e-07
+    }
+  ]
+}

@@ -1,5 +1,7 @@
+import{classBoardParts}from'./classroom-circuit';
 const uno=[['uno-pcb','Uno R3 circuit board'],['uno-mcu','ATmega328P controller'],['uno-headers','Labelled Uno sockets'],['uno-usb','USB-B supply and upload port'],['uno-bridge','USB serial interface'],['uno-power','Power-conditioning components'],['uno-reset','Reset pushbutton'],['uno-tracks','Board copper routes'],['uno-programming','ICSP programming headers'],['uno-leds','Board indicators']];
 export const classroomParts=[
+ ...classBoardParts,
  ...(['switch','range']as const).flatMap(station=>[
  {id:'class-'+station+'-computer',label:(station==='switch'?'Switch':'Range')+' station computer',description:'An authored prepared computer supplies one Uno and displays its reference sketch result.',connection:'The USB-A end is prepared at the computer. Seat the USB-B end at the matching Uno before its experiment runs. This is a local teaching model, not a connection to your computer’s USB hardware.'},
  {id:'class-'+station+'-usb',label:(station==='switch'?'Switch':'Range')+' USB supply and hollow USB-B plug',description:'The plug lifts from the table, aligns with the existing Uno socket and slides along its insertion axis.',connection:'Completing the motion enables that station’s reference sketch. Stopping or leaving before it finishes does not connect the supply. The route marker has no USB supply.'}
@@ -10,13 +12,12 @@ export const classroomParts=[
  ...[['class-switch-table','Switch station table','A prepared low-voltage circuit station.','Its labelled Uno and breadboard form one independent activity.'],
  ['class-range-table','Range station table','The long lane leaves room for the 25 and 60 cm target positions.','Measure from the transducer face, not the table edge.'],
  ['class-route-table','Route station table','The passive route activity uses a 4-column, 3-row grid.','One command rotates the chassis or moves it exactly one square.'],
- ['class-breadboard','Switch breadboard','The prepared breadboard carries a tactile switch, LED and series resistor.','D2 is pulled HIGH internally while open; closing the switch connects it to GND.'],
  ['class-button','Tactile switch and moving cap','Pressing closes the input contact. There is no debounce logic in the supplied sketch.','LOW on D2 makes D9 HIGH; releasing lets the internal pull-up return D2 HIGH.'],
  ['class-led','Red LED and two leads','The red indicator follows the active-low switch input.','The anode receives D9 through the 220 Ω resistor; the cathode returns to GND.'],
  ['class-resistor','220 Ω series resistor','Red, red, brown, gold bands identify the teaching resistor.','The resistor is in series with the LED, not across the supply.'],
- ['class-switch-d2','D2 input jumper','Carries the tactile switch state to the first Uno.','The other switched side returns to GND.'],
- ['class-switch-d9','D9 output jumper','Carries the first Uno’s output to the resistor input.','The resistor output connects to the LED anode.'],
- ['class-switch-return','Common ground and LED return','Links the switch return and LED cathode to the first Uno GND.','This closes both low-voltage reference paths.'],
+ ['class-switch-d2','D2 input jumper','Connects the first Uno D2 socket to B24 and the switch leg at E24.','The opposite switch pair at F24/F26 returns through J24 to the front GND bus.'],
+ ['class-switch-d9','D9 output jumper','D9 enters B11. The resistor leads enter A11 and A15; the LED anode enters E15.','A11/B11 and A15/E15 are different five-contact strips, so the resistor remains in series.'],
+ ['class-switch-return','Common ground and LED return','The Uno GND, B16 LED-cathode return and J24 switch return use three different sockets of the front GND bus.','This closes both low-voltage reference paths.'],
  ['class-sonar-support','Sensor support','The prepared upright keeps the two acoustic faces level and facing the card.','The 25 and 60 cm marks start at the front face of the transducers.'],
  ['class-target','Movable flat card and stand','A wide perpendicular card provides the prepared reflector.','Move it to a mark, then measure; movement alone is not evidence.'],
  ['class-ruler','Centimetre ruler and distance marks','The two labelled trial positions are 25 and 60 cm from the transducer face.','Compare return-pulse durations; farther readings take longer.'],
@@ -30,5 +31,5 @@ export const classroomParts=[
  ['class-goal','Goal marker','The route finishes at row 3, column 4.','Reaching this square records route evidence; explaining the sequence remains the learner’s task.'],
  ].map(([id,label,description,connection])=>({id,label,description,connection})),
  ...[['sonar-pcb','HC-SR04 circuit board'],['sonar-transmitter','Ultrasonic transmitter'],['sonar-receiver','Ultrasonic receiver'],['sonar-controller','Timing electronics'],['sonar-vcc','VCC contact → 5 V'],['sonar-trigger','TRIG contact → D5'],['sonar-echo','ECHO contact → D6'],['sonar-ground','GND contact → GND']].map(([id,label])=>({id:'cr-'+id,label,description:'The prepared HC-SR04 belongs to the second Uno measurement station.',connection:'D5 triggers the burst; D6 measures the high ECHO pulse. Distance is pulse duration × 0.01715, displayed with one decimal. A timeout is No echo, never zero distance.'})),
- ...[['vcc','5 V supply'],['trigger','D5 trigger'],['echo','D6 echo'],['ground','Ground return']].map(([id,label])=>({id:'class-range-'+id,label:label+' jumper',description:'A separate routed lead connects this labelled sensor contact to the second Uno.',connection:'The second Uno uses 5 V / GND / D5 / D6. These assignments are specific to classroom_range.ino.'})),
+ ...[['vcc','5 V supply'],['trigger','D5 trigger'],['echo','D6 echo'],['ground','Ground return']].map(([id,label])=>({id:'class-range-'+id,label:label+' jumper',description:'Two routed jumpers use separate holes of one dedicated breadboard strip to link this signal between the second Uno and HC-SR04.',connection:'The second Uno uses 5 V / GND / D5 / D6. These assignments are specific to classroom_range.ino.'})),
 ];
