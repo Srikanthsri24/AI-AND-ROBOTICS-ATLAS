@@ -1,5 +1,5 @@
 import exhibit from'./toshali-exhibit.json';
-import{classifyPhrase,type PhraseResult}from'./toshali-matcher.mjs';
+import{classifyPhrase,explainPhrase,type PhraseResult}from'./toshali-matcher.mjs';
 export const toshaliFits=['terminal','keyboard','pattachitra','chandua','tarakasi']as const;
 export type ToshaliFit=typeof toshaliFits[number];
 export type ToshaliTrial={id:number;phrase:string;result:PhraseResult;rating:'Helpful'|'Needs improvement'|null};
@@ -35,5 +35,5 @@ export function toshaliRate(s:ToshaliBench,rating:'Helpful'|'Needs improvement')
  if(!['Helpful','Needs improvement'].includes(rating))throw new RangeError('Unknown feedback');if(s.motion)return{...s,notice:'Finish the current visitor request before rating it.'};const current=s.trials.at(-1);if(!current||current.rating)return s;
  return{...s,trials:s.trials.map(t=>t.id===current.id?{...t,rating}:t),notice:'Feedback saved for request '+current.id+'. It does not train or modify the matcher.'};
 }
-export function toshaliReport(s:ToshaliBench){return JSON.parse(JSON.stringify({format:'atlas-toshali-visitor-session-v1',scope:'Local word-overlap teaching exhibit. Scores are not probabilities; feedback does not train a model. Authored fixture, not an official venue reconstruction.',fitted:s.fitted,connected:s.connected,seen:s.seen,trials:s.trials}));}
+export function toshaliReport(s:ToshaliBench){return JSON.parse(JSON.stringify({format:'atlas-toshali-visitor-session-v1',scope:'Local word-overlap teaching exhibit. Scores are not probabilities; feedback does not train a model. Authored fixture, not an official venue reconstruction.',fitted:s.fitted,connected:s.connected,seen:s.seen,trials:s.trials.map(t=>({...t,explanation:explainPhrase(t.phrase,exhibit.crafts)}))}));}
 export function toshaliLift(s:ToshaliBench,id:ToshaliFit){const t=s.fitted.includes(id)?1:s.motion?.kind==='mount'&&s.motion.id===id?toshaliProgress(s):0;return 90*(1-t*t*(3-2*t));}

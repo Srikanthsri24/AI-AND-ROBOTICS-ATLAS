@@ -3,6 +3,7 @@ import{Canvas,useFrame,useThree}from'@react-three/fiber';
 import{OrbitControls}from'@react-three/drei';
 import{Box3,Vector3,type Group,type Mesh,type PerspectiveCamera}from'three';
 import Model from'./ToshaliBenchModel';
+import MatchExplanation from'./ToshaliMatchExplanation';
 import Studio from'./DetectionStudio';
 import Label from'./CraneSurfaceLabel';
 import{floodSurfaceAnchor,floodVisible,type FloodAnchor}from'../data/flood-surface';
@@ -55,7 +56,7 @@ export default function ToshaliBench(){
  <article><h2>{part?.label??'Inspect the actual exhibit parts'}</h2><p>{part?.description??'Click a real frame, photograph, keyboard, cable, socket, computer or workflow surface. The selected part highlights and its label follows it during assembly.'}</p>{part&&<p><strong>How it connects:</strong> {part.connection}</p>}</article>
  <article aria-label="Completed visitor result"><h2>Last completed visitor request</h2>{last?<><p dir="auto"><q>{last.phrase}</q></p><div className="tb-result">{craft&&<img src={'./images/toshali-crafts/'+craft.id+'.jpg'} alt={craft.alt}/>}<div><h3>{craft?craft.title:last.result.reason==='ambiguous'?'Choose one craft':'Try a craft phrase'}</h3>{craft&&<p lang="or">{craft.odia}</p>}<p>{craft?craft.description:last.result.reason==='ambiguous'?'Several crafts are too close. Ask for one craft name at a time.':'None of the supplied examples matches strongly enough. Try a name from the exhibit.'}</p></div></div>
  <h3>Strongest word-match score for each craft</h3>{last.result.ranks.map(rank=><div className="tb-score" key={rank.id}><label htmlFor={'tb-score-'+rank.id}>{exhibit.crafts.find(c=>c.id===rank.id)!.title}<strong>{Math.round(rank.score*100)}%</strong></label><meter id={'tb-score-'+rank.id} min={0} max={1} value={rank.score}/>{rank.example&&<small>Closest example: <q dir="auto">{rank.example}</q></small>}</div>)}
- <div className="classbench-actions">{(['Helpful','Needs improvement']as const).map(rating=><button key={rating} disabled={busy||!!last.rating} onClick={()=>setState(s=>toshaliRate(s,rating))}>{rating}</button>)}<span>{last.rating?'Saved: '+last.rating:'Feedback is for this request only.'}</span></div></>:<p>Complete a request to see the craft card, the actual overlap scores and the retry explanation here. Editing the phrase does not change an already completed result.</p>}
+ <MatchExplanation phrase={last.phrase}/><div className="classbench-actions">{(['Helpful','Needs improvement']as const).map(rating=><button key={rating} disabled={busy||!!last.rating} onClick={()=>setState(s=>toshaliRate(s,rating))}>{rating}</button>)}<span>{last.rating?'Saved: '+last.rating:'Feedback is for this request only.'}</span></div></>:<p>Complete a request to see the craft card, the actual overlap scores and the retry explanation here. Editing the phrase does not change an already completed result.</p>}
  <button disabled={!state.trials.length} onClick={()=>download('toshali-workshop-session.json',JSON.stringify(toshaliReport(state),null,2)+'\n','application/json')}>Download visitor session</button><p className="tb-scope">Only the latest 20 requests are retained in this browser session. Feedback does not train the matcher. A new exhibit clears the session.</p>
  </article></div></div></section>;
 }

@@ -3319,3 +3319,12 @@ Built a project-specific craft exhibit with a prepared computer/keyboard, hollow
 Six runtime tests and focused strict TypeScript pass. Desktop and final phone native checks cover all eighteen actual groups, placements, real-surface highlighting/labels, five bilingual/mixed/unfamiliar cases, feedback, real session download, retention and reset. Phone additionally checks the actual result photograph tint, staged/seated 260 mm cord, departure during a paused unfinished request and zero external/failed asset requests. A missing 3D arrow glyph initially triggered CDN font fallback; numbered local-font steps remove that dependency. Renders were reviewed. See docs/qa/toshali-bench-checkpoint.md for exact evidence and remaining gates.
 
 Directory-51 remains private and unregistered. Public count remains 97/150 Phase 1, with 53 pending and 61 unpublished Phase 2 guides. Next work: student-readable token/decision trace, physical fitting/clearance and public compiled release checks.
+
+
+### Toshali word-by-word explanation and exact lead boundary (private)
+
+Added the shared explainPhrase API and a memoized student result trace: actual normalized/ignored/repeated words, chosen example tokens, shared words, overlap fraction, separate cutoff/lead checks and a clear limitation example. The local session download carries those explanations. Corrected the shared matcher’s floating-subtraction boundary so a mathematically exact 20-point lead passes via integer fraction comparison. This preserves the supplied examples and the existing download checker; it does not add model training or probability claims.
+
+Eleven tests and focused strict TypeScript pass, including the public five-stage wrapper’s import graph. Native desktop and final 390×844 checks validate all five explanations, actual surface controls and the extended JSON download. The final phone run also verifies 120-character and unsupported-script input, no horizontal overflow, no external or failed asset requests, interrupted departure, retained results and reset. The mixed-result decision render was reviewed. Exact scope and remaining fitting/release gates are in docs/qa/toshali-bench-checkpoint.md.
+
+Directory-51 remains unregistered; totals remain 97/150 Phase 1 with 53 pending and 61 unpublished Phase 2 guides. Next: physical seating/contact/clearance checks and final integrated release work.

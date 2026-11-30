@@ -6,7 +6,7 @@ Directory-51 remains unregistered. Confirmed public totals remain 97/150 Phase 1
 
 A unique authored exhibit table with braced legs, prepared all-in-one computer/stand/base, keyboard and individual keys, hollow keyboard socket and plug, flexible lead, three supported photograph frames and printed example cards. The existing local photographs retain their aspect ratios and attribution data. The screen shows the completed request, actual ranked scores and selected photograph. A moving light on the printed workflow is explicitly a slowed software annotation, not current or a physical packet.
 
-Five learner-driven placements and keyboard insertion precede visitor trials. The controller calls the existing unmodified matcher: NFKC/case/accent handling, token overlap, 0.5 similarity cutoff and 0.2 lead. Results commit only when the presentation completes. Pause/stop, per-request one-time feedback, detached exports, bounded recent history, persistent achieved coverage, navigation retention and new-exhibit reset are implemented. Feedback does not train the matcher. Typed text remains separate from the last completed result. Long or unsupported-script input is shown in the HTML panel rather than forcing an unsupported 3D font.
+Five learner-driven placements and keyboard insertion precede visitor trials. The controller calls the shared matcher (now extended with the exact-count lead check described below): NFKC/case/accent handling, token overlap, 0.5 similarity cutoff and 0.2 lead. Results commit only when the presentation completes. Pause/stop, per-request one-time feedback, detached exports, bounded recent history, persistent achieved coverage, navigation retention and new-exhibit reset are implemented. Feedback does not train the matcher. Typed text remains separate from the last completed result. Long or unsupported-script input is shown in the HTML panel rather than forcing an unsupported 3D font.
 
 The local fixture is scripts/fixtures/toshali-bench.html, with leave/return controls. The public five-stage Toshali guide is unchanged; there is no sixth-stage registration yet.
 
@@ -20,6 +20,19 @@ The local fixture is scripts/fixtures/toshali-bench.html, with leave/return cont
 
 ## Remaining before registration
 
-Explain the actual input/example tokens, overlap fraction and cutoff/lead decision in a student-readable result trace. Verify fixture seating, plug/contact fits and cable clearance across motion, and refine any physical detail those checks expose. Complete the public six-stage integration, full project TypeScript/build, real downloaded matcher-package execution and independent compiled desktop/phone workflow. Register only after these gates pass.
+The token/decision explanation gate is now implemented and verified below. Verify fixture seating, plug/contact fits and cable clearance across motion, and refine any physical detail those checks expose. Complete the public six-stage integration, full project TypeScript/build, real downloaded matcher-package execution and independent compiled desktop/phone workflow. Register only after these gates pass.
 
 This is an authored classroom exhibit, not an official venue reconstruction, trained language model, hardware controller or certified installation. No production build, registration or deployment was performed for this private foundation.
+
+
+## Student-readable explanation checkpoint
+
+The result now exposes the actual useful words after shared normalization, ignored request words, repeated-word removal, each craft’s strongest example, its token list, shared words and the exact overlap numerator/denominator. Separate pass/retry cards explain the 50% cutoff and 20-point lead. No-overlap rows explicitly say there is no overlapping example instead of inventing an empty comparison. An expandable limitation note demonstrates that “not pattachitra” still matches the craft name; this is word overlap, not semantic understanding or photo classification. Session downloads include each request’s explanation.
+
+Found and fixed a real boundary defect in the shared matcher: 1 − 0.8 is slightly below 0.2 in binary floating arithmetic, incorrectly rejecting a mathematically exact one-fifth lead. The lead predicate now compares exact integer word-count fractions against 1/5 with internal BigInt cross-products. Public scores remain ordinary numbers and exports contain no BigInt. The existing supplied outcomes and downloadable matcher checker remain valid.
+
+Eleven controller/explanation tests pass, including known counts, mixed/unfamiliar/empty requests, Odia and full-width normalization, repeated words, exact 20-point acceptance, a genuinely smaller lead rejection, exact 50% acceptance, detached explanation export and execution of the original downloadable verification package. Focused strict TypeScript passes for both the private bench and existing public five-stage wrapper.
+
+Native desktop and phone checks validate actual rendered token chips, fractions, rule flags and all five reference decisions, plus the existing eighteen part groups, assembly, result-photo selection and session flow. The final 390×844 run additionally submits a 120-character unbroken word and unsupported-script request: both return unfamiliar without horizontal overflow, external requests or failed assets. The actual downloaded JSON includes the mixed-request explanation. Interrupted departure, retained completed requests and reset pass. The phone mixed-decision screenshot was reviewed.
+
+This checkpoint does not register the workshop or claim its pending physical/compiled gates complete. Counts remain 97/150 Phase 1, 53 pending, with 61 Phase 2 unpublished.
