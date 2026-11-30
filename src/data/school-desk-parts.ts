@@ -16,5 +16,5 @@ export const schoolDeskParts=[
 {id:'sd-maple-route',label:'Maple Grove data route',description:'The purple branch links the checkpoint to the Maple Grove archive and back to the console.',connection:'Only a request in the Maple Grove context uses this branch.'},
 {id:'sd-river-route',label:'Riverbank data route',description:'The teal branch represents the Riverbank workspace’s data route.',connection:'Selecting a school chooses its branch; it does not bypass the role checks.'},
 {id:'sd-pipeline',label:'Admissions status rail',description:'The rail has four columns: New, Contacted, Visit booked and Enrolled.',connection:'Only an administrator sees inquiries. An allowed advance moves one inquiry by one stage; Enrolled is terminal.'},
-{id:'sd-inquiries',label:'Visible admissions cards',description:'These cards show only inquiries returned for the selected school’s administrator.',connection:'The current query result supplies their IDs and statuses. Switching to teacher or student hides the cards.'},
+{id:'sd-inquiries',label:'Visible admissions cards',description:'These cards show only inquiries returned for the selected school’s administrator. A lifted card is a pending preview until the request completes.',connection:'The current query result supplies their IDs and statuses. Switching to teacher or student hides the cards.'},
 ]as const;

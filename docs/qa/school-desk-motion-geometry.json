@@ -1,0 +1,255 @@
+{
+  "source": "scripts/inspect-school-geometry.cjs; generated from the successful rendered-geometry run",
+  "scope": "Sampled authored geometry, not a continuous collision/manufacturing proof. Mount checks use inter-station mesh AABBs; badge/card checks use body AABBs; request checks use a 3.5 mm token sphere against named fixture-local bounding boxes. Text, intended internal fixture contacts and hollow archive ports are not treated as solid obstacles. Mount/body overlap tolerance: 0.001 mm.",
+  "samples": {
+    "mounts": 84,
+    "requests": 404,
+    "badges": 126,
+    "cards": 1010
+  },
+  "mounts": [
+    {
+      "station": "archives",
+      "samples": 21,
+      "minimumBenchGapMm": -4.768371581846213e-06,
+      "interStationOverlapChecks": "passed"
+    },
+    {
+      "station": "console",
+      "samples": 21,
+      "minimumBenchGapMm": -1.0013580316788525e-05,
+      "interStationOverlapChecks": "passed"
+    },
+    {
+      "station": "reader",
+      "samples": 21,
+      "minimumBenchGapMm": -1.0013580316788525e-05,
+      "interStationOverlapChecks": "passed"
+    },
+    {
+      "station": "gate",
+      "samples": 21,
+      "minimumBenchGapMm": -1.0013580316788525e-05,
+      "interStationOverlapChecks": "passed"
+    }
+  ],
+  "requests": [
+    {
+      "schoolId": "maple",
+      "allowed": true,
+      "samples": 101,
+      "minimumCheckedFixtureGapMm": 4.874814814814812,
+      "nearestFixtures": [
+        "sd-barrier-arm",
+        "sd-cabinet-maple",
+        "sd-checkpoint-base",
+        "sd-checkpoint-post--1",
+        "sd-console-neck",
+        "sd-keyboard",
+        "sd-monitor-shell"
+      ],
+      "archivePortAlignmentGapMm": [
+        9.88098925055739e-15
+      ]
+    },
+    {
+      "schoolId": "maple",
+      "allowed": false,
+      "samples": 101,
+      "minimumCheckedFixtureGapMm": 4.5,
+      "nearestFixtures": [
+        "sd-barrier-arm",
+        "sd-checkpoint-base",
+        "sd-console-neck",
+        "sd-keyboard"
+      ],
+      "archivePortAlignmentGapMm": []
+    },
+    {
+      "schoolId": "river",
+      "allowed": true,
+      "samples": 101,
+      "minimumCheckedFixtureGapMm": 4.874814814814812,
+      "nearestFixtures": [
+        "sd-barrier-arm",
+        "sd-cabinet-river",
+        "sd-checkpoint-base",
+        "sd-checkpoint-post-1",
+        "sd-console-neck",
+        "sd-keyboard",
+        "sd-monitor-shell"
+      ],
+      "archivePortAlignmentGapMm": [
+        3.830383964102031e-14
+      ]
+    },
+    {
+      "schoolId": "river",
+      "allowed": false,
+      "samples": 101,
+      "minimumCheckedFixtureGapMm": 4.5,
+      "nearestFixtures": [
+        "sd-barrier-arm",
+        "sd-checkpoint-base",
+        "sd-console-neck",
+        "sd-keyboard"
+      ],
+      "archivePortAlignmentGapMm": []
+    }
+  ],
+  "badges": [
+    {
+      "from": "admin",
+      "to": "teacher",
+      "samples": 21,
+      "badgeAndReaderOverlapChecks": "passed"
+    },
+    {
+      "from": "admin",
+      "to": "student",
+      "samples": 21,
+      "badgeAndReaderOverlapChecks": "passed"
+    },
+    {
+      "from": "teacher",
+      "to": "admin",
+      "samples": 21,
+      "badgeAndReaderOverlapChecks": "passed"
+    },
+    {
+      "from": "teacher",
+      "to": "student",
+      "samples": 21,
+      "badgeAndReaderOverlapChecks": "passed"
+    },
+    {
+      "from": "student",
+      "to": "admin",
+      "samples": 21,
+      "badgeAndReaderOverlapChecks": "passed"
+    },
+    {
+      "from": "student",
+      "to": "teacher",
+      "samples": 21,
+      "badgeAndReaderOverlapChecks": "passed"
+    }
+  ],
+  "cards": [
+    {
+      "scenario": {
+        "id": "mq-01",
+        "prep": [],
+        "schoolId": "maple"
+      },
+      "samples": 101,
+      "minimumLaneGapMm": 0.05000000596046735,
+      "cardBodyOverlapChecks": "passed"
+    },
+    {
+      "scenario": {
+        "id": "mq-02",
+        "prep": [],
+        "schoolId": "maple"
+      },
+      "samples": 101,
+      "minimumLaneGapMm": 0.05000000596046735,
+      "cardBodyOverlapChecks": "passed"
+    },
+    {
+      "scenario": {
+        "id": "mq-03",
+        "prep": [],
+        "schoolId": "maple"
+      },
+      "samples": 101,
+      "minimumLaneGapMm": 0.05000000596046735,
+      "cardBodyOverlapChecks": "passed"
+    },
+    {
+      "scenario": {
+        "id": "mq-02",
+        "prep": [
+          "mq-01"
+        ],
+        "schoolId": "maple"
+      },
+      "samples": 101,
+      "minimumLaneGapMm": 0.05000000596046735,
+      "cardBodyOverlapChecks": "passed"
+    },
+    {
+      "scenario": {
+        "id": "mq-01",
+        "prep": [
+          "mq-01"
+        ],
+        "schoolId": "maple"
+      },
+      "samples": 101,
+      "minimumLaneGapMm": 0.05000000596046735,
+      "cardBodyOverlapChecks": "passed"
+    },
+    {
+      "scenario": {
+        "id": "mq-03",
+        "prep": [
+          "mq-01",
+          "mq-01"
+        ],
+        "schoolId": "maple"
+      },
+      "samples": 101,
+      "minimumLaneGapMm": 0.05000000596046735,
+      "cardBodyOverlapChecks": "passed"
+    },
+    {
+      "scenario": {
+        "id": "mq-01",
+        "prep": [
+          "mq-01",
+          "mq-01",
+          "mq-02"
+        ],
+        "schoolId": "maple"
+      },
+      "samples": 101,
+      "minimumLaneGapMm": 0.05000000596046735,
+      "cardBodyOverlapChecks": "passed"
+    },
+    {
+      "scenario": {
+        "id": "mq-02",
+        "prep": [
+          "mq-01",
+          "mq-01",
+          "mq-02"
+        ],
+        "schoolId": "maple"
+      },
+      "samples": 101,
+      "minimumLaneGapMm": 0.05000000596046735,
+      "cardBodyOverlapChecks": "passed"
+    },
+    {
+      "scenario": {
+        "id": "rq-01",
+        "prep": [],
+        "schoolId": "river"
+      },
+      "samples": 101,
+      "minimumLaneGapMm": 0.05000000596046735,
+      "cardBodyOverlapChecks": "passed"
+    },
+    {
+      "scenario": {
+        "id": "rq-02",
+        "prep": [],
+        "schoolId": "river"
+      },
+      "samples": 101,
+      "minimumLaneGapMm": 0.05000000596046735,
+      "cardBodyOverlapChecks": "passed"
+    }
+  ]
+}

@@ -1,1 +1,1 @@
-import{createRoot}from'react-dom/client';import Desk from'../../src/modules/SchoolDesk';createRoot(document.getElementById('root')!).render(<Desk/>);
+import{useState}from'react';import{createRoot}from'react-dom/client';import Desk from'../../src/modules/SchoolDesk';function Fixture(){const[open,setOpen]=useState(true);return <><button onClick={()=>setOpen(v=>!v)}>{open?'Leave school preview':'Return to school preview'}</button>{open&&<Desk/>}</>}createRoot(document.getElementById('root')!).render(<Fixture/>);
