@@ -3161,3 +3161,18 @@ The project now has a shared physical kit renderer with explicit initial and pre
 RFID/clock checkpoint: the sonar lane native regression also passes. All 39 detection tests and the frozen-cohort audit pass; full strict TypeScript is still running.
 
 RFID/clock checkpoint: full strict project TypeScript also passes. Native RFID, USB and sonar replays pass with the timing correction. No production build or deployment was made for this private checkpoint.
+
+
+### Detection moving reflector and combined world (private, 2026-11-30)
+
+Added a separate physical radar target: a metal reflector, drilled support and clamps, carriage with bored bearings/hubs, and four tyres rolling on two floor rails. The wheel rotation follows the actual carriage displacement and 14 mm radius. All 17 new actual part owners pass native pointer, surface highlight and visible-label checks. Native geometry checks verify rail contact, axle/hub/bearing bores, clamp fits and rolling motion; stable reference LOW/HIGH states match the actual yellow lens emission.
+
+The new combined scene contains 360 unique part owners. Its world controller sequences the three physical station assemblies, radar harness, nine individual leads, wiring verification, both USB ends and reference sketch start. Actual target poses independently drive motion count, sonar range and tag identity. Power is derived from real fitted USB/contact states. A card may return and a reflector may be held after power-off. Prepared demo state remains explicit and separate from loose-kit state.
+
+A rapid hold/resume regression caught two rolling-window transitions within one display frame. The scheduler now partitions the window at history and sinusoidal critical points. The core preserves its reference LOW hold and HIGH recovery interval across brief motion pauses. Sparse/dense advances agree. All 51 detection tests and focused strict TypeScript pass; native combined replay and the full project check are running.
+
+Still private/unregistered: complete learner-facing assembly layout, captioned lesson, all six public routes and mobile/build verification. Phase 1 remains 90/150 complete, 60 pending; Phase 2 remains 61 unpublished. No AWS deployment or production build is included in this checkpoint.
+
+Combined-world native replay passes, including concurrent expected fields, independent target outcomes, power-off recovery and no browser errors. The actual bench render was reviewed. Full strict TypeScript is still running.
+
+Combined-world checkpoint: full strict project TypeScript, all 51 detection tests and frozen-cohort inventory audit pass. Both final native motion and combined-world replays pass. No workshop registration, production build or deployment was made.

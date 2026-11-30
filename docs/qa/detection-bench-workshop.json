@@ -1,9 +1,9 @@
 {
   "project": "directory-44",
-  "status": "in-progress-private-rfid-trial-verified",
+  "status": "in-progress-private-combined-world-verified",
   "publishedWorkshop": false,
   "scope": "Three sensor stations sharing one Uno: SEN0192 motion-edge counter, HC-SR04 timed range and Adafruit PN532 classroom tag identity. The previous public demo remains in use until the complete new workshop is verified.",
-  "verifiedTests": 39,
+  "verifiedTests": 51,
   "verified": [
     "Reference runtime preserves the actual sketch ten-microsecond trigger, integer echo conversion, one-second report-start windows, reader initialization latch, missing/invalid echoes and distinct example tag identifiers.",
     "Executed the unchanged downloadable detection_bench.ino under compiled reference Arduino/PN532 adapters. Serial rows, report completion times and uint16 interrupt counters agree for six input scenarios with both successful and failed reader initialization. Interrupts inside the trigger, echo wait and RFID wait enter the next report, not the prior snapshot.",
@@ -20,7 +20,7 @@
     "The transformed three actual radar contact tips agree with their mounted cable targets. Native UI completes all five fitting actions and checks an approaching base nut remains above the work plane.",
     "All 29 mounting owners pass actual clicking, material highlight, matching surface anchor and visibly rendered labels. Sleeves are inspected at their exposed fitting stage before the carrier covers them. The mounted radar was visually reviewed.",
     "Nine focused controller/mount tests and strict focused TypeScript pass. Full strict project TypeScript check also passes.",
-    "Added a detailed Uno/PN532 reference stack using the existing manufacturer-source board outlines/routes and fresh project-specific contact explanations. All 32 lower sockets and 32 upper sockets are separately selectable. D3, D5/D6, I\u00b2C and IRQ roles describe this detection project rather than the earlier car/door projects.",
+    "Added a detailed Uno/PN532 reference stack using the existing manufacturer-source board outlines/routes and fresh project-specific contact explanations. All 32 lower sockets and 32 upper sockets are separately selectable. D3, D5/D6, I²C and IRQ roles describe this detection project rather than the earlier car/door projects.",
     "Four guarded fitting actions lower and secure the Uno, align/lower all four shield banks, and secure the antenna end. Six blind-bored insulating posts meet the actual PCB undersides. Reference screws rotate only after reaching the posts; their authored thread advance agrees with the actual shaft insertion travel.",
     "Native checks prove all 32 moving legs retain their lower socket axes, seat above the PCB/floor and engage the actual lower spring-contact leaves. All 32 upper socket mouths remain open; leg/crimp/leaf contact continuity and actual cable aperture datums match.",
     "Six actual posts/PCB/washer/head interfaces have zero intended face gaps. All screw tips remain above the blind-bore floor. Actual PCB holes, washer holes and driver slots remain open. Far antenna posts stay outside the Uno envelope.",
@@ -31,7 +31,7 @@
     "Finite flat-card target moves between real 40 cm and 80 cm ruler marks, tilts and parks outside the lane. Native geometry verifies the actual rendered transducer rims, target face, reflection point and ruler datums against the reference echo calculation. All six lane owners pass clicking, highlight and visible surface labels.",
     "Continuous target travel feeds the controller at exact acquisition boundaries. Sparse/dense frame advances agree, including intermediate moving-target readings. Native UI verifies fresh 40/80/no-echo results through five actual target commands. Eighteen detection tests pass; station and target renders visually reviewed.",
     "Full strict project TypeScript check passes for the complete sonar station and moving-target checkpoint. Frozen-cohort publication audit passes with counts unchanged.",
-    "Added an authored 170-contact mini distribution board with 34 separate five-hole ties, actual open shell bores, contact leaves, row/column markings and a teaching cutaway. Only A\u2013E5 and A\u2013E13 are assigned 5 V and ground; there is no invented continuous rail.",
+    "Added an authored 170-contact mini distribution board with 34 separate five-hole ties, actual open shell bores, contact leaves, row/column markings and a teaching cutaway. Only A–E5 and A–E13 are assigned 5 V and ground; there is no invented continuous rail.",
     "Native Chrome verifies all 170 shell openings and six reserved connector datums. All 35 real owners pass pointer clicking, material highlighting and visible labels. Cover markings disappear with the teaching cutaway, and closing the cover clears the internal selection. The final render was visually reviewed. Two distribution topology/contact tests and focused strict TypeScript pass.",
     "Integrated the three prepared stations with the distribution board and nine separate reference leads. A hollow three-contact radar plug seats as one harness, followed by individual tail fitting. Four hollow sonar sockets, open male jumper housings, separate metal contacts and all insulated wires carry their own real owners.",
     "Fixed authored lead lengths are preserved throughout insertion by adjusting each service bend. The radar signal travels behind the reader. Segment-level jacket clearance checks cover eleven sampled progress values per ordered fitting action; a separate crossing-case test proves the check detects intersections between vertices.",
@@ -41,14 +41,14 @@
     "Twenty-seven detection tests pass, including unchanged-sketch execution, moving-target sampling and new cable/topology/clearance cases. Focused strict TypeScript passes. Integrated cable render reviewed; the larger learner workshop remains unregistered.",
     "Full strict project TypeScript and frozen-cohort publication audit pass for the complete wired-stations checkpoint. Workshop registration and publication counts remain unchanged.",
     "Added a rounded wood worktop with a separate navy mat, underframe, four legs and rubber feet. The top placement plane remains Y=0 for all prepared hardware. Expanded the reference depth to contain both the laptop and the full sonar lane.",
-    "Added an authored 260 \u00d7 180 mm laptop with separate case panels, 56 keycaps, spacebar, trackpad, hinges, webcam, display frame and a genuinely open side USB port. The screen presents setup steps, an explicitly labelled Arduino C++ excerpt, or exact serial-reference rows.",
+    "Added an authored 260 × 180 mm laptop with separate case panels, 56 keycaps, spacebar, trackpad, hinges, webcam, display frame and a genuinely open side USB port. The screen presents setup steps, an explicitly labelled Arduino C++ excerpt, or exact serial-reference rows.",
     "USB Type-A/Type-B housings have open shields and supported contacts. A continuous 600 mm reference jacket keeps its length through both 12 mm axial fitting travels. Physical power availability follows positive authored contact overlap at both ends and an enabled computer source, rather than a generic animation flag.",
     "The final powered connection is guarded until the wiring has been checked. Either plug can fit first while the other remains disconnected. Concurrent fitting actions are refused, and computer source-off remains available during movement.",
     "Native Chrome checks all 21 actual laptop/USB/worktop owners with pointer clicking, material highlights and visible surface labels. It completes real plug fitting, checks the blocked final connection, observes power engagement during fitting and observes power loss during withdrawal.",
     "Actual rendered geometry verifies eight one-to-one mating contact faces with the intended 3.55 mm Type-B and 2.8 mm Type-A axial overlap. Contact faces meet without intended vertical overlap. The computer side opening is clear, the Type-A grip stays 6 mm outside the port and the Type-B grip clears the shield underside by 0.2 mm.",
     "Native checks verify wood/mat contact, the Y=0 placement surface, all four leg/foot contacts and the reference floor datum. Rendered USB endpoints match both strain reliefs and the real curve retains its reference length.",
     "Native reference start produces zero motion, no echo and no tag because no physical trial targets are present in this preview. Reader initialization succeeds with the prepared shield. Unplugging extinguishes actual radar power emission and stops new serial reports; computer source-off blanks the mapped display.",
-    "Visual review caught illegible small SDF laptop text. Replaced it with a locally rendered 1280 \u00d7 774 monitor texture and added a front-facing display close-up. Revised screen and laptop renders were visually reviewed. Screen/wood textures dispose on replacement or unmount.",
+    "Visual review caught illegible small SDF laptop text. Replaced it with a locally rendered 1280 × 774 monitor texture and added a front-facing display close-up. Revised screen and laptop renders were visually reviewed. Screen/wood textures dispose on replacement or unmount.",
     "Four new USB guard, fitting-order, trajectory and fixed-length tests pass. Focused strict TypeScript passes for all new modules and the integrated private fixture.",
     "All 31 detection tests, full strict project TypeScript and frozen-cohort inventory audit pass for the worktop/USB checkpoint. Native final browser run also passes after the readable-screen revision. No workshop registration, production build or deployment was made.",
     "Added three distinct physical classroom cards: two printed reference PVC NFC badges with different example UIDs, and a thinner plain paper card without an inlay. Rounded profiles and separate tray pockets give actual card-floor contact and clear rim openings. Their hidden inlays are described, not represented as manufacturer CAD.",
@@ -60,7 +60,13 @@
     "Added an explicitly prepared complete-bench adapter for private trials and the later finished demo, plus an initial unassembled hardware state for the future guided flow. The shared physical renderer keeps power availability tied to actual prepared lead/shield/USB states. Native metadata IDs remain unique.",
     "Five RFID tests and three new clock regression tests pass. Focused strict TypeScript passes. The full native RFID replay and the USB browser regression pass after the timing correction.",
     "The sonar lane browser regression also passes after the clock correction: five actual target commands, rendered ruler/face datums, reflection geometry, fresh expected range/no-echo rows and all six actual-owner labels. All 39 detection tests pass.",
-    "Full strict project TypeScript and frozen-cohort inventory audit pass for the complete RFID and clock-fix checkpoint. Native RFID, USB and sonar browser replays pass. No workshop registration, production build or deployment was made."
+    "Full strict project TypeScript and frozen-cohort inventory audit pass for the complete RFID and clock-fix checkpoint. Native RFID, USB and sonar browser replays pass. No workshop registration, production build or deployment was made.",
+    "Added a physical radar reflector carriage with 17 unique part owners, actual drilled bearings/hubs/clamp bores, tyres resting on rails, and wheel rotation derived from carriage displacement divided by the actual 14 mm radius. Native Chrome verifies all 17 actual-surface clicks, highlights and visible labels, fitted clamp faces, carriage clearance, rolling geometry, and stable LOW/HIGH output-lamp emissions.",
+    "A microsecond scheduler resolves rolling-window movement changes, including a brief hold/resume that leaves and re-enters the movement threshold within one display frame. LOW pulses retain their 500 ms hold and subsequent 250 ms HIGH interval across a brief pause. Sparse/dense regression tests agree.",
+    "The combined private scene exposes 360 unique part owners and uses one world controller for physical kit fitting, nine individually fitted leads, wiring checks, USB power, sonar target pose, RFID card pose and radar target motion. Six world tests cover guarded fitting, independent report fields, frame-size agreement, physical USB power interruption and passive card/target recovery after power-off.",
+    "All 51 detection tests and focused strict TypeScript checks pass. The TypeScript test adapters explicitly target ES2022 so Set iteration matches the application runtime.",
+    "Final native combined-world replay passes: 360 unique identities, real connector clicking/highlighting/callout, actual sonar/card poses, concurrent expected motion/range/UID reports, independent tilt/hold/Tag B/plain-card outcomes, USB power stop, passive recovery while unpowered, blocked new powered trials and no browser errors. Updated bench, lane and serial-display screenshots were captured; the bench render was reviewed.",
+    "Full strict project TypeScript, all 51 detection tests, frozen-cohort inventory audit and git diff whitespace checks pass for this private checkpoint. Both final native motion and combined-world replays pass. No workshop registration, production build or deployment was made."
   ],
   "sources": {
     "manifest": "asset-sources/detection-bench/sources.json",
@@ -81,19 +87,19 @@
     "The Uno/PN532 board footprints retain original source metadata and notices. Component body heights and blind-post/fastener geometry are authored reference dimensions.",
     "The guide uses stackable shield headers to expose the external project pins. These fitted connectors are a kit choice beyond the underlying board photograph; no exact photo scan or manufacturing tolerance is implied.",
     "The screw motion uses an authored 0.45 mm reference advance; no torque, thread deformation or manufactured-fit validation is simulated.",
-    "Sonar uses an ideal finite flat-card specular reference, not an acoustic field, material, multipath or detection-probability solver. Slowed visible pulse rings are a teaching overlay. The private trial starts with prepared reference wiring; integrated learner wiring and power guards remain pending.",
-    "Mini-board contact springs and housing are authored teaching geometry using the existing 47 \u00d7 35 \u00d7 10 mm source envelope; no manufacturing CAD or contact-force behaviour is claimed.",
+    "Sonar uses an ideal finite flat-card specular reference, not an acoustic field, material, multipath or detection-probability solver. Slowed visible pulse rings are a teaching overlay. The private target trial starts with prepared reference wiring; the combined controller now guards actual fitting and power, while the learner-facing workflow remains pending.",
+    "Mini-board contact springs and housing are authored teaching geometry using the existing 47 × 35 × 10 mm source envelope; no manufacturing CAD or contact-force behaviour is claimed.",
     "Cable housing, contact and keyed-plug geometry are authored kit references, not manufacturer connector CAD. Reference leads use 150, 350 and 450 mm lengths to fit this layout; verify the real kit or move stations closer. The service bend preserves length but does not solve elastic/gravity dynamics.",
-    "Cable clearance checks cover sampled assembly progress and rendered centreline rings; closed-box clearance is not a complete arbitrary-mesh or manufacturing-tolerance collision proof. USB power/programming, final worktop and the integrated learner workflow remain pending.",
+    "Cable clearance checks cover sampled assembly progress and rendered centreline rings; closed-box clearance is not a complete arbitrary-mesh or manufacturing-tolerance collision proof. USB power/programming and the final worktop now have dedicated checks; the integrated learner-facing workflow remains pending.",
     "Laptop, table and USB connector bodies are authored reference geometry. Exact contact overlaps describe this visual model, not a manufacturer specification. USB enumeration, operating-system boot, hot-plug transients and AVR reset latency are not simulated.",
-    "The private USB preview starts with already prepared hardware and leads; the explicit wiring check guards the final powered connection. Full learner assembly and target trials remain pending. The laptop renders local programming instructions and reference serial output; it does not compile or upload to a real board.",
+    "The private USB preview starts with already prepared hardware and leads; the explicit wiring check guards the final powered connection. The guarded controller and target actors are implemented; the complete learner-facing assembly flow remains pending. The laptop renders local programming instructions and reference serial output; it does not compile or upload to a real board.",
     "The card presentation band is an authored pose reference, not a calibrated PN532 RF field, antenna design or guaranteed physical read distance. Badge UIDs are example fixtures, not scanned personal cards.",
     "Card trajectories are rigid teaching animations without a simulated hand, contact force or flexure. The printed surfaces and hidden-inlay descriptions are authored examples; no claim of manufacturer card CAD is made.",
-    "The private RFID trial holds the nonfocused radar/sonar inputs fixed; it does not solve radio/acoustic cross-sensitivity between every moving object on the bench. The full guided workflow and combined trial scene remain pending."
+    "The private RFID trial holds the nonfocused radar/sonar inputs fixed; it does not solve radio/acoustic cross-sensitivity between every moving object on the bench. The combined trial scene is implemented; the full learner-facing guided workflow remains pending.",
+    "Reflector dimensions, rail carriage and displacement threshold are authored teaching references. This is not an electromagnetic field solver or a calibrated SEN0192 sensitivity model. All three sensor inputs remain controlled reference actors, not cross-sensitive radio/acoustic simulation."
   ],
   "remaining": [
-    "Add the physical radar movement trial and combine it with the verified RFID and sonar target actors and exact sketch reference.",
-    "Build the guarded integrated assembly, complete learner layout and captioned lesson around the verified kit. Clarify the v1.3 default I\u00b2C configuration with both selector solder jumpers open.",
+    "Build the complete learner layout and captioned lesson around the guarded integrated kit. Clarify the v1.3 default I²C configuration with both selector solder jumpers open.",
     "Verify all six public stages, mobile/runtime/build and complete project-specific behaviour before registering the workshop."
   ],
   "reproduce": [
@@ -117,6 +123,9 @@
     "node scripts/inspect-detection-usb.cjs",
     "node --test tests/detection-rfid-target.test.mjs tests/detection-motion-clock.test.mjs",
     "node scripts/inspect-detection-rfid.cjs",
-    "node scripts/inspect-detection-rfid.cjs --visual-only"
+    "node scripts/inspect-detection-rfid.cjs --visual-only",
+    "node --test tests/detection-radar-target.test.mjs tests/detection-bench-world.test.mjs",
+    "node scripts/inspect-detection-motion.cjs",
+    "node scripts/inspect-detection-world.cjs"
   ]
 }
