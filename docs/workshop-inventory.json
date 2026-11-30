@@ -4,11 +4,11 @@
   "counts": {
     "catalog": 211,
     "publishedGuides": 150,
-    "registeredWorkshops": 91,
-    "registeredRenderBranches": 91,
+    "registeredWorkshops": 92,
+    "registeredRenderBranches": 92,
     "phase1Cohort": 150,
-    "phase1Registered": 91,
-    "phase1AwaitingWorkshop": 59,
+    "phase1Registered": 92,
+    "phase1AwaitingWorkshop": 58,
     "phase2Cohort": 61,
     "phase2Published": 0,
     "phase2Registered": 0,
@@ -16,6 +16,9 @@
     "phase2Unpublished": 61
   },
   "renderedWorkshopComponents": {
+    "directory-45": [
+      "TiltSnapshotWorkshop"
+    ],
     "directory-44": [
       "DetectionBenchWorkshop"
     ],
@@ -654,13 +657,13 @@
     {
       "id": "directory-44",
       "title": "Interactive detection systems (Radar, ultrasonic, RFID)"
-    }
-  ],
-  "phase1AwaitingWorkshop": [
+    },
     {
       "id": "directory-45",
       "title": "Advanced micro-controller setups (ESP32-CAM, MPU6050)"
-    },
+    }
+  ],
+  "phase1AwaitingWorkshop": [
     {
       "id": "directory-46",
       "title": "Automated AI content generation & publishing workflows"

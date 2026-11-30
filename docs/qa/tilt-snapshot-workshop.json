@@ -1,8 +1,8 @@
 {
   "project": "directory-45",
-  "status": "in-progress-private-guided-station",
-  "publishedWorkshop": false,
-  "scope": "ESP32-CAM / Adafruit MPU-6050 hinged tilt-snapshot bench. The original five-stage public guide/demo remains unchanged while the new workshop is incomplete.",
+  "status": "completed-locally-verified",
+  "publishedWorkshop": true,
+  "scope": "ESP32-CAM / Adafruit MPU-6050 hinged tilt-snapshot workshop released as directory-45 stage six. All six public stages verified; original guide supply recommendation aligned to regulated 5 V / at least 2 A.",
   "verifiedTests": 35,
   "verified": [
     "Five reference-runtime tests cover 250 ms boot calibration, immediate first 100 ms-loop sample, float32 atan2/remainder/filter arithmetic, relative calibration, positive/negative capture thresholds, one-shot latching, return-to-rearm, invalid IMU frames, initialization latching, frame faults, power interruption and sparse/dense time agreement.",
@@ -27,7 +27,9 @@
     "Native guided-station test now also verifies actual surface clicks, highlights and visible matching labels for all eleven wire owners plus the supply, ground tie and programmer cradle. Dedicated programmer/supply/ground views and per-lead source/destination focus actions pass desktop/mobile layout checks.",
     "Authored USB host and actual-state data cable are now integrated. Native checks verify host/cable actual-part selection/highlight/labels, a real bored USB-A edge opening and cable disappearance/reappearance with receiver disconnect/reconnect. Host close-up and mobile layouts pass.",
     "Authored ribbon seating and locking-bar motion now replace logical-only camera-seat controls. Native tests verify in-flight disconnected/power-off state, actual in-plane head movement/open latch, final fitted transforms, all 41 board part interactions and sampled ribbon/card-shell, head and bar/floor clearance. Existing guide source rating aligned to regulated 5 V / at least 2 A.",
-    "Mount now precedes Connect/Program/Experiment. Camera edge seating and IMU sleeve placement animate, followed by separate upper/lower retention hardware. Native tests check intermediate positions and wiring guards, then all 38 final retaining bores/contact/glyph/stop geometry checks and the complete operational sequence. Desktop/mobile and in-flight screenshots pass review. The hinge/frame remain an explicitly prepared fixture."
+    "Mount now precedes Connect/Program/Experiment. Camera edge seating and IMU sleeve placement animate, followed by separate upper/lower retention hardware. Native tests check intermediate positions and wiring guards, then all 38 final retaining bores/contact/glyph/stop geometry checks and the complete operational sequence. Desktop/mobile and in-flight screenshots pass review. The hinge/frame remain an explicitly prepared fixture.",
+    "Released as the sixth public stage. Full desktop and 390 px public-route flows pass mounting, eleven animated leads, ribbon/latch seating, ROM upload, calibration, actual capture, actual station/wire triangle selection/highlights/labels, host interruption, return to other project stages without lost completed state, and a fresh-build reset. Scoped header/nav heights fix inherited Atlas global rules; public screenshots reviewed.",
+    "All six public stages pass from the compiled dist server. A standalone compiled verifier imports no source modules: it mounts/wires/programs the bench, receives two distinct real 160x120 lens JPEGs, verifies held one-shot latching, clicks a ray-verified unobstructed actual supply surface and checks its highlight/label, preserves gallery state across stage navigation, resets the render cursor/controller/images, and downloads both supplied programs. Full project TypeScript and production Vite build pass; final view refinement passes focused strict TypeScript and the rebuilt compiled test. Inventory verifies 92/150 Phase 1 workshops, 58 remaining, with all 61 Phase 2 guides unpublished."
   ],
   "sources": {
     "manifest": "asset-sources/tilt-snapshot/sources.json",
@@ -43,10 +45,7 @@
     "The private exploded camera view moves the flex/head away for contact inspection. It does not claim a validated assembly trajectory or flexible-body physics.",
     "Mechanical dimensions, clamp hardware, pointer/stop shapes and kinematic easing are authored teaching geometry, not a tested manufactured fixture, force/torque solver or print-ready kit. Integral ears belong to the prepared deck. Radial set-screw/thread details are reference envelopes rather than a full thread engagement model."
   ],
-  "remaining": [
-    "Polish the complete guided flow and document the prepared hinge fixture, authored motion/clearance and timing assumptions consistently.",
-    "Integrate the completed private workshop into its sixth public route and verify all six stages, responsive runtime, final full-project TypeScript, production build and frozen-cohort registration inventory before publishing."
-  ],
+  "remaining": [],
   "reproduce": [
     "node --test tests/tilt-snapshot-*.test.mjs",
     "node scripts/inspect-tilt-camera-board.cjs",
@@ -59,10 +58,15 @@
     "node --test tests/tilt-ftdi-board.test.mjs tests/tilt-workshop-setup.test.mjs tests/tilt-workshop-wiring.test.mjs tests/tilt-wire-insertion.test.mjs tests/tilt-serial-transfer.test.mjs",
     "node scripts/inspect-tilt-ftdi.cjs",
     "node scripts/inspect-tilt-station.cjs",
-    "node scripts/inspect-tilt-workshop-layout.cjs"
+    "node scripts/inspect-tilt-workshop-layout.cjs",
+    "ATLAS_TILT_URL='http://127.0.0.1:5190/#/project-builder/directory-45/workshop' node scripts/inspect-tilt-station.cjs",
+    "ATLAS_TILT_URL='http://127.0.0.1:5190/#/project-builder/directory-45/workshop' ATLAS_TILT_WIDTH=390 node scripts/inspect-tilt-station.cjs",
+    "node scripts/inspect-tilt-public-routes.cjs",
+    "ATLAS_BASE_URL='http://127.0.0.1:5191/' node scripts/inspect-tilt-public-routes.cjs",
+    "ATLAS_BASE_URL='http://127.0.0.1:5191/' node scripts/inspect-tilt-compiled.cjs"
   ],
   "layoutIntent": {
-    "status": "Private guided wiring/program/experiment station, actual lens capture, animated lead insertion and conservative serial completion are implemented and tested. Mechanical/FFC animation, complete station interaction/clearance and public integration remain pending.",
+    "status": "Released Mount/Connect/Program/Experiment lesson with fitted source-based boards, animated upper/lower retention, real connector/ribbon assembly, guarded upload/calibration, actual lens rendering and conservative serial completion. Hinge/frame are explicitly supplied as a prepared fixture.",
     "platform": "Hinge about world Z with a level X/Z deck and world Y up. Mount the IMU so its X arrow maps to deck X, Y lies parallel to the hinge and Z points up. Derive accelerometer input from the actual transformed sensor axes at each sample; do not feed the requested slider angle directly.",
     "camera": "Keep the source board coordinate convention (radio normal +Y, camera outward -Y). An upright edge-retained camera bracket on the hinged deck can rotate the board by -90\u00b0 around X: camera outward becomes +Z, while its local +Z becomes world up. The PCB has no corner mounting bores; use edge clamps that clear the real pin, module and optical envelopes.",
     "optics": "Use the actual transformed lens datum [0,-9.5,8], local forward [0,-1,0] and local up [0,0,1] to construct the capture camera in world coordinates. This avoids an upside-down camera from a guessed Euler rotation. Place a physical fixed toy/marker target ahead of the rig. Render the sketch QQVGA JPEG view at 160\u00d7120, with a declared authored field of view; verify actual output pixels and downloads.",

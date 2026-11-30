@@ -2,9 +2,11 @@
 
 ## Phase 1 — 150 published Guided Builds
 
-Current verified total: **91 / 150 workshops**. **59** remain in Phase 1; **61** additional guides remain in Phase 2. Counts and in-progress descriptions in earlier checkpoint notes describe those earlier states.
+Current verified total: **92 / 150 workshops**. **58** remain in Phase 1; **61** additional guides remain in Phase 2. Counts and in-progress descriptions in earlier checkpoint notes describe those earlier states.
 
-Latest completed: **Interactive Detection Systems (Radar, Ultrasonic, RFID) (`directory-44`)**. Next Phase 1 guide in catalog order: **Advanced Microcontroller Setups (ESP32-CAM, MPU6050) (`directory-45`)**.
+Latest completed: **Advanced Microcontroller Setups (ESP32-CAM, MPU6050) (`directory-45`)**. Next Phase 1 guide in catalog order: **Automated AI Content Generation & Publishing Workflows (`directory-46`)**.
+
+Camera release: source-based ESP32-CAM / MPU-6050 / FTDI geometry, actual clickable parts and wires, board and connector assembly animations, guarded upload/reset/calibration, real lens-view JPEGs with conservative serial completion, persistent stage-return state and a clean new-build reset. All 35 tilt tests, desktop/phone public interaction and geometry checks, all six development/compiled routes, standalone compiled operating flow, full TypeScript, production build and scope inventory pass. The hinge/frame are an explicitly prepared teaching fixture; optics, hardware dimensions and motion assumptions remain documented in the QA report.
 
 Cohort correction: earlier totals included Air Quality (`directory-38`), which is outside the frozen Phase 1 list. Its verified code is preserved for Phase 2; it is no longer prematurely published. True Phase 1 progress increased from 86 to 87 with the door-lock release. The original 150 + 61 scope is unchanged.
 
