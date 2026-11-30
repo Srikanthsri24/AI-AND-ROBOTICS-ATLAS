@@ -2,9 +2,11 @@
 
 ## Phase 1 — 150 published Guided Builds
 
-Current verified total: **94 / 150 workshops**. **56** remain in Phase 1; **61** additional guides remain in Phase 2. Counts and in-progress descriptions in earlier checkpoint notes describe those earlier states.
+Current verified total: **95 / 150 workshops**. **55** remain in Phase 1; **61** additional guides remain in Phase 2. Counts and in-progress descriptions in earlier checkpoint notes describe those earlier states.
 
-Latest completed: **Python Apps for Computer Vision and Predictive Modeling (`directory-47`)**. Next Phase 1 guide in catalog order: **Multi-tenant school ERP and CRM web applications (`directory-48`)**.
+Latest completed: **Multi-tenant School ERP and CRM Web Applications (`directory-48`)**. Next Phase 1 guide in catalog order: **Custom web dashboards integrated with AI pipelines (`directory-49`)**.
+
+School release: two-archive service desk with 18 real selectable owner groups, badges/selector, permission gate/token, scoped record display and animated admissions cards. Twelve tests, 1,624 sampled geometry positions, moving labels, rollback, retained data/activity/view/reset, six application stages, full TypeScript, final build, downloadable rule-package execution and independent compiled desktop/phone workflows pass. Primary/selected button hovers and instant label colours are verified in school and analytics. This is an explicit fictional-data software metaphor, not a server authorization boundary; the separate desk/Finished-demo exercise scope is stated in the UI. See `docs/qa/school-desk-release.md`.
 
 Analytics release: project-specific image-inspection/prediction bench with 21 selectable part groups, four station fits, two animated USB connections, real sample-pixel flood fill, training/held-out regression, plotted model and treaded rover. Moving labels, Stop, in-flight departure, stage-return continuity/reset, all six application routes, eight maths/controller tests, rendered fitting/connector geometry samples, Python-program parity, full TypeScript, build and independent compiled desktop/phone flows pass. The supplied-image and authored-geometry scope, sampled collision evidence and estimate-driven motion limitations are explicit in `docs/qa/analytics-bench-release.md`.
 
@@ -12,7 +14,7 @@ Publishing release: project-specific four-station software-workflow teaching des
 
 Camera release: source-based ESP32-CAM / MPU-6050 / FTDI geometry, actual clickable parts and wires, board and connector assembly animations, guarded upload/reset/calibration, real lens-view JPEGs with conservative serial completion, persistent stage-return state and a clean new-build reset. All 35 tilt tests, desktop/phone public interaction and geometry checks, all six development/compiled routes, standalone compiled operating flow, full TypeScript, production build and scope inventory pass. The hinge/frame are an explicitly prepared teaching fixture; optics, hardware dimensions and motion assumptions remain documented in the QA report.
 
-In progress: `directory-48` has a private school-service desk with two archives, scoped record display, badges/selector, animated permission gate/token and admissions rail. Twelve tests, focused TypeScript, moving badge/card labels, rollback, retained activity/view/reset and 1,624 sampled geometry poses pass. Eighteen real selections and the expanded phone workflow pass. It remains unregistered while application integration and release checks are completed; see `docs/qa/school-desk-checkpoint.md`.
+Next: inspect the custom web-dashboard/AI-pipeline guide and build its own sixth workshop. It is not registered or counted complete.
 
 Cohort correction: earlier totals included Air Quality (`directory-38`), which is outside the frozen Phase 1 list. Its verified code is preserved for Phase 2; it is no longer prematurely published. True Phase 1 progress increased from 86 to 87 with the door-lock release. The original 150 + 61 scope is unchanged.
 

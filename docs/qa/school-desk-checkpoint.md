@@ -1,3 +1,5 @@
+> Historical private checkpoints; superseded by the completed [school desk release](school-desk-release.md).
+
 # School ERP/CRM desk — private first checkpoint
 
 Target: directory-48, Multi-tenant School ERP and CRM Web Applications. Existing five public stages, seed data and shared school-workspace engine are unchanged. This desk is private and unregistered: 94/150 Phase 1 workshops are complete, 56 remain, and all 61 Phase 2 guides remain unpublished.

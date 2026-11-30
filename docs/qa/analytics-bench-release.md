@@ -24,3 +24,7 @@ Production verification completed:
 - Frozen scope remains 211 guides / 150 published. This release raises Phase 1 to 94 verified registered workshops, with 56 awaiting; Phase 2 remains 61 unpublished guides.
 
 Local workshop: http://127.0.0.1:5190/#/project-builder/directory-47/workshop
+
+## Scoped UI follow-up
+
+The school-desk release also corrects analytics primary/selected hover colours and removes colour cross-fades from its buttons. Compiled computed-style checks at 1450px and 390px confirm instant white selected text and 8.341:1 settled hover contrast. See `workshop-button-hover.json`. The analytics controller/model are unchanged.

@@ -1,4 +1,4 @@
-import { useEffect, useRef, useState } from 'react';
+import { useEffect, useRef, useState, lazy, Suspense } from 'react';
 import { ArrowLeft, ArrowRight, Building2, Check, ClipboardList, Database, Download, GraduationCap, ShieldCheck, Users } from 'lucide-react';
 import seed from '../data/school-workspaces.json';
 import { advanceInquiry, createSession, permissions, scopeRecords, setAttendance, type Role } from '../data/school-workspace-engine.mjs';
@@ -7,8 +7,9 @@ import { schoolProject } from '../data/school-workspace-project';
 import { download } from './state';
 import '../styles/school-workspaces.css';
 
-const names = ['Overview','Components','Assembly','Program & test','Finished demo'];
-const routes = ['overview','components','assembly','test','demo'];
+const SchoolDesk=lazy(()=>import('./SchoolDesk'));
+const stages = ['Overview','Components','Assembly','Program & test','Finished demo','3D Workshop'];
+const routes = ['overview','components','assembly','test','demo','workshop'];
 const root = '#/project-builder';
 const route = (stage:number) => `${root}/${schoolProject.id}/${routes[stage]}`;
 const roleNames: Record<Role,string> = {admin:'Administrator',teacher:'Teacher',student:'Student'};
@@ -61,10 +62,10 @@ export default function SchoolWorkspaceWorkshop({stage}:{stage:number}) {
   return <div className="gp-page gp-build sw-page">
     <a href={root} className="gp-back"><ArrowLeft size={16}/>All projects</a>
     <header className="gp-title"><h1>{schoolProject.title}</h1><p>{schoolProject.outcome}</p></header>
-    <nav className="gp-stages" aria-label="Project stages">{names.map((name,i)=><a key={name} href={route(i)}
+    <nav className="gp-stages" aria-label="Project stages">{stages.map((name,i)=><a key={name} href={route(i)}
       aria-current={stage===i?'step':undefined}><span>{i+1}</span>{name}</a>)}</nav>
     <section className="gp-panel" aria-labelledby="school-stage">
-      <h2 id="school-stage" ref={heading} tabIndex={-1}>{names[stage]}</h2>
+      <h2 id="school-stage" ref={heading} tabIndex={-1}>{stages[stage]}</h2>
       {stage===0&&<div className="gp-split">
         <div className="sw-art">
           <div className="sw-art-heading"><Building2 size={21}/> School workspaces</div>
@@ -132,6 +133,7 @@ export default function SchoolWorkspaceWorkshop({stage}:{stage:number}) {
           </section>
         </div>
       </div>}
+      {stage===5&&<Suspense fallback={<p role="status">Loading the school service desk…</p>}><p>This desk is a separate hands-on exercise using the sample schools. Its choices and edits are kept when you visit another guide stage. Start a new school desk to reset this exercise.</p><SchoolDesk/></Suspense>}
       {stage===4&&<div className="sw-workspace gp-guide">
         <header className="sw-dashboard-heading">
           <span className={`sw-school-mark sw-school-mark-${schoolId==='maple'?0:1}`}>{school.initials}</span>
@@ -188,8 +190,8 @@ export default function SchoolWorkspaceWorkshop({stage}:{stage:number}) {
       </div>}
     </section>
     <nav className="gp-footer" aria-label="Stage navigation">
-      {stage>0?<a className="gp-button gp-secondary" href={route(stage-1)}><ArrowLeft size={16}/>{names[stage-1]}</a>:<span/>}
-      {stage<4&&<a className="gp-button" href={route(stage+1)}>{names[stage+1]}<ArrowRight size={16}/></a>}
+      {stage>0?<a className="gp-button gp-secondary" href={route(stage-1)}><ArrowLeft size={16}/>{stages[stage-1]}</a>:<span/>}
+      {stage<5&&<a className="gp-button" href={route(stage+1)}>{stages[stage+1]}<ArrowRight size={16}/></a>}
     </nav>
   </div>;
 }

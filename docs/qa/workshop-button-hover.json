@@ -1,0 +1,77 @@
+{
+  "scope": "Computed final hover styles on the compiled school and analytics workshops at 1450px and 390px. The check waits for finite transitions and verifies immediate selected labels; it is not a whole-application accessibility audit.",
+  "states": [
+    {
+      "project": "directory-48",
+      "width": 1450,
+      "name": "2 \u00b7 School & role",
+      "foreground": "rgb(255, 255, 255)",
+      "background": "rgb(96, 58, 146)",
+      "transition": "box-shadow, transform",
+      "contrast": 8.341124120322203
+    },
+    {
+      "project": "directory-48",
+      "width": 1450,
+      "name": "Run scoped query",
+      "foreground": "rgb(255, 255, 255)",
+      "background": "rgb(96, 58, 146)",
+      "transition": "box-shadow, transform",
+      "contrast": 8.341124120322203
+    },
+    {
+      "project": "directory-47",
+      "width": 1450,
+      "name": "4 \u00b7 Demonstrate",
+      "foreground": "rgb(255, 255, 255)",
+      "background": "rgb(96, 58, 146)",
+      "transition": "box-shadow, transform",
+      "contrast": 8.341124120322203
+    },
+    {
+      "project": "directory-47",
+      "width": 1450,
+      "name": "Run predicted stopping demo",
+      "foreground": "rgb(255, 255, 255)",
+      "background": "rgb(96, 58, 146)",
+      "transition": "box-shadow, transform",
+      "contrast": 8.341124120322203
+    },
+    {
+      "project": "directory-48",
+      "width": 390,
+      "name": "2 \u00b7 School & role",
+      "foreground": "rgb(255, 255, 255)",
+      "background": "rgb(96, 58, 146)",
+      "transition": "box-shadow, transform",
+      "contrast": 8.341124120322203
+    },
+    {
+      "project": "directory-48",
+      "width": 390,
+      "name": "Run scoped query",
+      "foreground": "rgb(255, 255, 255)",
+      "background": "rgb(96, 58, 146)",
+      "transition": "box-shadow, transform",
+      "contrast": 8.341124120322203
+    },
+    {
+      "project": "directory-47",
+      "width": 390,
+      "name": "4 \u00b7 Demonstrate",
+      "foreground": "rgb(255, 255, 255)",
+      "background": "rgb(96, 58, 146)",
+      "transition": "box-shadow, transform",
+      "contrast": 8.341124120322203
+    },
+    {
+      "project": "directory-47",
+      "width": 390,
+      "name": "Run predicted stopping demo",
+      "foreground": "rgb(255, 255, 255)",
+      "background": "rgb(96, 58, 146)",
+      "transition": "box-shadow, transform",
+      "contrast": 8.341124120322203
+    }
+  ]
+}
