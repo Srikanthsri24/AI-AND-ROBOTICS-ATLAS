@@ -3115,3 +3115,11 @@ A physical ruler and finite flat target support 40/80 cm moves, tilt and removal
 Still private, pending integrated wiring/power, radar/RFID trials and complete learner/demo verification. Counts remain 90/150 Phase 1, 60 remaining; Phase 2 remains 61 unpublished.
 
 Sonar/target checkpoint: full strict project TypeScript and frozen-cohort audit also pass.
+
+### Detection distribution-board checkpoint (private, 2026-11-30)
+
+Added an authored 170-contact mini board with 34 physically separate five-contact ties, spring leaves, real shell bores, row/column markings and a cover cutaway. A–E5 supplies 5 V; A–E13 supplies ground. Each reserves three different holes for the controller, radar and sonar. Adjacent columns and the opposite bank stay isolated.
+
+Native Chrome verifies all 170 shell openings, the six cable datums and all 35 actual-owner clicks/highlights/visible labels. Printed cover markings disappear with the cutaway, and closing the cover clears the internal selection. The final render was reviewed. Two topology/contact tests and focused strict TypeScript pass. Internal spring geometry is an authored teaching reference, not manufacturing CAD.
+
+Workshop remains private pending cable/USB integration, motion/RFID trials and the full learner experience. Counts remain 90/150 Phase 1, with 60 remaining; Phase 2 remains 61 unpublished.

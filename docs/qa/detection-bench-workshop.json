@@ -30,7 +30,9 @@
     "Detailed HC-SR04 station adds four drilled supports/sleeves and reference fasteners. Three ordered actions seat sleeves, sensor and hardware. Native Chrome verifies all 29 actual owners, face contacts, open bores, thread entry, connector clearance, four bent leads and exact mounted cable endpoints.",
     "Finite flat-card target moves between real 40 cm and 80 cm ruler marks, tilts and parks outside the lane. Native geometry verifies the actual rendered transducer rims, target face, reflection point and ruler datums against the reference echo calculation. All six lane owners pass clicking, highlight and visible surface labels.",
     "Continuous target travel feeds the controller at exact acquisition boundaries. Sparse/dense frame advances agree, including intermediate moving-target readings. Native UI verifies fresh 40/80/no-echo results through five actual target commands. Eighteen detection tests pass; station and target renders visually reviewed.",
-    "Full strict project TypeScript check passes for the complete sonar station and moving-target checkpoint. Frozen-cohort publication audit passes with counts unchanged."
+    "Full strict project TypeScript check passes for the complete sonar station and moving-target checkpoint. Frozen-cohort publication audit passes with counts unchanged.",
+    "Added an authored 170-contact mini distribution board with 34 separate five-hole ties, actual open shell bores, contact leaves, row/column markings and a teaching cutaway. Only A\u2013E5 and A\u2013E13 are assigned 5 V and ground; there is no invented continuous rail.",
+    "Native Chrome verifies all 170 shell openings and six reserved connector datums. All 35 real owners pass pointer clicking, material highlighting and visible labels. Cover markings disappear with the teaching cutaway, and closing the cover clears the internal selection. The final render was visually reviewed. Two distribution topology/contact tests and focused strict TypeScript pass."
   ],
   "sources": {
     "manifest": "asset-sources/detection-bench/sources.json",
@@ -51,7 +53,8 @@
     "The Uno/PN532 board footprints retain original source metadata and notices. Component body heights and blind-post/fastener geometry are authored reference dimensions.",
     "The guide uses stackable shield headers to expose the external project pins. These fitted connectors are a kit choice beyond the underlying board photograph; no exact photo scan or manufacturing tolerance is implied.",
     "The screw motion uses an authored 0.45 mm reference advance; no torque, thread deformation or manufactured-fit validation is simulated.",
-    "Sonar uses an ideal finite flat-card specular reference, not an acoustic field, material, multipath or detection-probability solver. Slowed visible pulse rings are a teaching overlay. The private trial starts with prepared reference wiring; integrated learner wiring and power guards remain pending."
+    "Sonar uses an ideal finite flat-card specular reference, not an acoustic field, material, multipath or detection-probability solver. Slowed visible pulse rings are a teaching overlay. The private trial starts with prepared reference wiring; integrated learner wiring and power guards remain pending.",
+    "Mini-board contact springs and housing are authored teaching geometry using the existing 47 \u00d7 35 \u00d7 10 mm source envelope; no manufacturing CAD or contact-force behaviour is claimed."
   ],
   "remaining": [
     "Integrate verified reader, radar and sonar stations with shared wiring, power distribution and USB connection.",
@@ -70,6 +73,8 @@
     "node scripts/inspect-detection-reader.cjs --geometry-only",
     "node --test tests/detection-*.test.mjs",
     "node scripts/inspect-detection-sonar.cjs",
-    "node scripts/inspect-detection-sonar-lane.cjs"
+    "node scripts/inspect-detection-sonar-lane.cjs",
+    "node --test tests/detection-power-board.test.mjs",
+    "node scripts/inspect-detection-power.cjs"
   ]
 }
