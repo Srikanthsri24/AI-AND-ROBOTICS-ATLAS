@@ -27,7 +27,7 @@ Recorded Serial lines are filtered to the current boot so resetting does not sho
 
 ## Required before release
 
-The preview is preassembled. Add real assembly sequencing/animations, dependency/power gates, stopped-supply stand removal and a realistic short floor demonstration. Pose presets currently change the authored pad pose directly; add gradual motion feeding the same visible pose into captured input samples. Complete the project instructions/use-case explanation at each step.
+The operating preview remains preassembled; the separate electrical placement exercise now provides eight gated animations. Complete mechanical and wiring assembly sequencing, stopped-supply stand removal and a realistic short floor demonstration. Pose presets currently change the authored pad pose directly; add gradual motion feeding the same visible pose into captured input samples. Complete the project instructions/use-case explanation at each step.
 
 Finish rendered support, bore, keyed-hub, electrical-contact, USB and full wire/tether clearance checks throughout assembly and operating poses. In particular, the present checks do not prove all local-wire crossings or all cable-to-component clearances. Consider a split/removable strain-relief construction or explicitly prepared harness so assembly does not push a pre-crimped connector through a smaller closed bore. Improve the motor neck's internal bore detail and verify caster/shaft fits. Inspect all important visible groups in appropriate assembly contexts; normally covered mounting pads need not be falsely claimed visible through their retaining heads.
 
@@ -40,3 +40,13 @@ Replaced both closed tether guides with two separate semicircular-channel halves
 The private preview remains unregistered, with full assembly and floor trials pending. Completed counts stay 99 / 150.
 
 Verification: `scripts/inspect-gesture-rover-clamps.cjs` passes at 1450 px and 390 px, checking both cap endpoints, separate half profiles, two screws per cap, USB/AA interlocks and overflow/errors. The full desktop `inspect-gesture-rover-rig.cjs` regression passes with actual part highlights, direction/stop/fault/reset behavior and moving tether/tyre labels. Focused strict TypeScript and the six geometry/axis tests pass. The opened pad render was visually reviewed. This does not establish complete mechanical tolerance or full harness collision coverage.
+
+## Electrical placement sequence (private)
+
+Added an explicit eight-step component-installation exercise on the prepared raised-wheel mechanical fixture. The actual Uno, driver, IMU, retaining heads, mini breadboard and tactile switch descend in their own coordinate frames; they retain their source geometry, selectable owners and material highlights. Board support spacers remain fitted, and retaining heads are withheld until the board has seated. Later electrical components are hidden until their step. Each step supplies instructions, rationale and a visual check. Next is gated on completed movement; logic/motor power and Enable are disabled throughout the exercise.
+
+This is electrical component placement, not a finished whole-project assembly sequence. Wires and the USB lead are hidden while placement is active; returning explicitly opens the existing prepared operating rig. Full mechanical installation, cable routing/connector insertion and the subsequent stand/floor handoff remain release requirements. Motion is an authored placement demonstration, not simulated tool torque or a physical collision solver.
+
+Electrical placement verification: focused strict TypeScript and two state/timing tests pass. `inspect-gesture-rover-assembly.cjs` passes all eight actual placement motions at desktop (1450 px) and phone (390 px), checking intermediate and seated positions, next-step/power gates, absent wiring during placement, restoration of the prepared rig and layout/page errors. The installed, unretained IMU render was visually reviewed. These checks do not prove collision-free mechanical fabrication or complete wire routing.
+
+The full prepared-rig desktop regression also passes after adding placement wrappers: representative real surfaces/material highlights, wheel directions and stops, latched read faults/reset, moving tyre/tether labels, pause/export, request/errors and overflow remain verified.
