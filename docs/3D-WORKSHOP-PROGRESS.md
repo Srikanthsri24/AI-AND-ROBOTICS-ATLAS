@@ -10,7 +10,7 @@ Publishing release: project-specific four-station software-workflow teaching des
 
 Camera release: source-based ESP32-CAM / MPU-6050 / FTDI geometry, actual clickable parts and wires, board and connector assembly animations, guarded upload/reset/calibration, real lens-view JPEGs with conservative serial completion, persistent stage-return state and a clean new-build reset. All 35 tilt tests, desktop/phone public interaction and geometry checks, all six development/compiled routes, standalone compiled operating flow, full TypeScript, production build and scope inventory pass. The hinge/frame are an explicitly prepared teaching fixture; optics, hardware dimensions and motion assumptions remain documented in the QA report.
 
-Next: inspect the existing Python vision/predictive-modeling guide and build its own sixth workshop; it is not yet registered or counted complete.
+In progress: `directory-47` has a private, unregistered image-analysis and stopping-estimate bench: actual sample-pixel flood fill, training/held-out regression, an animated treaded rover and seventeen selectable part groups. Six controller/maths tests, focused TypeScript and desktop browser interaction pass. Further assembly, continuity and release verification remain; see `docs/qa/analytics-bench-checkpoint.md`.
 
 Cohort correction: earlier totals included Air Quality (`directory-38`), which is outside the frozen Phase 1 list. Its verified code is preserved for Phase 2; it is no longer prematurely published. True Phase 1 progress increased from 86 to 87 with the door-lock release. The original 150 + 61 scope is unchanged.
 
