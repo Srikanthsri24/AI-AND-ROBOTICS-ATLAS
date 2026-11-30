@@ -71,3 +71,8 @@ Each exposed centreline is507 mm plus an8 mm connector envelope, retaining the n
 Focused strict TypeScript and six layout tests pass. Radius-padded route samples clear the tank walls and shelf; destinations are distinct. Native `inspect-refill-sensor-leads.cjs` passes desktop and phone on the rounded routes: actual nine rendered path endpoints match sensor exits and socket rear positions, nominal lengths remain515 mm, all nine housing channels are open with surrounding plastic, and socket supports contact both shelf and housings. All nine conductors, three housings and three representative OUT contacts pass actual clicks, material highlights and visible labels. IDs are unique across the combined scene. Whole desktop/phone renders were reviewed; the final rounded desktop render was additionally reviewed.
 
 Factory leads remain disconnected from the Uno. Separate extensions, sensor power distribution, driver/pump/USB supply wiring, automatic flow/controller integration, assembly and release checks remain pending. No public registration; total100/150.
+
+
+## Sensor distribution source checkpoint
+
+Added a dry mini breadboard with two separately owned five-hole metal contact strips for sensor5 V and GND. Each reserves a Uno feed and three sensor connections, leaving one spare socket. The local wrapper replaces only the designated instanced contacts with independently selectable matching geometry. Seven layout tests and focused strict TypeScript pass. Native clicking, material highlighting and visual review remain pending for this addition; no extensions or power connection are fitted yet. Directory-54 remains private and unregistered; total100/150.

@@ -1,0 +1,9 @@
+import {carMiniHole} from './bluetooth-mini-breadboard';
+export const refillDistribution=[25,92,-126.5] as const;
+export const refillDistributionStrips=[{id:'refill-sensor-5v-strip',column:0,bank:-1 as const,label:'Sensor 5 V · five-hole strip'},{id:'refill-sensor-gnd-strip',column:16,bank:1 as const,label:'Sensor GND · five-hole strip'}] as const;
+export function refillDistributionPoint(domain:'5v'|'gnd',row:number):[number,number,number]{if(domain!=='5v'&&domain!=='gnd')throw new RangeError('Unknown sensor distribution domain');const s=refillDistributionStrips[domain==='5v'?0:1],p=carMiniHole(s.column,s.bank,row);return[refillDistribution[0]+p[0]*50,refillDistribution[1]+p[1]*50,refillDistribution[2]+p[2]*50];}
+export const refillDistributionAssignments=(['5v','gnd'] as const).flatMap(domain=>['Uno feed','source sensor','lower sensor','upper sensor'].map((role,row)=>({domain,row,role,point:refillDistributionPoint(domain,row)})));
+export const refillDistributionParts=[
+ {id:'refill-sensor-distribution',label:'Sensor distribution breadboard',description:'A 170-contact mini board with independent five-hole strips. The centre gap separates its two banks; it has no continuous power rail.',connection:'Column 1 upper bank is designated 5 V; column 17 lower bank is designated GND. Feed row 1 and use separate rows 2–4 for the three sensors. Row 5 stays spare. No jumpers are installed yet.'},
+ ...refillDistributionStrips.map(s=>({id:s.id,label:s.label,description:'These five actual metal socket contacts share one internal clip. Selecting this strip highlights its clip, rings and springs; other strips remain separate.',connection:'One contact is reserved for the Uno feed, three distinct contacts for sensor leads, and one is spare. This strip is unpowered until its wiring is fitted.'})),
+];
