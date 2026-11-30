@@ -1,9 +1,9 @@
 {
   "project": "directory-44",
-  "status": "in-progress-private-usb-worktop-verified",
+  "status": "in-progress-private-rfid-trial-verified",
   "publishedWorkshop": false,
   "scope": "Three sensor stations sharing one Uno: SEN0192 motion-edge counter, HC-SR04 timed range and Adafruit PN532 classroom tag identity. The previous public demo remains in use until the complete new workshop is verified.",
-  "verifiedTests": 31,
+  "verifiedTests": 39,
   "verified": [
     "Reference runtime preserves the actual sketch ten-microsecond trigger, integer echo conversion, one-second report-start windows, reader initialization latch, missing/invalid echoes and distinct example tag identifiers.",
     "Executed the unchanged downloadable detection_bench.ino under compiled reference Arduino/PN532 adapters. Serial rows, report completion times and uint16 interrupt counters agree for six input scenarios with both successful and failed reader initialization. Interrupts inside the trigger, echo wait and RFID wait enter the next report, not the prior snapshot.",
@@ -50,7 +50,17 @@
     "Native reference start produces zero motion, no echo and no tag because no physical trial targets are present in this preview. Reader initialization succeeds with the prepared shield. Unplugging extinguishes actual radar power emission and stops new serial reports; computer source-off blanks the mapped display.",
     "Visual review caught illegible small SDF laptop text. Replaced it with a locally rendered 1280 \u00d7 774 monitor texture and added a front-facing display close-up. Revised screen and laptop renders were visually reviewed. Screen/wood textures dispose on replacement or unmount.",
     "Four new USB guard, fitting-order, trajectory and fixed-length tests pass. Focused strict TypeScript passes for all new modules and the integrated private fixture.",
-    "All 31 detection tests, full strict project TypeScript and frozen-cohort inventory audit pass for the worktop/USB checkpoint. Native final browser run also passes after the readable-screen revision. No workshop registration, production build or deployment was made."
+    "All 31 detection tests, full strict project TypeScript and frozen-cohort inventory audit pass for the worktop/USB checkpoint. Native final browser run also passes after the readable-screen revision. No workshop registration, production build or deployment was made.",
+    "Added three distinct physical classroom cards: two printed reference PVC NFC badges with different example UIDs, and a thinner plain paper card without an inlay. Rounded profiles and separate tray pockets give actual card-floor contact and clear rim openings. Their hidden inlays are described, not represented as manufacturer CAD.",
+    "Nine actual card actions lift, translate, lower, raise, turn and return the selected card. Lifted travel clears the kit; the reader presentation point follows the source-layout antenna datum. The pose, orientation and distance drive an explicitly authored coupling envelope. The plain card can be correctly positioned yet still yield no identity.",
+    "The RFID adapter resolves the first changed geometric input on the microsecond grid. A card arriving during a pending reader wait can shorten it by the existing 18 ms reference response; sparse and dense advancement agree. Completed serial rows remain historical snapshots until a fresh report.",
+    "Native Chrome verifies four actual card/tray owners with pointer click, material highlight and visible labels. It checks physical card centres/normals, the rendered copper top datum and actual empty tray openings. All nine real card actions produce fresh expected A/B/plain and raised/tilted/returned outcomes.",
+    "Visual review caught overlapping card cap/print surfaces. Cards now use a printed top face, a separate back and wall-only extrusion, rather than drawing two coplanar caps. The final badge and tray renders were reviewed without the earlier striping.",
+    "A browser replay exposed an animation deadline stall for fractional starts such as 2000.007 ms. Detection fitting/USB/target animations now compare integer microsecond ticks; RFID and sonar event schedulers also reject a nonadvancing event instead of freezing. Regression tests cover exact deadlines across all six detection motion types and sparse/dense fractional-start target schedulers.",
+    "Added an explicitly prepared complete-bench adapter for private trials and the later finished demo, plus an initial unassembled hardware state for the future guided flow. The shared physical renderer keeps power availability tied to actual prepared lead/shield/USB states. Native metadata IDs remain unique.",
+    "Five RFID tests and three new clock regression tests pass. Focused strict TypeScript passes. The full native RFID replay and the USB browser regression pass after the timing correction.",
+    "The sonar lane browser regression also passes after the clock correction: five actual target commands, rendered ruler/face datums, reflection geometry, fresh expected range/no-echo rows and all six actual-owner labels. All 39 detection tests pass.",
+    "Full strict project TypeScript and frozen-cohort inventory audit pass for the complete RFID and clock-fix checkpoint. Native RFID, USB and sonar browser replays pass. No workshop registration, production build or deployment was made."
   ],
   "sources": {
     "manifest": "asset-sources/detection-bench/sources.json",
@@ -76,11 +86,14 @@
     "Cable housing, contact and keyed-plug geometry are authored kit references, not manufacturer connector CAD. Reference leads use 150, 350 and 450 mm lengths to fit this layout; verify the real kit or move stations closer. The service bend preserves length but does not solve elastic/gravity dynamics.",
     "Cable clearance checks cover sampled assembly progress and rendered centreline rings; closed-box clearance is not a complete arbitrary-mesh or manufacturing-tolerance collision proof. USB power/programming, final worktop and the integrated learner workflow remain pending.",
     "Laptop, table and USB connector bodies are authored reference geometry. Exact contact overlaps describe this visual model, not a manufacturer specification. USB enumeration, operating-system boot, hot-plug transients and AVR reset latency are not simulated.",
-    "The private USB preview starts with already prepared hardware and leads; the explicit wiring check guards the final powered connection. Full learner assembly and target trials remain pending. The laptop renders local programming instructions and reference serial output; it does not compile or upload to a real board."
+    "The private USB preview starts with already prepared hardware and leads; the explicit wiring check guards the final powered connection. Full learner assembly and target trials remain pending. The laptop renders local programming instructions and reference serial output; it does not compile or upload to a real board.",
+    "The card presentation band is an authored pose reference, not a calibrated PN532 RF field, antenna design or guaranteed physical read distance. Badge UIDs are example fixtures, not scanned personal cards.",
+    "Card trajectories are rigid teaching animations without a simulated hand, contact force or flexure. The printed surfaces and hidden-inlay descriptions are authored examples; no claim of manufacturer card CAD is made.",
+    "The private RFID trial holds the nonfocused radar/sonar inputs fixed; it does not solve radio/acoustic cross-sensitivity between every moving object on the bench. The full guided workflow and combined trial scene remain pending."
   ],
   "remaining": [
-    "Add physical radar movement and RFID tag-presentation trials, combining them with the verified sonar target lane and exact sketch reference.",
-    "Build the guarded integrated assembly, complete learner layout and captioned lesson around the verified hardware, wiring, USB host and worktop. Clarify the v1.3 default I\u00b2C configuration with both selector solder jumpers open.",
+    "Add the physical radar movement trial and combine it with the verified RFID and sonar target actors and exact sketch reference.",
+    "Build the guarded integrated assembly, complete learner layout and captioned lesson around the verified kit. Clarify the v1.3 default I\u00b2C configuration with both selector solder jumpers open.",
     "Verify all six public stages, mobile/runtime/build and complete project-specific behaviour before registering the workshop."
   ],
   "reproduce": [
@@ -101,6 +114,9 @@
     "node scripts/inspect-detection-wires.cjs",
     "node scripts/inspect-detection-wires.cjs --geometry-only",
     "node --test tests/detection-usb.test.mjs",
-    "node scripts/inspect-detection-usb.cjs"
+    "node scripts/inspect-detection-usb.cjs",
+    "node --test tests/detection-rfid-target.test.mjs tests/detection-motion-clock.test.mjs",
+    "node scripts/inspect-detection-rfid.cjs",
+    "node scripts/inspect-detection-rfid.cjs --visual-only"
   ]
 }

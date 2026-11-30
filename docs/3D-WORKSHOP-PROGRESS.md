@@ -3147,3 +3147,17 @@ Native practice blocks an unchecked final connection, then powers the prepared s
 Four new USB tests and focused strict TypeScript pass. Combined tests and the full strict project check are running. Still private/unregistered: radar/RFID target trials, integration with the sonar lane, guarded learner assembly/captioned flow and complete public/mobile/build verification remain pending. Counts remain 90/150 Phase 1, 60 remaining; Phase 2 remains 61 unpublished.
 
 Worktop/USB checkpoint: all 31 detection tests, full strict project TypeScript and frozen-cohort inventory audit pass. The final native run passes after the readable-screen revision. No production build or deployment was made for this private checkpoint.
+
+### Detection RFID trial and motion-deadline correction (private, 2026-11-30)
+
+Added two distinct printed PVC NFC examples and a thinner plain paper card in three physically open tray pockets. The selected card lifts clear, travels over the kit and lowers over the visible source-layout reader coil. Raising, turning and returning it change its actual pose. The geometry drives an authored presentation envelope; the plain card can be in position yet still produce no UID.
+
+The adapter resolves geometric input changes on the controller’s microsecond grid, including arrival during a pending tag wait. Five RFID tests verify distinct identities, plain-card rejection, continuous motion, exact input-edge timing and sparse/dense agreement. Native Chrome completes all nine actual card actions, checks all four new actual-owner clicks/highlights/labels, the rendered card/coil datums and tray openings, and waits for fresh expected serial reports. Card/tray renders were reviewed; overlapping print/cap surfaces were replaced with one printed cap plus a separate back and walls to remove striping.
+
+A later browser replay exposed a fractional-start completion bug: a 2000.007 ms start could finish at 0.9999999999999999, leaving a target scheduler on a zero-length event. All six detection motion types now compare integer microsecond ticks. RFID and sonar target schedulers reject nonadvancing events. Three regression tests cover exact deadlines and fractional-start sparse/dense runs. The final native RFID replay and USB regression pass; the sonar browser regression and combined/full checks are in progress.
+
+The project now has a shared physical kit renderer with explicit initial and prepared states for the coming guided flow. It remains unregistered pending radar movement, combined trials, learner assembly/captions and final public/mobile/build verification. Counts remain 90/150 Phase 1, 60 remaining; Phase 2 remains 61 unpublished.
+
+RFID/clock checkpoint: the sonar lane native regression also passes. All 39 detection tests and the frozen-cohort audit pass; full strict TypeScript is still running.
+
+RFID/clock checkpoint: full strict project TypeScript also passes. Native RFID, USB and sonar replays pass with the timing correction. No production build or deployment was made for this private checkpoint.

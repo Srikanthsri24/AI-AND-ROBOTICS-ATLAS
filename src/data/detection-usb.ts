@@ -1,3 +1,4 @@
+import{detectionClockStep,detectionMotionFraction}from'./detection-motion-clock';
 import{CatmullRomCurve3,Vector3}from'three';
 import uno from'./uno-r3-board-layout.json';
 import{detectionReader}from'./detection-reader-layout';
@@ -31,7 +32,7 @@ export function detectionUsbCommand(s:DetectionUsbState,action:DetectionUsbActio
  if(target===0&&s.hostOn&&otherEngaged&&!wiringReady)return{...s,message:'USB stays disconnected: finish and check the sensor wiring before the final powered connection.'};
  return{...s,motion:{end,from,to:target,start:s.clockMs,duration:1800},message:(target===0?'Seating ':'Withdrawing ')+(end==='uno'?'Uno Type-B':'computer Type-A')+' plug along its socket axis.'};
 }
-export function detectionUsbAdvance(s:DetectionUsbState,ms:number):DetectionUsbState{if(!Number.isFinite(ms)||ms<0)throw new RangeError('Invalid USB fitting interval');const clockMs=Math.round((s.clockMs+ms)*1000)/1000;if(!s.motion)return{...s,clockMs};const m=s.motion,t=Math.min(1,(clockMs-m.start)/m.duration),p=t*t*(3-2*t),value=t===1?m.to:m.from+(m.to-m.from)*p;return{...s,clockMs,[m.end==='uno'?'unoWithdrawal':'hostWithdrawal']:value,motion:t===1?null:m,message:t===1?'Connector travel complete. '+(m.to===0?'The shell and supported contacts are seated.':'The contact fingers are separated.'):s.message};}
+export function detectionUsbAdvance(s:DetectionUsbState,ms:number):DetectionUsbState{if(!Number.isFinite(ms)||ms<0)throw new RangeError('Invalid USB fitting interval');const clockMs=detectionClockStep(s.clockMs,ms);if(!s.motion)return{...s,clockMs};const m=s.motion,t=detectionMotionFraction(clockMs,m.start,m.duration),p=t*t*(3-2*t),value=t===1?m.to:m.from+(m.to-m.from)*p;return{...s,clockMs,[m.end==='uno'?'unoWithdrawal':'hostWithdrawal']:value,motion:t===1?null:m,message:t===1?'Connector travel complete. '+(m.to===0?'The shell and supported contacts are seated.':'The contact fingers are separated.'):s.message};}
 export const detectionUsbParts=[
  ['det-computer-body','Programming laptop chassis','A 260 × 180 mm authored laptop has a real open side port, separate base/cover panels and insulating feet.','The computer represents a USB host. This static frontend does not upload to real hardware.'],
  ['det-computer-keyboard','Arduino programming keyboard','Individual keycaps represent editing the supplied Arduino C++ sketch.','Install the Adafruit PN532 library, select Arduino Uno and the actual serial port, then verify and upload the downloaded sketch in Arduino IDE.'],
