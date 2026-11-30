@@ -23,7 +23,7 @@ export function tiltWireRoute(id:TiltLeadId,angle:number){const lead=tiltWorksho
  // loop. They must not stretch merely because the shared deck rotates.
  const a=tiltWiringEndpoint(lead.from,moving?0:angle),b=tiltWiringEndpoint(lead.to,moving?0:angle),p=a.at.clone().addScaledVector(a.out,12),q=b.at.clone().addScaledVector(b.out,12),index=tiltWorkshopLeads.indexOf(lead),lane=-124-index*3;
  const curve=new CurvePath<Vector3>();curve.add(new LineCurve3(a.at,p));
- if(moving){const c1=p.clone().add(new Vector3(0,24,-45-index*2)),c2=q.clone().add(new Vector3(0,24,-45-index*2));curve.add(new CubicBezierCurve3(p,c1,c2,q))}else{const mid=new Vector3((p.x+q.x)/2,Math.max(40,p.y,q.y)+20,lane);curve.add(new CubicBezierCurve3(p,p.clone().addScaledVector(a.out,22),mid.clone().add(new Vector3(-18,0,0)),mid));curve.add(new CubicBezierCurve3(mid,mid.clone().add(new Vector3(18,0,0)),q.clone().addScaledVector(b.out,22),q))}
+ if(moving){const c1=p.clone().add(new Vector3(0,24,-45-index*2)),c2=q.clone().add(new Vector3(0,24,-45-index*2));curve.add(new CubicBezierCurve3(p,c1,c2,q))}else{const mid=new Vector3((p.x+q.x)/2,Math.max(40,p.y,q.y)+(id==='imu-ground'?100:20),lane);curve.add(new CubicBezierCurve3(p,p.clone().addScaledVector(a.out,22),mid.clone().add(new Vector3(-18,0,0)),mid));curve.add(new CubicBezierCurve3(mid,mid.clone().add(new Vector3(18,0,0)),q.clone().addScaledVector(b.out,22),q))}
  curve.add(new LineCurve3(q,b.at));
  const transform=moving?tiltDeckMatrix(angle).multiply(new Matrix4().copy(tiltDeckMatrix(0)).invert()):new Matrix4();
  return{curve,transform,from:tiltWiringEndpoint(lead.from,angle),to:tiltWiringEndpoint(lead.to,angle),color:tiltWireColors[id],lead};
