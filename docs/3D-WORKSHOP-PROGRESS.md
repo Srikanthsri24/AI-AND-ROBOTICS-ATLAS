@@ -3043,3 +3043,11 @@ Added the project-specific active cooler and original four-way fan harness. The 
 The harness has separately selectable red supply, blue PWM, black return and yellow tach conductors; all retain their 55 mm reference length and separation throughout motion. Fan rotation uses independent CPU-reference bands/hysteresis and deliberately slowed viewing speed. It is independent of the room-temperature LED experiment.
 
 All 21 cooler owners pass actual native clicking, material highlighting and visibly anchored callouts, including the instanced fins. All 66 Pi owners pass regression with the refined top-entry fan socket. Seventeen tests and full TypeScript pass. The private fixture is `scripts/fixtures/pi-climate-cooler.html`; QA is in `docs/qa/pi-climate-workshop.json`. No new workshop registration: totals remain 89/150, with GPIO/breadboard wiring, assembly UI, complete demo and public release still pending.
+
+### Pi breadboard component checkpoint (private, 2026-11-30)
+
+Added the 400-contact breadboard, 220 Ω resistor and bent leads, two separately identifiable LED leads, flat-flange lens, sealed die/bond wire, and tactile capture switch with real retaining aperture and moving cap. Seven used five-hole ties and four separate bus strips each have their own actual highlights and explanations. The front ground bus is used; the other printed rails remain unpowered.
+
+All 400 physical openings and eight component lead targets pass native geometry checks. All 24 circuit owners pass real clicking, material highlighting and visibly anchored labels. Direct cap holding/release moves 0.65 mm; actual lens emission turns fully off/on, and the explicitly virtual optical cutaway exposes the sealed internals. Four additional topology/occupancy checks bring the Pi suite to 21 passing tests. Full strict TypeScript passes.
+
+The circuit fixture explicitly remains unwired and unregistered. Next: four Pi/sensor jumper pairs, three Pi/breadboard connections and two local return jumpers, then worktop/supports, supply/display, integrated build/runtime and public release. The existing component socket coordinates are in `src/data/pi-climate-circuit.ts`; the Pi and sensor endpoint helpers are in their respective layout modules. Progress remains 89/150 workshops, 61 remaining in Phase 1 and 61 unpublished Phase 2 guides.

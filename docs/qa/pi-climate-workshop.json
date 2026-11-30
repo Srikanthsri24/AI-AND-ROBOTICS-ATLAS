@@ -1,6 +1,6 @@
 {
   "project": "directory-43",
-  "status": "in-progress-private-cooler-verified",
+  "status": "in-progress-private-circuit-components-verified",
   "publishedWorkshop": false,
   "scope": "Raspberry Pi 5 climate/capture bench using the photographed Adafruit SHT31-D STEMMA QT revision. The new workshop remains unregistered. Browser inputs are reference values, not live sensor measurements.",
   "verified": [
@@ -24,7 +24,13 @@
     "Native moving-geometry checks compare actual tube endpoints directly with the grommet holes and plug wire entries. The final plug envelope fits within the top-entry socket; contact blades and four separate plug channels align.",
     "Actual rotor vertices clear the base, roof and volute. The top inlet is a physical opening. The slowed rendered rotor responds to an independent CPU reference with documented fan bands/hysteresis, and stops with power.",
     "All 21 cooler owners pass native actual pointer selection, material highlight, matching triangle/instance surface anchors and visibly rendered labels at their exposed fitting stage. All 66 Pi owners pass regression after the fan-socket refinement.",
-    "All 17 focused tests and full strict TypeScript pass. Private cooler rendering visually reviewed; no workshop registration or production deployment was performed."
+    "All 17 focused tests and full strict TypeScript pass. Private cooler rendering visually reviewed; no workshop registration or production deployment was performed.",
+    "Added a real 400-contact, 30-column breadboard with four independent bus strips and seven individually selectable used five-hole ties. Remaining strips are explicitly unused/independent, not portrayed as one common net.",
+    "Component/contact data reserves eight resistor/LED/switch holes and seven separate jumper sockets with no duplicate occupancy. Circuit topology checks reject resistor bypass, separate LED anode/cathode ties and preserve GPIO17 pull-up isolation until the switch closes.",
+    "Native Chrome checks all 400 rendered plastic openings. Two resistor tips, the unequal LED lead tips and four switch legs land in their separately reserved physical holes at the documented insertion depths.",
+    "All 24 circuit owners pass actual pointer selection, material highlighting, matching triangle/instance anchor and a visible label. Includes seven used ties and each of four separate bus strips.",
+    "Directly holding the real cap moves its mesh 0.65 mm and release restores it. Actual LED lens emission switches between zero and its lit level. A clearly labelled virtual optical cutaway exposes the sealed die/bond wire for inspection without teaching physical LED dismantling.",
+    "Native circuit render visually reviewed. All 21 focused tests and the full strict TypeScript project check pass. This remains a component review, not a claim that the unwired bench is a working circuit."
   ],
   "sources": {
     "piMechanical": "asset-sources/pi-climate/raspberry-pi-5-mechanical-drawing.pdf",
@@ -40,17 +46,19 @@
     "fanPinoutAndBands": "https://www.raspberrypi.com/documentation/computers/raspberry-pi.html#raspberry-pi-5-fan-connector-pinout"
   },
   "remaining": [
-    "Physical GPIO jumper ends and complete breadboard/resistor/LED/switch circuit, supply and programming/display setup.",
-    "Integrated assembly sequencer, learner layout, captioned lesson and working climate/capture demonstration.",
+    "Nine actual jumper conductors and their socket/pin ends: four female/female sensor leads, three Pi-to-breadboard leads, and two local ground-return jumpers.",
+    "Pi/sensor supports and complete worktop; supply, display/programming setup and their physical connections.",
+    "Integrated assembly sequencer, learner layout, captioned lesson and working climate/capture demonstration, using physical wire completion to drive the existing tested controller.",
     "Final assembled-bench material/lighting review and public route/mobile/build verification before registration."
   ],
-  "verifiedTests": 17,
+  "verifiedTests": 21,
   "reproduce": [
     "node --test tests/pi-climate-*.test.mjs",
     "python3 scripts/importers/pi-climate-sensor.py",
     "node scripts/inspect-pi-climate-sensor.cjs",
     "python3 scripts/importers/pi-climate-pi-reference.py (requires PyMuPDF)",
     "node scripts/inspect-pi-climate-pi.cjs",
-    "node scripts/inspect-pi-climate-cooler.cjs"
+    "node scripts/inspect-pi-climate-cooler.cjs",
+    "node scripts/inspect-pi-climate-circuit.cjs"
   ]
 }
