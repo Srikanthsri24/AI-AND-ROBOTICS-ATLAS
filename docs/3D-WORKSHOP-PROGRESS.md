@@ -3311,3 +3311,11 @@ Registered directory-50's lazy sixth stage after its source interaction, native 
 Visual review found narrow evidence labels, so the final CSS uses flexible labels and separate status pills. After the CSS-only rebuild, targeted compiled desktop/phone checks and a phone screenshot confirm a 20 px gap with no label overflow. The prior functional build and final CSS-only build evidence are distinguished in the release report. The final dist folder is updated. Temporary production preview is stopped after verification; local Vite remains on port 5190. No AWS deployment was performed.
 
 The scope audit records 97 verified Phase 1 workshops, 53 Phase 1 workshops remaining and 61 Phase 2 guides unpublished. This completes directory-50, not the overall 211-guide goal. Next: directory-51, Swadeshi AI initiative models (Toshali Mela).
+
+### Toshali visitor exhibit foundation (private, directory-51)
+
+Built a project-specific craft exhibit with a prepared computer/keyboard, hollow connector, fixed-length lead, three actual local craft-photograph stands, word-score/result screen and printed workflow. Five mount animations, keyboard insertion, eighteen selectable actual part groups and a moving-surface label are implemented. Its controller calls the existing offline matcher; it does not invent neural inference, confidence probabilities or feedback training.
+
+Six runtime tests and focused strict TypeScript pass. Desktop and final phone native checks cover all eighteen actual groups, placements, real-surface highlighting/labels, five bilingual/mixed/unfamiliar cases, feedback, real session download, retention and reset. Phone additionally checks the actual result photograph tint, staged/seated 260 mm cord, departure during a paused unfinished request and zero external/failed asset requests. A missing 3D arrow glyph initially triggered CDN font fallback; numbered local-font steps remove that dependency. Renders were reviewed. See docs/qa/toshali-bench-checkpoint.md for exact evidence and remaining gates.
+
+Directory-51 remains private and unregistered. Public count remains 97/150 Phase 1, with 53 pending and 61 unpublished Phase 2 guides. Next work: student-readable token/decision trace, physical fitting/clearance and public compiled release checks.
