@@ -85,3 +85,14 @@ Added separate male-to-male 5 V and GND-P1 feed jumpers from source Uno power so
 Focused strict TypeScript and eight layout tests pass, including actual source power socket coordinates, separate strip assignments, endpoint/tangent checks and radius-separated sampled feed routes. `scripts/inspect-refill-distribution.cjs` passes 1450 px desktop and 390 px phone: only the two replaced source bars, ten rings and twenty springs are suppressed; eight remaining socket holes expose their owned metal; board base meets shelf; four rendered pin/boot/socket heights and both wire endpoints agree. Actual clicks, highlighted material and visible labels pass for board body, both strips and both feeds. No page errors or horizontal overflow. Whole-bench desktop/phone screenshots were inspected.
 
 These checks do not prove full circuit completion. Nine sensor extensions, driver/motor and supply wiring, controller/flow integration, assembly and release verification remain pending. Directory-54 stays private, total100/150.
+
+
+## Sensor extension harness checkpoint
+
+Nine separately selectable removable male-to-male extensions now join the intact factory sockets to source D4, lower D2, upper D3 and six distinct distribution sockets. Each extension has an actual horizontal factory-socket pin/boot, vertical board pin/boot and continuous insulated curve. Pins insert3 mm; each boot meets its exposed pin and wire. Distribution feed rows remain separate and row5 remains spare. Wet=LOW descriptions agree with INPUT_PULLUP. Logic supply remains disconnected.
+
+Focused strict TypeScript and nine layout tests pass. The extension test checks all mappings, distinct destinations, endpoints/tangents and sampled radius separation between each extension and all other extensions, existing feed jumpers and factory wires. Native `inspect-refill-extensions.cjs` passes desktop/phone actual nine rendered endpoints, eighteen insertion positions and every extension click/material highlight/visible label, with no page errors or horizontal overflow. Desktop and phone whole-bench renders reviewed. Authored elevated service loops are illustrative routing; cable gravity, length tolerances and physical installation clearance are not certified by these samples. Further realism refinement remains part of release review.
+
+Driver/motor and USB/separate load-supply wiring, controller/flow integration, assembly and release verification remain pending. Directory-54 stays private and unregistered;100/150 completed.
+
+Distribution/feed native regression also passes desktop/phone after the extensions are fitted. The strip inspection now zooms onto each actual spare row5 metal ring; the previous broad strip framing could no longer resolve exposed metal between occupied sockets. Both spare bores, strip selections, board selection and feed wire selections remain verified.
