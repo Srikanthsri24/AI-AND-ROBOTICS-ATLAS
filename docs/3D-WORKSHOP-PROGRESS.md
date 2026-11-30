@@ -2,9 +2,9 @@
 
 ## Phase 1 — 150 published Guided Builds
 
-Current verified total: **89 / 150 workshops**. **61** remain in Phase 1; **61** additional guides remain in Phase 2. Counts and in-progress descriptions in earlier checkpoint notes describe those earlier states.
+Current verified total: **90 / 150 workshops**. **60** remain in Phase 1; **61** additional guides remain in Phase 2. Counts and in-progress descriptions in earlier checkpoint notes describe those earlier states.
 
-Latest completed: **3D printed custom enclosures and project packaging (`directory-42`)**. Next Phase 1 guide in catalog order: **Raspberry Pi 5 Advanced Hardware Prototyping (`directory-43`)**.
+Latest completed: **Raspberry Pi 5 Advanced Hardware Prototyping (`directory-43`)**. Next Phase 1 guide in catalog order: **Interactive Detection Systems (Radar, Ultrasonic, RFID) (`directory-44`)**.
 
 Cohort correction: earlier totals included Air Quality (`directory-38`), which is outside the frozen Phase 1 list. Its verified code is preserved for Phase 2; it is no longer prematurely published. True Phase 1 progress increased from 86 to 87 with the door-lock release. The original 150 + 61 scope is unchanged.
 
@@ -3069,3 +3069,11 @@ The public workshop remains unregistered. Supply/display geometry and the final 
 Added the photographed closed-supply form, covered reference outlet, separate strain reliefs, continuous reference cable and hollow USB-C connector with internal reference contacts. All eight owners pass actual clicking/highlighting/visible labels. Cable endpoints and fixed length pass at three physical plug poses; actual shell bounds clear the real Pi socket wall/floor envelope. Full scene visually reviewed. These authored envelopes are teaching references, not manufacturing or USB negotiation simulations.
 
 The private lesson now animates the physical power plug. Native regression completes all nineteen actions and verifies the seated plug before model power, LED temperature response and independent fan/stop/supply behaviour. Thirty Pi tests and focused strict TypeScript pass. Display/input hardware, final learner UI and public release remain pending; no workshop registration or production deployment. Counts remain 89/150 Phase 1, with 61 Phase 1 and 61 Phase 2 guides remaining.
+
+### Pi climate workshop release — workshop 90 (2026-11-30)
+
+Registered the completed project-specific sixth Workshop and replaced the previous Finished demo with the same detailed kit/controller in its prepared state. The guided interface covers nineteen physical actions with explanations, actual part/connection inspection, close-ups, a virtual sealed-LED optical cutaway, room/humidity/CPU references, valid-only CSV capture/download and real Python setup/source. The 51.7-second captioned walkthrough uses the same hardware sequence and running model; pause/resume and return-to-practice preserve state. External desktop peripherals and OS boot are explained rather than simulated.
+
+Native Chrome verifies the entire walkthrough, one valid CSV row, rejected faulty capture, all nineteen manual practice actions, a student-held actual switch cap with visible surface label, desktop/mobile layout, all six public routes and working Finished demo. Thirty-three focused Pi tests, Python self-test, full strict TypeScript and production build pass. Render/material/contrast reviewed. Existing bundle-size advisory remains. Dist rebuilt; no AWS deployment.
+
+Frozen cohort audit: 90/150 Phase 1 workshops complete, 60 remaining. Phase 2 remains 61 unpublished guides. Next: directory-44 detection bench.

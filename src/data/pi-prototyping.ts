@@ -12,7 +12,7 @@ export const piPrototyping: Build = {
     ['microSD card', '1', 'A 32 GB card holds Raspberry Pi OS, the Python script and the local CSV. A computer with a card reader writes the OS image.'],
     ['Adafruit SHT31-D breakout', '1', 'Measures the air temperature and relative humidity over I²C. Use a breakout with headers already fitted or solder the supplied header with instructor help.'],
     ['Red LED and 220 Ω resistor', '1 each', 'The resistor limits GPIO current. The red LED turns on when a fresh reading crosses the chosen threshold.'],
-    ['Momentary tactile button', '1', 'Pulls GPIO17 to ground when pressed. One accepted press saves the latest reading.'],
+    ['Momentary tactile button', '1', 'Pulls GPIO17 to ground when pressed. One accepted press requests the next sensor result; only a fresh valid result is saved.'],
     ['Breadboard and jumper wires', '1 set', 'Holds the LED and button circuit. Use female-to-male leads from the Pi header and male-to-male jumpers on the board.'],
   ],
   assembly: [

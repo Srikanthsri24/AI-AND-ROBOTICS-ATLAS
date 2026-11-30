@@ -4,11 +4,11 @@
   "counts": {
     "catalog": 211,
     "publishedGuides": 150,
-    "registeredWorkshops": 89,
-    "registeredRenderBranches": 89,
+    "registeredWorkshops": 90,
+    "registeredRenderBranches": 90,
     "phase1Cohort": 150,
-    "phase1Registered": 89,
-    "phase1AwaitingWorkshop": 61,
+    "phase1Registered": 90,
+    "phase1AwaitingWorkshop": 60,
     "phase2Cohort": 61,
     "phase2Published": 0,
     "phase2Registered": 0,
@@ -16,6 +16,9 @@
     "phase2Unpublished": 61
   },
   "renderedWorkshopComponents": {
+    "directory-43": [
+      "PiClimateWorkshop"
+    ],
     "directory-42": [
       "PrintedCaseWorkshop"
     ],
@@ -640,13 +643,13 @@
     {
       "id": "directory-42",
       "title": "3D printed custom enclosures and project packaging"
-    }
-  ],
-  "phase1AwaitingWorkshop": [
+    },
     {
       "id": "directory-43",
       "title": "Raspberry Pi 5 advanced hardware prototyping"
-    },
+    }
+  ],
+  "phase1AwaitingWorkshop": [
     {
       "id": "directory-44",
       "title": "Interactive detection systems (Radar, ultrasonic, RFID)"

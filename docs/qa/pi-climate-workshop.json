@@ -1,8 +1,8 @@
 {
   "project": "directory-43",
-  "status": "in-progress-private-physical-power-verified",
-  "publishedWorkshop": false,
-  "scope": "Raspberry Pi 5 climate/capture bench using the photographed Adafruit SHT31-D STEMMA QT revision. The new workshop remains unregistered. Browser inputs are reference values, not live sensor measurements.",
+  "status": "verified-public-workshop",
+  "publishedWorkshop": true,
+  "scope": "Raspberry Pi 5 climate/capture bench using the photographed Adafruit SHT31-D STEMMA QT revision. The project-specific public Workshop and Finished demo use the same physical models and tested controller. Browser inputs are reference values, not live sensor measurements.",
   "verified": [
     "Nine focused tests pass. The actual downloadable Python decoder agrees with the browser CRC/conversion at five reference frames.",
     "Executed the unchanged downloadable Python run loop with deterministic GPIO/I2C adapters. Threshold outputs, Event coalescing, CRC and IO failures, missing address, skipped stale captures and recovery agree with the browser controller.",
@@ -38,7 +38,13 @@
     "Private integrated preview completes all nineteen actual UI actions in native Chrome. Room warming/cooling changes the actual LED lens emission; independent CPU input changes fan level. Stopping Python leaves powered fan control intact; model supply-off stops it. Regression passes after memoizing unchanged board geometry and keeping stable switch callbacks. Strict focused TypeScript passes. This is not yet a complete public workshop: supply/display hardware and final learner UI remain unfinished.",
     "Added an authored closed adapter matching the photographed supply form, covered reference outlet, continuous 300 mm low-voltage cable, two strain reliefs, insulated plug grip, hollow USB-C shell and reference contacts. Enclosure dimensions/cable length are teaching geometry, not production data or real power-negotiation measurements.",
     "All eight power-hardware owners pass actual native pointer selection, actual material highlight, matching surface anchor and visible labels. Three plug poses retain fixed cable length and actual tube/connector endpoints. The seated rendered metal shell fits the actual Pi socket wall/floor envelope. Full power/wiring scene visually reviewed.",
-    "Physical supply is integrated into the private nineteen-action lesson. A native regression verifies all actions, actual final plug position before model power, real lens emission response and separate fan/stop/supply controls. All thirty focused Pi tests and focused strict TypeScript pass. Display/input hardware and the final public learner experience are still pending."
+    "Physical supply is integrated into the private nineteen-action lesson. A native regression verifies all actions, actual final plug position before model power, real lens emission response and separate fan/stop/supply controls. All thirty focused Pi tests and focused strict TypeScript pass. Display/input hardware and the final public learner experience are still pending.",
+    "All nineteen actions have clear instructions, purpose and camera focus resolving to real component metadata. A 51.7-second captioned walkthrough uses the same assembly/program controller, warm/cool response, a real moving cap, one valid capture and a rejected faulty capture. Sparse/dense controller states agree within floating-point rotor-angle tolerance.",
+    "Native full learner UI verifies real pause/resume, observed LED/cap/fan state changes, one-row downloadable CSV and exact restoration of the earlier practice kit. Manual practice then completes all nineteen actions through the new interface. Holding the actual model cap produces one valid sample with a visibly anchored physical label.",
+    "Desktop and 390 px mobile rendering are visually reviewed with no document overflow. Close-up controls and the mobile action button remain available. Corrected inherited faint CSV text and disabled-button contrast in the public application.",
+    "All six public guide routes load with one active stage, six navigation links and the correct title. Finished demo starts with a physically prepared bench and responds to temperature and capture. The Workshop begins with an unbuilt kit. Source download, All projects link and public mobile layout pass native checks.",
+    "The unchanged downloadable Python file passes its hardware-free CRC, conversion, fault rejection and CSV append self-test. All thirty-three focused tests and the full strict TypeScript project check pass. Original 150/61 cohort audit reports ninety registered Phase 1 workshops and no Phase 2 publication.",
+    "Production Vite build passes. Existing bundle-size advisory remains; dist is rebuilt and ignored by Git. No AWS deployment was performed."
   ],
   "sources": {
     "piMechanical": "asset-sources/pi-climate/raspberry-pi-5-mechanical-drawing.pdf",
@@ -53,13 +59,8 @@
     "coolerAssembly": "asset-sources/pi-climate/raspberry-pi-active-cooler-product-brief.pdf",
     "fanPinoutAndBands": "https://www.raspberrypi.com/documentation/computers/raspberry-pi.html#raspberry-pi-5-fan-connector-pinout"
   },
-  "remaining": [
-    "Nine actual jumper conductors and their socket/pin ends: four female/female sensor leads, three Pi-to-breadboard leads, and two local ground-return jumpers.",
-    "Pi/sensor supports and complete worktop; supply, display/programming setup and their physical connections.",
-    "Integrated assembly sequencer, learner layout, captioned lesson and working climate/capture demonstration, using physical wire completion to drive the existing tested controller.",
-    "Final assembled-bench material/lighting review and public route/mobile/build verification before registration."
-  ],
-  "verifiedTests": 21,
+  "remaining": [],
+  "verifiedTests": 33,
   "reproduce": [
     "node --test tests/pi-climate-*.test.mjs",
     "python3 scripts/importers/pi-climate-sensor.py",
@@ -67,6 +68,21 @@
     "python3 scripts/importers/pi-climate-pi-reference.py (requires PyMuPDF)",
     "node scripts/inspect-pi-climate-pi.cjs",
     "node scripts/inspect-pi-climate-cooler.cjs",
-    "node scripts/inspect-pi-climate-circuit.cjs"
+    "node scripts/inspect-pi-climate-circuit.cjs",
+    "node scripts/inspect-pi-climate-wiring.cjs",
+    "node scripts/inspect-pi-climate-lesson.cjs",
+    "node scripts/inspect-pi-climate-power.cjs",
+    "node scripts/inspect-pi-climate-workshop.cjs",
+    "node scripts/inspect-pi-climate-public.cjs",
+    "python3 public/project-files/pi_climate_bench.py --self-test",
+    "node_modules/.bin/tsc -b",
+    "node_modules/.bin/vite build",
+    "node scripts/audit-workshop-progress.cjs"
+  ],
+  "limitations": [
+    "All browser environmental values are teaching references. There is no live hardware or backend connection.",
+    "Manufacturer planar layout, contact mapping and authored model mating checks do not establish manufacturing tolerances or calibrated mechanical/electrical behaviour.",
+    "The virtual kit covers the project BOM and low-voltage circuit. The external desktop monitor, keyboard, OS installation/boot and USB power negotiation are not simulated; real setup is explained in Program & test.",
+    "The LED optical cutaway is a virtual illustration. A real LED remains sealed. The fan rotor is deliberately slowed for viewing."
   ]
 }
