@@ -157,3 +157,10 @@ Still private and unregistered; published inventory remains 99/150. Resolve inse
 The previous straight forward insertion could carry the projecting output neck across an already installed insulating pad. Motor placement now approaches 14 mm below the final seat, completes its forward movement during the first 70 percent, then lifts vertically between the pad stations. Both attached shafts use the same placement transform. Instructions describe the two motions.
 
 Focused strict TypeScript and nine assembly/geometry tests pass. The targeted native mount check now passes all six fitting stages on desktop and phone, including sampled bounding-box clearances, shaft/case alignment, bore probes, bank screw clearance, real part clicks, highlights and labels. Desktop close-up visually reviewed. These remain sampled probes rather than a continuous full-mesh collision proof. The earlier unresolved sampled motor-pad overlap is resolved in this run; other release gates remain unchanged.
+
+
+### AA holder / caster clearance
+
+Moved the AA holder centre from x28 to x44 mm to clear the two right caster screw heads. Its base now occupies x12..76 mm, within the 80 mm chassis edge. Added a 0.5 mm mounting pad between chassis top42.5 and holder bottom43. The switch position and both prepared battery lead endpoints derive from the holder placement, preventing stale hard-coded terminal coordinates.
+
+Focused strict TypeScript and six geometry tests pass. New native `inspect-gesture-rover-aa-fit.cjs` passes desktop and phone: actual holder and pad boxes clear all four rendered caster heads, pad contacts the plate and holder, and both actual terminal centres match their lead endpoints within numerical precision. This check covers those authored external envelopes, not retention strength, internal holder contacts, or the still-pending caster/holder/cell assembly sequence. Published inventory remains unchanged.
