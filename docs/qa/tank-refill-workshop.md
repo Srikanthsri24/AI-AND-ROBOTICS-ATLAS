@@ -147,3 +147,16 @@ Shared power hardware now accepts optional project placement, cord curve and par
 Focused strict TypeScript and13 layout tests pass. The new supply test checks external source placement, dry shelf height, cord endpoint positions and sampled radius-separated clearance to installed conductors at five barrel positions. `inspect-refill-power.cjs` passes desktop/phone actual cord endpoints, shelf contact, open jack housing bore and all14 supply part selections/highlights/labels with no page errors or overflow. Revised `inspect-refill-motor-leads.cjs` passes desktop/phone all previous clamp/lug contact and endpoint checks plus radius-padded sampled route exclusion against actual power hardware bounds. The clearance checker converts each sample to world coordinates once before testing all boxes. Existing `inspect-tap-power.cjs` passes default coaxial separation/insulator/unplug clearance, all14 actual part selections and barrel-dependent driver VIN indicator. Desktop and phone refill renders reviewed. These remain authored geometric checks, not manufacturer tolerances or physical cable simulation.
 
 Remaining: keyed VIN/GND leads into the independent supply clamps, USB logic power, automatic visible transfer integration, full assembly instructions/animation and release verification. Directory-54 remains private and unregistered;100/150 completed.
+
+
+## Keyed independent-supply leads checkpoint
+
+Red VIN and black GND factory leads now connect the keyed driver plug to the separate supply's positive and negative screw clamps. Each has an intact square male pin, moulded grip and boot; wire exits meet the boots and original plug tails. Authored service lengths160/180 mm remain fixed through the same fitting phase as the plug and D9 lead. These are illustrative scene lengths, not a manufacturer cable specification. The Uno5 V rail remains separate; the direct black motor return and the existing Uno common-reference jumper have different roles.
+
+The square pin's lower corners now rest on the authored.65 mm brass bore. Supply screw closing offsets are adjusted locally so each screw bottom touches the actual pin top. This corrects a small gap rather than relying on the default clamp setting. The shared tap supply default remains unchanged.
+
+Focused strict TypeScript and14 layout tests pass. The new test checks circuit endpoints, length/tangents and sampled conductor clearances at21 plug phases, including the D9 lead and barrel-cord positions. Native `inspect-refill-supply-leads.cjs` passes desktop/phone actual lead lengths/endpoints, open clamp entries with surrounding housing, square-corner/brass and screw/pin contact, all four lead/header selections/highlights/labels and intermediate animated phases with preserved length/selection. No page errors or overflow; desktop/phone renders reviewed. These are authored geometric checks, not electrical or manufacturing certification.
+
+Remaining: USB logic-power connection, integrated visible controller/pump/water trials, full assembly instructions/animation and release verification. Directory-54 remains private and unregistered;100/150 completed.
+
+The focused supply-lead test also passes after strengthening barrel-cord clearance to2.3 mm (wire and cord radii plus margin), while keeping1.25 mm for the smaller conductors.
