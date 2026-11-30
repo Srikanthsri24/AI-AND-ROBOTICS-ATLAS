@@ -1,6 +1,6 @@
-# Bluetooth home workbench — private implementation checkpoint
+# Bluetooth home workbench — implementation history
 
-`directory-52` is **not released as a sixth workshop yet**. Published inventory stays 98 / 150. Preview: `http://127.0.0.1:5190/scripts/fixtures/bluetooth-home-workbench.html`.
+This history records the earlier private checkpoints. The sixth workshop is now released; see `bluetooth-home-release.md` for final verification. The historical count at this checkpoint was 98 / 150. Private preview: `http://127.0.0.1:5190/scripts/fixtures/bluetooth-home-workbench.html`.
 
 The scene is specific to the existing guide: a cutaway card room/porch, source-based Uno R3 and Adafruit Bluefruit LE UART Friend, real-opening 400-contact breadboard, two diffused white LEDs, two separate red/red/brown/gold 220 ohm resistors, thirteen named leads and an illustrated BLE UART phone. Source board layout files retain their original attribution/licensing. The card house, base, supports, phone and preformed wires are authored teaching fixtures, not manufacturer CAD or a reconstruction of a physical installation.
 

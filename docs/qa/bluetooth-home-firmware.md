@@ -1,6 +1,6 @@
 # Arduino Bluetooth home — workshop firmware checkpoint
 
-Status: private implementation foundation for `directory-52`; this does **not** release or count a sixth workshop. The existing five-stage guide is unchanged. The private physical workshop and assembly sequence are now implemented; intermediate native checks and remaining release gates are tracked in `bluetooth-home-workbench.md`. Compiled application release verification remains pending.
+Status: verified firmware reference for the released `directory-52` sixth workshop. Final workshop validation is recorded in `bluetooth-home-release.md`; earlier private implementation history is in `bluetooth-home-workbench.md`.
 
 The browser reference in `src/data/bluetooth-home-firmware.ts` processes one UART byte at a time. It keeps physical room/porch outputs separate from received reply bytes. Known commands return `R0 P0\n` with the corresponding flags; unknown bytes return `ERR\n` without changing lamps; CR/LF are ignored. Outputs change before reply transmission. A missing acknowledgment must never be presented as an unchanged physical lamp.
 

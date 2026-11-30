@@ -4,11 +4,11 @@
   "counts": {
     "catalog": 211,
     "publishedGuides": 150,
-    "registeredWorkshops": 98,
-    "registeredRenderBranches": 98,
+    "registeredWorkshops": 99,
+    "registeredRenderBranches": 99,
     "phase1Cohort": 150,
-    "phase1Registered": 98,
-    "phase1AwaitingWorkshop": 52,
+    "phase1Registered": 99,
+    "phase1AwaitingWorkshop": 51,
     "phase2Cohort": 61,
     "phase2Published": 0,
     "phase2Registered": 0,
@@ -16,6 +16,9 @@
     "phase2Unpublished": 61
   },
   "renderedWorkshopComponents": {
+    "directory-52": [
+      "BluetoothHomeWorkbench"
+    ],
     "directory-50": [
       "ClassroomWorkshop"
     ],
@@ -703,13 +706,13 @@
     {
       "id": "directory-51",
       "title": "Swadeshi AI initiative models (Toshali Mela)"
-    }
-  ],
-  "phase1AwaitingWorkshop": [
+    },
     {
       "id": "directory-52",
       "title": "Smart Home Automation using Arduino and Bluetooth"
-    },
+    }
+  ],
+  "phase1AwaitingWorkshop": [
     {
       "id": "directory-53",
       "title": "Gesture-Controlled Robot Using Arduino"
