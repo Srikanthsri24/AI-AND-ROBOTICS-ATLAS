@@ -8,7 +8,7 @@ export type GP=[number,number,number];
 export const gestureRig={car:[95,20,0] as GP,pad:[-190,78,0] as GP,uno:[-36,52,0] as GP,driver:[38,52,15] as GP,imu:[0,14.2,-20] as GP,mini:[0,10,24] as GP,distribution:[-42,42.5,72] as GP,aa:[28,43,-62] as GP,bank:[28,43,73] as GP};
 export const gesturePadJoint={ballRadius:5,socketInner:5.1,socketOuter:6,postTop:72,neckBottom:68,neckTop:73.2,neckRadius:1.2};
 const v=(p:readonly number[])=>new Vector3(p[0],p[1],p[2]),tuple=(p:Vector3)=>p.toArray() as GP;
-export const gestureRoverPoint=(p:GP):GP=>tuple(v(p).add(v(gestureRig.car)));
+export const gestureRoverPoint=(p:GP,origin:GP=gestureRig.car,yaw=0):GP=>tuple(v(p).applyAxisAngle(new Vector3(0,1,0),yaw).add(v(origin)));
 export const gestureUnoPoint=(pin:string):GP=>tuple(v(unoR3HeaderPoint(pin)).multiplyScalar(50).add(v(gestureRig.uno)));
 export const gestureDriverPoint=(pin:string):GP=>tuple(v(bluetoothHeaderPoint('tb6612',pin)).multiplyScalar(1/.03).add(v(gestureRig.driver)));
 export const gestureImuPoint=(pin:typeof mpuPrimaryNames[number]):GP=>tuple(v(mpuPin(pin)).add(v(gestureRig.imu)));
@@ -71,10 +71,10 @@ export function gestureLocalInsertionCurve(lead:GestureLead,fromLift=0,toLift=0)
 }
 /** Prepared loose conductors: each has its own fixed reference length. These
  * are geometric routes, not gravity, friction or flexible-body dynamics. */
-export function gestureTetherCurve(lead:GestureTether,pitch:number,roll:number,lifts={fromLift:0,toLift:0,guideLift:0},carOrigin:GP=gestureRig.car){
- const i=gestureTethers.findIndex(t=>t.id===lead.id),offset=(i-2)*1.6,q=gesturePadOrientation(pitch,roll),pad=(p:GP)=>v(p).applyQuaternion(q).add(v(gestureRig.pad)),car=(p:GP)=>v(p).add(v(carOrigin));
+export function gestureTetherCurve(lead:GestureTether,pitch:number,roll:number,lifts={fromLift:0,toLift:0,guideLift:0},carOrigin:GP=gestureRig.car,carYaw=0){
+ const i=gestureTethers.findIndex(t=>t.id===lead.id),offset=(i-2)*1.6,q=gesturePadOrientation(pitch,roll),pad=(p:GP)=>v(p).applyQuaternion(q).add(v(gestureRig.pad)),car=(p:GP)=>v(gestureRoverPoint(p,carOrigin,carYaw)),direction=(p:GP)=>v(p).applyAxisAngle(new Vector3(0,1,0),carYaw);
  const start=pad([lead.pad[0],lead.pad[1]+lifts.fromLift,lead.pad[2]]),pre=pad([-35+offset,13+lifts.guideLift,-41]),post=pad([-35+offset,13+lifts.guideLift,-49]),rear=car([-60+offset,45.5+lifts.guideLift,-100]),inside=car([-60+offset,45.5+lifts.guideLift,-92]),end=car([lead.uno[0],lead.uno[1]+lifts.toLift,lead.uno[2]]);
- function route(z:number){const path=new CurvePath<Vector3>(),mid=new Vector3((post.x+rear.x)/2,.5,z);path.add(new CubicBezierCurve3(start,start.clone().add(new Vector3(0,8,0).applyQuaternion(q)),pad([-35+offset,13+lifts.guideLift,-32]),pre));path.add(new LineCurve3(pre,post));path.add(new CubicBezierCurve3(post,post.clone().add(new Vector3(0,0,-30).applyQuaternion(q)),mid.clone().add(new Vector3(-50,0,0)),mid));path.add(new CubicBezierCurve3(mid,mid.clone().add(new Vector3(50,0,0)),rear.clone().add(new Vector3(0,0,-30)),rear));path.add(new LineCurve3(rear,inside));path.add(new CubicBezierCurve3(inside,inside.clone().add(new Vector3(0,0,22)),end.clone().add(new Vector3(0,14,0)),end));return path;}
+ function route(z:number){const path=new CurvePath<Vector3>(),mid=new Vector3((post.x+rear.x)/2,.5,z);path.add(new CubicBezierCurve3(start,start.clone().add(new Vector3(0,8,0).applyQuaternion(q)),pad([-35+offset,13+lifts.guideLift,-32]),pre));path.add(new LineCurve3(pre,post));path.add(new CubicBezierCurve3(post,post.clone().add(new Vector3(0,0,-30).applyQuaternion(q)),mid.clone().add(new Vector3(-50,0,0)),mid));path.add(new CubicBezierCurve3(mid,mid.clone().add(new Vector3(50,0,0)),rear.clone().add(direction([0,0,-30])),rear));path.add(new LineCurve3(rear,inside));path.add(new CubicBezierCurve3(inside,inside.clone().add(direction([0,0,22])),end.clone().add(new Vector3(0,14,0)),end));return path;}
  const length=600+i*6;let low=Math.min(post.z,rear.z)-10,high=-420;if(route(low).getLength()>length)throw new RangeError('Tether route exceeds its prepared length');for(let n=0;n<24;n++){const mid=(low+high)/2;if(route(mid).getLength()<length)low=mid;else high=mid;}return route((low+high)/2);
 }
 export const gesturePadQuaternion=(pitch:number,roll:number)=>gesturePadOrientation(pitch,roll).toArray() as [number,number,number,number];
