@@ -3123,3 +3123,15 @@ Added an authored 170-contact mini board with 34 physically separate five-contac
 Native Chrome verifies all 170 shell openings, the six cable datums and all 35 actual-owner clicks/highlights/visible labels. Printed cover markings disappear with the cutaway, and closing the cover clears the internal selection. The final render was reviewed. Two topology/contact tests and focused strict TypeScript pass. Internal spring geometry is an authored teaching reference, not manufacturing CAD.
 
 Workshop remains private pending cable/USB integration, motion/RFID trials and the full learner experience. Counts remain 90/150 Phase 1, with 60 remaining; Phase 2 remains 61 unpublished.
+
+### Detection wired-stations checkpoint (private, 2026-11-30)
+
+Integrated the prepared radar, sonar and Uno/PN532 stations with the new distribution board. Nine project-specific leads have hollow male/female housings, independent contacts and insulated service bends. The radar plug seats as a three-contact harness; each tail then fits its own actual endpoint. Fixed reference lengths stay unchanged during fitting. The D3 signal uses a rear route to separate it from the D5/D6 pair.
+
+Native Chrome completes harness seating and all nine cable fits, verifies actual rendered tube-ring separation, connector endpoint/length alignment, male insertion and female contact axes, and checks clear housing bores. All 28 actual cable/connector owners pass clicking, highlighting and visible labels. Hidden contacts use an explicit cable-housing cutaway; radar contacts are inspected while exposed before mating. The wired render was reviewed.
+
+Twenty-seven detection tests pass. Segment-level jacket tests cover eleven sampled progress values per ordered fitting action, and the electrical reference now depends on both actual distribution feeds and each seated lead. Focused strict TypeScript passes. Connector geometry is authored reference geometry; cable service bends preserve length without simulating elastic/gravity dynamics. Full strict project check is running.
+
+Still private/unregistered: worktop and USB/programming connection, radar/RFID trials, guarded integrated assembly, captioned learner experience, all six public stages and final mobile/build verification remain pending. Counts remain 90/150 Phase 1, 60 remaining; Phase 2 remains 61 unpublished.
+
+Wired-stations checkpoint: full strict project TypeScript and frozen-cohort publication audit also pass. No production build or deployment was made for the private fixture.

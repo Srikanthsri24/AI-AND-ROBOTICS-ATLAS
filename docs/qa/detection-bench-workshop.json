@@ -1,9 +1,9 @@
 {
   "project": "directory-44",
-  "status": "in-progress-private-radar-reader-sonar-verified",
+  "status": "in-progress-private-wired-stations-verified",
   "publishedWorkshop": false,
-  "scope": "Three separate Uno stations: SEN0192 motion-edge counter, HC-SR04 timed range and Adafruit PN532 classroom tag identity. The previous public demo remains in use until the complete new workshop is verified.",
-  "verifiedTests": 18,
+  "scope": "Three sensor stations sharing one Uno: SEN0192 motion-edge counter, HC-SR04 timed range and Adafruit PN532 classroom tag identity. The previous public demo remains in use until the complete new workshop is verified.",
+  "verifiedTests": 27,
   "verified": [
     "Reference runtime preserves the actual sketch ten-microsecond trigger, integer echo conversion, one-second report-start windows, reader initialization latch, missing/invalid echoes and distinct example tag identifiers.",
     "Executed the unchanged downloadable detection_bench.ino under compiled reference Arduino/PN532 adapters. Serial rows, report completion times and uint16 interrupt counters agree for six input scenarios with both successful and failed reader initialization. Interrupts inside the trigger, echo wait and RFID wait enter the next report, not the prior snapshot.",
@@ -32,7 +32,14 @@
     "Continuous target travel feeds the controller at exact acquisition boundaries. Sparse/dense frame advances agree, including intermediate moving-target readings. Native UI verifies fresh 40/80/no-echo results through five actual target commands. Eighteen detection tests pass; station and target renders visually reviewed.",
     "Full strict project TypeScript check passes for the complete sonar station and moving-target checkpoint. Frozen-cohort publication audit passes with counts unchanged.",
     "Added an authored 170-contact mini distribution board with 34 separate five-hole ties, actual open shell bores, contact leaves, row/column markings and a teaching cutaway. Only A\u2013E5 and A\u2013E13 are assigned 5 V and ground; there is no invented continuous rail.",
-    "Native Chrome verifies all 170 shell openings and six reserved connector datums. All 35 real owners pass pointer clicking, material highlighting and visible labels. Cover markings disappear with the teaching cutaway, and closing the cover clears the internal selection. The final render was visually reviewed. Two distribution topology/contact tests and focused strict TypeScript pass."
+    "Native Chrome verifies all 170 shell openings and six reserved connector datums. All 35 real owners pass pointer clicking, material highlighting and visible labels. Cover markings disappear with the teaching cutaway, and closing the cover clears the internal selection. The final render was visually reviewed. Two distribution topology/contact tests and focused strict TypeScript pass.",
+    "Integrated the three prepared stations with the distribution board and nine separate reference leads. A hollow three-contact radar plug seats as one harness, followed by individual tail fitting. Four hollow sonar sockets, open male jumper housings, separate metal contacts and all insulated wires carry their own real owners.",
+    "Fixed authored lead lengths are preserved throughout insertion by adjusting each service bend. The radar signal travels behind the reader. Segment-level jacket clearance checks cover eleven sampled progress values per ordered fitting action; a separate crossing-case test proves the check detects intersections between vertices.",
+    "Native Chrome completes harness seating and all nine actual cable fits. Actual rendered tube rings preserve jacket separation; measured tube endpoints and lengths agree with the project connector datums. Actual male tips have the intended 5/6 mm insertion. Female contact axes match the radar and sonar pins.",
+    "Native checks sample cable clearance against closed box solids and prove all cable-housing bores leave clearance around the 1.1 mm reference jacket. All 28 actual cable/connector owners pass pointer click, material highlight and visible surface labels. Radar contacts are inspected while exposed before insertion; hidden jumper contacts use an explicitly labelled housing cutaway.",
+    "Reference electrical availability derives from the actual two distribution feeds and each seated lead. Removing the positive or ground feed disables both corresponding sensor branches; a radar tail cannot be connected while the common plug is unseated. Shield seating/mode remain separate inputs.",
+    "Twenty-seven detection tests pass, including unchanged-sketch execution, moving-target sampling and new cable/topology/clearance cases. Focused strict TypeScript passes. Integrated cable render reviewed; the larger learner workshop remains unregistered.",
+    "Full strict project TypeScript and frozen-cohort publication audit pass for the complete wired-stations checkpoint. Workshop registration and publication counts remain unchanged."
   ],
   "sources": {
     "manifest": "asset-sources/detection-bench/sources.json",
@@ -54,13 +61,15 @@
     "The guide uses stackable shield headers to expose the external project pins. These fitted connectors are a kit choice beyond the underlying board photograph; no exact photo scan or manufacturing tolerance is implied.",
     "The screw motion uses an authored 0.45 mm reference advance; no torque, thread deformation or manufactured-fit validation is simulated.",
     "Sonar uses an ideal finite flat-card specular reference, not an acoustic field, material, multipath or detection-probability solver. Slowed visible pulse rings are a teaching overlay. The private trial starts with prepared reference wiring; integrated learner wiring and power guards remain pending.",
-    "Mini-board contact springs and housing are authored teaching geometry using the existing 47 \u00d7 35 \u00d7 10 mm source envelope; no manufacturing CAD or contact-force behaviour is claimed."
+    "Mini-board contact springs and housing are authored teaching geometry using the existing 47 \u00d7 35 \u00d7 10 mm source envelope; no manufacturing CAD or contact-force behaviour is claimed.",
+    "Cable housing, contact and keyed-plug geometry are authored kit references, not manufacturer connector CAD. Reference leads use 150, 350 and 450 mm lengths to fit this layout; verify the real kit or move stations closer. The service bend preserves length but does not solve elastic/gravity dynamics.",
+    "Cable clearance checks cover sampled assembly progress and rendered centreline rings; closed-box clearance is not a complete arbitrary-mesh or manufacturing-tolerance collision proof. USB power/programming, final worktop and the integrated learner workflow remain pending."
   ],
   "remaining": [
-    "Integrate verified reader, radar and sonar stations with shared wiring, power distribution and USB connection.",
-    "Mating radar cable, shared breadboard power distribution, sonar wires and USB programming connection. Radar support/fasteners are now verified separately.",
-    "Complete distinct motion and RFID presentation zones and the integrated assembly/walkthrough; sonar target lane is independently verified.",
-    "Final learner layout, captioned lesson, all six public stages, mobile/runtime/build verification before registration."
+    "Add the worktop, USB data/power programming connection and laptop/serial console around the verified wired sensor stations.",
+    "Add physical radar movement and RFID tag presentation trials; combine them with the verified sonar target lane and exact sketch reference.",
+    "Build guarded unpowered assembly, complete learner layout and captioned lesson. Clarify the v1.3 default I\u00b2C configuration with both selector solder jumpers open.",
+    "Verify all six public stages, mobile/runtime/build and complete behaviour before registering the workshop."
   ],
   "reproduce": [
     "node --test tests/detection-bench-*.test.mjs",
@@ -75,6 +84,9 @@
     "node scripts/inspect-detection-sonar.cjs",
     "node scripts/inspect-detection-sonar-lane.cjs",
     "node --test tests/detection-power-board.test.mjs",
-    "node scripts/inspect-detection-power.cjs"
+    "node scripts/inspect-detection-power.cjs",
+    "node --test tests/detection-bench-wires.test.mjs",
+    "node scripts/inspect-detection-wires.cjs",
+    "node scripts/inspect-detection-wires.cjs --geometry-only"
   ]
 }
