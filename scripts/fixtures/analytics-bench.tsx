@@ -1,1 +1,1 @@
-import{createRoot}from'react-dom/client';import Bench from'../../src/modules/AnalyticsBench';createRoot(document.getElementById('root')!).render(<Bench/>);
+import{useState}from'react';import{createRoot}from'react-dom/client';import Bench from'../../src/modules/AnalyticsBench';function Preview(){const[open,setOpen]=useState(true);return <><button onClick={()=>setOpen(v=>!v)}>{open?'Leave analysis preview':'Return to analysis preview'}</button>{open&&<Bench/>}</>}createRoot(document.getElementById('root')!).render(<Preview/>);

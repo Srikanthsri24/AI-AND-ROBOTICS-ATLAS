@@ -1,4 +1,6 @@
-# Python analytics bench — private first checkpoint
+# Python analytics bench — private checkpoints
+
+Earlier sections describe the initial prototype; the connector/continuity checkpoint below records the current implementation.
 
 Target: directory-47, Python Apps for Computer Vision and Predictive Modeling. The existing five-stage public guide and original reference data/algorithms are unchanged. The sixth workshop is private and unregistered: Phase 1 remains 93/150, with 57 awaiting workshops; all 61 Phase 2 guides remain unpublished.
 
@@ -16,3 +18,17 @@ Evidence so far:
 Private preview: http://127.0.0.1:5190/scripts/fixtures/analytics-bench.html
 
 Remaining before release: finish connector assembly/routing interactions, inspect model clearances throughout fitting, improve visual scan/training explanations, verify moving rover surface labels and cancellation in the browser, add stage-return persistence and a clean reset, integrate the actual custom six-stage wrapper/audit route, then run full TypeScript, build and compiled desktop/phone verification. The 390px native follow-up also passes all seventeen selections and the full computation/driving flow. Actual geometry verifies both plot feet contact the bench and both posts contact their feet. A phone viewport screenshot and hit test verify the sticky scene remains visible and the driving control remains clickable. Do not count this workshop complete yet.
+
+## Connector assembly, moving labels and continuity checkpoint
+
+Two independently animated USB plugs now seat into actual open sockets. Each plug has a hollow metal shell, a contact tongue, insulated grip and strain relief. The camera socket is on its rear; the console socket is on the console rear. The cable deforms with both moving ends and leaves each strain relief along its insertion axis. It is introduced only after the camera and console fixtures are seated. Image scanning requires both ends; disconnecting invalidates the previous scan. Local regression remains independent of camera transfer.
+
+Eight runtime/maths tests and focused strict TypeScript pass. The expanded native workflow verifies insertion commitment, the actual camera-plug surface label during insertion, the rover surface label during travel, Stop holding its actual position, state retention across component departure/remount and clean new-bench reset. There are now 21 directly selectable owners, including both sockets and both plugs.
+
+Geometry review found the original console-side route intersected a gantry upright. Moving the console socket to the rear resolves it. Actual seated shell geometry has 0.5 mm side/vertical opening clearance and 1.15 mm clearance to the socket backing. Both plug origins align exactly with their sockets. A 301-point tube-centre sample, accounting for its 2.2 mm radius, clears the checked bench/gantry/camera/console/platen surfaces by at least 0.663 mm. This is sampled authored-geometry evidence, not a continuous collision proof. The complete 390px native flow passes all 21 real selections, all computations, moving labels, stop/retention/reset and accessible sticky-scene controls without page errors or horizontal overflow.
+
+Still private and unregistered. Remaining release work includes clarity/visual refinement, verification throughout fitting and connector travel, in-flight departure/cancellation checks, actual sixth-stage wrapper and inventory integration, full TypeScript/build and standalone compiled desktop/phone verification. Existing production dist remains the publishing-studio release.
+
+The final desktop rerun of the rear-socket implementation also passes the full expanded workflow and all 21 actual selections. Moving-label predicates preload the inspection helpers and poll synchronously during the active motion, preventing asynchronous predicate timing from being mistaken for a completed sample. The selected triangle's world point and marker position are compared within the same observation.
+
+Final verification for this checkpoint: the corrected synchronous moving-label checks and the complete rear-socket workflow pass on both desktop and 390px. All eight tests and focused strict TypeScript including the navigation fixture pass. No public registration or production-dist changes are included.

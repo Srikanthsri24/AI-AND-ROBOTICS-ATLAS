@@ -1,0 +1,5 @@
+import type{AnalyticsBench}from'./analytics-bench-runtime';
+export type AnalyticsConnector='camera'|'host';
+export const analyticsPorts={camera:{label:'Camera USB connector',position:[-300,184,-10.5]as const,axis:'z' as const},host:{label:'Console USB connector',position:[-85,128,-56.5]as const,axis:'z' as const}};
+/** Authored connector dimensions/poses in model millimetres, not manufacturing CAD. */
+export function analyticsConnectorPose(s:AnalyticsBench,end:AnalyticsConnector){const op=s.operation,progress=op?.kind==='connector'&&op.end===end?Math.max(0,Math.min(1,(s.clockUs-op.startUs)/op.durationUs)):0,ease=progress*progress*(3-2*progress),seated=op?.kind==='connector'&&op.end===end?(op.connect?ease:1-ease):s.connected[end]?1:0,p=analyticsPorts[end].position,position:[number,number,number]=[...p];position[analyticsPorts[end].axis==='z'?2:0]-=45*(1-seated);const wire:[number,number,number]=[...position];wire[analyticsPorts[end].axis==='z'?2:0]-=18;return{position,wire,seated,rotationY:analyticsPorts[end].axis==='z'?0:Math.PI/2};}
