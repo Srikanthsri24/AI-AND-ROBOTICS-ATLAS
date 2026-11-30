@@ -96,3 +96,14 @@ Focused strict TypeScript and nine layout tests pass. The extension test checks 
 Driver/motor and USB/separate load-supply wiring, controller/flow integration, assembly and release verification remain pending. Directory-54 stays private and unregistered;100/150 completed.
 
 Distribution/feed native regression also passes desktop/phone after the extensions are fitted. The strip inspection now zooms onto each actual spare row5 metal ring; the previous broad strip framing could no longer resolve exposed metal between occupied sockets. Both spare bores, strip selections, board selection and feed wire selections remain verified.
+
+
+## Keyed driver plug and transfer-model checkpoint
+
+The private rig now includes the source-based keyed three-position plug translated to the raised driver. A local seated/unplugged inspection control exposes its actual paired metal leaves, alignment key and attached colour-coded tails. Added an optional part prefix to the shared plug without changing its default tap IDs. Driver factory tails remain free; no D9 or load supply is represented as connected yet. This inspection toggle is not the final animated assembly flow. Updated the private header to describe the fitted sensor extensions accurately.
+
+Focused strict TypeScript passes. Native `inspect-refill-driver-plug.cjs` passes1450/390: all three seated leaf/pin contact heights match, all channels are actually open through the housing with surrounding plastic, and actual plug/key/three tails plus three unplugged contacts pass clicks, highlights and visible labels. The desktop whole-bench render was reviewed. Existing `inspect-tap-stemma-plug.cjs` passes unchanged default namespace, all eight part selections, pin stops/floor/key fits, fitting-path checks, attached labels and VIN/SIG supply gating.
+
+Added a separate fixed-step educational transfer model using the already sketch-verified controller loop. It conserves illustrated tank water, separates D9 command from load supply/wiring/plug gates, advances motor phase only with a complete circuit, and allows a blocked tube to rotate without water before the sketch timeout. Six tests pass: normal refill/upper stop and conservation, independent circuit gates, source-low stop/recovery, blocked-flow45-second lock/reset, conflict settling/lock/reset and input/clock wrap validation. Focused strict transfer TypeScript passes. The8 mL/s test flow and60 RPM visual phase are authored teaching values, not measured pump specifications. This model is not yet connected to the scene.
+
+Remaining: driver and pump leads, logic and separate load supplies, automatic visible transfer integration, assembly animation/instructions and full release verification. Directory-54 stays private and unregistered;100/150 complete.
