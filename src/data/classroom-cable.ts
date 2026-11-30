@@ -17,9 +17,9 @@ export function classroomCable(a:CablePoint,b:CablePoint,lengthMm:number,sensor=
  for(let i=0;i<26;i++){const mid=(low+high)/2;if(arch(mid).getLength()+leadLength<lengthMm)low=mid;else high=mid;}
  path.add(arch((low+high)/2));return path;
 }
-/** One physical jumper length for every stage; sample the full allowed end-height envelope. */
-export function classroomCableLength(a:CablePoint,b:CablePoint,sensor=false){
+/** One authored physical jumper length for every stage, with an optional routing allowance. */
+export function classroomCableLength(a:CablePoint,b:CablePoint,sensor=false,extraSlackMm=0){
  // A generous prepared length clears the staged 70 mm male lift and 8 mm female travel.
  // These are authored kit leads, not a stock manufacturer's length claim.
- return Math.ceil((vector(a).distanceTo(vector(b))+(sensor?120:130))/10)*10;
+ return Math.ceil((vector(a).distanceTo(vector(b))+(sensor?120:130)+extraSlackMm)/10)*10;
 }
