@@ -15,7 +15,9 @@
     "Public-route native assembly rerun passes every fitting action with intermediate motion, physical electrical seating, native keyboard hold, LED output and receiver acknowledgement.",
     "Captioned 14-second walkthrough passes tap rejection, qualifying hold, fresh/stale reporting, acknowledgement, pause/resume, and restoration of the original learner assembly state.",
     "Six public guide stages, single-canvas demo/workshop, gallery and browser-back navigation, and 390 px layout pass native browser checks.",
-    "All 24 GPS tests pass together. Full tsc -b and production Vite build exit 0. Final dist checked for corrected B12 wiring."
+    "All 24 GPS tests pass together. Full tsc -b and production Vite build exit 0. Final dist checked for corrected B12 wiring.",
+    "Follow-up: stop nearest-surface pointer propagation so rear geometry cannot overwrite the clicked anchor. scripts/inspect-gps-visible-callouts.cjs passes matching actual ownership and visible public callouts on antenna, power wire and button.",
+    "Follow-up label fix included in a successful full TypeScript / production build; local dist refreshed."
   ],
   "remaining": [],
   "verificationSummary": {

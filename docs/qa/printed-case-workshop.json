@@ -1,8 +1,8 @@
 {
   "project": "directory-42",
-  "status": "in-progress-private-fit-and-power-review",
+  "status": "in-progress-private-physical-measurement",
   "publishedWorkshop": false,
-  "scope": "Actual downloadable OpenSCAD/STL base, lid and gauge; manufacturer-layout Uno R3; authored reference 6 mm adhesive support kit. This is not a manufacturing tolerance guarantee or a completed workshop.",
+  "scope": "Actual downloadable OpenSCAD/STL base, lid and gauge; manufacturer-layout Uno R3; authored reference support kit, generic caliper/fixture and 300 mm inspection cable. Readings are nominal model dimensions, not real instrument data or manufacturing tolerance guarantees. Workshop not yet published.",
   "verified": [
     "Six tests pass: SCAD parameter agreement, closed outward STL solids and exact analytic volumes, actual notch/cavity/vent/gauge openings, real Uno socket and mounting-hole transforms, physical versus recommended plug clearance, and lift-before-slide lid path.",
     "Reference 16 mm plug has 1 mm notch clearance per side, 3 mm below and 5.5 mm above. PCB minimum side/rear wall clearances exceed 1 mm; all four support pads fit inside the cavity.",
@@ -14,7 +14,14 @@
     "Compiled the actual downloadable enclosure_blink.ino and matched eight emitted HIGH/LOW transitions against the model.",
     "Detailed USB host/cable/plug translated to the actual enclosure socket datum; fixed cable length verified at all 13 withdrawal positions. The shared USB part defaults remain unchanged; optional shoulder dimensions represent this project\u2019s measured plug.",
     "Strict focused TypeScript check passes for the private control review and workbench.",
-    "Native Chrome control review passes real board/lid/USB actions, actual L-mesh emissive ON/OFF phases, power-off withdrawal and a physical 19 mm shoulder stopping at the outer wall with no power. Rendered envelope width and wall stop were measured from actual meshes."
+    "Native Chrome control review passes real board/lid/USB actions, actual L-mesh emissive ON/OFF phases, power-off withdrawal and a physical 19 mm shoulder stopping at the outer wall with no power. Rendered envelope width and wall stop were measured from actual meshes.",
+    "Physical measurement sequencer closes empty jaws for zero, disconnects both USB ends, moves the same plug between the caliper and upright STL gauge, reopens jaws, returns the plug and reseats the host before case assembly. Readings/pass flags require completed physical contact motion.",
+    "Actual native caliper face gap and both plug surfaces agree at 16 mm. The 16 mm shoulder lowers through the actual STL opening; the 19 mm shoulder stops at its real 47.8 mm top plane without penetration.",
+    "Added a cradle with contact pads and a retaining shaft through a real rail bore so the narrow gauge is held upright.",
+    "Eleven measurement owners pass actual pointer selection, material highlighting and visibly displayed callouts in Chrome, not merely stored anchor checks.",
+    "All 21 enclosure tests pass, including the composed measurement-to-closed-case-to-Blink flow and 202 fixed-length cable transfer/lowering samples.",
+    "Existing default USB generator compared against pre-change source at all 169 withdrawal combinations: results remain exactly identical.",
+    "Full strict TypeScript project check and production Vite build exit 0 after the physical-measurement changes. Dist updated; existing shared chunk-size warning remains."
   ],
   "sources": {
     "cad": "public/project-files/uno-enclosure.scad",
@@ -24,8 +31,8 @@
     "uno": "src/data/uno-r3-board-layout.json"
   },
   "remaining": [
-    "Physical gauge-trial animation and clear caliper/measurement lesson.",
-    "Finished learner UI, guided support/board/lid fitting instructions and full motion/label verification.",
-    "Captioned complete demonstration and final public route/mobile/build checks before registration."
-  ]
+    "Finished learner interface with step-specific instructions, close-up framing and final assembly review.",
+    "Captioned complete walkthrough and final public-route/mobile/build verification before registration."
+  ],
+  "verifiedTests": 21
 }
