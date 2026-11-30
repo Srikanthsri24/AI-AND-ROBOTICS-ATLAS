@@ -210,3 +210,10 @@ The motion controller remembers real object poses and visibility, moves those ob
 Two assembly tests and focused strict TypeScript pass. `inspect-refill-foundation.cjs` passes desktop/phone all six actual part selections/highlights/labels, intermediate fitting poses and exact moving-anchor displacement, reverse tank lift/refit, unique metadata IDs, actual base/tray and eight pad/tray/tank interfaces, empty tanks and hidden later hardware, fitted-pose/visibility restoration and mid-animation cancellation. A powered working refill trial remains available after returning from assembly/undo/cancellation. No page errors or horizontal overflow; desktop and phone foundation renders reviewed.
 
 This is the first build phase, not full assembly completion. Dry supports/boards, pump fittings, attached sensor harness routing, tubing/wiring assembly, final presentation/coverage and production release checks remain pending. Directory-54 stays private and unregistered;100/150 completed.
+
+
+## Dry electronics assembly checkpoint
+
+Expanded the private refill foundation sequence to 28 individually instructed placements: wet supports and tanks, dry posts and shelf, six spacers, both boards, six screws and six underside nuts. Staging, fitting and fitted-part review are separate actions, so the next loose part does not obscure the current close-up. Actual selected surfaces and labels travel with the fitted part; automatic underside views expose the nuts. Nuts approach from below and turn only after shank engagement; the six illustrated turns are not a torque or thread-pitch simulation.
+
+Four assembly unit tests and focused strict TypeScript pass. Native desktop and phone checks pass all 28 real-part selections, moving labels, reversible fitting, board/support contacts, cancellation restoration and subsequent working refill trial. Pump, attached sensors, tubing and wiring assembly remain pending. This is a private checkpoint, not a completed or published workshop; the completed count remains 100/150.

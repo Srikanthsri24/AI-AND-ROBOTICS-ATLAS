@@ -13,8 +13,8 @@ export default function RefillDryElectronics({selected,choose,logicPowered=false
  return <>
  {part('refill-dry-shelf',pierced('refill-dry-shelf','refill-dry-shelf-plate',shapes.plate,s.x,88,s.z,4,'#c8c2d2',.4))}
  {part('refill-dry-posts',<>{[-85,85].flatMap(x=>[-135,-75].map(z=><mesh castShadow key={x+':'+z} position={[x,44,z]}><cylinderGeometry args={[3.5,3.5,88,24]}/>{mat('refill-dry-posts','#8e759f')}</mesh>))}</>)}
- <group position={[...refillUno]} scale={50}><Uno selected={selected} select={choose} powered={logicPowered} partPrefix="refill-"/></group>
- <group position={[...refillDriver]}><Driver selected={selected} choose={choose} powered={motorPowered} signal={driverSignal} partPrefix="refill-"/></group>
+ <group name="refill-uno-assembly" position={[...refillUno]} scale={50}><Uno selected={selected} select={choose} powered={logicPowered} partPrefix="refill-"/></group>
+ <group name="refill-driver-assembly" position={[...refillDriver]}><Driver selected={selected} choose={choose} powered={motorPowered} signal={driverSignal} partPrefix="refill-"/></group>
  {mounts.flatMap(m=>{const spacer=m.id+'-spacer',screw=m.id+'-screw',nut=m.id+'-nut';return[
  part(spacer,pierced(spacer,spacer+'-body',shapes.spacer,m.x,92,m.z,6,'#e5decd')),
  part(screw,<>{pierced(screw,screw+'-washer',shapes.washer,m.x,99.6,m.z,.4,'#aeb9c0',.8)}<mesh castShadow name={screw+'-shank'} position={[m.x,92.85,m.z]}><cylinderGeometry args={[1,1,14.3,24]}/>{mat(screw,'#aeb9c0',.8)}</mesh><mesh castShadow name={screw+'-head'} position={[m.x,100.8,m.z]}><cylinderGeometry args={[2.2,2.2,1.6,32]}/>{mat(screw,'#aeb9c0',.8)}</mesh><mesh position={[m.x,101.61,m.z]}><boxGeometry args={[2.6,.02,.5]}/>{mat(screw,'#465362')}</mesh></>),
