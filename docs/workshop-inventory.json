@@ -4,11 +4,11 @@
   "counts": {
     "catalog": 211,
     "publishedGuides": 150,
-    "registeredWorkshops": 93,
-    "registeredRenderBranches": 93,
+    "registeredWorkshops": 94,
+    "registeredRenderBranches": 94,
     "phase1Cohort": 150,
-    "phase1Registered": 93,
-    "phase1AwaitingWorkshop": 57,
+    "phase1Registered": 94,
+    "phase1AwaitingWorkshop": 56,
     "phase2Cohort": 61,
     "phase2Published": 0,
     "phase2Registered": 0,
@@ -294,6 +294,9 @@
     ],
     "directory-46": [
       "PublishingStudio"
+    ],
+    "directory-47": [
+      "AnalyticsBench"
     ]
   },
   "registeredWorkshops": [
@@ -668,13 +671,13 @@
     {
       "id": "directory-46",
       "title": "Automated AI content generation & publishing workflows"
-    }
-  ],
-  "phase1AwaitingWorkshop": [
+    },
     {
       "id": "directory-47",
       "title": "Python apps for computer vision and predictive modeling"
-    },
+    }
+  ],
+  "phase1AwaitingWorkshop": [
     {
       "id": "directory-48",
       "title": "Multi-tenant school ERP and CRM web applications"

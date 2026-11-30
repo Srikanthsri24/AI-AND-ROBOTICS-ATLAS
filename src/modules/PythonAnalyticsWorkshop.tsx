@@ -1,11 +1,12 @@
-import { useEffect, useRef, useState } from 'react';
+import { useEffect, useRef, useState, lazy, Suspense } from 'react';
 import { ArrowLeft, ArrowRight, Check, Download, Grid3X3, TrendingUp } from 'lucide-react';
 import { analyticsProject, imageNames, imagePixels, labelRegions, predict, stops, stopsCsv, testError, toPgm, trainingSpan, type ImageId } from '../data/python-analytics';
 import { download } from './state';
 import '../styles/python-analytics.css';
 
-const routes=['overview','components','assembly','test','demo'];
-const stages=['Overview','Components','Assembly','Program & test','Finished demo'];
+const AnalyticsBench=lazy(()=>import('./AnalyticsBench'));
+const routes=['overview','components','assembly','test','demo','workshop'];
+const stages=['Overview','Components','Assembly','Program & test','Finished demo','3D Workshop'];
 const root='#/project-builder';
 const href=(stage:number)=>`${root}/${analyticsProject.id}/${routes[stage]}`;
 const colors=['#17334d','#8cd7e1','#efbb73','#b8a8f4','#9fd6af'];
@@ -157,6 +158,7 @@ export default function PythonAnalyticsWorkshop({stage}:{stage:number}) {
           </section>
         </div>
       </div>}
+      {stage===5&&<Suspense fallback={<p role="status">Loading the analysis bench…</p>}><AnalyticsBench/></Suspense>}
       {stage===4&&<div className="gp-guide">
         <div className="pya-actions pya-switch" role="group" aria-label="Choose exercise">
           <button className={`gp-button ${mode==='vision'?'':'gp-secondary'}`} type="button" aria-pressed={mode==='vision'} onClick={()=>setMode('vision')}><Grid3X3 size={17}/>Count image regions</button>
@@ -200,7 +202,7 @@ export default function PythonAnalyticsWorkshop({stage}:{stage:number}) {
     </section>
     <nav className="gp-footer" aria-label="Stage navigation">
       {stage>0?<a className="gp-button gp-secondary" href={href(stage-1)}><ArrowLeft size={16}/>{stages[stage-1]}</a>:<span/>}
-      {stage<4&&<a className="gp-button" href={href(stage+1)}>{stages[stage+1]}<ArrowRight size={16}/></a>}
+      {stage<5&&<a className="gp-button" href={href(stage+1)}>{stages[stage+1]}<ArrowRight size={16}/></a>}
     </nav>
   </div>;
 }

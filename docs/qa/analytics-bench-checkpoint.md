@@ -1,3 +1,5 @@
+> Historical private checkpoints, superseded by the completed [analytics workshop release](analytics-bench-release.md).
+
 # Python analytics bench — private checkpoints
 
 Earlier sections describe the initial prototype; the connector/continuity checkpoint below records the current implementation.

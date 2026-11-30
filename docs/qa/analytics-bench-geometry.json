@@ -1,0 +1,765 @@
+{
+  "scope": "Rendered authored geometry samples, not a continuous collision or manufacturing proof. Fitting checks inter-station mesh AABB overlap and bench clearance, excluding text and the routed tube; connector checks shell/socket clearance and 301 sampled tube-centre points against named fixtures at each pose. Internal prepared-fixture contacts are intentional and not inter-station collisions.",
+  "fittingSamples": 84,
+  "connectorSamples": 42,
+  "fitting": [
+    {
+      "station": "sample",
+      "progress": 0,
+      "benchGap": 70
+    },
+    {
+      "station": "sample",
+      "progress": 0.05,
+      "benchGap": 69.4925
+    },
+    {
+      "station": "sample",
+      "progress": 0.1,
+      "benchGap": 68.03999999999999
+    },
+    {
+      "station": "sample",
+      "progress": 0.15,
+      "benchGap": 65.74750000000002
+    },
+    {
+      "station": "sample",
+      "progress": 0.2,
+      "benchGap": 62.72
+    },
+    {
+      "station": "sample",
+      "progress": 0.25,
+      "benchGap": 59.0625
+    },
+    {
+      "station": "sample",
+      "progress": 0.3,
+      "benchGap": 54.88
+    },
+    {
+      "station": "sample",
+      "progress": 0.35,
+      "benchGap": 50.27750000000001
+    },
+    {
+      "station": "sample",
+      "progress": 0.4,
+      "benchGap": 45.35999999999999
+    },
+    {
+      "station": "sample",
+      "progress": 0.45,
+      "benchGap": 40.23249999999998
+    },
+    {
+      "station": "sample",
+      "progress": 0.5,
+      "benchGap": 35
+    },
+    {
+      "station": "sample",
+      "progress": 0.55,
+      "benchGap": 29.7675
+    },
+    {
+      "station": "sample",
+      "progress": 0.6,
+      "benchGap": 24.64
+    },
+    {
+      "station": "sample",
+      "progress": 0.65,
+      "benchGap": 19.7225
+    },
+    {
+      "station": "sample",
+      "progress": 0.7,
+      "benchGap": 15.12
+    },
+    {
+      "station": "sample",
+      "progress": 0.75,
+      "benchGap": 10.937499999999993
+    },
+    {
+      "station": "sample",
+      "progress": 0.8,
+      "benchGap": 7.279999999999985
+    },
+    {
+      "station": "sample",
+      "progress": 0.85,
+      "benchGap": 4.252500000000007
+    },
+    {
+      "station": "sample",
+      "progress": 0.9,
+      "benchGap": 1.9599999999999942
+    },
+    {
+      "station": "sample",
+      "progress": 0.95,
+      "benchGap": 0.5075000000000033
+    },
+    {
+      "station": "sample",
+      "progress": 1,
+      "benchGap": 0
+    },
+    {
+      "station": "camera",
+      "progress": 0,
+      "benchGap": 69.99999999999999
+    },
+    {
+      "station": "camera",
+      "progress": 0.05,
+      "benchGap": 69.4925
+    },
+    {
+      "station": "camera",
+      "progress": 0.1,
+      "benchGap": 68.03999999999999
+    },
+    {
+      "station": "camera",
+      "progress": 0.15,
+      "benchGap": 65.74749999999999
+    },
+    {
+      "station": "camera",
+      "progress": 0.2,
+      "benchGap": 62.72
+    },
+    {
+      "station": "camera",
+      "progress": 0.25,
+      "benchGap": 59.0625
+    },
+    {
+      "station": "camera",
+      "progress": 0.3,
+      "benchGap": 54.88
+    },
+    {
+      "station": "camera",
+      "progress": 0.35,
+      "benchGap": 50.27750000000001
+    },
+    {
+      "station": "camera",
+      "progress": 0.4,
+      "benchGap": 45.35999999999999
+    },
+    {
+      "station": "camera",
+      "progress": 0.45,
+      "benchGap": 40.23249999999998
+    },
+    {
+      "station": "camera",
+      "progress": 0.5,
+      "benchGap": 34.999999999999986
+    },
+    {
+      "station": "camera",
+      "progress": 0.55,
+      "benchGap": 29.7675
+    },
+    {
+      "station": "camera",
+      "progress": 0.6,
+      "benchGap": 24.63999999999999
+    },
+    {
+      "station": "camera",
+      "progress": 0.65,
+      "benchGap": 19.72249999999999
+    },
+    {
+      "station": "camera",
+      "progress": 0.7,
+      "benchGap": 15.12
+    },
+    {
+      "station": "camera",
+      "progress": 0.75,
+      "benchGap": 10.937500000000002
+    },
+    {
+      "station": "camera",
+      "progress": 0.8,
+      "benchGap": 7.279999999999985
+    },
+    {
+      "station": "camera",
+      "progress": 0.85,
+      "benchGap": 4.252500000000007
+    },
+    {
+      "station": "camera",
+      "progress": 0.9,
+      "benchGap": 1.9599999999999942
+    },
+    {
+      "station": "camera",
+      "progress": 0.95,
+      "benchGap": 0.5074999999999941
+    },
+    {
+      "station": "camera",
+      "progress": 1,
+      "benchGap": 0
+    },
+    {
+      "station": "computer",
+      "progress": 0,
+      "benchGap": 70
+    },
+    {
+      "station": "computer",
+      "progress": 0.05,
+      "benchGap": 69.4925
+    },
+    {
+      "station": "computer",
+      "progress": 0.1,
+      "benchGap": 68.03999999999999
+    },
+    {
+      "station": "computer",
+      "progress": 0.15,
+      "benchGap": 65.74750000000002
+    },
+    {
+      "station": "computer",
+      "progress": 0.2,
+      "benchGap": 62.72
+    },
+    {
+      "station": "computer",
+      "progress": 0.25,
+      "benchGap": 59.0625
+    },
+    {
+      "station": "computer",
+      "progress": 0.3,
+      "benchGap": 54.88
+    },
+    {
+      "station": "computer",
+      "progress": 0.35,
+      "benchGap": 50.27750000000001
+    },
+    {
+      "station": "computer",
+      "progress": 0.4,
+      "benchGap": 45.35999999999999
+    },
+    {
+      "station": "computer",
+      "progress": 0.45,
+      "benchGap": 40.23249999999998
+    },
+    {
+      "station": "computer",
+      "progress": 0.5,
+      "benchGap": 34.999999999999986
+    },
+    {
+      "station": "computer",
+      "progress": 0.55,
+      "benchGap": 29.7675
+    },
+    {
+      "station": "computer",
+      "progress": 0.6,
+      "benchGap": 24.63999999999999
+    },
+    {
+      "station": "computer",
+      "progress": 0.65,
+      "benchGap": 19.72249999999999
+    },
+    {
+      "station": "computer",
+      "progress": 0.7,
+      "benchGap": 15.12
+    },
+    {
+      "station": "computer",
+      "progress": 0.75,
+      "benchGap": 10.937499999999984
+    },
+    {
+      "station": "computer",
+      "progress": 0.8,
+      "benchGap": 7.279999999999985
+    },
+    {
+      "station": "computer",
+      "progress": 0.85,
+      "benchGap": 4.252500000000007
+    },
+    {
+      "station": "computer",
+      "progress": 0.9,
+      "benchGap": 1.9599999999999942
+    },
+    {
+      "station": "computer",
+      "progress": 0.95,
+      "benchGap": 0.5074999999999941
+    },
+    {
+      "station": "computer",
+      "progress": 1,
+      "benchGap": -4.625929269271485e-15
+    },
+    {
+      "station": "track",
+      "progress": 0,
+      "benchGap": 70
+    },
+    {
+      "station": "track",
+      "progress": 0.05,
+      "benchGap": 69.4925
+    },
+    {
+      "station": "track",
+      "progress": 0.1,
+      "benchGap": 68.03999999999999
+    },
+    {
+      "station": "track",
+      "progress": 0.15,
+      "benchGap": 65.74750000000002
+    },
+    {
+      "station": "track",
+      "progress": 0.2,
+      "benchGap": 62.72
+    },
+    {
+      "station": "track",
+      "progress": 0.25,
+      "benchGap": 59.0625
+    },
+    {
+      "station": "track",
+      "progress": 0.3,
+      "benchGap": 54.88
+    },
+    {
+      "station": "track",
+      "progress": 0.35,
+      "benchGap": 50.27750000000001
+    },
+    {
+      "station": "track",
+      "progress": 0.4,
+      "benchGap": 45.35999999999999
+    },
+    {
+      "station": "track",
+      "progress": 0.45,
+      "benchGap": 40.23249999999998
+    },
+    {
+      "station": "track",
+      "progress": 0.5,
+      "benchGap": 35
+    },
+    {
+      "station": "track",
+      "progress": 0.55,
+      "benchGap": 29.7675
+    },
+    {
+      "station": "track",
+      "progress": 0.6,
+      "benchGap": 24.64
+    },
+    {
+      "station": "track",
+      "progress": 0.65,
+      "benchGap": 19.72249999999999
+    },
+    {
+      "station": "track",
+      "progress": 0.7,
+      "benchGap": 15.12
+    },
+    {
+      "station": "track",
+      "progress": 0.75,
+      "benchGap": 10.937499999999984
+    },
+    {
+      "station": "track",
+      "progress": 0.8,
+      "benchGap": 7.279999999999985
+    },
+    {
+      "station": "track",
+      "progress": 0.85,
+      "benchGap": 4.252500000000007
+    },
+    {
+      "station": "track",
+      "progress": 0.9,
+      "benchGap": 1.9599999999999942
+    },
+    {
+      "station": "track",
+      "progress": 0.95,
+      "benchGap": 0.5075000000000033
+    },
+    {
+      "station": "track",
+      "progress": 1,
+      "benchGap": -4.625929269271485e-15
+    }
+  ],
+  "connectors": [
+    {
+      "end": "camera",
+      "progress": 0,
+      "side": 0.5,
+      "vertical": 0.5000000029802436,
+      "back": 46.150000000000006,
+      "cableGap": 0.6634343911037166
+    },
+    {
+      "end": "camera",
+      "progress": 0.05,
+      "side": 0.5,
+      "vertical": 0.5000000029802436,
+      "back": 45.823750000000004,
+      "cableGap": 0.6634343911037166
+    },
+    {
+      "end": "camera",
+      "progress": 0.1,
+      "side": 0.5,
+      "vertical": 0.5000000029802436,
+      "back": 44.89000000000001,
+      "cableGap": 0.6634343911037166
+    },
+    {
+      "end": "camera",
+      "progress": 0.15,
+      "side": 0.5,
+      "vertical": 0.5000000029802436,
+      "back": 43.41625,
+      "cableGap": 0.6634343911037166
+    },
+    {
+      "end": "camera",
+      "progress": 0.2,
+      "side": 0.5,
+      "vertical": 0.5000000029802436,
+      "back": 41.470000000000006,
+      "cableGap": 0.6634343911037166
+    },
+    {
+      "end": "camera",
+      "progress": 0.25,
+      "side": 0.5,
+      "vertical": 0.5000000029802436,
+      "back": 39.118750000000006,
+      "cableGap": 0.6634343911037166
+    },
+    {
+      "end": "camera",
+      "progress": 0.3,
+      "side": 0.5,
+      "vertical": 0.5000000029802436,
+      "back": 36.43000000000001,
+      "cableGap": 0.6634343911037166
+    },
+    {
+      "end": "camera",
+      "progress": 0.35,
+      "side": 0.5,
+      "vertical": 0.5000000029802436,
+      "back": 33.47125,
+      "cableGap": 0.6634343911037166
+    },
+    {
+      "end": "camera",
+      "progress": 0.4,
+      "side": 0.5,
+      "vertical": 0.5000000029802436,
+      "back": 30.309999999999995,
+      "cableGap": 0.6634343911037166
+    },
+    {
+      "end": "camera",
+      "progress": 0.45,
+      "side": 0.5,
+      "vertical": 0.5000000029802436,
+      "back": 27.013749999999995,
+      "cableGap": 0.6634343911037166
+    },
+    {
+      "end": "camera",
+      "progress": 0.5,
+      "side": 0.5,
+      "vertical": 0.5000000029802436,
+      "back": 23.650000000000006,
+      "cableGap": 0.6634343911037166
+    },
+    {
+      "end": "camera",
+      "progress": 0.55,
+      "side": 0.5,
+      "vertical": 0.5000000029802436,
+      "back": 20.28625,
+      "cableGap": 0.6634343911037166
+    },
+    {
+      "end": "camera",
+      "progress": 0.6,
+      "side": 0.5,
+      "vertical": 0.5000000029802436,
+      "back": 16.99000000000001,
+      "cableGap": 0.6634343911037166
+    },
+    {
+      "end": "camera",
+      "progress": 0.65,
+      "side": 0.5,
+      "vertical": 0.5000000029802436,
+      "back": 13.828750000000005,
+      "cableGap": 0.6634343911037166
+    },
+    {
+      "end": "camera",
+      "progress": 0.7,
+      "side": 0.5,
+      "vertical": 0.5000000029802436,
+      "back": 10.870000000000013,
+      "cableGap": 0.6634343911037166
+    },
+    {
+      "end": "camera",
+      "progress": 0.75,
+      "side": 0.5,
+      "vertical": 0.5000000029802436,
+      "back": 8.181250000000004,
+      "cableGap": 0.6634343911037166
+    },
+    {
+      "end": "camera",
+      "progress": 0.8,
+      "side": 0.5,
+      "vertical": 0.5000000029802436,
+      "back": 5.829999999999995,
+      "cableGap": 0.6634343911037166
+    },
+    {
+      "end": "camera",
+      "progress": 0.85,
+      "side": 0.5,
+      "vertical": 0.5000000029802436,
+      "back": 3.8837500000000076,
+      "cableGap": 0.6634343911037166
+    },
+    {
+      "end": "camera",
+      "progress": 0.9,
+      "side": 0.5,
+      "vertical": 0.5000000029802436,
+      "back": 2.4100000000000015,
+      "cableGap": 0.6634343911037166
+    },
+    {
+      "end": "camera",
+      "progress": 0.95,
+      "side": 0.5,
+      "vertical": 0.5000000029802436,
+      "back": 1.4762499999999998,
+      "cableGap": 0.6634343911037166
+    },
+    {
+      "end": "camera",
+      "progress": 1,
+      "side": 0.5,
+      "vertical": 0.5000000029802436,
+      "back": 1.1500000000000017,
+      "cableGap": 0.6634343911037166
+    },
+    {
+      "end": "host",
+      "progress": 0,
+      "side": 0.4999999999999858,
+      "vertical": 0.5000000029802152,
+      "back": 46.15000000000001,
+      "cableGap": 0.6634343911037166
+    },
+    {
+      "end": "host",
+      "progress": 0.05,
+      "side": 0.4999999999999858,
+      "vertical": 0.5000000029802152,
+      "back": 45.82375000000001,
+      "cableGap": 0.6634343911037166
+    },
+    {
+      "end": "host",
+      "progress": 0.1,
+      "side": 0.4999999999999858,
+      "vertical": 0.5000000029802152,
+      "back": 44.89000000000002,
+      "cableGap": 0.6634343911037166
+    },
+    {
+      "end": "host",
+      "progress": 0.15,
+      "side": 0.4999999999999858,
+      "vertical": 0.5000000029802152,
+      "back": 43.41625000000001,
+      "cableGap": 0.6634343911037166
+    },
+    {
+      "end": "host",
+      "progress": 0.2,
+      "side": 0.4999999999999858,
+      "vertical": 0.5000000029802152,
+      "back": 41.470000000000006,
+      "cableGap": 0.6634343911037166
+    },
+    {
+      "end": "host",
+      "progress": 0.25,
+      "side": 0.4999999999999858,
+      "vertical": 0.5000000029802152,
+      "back": 39.11875000000001,
+      "cableGap": 0.6634343911037166
+    },
+    {
+      "end": "host",
+      "progress": 0.3,
+      "side": 0.4999999999999858,
+      "vertical": 0.5000000029802152,
+      "back": 36.430000000000014,
+      "cableGap": 0.6634343911037166
+    },
+    {
+      "end": "host",
+      "progress": 0.35,
+      "side": 0.4999999999999858,
+      "vertical": 0.5000000029802152,
+      "back": 33.471250000000005,
+      "cableGap": 0.6634343911037166
+    },
+    {
+      "end": "host",
+      "progress": 0.4,
+      "side": 0.4999999999999858,
+      "vertical": 0.5000000029802152,
+      "back": 30.31000000000001,
+      "cableGap": 0.6634343911037166
+    },
+    {
+      "end": "host",
+      "progress": 0.45,
+      "side": 0.4999999999999858,
+      "vertical": 0.5000000029802152,
+      "back": 27.01375000000001,
+      "cableGap": 0.6634343911037166
+    },
+    {
+      "end": "host",
+      "progress": 0.5,
+      "side": 0.4999999999999858,
+      "vertical": 0.5000000029802152,
+      "back": 23.650000000000013,
+      "cableGap": 0.6634343911037166
+    },
+    {
+      "end": "host",
+      "progress": 0.55,
+      "side": 0.4999999999999858,
+      "vertical": 0.5000000029802152,
+      "back": 20.28624999999999,
+      "cableGap": 0.6634343911037166
+    },
+    {
+      "end": "host",
+      "progress": 0.6,
+      "side": 0.4999999999999858,
+      "vertical": 0.5000000029802152,
+      "back": 16.990000000000016,
+      "cableGap": 0.6634343911037166
+    },
+    {
+      "end": "host",
+      "progress": 0.65,
+      "side": 0.4999999999999858,
+      "vertical": 0.5000000029802152,
+      "back": 13.828749999999994,
+      "cableGap": 0.6634343911037166
+    },
+    {
+      "end": "host",
+      "progress": 0.7,
+      "side": 0.4999999999999858,
+      "vertical": 0.5000000029802152,
+      "back": 10.870000000000013,
+      "cableGap": 0.6634343911037166
+    },
+    {
+      "end": "host",
+      "progress": 0.75,
+      "side": 0.4999999999999858,
+      "vertical": 0.5000000029802152,
+      "back": 8.181250000000007,
+      "cableGap": 0.6634343911037166
+    },
+    {
+      "end": "host",
+      "progress": 0.8,
+      "side": 0.4999999999999858,
+      "vertical": 0.5000000029802152,
+      "back": 5.83,
+      "cableGap": 0.6634343911037166
+    },
+    {
+      "end": "host",
+      "progress": 0.85,
+      "side": 0.4999999999999858,
+      "vertical": 0.5000000029802152,
+      "back": 3.8837500000000076,
+      "cableGap": 0.6634343911037166
+    },
+    {
+      "end": "host",
+      "progress": 0.9,
+      "side": 0.4999999999999858,
+      "vertical": 0.5000000029802152,
+      "back": 2.410000000000005,
+      "cableGap": 0.6634343911037166
+    },
+    {
+      "end": "host",
+      "progress": 0.95,
+      "side": 0.4999999999999858,
+      "vertical": 0.5000000029802152,
+      "back": 1.4762500000000087,
+      "cableGap": 0.6634343911037166
+    },
+    {
+      "end": "host",
+      "progress": 1,
+      "side": 0.4999999999999858,
+      "vertical": 0.5000000029802152,
+      "back": 1.150000000000007,
+      "cableGap": 0.6634343911037166
+    }
+  ]
+}

@@ -2,15 +2,17 @@
 
 ## Phase 1 — 150 published Guided Builds
 
-Current verified total: **93 / 150 workshops**. **57** remain in Phase 1; **61** additional guides remain in Phase 2. Counts and in-progress descriptions in earlier checkpoint notes describe those earlier states.
+Current verified total: **94 / 150 workshops**. **56** remain in Phase 1; **61** additional guides remain in Phase 2. Counts and in-progress descriptions in earlier checkpoint notes describe those earlier states.
 
-Latest completed: **Automated AI Content Generation & Publishing Workflows (`directory-46`)**. Next Phase 1 guide in catalog order: **Python Apps for Computer Vision and Predictive Modeling (`directory-47`)**.
+Latest completed: **Python Apps for Computer Vision and Predictive Modeling (`directory-47`)**. Next Phase 1 guide in catalog order: **Multi-tenant school ERP and CRM web applications (`directory-48`)**.
+
+Analytics release: project-specific image-inspection/prediction bench with 21 selectable part groups, four station fits, two animated USB connections, real sample-pixel flood fill, training/held-out regression, plotted model and treaded rover. Moving labels, Stop, in-flight departure, stage-return continuity/reset, all six application routes, eight maths/controller tests, rendered fitting/connector geometry samples, Python-program parity, full TypeScript, build and independent compiled desktop/phone flows pass. The supplied-image and authored-geometry scope, sampled collision evidence and estimate-driven motion limitations are explicit in `docs/qa/analytics-bench-release.md`.
 
 Publishing release: project-specific four-station software-workflow teaching desk with actual source/draft text, real-surface selectable parts and moving labels, station assembly, revision-bound review/stamping, animated partial-print recovery, real approved HTML preview/download, phone controls, stage-return continuity and new-workshop reset. Eleven runtime/engine tests, desktop/phone application and standalone compiled workflows, geometry checks, full TypeScript, production build and scope inventory pass. This is an explicit offline template exercise and physical software metaphor, not an AI API, general fact checker or external publishing service. See `docs/qa/publishing-studio-release.md`.
 
 Camera release: source-based ESP32-CAM / MPU-6050 / FTDI geometry, actual clickable parts and wires, board and connector assembly animations, guarded upload/reset/calibration, real lens-view JPEGs with conservative serial completion, persistent stage-return state and a clean new-build reset. All 35 tilt tests, desktop/phone public interaction and geometry checks, all six development/compiled routes, standalone compiled operating flow, full TypeScript, production build and scope inventory pass. The hinge/frame are an explicitly prepared teaching fixture; optics, hardware dimensions and motion assumptions remain documented in the QA report.
 
-In progress: `directory-47` has a private, unregistered image-analysis and stopping-estimate bench: actual sample-pixel flood fill, training/held-out regression, an animated treaded rover and twenty-one selectable part groups. Eight controller/maths tests, focused TypeScript and expanded browser checks pass. Two animated USB connections, actual moving labels, a held Stop position and session continuity/reset are implemented; release verification remains; see `docs/qa/analytics-bench-checkpoint.md`.
+Next: inspect the existing school ERP/CRM guide and develop its own sixth workshop. It is not registered or counted complete.
 
 Cohort correction: earlier totals included Air Quality (`directory-38`), which is outside the frozen Phase 1 list. Its verified code is preserved for Phase 2; it is no longer prematurely published. True Phase 1 progress increased from 86 to 87 with the door-lock release. The original 150 + 61 scope is unchanged.
 
