@@ -1,0 +1,224 @@
+{
+  "source": {
+    "boardUrl": "https://datasheets.raspberrypi.com/rpi5/raspberry-pi-5-mechanical-drawing.pdf",
+    "boardSha256": "5dd680d6c1f5e7aa9c7b020695e315d04aac862df82ff01d4e9041cd0668d7f2",
+    "coolerUrl": "https://datasheets.raspberrypi.com/cooling/raspberry-pi-active-cooler-mechanical-drawing.pdf",
+    "coolerSha256": "3cc3bccc4b58d0690c2b18251cffc3863091305c32fd5d198f152722ba2bd09f",
+    "limitations": "Approximate, reference-only drawings. Not all components are represented. Model heights/finishes and non-dimensioned component bodies are visual estimates; not manufacturing data."
+  },
+  "units": "mm",
+  "nominal": {
+    "length": 85,
+    "width": 56,
+    "mountPitchX": 58,
+    "mountPitchY": 49,
+    "mountDiameter": 2.7,
+    "clipDiameter": 3,
+    "gpioPitch": 2.54,
+    "coolerLength": 63.5,
+    "coolerWidth": 42.5,
+    "coolerOverallHeight": 13.7
+  },
+  "gpioReferenceCentres": [
+    {
+      "pin": 1,
+      "x": 8.36209,
+      "y": 4.78014
+    },
+    {
+      "pin": 2,
+      "x": 8.36209,
+      "y": 2.24014
+    },
+    {
+      "pin": 3,
+      "x": 10.90209,
+      "y": 4.78014
+    },
+    {
+      "pin": 4,
+      "x": 10.90209,
+      "y": 2.24014
+    },
+    {
+      "pin": 5,
+      "x": 13.44209,
+      "y": 4.78014
+    },
+    {
+      "pin": 6,
+      "x": 13.44209,
+      "y": 2.24014
+    },
+    {
+      "pin": 7,
+      "x": 15.98209,
+      "y": 4.78014
+    },
+    {
+      "pin": 8,
+      "x": 15.98209,
+      "y": 2.24014
+    },
+    {
+      "pin": 9,
+      "x": 18.52209,
+      "y": 4.78014
+    },
+    {
+      "pin": 10,
+      "x": 18.52209,
+      "y": 2.24014
+    },
+    {
+      "pin": 11,
+      "x": 21.06209,
+      "y": 4.78014
+    },
+    {
+      "pin": 12,
+      "x": 21.06209,
+      "y": 2.24014
+    },
+    {
+      "pin": 13,
+      "x": 23.60209,
+      "y": 4.78014
+    },
+    {
+      "pin": 14,
+      "x": 23.60209,
+      "y": 2.24014
+    },
+    {
+      "pin": 15,
+      "x": 26.14209,
+      "y": 4.78014
+    },
+    {
+      "pin": 16,
+      "x": 26.14209,
+      "y": 2.24014
+    },
+    {
+      "pin": 17,
+      "x": 28.68209,
+      "y": 4.78014
+    },
+    {
+      "pin": 18,
+      "x": 28.68209,
+      "y": 2.24014
+    },
+    {
+      "pin": 19,
+      "x": 31.22209,
+      "y": 4.78014
+    },
+    {
+      "pin": 20,
+      "x": 31.22209,
+      "y": 2.24014
+    },
+    {
+      "pin": 21,
+      "x": 33.76209,
+      "y": 4.78014
+    },
+    {
+      "pin": 22,
+      "x": 33.76209,
+      "y": 2.24014
+    },
+    {
+      "pin": 23,
+      "x": 36.30209,
+      "y": 4.78014
+    },
+    {
+      "pin": 24,
+      "x": 36.30209,
+      "y": 2.24014
+    },
+    {
+      "pin": 25,
+      "x": 38.84209,
+      "y": 4.78014
+    },
+    {
+      "pin": 26,
+      "x": 38.84209,
+      "y": 2.24014
+    },
+    {
+      "pin": 27,
+      "x": 41.38209,
+      "y": 4.78014
+    },
+    {
+      "pin": 28,
+      "x": 41.38209,
+      "y": 2.24014
+    },
+    {
+      "pin": 29,
+      "x": 43.92209,
+      "y": 4.78014
+    },
+    {
+      "pin": 30,
+      "x": 43.92209,
+      "y": 2.24014
+    },
+    {
+      "pin": 31,
+      "x": 46.46209,
+      "y": 4.78014
+    },
+    {
+      "pin": 32,
+      "x": 46.46209,
+      "y": 2.24014
+    },
+    {
+      "pin": 33,
+      "x": 49.00209,
+      "y": 4.78014
+    },
+    {
+      "pin": 34,
+      "x": 49.00209,
+      "y": 2.24014
+    },
+    {
+      "pin": 35,
+      "x": 51.54209,
+      "y": 4.78014
+    },
+    {
+      "pin": 36,
+      "x": 51.54209,
+      "y": 2.24014
+    },
+    {
+      "pin": 37,
+      "x": 54.08209,
+      "y": 4.78014
+    },
+    {
+      "pin": 38,
+      "x": 54.08209,
+      "y": 2.24014
+    },
+    {
+      "pin": 39,
+      "x": 56.62209,
+      "y": 4.78014
+    },
+    {
+      "pin": 40,
+      "x": 56.62209,
+      "y": 2.24014
+    }
+  ]
+}

@@ -1,6 +1,6 @@
 {
   "project": "directory-43",
-  "status": "in-progress-private-sensor-and-controller",
+  "status": "in-progress-private-pi-and-sensor-geometry",
   "publishedWorkshop": false,
   "scope": "Raspberry Pi 5 climate/capture bench using the photographed Adafruit SHT31-D STEMMA QT revision. The new workshop remains unregistered. Browser inputs are reference values, not live sensor measurements.",
   "verified": [
@@ -10,7 +10,13 @@
     "Original photographed QT sensor revision pinned to manufacturer commit 00cb07abd32b2a1bcfb4534cd69d71cc91630a36. Extracted 18 component placements, 94 top copper routes, seven individually mapped header contacts, four actual mounting holes and the U-shaped thermal-isolation slot.",
     "Native Chrome verifies actual through-holes, the open isolation slot and retained sensor island. All 20 inspectable sensor owners pass actual pointer selection, matching triangle anchor, material highlighting and visibly rendered callouts.",
     "Sensor render visually compared with the project's component photo. Fitted straight header and physical component heights/finishes are authored visual estimates; manufacturer XY, holes and net assignments are retained.",
-    "Strict focused TypeScript check passes for the sensor, runtime, metadata and private sensor fixture."
+    "Strict focused TypeScript check passes for the sensor, runtime, metadata and private sensor fixture.",
+    "Pi reference model uses the nominal 85 \u00d7 56 mm outline, four mounting holes, two cooler clip holes and individually selectable forty-pin header. Every cable-target pin top agrees with the actual rendered metal tip.",
+    "Extracted forty header reference centres from the vendored manufacturer PDF. Model datums agree within 0.01 mm of those approximate drawing points; this is a reference consistency check, not a manufacturing tolerance claim.",
+    "Native Chrome verifies all six mounting/clip openings and six actual open connector mouths (USB-A stacks, Ethernet, USB-C and both micro-HDMI). The connectors have inner shells, tongues and contacts rather than painted front faces.",
+    "All 66 Pi owners pass direct native pointer selection, actual material highlighting, matching triangle-anchored owner and a visibly displayed callout. Includes all forty contacts, storage/card, two ribbon interfaces, fan socket, power/status parts and main packages.",
+    "Added offline procedural studio fill for readable metal finishes. Board rendering was visually reviewed; final assembled-bench finish/material acceptance remains pending.",
+    "All eleven focused tests and the full TypeScript project check pass. A later focused strict check also covers the final Pi/lighting/fixture changes."
   ],
   "sources": {
     "piMechanical": "asset-sources/pi-climate/raspberry-pi-5-mechanical-drawing.pdf",
@@ -19,18 +25,22 @@
     "sensorBoardUrl": "https://github.com/adafruit/Adafruit-SHT31-Sensor-Breakout-PCB",
     "sensorPinouts": "https://learn.adafruit.com/adafruit-sht31-d-temperature-and-humidity-sensor-breakout/pinouts",
     "coolerReference": "https://www.raspberrypi.com/products/active-cooler/",
-    "license": "Original Adafruit README and CC BY-SA license retained alongside source. Pi drawing is reference-only and explicitly excludes production tolerances."
+    "license": "Original Adafruit README and CC BY-SA license retained alongside source. Pi drawing is reference-only and explicitly excludes production tolerances.",
+    "coolerMechanical": "asset-sources/pi-climate/raspberry-pi-active-cooler-mechanical-drawing.pdf",
+    "piDatums": "src/data/pi-climate-pi-reference.json"
   },
   "remaining": [
-    "Detailed Pi board, cooler, storage, power and GPIO socket geometry with exact project wire targets.",
-    "Breadboard, resistor/LED/switch circuit, individual routed jumpers and computer/programming setup.",
+    "Detailed active cooler with factory pads, spring-loaded clip fitting and separate fan lead. Follow the manufacturer\u2019s guidance to avoid teaching routine cooler removal.",
+    "Physical GPIO socket/jumper ends, complete breadboard/resistor/LED/switch circuit, supply and programming/display setup.",
     "Physical assembly sequencer, learner layout, captioned lesson and integrated working demonstration.",
-    "Public route/mobile/build verification before registration."
+    "Final assembled-bench material/lighting review and public route/mobile/build verification before registration."
   ],
-  "verifiedTests": 9,
+  "verifiedTests": 11,
   "reproduce": [
     "node --test tests/pi-climate-*.test.mjs",
     "python3 scripts/importers/pi-climate-sensor.py",
-    "node scripts/inspect-pi-climate-sensor.cjs"
+    "node scripts/inspect-pi-climate-sensor.cjs",
+    "python3 scripts/importers/pi-climate-pi-reference.py (requires PyMuPDF)",
+    "node scripts/inspect-pi-climate-pi.cjs"
   ]
 }
