@@ -1,6 +1,6 @@
-# Toshali visitor exhibit — private foundation
+# Toshali visitor exhibit — development checkpoints
 
-Directory-51 remains unregistered. Confirmed public totals remain 97/150 Phase 1 workshops, 53 pending, and 61 unpublished Phase 2 guides.
+Directory-51 is now released after the checkpoints below. Current verified totals are 98/150 Phase 1 workshops, 52 pending, and 61 unpublished Phase 2 guides. See toshali-bench-release.md for final gates. Earlier checkpoint notes describe their earlier states.
 
 ## Implemented
 

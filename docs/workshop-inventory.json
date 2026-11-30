@@ -4,11 +4,11 @@
   "counts": {
     "catalog": 211,
     "publishedGuides": 150,
-    "registeredWorkshops": 97,
-    "registeredRenderBranches": 97,
+    "registeredWorkshops": 98,
+    "registeredRenderBranches": 98,
     "phase1Cohort": 150,
-    "phase1Registered": 97,
-    "phase1AwaitingWorkshop": 53,
+    "phase1Registered": 98,
+    "phase1AwaitingWorkshop": 52,
     "phase2Cohort": 61,
     "phase2Published": 0,
     "phase2Registered": 0,
@@ -306,6 +306,9 @@
     ],
     "directory-49": [
       "PipelineBench"
+    ],
+    "directory-51": [
+      "ToshaliBench"
     ]
   },
   "registeredWorkshops": [
@@ -696,13 +699,13 @@
     {
       "id": "directory-50",
       "title": "NEP 2020 aligned STEM & robotics laboratory setups"
-    }
-  ],
-  "phase1AwaitingWorkshop": [
+    },
     {
       "id": "directory-51",
       "title": "Swadeshi AI initiative models (Toshali Mela)"
-    },
+    }
+  ],
+  "phase1AwaitingWorkshop": [
     {
       "id": "directory-52",
       "title": "Smart Home Automation using Arduino and Bluetooth"

@@ -38,7 +38,7 @@ export default function ToshaliBench(){
  const tick=useCallback((ms:number)=>setState(s=>toshaliAdvance(s,ms)),[]),part=toshaliBenchParts.find(p=>p.id===selected),last=state.trials.at(-1),craft=exhibit.crafts.find(c=>c.id===last?.result.craftId),busy=!!state.motion,p=toshaliProgress(state),phase=state.motion?.kind==='classify'?(p<.25?'Normalize words':p<.7?'Compare examples':'Check cutoff and lead'):null;
  function focus(id:string){setView(id);setRevision(v=>v+1);choose('');}
  return <section className="classroom-workshop toshali-bench tsh-page">
- <header className="classbench-hero"><span>PRIVATE 3D WORKSHOP · TOSHALI CRAFT EXHIBIT</span><h1>A visitor’s words. A craft’s story.</h1><p>Assemble a prepared offline visitor station. Try Odia and English phrases, inspect the strongest example matches, and explain when the guide should ask a visitor to try again.</p></header>
+ <header className="classbench-hero"><span>3D WORKSHOP · TOSHALI CRAFT EXHIBIT</span><h1>A visitor’s words. A craft’s story.</h1><p>Assemble a prepared offline visitor station. Try Odia and English phrases, inspect the strongest example matches, and explain when the guide should ask a visitor to try again.</p></header>
  <div className="classbench-layout">
  <aside className="classbench-controls"><button onClick={()=>{setState(toshaliInitial());setPhrase('');choose('');setView('whole');setEpoch(v=>v+1);}}>Start a new exhibit</button>
  <h2>Arrange the visitor station</h2><p>The fixtures wait above the table for placement. Their internal supports are prepared; you place the terminal, keyboard and three reference stands.</p>

@@ -1,4 +1,4 @@
-import { useEffect, useRef, useState } from 'react';
+import { lazy, Suspense, useEffect, useRef, useState } from 'react';
 import { ArrowLeft, ArrowRight, Check, Download, Search } from 'lucide-react';
 import exhibit from '../data/toshali-exhibit.json';
 import { classifyPhrase, minimumLead, minimumSimilarity, type PhraseResult } from '../data/toshali-matcher.mjs';
@@ -7,8 +7,9 @@ import { toshaliProject } from '../data/toshali-project';
 import { download } from './state';
 import '../styles/toshali-exhibit.css';
 
-const stages=['Overview','Components','Assembly','Program & test','Finished demo'];
-const routes=['overview','components','assembly','test','demo'];
+const ToshaliBench = lazy(() => import('./ToshaliBench'));
+const stages=['Overview','Components','Assembly','Program & test','Finished demo','3D Workshop'];
+const routes=['overview','components','assembly','test','demo','workshop'];
 const root='#/project-builder';
 const link=(stage:number)=>`${root}/${toshaliProject.id}/${routes[stage]}`;
 const photoPath=(id:string)=>`./images/toshali-crafts/${id}.jpg`;
@@ -65,6 +66,7 @@ export default function ToshaliExhibitWorkshop({stage}:{stage:number}) {
     <nav className="gp-stages" aria-label="Project stages">{stages.map((name,i)=><a key={name} href={link(i)} aria-current={i===stage?'step':undefined}><span>{i+1}</span>{name}</a>)}</nav>
     <section className="gp-panel" aria-labelledby="tsh-stage">
       <h2 id="tsh-stage" ref={heading} tabIndex={-1}>{stages[stage]}</h2>
+      {stage===5&&<Suspense fallback={<p role="status">Loading the craft exhibit…</p>}><ToshaliBench/></Suspense>}
       {stage===0&&<div className="gp-split">
         <CraftCard craft={exhibit.crafts[0]}/>
         <div className="gp-guide">
@@ -158,7 +160,7 @@ export default function ToshaliExhibitWorkshop({stage}:{stage:number}) {
     </section>
     <nav className="gp-footer" aria-label="Stage navigation">
       {stage>0?<a className="gp-button gp-secondary" href={link(stage-1)}><ArrowLeft size={16}/>{stages[stage-1]}</a>:<span/>}
-      {stage<4&&<a className="gp-button" href={link(stage+1)}>{stages[stage+1]}<ArrowRight size={16}/></a>}
+      {stage<stages.length-1&&<a className="gp-button" href={link(stage+1)}>{stages[stage+1]}<ArrowRight size={16}/></a>}
     </nav>
   </div>;
 }

@@ -2,9 +2,9 @@
 
 ## Phase 1 — 150 published Guided Builds
 
-Current verified total: **97 / 150 workshops**. **53** remain in Phase 1; **61** additional guides remain in Phase 2. Counts and in-progress descriptions in earlier checkpoint notes describe those earlier states.
+Current verified total: **98 / 150 workshops**. **52** remain in Phase 1; **61** additional guides remain in Phase 2. Counts and in-progress descriptions in earlier checkpoint notes describe those earlier states.
 
-Latest completed: **NEP 2020 aligned STEM & robotics laboratory setups (`directory-50`)**. Next Phase 1 guide in catalog order: **Swadeshi AI initiative models (Toshali Mela) (`directory-51`)**.
+Latest completed: **Swadeshi AI Initiative Models (Toshali Mela) (`directory-51`)**. Next Phase 1 guide in catalog order: **Smart Home Automation using Arduino and Bluetooth (`directory-52`)**.
 
 School release: two-archive service desk with 18 real selectable owner groups, badges/selector, permission gate/token, scoped record display and animated admissions cards. Twelve tests, 1,624 sampled geometry positions, moving labels, rollback, retained data/activity/view/reset, six application stages, full TypeScript, final build, downloadable rule-package execution and independent compiled desktop/phone workflows pass. Primary/selected button hovers and instant label colours are verified in school and analytics. This is an explicit fictional-data software metaphor, not a server authorization boundary; the separate desk/Finished-demo exercise scope is stated in the UI. See `docs/qa/school-desk-release.md`.
 
@@ -17,6 +17,8 @@ Camera release: source-based ESP32-CAM / MPU-6050 / FTDI geometry, actual clicka
 Pipeline dashboard release: four mountable motor/validation/model/review stations, two animated leads with actual bored sockets and seating, twenty selectable actual part groups, moving plug labels, fixed-model source replay, rejection routing, exact freshness/review boundaries and retained state/reset. Ten tests, native six-stage/geometry checks, full TypeScript/build and independent compiled desktop/phone flows with executed downloads pass. The teaching-fixture and fictional-data scope is explicit. See `docs/qa/pipeline-bench-release.md`.
 
 Classroom release: 111 individually selectable actual owners, eighteen component/jumper fits, two fitted USB supplies, fixed-length wiring, prepared four-hole sensor mounting, switch/LED, 25/60 cm range and visible missing-return trial, passive route, learner notes and downloads. Corrected full-curve coverage and sampled native component clearance, thirty reference/geometry/sketch tests, full native phone workflow, full project TypeScript, production build and independent compiled desktop/phone six-stage flows pass. The final evidence-layout refinement was rebuilt and checked on both widths. See `docs/qa/classroom-release-checklist.md` for scope and verification limits.
+
+Toshali release: an authored computer/keyboard exhibit with three actual craft-photo stands, eighteen selectable owners, five fixture placements and keyboard insertion, word-score/photo output, exact-count decision explanation, request feedback and session export. Twelve tests, 128 actual seating/contact faces, cable/fixture motion bounds, photo aspect/sRGB, offline private flows, full TypeScript/build and independent compiled desktop/phone six-stage checks pass. See `docs/qa/toshali-bench-release.md`.
 
 Cohort correction: earlier totals included Air Quality (`directory-38`), which is outside the frozen Phase 1 list. Its verified code is preserved for Phase 2; it is no longer prematurely published. True Phase 1 progress increased from 86 to 87 with the door-lock release. The original 150 + 61 scope is unchanged.
 
@@ -3334,3 +3336,12 @@ Directory-51 remains unregistered; totals remain 97/150 Phase 1 with 53 pending 
 Added four keyboard feet, key legends, retained example-card holders and rear frame fixings. Extracted the 260 mm cable route for 81-pose length/endpoint/table checks. All twelve tests and focused strict TypeScript pass. Native actual-geometry checks pass 128 seating faces, four keyboard pad contacts and shell clearances, photo aspect/sRGB, sampled cable-to-body clearance (minimum about 5.600 mm) and separated vertical fixture paths. Final phone interactions, explanations, exports, interruption/retention/reset and offline assets pass. Details and actual measurements are in docs/qa/toshali-bench-checkpoint.md and toshali-fixture-fit.json.
 
 Directory-51 is still unregistered at this checkpoint. Public count stays 97/150, with 53 pending and 61 Phase 2 unpublished. Next: public six-stage/compiled release gates.
+
+
+### Toshali craft exhibit released — 98/150 Phase 1
+
+Registered directory-51 after physical and student-explanation gates, with the existing five authored stages preserved and a lazily loaded sixth 3D Workshop. Full project TypeScript and production build pass. Updated the inventory auditor to inspect this wrapper's actual dispatch, stage prop, six routes, sixth-stage render and lazy component rather than counting registration alone.
+
+Independent compiled Chrome checks pass at 1450 and 390×844: all six routes and active stage markers, real JSON/matcher/checker downloads, executed downloaded checker and exact-lead regression, legacy Finished demo examples, readiness guard, five fixture fits, keyboard insertion, all reference explanations, actual result-photo ray hit/click/highlight/label, long/unsupported input, feedback and explanation export, return navigation, interrupted request rollback and reset. No page errors, failed project assets, unexpected remote requests or horizontal overflow. The app shell retains its pre-existing Google-font requests; project content and processing stay local. Both full workshop renders were reviewed.
+
+Public verified count is now 98/150 Phase 1; 52 remain. Phase 2 stays 61 unpublished. The final dist is rebuilt and the temporary production preview is stopped after verification; local Vite remains on port 5190. No AWS deployment occurred. Next: directory-52, Smart Home Automation using Arduino and Bluetooth. The complete 211-guide goal remains active.
