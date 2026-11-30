@@ -14,7 +14,7 @@ Publishing release: project-specific four-station software-workflow teaching des
 
 Camera release: source-based ESP32-CAM / MPU-6050 / FTDI geometry, actual clickable parts and wires, board and connector assembly animations, guarded upload/reset/calibration, real lens-view JPEGs with conservative serial completion, persistent stage-return state and a clean new-build reset. All 35 tilt tests, desktop/phone public interaction and geometry checks, all six development/compiled routes, standalone compiled operating flow, full TypeScript, production build and scope inventory pass. The hinge/frame are an explicitly prepared teaching fixture; optics, hardware dimensions and motion assumptions remain documented in the QA report.
 
-Next: inspect the custom web-dashboard/AI-pipeline guide and build its own sixth workshop. It is not registered or counted complete.
+In progress: the custom web-dashboard/AI-pipeline guide has a private motor telemetry bench with seven passing controller/motion tests, native desktop/phone actual-part selections, pause/replay/freshness/review checks, retained-state/reset checks and 1,202 sampled packet clearances after correcting a gate-post collision. Public integration, remaining component/connection realism and compiled release verification are pending. It is not registered or counted complete. See `docs/qa/pipeline-bench-checkpoint.md`.
 
 Cohort correction: earlier totals included Air Quality (`directory-38`), which is outside the frozen Phase 1 list. Its verified code is preserved for Phase 2; it is no longer prematurely published. True Phase 1 progress increased from 86 to 87 with the door-lock release. The original 150 + 61 scope is unchanged.
 

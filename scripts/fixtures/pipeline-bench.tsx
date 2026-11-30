@@ -1,1 +1,1 @@
-import{createRoot}from'react-dom/client';import Bench from'../../src/modules/PipelineBench';createRoot(document.getElementById('root')!).render(<Bench/>);
+import{useState}from'react';import{createRoot}from'react-dom/client';import Bench from'../../src/modules/PipelineBench';function Fixture(){const[open,setOpen]=useState(true);return <><button onClick={()=>setOpen(v=>!v)}>{open?'Leave pipeline preview':'Return to pipeline preview'}</button>{open&&<Bench/>}</>}createRoot(document.getElementById('root')!).render(<Fixture/>);
