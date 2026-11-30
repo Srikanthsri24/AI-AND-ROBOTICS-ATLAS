@@ -1,0 +1,52 @@
+import {Suspense,useCallback,useEffect,useRef,useState} from 'react';
+import {Canvas,useFrame,useThree} from '@react-three/fiber';
+import {OrbitControls} from '@react-three/drei';
+import {Box3,Vector3,type Group,type Mesh,type PerspectiveCamera} from 'three';
+import Model from './BluetoothHomeWorkshopModel';
+import Studio from './DetectionStudio';
+import Label from './CraneSurfaceLabel';
+import {floodSurfaceAnchor,floodVisible,type FloodAnchor} from '../data/flood-surface';
+import {framePickGuidePoints} from './pick-rover-guide-view';
+import {homeInitial,homeAdvance,homeFit,homeWire,homePower,homeLink,homeMode,homeSend,homePause,homeStop,homeReport,homeFits,homeActionProgress,type HomeWorkshop as State} from '../data/bluetooth-home-workshop';
+import {homeLeads} from '../data/bluetooth-home-geometry';
+import {homeParts} from '../data/bluetooth-home-parts';
+import {homeCommands} from '../data/bluetooth-home';
+import {download} from './state';
+import '../styles/classroom-workshop.css';
+function Scene({state,selected,choose,view,revision,tick}:{state:State;selected:string;choose:(id:string)=>void;view:string;revision:number;tick:(ms:number)=>void}){
+ const r=useThree(),root=useRef<Group>(null),anchor=useRef<FloodAnchor|null>(null),framed=useRef(''),elapsed=useRef(0);
+ useFrame((_,dt)=>{
+  if(state.action&&!state.paused){elapsed.current+=Math.min(.08,dt);if(elapsed.current>=.04){tick(Math.min(80,elapsed.current*1000));elapsed.current=0;}}else elapsed.current=0;
+  const key=view+revision+r.size.width+r.size.height+state.fitted.length;
+  if(root.current&&r.controls&&framed.current!==key){root.current.updateWorldMatrix(true,true);const node=root.current.getObjectByName(view==='whole'?'hb-home-model':'hb-'+view+'-placement')??root.current,box=new Box3();node.traverse(o=>{if((o as Mesh).isMesh&&!('text'in o)&&floodVisible(o))box.expandByObject(o,true);});const points:Vector3[]=[];for(const x of[box.min.x,box.max.x])for(const y of[box.min.y,box.max.y])for(const z of[box.min.z,box.max.z])points.push(new Vector3(x,y,z));framePickGuidePoints(r.camera as PerspectiveCamera,r.controls as unknown as{target:Vector3;update:()=>void},points,r.size.width,r.size.height,new Vector3(.3,.95,1).normalize());framed.current=key;}
+  Object.assign(window,{__homeWorkbench:{...r,root:root.current,anchor:anchor.current,state,selected,parts:homeParts}});
+ });
+ return <><color attach="background" args={['#eee9f5']}/><Studio/><ambientLight intensity={.65}/><directionalLight position={[-3,5,4]} intensity={2.5} castShadow shadow-mapSize={[2048,2048]} shadow-bias={-.00005} shadow-normalBias={.001} shadow-camera-left={-3} shadow-camera-right={3} shadow-camera-top={3} shadow-camera-bottom={-3}/><group ref={root} scale={.006} onPointerDown={e=>{e.stopPropagation();anchor.current=floodSurfaceAnchor(e.object,e.point,e.face,e.instanceId);}}><Model {...{state,selected,choose}}/></group><mesh position={[0,-.11,0]} receiveShadow><boxGeometry args={[8,.02,6]}/><meshStandardMaterial color="#d8d0df" roughness={.9}/></mesh><Label {...{selected,anchor}} targetRadius={.0015} name={homeParts.find(p=>p.id===selected)?.label??''}/><OrbitControls makeDefault minDistance={.05} maxDistance={10}/></>;
+}
+let session:{state:State;view:string}|null=null;
+const fitNames={house:'Two-zone card house',uno:'Uno R3',radio:'Bluefruit UART Friend',breadboard:'400-contact breadboard','room-led':'Room LED + 220 ohm resistor','porch-led':'Porch LED + 220 ohm resistor',phone:'Phone terminal'};
+export default function BluetoothHomeWorkbench(){
+ const[state,setState]=useState(()=>session?.state??homeInitial()),[view,setView]=useState(()=>session?.view??'whole'),[selected,choose]=useState(''),[revision,setRevision]=useState(0),[epoch,setEpoch]=useState(0),[fault,setFault]=useState('normal'),latest=useRef({state,view});latest.current={state,view};
+ useEffect(()=>()=>{session={...latest.current,state:homeStop(latest.current.state)};},[]);
+ const tick=useCallback((ms:number)=>setState(s=>homeAdvance(s,ms)),[]),busy=!!state.action,part=homeParts.find(p=>p.id===selected),last=state.trials.at(-1);
+ function send(command:string){setState(s=>homeSend(s,command.charCodeAt(0),fault==='blocked'?[[0,Infinity]]:fault==='partial'?[[2000,Infinity]]:[]));}
+ return <section className="classroom-workshop">
+ <header className="classbench-hero"><span>3D WORKSHOP · BLUETOOTH HOME</span><h1>One house. Two lights. A real reply path.</h1><p>Assemble the low-voltage room and porch circuits. Follow a phone byte into the Uno, watch the correct white LED illuminate, then compare the returned status with the actual lamps.</p></header>
+ <div className="classbench-layout">
+ <aside className="classbench-controls"><button onClick={()=>{setState(homeInitial());setView('whole');choose('');setEpoch(v=>v+1);setFault('normal');}}>Start a new home workshop</button>
+ <h2>1 · Place the actual parts</h2><p>Prepared teaching fixtures hover before placement. The card house is cut away so you can see both LED circuits.</p><div className="classbench-stack">{homeFits.map(id=><button key={id} disabled={busy||state.power||state.fitted.includes(id)} onClick={()=>setState(s=>homeFit(s,id))}>{state.fitted.includes(id)?'Seated: ':'Fit: '}{fitNames[id]}</button>)}</div>
+ <h2>2 · Seat the labelled wires</h2><p>Keep USB unplugged while wiring. Each LED has its own 220 ohm resistor. D6 and D7 never share an output strip.</p><div className="classbench-stack">{homeLeads.map(l=><button key={l.id} disabled={busy||state.power||state.wired.includes(l.id)} onClick={()=>setState(s=>homeWire(s,l.id))}>{state.wired.includes(l.id)?'Connected: ':'Connect: '}{l.label}</button>)}</div>
+ <h2>3 · Power and connect</h2><div className="classbench-stack"><button disabled={busy&&!state.power} onClick={()=>setState(s=>homePower(s,!s.power))}>{state.power?'Unplug USB / reset outputs':'Plug in USB power'}</button><button disabled={busy} aria-pressed={state.uart} onClick={()=>setState(s=>homeMode(s,!s.uart))}>{state.uart?'UART / Data mode':'CMD mode · lamp commands disabled'}</button><button className="classbench-primary" disabled={busy&&!state.linked} onClick={()=>setState(s=>homeLink(s,!s.linked))}>{state.linked?'Disconnect phone only':'Connect BLE UART phone'}</button></div>
+ <h2>4 · Send one command</h2><label htmlFor="hb-reply-fault">Radio reply readiness</label><select id="hb-reply-fault" value={fault} disabled={busy} onChange={e=>setFault(e.target.value)}><option value="normal">RTS LOW · ready</option><option value="blocked">RTS HIGH · no reply</option><option value="partial">RTS rises after two bytes</option></select><div className="classbench-stack">{homeCommands.map(([c,label])=><button className="classbench-primary" disabled={busy||!state.power||!state.linked||!state.uart} key={c} onClick={()=>send(c)}>{c} · {label}</button>)}</div>
+ <p>Try 1, P, 0, then ?. Disconnect only the phone: the lamps stay as they were. Reconnect and send ? to read their current states. Send S to turn both off.</p>
+ <div className="classbench-notice" role="status">{state.notice}</div>
+ </aside>
+ <div className="classbench-visual"><nav aria-label="Workbench camera">{['whole','house','uno','radio','breadboard','room-led','porch-led','phone'].map(id=><button key={id} aria-pressed={view===id} onClick={()=>{setView(id);setRevision(v=>v+1);choose('');}}>{id==='whole'?'Whole workbench':fitNames[id as keyof typeof fitNames]}</button>)}</nav>
+ <div className="classbench-stage"><div className="classbench-scene"><Canvas key={epoch} shadows dpr={[1,1.5]} camera={{position:[2,3,4],fov:38,near:.005,far:30}}><Suspense fallback={null}><Scene {...{state,selected,choose,view,revision,tick}}/></Suspense></Canvas></div><div className="classbench-actions"><button disabled={!busy} onClick={()=>setState(homePause)}>{state.paused?'Resume action':'Pause action'}</button><button disabled={!busy} onClick={()=>setState(homeStop)}>Stop action</button><button onClick={()=>{setRevision(v=>v+1);}}>Reset camera</button></div></div>
+ <article><h2>What is happening?</h2>{state.action&&<><progress value={homeActionProgress(state)} max={1}/><p>{state.action.kind==='command'?(homeActionProgress(state)<.3?'Phone → BLE → TXO → Uno D2':homeActionProgress(state)<.55?'Uno decodes the byte. Only a recognised lamp command changes the corresponding output.':'Reply phase: CTS HIGH pauses incoming characters. Only sent bytes travel D3 to RXI; RTS HIGH can stop the reply.'):'Seat '+state.action.id+' in the labelled destination.'}</p></>}
+ <dl><div><dt>Actual room LED · D6</dt><dd>{state.outputs.room&&state.power?'ON':'OFF'}</dd></div><div><dt>Actual porch LED · D7</dt><dd>{state.outputs.porch&&state.power?'ON':'OFF'}</dd></div><div><dt>Last phone flags</dt><dd>{state.phone?`R${Number(state.phone.room)} P${Number(state.phone.porch)}`:'Unknown'}</dd></div><div><dt>Phone status</dt><dd>{state.phoneCurrent?'Confirmed':'Read ? to confirm'}</dd></div></dl>
+ <p>A lamp can change before the phone receives a reply. A blocked RTS reply does not undo an output. Only a complete Rn Pn line ending in a newline confirms phone flags.</p>{last&&<p>Last reply bytes: <code>{JSON.stringify(last.received)}</code> · {last.cancelled?'animation stopped':last.complete?'complete':'not complete'} · nominal sketch reply time {last.elapsedUs/1000} ms.</p>}</article>
+ <article><h2>{part?.label??'Click an actual component or wire'}</h2><p>{part?.description??'Rotate or zoom, then click a board, header contact, LED lens, metal lead, resistor, breadboard strip or jumper. The clicked part changes colour and its label follows the actual surface.'}</p>{part&&<p><strong>How it connects:</strong> {part.connection}</p>}</article>
+ <article><h2>Understand the real use case</h2><p>This two-channel lighting model demonstrates a local wireless command with feedback. Each output independently controls one visible LED circuit. A real appliance would require a separately engineered, isolated driver; this guide contains only the low-voltage LED model.</p><p>Arduino C++ uses SoftwareSerial at 9600 baud on D2/D3. D4 pauses incoming radio output during replies; D5 reads radio readiness. The slowed signal animation illustrates the sequence rather than BLE radio timing. Prepared fixtures and authored wires are not a mechanical or electrical physics simulation.</p><button onClick={()=>download('bluetooth-home-session.json',JSON.stringify(homeReport(state),null,2),'application/json')}>Download session evidence</button></article>
+ </div></div></section>;
+}

@@ -1,0 +1,1 @@
+import {useState} from 'react';import {createRoot} from 'react-dom/client';import Bench from '../../src/modules/BluetoothHomeWorkbench';function Fixture(){const[open,setOpen]=useState(true);return <><button onClick={()=>setOpen(v=>!v)}>{open?'Leave home preview':'Return to home preview'}</button>{open&&<Bench/>}</>}createRoot(document.getElementById('root')!).render(<Fixture/>);
