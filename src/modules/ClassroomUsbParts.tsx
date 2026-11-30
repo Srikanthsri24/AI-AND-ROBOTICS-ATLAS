@@ -1,6 +1,7 @@
+import{classroomUsbCable}from'../data/classroom-usb-cable';
 import type{ReactNode}from'react';
 import{Text,RoundedBox}from'@react-three/drei';
-import{CatmullRomCurve3,Vector3,Mesh}from'three';
+import{Mesh}from'three';
 import{classroomUsbPads,classroomUsbPort,classroomUsbPose,type ClassroomElectronicStation}from'../data/classroom-workshop-usb';
 import{classroomContact,type ClassroomWorkshop}from'../data/classroom-workshop-runtime';
 const font=new URL('./fonts/NotoSans-Regular.ttf',document.baseURI).href;
@@ -12,8 +13,7 @@ export default function ClassroomUsbParts({state,station,selected,choose,cutaway
  const part=(id:string,node:ReactNode)=><group name={id} userData={{partId:id}} onClick={e=>{e.stopPropagation();choose(id)}}>{node}</group>;
  const text=(value:string,at:P,size:number,width:number,flat=false)=><Text font={font} position={at} rotation={flat?[-Math.PI/2,0,0]:[0,0,0]} fontSize={size} maxWidth={width} color="#e8e1f2" anchorY="top" raycast={()=>{}}>{value}</Text>;
  const reading=state.readings.at(-1),powered=state.powered.includes(station),display=station==='switch'?'classroom_switch.ino\nD2 '+(classroomContact(state)?'LOW':'HIGH')+' · D9 '+(classroomContact(state)?'HIGH':'LOW'):'classroom_range.ino\n115200 baud\n'+(reading?.display??'No reading yet');
- const host:P=[pc[0]-66,3.4,pc[2]],end:P=[plug[0]-16,plug[1],plug[2]];
- const cable=new CatmullRomCurve3([new Vector3(...host),new Vector3(-142,32,pc[2]-45),new Vector3(end[0]-14,30,end[2]-22),new Vector3(...end)]);
+ const cable=classroomUsbCable(state,station);
  return <>
  {part(computer,<group name={computer+'-placement'} position={pc}>
  {box(computer,computer+'-bottom',[0,1,0],[120,2,85],'#7c7b8c',.55)}

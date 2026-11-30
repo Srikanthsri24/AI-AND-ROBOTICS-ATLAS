@@ -6,16 +6,25 @@ if(process.env.ATLAS_CLASSROOM_ASSEMBLY_ONLY){await p.getByRole('button',{name:'
 await p.getByRole('button',{name:'See inside the housings',exact:true}).click();
 for(const station of['switch','range'])for(const row of['lower','upper'])for(const side of['left','right']){const id='class-'+station+'-usb-contact-'+row+'-'+side;await click(id,id+'-pad');}
 await p.getByRole('button',{name:'Hide contact interiors',exact:true}).click();
+async function cordFit(station){
+ const measured=await p.evaluate(async station=>{
+  const s=window.__classroomWorkshop,mesh=s.root.getObjectByName('class-'+station+'-usb-cord'),g=mesh.geometry,attr=g.attributes.position,{Vector3}=await import('/node_modules/three/build/three.module.js'),{classroomUsbCableLength}=await import('/src/data/classroom-usb-cable.ts');
+  const points=[],radial=g.parameters.radialSegments;
+  for(let ring=0;ring<=g.parameters.tubularSegments;ring++){const centre=new Vector3();for(let side=0;side<radial;side++)centre.add(new Vector3().fromBufferAttribute(attr,ring*(radial+1)+side));points.push(centre.divideScalar(radial));}
+  return{station,lengthMm:points.slice(1).reduce((sum,q,i)=>sum+q.distanceTo(points[i]),0),expectedMm:classroomUsbCableLength(station),first:points[0].toArray(),last:points.at(-1).toArray()};
+ },station);assert.ok(Math.abs(measured.lengthMm-measured.expectedMm)<.8,JSON.stringify(measured));console.log('Actual USB tube ring-centre length',measured);return measured;
+}
 for(const station of(process.env.ATLAS_CLASSROOM_USB_ONLY?['switch']:['switch','range'])){
+ await cordFit(station);
  await p.getByRole('button',{name:'Connect USB: '+station+' station',exact:true}).click();
  await p.waitForFunction(station=>window.__classroomWorkshop.state.motion?.kind==='usb'&&window.__classroomWorkshop.state.motion.station===station,station);
  await p.waitForFunction(()=>{const s=window.__classroomWorkshop.state;return (s.clockUs-s.motion.startUs)/s.motion.durationUs>.2});
  await p.getByRole('button',{name:'Pause movement',exact:true}).click();try{await p.waitForFunction(()=>window.__classroomWorkshop.state.paused);}catch(error){console.log('Pause diagnostic',await p.evaluate(()=>({state:window.__classroomWorkshop.state,status:document.querySelector('[role=status]')?.textContent,canvas:document.querySelector('canvas')?.getBoundingClientRect().toJSON()})));await p.screenshot({path:'/tmp/classroom-pause-failure.png'});throw error;}
- await click('class-'+station+'-usb','class-'+station+'-usb-grip');
+ await cordFit(station);await click('class-'+station+'-usb','class-'+station+'-usb-grip');
  await p.evaluate(()=>{window.__classroomTrace=[];window.__classroomTraceTimer=setInterval(()=>{const s=window.__classroomWorkshop,m=s.state.motion;window.__classroomTrace.push({kind:m?.kind,paused:s.state.paused,p:m?(s.state.clockUs-m.startUs)/m.durationUs:null,selected:s.selected,parent:!!s.anchor?.object.parent,gap:s.anchor?s.scene.getObjectByName('crane-selected-surface').position.distanceTo(window.__classroomSurface.floodAnchorWorld(s.anchor)):null,status:document.querySelector('[role=status]')?.textContent});},80);});
  await p.getByRole('button',{name:'Resume movement',exact:true}).click();
  let moving;try{moving=await(await p.waitForFunction(station=>{const s=window.__classroomWorkshop,m=s.state.motion;if(m?.kind!=='usb')return false;const progress=(s.state.clockUs-m.startUs)/m.durationUs,gap=s.scene.getObjectByName('crane-selected-surface').position.distanceTo(window.__classroomSurface.floodAnchorWorld(s.anchor));return progress>.65&&progress<.95&&gap<1e-6?{gap,pose:s.root.getObjectByName('class-'+station+'-usb-plug').position.toArray()}:false},station)).jsonValue();}catch(error){console.log('Moving label diagnostic',await p.evaluate(()=>({trace:window.__classroomTrace,canvas:document.querySelector('canvas')?.getBoundingClientRect().toJSON(),stage:document.querySelector('.classbench-stage')?.getBoundingClientRect().toJSON(),status:document.querySelector('[role=status]')?.textContent})));await p.screenshot({path:'/tmp/classroom-label-failure.png'});throw error;}await p.evaluate(()=>clearInterval(window.__classroomTraceTimer));assert.ok(moving.gap<1e-6);console.log('Actual USB plug surface label follows insertion',station,moving);
- await p.waitForFunction(station=>window.__classroomWorkshop.state.powered.includes(station)&&!window.__classroomWorkshop.state.motion,station);
+ await p.waitForFunction(station=>window.__classroomWorkshop.state.powered.includes(station)&&!window.__classroomWorkshop.state.motion,station);await cordFit(station);
 }
 if(process.env.ATLAS_CLASSROOM_USB_ONLY){await p.screenshot({path:'/tmp/classroom-usb-phone.png'});console.log('USB-only phone check PASS');return;}
 async function done(){await p.waitForFunction(()=>!!window.__classroomWorkshop.state.motion);await p.waitForFunction(()=>!window.__classroomWorkshop.state.motion);}
