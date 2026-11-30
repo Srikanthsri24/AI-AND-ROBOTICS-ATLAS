@@ -3,7 +3,7 @@
   "status": "in-progress-private-guided-station",
   "publishedWorkshop": false,
   "scope": "ESP32-CAM / Adafruit MPU-6050 hinged tilt-snapshot bench. The original five-stage public guide/demo remains unchanged while the new workshop is incomplete.",
-  "verifiedTests": 33,
+  "verifiedTests": 35,
   "verified": [
     "Five reference-runtime tests cover 250 ms boot calibration, immediate first 100 ms-loop sample, float32 atan2/remainder/filter arithmetic, relative calibration, positive/negative capture thresholds, one-shot latching, return-to-rearm, invalid IMU frames, initialization latching, frame faults, power interruption and sparse/dense time agreement.",
     "Compiled and executed the unchanged downloadable tilt_snapshot.ino with deterministic Arduino, camera and base64 adapters. Exact serial rows and final calibration/filter/latch state agree with the browser reference across ten scenarios: normal positive/negative captures, nonzero calibration, wraparound, three capture failures, three startup faults and a physical 20\u00b0/20.1\u00b0 filter-boundary trial. Every capture first discards the queued frame; all non-null frame buffers are returned.",
@@ -26,7 +26,8 @@
     "The private trial is now a reusable TiltSnapshotWorkshop component with Connect/Program/Experiment stages, per-lead why/how/check instructions, direct part inspector, actual capture gallery, diagnostics and responsive Atlas-themed styling. Desktop/mobile navigation, no horizontal overflow at 390 px and unprepared demo guards pass; screenshots reviewed. Not registered publicly.",
     "Native guided-station test now also verifies actual surface clicks, highlights and visible matching labels for all eleven wire owners plus the supply, ground tie and programmer cradle. Dedicated programmer/supply/ground views and per-lead source/destination focus actions pass desktop/mobile layout checks.",
     "Authored USB host and actual-state data cable are now integrated. Native checks verify host/cable actual-part selection/highlight/labels, a real bored USB-A edge opening and cable disappearance/reappearance with receiver disconnect/reconnect. Host close-up and mobile layouts pass.",
-    "Authored ribbon seating and locking-bar motion now replace logical-only camera-seat controls. Native tests verify in-flight disconnected/power-off state, actual in-plane head movement/open latch, final fitted transforms, all 41 board part interactions and sampled ribbon/card-shell, head and bar/floor clearance. Existing guide source rating aligned to regulated 5 V / at least 2 A."
+    "Authored ribbon seating and locking-bar motion now replace logical-only camera-seat controls. Native tests verify in-flight disconnected/power-off state, actual in-plane head movement/open latch, final fitted transforms, all 41 board part interactions and sampled ribbon/card-shell, head and bar/floor clearance. Existing guide source rating aligned to regulated 5 V / at least 2 A.",
+    "Mount now precedes Connect/Program/Experiment. Camera edge seating and IMU sleeve placement animate, followed by separate upper/lower retention hardware. Native tests check intermediate positions and wiring guards, then all 38 final retaining bores/contact/glyph/stop geometry checks and the complete operational sequence. Desktop/mobile and in-flight screenshots pass review. The hinge/frame remain an explicitly prepared fixture."
   ],
   "sources": {
     "manifest": "asset-sources/tilt-snapshot/sources.json",
@@ -43,9 +44,8 @@
     "Mechanical dimensions, clamp hardware, pointer/stop shapes and kinematic easing are authored teaching geometry, not a tested manufactured fixture, force/torque solver or print-ready kit. Integral ears belong to the prepared deck. Radial set-screw/thread details are reference envelopes rather than a full thread engagement model."
   ],
   "remaining": [
-    "Implement mechanical rig assembly animations; the ribbon/latch and jumper lessons now animate, but the mechanical rig starts prepared.",
-    "Refine station and cable realism, and verify all station part/wire selection labels and connector seating through movement. Sampled centreline checks do not prove full tube-radius/contact clearance.",
-    "Integrate the complete guided workshop into the sixth route, and verify all six public stages, mobile runtime, production build and frozen-cohort inventory before registration."
+    "Polish the complete guided flow and document the prepared hinge fixture, authored motion/clearance and timing assumptions consistently.",
+    "Integrate the completed private workshop into its sixth public route and verify all six stages, responsive runtime, final full-project TypeScript, production build and frozen-cohort registration inventory before publishing."
   ],
   "reproduce": [
     "node --test tests/tilt-snapshot-*.test.mjs",
@@ -69,5 +69,5 @@
     "imuContent": "Reuse source-based Adafruit MPU6050 geometry with project-specific explanations. Its existing balancing metadata mentions Uno 5 V/A4/A5 and gyro control; those explanations do not apply here. This project uses ESP32 3.3 V, GPIO13/14 and accelerometer X/Z only.",
     "capturePipeline": "The current kernel tests only sketch control logic with instantaneous reference IO. Before the complete demo, resolve actual camera-render requests, enforce the 32768-byte JPEG bound, model/document serial transfer and blocking consistently, and add a saved file only after the actual image/receiver path completes. Holding a failed or successful capture must not create repeated files."
   },
-  "verifiedTestsNote": "node --test --test-timeout=20000 tests/tilt*.test.mjs: 33 passed, zero failed after camera ribbon insertion."
+  "verifiedTestsNote": "node --test --test-timeout=20000 tests/tilt*.test.mjs: 35 passed, zero failed after board mounting."
 }
