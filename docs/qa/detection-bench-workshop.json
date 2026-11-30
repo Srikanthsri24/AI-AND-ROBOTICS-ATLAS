@@ -1,9 +1,9 @@
 {
   "project": "directory-44",
-  "status": "in-progress-private-radar-and-reader-verified",
+  "status": "in-progress-private-radar-reader-sonar-verified",
   "publishedWorkshop": false,
   "scope": "Three separate Uno stations: SEN0192 motion-edge counter, HC-SR04 timed range and Adafruit PN532 classroom tag identity. The previous public demo remains in use until the complete new workshop is verified.",
-  "verifiedTests": 12,
+  "verifiedTests": 18,
   "verified": [
     "Reference runtime preserves the actual sketch ten-microsecond trigger, integer echo conversion, one-second report-start windows, reader initialization latch, missing/invalid echoes and distinct example tag identifiers.",
     "Executed the unchanged downloadable detection_bench.ino under compiled reference Arduino/PN532 adapters. Serial rows, report completion times and uint16 interrupt counters agree for six input scenarios with both successful and failed reader initialization. Interrupts inside the trigger, echo wait and RFID wait enter the next report, not the prior snapshot.",
@@ -26,7 +26,11 @@
     "Six actual posts/PCB/washer/head interfaces have zero intended face gaps. All screw tips remain above the blind-bore floor. Actual PCB holes, washer holes and driver slots remain open. Far antenna posts stay outside the Uno envelope.",
     "All four real fitting actions and all 166 reader owners pass actual pointer clicking, material highlighting, matching surface anchor and visible labels at their exposed assembly stage. Includes source-layout surface parts, lower/upper sockets, posts, separate washers and screws.",
     "Unpowered reference polling produces no reader emission; model USB powers the indicators, and model USB-off clears them. The shield PCB colour was matched more closely to its source photo using an optional component colour property; existing consumers retain their prior default.",
-    "Final reader render visually reviewed. Twelve focused detection tests pass, including the unchanged sketch execution and the new screw fitting check. Full strict project TypeScript passes, and the final focused strict check covers the last screw-motion refinement."
+    "Final reader render visually reviewed. Twelve focused detection tests pass, including the unchanged sketch execution and the new screw fitting check. Full strict project TypeScript passes, and the final focused strict check covers the last screw-motion refinement.",
+    "Detailed HC-SR04 station adds four drilled supports/sleeves and reference fasteners. Three ordered actions seat sleeves, sensor and hardware. Native Chrome verifies all 29 actual owners, face contacts, open bores, thread entry, connector clearance, four bent leads and exact mounted cable endpoints.",
+    "Finite flat-card target moves between real 40 cm and 80 cm ruler marks, tilts and parks outside the lane. Native geometry verifies the actual rendered transducer rims, target face, reflection point and ruler datums against the reference echo calculation. All six lane owners pass clicking, highlight and visible surface labels.",
+    "Continuous target travel feeds the controller at exact acquisition boundaries. Sparse/dense frame advances agree, including intermediate moving-target readings. Native UI verifies fresh 40/80/no-echo results through five actual target commands. Eighteen detection tests pass; station and target renders visually reviewed.",
+    "Full strict project TypeScript check passes for the complete sonar station and moving-target checkpoint. Frozen-cohort publication audit passes with counts unchanged."
   ],
   "sources": {
     "manifest": "asset-sources/detection-bench/sources.json",
@@ -46,12 +50,13 @@
     "Mount geometry and reference M3 hardware are authored teaching dimensions fitted to the authored carrier-hole locations. They are not a tested manufactured bracket, torque prescription or production fit specification.",
     "The Uno/PN532 board footprints retain original source metadata and notices. Component body heights and blind-post/fastener geometry are authored reference dimensions.",
     "The guide uses stackable shield headers to expose the external project pins. These fitted connectors are a kit choice beyond the underlying board photograph; no exact photo scan or manufacturing tolerance is implied.",
-    "The screw motion uses an authored 0.45 mm reference advance; no torque, thread deformation or manufactured-fit validation is simulated."
+    "The screw motion uses an authored 0.45 mm reference advance; no torque, thread deformation or manufactured-fit validation is simulated.",
+    "Sonar uses an ideal finite flat-card specular reference, not an acoustic field, material, multipath or detection-probability solver. Slowed visible pulse rings are a teaching overlay. The private trial starts with prepared reference wiring; integrated learner wiring and power guards remain pending."
   ],
   "remaining": [
-    "Integrate the verified Uno/PN532 stack with the detailed HC-SR04 station and the rest of the bench. Reader stack, support and contact geometry are now verified separately.",
+    "Integrate verified reader, radar and sonar stations with shared wiring, power distribution and USB connection.",
     "Mating radar cable, shared breadboard power distribution, sonar wires and USB programming connection. Radar support/fasteners are now verified separately.",
-    "Three distinct target zones, animated assembly and actual moving/echo/tag demonstrations with clear labels and explanations.",
+    "Complete distinct motion and RFID presentation zones and the integrated assembly/walkthrough; sonar target lane is independently verified.",
     "Final learner layout, captioned lesson, all six public stages, mobile/runtime/build verification before registration."
   ],
   "reproduce": [
@@ -62,6 +67,9 @@
     "node scripts/inspect-detection-radar-mount.cjs",
     "node --test tests/detection-reader.test.mjs",
     "node scripts/inspect-detection-reader.cjs",
-    "node scripts/inspect-detection-reader.cjs --geometry-only"
+    "node scripts/inspect-detection-reader.cjs --geometry-only",
+    "node --test tests/detection-*.test.mjs",
+    "node scripts/inspect-detection-sonar.cjs",
+    "node scripts/inspect-detection-sonar-lane.cjs"
   ]
 }

@@ -3105,3 +3105,13 @@ Added a source-layout Uno/PN532 stack with fresh D3 radar, D5/D6 sonar and I²C/
 Native Chrome completes all four real fitting actions and all 166 actual-owner click/highlight/surface-label checks at their exposed stage. It verifies all 32 moving/mated legs, lower spring engagement, upper contact continuity, open sockets and cable datums. Six post/PCB/washer/head stacks contact correctly, screw tips clear blind floors, and the far posts stay outside the Uno. Unpowered polling emits no light; model USB/off controls the reader indicators. The final blue PCB finish was visually reviewed against the photo.
 
 Twelve detection tests pass. Full strict TypeScript passes, followed by a final focused strict check for the screw refinement. The existing shared shield keeps its default colour; this project supplies a photo-matched override. Private preview: `scripts/fixtures/detection-reader.html`. Still unregistered: sonar station, cable/bus/USB integration, target trials and complete learner/demo verification remain pending. Counts remain 90/150 Phase 1, 60 remaining; Phase 2 remains 61 unpublished.
+
+### Detection sonar and target-lane checkpoint (private, 2026-11-30)
+
+Added a detailed HC-SR04 station with three ordered fitting actions, real sleeve/fastener openings, four bent connector leads and project-specific D5/D6 explanations. Native Chrome verifies all 29 physical owners, clamp faces, connector endpoints and clearances. Shared sonar enhancements are optional; previous consumers retain their defaults.
+
+A physical ruler and finite flat target support 40/80 cm moves, tilt and removal. Actual rendered transducer rims, target face, reflection and ruler marks agree with the reference path. Target motion feeds the original sketch model at exact acquisition boundaries; frame-size-independent tests include intermediate readings. Native checks complete five target commands, fresh range/no-echo reports and all six actual-owner labels. Station and target renders visually reviewed. Eighteen focused detection tests pass. This is an ideal teaching reference, not an acoustic field simulation.
+
+Still private, pending integrated wiring/power, radar/RFID trials and complete learner/demo verification. Counts remain 90/150 Phase 1, 60 remaining; Phase 2 remains 61 unpublished.
+
+Sonar/target checkpoint: full strict project TypeScript and frozen-cohort audit also pass.
