@@ -209,3 +209,12 @@ New `inspect-gesture-rover-mounting-rings.cjs` follows the real assembly control
 The complete113-exposed-target phone audit passes with zero failures (`/tmp/gesture-all-parts-phone.log`), matching the desktop audit. The concealed IMU mounting rings separately pass through real pre-retainer assembly controls at both sizes. Coverage therefore includes all114 current metadata targets in their applicable assembled/assembly state; it does not assert individual metadata for every mesh subfeature.
 
 All39 current gesture unit tests pass. New native `inspect-gesture-rover-release.cjs` passes desktop and phone: actual pointer capture followed by release outside Enable, keyboard Space release after focus changes, and an explicitly dispatched window blur event each release the input, set PWM5 to0 and let actual illustrated wheel rates reach rest. The blur case verifies the handler rather than real operating-system tab switching. No page errors occur. Real navigation/unmount, full visual review and production/public-route checks remain separate release requirements.
+
+
+## Lifecycle cleanup and control-panel layout
+
+Scene cleanup now releases the global debug snapshot when its owning scene unmounts. Page-hide and document-hidden events use the existing blur/release/trial-cancellation handler, with matching listener cleanup. A private-only React harness now supports real component unmount/remount without registering a public route.
+
+Focused strict TypeScript passes. Native `inspect-gesture-rover-lifecycle.cjs` passes desktop and phone: leave during manual wheel motion and during a live guided trial, verify Canvas and debug snapshot removal, then reopen with logic/AA/Enable OFF and no stale trial/assembly. This verifies React component lifecycle in the private harness, not the eventual public router or every browser visibility transition.
+
+Added gesture-only desktop sticky/scrolling controls so the long control content no longer creates a mostly empty page beside it. Reviewed refreshed desktop and phone screenshots. Both have no horizontal overflow; desktop page height is1894 px at1450x1100, control viewport986 px for3029 px contents. Phone retains the existing model-first sticky stage and full-page controls. Mobile mode selection, code-oriented copy and final product-level visual review remain refinements; public routing and production checks are still pending.

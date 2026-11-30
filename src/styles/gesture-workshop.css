@@ -1,0 +1,5 @@
+/* Keep the model alongside the long engineering controls on desktop. */
+@media (min-width:851px){
+ .gesture-workshop .classbench-controls{position:sticky;top:calc(var(--atlas-header-height,80px) + 16px);max-height:calc(100dvh - var(--atlas-header-height,80px) - 32px);overflow:auto;overscroll-behavior:contain;scrollbar-width:thin;scrollbar-color:#b6a0cc #f6f2fb;scroll-padding:20px}
+}
+.gesture-workshop .classbench-controls article>button{margin:4px 4px 4px 0}
