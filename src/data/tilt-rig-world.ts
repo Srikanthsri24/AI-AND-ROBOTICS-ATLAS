@@ -1,0 +1,9 @@
+import{tiltRigInitial,tiltRigAdvance,tiltRigCommand,tiltRigHold,tiltRigGravity,type TiltRigState}from'./tilt-snapshot-rig';import{tiltSnapshotInitial,tiltSnapshotPower,tiltSnapshotReset,tiltSnapshotInputs,tiltSnapshotAdvance,type TiltSnapshotState}from'./tilt-snapshot-runtime';
+/** Prepared private trial only. Learner fitting/wiring and UART backpressure
+ * are not implemented here, so this must not be presented as a finished kit. */
+export type TiltRigWorld={rig:TiltRigState;program:TiltSnapshotState};
+export const tiltRigWorldInitial=():TiltRigWorld=>({rig:tiltRigInitial(),program:tiltSnapshotReset(tiltSnapshotPower(tiltSnapshotInitial(),true))});
+export function tiltRigWorldTilt(s:TiltRigWorld,angle:number):TiltRigWorld{return{...s,rig:tiltRigCommand(s.rig,angle)}}
+export const tiltRigWorldHold=(s:TiltRigWorld):TiltRigWorld=>({...s,rig:tiltRigHold(s.rig)});
+export const tiltRigWorldReset=(s:TiltRigWorld):TiltRigWorld=>({...s,program:tiltSnapshotReset(tiltSnapshotInputs(s.program,{angleDeg:tiltRigGravity(s.rig.angle).angleDeg}))});
+export function tiltRigWorldAdvance(s:TiltRigWorld,ms:number):TiltRigWorld{if(!Number.isFinite(ms)||ms<0)throw new RangeError('Invalid tilt trial interval');if(Math.abs(s.rig.clockMs*1000-s.program.clockUs)>1e-4)throw Error('Tilt rig and controller clocks diverged');const end=s.program.clockUs+Math.round(ms*1000);let rig=s.rig,program=s.program;while(program.clockUs<end){const motion=rig.motion?Math.round((rig.motion.start+rig.motion.duration)*1000):Infinity,at=Math.min(end,program.nextSampleUs,motion);if(at<=program.clockUs)throw Error('Tilt trial event failed to advance');const delta=(at-program.clockUs)/1000;rig=tiltRigAdvance(rig,delta);program=tiltSnapshotAdvance(tiltSnapshotInputs(program,{angleDeg:tiltRigGravity(rig.angle).angleDeg}),delta);}return{rig,program}}
