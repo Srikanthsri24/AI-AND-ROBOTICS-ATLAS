@@ -3246,3 +3246,9 @@ The actual positive, negative and level JPEGs decode to 160×120 and contain all
 Still private/unregistered: FTDI/supply/wiring, physical connector fits and GPIO0 upload/run guards; learner-driven fitting/ribbon-latch animations; serial-completion timing; complete guided/captioned UI and public/mobile/build verification. Geometry and quasi-static motion/optics are authored teaching references, not manufacturer fixture CAD or a real camera/USB connection. Confirmed totals remain 91/150 Phase 1, 59 remaining; all 61 Phase 2 guides remain unpublished.
 
 Rig/capture checkpoint: final full strict project TypeScript passes. All 13 tilt tests, native actual-part and geometry checks, three-image pixel checks, screen-density regression, actual download and unchanged Python receiver byte-preservation checks pass. The frozen-cohort inventory remains 91 registered Phase 1 workshops, 59 awaiting workshops and all 61 Phase 2 guides unpublished. No registration, production build or deployment was made.
+
+### Classroom prepared sensor mount checkpoint (private)
+
+Replaced unsupported sensor posts with a bored four-hole fixture, fitted spacers, washers, threaded screws and rear nuts. Added sixteen individual clickable owners and a Sensor mounts close-up; reduced the surface dot so it does not hide small fixings. Native Chrome at 390 px width verifies all sixteen actual-part selections, highlights and visible labels, four face-contact stacks, twenty centre/offset bore checks and thread clearance. The selected-nut close-up was visually reviewed. All twenty classroom unit tests and focused strict TypeScript pass.
+
+This remains private: no workshop registration or production release. Confirmed published count remains 96/150. Remaining classroom release work includes cable slack/clearance, explicit missing-echo fault presentation, USB contact audit and final integrated release checks.

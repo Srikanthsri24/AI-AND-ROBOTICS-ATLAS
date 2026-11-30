@@ -1,7 +1,9 @@
+import{classroomSonarFixingParts}from'./classroom-sonar-mount';
 import{classBoardParts}from'./classroom-circuit';
 const uno=[['uno-pcb','Uno R3 circuit board'],['uno-mcu','ATmega328P controller'],['uno-headers','Labelled Uno sockets'],['uno-usb','USB-B supply and upload port'],['uno-bridge','USB serial interface'],['uno-power','Power-conditioning components'],['uno-reset','Reset pushbutton'],['uno-tracks','Board copper routes'],['uno-programming','ICSP programming headers'],['uno-leds','Board indicators']];
 export const classroomParts=[
  ...classBoardParts,
+ ...classroomSonarFixingParts,
  ...(['switch','range']as const).flatMap(station=>[
  {id:'class-'+station+'-computer',label:(station==='switch'?'Switch':'Range')+' station computer',description:'An authored prepared computer supplies one Uno and displays its reference sketch result.',connection:'The USB-A end is prepared at the computer. Seat the USB-B end at the matching Uno before its experiment runs. This is a local teaching model, not a connection to your computer’s USB hardware.'},
  {id:'class-'+station+'-usb',label:(station==='switch'?'Switch':'Range')+' USB supply and hollow USB-B plug',description:'The plug lifts from the table, aligns with the existing Uno socket and slides along its insertion axis.',connection:'Completing the motion enables that station’s reference sketch. Stopping or leaving before it finishes does not connect the supply. The route marker has no USB supply.'}
@@ -20,7 +22,7 @@ export const classroomParts=[
  ['class-uno-ground','Uno ground supply jumper','Connects the first Uno GND to the first socket of the front blue bus.','The blue stripe is not grounded until this jumper is fitted.'],
  ['class-led-ground','LED cathode return jumper','Connects B16 to front ground-bus socket 19.','B16 shares the same five-hole strip as the LED cathode at E16.'],
  ['class-button-ground','Switch return jumper','Connects J24 to front ground-bus socket 24.','J24 shares the opposite switch pair at F24/F26, allowing the D2 input to reach ground when pressed.'],
- ['class-sonar-support','Sensor support','The prepared upright keeps the two acoustic faces level and facing the card.','The 25 and 60 cm marks start at the front face of the transducers.'],
+ ['class-sonar-support','Sensor support','Two bored uprights, insulating spacers and four prepared screw stacks hold both sensor mounting rows.','The 25 and 60 cm marks start at the front face of the transducers.'],
  ['class-target','Movable flat card and stand','A wide perpendicular card provides the prepared reflector.','Move it to a mark, then measure; movement alone is not evidence.'],
  ['class-ruler','Centimetre ruler and distance marks','The two labelled trial positions are 25 and 60 cm from the transducer face.','Compare return-pulse durations; farther readings take longer.'],
  ['class-pulse','Slowed acoustic teaching marker','Shows an outgoing and returning pulse at a deliberately reduced visual speed.','The reported duration comes from the reference calculation, not animation travel time.'],

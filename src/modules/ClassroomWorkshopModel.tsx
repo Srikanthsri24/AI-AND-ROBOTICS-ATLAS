@@ -1,3 +1,4 @@
+import SonarMount from'./ClassroomSonarMount';
 import{classAssemblyPoses}from'../data/classroom-assembly';
 import CircuitParts from'./ClassroomCircuitParts';
 import ClassroomUsbParts from'./ClassroomUsbParts';
@@ -35,7 +36,7 @@ export default function ClassroomWorkshopModel({state,selected,choose,cutaway=fa
  </>}
  {t.id==='range'&&<>
  <group scale={50}>{board('cr-',[-110/50,10/50,-250/50])}</group>
- {part('class-sonar-support',<>{box('class-sonar-support','class-sonar-foot',[0,3,-307],[65,6,45],'#69597a')}{[-20,20].map(x=>box('class-sonar-support','class-sonar-upright-'+x,[x,27,-305],[5,42,5],'#7f8495',.6))}</>)}
+ <SonarMount selected={selected} choose={choose}/>
  <group name="class-sonar-placement" position={[0,45,-300]}><Sonar selected={selected} select={choose} partPrefix="cr-" cpuGlyphs/></group>
  <CircuitParts assembly={assembly} bench="range" selected={selected} choose={choose} cutaway={cutaway}/>
  {part('class-ruler',<>{box('class-ruler','class-metric-rule',[65,.5,23.18],[18,1,620],'#d4c4a2')}{Array.from({length:61},(_,i)=><group key={i} position={[65,1.1,-286.82+i*10]}>{box('class-ruler','class-rule-tick-'+i,[0,0,0],[i%5===0?15:8,.15,.5],'#5d5363')}{[0,25,60].includes(i)&&text(i+' cm',[18,0,0],5,40,true,'#5d4567')}</group>)}</>)}

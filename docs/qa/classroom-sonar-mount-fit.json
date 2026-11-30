@@ -1,0 +1,200 @@
+{
+  "faceRows": [
+    {
+      "i": 0,
+      "spacerPostGapMm": 0,
+      "boardSpacerGapMm": 2.3841817409220312e-8,
+      "washerPadGapMm": -3.700743415417188e-14,
+      "headWasherGapMm": -2.980245679869616e-9,
+      "nutPostGapMm": 4.7683708833308934e-8,
+      "shaftHeadGapMm": -9.536745467405201e-8,
+      "rearProjectionMm": 0.2700000953674471
+    },
+    {
+      "i": 1,
+      "spacerPostGapMm": 0,
+      "boardSpacerGapMm": 2.3841817409220312e-8,
+      "washerPadGapMm": -3.700743415417188e-14,
+      "headWasherGapMm": -2.980245679869616e-9,
+      "nutPostGapMm": 4.7683708833308934e-8,
+      "shaftHeadGapMm": -9.536745467405201e-8,
+      "rearProjectionMm": 0.2700000953674471
+    },
+    {
+      "i": 2,
+      "spacerPostGapMm": 0,
+      "boardSpacerGapMm": 2.3841817409220312e-8,
+      "washerPadGapMm": -3.700743415417188e-14,
+      "headWasherGapMm": -2.980245679869616e-9,
+      "nutPostGapMm": 4.7683708833308934e-8,
+      "shaftHeadGapMm": -9.536745467405201e-8,
+      "rearProjectionMm": 0.2700000953674471
+    },
+    {
+      "i": 3,
+      "spacerPostGapMm": 0,
+      "boardSpacerGapMm": 2.3841817409220312e-8,
+      "washerPadGapMm": -3.700743415417188e-14,
+      "headWasherGapMm": -2.980245679869616e-9,
+      "nutPostGapMm": 4.7683708833308934e-8,
+      "shaftHeadGapMm": -9.536745467405201e-8,
+      "rearProjectionMm": 0.2700000953674471
+    }
+  ],
+  "bores": [
+    {
+      "i": 0,
+      "name": "class-sonar-post--20",
+      "centre": 0,
+      "control": 1
+    },
+    {
+      "i": 0,
+      "name": "class-sonar-spacer-0-solid",
+      "centre": 0,
+      "control": 2
+    },
+    {
+      "i": 0,
+      "name": "class-sonar-washer-0-solid",
+      "centre": 0,
+      "control": 2
+    },
+    {
+      "i": 0,
+      "name": "class-sonar-nut-0-solid",
+      "centre": 0,
+      "control": 2
+    },
+    {
+      "i": 0,
+      "name": "cr-sonar-pcb",
+      "centre": 0,
+      "control": 3
+    },
+    {
+      "i": 1,
+      "name": "class-sonar-post-20",
+      "centre": 0,
+      "control": 1
+    },
+    {
+      "i": 1,
+      "name": "class-sonar-spacer-1-solid",
+      "centre": 0,
+      "control": 2
+    },
+    {
+      "i": 1,
+      "name": "class-sonar-washer-1-solid",
+      "centre": 0,
+      "control": 2
+    },
+    {
+      "i": 1,
+      "name": "class-sonar-nut-1-solid",
+      "centre": 0,
+      "control": 2
+    },
+    {
+      "i": 1,
+      "name": "cr-sonar-pcb",
+      "centre": 0,
+      "control": 2
+    },
+    {
+      "i": 2,
+      "name": "class-sonar-post--20",
+      "centre": 0,
+      "control": 1
+    },
+    {
+      "i": 2,
+      "name": "class-sonar-spacer-2-solid",
+      "centre": 0,
+      "control": 1
+    },
+    {
+      "i": 2,
+      "name": "class-sonar-washer-2-solid",
+      "centre": 0,
+      "control": 1
+    },
+    {
+      "i": 2,
+      "name": "class-sonar-nut-2-solid",
+      "centre": 0,
+      "control": 1
+    },
+    {
+      "i": 2,
+      "name": "cr-sonar-pcb",
+      "centre": 0,
+      "control": 2
+    },
+    {
+      "i": 3,
+      "name": "class-sonar-post-20",
+      "centre": 0,
+      "control": 1
+    },
+    {
+      "i": 3,
+      "name": "class-sonar-spacer-3-solid",
+      "centre": 0,
+      "control": 1
+    },
+    {
+      "i": 3,
+      "name": "class-sonar-washer-3-solid",
+      "centre": 0,
+      "control": 1
+    },
+    {
+      "i": 3,
+      "name": "class-sonar-nut-3-solid",
+      "centre": 0,
+      "control": 1
+    },
+    {
+      "i": 3,
+      "name": "cr-sonar-pcb",
+      "centre": 0,
+      "control": 2
+    }
+  ],
+  "threads": [
+    {
+      "i": 0,
+      "maxRadiusMm": 0.7999999919823765,
+      "minZMm": 0.01010805368423462,
+      "maxZMm": 9.289742469787598,
+      "shaftLengthMm": 9.299999999999955,
+      "boreRadiusMm": 0.85
+    },
+    {
+      "i": 1,
+      "maxRadiusMm": 0.7999999919823765,
+      "minZMm": 0.01010805368423462,
+      "maxZMm": 9.289742469787598,
+      "shaftLengthMm": 9.299999999999955,
+      "boreRadiusMm": 0.85
+    },
+    {
+      "i": 2,
+      "maxRadiusMm": 0.7999999919823765,
+      "minZMm": 0.01010805368423462,
+      "maxZMm": 9.289742469787598,
+      "shaftLengthMm": 9.299999999999955,
+      "boreRadiusMm": 0.85
+    },
+    {
+      "i": 3,
+      "maxRadiusMm": 0.7999999919823765,
+      "minZMm": 0.01010805368423462,
+      "maxZMm": 9.289742469787598,
+      "shaftLengthMm": 9.299999999999955,
+      "boreRadiusMm": 0.85
+    }
+  ]
+}
