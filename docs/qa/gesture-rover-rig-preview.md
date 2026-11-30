@@ -202,3 +202,10 @@ An exhaustive private-rig catalogue surface-selection audit is now running separ
 The desktop audit visited all114 metadata targets. All113 exposed targets passed actual pointer selection, matching surface ownership, material highlight and visible label. The remaining target, the IMU plated mounting rings, is physically covered by the larger screw heads/spacers in the assembled rig. No hardware dimensions were reduced to make it artificially exposed.
 
 New `inspect-gesture-rover-mounting-rings.cjs` follows the real assembly controls through board placement, pauses before fitting retainers, then clicks/highlights/labels the actual rings. It passes on desktop and phone. The prepared-rig audit now explicitly reports that one assembly-only target and fails for any unexpected uncovered target. A full113-target phone audit is active in `/tmp/gesture-all-parts-phone.log`; final phone outcome still pending. These catalogue audits do not prove that every individual mesh subfeature has its own metadata or that every connection explanation has been manually reviewed.
+
+
+## Phone catalogue and Enable-release verification
+
+The complete113-exposed-target phone audit passes with zero failures (`/tmp/gesture-all-parts-phone.log`), matching the desktop audit. The concealed IMU mounting rings separately pass through real pre-retainer assembly controls at both sizes. Coverage therefore includes all114 current metadata targets in their applicable assembled/assembly state; it does not assert individual metadata for every mesh subfeature.
+
+All39 current gesture unit tests pass. New native `inspect-gesture-rover-release.cjs` passes desktop and phone: actual pointer capture followed by release outside Enable, keyboard Space release after focus changes, and an explicitly dispatched window blur event each release the input, set PWM5 to0 and let actual illustrated wheel rates reach rest. The blur case verifies the handler rather than real operating-system tab switching. No page errors occur. Real navigation/unmount, full visual review and production/public-route checks remain separate release requirements.
