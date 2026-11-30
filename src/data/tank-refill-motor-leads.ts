@@ -2,7 +2,7 @@ import {CurvePath,LineCurve3,QuadraticBezierCurve3,Vector3} from 'three';
 import {refillDriver} from './tank-refill-electronics';
 import {refillPump} from './tank-refill-pump';
 export const refillMotorLeads=([1,-1] as const).map((sign,index)=>{
- const id='refill-motor-'+(sign===1?'positive':'negative'),clamp:[number,number,number]=[refillDriver[0]+8.9,refillDriver[1]+4,refillDriver[2]+sign*2],lug:[number,number,number]=[refillPump[0]+sign*7,refillPump[1],refillPump[2]-62.8],start=new Vector3(clamp[0]+3.8,clamp[1],clamp[2]),end=new Vector3(lug[0],lug[1],lug[2]-7),outside=58+index*6,y=80-index*3,z=-73-index*4;
+ const id='refill-motor-'+(sign===1?'positive':'negative'),clamp:[number,number,number]=[refillDriver[0]+8.9,refillDriver[1]+4,refillDriver[2]+sign*2],lug:[number,number,number]=[refillPump[0]+sign*7,refillPump[1],refillPump[2]-62.8],start=new Vector3(clamp[0]+3.8,clamp[1],clamp[2]),end=new Vector3(lug[0],lug[1],lug[2]-7),outside=90+index*4,y=80-index*3,z=-84-index*4;
  const points=[start,new Vector3(outside,start.y,start.z),new Vector3(outside,start.y,-52+index*4),new Vector3(outside,y,-52+index*4),new Vector3(outside,y,z),new Vector3(lug[0],y,z),new Vector3(lug[0],lug[1],z),end].filter((p,i,a)=>!i||p.distanceTo(a[i-1])>1e-7),curve=new CurvePath<Vector3>();let last=points[0];
  for(let i=1;i<points.length-1;i++){const p=points[i],cut=Math.min(3,p.distanceTo(points[i-1])/3,p.distanceTo(points[i+1])/3),a=p.clone().add(points[i-1].clone().sub(p).normalize().multiplyScalar(cut)),b=p.clone().add(points[i+1].clone().sub(p).normalize().multiplyScalar(cut));curve.add(new LineCurve3(last,a));curve.add(new QuadraticBezierCurve3(a,p,b));last=b;}curve.add(new LineCurve3(last,end));
  return{id,clamp,lug,curve,color:sign===1?'#cd626b':'#344350',sign};
