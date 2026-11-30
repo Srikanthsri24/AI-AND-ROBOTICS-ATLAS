@@ -1,0 +1,24 @@
+# Two-tank refill workshop — directory-54
+
+Status: controller foundation only. The existing five-stage guide remains available; no sixth-stage registration or completed-count increase yet. Phase1 stays100/150.
+
+## Hardware and layout requirements
+
+Use the actual three SEN0485 point-level sensors (supply reserve, receiving low and receiving high), source-based Uno, STEMMA MOSFET driver, independently supplied5 V peristaltic pump, two thin-wall tanks, elevated dry electronics, spill tray and a secured inlet/outlet with an air gap. Model the actual contacts and separate motor current from sensor/breadboard distribution. Reuse accurate component geometry where it represents the same physical part, while authoring a distinct two-tank installation, hoses, wiring and assembly. Do not reuse the older simplified demo reducer as the controller reference.
+
+Manufacturer references checked:
+
+- [DFRobot SEN0485 documentation](https://wiki.dfrobot.com/sen0485/): active-low digital detection, green OUT/red VCC/black GND and nonmetal sensing wall limits. These three sensors indicate threshold states, not measured continuous depth.
+- [Adafruit MOSFET driver overview](https://learn.adafruit.com/adafruit-mosfet-driver?view=all): active-high low-side driver, terminal output and flyback diode. Retain the existing source-board attribution when using its PCB geometry.
+
+These sources belong in engineering documentation; the product remains a standalone lesson without outbound-reference navigation.
+
+## Controller reference checkpoint
+
+`tank-refill-controller.ts` follows the shipped `tank_refill.ino` loop order. It preserves the three-bit candidate and200 ms stability qualification, demand hysteresis, immediate raw upper/dry-source/conflict stop, confirmed conflict latch,45-second uninterrupted-run timeout and serial R/r reset qualification before the loop's new pump command. The350 ms report cadence and emitted CRLF text match. D9 is a command; independent supply availability and authored water motion will be separate scene state.
+
+Focused strict TypeScript and five tests pass. `check-tank-refill-sketch.cjs` compiles the unchanged downloadable sketch with host Arduino IO stubs. Four deterministic timelines produce12,021 snapshots matching all controller fields, actual D9 output and serial bytes. The host uses native unsigned long, not AVR-width rollover; uint32 rollover and invalid-input handling are separate browser-reference tests. No hardware latency, capacitance/noise, actual pump flow or AVR timing is inferred from host parity.
+
+## Remaining implementation and release evidence
+
+Create the distinct realistic bench and all important actual-part/wire selection/highlights with what/why/connections. Animate sensor placement, electronics mounting, hose and wire assembly. Couple authored water transfer to a visibly operating peristaltic mechanism and the verified control command. Teach low/high hysteresis, source-empty stop, contradictory inputs, blocked flow/run timeout and qualified reset with clear labels and calibration instructions. Verify native desktop/phone clicks, moving labels, placement and connector fits, stop/reset/pause, source/download agreement, guide navigation and independent compiled routes before registering and updating inventory.
