@@ -1,0 +1,20 @@
+import type {ReactNode} from 'react';
+import {Text} from '@react-three/drei';
+import type {ThreeEvent} from '@react-three/fiber';
+import {refillTank as t,refillFloorY,refillSurfaceY,refillSensors} from '../data/tank-refill-layout';
+import Sensor from './RefillLevelSensor';
+const font=new URL('./fonts/NotoSans-Regular.ttf',document.baseURI).href;
+export default function TankRefillWetParts({sourcePercent,targetPercent,selected,choose}:{sourcePercent:number;targetPercent:number;selected:string;choose:(id:string)=>void}){
+ const part=(id:string,node:ReactNode)=><group name={id} userData={{partId:id}} onClick={(e:ThreeEvent<MouseEvent>)=>{e.stopPropagation();choose(id);}}>{node}</group>;
+ const box=(at:[number,number,number],size:[number,number,number],color:string)=><mesh position={at} castShadow receiveShadow><boxGeometry args={size}/><meshStandardMaterial color={color} roughness={.55}/></mesh>;
+ return <>
+ {part('refill-bench',box([0,-2,0],[300,4,150],selected==='refill-bench'?'#c4a2ff':'#e3d9c9'))}
+ {part('refill-tray',<>{box([0,2,0],[230,4,95],selected==='refill-tray'?'#c4a2ff':'#d6c9e2')}{[-1,1].map(side=><group key={side}>{box([0,7,side*46],[230,10,3],'#8c739f')}{box([side*113.5,7,0],[3,10,89],'#8c739f')}</group>)}</>)}
+ {(['source','target'] as const).map(role=>{const x=role==='source'?-70:70,percent=role==='source'?sourcePercent:targetPercent,waterTop=refillSurfaceY(percent),id='refill-'+role+'-tank';const glass=(at:[number,number,number],size:[number,number,number],name?:string)=><mesh name={name} position={at}><boxGeometry args={size}/><meshPhysicalMaterial color={selected===id?'#c4a2ff':'#b8d4dc'} transparent opacity={selected===id?.5:.2} roughness={.1} metalness={0} depthWrite={false}/></mesh>;
+ return <group key={role} position={[x,0,0]}>{part(id,<>{glass([0,t.bottom+t.wall/2,0],[t.width,t.wall,t.depth])}{[-1,1].map(side=><group key={side}>{glass([side*(t.width-t.wall)/2,t.bottom+t.height/2,0],[t.wall,t.height,t.depth])}{glass([0,t.bottom+t.height/2,side*(t.depth-t.wall)/2],[t.width-2*t.wall,t.height,t.wall],id+(side>0?'-front':'-back'))}</group>)}</>)}
+ {percent>0&&part('refill-'+role+'-water',<mesh name={'refill-'+role+'-water-volume'} position={[0,(refillFloorY+waterTop)/2,0]}><boxGeometry args={[t.width-2*t.wall-.1,waterTop-refillFloorY,t.depth-2*t.wall-.1]}/><meshPhysicalMaterial color={selected==='refill-'+role+'-water'?'#bf9aee':'#40a7d3'} transparent opacity={.58} roughness={.08} depthWrite={false}/></mesh>)}
+ <Text raycast={()=>{}} font={font} position={[0,5,32]} rotation={[-Math.PI/2,0,0]} fontSize={4} color="#5a3a76">{role==='source'?'SUPPLY':'RECEIVING'}</Text>
+ </group>;})}
+ {refillSensors.map(s=><group key={s.id} position={[s.x,refillSurfaceY(s.percent),t.depth/2+2]}><Sensor id={s.id} {...{selected,choose}}/><Text raycast={()=>{}} font={font} position={[10,0,1]} anchorX="left" fontSize={2.2} color="#5e3d7d">{s.pin+' · '+s.percent+'%'}</Text></group>)}
+ </>;
+}
