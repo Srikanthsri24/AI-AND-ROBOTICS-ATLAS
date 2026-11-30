@@ -1,6 +1,6 @@
 # Gesture rover — verified controller foundation
 
-Guide `directory-53`, Gesture-Controlled Robot Using Arduino, is in progress. This checkpoint does **not** add a sixth workshop or change the 99 / 150 completed count. Its unique rendered rover/pad assembly and native/compiled release gates remain pending.
+Guide `directory-53`, Gesture-Controlled Robot Using Arduino, is in progress. This checkpoint does **not** add a sixth workshop or change the 99 / 150 completed count. A private rendered operating rig now exists; see `gesture-rover-rig-preview.md`. Assembly/floor behavior and full release gates remain pending.
 
 ## Implemented
 

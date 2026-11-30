@@ -1,0 +1,46 @@
+import {CatmullRomCurve3,Vector3,CurvePath,CubicBezierCurve3,LineCurve3} from 'three';
+import {unoR3HeaderPoint} from './bluetooth-car-layout';
+import {bluetoothHeaderPoint} from './bluetooth-board-geometry';
+import {mpuPin,type mpuPrimaryNames} from './mpu6050-board';
+import {carMiniHole} from './bluetooth-mini-breadboard';
+import {gesturePadOrientation} from './gesture-rover-pad-pose';
+export type GP=[number,number,number];
+export const gestureRig={car:[95,20,0] as GP,pad:[-190,78,0] as GP,uno:[-36,52,0] as GP,driver:[38,52,15] as GP,imu:[0,14.2,-20] as GP,mini:[0,10,24] as GP,aa:[28,43,-62] as GP,bank:[28,43,73] as GP};
+export const gesturePadJoint={ballRadius:5,socketInner:5.1,socketOuter:6,postTop:72,neckBottom:68,neckTop:73.2,neckRadius:1.2};
+const v=(p:readonly number[])=>new Vector3(p[0],p[1],p[2]),tuple=(p:Vector3)=>p.toArray() as GP;
+export const gestureRoverPoint=(p:GP):GP=>tuple(v(p).add(v(gestureRig.car)));
+export const gestureUnoPoint=(pin:string):GP=>tuple(v(unoR3HeaderPoint(pin)).multiplyScalar(50).add(v(gestureRig.uno)));
+export const gestureDriverPoint=(pin:string):GP=>tuple(v(bluetoothHeaderPoint('tb6612',pin)).multiplyScalar(1/.03).add(v(gestureRig.driver)));
+export const gestureImuPoint=(pin:typeof mpuPrimaryNames[number]):GP=>tuple(v(mpuPin(pin)).add(v(gestureRig.imu)));
+export const gestureMiniPoint=(column:number,bank:-1|1,row:number):GP=>tuple(v(carMiniHole(column,bank,row)).multiplyScalar(50).add(v(gestureRig.mini)));
+export const gesturePadPoint=(p:GP,pitch:number,roll:number):GP=>tuple(v(p).applyQuaternion(gesturePadOrientation(pitch,roll)).add(v(gestureRig.pad)));
+export const gesturePadNormal=(pitch:number,roll:number)=>new Vector3(0,1,0).applyQuaternion(gesturePadOrientation(pitch,roll));
+export interface GestureLead {id:string;label:string;color:string;from:GP;to:GP;space:'rover'|'pad';height:number;why:string}
+export const gestureLocalLeads:GestureLead[]=[
+ ...[['vcc','5V','VCC','#c75f70'],['gnd','GND-P1','GND','#3b4355'],['pwma','D5','PWMA','#cda553'],['pwmb','D6','PWMB','#cc9f65'],['ain1','D4','AIN1','#6397c6'],['ain2','D7','AIN2','#7fabc8'],['bin1','D8','BIN1','#7aa48c'],['bin2','D11','BIN2','#96bda4'],['stby','D12','STBY','#ad82ca']].map(([id,u,d,color],i)=>({id,label:u+' to '+d,color,from:gestureUnoPoint(u),to:gestureDriverPoint(d),space:'rover' as const,height:72+i*2,why:id==='stby'?'D12 LOW disables both H bridges. The sketch raises it only for a drive command.':id==='gnd'?'Uno and driver share a signal reference. Motor return bypasses the small breadboard.':id==='vcc'?'Uno 5 V supplies driver logic VCC; it is separate from VM.':'The published sketch sets this driver input; PWM pins use value 105 while driving.'})),
+ ...[['a01','A01',-1,-3.5,'#b15d64'],['a02','A02',-1,3.5,'#4b5061'],['b01','B01',1,-3.5,'#bf7865'],['b02','B02',1,3.5,'#4b5061']].map(([id,pin,side,offset],i)=>({id:String(id),label:String(pin)+' to '+(Number(side)<0?'left':'right')+' motor',color:i%2?'#4b5061':'#bc7568',from:gestureDriverPoint(String(pin)),to:[Number(side)*65+Number(offset),29,-13.25] as GP,space:'rover' as const,height:76+i*3,why:'Each motor has two independent output leads. Check wheel direction with the wheels raised; isolate both supplies before swapping a pair.'})),
+ {id:'vm',label:'Switched AA positive to VM',color:'#cf626e',from:[63.2,52,-63],to:gestureDriverPoint('VM'),space:'rover',height:68,why:'The switched nominal 6 V feed powers motors only. Never join it to Uno 5 V.'},
+ {id:'aa-return',label:'AA negative to driver GND2',color:'#3b4355',from:[-4.7,50,-85],to:gestureDriverPoint('GND2'),space:'rover',height:65,why:'A direct return keeps motor current out of the pad breadboard; driver grounds share the Uno reference.'},
+ {id:'pad-gnd',label:'Pad ground strip to IMU GND',color:'#4c5260',from:gestureMiniPoint(16,1,3),to:gestureImuPoint('GND'),space:'pad',height:36,why:'IMU and the Enable return share one grounded strip, not all breadboard holes.'},
+ {id:'pad-enable',label:'D2 strip to switch signal pair',color:'#b79757',from:gestureMiniPoint(0,-1,2),to:gestureMiniPoint(7,-1,1),space:'pad',height:31,why:'The Uno internal pull-up reads HIGH until the button bridges this pair to GND.'},
+ {id:'switch-return',label:'Ground strip to switch return pair',color:'#475064',from:gestureMiniPoint(16,1,2),to:gestureMiniPoint(7,1,3),space:'pad',height:34,why:'The opposite switch contact pair returns to ground. Holding the cap pulls D2 LOW.'}
+];
+export interface GestureTether {id:string;label:string;color:string;pad:GP;uno:GP;why:string}
+export const gestureTethers:GestureTether[]=[
+ {id:'t-vin',label:'Uno 5 V to IMU VIN',color:'#c65f6d',pad:gestureImuPoint('VIN'),uno:gestureUnoPoint('5V'),why:'The matched Adafruit breakout regulates VIN for the sensor.'},
+ {id:'t-gnd',label:'Uno GND-D to pad ground strip',color:'#3d4357',pad:gestureMiniPoint(16,1,0),uno:gestureUnoPoint('GND-D'),why:'Common low-current reference for the IMU and Enable button.'},
+ {id:'t-sda',label:'Uno A4 to IMU SDA',color:'#679ec2',pad:gestureImuPoint('SDA'),uno:gestureUnoPoint('A4'),why:'I2C data carries the six accelerometer register bytes; the gyro is not read.'},
+ {id:'t-scl',label:'Uno A5 to IMU SCL',color:'#b6a05e',pad:gestureImuPoint('SCL'),uno:gestureUnoPoint('A5'),why:'I2C clock for address 0x68 and the explicit +/-2 g configuration.'},
+ {id:'t-enable',label:'Uno D2 to pad signal strip',color:'#ac8ac3',pad:gestureMiniPoint(0,-1,0),uno:gestureUnoPoint('D2'),why:'A fifth tether conductor carries the active-low hold-to-run input.'}
+];
+export function gestureLocalCurve(lead:GestureLead){const a=v(lead.from),b=v(lead.to);return new CatmullRomCurve3([a,new Vector3(a.x,lead.height,a.z),new Vector3((a.x+b.x)/2,lead.height,(a.z+b.z)/2-12),new Vector3(b.x,lead.height,b.z),b],false,'centripetal');}
+/** Prepared loose conductors: each has its own fixed reference length. These
+ * are geometric routes, not gravity, friction or flexible-body dynamics. */
+export function gestureTetherCurve(lead:GestureTether,pitch:number,roll:number){
+ const i=gestureTethers.findIndex(t=>t.id===lead.id),offset=(i-2)*1.6,q=gesturePadOrientation(pitch,roll),pad=(p:GP)=>v(p).applyQuaternion(q).add(v(gestureRig.pad)),car=(p:GP)=>v(p).add(v(gestureRig.car));
+ const start=pad(lead.pad),pre=pad([-35+offset,13,-41]),post=pad([-35+offset,13,-49]),rear=car([-60+offset,45.5,-100]),inside=car([-60+offset,45.5,-92]),end=car(lead.uno);
+ function route(z:number){const path=new CurvePath<Vector3>(),mid=new Vector3((post.x+rear.x)/2,.5,z);path.add(new CubicBezierCurve3(start,start.clone().add(new Vector3(0,8,0).applyQuaternion(q)),pad([-35+offset,13,-32]),pre));path.add(new LineCurve3(pre,post));path.add(new CubicBezierCurve3(post,post.clone().add(new Vector3(0,0,-30).applyQuaternion(q)),mid.clone().add(new Vector3(-50,0,0)),mid));path.add(new CubicBezierCurve3(mid,mid.clone().add(new Vector3(50,0,0)),rear.clone().add(new Vector3(0,0,-30)),rear));path.add(new LineCurve3(rear,inside));path.add(new CubicBezierCurve3(inside,inside.clone().add(new Vector3(0,0,22)),end.clone().add(new Vector3(0,14,0)),end));return path;}
+ const length=600+i*6;let low=Math.min(post.z,rear.z)-10,high=-420;if(route(low).getLength()>length)throw new RangeError('Tether route exceeds its prepared length');for(let n=0;n<24;n++){const mid=(low+high)/2;if(route(mid).getLength()<length)low=mid;else high=mid;}return route((low+high)/2);
+}
+export const gesturePadQuaternion=(pitch:number,roll:number)=>gesturePadOrientation(pitch,roll).toArray() as [number,number,number,number];
+
