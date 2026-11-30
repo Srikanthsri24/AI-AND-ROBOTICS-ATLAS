@@ -1,9 +1,9 @@
 {
   "project": "directory-44",
-  "status": "in-progress-private-wired-stations-verified",
+  "status": "in-progress-private-usb-worktop-verified",
   "publishedWorkshop": false,
   "scope": "Three sensor stations sharing one Uno: SEN0192 motion-edge counter, HC-SR04 timed range and Adafruit PN532 classroom tag identity. The previous public demo remains in use until the complete new workshop is verified.",
-  "verifiedTests": 27,
+  "verifiedTests": 31,
   "verified": [
     "Reference runtime preserves the actual sketch ten-microsecond trigger, integer echo conversion, one-second report-start windows, reader initialization latch, missing/invalid echoes and distinct example tag identifiers.",
     "Executed the unchanged downloadable detection_bench.ino under compiled reference Arduino/PN532 adapters. Serial rows, report completion times and uint16 interrupt counters agree for six input scenarios with both successful and failed reader initialization. Interrupts inside the trigger, echo wait and RFID wait enter the next report, not the prior snapshot.",
@@ -39,7 +39,18 @@
     "Native checks sample cable clearance against closed box solids and prove all cable-housing bores leave clearance around the 1.1 mm reference jacket. All 28 actual cable/connector owners pass pointer click, material highlight and visible surface labels. Radar contacts are inspected while exposed before insertion; hidden jumper contacts use an explicitly labelled housing cutaway.",
     "Reference electrical availability derives from the actual two distribution feeds and each seated lead. Removing the positive or ground feed disables both corresponding sensor branches; a radar tail cannot be connected while the common plug is unseated. Shield seating/mode remain separate inputs.",
     "Twenty-seven detection tests pass, including unchanged-sketch execution, moving-target sampling and new cable/topology/clearance cases. Focused strict TypeScript passes. Integrated cable render reviewed; the larger learner workshop remains unregistered.",
-    "Full strict project TypeScript and frozen-cohort publication audit pass for the complete wired-stations checkpoint. Workshop registration and publication counts remain unchanged."
+    "Full strict project TypeScript and frozen-cohort publication audit pass for the complete wired-stations checkpoint. Workshop registration and publication counts remain unchanged.",
+    "Added a rounded wood worktop with a separate navy mat, underframe, four legs and rubber feet. The top placement plane remains Y=0 for all prepared hardware. Expanded the reference depth to contain both the laptop and the full sonar lane.",
+    "Added an authored 260 \u00d7 180 mm laptop with separate case panels, 56 keycaps, spacebar, trackpad, hinges, webcam, display frame and a genuinely open side USB port. The screen presents setup steps, an explicitly labelled Arduino C++ excerpt, or exact serial-reference rows.",
+    "USB Type-A/Type-B housings have open shields and supported contacts. A continuous 600 mm reference jacket keeps its length through both 12 mm axial fitting travels. Physical power availability follows positive authored contact overlap at both ends and an enabled computer source, rather than a generic animation flag.",
+    "The final powered connection is guarded until the wiring has been checked. Either plug can fit first while the other remains disconnected. Concurrent fitting actions are refused, and computer source-off remains available during movement.",
+    "Native Chrome checks all 21 actual laptop/USB/worktop owners with pointer clicking, material highlights and visible surface labels. It completes real plug fitting, checks the blocked final connection, observes power engagement during fitting and observes power loss during withdrawal.",
+    "Actual rendered geometry verifies eight one-to-one mating contact faces with the intended 3.55 mm Type-B and 2.8 mm Type-A axial overlap. Contact faces meet without intended vertical overlap. The computer side opening is clear, the Type-A grip stays 6 mm outside the port and the Type-B grip clears the shield underside by 0.2 mm.",
+    "Native checks verify wood/mat contact, the Y=0 placement surface, all four leg/foot contacts and the reference floor datum. Rendered USB endpoints match both strain reliefs and the real curve retains its reference length.",
+    "Native reference start produces zero motion, no echo and no tag because no physical trial targets are present in this preview. Reader initialization succeeds with the prepared shield. Unplugging extinguishes actual radar power emission and stops new serial reports; computer source-off blanks the mapped display.",
+    "Visual review caught illegible small SDF laptop text. Replaced it with a locally rendered 1280 \u00d7 774 monitor texture and added a front-facing display close-up. Revised screen and laptop renders were visually reviewed. Screen/wood textures dispose on replacement or unmount.",
+    "Four new USB guard, fitting-order, trajectory and fixed-length tests pass. Focused strict TypeScript passes for all new modules and the integrated private fixture.",
+    "All 31 detection tests, full strict project TypeScript and frozen-cohort inventory audit pass for the worktop/USB checkpoint. Native final browser run also passes after the readable-screen revision. No workshop registration, production build or deployment was made."
   ],
   "sources": {
     "manifest": "asset-sources/detection-bench/sources.json",
@@ -63,13 +74,14 @@
     "Sonar uses an ideal finite flat-card specular reference, not an acoustic field, material, multipath or detection-probability solver. Slowed visible pulse rings are a teaching overlay. The private trial starts with prepared reference wiring; integrated learner wiring and power guards remain pending.",
     "Mini-board contact springs and housing are authored teaching geometry using the existing 47 \u00d7 35 \u00d7 10 mm source envelope; no manufacturing CAD or contact-force behaviour is claimed.",
     "Cable housing, contact and keyed-plug geometry are authored kit references, not manufacturer connector CAD. Reference leads use 150, 350 and 450 mm lengths to fit this layout; verify the real kit or move stations closer. The service bend preserves length but does not solve elastic/gravity dynamics.",
-    "Cable clearance checks cover sampled assembly progress and rendered centreline rings; closed-box clearance is not a complete arbitrary-mesh or manufacturing-tolerance collision proof. USB power/programming, final worktop and the integrated learner workflow remain pending."
+    "Cable clearance checks cover sampled assembly progress and rendered centreline rings; closed-box clearance is not a complete arbitrary-mesh or manufacturing-tolerance collision proof. USB power/programming, final worktop and the integrated learner workflow remain pending.",
+    "Laptop, table and USB connector bodies are authored reference geometry. Exact contact overlaps describe this visual model, not a manufacturer specification. USB enumeration, operating-system boot, hot-plug transients and AVR reset latency are not simulated.",
+    "The private USB preview starts with already prepared hardware and leads; the explicit wiring check guards the final powered connection. Full learner assembly and target trials remain pending. The laptop renders local programming instructions and reference serial output; it does not compile or upload to a real board."
   ],
   "remaining": [
-    "Add the worktop, USB data/power programming connection and laptop/serial console around the verified wired sensor stations.",
-    "Add physical radar movement and RFID tag presentation trials; combine them with the verified sonar target lane and exact sketch reference.",
-    "Build guarded unpowered assembly, complete learner layout and captioned lesson. Clarify the v1.3 default I\u00b2C configuration with both selector solder jumpers open.",
-    "Verify all six public stages, mobile/runtime/build and complete behaviour before registering the workshop."
+    "Add physical radar movement and RFID tag-presentation trials, combining them with the verified sonar target lane and exact sketch reference.",
+    "Build the guarded integrated assembly, complete learner layout and captioned lesson around the verified hardware, wiring, USB host and worktop. Clarify the v1.3 default I\u00b2C configuration with both selector solder jumpers open.",
+    "Verify all six public stages, mobile/runtime/build and complete project-specific behaviour before registering the workshop."
   ],
   "reproduce": [
     "node --test tests/detection-bench-*.test.mjs",
@@ -87,6 +99,8 @@
     "node scripts/inspect-detection-power.cjs",
     "node --test tests/detection-bench-wires.test.mjs",
     "node scripts/inspect-detection-wires.cjs",
-    "node scripts/inspect-detection-wires.cjs --geometry-only"
+    "node scripts/inspect-detection-wires.cjs --geometry-only",
+    "node --test tests/detection-usb.test.mjs",
+    "node scripts/inspect-detection-usb.cjs"
   ]
 }

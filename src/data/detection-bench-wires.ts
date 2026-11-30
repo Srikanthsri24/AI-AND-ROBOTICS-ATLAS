@@ -1,5 +1,5 @@
 import{CatmullRomCurve3,Vector3}from'three';import{detectionReaderContact}from'./detection-reader-layout';import{detectionPowerContact,type detectionPowerConnections}from'./detection-power-board';import{detectionSonarContact}from'./detection-sonar-layout';
-type P=[number,number,number];export const detectionBenchLayout={reader:[-10,0,-80]as P,radar:[-180,0,-80]as P,sonar:[170,0,-80]as P,width:600,depth:1200,centreZ:300};const plus=(a:P,b:P)=>a.map((v,i)=>v+b[i])as P;
+type P=[number,number,number];export const detectionBenchLayout={reader:[-10,0,-80]as P,radar:[-180,0,-80]as P,sonar:[170,0,-80]as P,width:600,depth:1420,centreZ:190};const plus=(a:P,b:P)=>a.map((v,i)=>v+b[i])as P;
 export type DetectionWireEnd={kind:'reader-male'|'board-male'|'sonar-female'|'radar-plug';at:P;label:string;part:string};
 const reader=(name:string):DetectionWireEnd=>({kind:'reader-male',at:plus(detectionReaderContact(name),detectionBenchLayout.reader),label:'Uno upper '+name,part:'det-reader-upper-'+name});
 const board=(key:typeof detectionPowerConnections[number]['key']):DetectionWireEnd=>({kind:'board-male',at:detectionPowerContact(key),label:'Distribution '+key,part:'det-power-shell'});

@@ -3135,3 +3135,15 @@ Twenty-seven detection tests pass. Segment-level jacket tests cover eleven sampl
 Still private/unregistered: worktop and USB/programming connection, radar/RFID trials, guarded integrated assembly, captioned learner experience, all six public stages and final mobile/build verification remain pending. Counts remain 90/150 Phase 1, 60 remaining; Phase 2 remains 61 unpublished.
 
 Wired-stations checkpoint: full strict project TypeScript and frozen-cohort publication audit also pass. No production build or deployment was made for the private fixture.
+
+### Detection worktop and USB programming checkpoint (private, 2026-11-30)
+
+Added a rounded wood laboratory worktop, separate navy mat at Y=0, underframe and four supported legs/feet. An authored 260 × 180 mm laptop has separate panels, keys, trackpad, hinges, display and an open side port. Its local screen explains Arduino IDE setup/source and displays exact reference serial rows. Visual review found small SDF text illegible; the revised 1280 × 774 monitor texture and display close-up were reviewed for clarity.
+
+A fixed 600 mm USB lead joins open Type-A/Type-B plug bodies and supported contacts. Both axial fitting actions animate; the final powered connection is guarded until the wiring check. Power availability follows positive model contact overlap at both ends. Native Chrome checks all 21 new actual-owner clicks/highlights/visible labels, eight one-to-one mating contact faces, shell/side-port fit, external grip clearance, wood/mat and leg/foot datums, actual cable endpoint/length alignment and power emission. The Type-B grip clears the shield underside by 0.2 mm; the Type-A grip remains 6 mm outside the port.
+
+Native practice blocks an unchecked final connection, then powers the prepared sensor kit during the final insertion. Starting the reference reports zero motion, no echo and no tag, matching the absence of physical targets. Withdrawal extinguishes power emission and stops serial reports; computer-off blanks the mapped screen. USB enumeration, boot/reset delays and electrical transients are outside this authored teaching model.
+
+Four new USB tests and focused strict TypeScript pass. Combined tests and the full strict project check are running. Still private/unregistered: radar/RFID target trials, integration with the sonar lane, guarded learner assembly/captioned flow and complete public/mobile/build verification remain pending. Counts remain 90/150 Phase 1, 60 remaining; Phase 2 remains 61 unpublished.
+
+Worktop/USB checkpoint: all 31 detection tests, full strict project TypeScript and frozen-cohort inventory audit pass. The final native run passes after the readable-screen revision. No production build or deployment was made for this private checkpoint.
