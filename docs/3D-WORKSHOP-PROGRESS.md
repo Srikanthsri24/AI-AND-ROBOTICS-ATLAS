@@ -3097,3 +3097,11 @@ Native geometry verifies actual face contact through both clamp stacks, real bor
 Workshop remains unregistered pending Uno/PN532/sonar, cable/power integration, trial zones and full learner/demo verification. Progress remains 90/150 Phase 1, with 60 Phase 1 and 61 unpublished Phase 2 guides remaining.
 
 Radar mount checkpoint: full strict TypeScript also passes.
+
+### Detection reader stack checkpoint (private, 2026-11-30)
+
+Added a source-layout Uno/PN532 stack with fresh D3 radar, D5/D6 sonar and I²C/IRQ explanations. All 32 lower and 32 upper sockets have individual actual owners. Four guarded actions seat/secure the Uno, stack the shield and retain its antenna end on nonmetallic posts. Six blind posts, separate washers and driven screws have actual mating bores and faces. Screw rotation begins on post entry and matches the authored thread advance; no torque/production tolerance is claimed.
+
+Native Chrome completes all four real fitting actions and all 166 actual-owner click/highlight/surface-label checks at their exposed stage. It verifies all 32 moving/mated legs, lower spring engagement, upper contact continuity, open sockets and cable datums. Six post/PCB/washer/head stacks contact correctly, screw tips clear blind floors, and the far posts stay outside the Uno. Unpowered polling emits no light; model USB/off controls the reader indicators. The final blue PCB finish was visually reviewed against the photo.
+
+Twelve detection tests pass. Full strict TypeScript passes, followed by a final focused strict check for the screw refinement. The existing shared shield keeps its default colour; this project supplies a photo-matched override. Private preview: `scripts/fixtures/detection-reader.html`. Still unregistered: sonar station, cable/bus/USB integration, target trials and complete learner/demo verification remain pending. Counts remain 90/150 Phase 1, 60 remaining; Phase 2 remains 61 unpublished.

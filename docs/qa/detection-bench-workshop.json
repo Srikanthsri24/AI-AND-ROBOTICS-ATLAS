@@ -1,9 +1,9 @@
 {
   "project": "directory-44",
-  "status": "in-progress-private-radar-mount-verified",
+  "status": "in-progress-private-radar-and-reader-verified",
   "publishedWorkshop": false,
   "scope": "Three separate Uno stations: SEN0192 motion-edge counter, HC-SR04 timed range and Adafruit PN532 classroom tag identity. The previous public demo remains in use until the complete new workshop is verified.",
-  "verifiedTests": 9,
+  "verifiedTests": 12,
   "verified": [
     "Reference runtime preserves the actual sketch ten-microsecond trigger, integer echo conversion, one-second report-start windows, reader initialization latch, missing/invalid echoes and distinct example tag identifiers.",
     "Executed the unchanged downloadable detection_bench.ino under compiled reference Arduino/PN532 adapters. Serial rows, report completion times and uint16 interrupt counters agree for six input scenarios with both successful and failed reader initialization. Interrupts inside the trigger, echo wait and RFID wait enter the next report, not the prior snapshot.",
@@ -19,7 +19,14 @@
     "Native rendered-geometry checks verify actual PCB/sleeve/support/washer/head/nut face contacts, open real bores and screw ends extending beyond the nuts. Four feet meet the base and work plane. The rear module clears its support and the lower socket has more than 14 mm vertical clearance above the base.",
     "The transformed three actual radar contact tips agree with their mounted cable targets. Native UI completes all five fitting actions and checks an approaching base nut remains above the work plane.",
     "All 29 mounting owners pass actual clicking, material highlight, matching surface anchor and visibly rendered labels. Sleeves are inspected at their exposed fitting stage before the carrier covers them. The mounted radar was visually reviewed.",
-    "Nine focused controller/mount tests and strict focused TypeScript pass. Full strict project TypeScript check also passes."
+    "Nine focused controller/mount tests and strict focused TypeScript pass. Full strict project TypeScript check also passes.",
+    "Added a detailed Uno/PN532 reference stack using the existing manufacturer-source board outlines/routes and fresh project-specific contact explanations. All 32 lower sockets and 32 upper sockets are separately selectable. D3, D5/D6, I\u00b2C and IRQ roles describe this detection project rather than the earlier car/door projects.",
+    "Four guarded fitting actions lower and secure the Uno, align/lower all four shield banks, and secure the antenna end. Six blind-bored insulating posts meet the actual PCB undersides. Reference screws rotate only after reaching the posts; their authored thread advance agrees with the actual shaft insertion travel.",
+    "Native checks prove all 32 moving legs retain their lower socket axes, seat above the PCB/floor and engage the actual lower spring-contact leaves. All 32 upper socket mouths remain open; leg/crimp/leaf contact continuity and actual cable aperture datums match.",
+    "Six actual posts/PCB/washer/head interfaces have zero intended face gaps. All screw tips remain above the blind-bore floor. Actual PCB holes, washer holes and driver slots remain open. Far antenna posts stay outside the Uno envelope.",
+    "All four real fitting actions and all 166 reader owners pass actual pointer clicking, material highlighting, matching surface anchor and visible labels at their exposed assembly stage. Includes source-layout surface parts, lower/upper sockets, posts, separate washers and screws.",
+    "Unpowered reference polling produces no reader emission; model USB powers the indicators, and model USB-off clears them. The shield PCB colour was matched more closely to its source photo using an optional component colour property; existing consumers retain their prior default.",
+    "Final reader render visually reviewed. Twelve focused detection tests pass, including the unchanged sketch execution and the new screw fitting check. Full strict project TypeScript passes, and the final focused strict check covers the last screw-motion refinement."
   ],
   "sources": {
     "manifest": "asset-sources/detection-bench/sources.json",
@@ -36,10 +43,13 @@
     "RFID example identities and 18 ms reference response are fixtures. The compiled sketch check does not execute the real Adafruit library or emulate RF protocol timing.",
     "Published carrier dimensions are used, while mounting centres, component/module footprints, heights, feed traces and reference label are authored estimates rather than manufacturer CAD.",
     "The driver exposes only a recent 200-row browser trace; the original Uno sketch writes serial output and does not store a CSV file.",
-    "Mount geometry and reference M3 hardware are authored teaching dimensions fitted to the authored carrier-hole locations. They are not a tested manufactured bracket, torque prescription or production fit specification."
+    "Mount geometry and reference M3 hardware are authored teaching dimensions fitted to the authored carrier-hole locations. They are not a tested manufactured bracket, torque prescription or production fit specification.",
+    "The Uno/PN532 board footprints retain original source metadata and notices. Component body heights and blind-post/fastener geometry are authored reference dimensions.",
+    "The guide uses stackable shield headers to expose the external project pins. These fitted connectors are a kit choice beyond the underlying board photograph; no exact photo scan or manufacturing tolerance is implied.",
+    "The screw motion uses an authored 0.45 mm reference advance; no torque, thread deformation or manufactured-fit validation is simulated."
   ],
   "remaining": [
-    "Detailed Uno/PN532 stack and HC-SR04 station integration with project-correct D3/D5/D6 labels.",
+    "Integrate the verified Uno/PN532 stack with the detailed HC-SR04 station and the rest of the bench. Reader stack, support and contact geometry are now verified separately.",
     "Mating radar cable, shared breadboard power distribution, sonar wires and USB programming connection. Radar support/fasteners are now verified separately.",
     "Three distinct target zones, animated assembly and actual moving/echo/tag demonstrations with clear labels and explanations.",
     "Final learner layout, captioned lesson, all six public stages, mobile/runtime/build verification before registration."
@@ -49,6 +59,9 @@
     "node scripts/inspect-detection-radar.cjs",
     "node_modules/.bin/tsc -b",
     "node --test tests/detection-radar-mount.test.mjs",
-    "node scripts/inspect-detection-radar-mount.cjs"
+    "node scripts/inspect-detection-radar-mount.cjs",
+    "node --test tests/detection-reader.test.mjs",
+    "node scripts/inspect-detection-reader.cjs",
+    "node scripts/inspect-detection-reader.cjs --geometry-only"
   ]
 }
