@@ -1,0 +1,19 @@
+# School ERP/CRM desk — private first checkpoint
+
+Target: directory-48, Multi-tenant School ERP and CRM Web Applications. Existing five public stages, seed data and shared school-workspace engine are unchanged. This desk is private and unregistered: 94/150 Phase 1 workshops are complete, 56 remain, and all 61 Phase 2 guides remain unpublished.
+
+The unique physical teaching layout has two closed school archives, a rounded workstation displaying actual scoped rows, three role badges and a reader, a two-position school selector, a permission checkpoint/barrier, coloured data-flow conduits, an animated request token and a four-column admissions rail. Four prepared stations lower onto the desk. Eighteen actual owner groups support surface selection, material highlighting, visible labels and purpose/connection explanations. No other school’s personal rows are printed on the closed cabinets. Admissions cards appear only in an administrator’s current query result.
+
+The controller calls the existing createSession/scopeRecords/setAttendance/advanceInquiry functions. It is not a replacement permission model. A request is prechecked for the gate animation and rechecked at completion; records do not change while the token travels. Busy actions lock school/role context. Rejected requests return without visiting an archive or editing data. School and role changes clear the previous visible result when the new selection commits. Pause freezes the real request clock/token for inspection; Resume continues, and Cancel commits no unfinished edit. The current lesson is a browser-only demonstration with fictional data, not a real login, hosted database, security appliance or server-side authorization.
+
+Evidence:
+- Eight controller tests pass: school/admin/teacher/student scopes, per-row attendance edits, cross-school/class denial, student read-only behavior, admin-only single-stage admissions, terminal Enrolled handling, cancellation, context locks, cloned initial data, dense/sparse timing, pause/resume and selector direction.
+- Focused strict TypeScript passes for runtime/model/UI.
+- Native desktop and 390px browser workflows pass mounts, paused actual-token selection, no early query result, admin attendance update, teacher class scope, blocked other-class/other-school edits, student own-row scope and rejected own-attendance/admissions edits, switching school, Riverbank admin admissions advancement and unchanged Maple admissions.
+- The native script clicks/highlights/labels all eighteen actual owner groups (the token while paused, admissions cards after a permitted query). No page errors or horizontal overflow are reported.
+- Visual review corrected the selector pointer direction and keyboard/gate placement. The corrected phone run measures 13.5 mm keyboard/gate clearance and approximately 0.05 mm active badge/reader-slot clearance, and verifies the River selector points right. These are authored-geometry checks, not manufacturing dimensions/certification.
+- Whole-desk/gate screenshots and the phone control viewport were reviewed. A phone hit test confirms the sticky scene stays visible and the admissions action remains clickable.
+
+Private preview: http://127.0.0.1:5190/scripts/fixtures/school-desk.html
+
+Remaining before release: polish badge transfer and admissions-card motion/seating; verify fitting, gate and conduit clearances through their travel; improve gate-open framing and student explanations; prove moving surface labels and cancellation/departure in the browser; add retained stage-return state and a clean reset; integrate the real sixth stage through SchoolWorkspaceWorkshop and its actual inventory route; run full TypeScript, production build and compiled desktop/phone checks. Keep this workshop unregistered until those checks are complete. Existing production dist remains the verified analytics release. No deployment.
