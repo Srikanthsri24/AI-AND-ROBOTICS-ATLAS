@@ -24,7 +24,8 @@
     "Eleven fitted lead endpoints share the power/upload setup ledger. The private station now gates power, ROM upload, firmware persistence, GPIO0 release/reset and calibration on actual assembly state. All eleven source-then-destination insertion animations pass native testing; electrical state commits only after seating. Five sampled tilt poses clear rig mesh centreline intersections after correcting an IMU-ground/dial clash.",
     "Conservative serial pacing uses actual rendered JPEG size, base64 padding, prefix, CRLF and 115200/8N1 wire time. Sampling pauses, physical motion continues, reception waits for completion, host interruption invalidates the file and reconnect does not replay it. Timing, dense/sparse, fault/reset and native full-sequence tests pass.",
     "The private trial is now a reusable TiltSnapshotWorkshop component with Connect/Program/Experiment stages, per-lead why/how/check instructions, direct part inspector, actual capture gallery, diagnostics and responsive Atlas-themed styling. Desktop/mobile navigation, no horizontal overflow at 390 px and unprepared demo guards pass; screenshots reviewed. Not registered publicly.",
-    "Native guided-station test now also verifies actual surface clicks, highlights and visible matching labels for all eleven wire owners plus the supply, ground tie and programmer cradle. Dedicated programmer/supply/ground views and per-lead source/destination focus actions pass desktop/mobile layout checks."
+    "Native guided-station test now also verifies actual surface clicks, highlights and visible matching labels for all eleven wire owners plus the supply, ground tie and programmer cradle. Dedicated programmer/supply/ground views and per-lead source/destination focus actions pass desktop/mobile layout checks.",
+    "Authored USB host and actual-state data cable are now integrated. Native checks verify host/cable actual-part selection/highlight/labels, a real bored USB-A edge opening and cable disappearance/reappearance with receiver disconnect/reconnect. Host close-up and mobile layouts pass."
   ],
   "sources": {
     "manifest": "asset-sources/tilt-snapshot/sources.json",
@@ -43,7 +44,7 @@
   ],
   "remaining": [
     "Implement mechanical and camera FFC seating/latch assembly animations; current camera seating is a logical toggle and the rig starts mechanically prepared.",
-    "Add the physical USB host connection, refine station and cable realism, and verify all station part/wire selection labels and connector seating through movement. Sampled centreline checks do not prove full tube-radius/contact clearance.",
+    "Refine station and cable realism, and verify all station part/wire selection labels and connector seating through movement. Sampled centreline checks do not prove full tube-radius/contact clearance.",
     "Align the public guide supply rating with manufacturer 5 V / 2 A guidance, integrate the complete guided workshop into the sixth route, and verify all six public stages, mobile runtime, production build and frozen-cohort inventory before registration."
   ],
   "reproduce": [
