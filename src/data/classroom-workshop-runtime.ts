@@ -3,14 +3,15 @@ export type ClassroomStation=typeof classroomStations[number];
 export type ClassroomRover={row:number;col:number;direction:number};
 export type ClassroomCommand='left'|'right'|'forward';
 export type ClassroomMotion=
+ |{kind:'usb';station:'switch'|'range';startUs:number;durationUs:number}
  |{kind:'mount';station:ClassroomStation;startUs:number;durationUs:number}
  |{kind:'switch';closed:boolean;startUs:number;durationUs:number}
  |{kind:'target';cm:25|60;from:number;startUs:number;durationUs:number}
  |{kind:'measure';distance:number;noEcho:boolean;startUs:number;durationUs:number}
  |{kind:'route';command:ClassroomCommand;from:ClassroomRover;to:ClassroomRover;startRoll:number;startUs:number;durationUs:number};
 export type ClassroomReading={distance:number;pulseUs:number;display:string};
-export type ClassroomWorkshop={clockUs:number;fitted:ClassroomStation[];motion:ClassroomMotion|null;paused:boolean;closed:boolean;targetCm:number;rover:ClassroomRover;wheelRoll:number;commands:ClassroomCommand[];readings:ClassroomReading[];seenSwitch:boolean[];notice:string};
-export const classroomInitial=():ClassroomWorkshop=>({clockUs:0,fitted:[],motion:null,paused:false,closed:false,targetCm:25,rover:{row:0,col:0,direction:0},wheelRoll:0,commands:[],readings:[],seenSwitch:[],notice:'Place the three prepared station kits. Electronic stations are USB-powered teaching references; the route chassis stays unpowered.'});
+export type ClassroomWorkshop={clockUs:number;fitted:ClassroomStation[];powered:('switch'|'range')[];motion:ClassroomMotion|null;paused:boolean;closed:boolean;targetCm:number;rover:ClassroomRover;wheelRoll:number;commands:ClassroomCommand[];readings:ClassroomReading[];seenSwitch:boolean[];seenRanges:number[];routeCompleted:boolean;notice:string};
+export const classroomInitial=():ClassroomWorkshop=>({clockUs:0,fitted:[],powered:[],motion:null,paused:false,closed:false,targetCm:25,rover:{row:0,col:0,direction:0},wheelRoll:0,commands:[],readings:[],seenSwitch:[],seenRanges:[],routeCompleted:false,notice:'Place the three prepared station kits. Electronic stations are USB-powered teaching references; the route chassis stays unpowered.'});
 export const classroomProgress=(s:ClassroomWorkshop)=>s.motion?Math.max(0,Math.min(1,(s.clockUs-s.motion.startUs)/s.motion.durationUs)):0;
 export function classroomContact(s:ClassroomWorkshop){if(s.motion?.kind!=='switch')return s.closed;const p=classroomProgress(s);return s.motion.closed?p>=.6:p<.4;}
 export const classroomSwitchOutput=(closed:boolean)=>({d2:closed?'LOW':'HIGH',d9:closed?'HIGH':'LOW',led:closed});
@@ -21,8 +22,8 @@ export function classroomRangeReading(cm:number,noEcho=false):ClassroomReading{
  const measured=Math.fround(Math.fround(pulseUs)*Math.fround(.01715));
  return{distance:cm,pulseUs,display:measured.toFixed(1)+' cm'};
 }
-function blocked(s:ClassroomWorkshop,station:ClassroomStation):ClassroomWorkshop|null{
- return s.motion?{...s,notice:'Finish or stop the current movement first.'}:!s.fitted.includes(station)?{...s,notice:'Place the '+station+' station before using it.'}:null;
+function blocked(s:ClassroomWorkshop,station:ClassroomStation,requiresPower=true):ClassroomWorkshop|null{
+ return s.motion?{...s,notice:'Finish or stop the current movement first.'}:!s.fitted.includes(station)?{...s,notice:'Place the '+station+' station before using it.'}:requiresPower&&station!=='route'&&!s.powered.includes(station)?{...s,notice:'Connect the '+station+' station USB supply before running its sketch.'}:null;
 }
 export function classroomMount(s:ClassroomWorkshop,station:ClassroomStation):ClassroomWorkshop{
  if(!classroomStations.includes(station))throw new RangeError('Unknown classroom station');
@@ -30,13 +31,19 @@ export function classroomMount(s:ClassroomWorkshop,station:ClassroomStation):Cla
  if(s.fitted.includes(station))return s;
  return{...s,paused:false,motion:{kind:'mount',station,startUs:s.clockUs,durationUs:1800000},notice:'Positioning the prepared '+station+' station kit.'};
 }
+export function classroomUsb(s:ClassroomWorkshop,station:'switch'|'range'):ClassroomWorkshop{
+ if(!['switch','range'].includes(station))throw new RangeError('The route chassis has no USB supply');
+ const guard=blocked(s,station,false);if(guard)return guard;
+ if(s.powered.includes(station))return s;
+ return{...s,paused:false,motion:{kind:'usb',station,startUs:s.clockUs,durationUs:1800000},notice:'Lift the prepared USB-B plug, align it with the Uno socket, then seat it. The browser does not connect to a real USB device.'};
+}
 export function classroomSwitch(s:ClassroomWorkshop,closed:boolean):ClassroomWorkshop{
  const guard=blocked(s,'switch');if(guard)return guard;
  return{...s,paused:false,motion:{kind:'switch',closed,startUs:s.clockUs,durationUs:500000},notice:closed?'Press the cap. D2 becomes LOW when the contact closes.':'Release the cap. The pull-up returns D2 HIGH.'};
 }
 export function classroomTarget(s:ClassroomWorkshop,cm:25|60):ClassroomWorkshop{
  if(cm!==25&&cm!==60)throw new RangeError('Use a marked target distance');
- const guard=blocked(s,'range');if(guard)return guard;
+ const guard=blocked(s,'range',false);if(guard)return guard;
  return{...s,paused:false,motion:{kind:'target',cm,from:s.targetCm,startUs:s.clockUs,durationUs:2000000},notice:'Move the flat target to '+cm+' cm from the transducer face.'};
 }
 export function classroomMeasure(s:ClassroomWorkshop,noEcho=false):ClassroomWorkshop{
@@ -63,10 +70,21 @@ export function classroomAdvance(s:ClassroomWorkshop,ms:number):ClassroomWorksho
  const clockUs=s.clockUs+ms*1000,op=s.motion;
  if(!op||clockUs+1e-6<op.startUs+op.durationUs)return{...s,clockUs};
  const next={...s,clockUs,motion:null,paused:false};
+ if(op.kind==='usb')return{...next,powered:[...s.powered,op.station],notice:'Prepared USB supply connected to the '+op.station+' Uno. Its reference sketch can now run.'};
  if(op.kind==='mount')return{...next,fitted:[...s.fitted,op.station],notice:'Prepared '+op.station+' station placed. Inspect its actual components.'};
  if(op.kind==='switch')return{...next,closed:op.closed,seenSwitch:s.seenSwitch.includes(op.closed)?s.seenSwitch:[...s.seenSwitch,op.closed],notice:op.closed?'Contact closed → D2 LOW → D9 HIGH → LED on.':'Contact open → pull-up makes D2 HIGH → D9 LOW → LED off.'};
  if(op.kind==='target')return{...next,targetCm:op.cm,notice:'Target aligned at '+op.cm+' cm. Now take a reading; moving the target alone does not record one.'};
- if(op.kind==='measure'){const r=classroomRangeReading(op.distance,op.noEcho);return{...next,readings:[...s.readings,r].slice(-20),notice:r.display+' · '+(r.pulseUs?r.pulseUs+' µs return pulse. The distance is half the round trip.':'Timeout produced no distance; it did not mean zero centimetres.')};}
- return{...next,rover:op.to,wheelRoll:op.startRoll+(op.command==='forward'?120/18.9:0),commands:[...s.commands,op.command],notice:op.to.row===2&&op.to.col===3?'Goal reached by manual commands. Explain why the blocked cell was avoided.':'Chassis placed at row '+(op.to.row+1)+', column '+(op.to.col+1)+'.'};
+ if(op.kind==='measure'){const r=classroomRangeReading(op.distance,op.noEcho);return{...next,readings:[...s.readings,r].slice(-20),seenRanges:r.pulseUs>0&&!s.seenRanges.includes(op.distance)?[...s.seenRanges,op.distance]:s.seenRanges,notice:r.display+' · '+(r.pulseUs?r.pulseUs+' µs return pulse. The distance is half the round trip.':'Timeout produced no distance; it did not mean zero centimetres.')};}
+ return{...next,rover:op.to,routeCompleted:s.routeCompleted||(op.to.row===2&&op.to.col===3),wheelRoll:op.startRoll+(op.command==='forward'?120/18.9:0),commands:[...s.commands,op.command],notice:op.to.row===2&&op.to.col===3?'Goal reached by manual commands. Explain why the blocked cell was avoided.':'Chassis placed at row '+(op.to.row+1)+', column '+(op.to.col+1)+'.'};
 }
-export function classroomEvidence(s:ClassroomWorkshop){return{switch:s.seenSwitch.includes(true)&&s.seenSwitch.includes(false),range:[25,60].every(cm=>s.readings.some(r=>r.distance===cm&&r.pulseUs>0)),route:s.rover.row===2&&s.rover.col===3};}
+export function classroomEvidence(s:ClassroomWorkshop){return{switch:s.seenSwitch.includes(true)&&s.seenSwitch.includes(false),range:[25,60].every(cm=>s.seenRanges.includes(cm)),route:s.routeCompleted};}
+
+export type ClassroomNotes=Record<ClassroomStation,{prediction:string;explanation:string}>;
+export const classroomNotesInitial=():ClassroomNotes=>({switch:{prediction:'',explanation:''},range:{prediction:'',explanation:''},route:{prediction:'',explanation:''}});
+export function classroomReport(s:ClassroomWorkshop,notes:ClassroomNotes){return{
+ format:'atlas-classroom-observations-v1',
+ scope:'Local classroom reference activity. These records describe browser actions and learner notes, not a certified laboratory or graded assessment.',
+ completed:classroomEvidence(s),
+ observations:{switchStates:[...s.seenSwitch],successfulDistancesCm:[...s.seenRanges],recentRangeReadings:s.readings.map(r=>({...r})),routeCommands:[...s.commands],routeGoalReached:s.routeCompleted,currentRoute:{...s.rover}},
+ notes:Object.fromEntries(classroomStations.map(id=>[id,{...notes[id]}]))
+};}

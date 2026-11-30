@@ -1,1 +1,1 @@
-import{createRoot}from'react-dom/client';import Workshop from'../../src/modules/ClassroomWorkshop';createRoot(document.getElementById('root')!).render(<Workshop/>);
+import{useState}from'react';import{createRoot}from'react-dom/client';import Workshop from'../../src/modules/ClassroomWorkshop';function Fixture(){const[open,setOpen]=useState(true);return <><button onClick={()=>setOpen(v=>!v)}>{open?'Leave classroom preview':'Return to classroom preview'}</button>{open&&<Workshop/>}</>}createRoot(document.getElementById('root')!).render(<Fixture/>);

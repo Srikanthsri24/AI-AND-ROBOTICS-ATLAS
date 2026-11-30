@@ -1,12 +1,14 @@
+import ClassroomUsbParts from'./ClassroomUsbParts';
 import unoLayout from'../data/uno-r3-board-layout.json';
-import{useMemo,type ReactNode}from'react';
+import{memo,useMemo,type ReactNode}from'react';
 import{Text,RoundedBox}from'@react-three/drei';
 import{CatmullRomCurve3,Vector3,Shape,Path}from'three';
-import Uno from'./SoapDispenserUno';
+import UnoParts from'./SoapDispenserUno';
 import Sonar from'./FloodSonarParts';
 import{unoR3HeaderPoint}from'../data/bluetooth-car-layout';
 import{classroomProgress,classroomContact,type ClassroomWorkshop}from'../data/classroom-workshop-runtime';
 import{classroomTargetCm,classroomButtonTravel,classroomRoverPose,classroomPulse}from'../data/classroom-workshop-motion';
+const Uno=memo(UnoParts);
 type P=[number,number,number];const font=new URL('./fonts/NotoSans-Regular.ttf',document.baseURI).href;
 export default function ClassroomWorkshopModel({state,selected,choose}:{state:ClassroomWorkshop;selected:string;choose:(id:string)=>void}){
  const supportShape=useMemo(()=>{const shape=new Shape();shape.absarc(0,0,3,0,Math.PI*2,false);const h=new Path();h.absarc(0,0,1.6,0,Math.PI*2,true);shape.holes.push(h);return shape;},[]);
@@ -19,16 +21,17 @@ export default function ClassroomWorkshopModel({state,selected,choose}:{state:Cl
  const lift=(id:string)=>state.fitted.includes(id as 'switch')?0:state.motion?.kind==='mount'&&state.motion.station===id?100*(1-progress):100;
  const header=(name:string,at:P):P=>{const p=unoR3HeaderPoint(name);return[p[0]*50+at[0],p[1]*50+at[1],p[2]*50+at[2]];};
  const tables=[{id:'switch',x:-440,z:-180,w:340,d:350},{id:'range',x:0,z:0,w:340,d:750},{id:'route',x:500,z:-100,w:550,d:430}];
- const board=(id:string,at:P)=><group name={id+'board-placement'} position={at}><Uno selected={selected} select={choose} powered={state.fitted.includes(id==='cs-'?'switch':'range')} partPrefix={id}/>{part(id+'supports',<group scale={.02}>{unoLayout.holes.map((h,i)=>{const x=+h.x-34.29,z=26.67-(+h.y);return <group key={i} position={[x,0,z]}><mesh name={id+'support-'+i} position={[0,-10,0]} rotation={[-Math.PI/2,0,0]}><extrudeGeometry args={[supportShape,{depth:9.2,bevelEnabled:false,curveSegments:24}]}/>{mat(id+'supports','#d9d4c9')}</mesh><mesh name={id+'bolt-'+i} position={[0,-4.6,0]}><cylinderGeometry args={[1.5,1.5,10.8,20]}/>{mat(id+'supports','#aeb9c1',.8)}</mesh><mesh name={id+'bolt-head-'+i} position={[0,1.4,0]}><cylinderGeometry args={[2.8,2.8,1.2,6]}/>{mat(id+'supports','#aeb9c1',.8)}</mesh></group>})}</group>)}</group>;
+ const board=(id:string,at:P)=><group name={id+'board-placement'} position={at}><Uno selected={selected} select={choose} powered={state.powered.includes(id==='cs-'?'switch':'range')} partPrefix={id}/>{part(id+'supports',<group scale={.02}>{unoLayout.holes.map((h,i)=>{const x=+h.x-34.29,z=26.67-(+h.y);return <group key={i} position={[x,0,z]}><mesh name={id+'support-'+i} position={[0,-10,0]} rotation={[-Math.PI/2,0,0]}><extrudeGeometry args={[supportShape,{depth:9.2,bevelEnabled:false,curveSegments:24}]}/>{mat(id+'supports','#d9d4c9')}</mesh><mesh name={id+'bolt-'+i} position={[0,-4.6,0]}><cylinderGeometry args={[1.5,1.5,10.8,20]}/>{mat(id+'supports','#aeb9c1',.8)}</mesh><mesh name={id+'bolt-head-'+i} position={[0,1.4,0]}><cylinderGeometry args={[2.8,2.8,1.2,6]}/>{mat(id+'supports','#aeb9c1',.8)}</mesh></group>})}</group>)}</group>;
  return <group name="classroom-workshop-model" userData={{units:'mm',scope:'prepared classroom station references'}}>
  {tables.map(t=><group key={t.id} position={[t.x,0,t.z]}>
  {part('class-'+t.id+'-table',<>{box('class-'+t.id+'-table','class-'+t.id+'-top',[0,top-12,0],[t.w,24,t.d],'#c9bdce')}{[-1,1].flatMap(x=>[-1,1].map(z=>box('class-'+t.id+'-table',t.id+'-leg-'+x+'-'+z,[x*(t.w/2-25),348,z*(t.d/2-25)],[25,696,25],'#72788a',.6)))}{text(t.id==='switch'?'01 · SWITCH & LED':t.id==='range'?'02 · MEASURE DISTANCE':'03 · MANUAL ROUTE',[0,top+1,t.d/2-25],9,t.w-20,true,'#5e456e')}</>)}
  <group name={'class-kit-'+t.id} position={[0,top+lift(t.id),0]}>
+ {t.id!=='route'&&<ClassroomUsbParts state={state} station={t.id as 'switch'|'range'} selected={selected} choose={choose}/>}
  {t.id==='switch'&&<>
  <group scale={50}>{board('cs-',[-70/50,10/50,-70/50])}</group>
  {part('class-breadboard',<>{box('class-breadboard','class-breadboard-shell',[50,5,0],[85,10,55],'#e8e4dc')}{Array.from({length:26},(_,i)=>[-2,-1,1,2].map(z=><mesh key={i+':'+z} position={[18+i*2.54,10.02,z*5.08]} raycast={()=>{}}><boxGeometry args={[1.1,.08,1.1]}/>{mat('class-breadboard','#535f69')}</mesh>))}</>)}
  {part('class-button',<group position={[35,10,0]}>{box('class-button','class-switch-base',[0,2.5,0],[6,3,6],'#27333e')}{[-1,1].flatMap(x=>[-1,1].map(z=>box('class-button','class-button-leg-'+x+'-'+z,[x*3,0,z*2.3],[1,2,1],'#b7bec6',.8)))}<mesh name="class-button-cap" position={[0,6-classroomButtonTravel(state),0]}><cylinderGeometry args={[1.9,1.9,3,24]}/>{mat('class-button','#424d63')}</mesh></group>)}
- {part('class-led',<group position={[70,0,-8]}>{[-1,1].map(x=><mesh key={x} position={[x,16,0]}><cylinderGeometry args={[.3,.3,12,12]}/>{mat('class-led','#b5bec3',.7)}</mesh>)}<mesh name="class-led-body" position={[0,24,0]}><capsuleGeometry args={[2.5,4,8,24]}/><meshStandardMaterial color={colour('class-led',closed?'#fa5347':'#893b48')} emissive="#ff3522" emissiveIntensity={closed?2.8:0} roughness={.28}/></mesh></group>)}
+ {part('class-led',<group position={[70,0,-8]}>{[-1,1].map(x=><mesh key={x} position={[x,16,0]}><cylinderGeometry args={[.3,.3,12,12]}/>{mat('class-led','#b5bec3',.7)}</mesh>)}<mesh name="class-led-body" position={[0,24,0]}><capsuleGeometry args={[2.5,4,8,24]}/><meshStandardMaterial color={colour('class-led',closed&&state.powered.includes('switch')?'#fa5347':'#893b48')} emissive="#ff3522" emissiveIntensity={closed&&state.powered.includes('switch')?2.8:0} roughness={.28}/></mesh></group>)}
  {part('class-resistor',<group position={[57,12,-18]}><mesh rotation={[0,0,Math.PI/2]}><cylinderGeometry args={[1.8,1.8,8,24]}/>{mat('class-resistor','#cdb98c')}</mesh>{['#b8453e','#b8453e','#6c4933','#bd9b55'].map((c,i)=><mesh key={i} position={[-2.8+i*1.8,0,0]} rotation={[0,0,Math.PI/2]}><cylinderGeometry args={[1.85,1.85,.7,24]}/>{mat('class-resistor',c)}</mesh>)}{[-1,1].map(x=><mesh key={x} position={[x*6,0,0]} rotation={[0,0,Math.PI/2]}><cylinderGeometry args={[.25,.25,4,12]}/>{mat('class-resistor','#b4bec6',.8)}</mesh>)}</group>)}
  {lead('class-switch-d2',[header('D2',[-70,10,-70]),[-20,40,-45],[32,20,-10],[32,10,-3]],'#d9b05a')}
  {lead('class-switch-d9',[header('D9',[-70,10,-70]),[-5,37,-80],[49,17,-30],[49,12,-18]],'#6398c7')}
