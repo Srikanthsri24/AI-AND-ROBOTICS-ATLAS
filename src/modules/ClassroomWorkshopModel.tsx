@@ -9,7 +9,7 @@ import{Shape,Path}from'three';
 import UnoParts from'./SoapDispenserUno';
 import Sonar from'./FloodSonarParts';
 import{classroomProgress,classroomContact,type ClassroomWorkshop}from'../data/classroom-workshop-runtime';
-import{classroomTargetCm,classroomButtonTravel,classroomRoverPose,classroomPulse}from'../data/classroom-workshop-motion';
+import{classroomTargetYaw,classroomTargetCm,classroomButtonTravel,classroomRoverPose,classroomPulse}from'../data/classroom-workshop-motion';
 const Uno=memo(UnoParts);
 type P=[number,number,number];const font=new URL('./fonts/NotoSans-Regular.ttf',document.baseURI).href;
 export default function ClassroomWorkshopModel({state,selected,choose,cutaway=false}:{state:ClassroomWorkshop;selected:string;choose:(id:string)=>void;cutaway?:boolean}){
@@ -40,7 +40,7 @@ export default function ClassroomWorkshopModel({state,selected,choose,cutaway=fa
  <group name="class-sonar-placement" position={[0,45,-300]}><Sonar selected={selected} select={choose} partPrefix="cr-" cpuGlyphs/></group>
  <CircuitParts assembly={assembly} bench="range" selected={selected} choose={choose} cutaway={cutaway}/>
  {part('class-ruler',<>{box('class-ruler','class-metric-rule',[65,.5,23.18],[18,1,620],'#d4c4a2')}{Array.from({length:61},(_,i)=><group key={i} position={[65,1.1,-286.82+i*10]}>{box('class-ruler','class-rule-tick-'+i,[0,0,0],[i%5===0?15:8,.15,.5],'#5d5363')}{[0,25,60].includes(i)&&text(i+' cm',[18,0,0],5,40,true,'#5d4567')}</group>)}</>)}
- {part('class-target',<group name="class-target-placement" position={[0,0,-286.82+target*10]}>{box('class-target','class-target-card',[0,49,1],[90,90,2],'#e0d2b4')}{box('class-target','class-target-foot',[0,2,15],[100,4,35],'#6e7181',.4)}<group rotation={[0,Math.PI,0]}>{text(target.toFixed(1)+' cm',[0,78,.1],7,85,false,'#56485d')}</group>{text(target.toFixed(1)+' cm',[0,78,2.1],7,85,false,'#56485d')}</group>)}
+ {part('class-target',<group name="class-target-placement" rotation={[0,classroomTargetYaw(state),0]} position={[0,0,-286.82+target*10]}>{box('class-target','class-target-card',[0,49,1],[90,90,2],'#e0d2b4')}{box('class-target','class-target-foot',[0,2,15],[100,4,35],'#6e7181',.4)}<group rotation={[0,Math.PI,0]}>{text(target.toFixed(1)+' cm',[0,78,.1],7,85,false,'#56485d')}</group>{text(target.toFixed(1)+' cm',[0,78,2.1],7,85,false,'#56485d')}</group>)}
  {pulse&&part('class-pulse',<mesh name="class-sound-marker" position={[0,45,-286.82+pulse.distanceCm*10]}><sphereGeometry args={[5,24,16]}/>{mat('class-pulse',pulse.returning?'#b38cce':'#79b9ca')}</mesh>)}
  </>}
  {t.id==='route'&&<>

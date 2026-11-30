@@ -17,3 +17,28 @@ test('USB pose lifts clear before axial insertion and commits without a pose jum
 
 test('assembly enforces station placement, dependency order, power-off, and completion before supply',()=>{let s=r.classroomInitial();assert.equal(r.classroomAssemble(s,'switch-board').motion,null);s=r.classroomAdvance(r.classroomMount(s,'switch'),1800);assert.equal(r.classroomUsb(s,'switch').motion,null);assert.equal(r.classroomAssemble(s,'switch-led').motion,null);const moving=r.classroomAssemble(s,'switch-board');assert.equal(r.classroomAdvance(moving,1799).assembled.length,0);assert.equal(r.classroomAdvance(r.classroomCancel(moving),5000).assembled.length,0);s=r.classroomAdvance(moving,1800);assert.deepEqual(s.assembled,['switch-board']);assert.equal(r.classroomAssemble({...s,powered:['switch']},'switch-button').motion,null);assert.throws(()=>r.classroomAssemble(s,'other'),RangeError);});
 test('assembly preview, component lowering and sequential wire ends preserve fitted poses on commit',()=>{let s=r.classroomAdvance(r.classroomMount(r.classroomInitial(),'switch'),1800);let poses=assembly.classAssemblyPoses(s);assert.equal(poses['switch-board'].visible,true);assert.equal(poses['switch-board'].lift,35);assert.equal(poses['switch-led'].visible,false);for(const step of assembly.classAssemblySteps.filter(p=>p.station==='switch')){const start=r.classroomAssemble(s,step.id),ms=start.motion.durationUs/1000;if(step.kind==='wire'){const half=assembly.classAssemblyPoses(r.classroomAdvance(start,ms/2))[step.id];assert.equal(half.from,0);assert.equal(half.to,70);}s=r.classroomAdvance(start,ms);const fitted=assembly.classAssemblyPoses(s)[step.id];assert.deepEqual(fitted,{visible:true,lift:0,from:0,to:0});}assert.equal(assembly.classAssemblyReady(s,'switch'),true);assert.equal(assembly.classAssemblyReady(s,'range'),false);});
+
+test('edge-on trial rotates the actual target pose, records only on measurement and recovers face-on',()=>{
+ let s=ready(),turn=r.classroomTargetFacing(s,true);
+ assert.equal(turn.motion.kind,'target-facing');
+ assert.equal(m.classroomTargetYaw(turn),0);
+ const half=r.classroomAdvance(turn,900);
+ assert.ok(Math.abs(m.classroomTargetYaw(half)-Math.PI/4)<1e-12);
+ assert.equal(half.readings.length,0);
+ assert.equal(r.classroomAdvance(r.classroomPause(half),5000).clockUs,half.clockUs);
+ assert.equal(m.classroomTargetYaw(r.classroomCancel(half)),0);
+ s=r.classroomAdvance(turn,1800);
+ assert.equal(s.targetEdgeOn,true);
+ assert.equal(m.classroomTargetYaw(s),Math.PI/2);
+ assert.equal(s.readings.length,0);
+ const measuring=r.classroomMeasure(s);
+ assert.equal(measuring.motion.noEcho,true);
+ s=r.classroomAdvance(measuring,3000);
+ assert.equal(s.readings.at(-1).display,'No echo');
+ assert.equal(s.seenRanges.length,0);
+ s=r.classroomAdvance(r.classroomTargetFacing(s,false),1800);
+ s=r.classroomAdvance(r.classroomMeasure(s),3000);
+ assert.equal(s.readings.at(-1).display,'25.0 cm');
+ assert.deepEqual(s.seenRanges,[25]);
+ assert.equal(r.classroomTargetFacing(r.classroomInitial(),true).motion,null);
+});

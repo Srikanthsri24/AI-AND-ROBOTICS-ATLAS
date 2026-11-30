@@ -8,12 +8,13 @@ export type ClassroomMotion=
  |{kind:'usb';station:'switch'|'range';startUs:number;durationUs:number}
  |{kind:'mount';station:ClassroomStation;startUs:number;durationUs:number}
  |{kind:'switch';closed:boolean;startUs:number;durationUs:number}
+ |{kind:'target-facing';edgeOn:boolean;from:number;startUs:number;durationUs:number}
  |{kind:'target';cm:25|60;from:number;startUs:number;durationUs:number}
  |{kind:'measure';distance:number;noEcho:boolean;startUs:number;durationUs:number}
  |{kind:'route';command:ClassroomCommand;from:ClassroomRover;to:ClassroomRover;startRoll:number;startUs:number;durationUs:number};
 export type ClassroomReading={distance:number;pulseUs:number;display:string};
-export type ClassroomWorkshop={clockUs:number;fitted:ClassroomStation[];powered:('switch'|'range')[];assembled:string[];motion:ClassroomMotion|null;paused:boolean;closed:boolean;targetCm:number;rover:ClassroomRover;wheelRoll:number;commands:ClassroomCommand[];readings:ClassroomReading[];seenSwitch:boolean[];seenRanges:number[];routeCompleted:boolean;notice:string};
-export const classroomInitial=():ClassroomWorkshop=>({clockUs:0,fitted:[],powered:[],assembled:[],motion:null,paused:false,closed:false,targetCm:25,rover:{row:0,col:0,direction:0},wheelRoll:0,commands:[],readings:[],seenSwitch:[],seenRanges:[],routeCompleted:false,notice:'Place the three prepared station kits. Electronic stations are USB-powered teaching references; the route chassis stays unpowered.'});
+export type ClassroomWorkshop={clockUs:number;fitted:ClassroomStation[];powered:('switch'|'range')[];assembled:string[];motion:ClassroomMotion|null;paused:boolean;closed:boolean;targetCm:number;targetEdgeOn:boolean;rover:ClassroomRover;wheelRoll:number;commands:ClassroomCommand[];readings:ClassroomReading[];seenSwitch:boolean[];seenRanges:number[];routeCompleted:boolean;notice:string};
+export const classroomInitial=():ClassroomWorkshop=>({clockUs:0,fitted:[],powered:[],assembled:[],motion:null,paused:false,closed:false,targetCm:25,targetEdgeOn:false,rover:{row:0,col:0,direction:0},wheelRoll:0,commands:[],readings:[],seenSwitch:[],seenRanges:[],routeCompleted:false,notice:'Place the three prepared station kits. Electronic stations are USB-powered teaching references; the route chassis stays unpowered.'});
 export const classroomProgress=(s:ClassroomWorkshop)=>s.motion?Math.max(0,Math.min(1,(s.clockUs-s.motion.startUs)/s.motion.durationUs)):0;
 export function classroomContact(s:ClassroomWorkshop){if(s.motion?.kind!=='switch')return s.closed;const p=classroomProgress(s);return s.motion.closed?p>=.6:p<.4;}
 export const classroomSwitchOutput=(closed:boolean)=>({d2:closed?'LOW':'HIGH',d9:closed?'HIGH':'LOW',led:closed});
@@ -57,9 +58,13 @@ export function classroomTarget(s:ClassroomWorkshop,cm:25|60):ClassroomWorkshop{
  const guard=blocked(s,'range',false);if(guard)return guard;
  return{...s,paused:false,motion:{kind:'target',cm,from:s.targetCm,startUs:s.clockUs,durationUs:2000000},notice:'Move the flat target to '+cm+' cm from the transducer face.'};
 }
+export function classroomTargetFacing(s:ClassroomWorkshop,edgeOn:boolean):ClassroomWorkshop{
+ const guard=blocked(s,'range',false);if(guard)return guard;
+ return{...s,paused:false,motion:{kind:'target-facing',edgeOn,from:s.targetEdgeOn?Math.PI/2:0,startUs:s.clockUs,durationUs:1800000},notice:edgeOn?'Turn the card edge-on. This reference trial models a missing return; actual echoes depend on the room, target and sensor.':'Turn the broad card face toward the transducers, then measure again.'};
+}
 export function classroomMeasure(s:ClassroomWorkshop,noEcho=false):ClassroomWorkshop{
  const guard=blocked(s,'range');if(guard)return guard;
- return{...s,paused:false,motion:{kind:'measure',distance:s.targetCm,noEcho,startUs:s.clockUs,durationUs:3000000},notice:'Send a 10 µs trigger and measure the return pulse. The visible sound marker is deliberately slowed; it is not sound-speed motion.'};
+ return{...s,paused:false,motion:{kind:'measure',distance:s.targetCm,noEcho:noEcho||s.targetEdgeOn,startUs:s.clockUs,durationUs:3000000},notice:'Send a 10 µs trigger and measure the return pulse. The visible sound marker is deliberately slowed; it is not sound-speed motion.'};
 }
 export function classroomRoute(s:ClassroomWorkshop,command:ClassroomCommand):ClassroomWorkshop{
  if(!['left','right','forward'].includes(command))throw new RangeError('Unknown route command');
@@ -85,6 +90,7 @@ export function classroomAdvance(s:ClassroomWorkshop,ms:number):ClassroomWorksho
  if(op.kind==='usb')return{...next,powered:[...s.powered,op.station],notice:'Prepared USB supply connected to the '+op.station+' Uno. Its reference sketch can now run.'};
  if(op.kind==='mount')return{...next,fitted:[...s.fitted,op.station],notice:'Prepared '+op.station+' station placed. Inspect its actual components.'};
  if(op.kind==='switch')return{...next,closed:op.closed,seenSwitch:s.seenSwitch.includes(op.closed)?s.seenSwitch:[...s.seenSwitch,op.closed],notice:op.closed?'Contact closed → D2 LOW → D9 HIGH → LED on.':'Contact open → pull-up makes D2 HIGH → D9 LOW → LED off.'};
+ if(op.kind==='target-facing')return{...next,targetEdgeOn:op.edgeOn,notice:op.edgeOn?'Card edge-on: take a new reading to observe the reference timeout. No new reading has been recorded yet.':'Card faces the sensor again. Take a new reading to check recovery.'};
  if(op.kind==='target')return{...next,targetCm:op.cm,notice:'Target aligned at '+op.cm+' cm. Now take a reading; moving the target alone does not record one.'};
  if(op.kind==='measure'){const r=classroomRangeReading(op.distance,op.noEcho);return{...next,readings:[...s.readings,r].slice(-20),seenRanges:r.pulseUs>0&&!s.seenRanges.includes(op.distance)?[...s.seenRanges,op.distance]:s.seenRanges,notice:r.display+' · '+(r.pulseUs?r.pulseUs+' µs return pulse. The distance is half the round trip.':'Timeout produced no distance; it did not mean zero centimetres.')};}
  return{...next,rover:op.to,routeCompleted:s.routeCompleted||(op.to.row===2&&op.to.col===3),wheelRoll:op.startRoll+(op.command==='forward'?120/18.9:0),commands:[...s.commands,op.command],notice:op.to.row===2&&op.to.col===3?'Goal reached by manual commands. Explain why the blocked cell was avoided.':'Chassis placed at row '+(op.to.row+1)+', column '+(op.to.col+1)+'.'};
@@ -98,6 +104,6 @@ export function classroomReport(s:ClassroomWorkshop,notes:ClassroomNotes){return
  scope:'Local classroom reference activity. These records describe browser actions and learner notes, not a certified laboratory or graded assessment.',
  completed:classroomEvidence(s),
  assembly:{completedSteps:[...s.assembled],switchReady:classAssemblyReady(s,'switch'),rangeReady:classAssemblyReady(s,'range')},
- observations:{switchStates:[...s.seenSwitch],successfulDistancesCm:[...s.seenRanges],recentRangeReadings:s.readings.map(r=>({...r})),routeCommands:[...s.commands],routeGoalReached:s.routeCompleted,currentRoute:{...s.rover}},
+ observations:{targetEdgeOn:s.targetEdgeOn,switchStates:[...s.seenSwitch],successfulDistancesCm:[...s.seenRanges],recentRangeReadings:s.readings.map(r=>({...r})),routeCommands:[...s.commands],routeGoalReached:s.routeCompleted,currentRoute:{...s.rover}},
  notes:Object.fromEntries(classroomStations.map(id=>[id,{...notes[id]}]))
 };}
