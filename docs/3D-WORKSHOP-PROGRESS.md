@@ -3087,3 +3087,13 @@ The SEN0192 model now follows the actual gold-patch project photo rather than th
 Still private/unregistered. Uno/PN532/sonar integration, physical mounts and wires, target trials, assembly walkthrough and complete learner UI remain pending. Counts remain 90/150 Phase 1, 60 remaining; Phase 2 remains 61 unpublished. QA: `docs/qa/detection-bench-workshop.json`.
 
 Detection checkpoint full strict TypeScript check also passes. The original public app and completed workshop count remain unchanged.
+
+### Detection radar mount checkpoint (private, 2026-11-30)
+
+Added a raised base with real lower-nut insertion space, four feet, two drilled L supports, four hollow sleeves and individually inspectable reference screws/washers/open nuts. Five guarded assembly actions fit supports and base fasteners, seat sleeves/carrier, then insert front screws and advance rear nuts. Hardware is introduced at the appropriate action instead of leaving screw heads in the approaching board’s path.
+
+Native geometry verifies actual face contact through both clamp stacks, real bores, correct screw protrusion, foot/base/work-plane contact, rear-module clearance and more than 14 mm of socket clearance above the base. The mounted metal contact tips match cable targets. All five real interface actions and all 29 new physical owners pass clicking/highlighting/visible labels at their exposed stage. Mounted render visually reviewed. Nine tests and focused TypeScript pass; full project check is running. Geometry remains an authored reference, not a production bracket specification.
+
+Workshop remains unregistered pending Uno/PN532/sonar, cable/power integration, trial zones and full learner/demo verification. Progress remains 90/150 Phase 1, with 60 Phase 1 and 61 unpublished Phase 2 guides remaining.
+
+Radar mount checkpoint: full strict TypeScript also passes.

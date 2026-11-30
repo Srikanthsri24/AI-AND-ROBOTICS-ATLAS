@@ -1,9 +1,9 @@
 {
   "project": "directory-44",
-  "status": "in-progress-private-controller-and-radar-component-verified",
+  "status": "in-progress-private-radar-mount-verified",
   "publishedWorkshop": false,
   "scope": "Three separate Uno stations: SEN0192 motion-edge counter, HC-SR04 timed range and Adafruit PN532 classroom tag identity. The previous public demo remains in use until the complete new workshop is verified.",
-  "verifiedTests": 7,
+  "verifiedTests": 9,
   "verified": [
     "Reference runtime preserves the actual sketch ten-microsecond trigger, integer echo conversion, one-second report-start windows, reader initialization latch, missing/invalid echoes and distinct example tag identifiers.",
     "Executed the unchanged downloadable detection_bench.ino under compiled reference Arduino/PN532 adapters. Serial rows, report completion times and uint16 interrupt counters agree for six input scenarios with both successful and failed reader initialization. Interrupts inside the trigger, echo wait and RFID wait enter the next report, not the prior snapshot.",
@@ -13,7 +13,13 @@
     "All 25 actual component owners pass real pointer clicking, material highlighting, matching triangle surface anchor and visibly rendered labels, including rear circuitry and internal socket contacts.",
     "Actual red/yellow lens emissions respond independently to power and reference signal-low state. A signal-low reference without power emits no light. The complete component render was visually compared with the existing project photo.",
     "Focused strict TypeScript checks pass for the runtime, radar model and private fixture.",
-    "Full strict TypeScript project check passes for this checkpoint. The workshop remains unregistered, with no production deployment."
+    "Full strict TypeScript project check passes for this checkpoint. The workshop remains unregistered, with no production deployment.",
+    "Added a project-specific raised base, four feet, two drilled L supports, four hollow insulating sleeves and individually inspectable screws, washers and open nuts. The two lower nuts have insertion clearance above the work plane rather than moving through a table.",
+    "Five ordered unpowered fitting actions seat supports, fasten the base, place sleeves, seat the carrier and insert its screws/nuts. Hardware appears at its fitting stage so a carrier cannot pass through waiting screw heads. A reference thread-advance rotation begins only after each nut reaches its screw.",
+    "Native rendered-geometry checks verify actual PCB/sleeve/support/washer/head/nut face contacts, open real bores and screw ends extending beyond the nuts. Four feet meet the base and work plane. The rear module clears its support and the lower socket has more than 14 mm vertical clearance above the base.",
+    "The transformed three actual radar contact tips agree with their mounted cable targets. Native UI completes all five fitting actions and checks an approaching base nut remains above the work plane.",
+    "All 29 mounting owners pass actual clicking, material highlight, matching surface anchor and visibly rendered labels. Sleeves are inspected at their exposed fitting stage before the carrier covers them. The mounted radar was visually reviewed.",
+    "Nine focused controller/mount tests and strict focused TypeScript pass. Full strict project TypeScript check also passes."
   ],
   "sources": {
     "manifest": "asset-sources/detection-bench/sources.json",
@@ -29,17 +35,20 @@
     "Radar/sonar/RFID adapters are deterministic teaching inputs, not calibration or field/driver simulation. Radar low duration follows the manufacturer description; the 750 ms repeated pulse period is authored.",
     "RFID example identities and 18 ms reference response are fixtures. The compiled sketch check does not execute the real Adafruit library or emulate RF protocol timing.",
     "Published carrier dimensions are used, while mounting centres, component/module footprints, heights, feed traces and reference label are authored estimates rather than manufacturer CAD.",
-    "The driver exposes only a recent 200-row browser trace; the original Uno sketch writes serial output and does not store a CSV file."
+    "The driver exposes only a recent 200-row browser trace; the original Uno sketch writes serial output and does not store a CSV file.",
+    "Mount geometry and reference M3 hardware are authored teaching dimensions fitted to the authored carrier-hole locations. They are not a tested manufactured bracket, torque prescription or production fit specification."
   ],
   "remaining": [
     "Detailed Uno/PN532 stack and HC-SR04 station integration with project-correct D3/D5/D6 labels.",
-    "Radar bracket/fasteners and mating cable, shared breadboard power distribution, sonar wires and USB programming connection.",
+    "Mating radar cable, shared breadboard power distribution, sonar wires and USB programming connection. Radar support/fasteners are now verified separately.",
     "Three distinct target zones, animated assembly and actual moving/echo/tag demonstrations with clear labels and explanations.",
     "Final learner layout, captioned lesson, all six public stages, mobile/runtime/build verification before registration."
   ],
   "reproduce": [
     "node --test tests/detection-bench-*.test.mjs",
     "node scripts/inspect-detection-radar.cjs",
-    "node_modules/.bin/tsc -b"
+    "node_modules/.bin/tsc -b",
+    "node --test tests/detection-radar-mount.test.mjs",
+    "node scripts/inspect-detection-radar-mount.cjs"
   ]
 }
