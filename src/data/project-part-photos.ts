@@ -291,6 +291,7 @@ const photos: Record<string, Photo[]> = {
   '6 V geared DC motors and wheels': [catalog('motor','TT geared DC motor',3777),catalog('wheel','TT motor wheel',3757)],
   'Chassis and caster': [catalog('chassis','Example two-wheel chassis kit',3244)],
   'Switched 4×AA holder': [catalog('battery','Switched 4×AA battery holder',830)],
+  'Mini breadboards and jumper wires': [{reference:true,path:'./images/project-parts/pick-mini-reference.png',label:'170-contact mini breadboard example · use two separate boards'},catalog('jumpers','Jumper wires',266)],
   'Breadboard and jumper wires': [catalog('breadboard','Solderless breadboard',65),catalog('jumpers','Jumper wires',266)],
   'LED and 330 Ω resistor': [atlas('components-20','Red LED example',299),atlas('components-01','Axial resistor example',2780)],
   '330 Ω series resistor': [atlas('components-01','Axial resistor package example',2780)],

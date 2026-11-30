@@ -1,3 +1,11 @@
+// Logic-power wiring: use the second mini breadboard as a distribution strip.
+// Uno 5 V -> one hole of the marked five-contact strip.
+// Driver VCC and MPU-6050 VIN -> two OTHER holes of that SAME connected strip.
+// Use one plug in the Uno 5 V socket; do not stack plugs or join motor VM here.
+// Uno GND-P1 -> driver GND. Uno GND-D -> pad ground strip -> IMU/button return.
+// AA negative -> driver GND2 directly; switched AA positive -> VM only.
+// Disconnect USB and remove the AA cells before changing any wiring.
+
 #include <Wire.h>
 #include <math.h>
 

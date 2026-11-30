@@ -59,10 +59,21 @@ Per-wire curve caching preserves settled geometry while the current conductor ch
 
 Complete mechanical assembly, stopped-supply stand removal, floor motion, supply insertion, all-important-surface coverage and the final compiled/public guide checks remain pending. The workshop is still unregistered; completed totals remain 99 / 150.
 
-### Power-distribution fit issue found during assembly review
+### Power-distribution fit issue found at checkpoint 05eb13f (corrected below)
 
 The present prepared rig still routes both `vcc.from` and `t-vin.uno` to the single Uno 5 V socket. Electrical intent (one 5 V supply feeding two loads) is correct, but two standard plugs cannot occupy that one socket. This is a known pre-release physical defect, not evidence of a fitted connection. Add a real distribution/splice component with separate accessible contacts, update both geometry and instructions/parts, and verify connector occupancy before release. The current animation checks do not validate that duplicated contact. Keep this workshop private until corrected.
 
 Current wiring verification: focused strict TypeScript passes. Six assembly/geometry tests pass, including all-step gating, fixed solder tails, sequential plug insertion, prepared tether length/endpoint checks throughout insertion, the earlier 75 posed routes and joint clearance. Native `inspect-gesture-rover-assembly.cjs` passes every one of the 33 steps at 1450 px and 390 px, checking actual intermediate/end motion, curve/connector changes, both caps, power/Next gates, prepared-rig return, page errors and overflow. Pad-local and whole-tether renders were visually reviewed. Read-only inventory audit confirms 99 registered/rendered Phase 1 workshops, 51 awaiting, and 61 unpublished Phase 2 guides. No release registration or cloud deployment occurred.
 
 The prepared operating-rig desktop live-steering regression also passes: twelve representative actual surfaces can be clicked/highlighted with visible labels; the controller calibrates, and Forward → Right → Diagonal → Reverse commands remain valid while Enable is held. Releasing Enable after focus changes stops drive. This targeted regression does not replace the final full release workflow.
+
+
+## Separate 5 V distribution contacts (current)
+
+Corrected the duplicate Uno 5 V socket occupancy. A second 170-contact mini breadboard is mounted on the clear front-left chassis area. One Uno 5 V lead uses the first contact of its marked upper five-hole strip. Driver VCC uses another contact and the IMU VIN tether uses a third, all on that same electrically common strip. The lower marked strip is explicitly unused; motor VM is not connected to either strip. The new feed uses a male plug at both Uno and breadboard ends; the driver and IMU leads keep their appropriate end types. No two leads are stacked in one source socket.
+
+Updated the guide parts quantity, assembly/wiring text, matching mini-breadboard image reference and downloadable sketch wiring comments. Firmware logic is unchanged. The electrical sequence now has 35 steps (nine component placements, nineteen local leads, clamp opening, five tether leads and clamp closure). Source-based source/target endpoint checks prove one Uno 5 V plug and distinct strip holes. All external lead-contact centres are separated by at least 2.3 mm in the assembled pose; this is a point-spacing bound, not proof of full connector-envelope/component collision clearance.
+
+Focused strict TypeScript passes for the rig and updated guide/photo data. Seven assembly/geometry tests pass; the stronger contact-spacing check also passes separately. Native desktop and phone workflows pass all 35 actual placement/wiring/cap motions and gates, including the new distribution board and feed. Complete mechanical assembly, full rendered fits, local-lead length preservation, supply insertion, stand/floor handoff and final release verification remain pending. Keep the workshop private and excluded from completed counts.
+
+The targeted desktop operating regression additionally verifies actual-surface clicking, material highlights and visible labels on the new distribution board and Uno feed, alongside twelve existing representative groups. Live held-Enable steering and release after focus changes pass. The full bench render with the added distribution board was visually reviewed. This remains a private source checkpoint, not a workshop release or deployment.

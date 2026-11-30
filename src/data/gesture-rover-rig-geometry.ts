@@ -5,7 +5,7 @@ import {mpuPin,type mpuPrimaryNames} from './mpu6050-board';
 import {carMiniHole} from './bluetooth-mini-breadboard';
 import {gesturePadOrientation} from './gesture-rover-pad-pose';
 export type GP=[number,number,number];
-export const gestureRig={car:[95,20,0] as GP,pad:[-190,78,0] as GP,uno:[-36,52,0] as GP,driver:[38,52,15] as GP,imu:[0,14.2,-20] as GP,mini:[0,10,24] as GP,aa:[28,43,-62] as GP,bank:[28,43,73] as GP};
+export const gestureRig={car:[95,20,0] as GP,pad:[-190,78,0] as GP,uno:[-36,52,0] as GP,driver:[38,52,15] as GP,imu:[0,14.2,-20] as GP,mini:[0,10,24] as GP,distribution:[-42,42.5,72] as GP,aa:[28,43,-62] as GP,bank:[28,43,73] as GP};
 export const gesturePadJoint={ballRadius:5,socketInner:5.1,socketOuter:6,postTop:72,neckBottom:68,neckTop:73.2,neckRadius:1.2};
 const v=(p:readonly number[])=>new Vector3(p[0],p[1],p[2]),tuple=(p:Vector3)=>p.toArray() as GP;
 export const gestureRoverPoint=(p:GP):GP=>tuple(v(p).add(v(gestureRig.car)));
@@ -13,11 +13,13 @@ export const gestureUnoPoint=(pin:string):GP=>tuple(v(unoR3HeaderPoint(pin)).mul
 export const gestureDriverPoint=(pin:string):GP=>tuple(v(bluetoothHeaderPoint('tb6612',pin)).multiplyScalar(1/.03).add(v(gestureRig.driver)));
 export const gestureImuPoint=(pin:typeof mpuPrimaryNames[number]):GP=>tuple(v(mpuPin(pin)).add(v(gestureRig.imu)));
 export const gestureMiniPoint=(column:number,bank:-1|1,row:number):GP=>tuple(v(carMiniHole(column,bank,row)).multiplyScalar(50).add(v(gestureRig.mini)));
+export const gestureDistributionPoint=(row:number):GP=>tuple(v(carMiniHole(0,-1,row)).multiplyScalar(50).add(v(gestureRig.distribution)));
 export const gesturePadPoint=(p:GP,pitch:number,roll:number):GP=>tuple(v(p).applyQuaternion(gesturePadOrientation(pitch,roll)).add(v(gestureRig.pad)));
 export const gesturePadNormal=(pitch:number,roll:number)=>new Vector3(0,1,0).applyQuaternion(gesturePadOrientation(pitch,roll));
 export interface GestureLead {id:string;label:string;color:string;from:GP;to:GP;space:'rover'|'pad';height:number;why:string}
 export const gestureLocalLeads:GestureLead[]=[
- ...[['vcc','5V','VCC','#c75f70'],['gnd','GND-P1','GND','#3b4355'],['pwma','D5','PWMA','#cda553'],['pwmb','D6','PWMB','#cc9f65'],['ain1','D4','AIN1','#6397c6'],['ain2','D7','AIN2','#7fabc8'],['bin1','D8','BIN1','#7aa48c'],['bin2','D11','BIN2','#96bda4'],['stby','D12','STBY','#ad82ca']].map(([id,u,d,color],i)=>({id,label:u+' to '+d,color,from:gestureUnoPoint(u),to:gestureDriverPoint(d),space:'rover' as const,height:72+i*2,why:id==='stby'?'D12 LOW disables both H bridges. The sketch raises it only for a drive command.':id==='gnd'?'Uno and driver share a signal reference. Motor return bypasses the small breadboard.':id==='vcc'?'Uno 5 V supplies driver logic VCC; it is separate from VM.':'The published sketch sets this driver input; PWM pins use value 105 while driving.'})),
+ {id:'logic-feed',label:'Uno 5 V to distribution strip',color:'#cb6575',from:gestureUnoPoint('5V'),to:gestureDistributionPoint(0),space:'rover',height:88,why:'One plug occupies the Uno 5 V socket. A separate five-contact strip distributes logic power to driver VCC and IMU VIN. Motor VM never connects to this strip.'},
+ ...[['vcc','5V','VCC','#c75f70'],['gnd','GND-P1','GND','#3b4355'],['pwma','D5','PWMA','#cda553'],['pwmb','D6','PWMB','#cc9f65'],['ain1','D4','AIN1','#6397c6'],['ain2','D7','AIN2','#7fabc8'],['bin1','D8','BIN1','#7aa48c'],['bin2','D11','BIN2','#96bda4'],['stby','D12','STBY','#ad82ca']].map(([id,u,d,color],i)=>({id,label:(id==='vcc'?'5 V distribution strip':u)+' to '+d,color,from:id==='vcc'?gestureDistributionPoint(1):gestureUnoPoint(u),to:gestureDriverPoint(d),space:'rover' as const,height:72+i*2,why:id==='stby'?'D12 LOW disables both H bridges. The sketch raises it only for a drive command.':id==='gnd'?'Uno and driver share a signal reference. Motor return bypasses the small breadboard.':id==='vcc'?'Uno 5 V supplies driver logic VCC; it is separate from VM.':'The published sketch sets this driver input; PWM pins use value 105 while driving.'})),
  ...[['a01','A01',-1,-3.5,'#b15d64'],['a02','A02',-1,3.5,'#4b5061'],['b01','B01',1,-3.5,'#bf7865'],['b02','B02',1,3.5,'#4b5061']].map(([id,pin,side,offset],i)=>({id:String(id),label:String(pin)+' to '+(Number(side)<0?'left':'right')+' motor',color:i%2?'#4b5061':'#bc7568',from:gestureDriverPoint(String(pin)),to:[Number(side)*65+Number(offset),29,-13.25] as GP,space:'rover' as const,height:76+i*3,why:'Each motor has two independent output leads. Check wheel direction with the wheels raised; isolate both supplies before swapping a pair.'})),
  {id:'vm',label:'Switched AA positive to VM',color:'#cf626e',from:[63.2,52,-63],to:gestureDriverPoint('VM'),space:'rover',height:68,why:'The switched nominal 6 V feed powers motors only. Never join it to Uno 5 V.'},
  {id:'aa-return',label:'AA negative to driver GND2',color:'#3b4355',from:[-4.7,50,-85],to:gestureDriverPoint('GND2'),space:'rover',height:65,why:'A direct return keeps motor current out of the pad breadboard; driver grounds share the Uno reference.'},
@@ -27,7 +29,7 @@ export const gestureLocalLeads:GestureLead[]=[
 ];
 export interface GestureTether {id:string;label:string;color:string;pad:GP;uno:GP;why:string}
 export const gestureTethers:GestureTether[]=[
- {id:'t-vin',label:'Uno 5 V to IMU VIN',color:'#c65f6d',pad:gestureImuPoint('VIN'),uno:gestureUnoPoint('5V'),why:'The matched Adafruit breakout regulates VIN for the sensor.'},
+ {id:'t-vin',label:'5 V distribution strip to IMU VIN',color:'#c65f6d',pad:gestureImuPoint('VIN'),uno:gestureDistributionPoint(2),why:'The matched Adafruit breakout regulates VIN for the sensor.'},
  {id:'t-gnd',label:'Uno GND-D to pad ground strip',color:'#3d4357',pad:gestureMiniPoint(16,1,0),uno:gestureUnoPoint('GND-D'),why:'Common low-current reference for the IMU and Enable button.'},
  {id:'t-sda',label:'Uno A4 to IMU SDA',color:'#679ec2',pad:gestureImuPoint('SDA'),uno:gestureUnoPoint('A4'),why:'I2C data carries the six accelerometer register bytes; the gyro is not read.'},
  {id:'t-scl',label:'Uno A5 to IMU SCL',color:'#b6a05e',pad:gestureImuPoint('SCL'),uno:gestureUnoPoint('A5'),why:'I2C clock for address 0x68 and the explicit +/-2 g configuration.'},
