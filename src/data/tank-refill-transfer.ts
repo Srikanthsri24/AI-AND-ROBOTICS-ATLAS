@@ -15,3 +15,6 @@ export function refillTransferStep(previous:RefillTransferState,dtMs:number,inpu
  const moved=motorRunning&&!input.blocked?Math.min(input.flowMlPerSecond*dtMs/1000,previous.sourceMl,refillCapacityMl-previous.targetMl):0;
  return{clock,logicClock,sourceMl:previous.sourceMl-moved,targetMl:previous.targetMl+moved,phase:previous.phase+(motorRunning?dtMs/1000*Math.PI*2:0),controller,motorRunning,transferredMl:previous.transferredMl+moved};
 }
+
+/** Pouring/draining adds or removes source water without rebooting the controller. */
+export function refillTransferPourSource(previous:RefillTransferState,percent:number):RefillTransferState{if(!Number.isFinite(percent)||percent<0||percent>100)throw new RangeError('Source quantity must be 0–100 percent');return{...previous,sourceMl:refillCapacityMl*percent/100};}

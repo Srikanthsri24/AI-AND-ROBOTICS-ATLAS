@@ -184,3 +184,16 @@ The transfer state now separates overall trial time from firmware uptime. USB po
 `inspect-refill-transfer.cjs` passes desktop/phone: actual D9-high/SIG indicator with load off and zero motor/flow, volume conservation, rendered tank levels, actual rotor phase, stream height/endpoints and representative inlet/outlet pulse positions, direct stream selection/highlight/label, continued filling above the lower mark and stopped phase/water/flow at the upper mark. Blocked-tube no-water rotation, clearing blockage, barrel stop/restart while D9 stays requested and USB shutdown all pass. Reads occur after module imports and the inspection snapshot is also published on scene commit, avoiding stale test snapshots across asynchronous loads. No page errors or horizontal overflow. The manual pump regression passes desktop/phone actual fits, selected parts, moving roller label anchor and pause/manual-water behaviour. Working desktop render reviewed.
 
 Full assembly/instructions, further source-low and latched fault/reset runtime trials, camera/presentation review and production release verification remain pending. Directory-54 stays private and unregistered;100/150 completed.
+
+
+## Source-low, stuck-sensor, reset and focused-view checkpoint
+
+Added a40%-source/20%-receiving preset so the source reserve interrupts filling in the receiving tank’s middle range. Replenishing/emptying the source uses a pure water-adjustment operation that preserves controller memory, clocks, rotor phase and transferred history. New trials intentionally restart the controller; within a trial, source adjustment does not clear a latched fault.
+
+A held-wet upper input is an explicit sensor-fault override, not a change to tank water. Actual lower/source bits remain derived from their visible water. Readouts and trial inputs use the same effective mask. Restore valid readings, allow settling and send R with a wet source and stopped command to clear a lock; resetting while conflict remains or the source is dry is rejected by the unchanged sketch reference. Fault readouts now use student-facing descriptions.
+
+Added Pump & tanks framing based on actual tank/pump/hose bounds, selected automatically on trial entry. Whole bench remains available. Desktop/phone bounds checks prove the main tank/pump extents stay in view; both focused renders were reviewed.
+
+Eight transfer tests and focused strict TypeScript pass, including water adjustment preserving state/validation. `inspect-refill-faults.cjs` passes desktop/phone source-low stop before the upper mark, source-low serial report, middle-level retained demand resuming after replenishment without reboot, upper-held-wet lock while visible receiving water is below the low mark, conflict reset rejection, persistent lock after restoring upper input, dry-source reset rejection and valid-source R recovery. Desktop additionally runs the full unaccelerated45-second simulated blocked-flow interval, confirms timeout remains latched after clearing blockage, then recovers via R. No page errors or horizontal overflow. The timeout trial has a180-second wall-clock watchdog for future runs.
+
+Remaining: full assembly instructions/animation, final presentation/coverage review and production release verification. Directory-54 remains private and unregistered;100/150 completed.
