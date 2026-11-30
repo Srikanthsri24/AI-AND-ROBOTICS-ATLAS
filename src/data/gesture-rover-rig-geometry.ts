@@ -20,7 +20,7 @@ export interface GestureLead {id:string;label:string;color:string;from:GP;to:GP;
 export const gestureLocalLeads:GestureLead[]=[
  {id:'logic-feed',label:'Uno 5 V to distribution strip',color:'#cb6575',from:gestureUnoPoint('5V'),to:gestureDistributionPoint(0),space:'rover',height:88,why:'One plug occupies the Uno 5 V socket. A separate five-contact strip distributes logic power to driver VCC and IMU VIN. Motor VM never connects to this strip.'},
  ...[['vcc','5V','VCC','#c75f70'],['gnd','GND-P1','GND','#3b4355'],['pwma','D5','PWMA','#cda553'],['pwmb','D6','PWMB','#cc9f65'],['ain1','D4','AIN1','#6397c6'],['ain2','D7','AIN2','#7fabc8'],['bin1','D8','BIN1','#7aa48c'],['bin2','D11','BIN2','#96bda4'],['stby','D12','STBY','#ad82ca']].map(([id,u,d,color],i)=>({id,label:(id==='vcc'?'5 V distribution strip':u)+' to '+d,color,from:id==='vcc'?gestureDistributionPoint(1):gestureUnoPoint(u),to:gestureDriverPoint(d),space:'rover' as const,height:72+i*2,why:id==='stby'?'D12 LOW disables both H bridges. The sketch raises it only for a drive command.':id==='gnd'?'Uno and driver share a signal reference. Motor return bypasses the small breadboard.':id==='vcc'?'Uno 5 V supplies driver logic VCC; it is separate from VM.':'The published sketch sets this driver input; PWM pins use value 105 while driving.'})),
- ...[['a01','A01',-1,-3.5,'#b15d64'],['a02','A02',-1,3.5,'#4b5061'],['b01','B01',1,-3.5,'#bf7865'],['b02','B02',1,3.5,'#4b5061']].map(([id,pin,side,offset],i)=>({id:String(id),label:String(pin)+' to '+(Number(side)<0?'left':'right')+' motor',color:i%2?'#4b5061':'#bc7568',from:gestureDriverPoint(String(pin)),to:[Number(side)*65+Number(offset),29,-13.25] as GP,space:'rover' as const,height:76+i*3,why:'Each motor has two independent output leads. Check wheel direction with the wheels raised; isolate both supplies before swapping a pair.'})),
+ ...[['a01','A01',-1,-3.5,'#b15d64'],['a02','A02',-1,3.5,'#4b5061'],['b01','B01',1,-3.5,'#bf7865'],['b02','B02',1,3.5,'#4b5061']].map(([id,pin,side,offset],i)=>({id:String(id),label:String(pin)+' to '+(Number(side)<0?'left':'right')+' motor',color:i%2?'#4b5061':'#bc7568',from:gestureDriverPoint(String(pin)),to:[Number(side)*65+Number(offset),29,-13.25] as GP,space:'rover' as const,height:76+i*3,why:'Each motor has two independent output leads. Route the prepared tails around the rear side edge of the plate, behind the tyres, rather than through the solid chassis. Check wheel direction with the wheels raised; isolate both supplies before swapping a pair.'})),
  {id:'vm',label:'Switched AA positive to VM',color:'#cf626e',from:[63.2,52,-63],to:gestureDriverPoint('VM'),space:'rover',height:68,why:'The switched nominal 6 V feed powers motors only. Never join it to Uno 5 V.'},
  {id:'aa-return',label:'AA negative to driver GND2',color:'#3b4355',from:[-4.7,50,-85],to:gestureDriverPoint('GND2'),space:'rover',height:65,why:'A direct return keeps motor current out of the pad breadboard; driver grounds share the Uno reference.'},
  {id:'pad-gnd',label:'Pad ground strip to IMU GND',color:'#4c5260',from:gestureMiniPoint(16,1,3),to:gestureImuPoint('GND'),space:'pad',height:36,why:'IMU and the Enable return share one grounded strip, not all breadboard holes.'},
@@ -35,7 +35,40 @@ export const gestureTethers:GestureTether[]=[
  {id:'t-scl',label:'Uno A5 to IMU SCL',color:'#b6a05e',pad:gestureImuPoint('SCL'),uno:gestureUnoPoint('A5'),why:'I2C clock for address 0x68 and the explicit +/-2 g configuration.'},
  {id:'t-enable',label:'Uno D2 to pad signal strip',color:'#ac8ac3',pad:gestureMiniPoint(0,-1,0),uno:gestureUnoPoint('D2'),why:'A fifth tether conductor carries the active-low hold-to-run input.'}
 ];
-export function gestureLocalCurve(lead:GestureLead){const a=v(lead.from),b=v(lead.to);return new CatmullRomCurve3([a,new Vector3(a.x,lead.height,a.z),new Vector3((a.x+b.x)/2,lead.height,(a.z+b.z)/2-12),new Vector3(b.x,lead.height,b.z),b],false,'centripetal');}
+function localPoints(lead:GestureLead,a=v(lead.from),b=v(lead.to),height=lead.height){
+ if(['a01','a02','b01','b02'].includes(lead.id)){
+  const side=lead.id.startsWith('a')?-1:1,z=lead.id.endsWith('1')?-21:-26;
+  // Rise outside the unperforated plate, behind the tyre envelope. Each
+  // prepared solder tail approaches its own tab from a separate rear lane.
+  return[a,new Vector3(a.x,height,a.z),new Vector3(side*90,height,z),new Vector3(side*90,b.y,z),new Vector3(b.x,b.y,z),b];
+ }
+ return[a,new Vector3(a.x,height,a.z),new Vector3((a.x+b.x)/2,height,(a.z+b.z)/2-12),new Vector3(b.x,height,b.z),b];
+}
+const localSpline=(points:Vector3[])=>new CatmullRomCurve3(points,false,'centripetal');
+export function gestureLocalCurve(lead:GestureLead){return localSpline(localPoints(lead));}
+/** Preserve the prepared centreline length while removable plugs seat.
+ * Controls adjust the authored slack, not material stretch or gravity. */
+export function gestureLocalInsertionCurve(lead:GestureLead,fromLift=0,toLift=0){
+ if(!Number.isFinite(fromLift)||!Number.isFinite(toLift)||fromLift<0||toLift<0)throw new RangeError('Plug lifts must be finite and non-negative');
+ const reference=gestureLocalCurve(lead);if(fromLift===0&&toLift===0)return reference;
+ const target=reference.getLength(),a=v(lead.from).add(new Vector3(0,fromLift,0)),b=v(lead.to).add(new Vector3(0,toLift,0)),points=localPoints(lead,a,b),initial=localSpline(points),length=initial.getLength();
+ if(a.distanceTo(b)>target)throw new RangeError('Lead cannot span the requested endpoints');
+ // Prepared motor tails have a routed edge-clearance requirement: solve only
+ // their upper slack arch, preserving the outside vertical/drop waypoints.
+ if(['a01','a02','b01','b02'].includes(lead.id)){
+  let low=Math.max(a.y,b.y)+1,high=lead.height+80;
+  const route=(h:number)=>localSpline(localPoints(lead,a,b,h));
+  if(route(low).getLength()>target)throw new RangeError('Motor lead cannot retain its edge route');
+  while(route(high).getLength()<target)high+=80;
+  for(let n=0;n<24;n++){const mid=(low+high)/2;if(route(mid).getLength()<target)low=mid;else high=mid;}return route((low+high)/2);
+ }
+ if(length>target){
+  const straight=points.map((_,i)=>a.clone().lerp(b,i/(points.length-1))),route=(t:number)=>localSpline(points.map((p,i)=>p.clone().lerp(straight[i],t)));
+  let low=0,high=1;for(let n=0;n<24;n++){const mid=(low+high)/2;if(route(mid).getLength()>target)low=mid;else high=mid;}return route((low+high)/2);
+ }
+ let low=lead.height,high=lead.height+80;const route=(h:number)=>localSpline(localPoints(lead,a,b,h));while(route(high).getLength()<target)high+=80;
+ for(let n=0;n<24;n++){const mid=(low+high)/2;if(route(mid).getLength()<target)low=mid;else high=mid;}return route((low+high)/2);
+}
 /** Prepared loose conductors: each has its own fixed reference length. These
  * are geometric routes, not gravity, friction or flexible-body dynamics. */
 export function gestureTetherCurve(lead:GestureTether,pitch:number,roll:number,lifts={fromLift:0,toLift:0,guideLift:0}){
