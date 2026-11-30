@@ -1,11 +1,13 @@
 import {gestureLocalLeads,gestureTethers} from './gesture-rover-rig-geometry';
-/** Electrical assembly on the prepared, raised-wheel mechanical fixture.
- * Full chassis/motor fabrication is a separate pending release requirement. */
+/** Guided assembly on the raised-wheel fixture. Remaining frame, motor and
+ * supply installation stages are still pending release requirements. */
 export interface GestureAssemblyStep {
- id:string; title:string; part:string; view:'rover'|'pad'|'whole'; offset:[number,number,number];
+ id:string; title:string; part:string; view:'rover'|'pad'|'whole'; offset:[number,number,number];camera?:[number,number,number];
  instruction:string; why:string; check:string;
 }
 export const gestureAssemblySteps:GestureAssemblyStep[]=[
+ {id:'left-wheel',title:'Fit the left wheel onto its keyed shaft',part:'gr-left-wheel-fit',view:'rover',offset:[-65,0,0],camera:[-1,.3,.45],instruction:'Find the flat on the left motor shaft and the matching flat inside the wheel hub. With both supplies off and the shaft stopped, slide the aligned hub straight inward along the axle.',why:'The D-shaped key transmits torque without the wheel slipping around a round shaft. An axial approach keeps the hub clear of the chassis.',check:'The hub overlaps the shaft without touching the gearbox neck; the tyre stays clear of the plate.'},
+ {id:'right-wheel',title:'Fit the right wheel onto its keyed shaft',part:'gr-right-wheel-fit',view:'rover',offset:[65,0,0],camera:[1,.3,.45],instruction:'Match the right hub flat to its shaft flat. Support the wheel and slide it straight inward, rather than pressing it down through the chassis.',why:'Both wheels need a secure keyed fit so the driver can turn them together or in opposite directions.',check:'The two wheel centres lie on the same axle line and both tyres have clearance.'},
  {id:'uno',title:'Seat the Uno on its spacers',part:'gr-uno-placement',view:'rover',offset:[0,45,0],instruction:'Match all four prepared holes to the insulated supports. Lower the Uno vertically, with its USB socket facing the left side of the rover.',why:'The board underside stays above the chassis; screws must never substitute for insulated spacing.',check:'The PCB rests on all four supports, with no wire trapped beneath it.'},
  {id:'uno-screws',title:'Retain the Uno',part:'gr-uno-retainers',view:'rover',offset:[0,18,0],instruction:'Fit the four retaining screws through the aligned board holes. Tighten gently while keeping the spacers seated.',why:'A secured controller cannot slide into a wheel or strain the socket connections.',check:'The screw heads sit above the board; the board remains level on its spacers.'},
  {id:'driver',title:'Seat the motor driver',part:'gr-driver-placement',view:'rover',offset:[0,45,0],instruction:'Lower the TB6612 board onto its prepared insulated supports. Identify VM, VCC and GND before attaching any wire.',why:'VM is the separate motor supply. VCC powers logic; mixing these positives can damage the Uno.',check:'Every mounting hole aligns, and both header rows remain accessible.'},
