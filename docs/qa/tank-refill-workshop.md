@@ -76,3 +76,12 @@ Factory leads remain disconnected from the Uno. Separate extensions, sensor powe
 ## Sensor distribution source checkpoint
 
 Added a dry mini breadboard with two separately owned five-hole metal contact strips for sensor5 V and GND. Each reserves a Uno feed and three sensor connections, leaving one spare socket. The local wrapper replaces only the designated instanced contacts with independently selectable matching geometry. Seven layout tests and focused strict TypeScript pass. Native clicking, material highlighting and visual review remain pending for this addition; no extensions or power connection are fitted yet. Directory-54 remains private and unregistered; total100/150.
+
+
+## Verified distribution and Uno feed checkpoint
+
+Added separate male-to-male 5 V and GND-P1 feed jumpers from source Uno power sockets to row 1 of the designated independent breadboard strips. Four metal pins insert 3 mm below socket tops; connector boots meet both pins and insulated curves. All other strip contacts remain independently usable. Logic power is still disconnected.
+
+Focused strict TypeScript and eight layout tests pass, including actual source power socket coordinates, separate strip assignments, endpoint/tangent checks and radius-separated sampled feed routes. `scripts/inspect-refill-distribution.cjs` passes 1450 px desktop and 390 px phone: only the two replaced source bars, ten rings and twenty springs are suppressed; eight remaining socket holes expose their owned metal; board base meets shelf; four rendered pin/boot/socket heights and both wire endpoints agree. Actual clicks, highlighted material and visible labels pass for board body, both strips and both feeds. No page errors or horizontal overflow. Whole-bench desktop/phone screenshots were inspected.
+
+These checks do not prove full circuit completion. Nine sensor extensions, driver/motor and supply wiring, controller/flow integration, assembly and release verification remain pending. Directory-54 stays private, total100/150.

@@ -1,0 +1,5 @@
+import type {ThreeEvent} from '@react-three/fiber';
+import {refillSensorFeeds} from '../data/tank-refill-feeds';
+export default function RefillSensorFeeds({selected,choose}:{selected:string;choose:(id:string)=>void}){
+ return <>{refillSensorFeeds.map(f=>{const color=selected===f.id?'#c4a2ff':f.color;return <group key={f.id} name={f.id} userData={{partId:f.id}} onClick={(e:ThreeEvent<MouseEvent>)=>{e.stopPropagation();choose(f.id);}}><mesh name={f.id+'-wire'}><tubeGeometry args={[f.curve,100,.55,12,false]}/><meshStandardMaterial color={color} roughness={.5}/></mesh>{[f.from,f.to].map((p,i)=><group key={i}><mesh name={f.id+'-pin-'+i} position={[p[0],p[1],p[2]]}><boxGeometry args={[.64,6,.64]}/><meshStandardMaterial color={selected===f.id?'#c4a2ff':'#c2b283'} metalness={.8} roughness={.3}/></mesh><mesh name={f.id+'-boot-'+i} position={[p[0],p[1]+5,p[2]]}><boxGeometry args={[2.2,4,2.2]}/><meshStandardMaterial color={selected===f.id?'#c4a2ff':'#263341'} roughness={.6}/></mesh></group>)}</group>;})}</>;
+}
