@@ -195,3 +195,10 @@ Focused strict TypeScript passes after integration. New native `inspect-gesture-
 Added `inspect-gesture-rover-usb-fit.cjs`. On desktop and phone it checks actual plug geometry against socket wall envelopes and internal tongue geometry at41 axial positions per end. The run reports34,998 tongue samples inside the respective plug holes and37,392 wall samples without reported intrusion per layout. The bank-body wall check accounts for its pierced opening. This improves the earlier centre-ray check but remains vertex sampling plus conservative wall envelopes; it is not a continuous triangle collision proof, contact-force model or electrical mating certification. Both runs pass.
 
 An exhaustive private-rig catalogue surface-selection audit is now running separately; record its uncovered IDs before final release.
+
+
+## Catalogue surface audit
+
+The desktop audit visited all114 metadata targets. All113 exposed targets passed actual pointer selection, matching surface ownership, material highlight and visible label. The remaining target, the IMU plated mounting rings, is physically covered by the larger screw heads/spacers in the assembled rig. No hardware dimensions were reduced to make it artificially exposed.
+
+New `inspect-gesture-rover-mounting-rings.cjs` follows the real assembly controls through board placement, pauses before fitting retainers, then clicks/highlights/labels the actual rings. It passes on desktop and phone. The prepared-rig audit now explicitly reports that one assembly-only target and fails for any unexpected uncovered target. A full113-target phone audit is active in `/tmp/gesture-all-parts-phone.log`; final phone outcome still pending. These catalogue audits do not prove that every individual mesh subfeature has its own metadata or that every connection explanation has been manually reviewed.
