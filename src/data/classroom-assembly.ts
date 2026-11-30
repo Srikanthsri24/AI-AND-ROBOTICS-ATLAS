@@ -1,6 +1,8 @@
 import type{ClassBench}from'./classroom-circuit';
 import type{ClassroomWorkshop}from'./classroom-workshop-runtime';
 export type ClassAssemblyStep={id:string;station:ClassBench;kind:'board'|'component'|'wire';partId:string;label:string;instruction:string;why:string};
+// Route the free leads in this order so they clear the already seated wires.
+const rangeWiringOrder=['vcc-source','ground-source','trigger-source','vcc-sensor','trigger-sensor','echo-source','echo-sensor','ground-sensor'].map(id=>'range-'+id);
 export const classAssemblySteps:ClassAssemblyStep[]=[
  {id:'switch-board',station:'switch',kind:'board',partId:'class-switch-bb-shell',label:'Switch breadboard',instruction:'Lower the 400-contact board onto the switch table with the numbered columns visible.',why:'The centre trench keeps the two five-contact banks separate. All component and jumper locations use these printed names.'},
  {id:'switch-button',station:'switch',kind:'component',partId:'class-button',label:'Tactile switch across the trench',instruction:'Align the signal legs with E24 and E26, and the opposite return legs with F24 and F26. Lower the switch straight into those holes.',why:'Each same-side pair is internally joined. Pressing joins the opposite pairs, allowing the D2 input to reach ground.'},
@@ -15,7 +17,7 @@ export const classAssemblySteps:ClassAssemblyStep[]=[
  ...([{id:'vcc',column:5,uno:'5 V',sensor:'VCC'},{id:'ground',column:23,uno:'GND',sensor:'GND'},{id:'trigger',column:11,uno:'D5',sensor:'TRIG'},{id:'echo',column:17,uno:'D6',sensor:'ECHO'}]as const).flatMap(n=>[
  {id:'range-'+n.id+'-source',station:'range' as const,kind:'wire' as const,partId:'class-range-'+n.id+'-source',label:n.uno+' to B'+n.column+' range jumper',instruction:'Seat the second Uno '+n.uno+' end, then B'+n.column+' on the range board.',why:'This numbered strip carries only '+n.sensor+'. Other numbered strips remain separate.'},
  {id:'range-'+n.id+'-sensor',station:'range' as const,kind:'wire' as const,partId:'class-range-'+n.id+'-sensor',label:'D'+n.column+' to sensor '+n.sensor+' jumper',instruction:'Raise the female connector onto the labelled '+n.sensor+' pin first. Then lower the male end into D'+n.column+'.',why:'B'+n.column+' and D'+n.column+' share a strip, completing the '+n.uno+' to '+n.sensor+' connection without joining neighbouring signals.'}
- ])
+ ]).sort((a,b)=>rangeWiringOrder.indexOf(a.id)-rangeWiringOrder.indexOf(b.id))
 ];
 export const classAssemblyNext=(s:ClassroomWorkshop,station:ClassBench)=>classAssemblySteps.find(p=>p.station===station&&!s.assembled.includes(p.id))??null;
 export const classAssemblyReady=(s:ClassroomWorkshop,station:ClassBench)=>classAssemblySteps.filter(p=>p.station===station).every(p=>s.assembled.includes(p.id));

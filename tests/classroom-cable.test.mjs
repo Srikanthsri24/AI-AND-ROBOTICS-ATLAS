@@ -13,7 +13,7 @@ const leads=[
 test('all thirteen jumper centrelines keep their physical length throughout sequential insertion',()=>{
  assert.equal(leads.length,13);
  for(const[id,a,b,sensor=false]of leads){
-  const fixed=length(a,b,sensor,id==='echo-source'?30:id==='ground-source'?-40:0);
+  const fixed=length(a,b,sensor,id==='echo-source'?30:id==='ground-source'?-40:id==='vcc-sensor'?20:0);
   for(let frame=0;frame<=40;frame++){
    const t=frame/40,smooth=x=>{x=Math.max(0,Math.min(1,x));return x*x*(3-2*x);},from=1-smooth(2*t),to=1-smooth(2*t-1),start=[a[0],a[1]+(sensor?-8:70)*from,a[2]],end=[b[0],b[1]+70*to,b[2]],c=curve(start,end,fixed,sensor),points=c.getPoints(2048);
    const measured=points.slice(1).reduce((n,p,i)=>n+p.distanceTo(points[i]),0);
@@ -34,23 +34,25 @@ function segmentGap(p1,q1,p2,q2){
  return p1.clone().addScaledVector(d1,s).distanceTo(p2.clone().addScaledVector(d2,t));
 }
 test('completed jumper insulation has separate physical clearance',()=>{
- const points=leads.map(([id,a,b,sensor])=>curve(a,b,length(a,b,sensor,id==='echo-source'?30:id==='ground-source'?-40:0),sensor).getPoints(160));let worst=Infinity;
+ const points=leads.map(([id,a,b,sensor])=>curve(a,b,length(a,b,sensor,id==='echo-source'?30:id==='ground-source'?-40:id==='vcc-sensor'?20:0),sensor).getPoints(160));let worst=Infinity;
  for(let i=0;i<leads.length;i++)for(let j=i+1;j<leads.length;j++){
   if((i<5)!==(j<5))continue;let gap=Infinity;
-  for(let x=0;x<160;x++)for(let y=0;y<160;y++)gap=Math.min(gap,segmentGap(points[i][x],points[i][x+1],points[j][y],points[j][y+1]));
+  for(let x=0;x<points[i].length-1;x++)for(let y=0;y<points[j].length-1;y++)gap=Math.min(gap,segmentGap(points[i][x],points[i][x+1],points[j][y],points[j][y+1]));
   worst=Math.min(worst,gap);if(gap<1.8)console.log('CABLE_PAIR',leads[i][0],leads[j][0],gap);
  }
  assert.ok(worst>1.6,'Completed cables need insulation clearance: '+worst);console.log('WORST_CABLE_GAP',worst);
 });
 test('sampled sequential insertion clears all already seated jumper insulation',()=>{
- const order=['d9','d2','ground','led-return','switch-return','vcc-source','vcc-sensor','ground-source','ground-sensor','trigger-source','trigger-sensor','echo-source','echo-sensor'];
+ const order=['d9','d2','ground','led-return','switch-return','vcc-source','ground-source','trigger-source','vcc-sensor','trigger-sensor','echo-source','echo-sensor','ground-sensor'];
+ const actual=require('../src/data/classroom-assembly.ts').classAssemblySteps.filter(p=>p.station==='range'&&p.kind==='wire').map(p=>p.id.replace('range-',''));
+ assert.deepEqual(actual,order.slice(5),'The checked motion order must match the real learner controls');
  const seated=[];let worst=Infinity,which='';
  for(const id of order){let leadWorst=Infinity;
-  const index=leads.findIndex(p=>p[0]===id),[,a,b,sensor]=leads[index],fixed=length(a,b,sensor,id==='echo-source'?30:id==='ground-source'?-40:0);
+  const index=leads.findIndex(p=>p[0]===id),[,a,b,sensor]=leads[index],fixed=length(a,b,sensor,id==='echo-source'?30:id==='ground-source'?-40:id==='vcc-sensor'?20:0);
   for(let frame=0;frame<=80;frame++){
    const t=frame/80,smooth=x=>{x=Math.max(0,Math.min(1,x));return x*x*(3-2*x);},from=1-smooth(2*t),to=1-smooth(2*t-1),start=[a[0],a[1]+(sensor?-8:70)*from,a[2]],end=[b[0],b[1]+70*to,b[2]],points=curve(start,end,fixed,sensor).getPoints(128);
    for(const prior of seated){if((index<5)!==(prior.index<5))continue;let gap=Infinity;
-    for(let x=0;x<128;x++)for(let y=0;y<128;y++)gap=Math.min(gap,segmentGap(points[x],points[x+1],prior.points[y],prior.points[y+1]));
+    for(let x=0;x<points.length-1;x++)for(let y=0;y<prior.points.length-1;y++)gap=Math.min(gap,segmentGap(points[x],points[x+1],prior.points[y],prior.points[y+1]));
     leadWorst=Math.min(leadWorst,gap);if(gap<worst){worst=gap;which=id+' against '+leads[prior.index][0]+' at '+t;}
    }
   }

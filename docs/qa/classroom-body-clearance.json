@@ -1,0 +1,203 @@
+{
+  "scope": "Fitted scene and 81 assembly poses per cable; circular cable envelopes against actual native mesh triangles sampled at 129 centreline points. Own connector and not-yet-assembled wire owners excluded. Positive Infinity is serialized as null and means no candidate within the 2 mm search band. Values above 2 mm are minima among candidate triangles only, not global minima; omitted mesh bounds lie outside that band.",
+  "rows": [
+    {
+      "cable": "class-switch-usb-cord",
+      "minimumSampledSurfaceGapMm": null,
+      "nearest": "",
+      "at": 0
+    },
+    {
+      "cable": "class-d2-jumper-insulation",
+      "minimumSampledSurfaceGapMm": 13.917243634591488,
+      "nearest": "class-d9-jumper-insulation",
+      "at": 0.4140625
+    },
+    {
+      "cable": "class-d9-jumper-insulation",
+      "minimumSampledSurfaceGapMm": 11.398341164300286,
+      "nearest": "class-uno-ground-insulation",
+      "at": 0.0078125
+    },
+    {
+      "cable": "class-uno-ground-insulation",
+      "minimumSampledSurfaceGapMm": 13.40370594139501,
+      "nearest": "class-d9-jumper-insulation",
+      "at": 0.2421875
+    },
+    {
+      "cable": "class-led-ground-insulation",
+      "minimumSampledSurfaceGapMm": 13.785923322357949,
+      "nearest": "class-d2-jumper-insulation",
+      "at": 0.28125
+    },
+    {
+      "cable": "class-button-ground-insulation",
+      "minimumSampledSurfaceGapMm": null,
+      "nearest": "",
+      "at": 0
+    },
+    {
+      "cable": "class-range-usb-cord",
+      "minimumSampledSurfaceGapMm": 8.84069168627584,
+      "nearest": "class-range-vcc-sensor-insulation",
+      "at": 0.15625
+    },
+    {
+      "cable": "class-range-vcc-uno-insulation",
+      "minimumSampledSurfaceGapMm": 3.413752374916046,
+      "nearest": "class-range-vcc-sensor-insulation",
+      "at": 0.8515625
+    },
+    {
+      "cable": "class-range-vcc-sensor-insulation",
+      "minimumSampledSurfaceGapMm": 0.6899999523162844,
+      "nearest": "class-range-trigger-female-housing",
+      "at": 0
+    },
+    {
+      "cable": "class-range-trigger-uno-insulation",
+      "minimumSampledSurfaceGapMm": 1.0278964340884857,
+      "nearest": "class-range-echo-uno-from-collar",
+      "at": 0
+    },
+    {
+      "cable": "class-range-trigger-sensor-insulation",
+      "minimumSampledSurfaceGapMm": 0.689999952316284,
+      "nearest": "class-range-echo-female-housing",
+      "at": 0
+    },
+    {
+      "cable": "class-range-echo-uno-insulation",
+      "minimumSampledSurfaceGapMm": 0.7490517907570505,
+      "nearest": "class-range-trigger-sensor-insulation",
+      "at": 0.734375
+    },
+    {
+      "cable": "class-range-echo-sensor-insulation",
+      "minimumSampledSurfaceGapMm": 0.689999952316284,
+      "nearest": "class-range-trigger-female-housing",
+      "at": 0
+    },
+    {
+      "cable": "class-range-ground-uno-insulation",
+      "minimumSampledSurfaceGapMm": 3.776592323562474,
+      "nearest": "class-range-ground-sensor-insulation",
+      "at": 0.9921875
+    },
+    {
+      "cable": "class-range-ground-sensor-insulation",
+      "minimumSampledSurfaceGapMm": 0.6899999523162844,
+      "nearest": "class-range-echo-female-housing",
+      "at": 0
+    }
+  ],
+  "motionRows": [
+    {
+      "cable": "class-switch-usb-cord",
+      "minimumSampledSurfaceGapMm": null,
+      "nearest": "",
+      "at": 0,
+      "progress": 0
+    },
+    {
+      "cable": "class-d2-jumper-insulation",
+      "minimumSampledSurfaceGapMm": 10.734571389963643,
+      "nearest": "class-d9-jumper-insulation",
+      "at": 0,
+      "progress": 0.075
+    },
+    {
+      "cable": "class-d9-jumper-insulation",
+      "minimumSampledSurfaceGapMm": 52.497368042289054,
+      "nearest": "class-switch-usb-cord",
+      "at": 0,
+      "progress": 0.5
+    },
+    {
+      "cable": "class-uno-ground-insulation",
+      "minimumSampledSurfaceGapMm": 13.40370594139501,
+      "nearest": "class-d9-jumper-insulation",
+      "at": 0.2421875,
+      "progress": 1
+    },
+    {
+      "cable": "class-led-ground-insulation",
+      "minimumSampledSurfaceGapMm": 10.39955351011201,
+      "nearest": "class-d2-jumper-insulation",
+      "at": 0.0078125,
+      "progress": 0
+    },
+    {
+      "cable": "class-button-ground-insulation",
+      "minimumSampledSurfaceGapMm": null,
+      "nearest": "",
+      "at": 0,
+      "progress": 0
+    },
+    {
+      "cable": "class-range-usb-cord",
+      "minimumSampledSurfaceGapMm": 7.282209272478384,
+      "nearest": "class-range-vcc-sensor-insulation",
+      "at": 0.15625,
+      "progress": 1
+    },
+    {
+      "cable": "class-range-vcc-uno-insulation",
+      "minimumSampledSurfaceGapMm": null,
+      "nearest": "",
+      "at": 0,
+      "progress": 0
+    },
+    {
+      "cable": "class-range-vcc-sensor-insulation",
+      "minimumSampledSurfaceGapMm": 1.8499999999999468,
+      "nearest": "cr-sonar-vcc",
+      "at": 0,
+      "progress": 0.5
+    },
+    {
+      "cable": "class-range-trigger-uno-insulation",
+      "minimumSampledSurfaceGapMm": 10.630316883365726,
+      "nearest": "class-range-ground-uno-insulation",
+      "at": 0.34375,
+      "progress": 1
+    },
+    {
+      "cable": "class-range-trigger-sensor-insulation",
+      "minimumSampledSurfaceGapMm": 0.6899999523162842,
+      "nearest": "class-range-vcc-female-housing",
+      "at": 0,
+      "progress": 0.5
+    },
+    {
+      "cable": "class-range-echo-uno-insulation",
+      "minimumSampledSurfaceGapMm": 0.7490517907570505,
+      "nearest": "class-range-trigger-sensor-insulation",
+      "at": 0.734375,
+      "progress": 1
+    },
+    {
+      "cable": "class-range-echo-sensor-insulation",
+      "minimumSampledSurfaceGapMm": 0.689999952316284,
+      "nearest": "class-range-trigger-female-housing",
+      "at": 0,
+      "progress": 0.5
+    },
+    {
+      "cable": "class-range-ground-uno-insulation",
+      "minimumSampledSurfaceGapMm": 27.516812588132016,
+      "nearest": "class-range-usb-cord",
+      "at": 0,
+      "progress": 0.3375
+    },
+    {
+      "cable": "class-range-ground-sensor-insulation",
+      "minimumSampledSurfaceGapMm": 0.6899999523162844,
+      "nearest": "class-range-echo-female-housing",
+      "at": 0,
+      "progress": 0.5
+    }
+  ],
+  "collisions": []
+}
