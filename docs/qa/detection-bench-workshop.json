@@ -1,0 +1,45 @@
+{
+  "project": "directory-44",
+  "status": "in-progress-private-controller-and-radar-component-verified",
+  "publishedWorkshop": false,
+  "scope": "Three separate Uno stations: SEN0192 motion-edge counter, HC-SR04 timed range and Adafruit PN532 classroom tag identity. The previous public demo remains in use until the complete new workshop is verified.",
+  "verifiedTests": 7,
+  "verified": [
+    "Reference runtime preserves the actual sketch ten-microsecond trigger, integer echo conversion, one-second report-start windows, reader initialization latch, missing/invalid echoes and distinct example tag identifiers.",
+    "Executed the unchanged downloadable detection_bench.ino under compiled reference Arduino/PN532 adapters. Serial rows, report completion times and uint16 interrupt counters agree for six input scenarios with both successful and failed reader initialization. Interrupts inside the trigger, echo wait and RFID wait enter the next report, not the prior snapshot.",
+    "Sparse/dense reference advancement agrees. Valid tags arriving early enough during an outstanding reader wait may complete; late frames wait for the following poll. A plain card never receives an invented UID.",
+    "Photo-based SEN0192 component replaces the earlier generic metal-block appearance with four separately selectable gold patches, feed patterns, a reference factory label, support components, distinct LEDs, a slotted blue trimmer, closed rear cover, rear signal-conditioning sections and an open three-way socket.",
+    "Native Chrome verifies the actual 48.5 x 63 x 1.6 mm carrier envelope, four through-openings, true cross-slot opening and exact three contact/cable targets. Rays through the connector mouth reach the correct real metal contacts.",
+    "All 25 actual component owners pass real pointer clicking, material highlighting, matching triangle surface anchor and visibly rendered labels, including rear circuitry and internal socket contacts.",
+    "Actual red/yellow lens emissions respond independently to power and reference signal-low state. A signal-low reference without power emits no light. The complete component render was visually compared with the existing project photo.",
+    "Focused strict TypeScript checks pass for the runtime, radar model and private fixture.",
+    "Full strict TypeScript project check passes for this checkpoint. The workshop remains unregistered, with no production deployment."
+  ],
+  "sources": {
+    "manifest": "asset-sources/detection-bench/sources.json",
+    "frontPhoto": "public/images/project-parts/sen0192.jpg",
+    "manufacturerSpecification": "https://wiki.dfrobot.com/sen0192/",
+    "radarBehaviour": "https://wiki.dfrobot.com/sen0192/docs/19914",
+    "manufacturerExample": "https://wiki.dfrobot.com/sen0192/docs/19915",
+    "gravityCable": "https://www.dfrobot.com/product-2551.html",
+    "shieldWiring": "https://learn.adafruit.com/adafruit-pn532-rfid-nfc/shield-wiring",
+    "unoAndShieldProvenance": "Existing src/data/uno-r3-board-layout.json and pn532-shield-layout.json retain their original source/license metadata."
+  },
+  "limitations": [
+    "Radar/sonar/RFID adapters are deterministic teaching inputs, not calibration or field/driver simulation. Radar low duration follows the manufacturer description; the 750 ms repeated pulse period is authored.",
+    "RFID example identities and 18 ms reference response are fixtures. The compiled sketch check does not execute the real Adafruit library or emulate RF protocol timing.",
+    "Published carrier dimensions are used, while mounting centres, component/module footprints, heights, feed traces and reference label are authored estimates rather than manufacturer CAD.",
+    "The driver exposes only a recent 200-row browser trace; the original Uno sketch writes serial output and does not store a CSV file."
+  ],
+  "remaining": [
+    "Detailed Uno/PN532 stack and HC-SR04 station integration with project-correct D3/D5/D6 labels.",
+    "Radar bracket/fasteners and mating cable, shared breadboard power distribution, sonar wires and USB programming connection.",
+    "Three distinct target zones, animated assembly and actual moving/echo/tag demonstrations with clear labels and explanations.",
+    "Final learner layout, captioned lesson, all six public stages, mobile/runtime/build verification before registration."
+  ],
+  "reproduce": [
+    "node --test tests/detection-bench-*.test.mjs",
+    "node scripts/inspect-detection-radar.cjs",
+    "node_modules/.bin/tsc -b"
+  ]
+}

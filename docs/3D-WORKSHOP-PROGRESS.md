@@ -3077,3 +3077,13 @@ Registered the completed project-specific sixth Workshop and replaced the previo
 Native Chrome verifies the entire walkthrough, one valid CSV row, rejected faulty capture, all nineteen manual practice actions, a student-held actual switch cap with visible surface label, desktop/mobile layout, all six public routes and working Finished demo. Thirty-three focused Pi tests, Python self-test, full strict TypeScript and production build pass. Render/material/contrast reviewed. Existing bundle-size advisory remains. Dist rebuilt; no AWS deployment.
 
 Frozen cohort audit: 90/150 Phase 1 workshops complete, 60 remaining. Phase 2 remains 61 unpublished guides. Next: directory-44 detection bench.
+
+### Detection bench controller and radar checkpoint (private, 2026-11-30)
+
+Started directory-44 with distinct motion-count, echo-range and tag-identity semantics. Seven tests pass, including execution of the unchanged downloadable sketch under reference adapters with interrupts during both blocking reads, missing echo, reader initialization failure and 16-bit edge wrap. Exact response latency and repeated pulse cadence are explicitly authored teaching inputs.
+
+The SEN0192 model now follows the actual gold-patch project photo rather than the old generic block: separate antenna patches/feeds, reference label, power/signal lenses, blue slotted trimmer, rear cover/conditioning and open three-contact socket. Native Chrome verifies the carrier, real mounting/slot openings, three metal endpoints and all 25 actual selectable/highlighted/visibly labelled parts. Render visually reviewed; manufacturer references and geometry-estimate limits are recorded.
+
+Still private/unregistered. Uno/PN532/sonar integration, physical mounts and wires, target trials, assembly walkthrough and complete learner UI remain pending. Counts remain 90/150 Phase 1, 60 remaining; Phase 2 remains 61 unpublished. QA: `docs/qa/detection-bench-workshop.json`.
+
+Detection checkpoint full strict TypeScript check also passes. The original public app and completed workshop count remain unchanged.

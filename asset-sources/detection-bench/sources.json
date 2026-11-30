@@ -1,0 +1,41 @@
+{
+  "retrieved": "2026-11-30",
+  "owner": "DFRobot",
+  "purpose": "Manufacturer reference inspection for an independently authored educational model. Images are not application UI assets. No manufacturer CAD or image license grant is implied.",
+  "pages": [
+    "https://wiki.dfrobot.com/sen0192/",
+    "https://wiki.dfrobot.com/sen0192/docs/19915",
+    "https://wiki.dfrobot.com/sen0192/docs/19914",
+    "https://www.dfrobot.com/product-2551.html",
+    "https://learn.adafruit.com/adafruit-pn532-rfid-nfc/shield-wiring"
+  ],
+  "images": [
+    {
+      "file": "sen0192-wiring.webp",
+      "url": "https://dfimg.dfrobot.com/nobody/wiki/e4d4b2a0a0219deda3b6125163327a57_0x0.png.webp",
+      "sha256": "68a5e90803ea0146527fbb7bb4765238a865689d4ea2f7fa02dd60f2c6b92dd3"
+    },
+    {
+      "file": "sen0192-blocks.webp",
+      "url": "https://dfimg.dfrobot.com/nobody/wiki/cceaf5ce899bf0fc51d49f4f8a618640_0x0.png.webp",
+      "sha256": "556a5dfd1834892777eb050bf4f8af09b03f6152c8a1cf31d0716c3350573a64"
+    },
+    {
+      "file": "sen0192-antenna.webp",
+      "url": "https://dfimg.dfrobot.com/nobody/wiki/9a5588d4a0aa062c2b0f61d3b204cac2_0x0.png.webp",
+      "sha256": "0db7002394674fc44eefe573ba446ce1155d23bd0328f3c4910715c856ea0947"
+    }
+  ],
+  "factsUsed": [
+    "Carrier size 48.5 x 63 mm; supply 5 V +/-0.25 V.",
+    "Rear-view wiring illustration labels signal, positive and negative; the reference front coordinates mirror this rear-view order.",
+    "Front antenna patch appearance and separate power/signal LEDs; adjustable range trimmer.",
+    "Detection output falls on motion, then returns HIGH about 0.5 s later; continuous motion can repeat transitions.",
+    "Manufacturer principle diagram separates receive and transmit antenna paths and signal conditioning."
+  ],
+  "authoredEstimates": [
+    "Mounting-hole centres, hole diameter, module footprint, component heights and exact circuit placements.",
+    "RF microstrip geometry, closed cover details and reference serial label; not an antenna fabrication design.",
+    "The exact response latency, radar pulse period and example tag identifiers in the browser controller are teaching inputs, not measurements."
+  ]
+}
