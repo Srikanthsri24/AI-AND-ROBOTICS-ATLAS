@@ -174,3 +174,10 @@ Focused strict TypeScript and nine assembly/geometry tests pass. The updated act
 
 
 Caster/battery selection follow-up: native `inspect-gesture-rover-caster-battery.cjs` passes all six actual owner selections on desktop and phone (caster, caster screws, caster nuts, holder, switch and cells), with material highlights, visible surface labels, no page errors and no overflow. The phone selected-cell render was reviewed; the low inspection angle obscures most of the cells behind the holder, so an overhead cell showcase remains a visual refinement. These checks do not establish complete all-part coverage or release readiness.
+
+
+## USB insertion implementation checkpoint
+
+Added two final supply-cable stages (51 total): bank USB-A first, then the Uno USB-B end, with both supplies kept OFF and explicit connector labels following their illustrated plugs. The cable now uses an independent data pose, separate axial end withdrawal and a fixed500 mm centreline with authored elevated slack adjusted by bisection. It appears only when its connection stage starts; the second end stays withdrawn until its own stage.
+
+Focused strict TypeScript and ten geometry/assembly tests pass, including441 paired insertion states proving centreline length and both endpoint continuity. The full51-stage desktop/phone native run is active in `/tmp/gesture-51-native.log`; no final browser approval yet. Existing plug/socket solid-envelope representations still need hollow shell/cavity refinement and insertion fit probes; these tests do not establish physical connector mating or full cable/component clearance. This remains an unregistered private workshop, with remaining display/retention/all-part and production release checks.
