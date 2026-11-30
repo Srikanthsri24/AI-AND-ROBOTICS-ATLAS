@@ -1,6 +1,6 @@
 {
   "project": "directory-43",
-  "status": "in-progress-private-wiring-and-lesson-controller-verified",
+  "status": "in-progress-private-physical-power-verified",
   "publishedWorkshop": false,
   "scope": "Raspberry Pi 5 climate/capture bench using the photographed Adafruit SHT31-D STEMMA QT revision. The new workshop remains unregistered. Browser inputs are reference values, not live sensor measurements.",
   "verified": [
@@ -35,7 +35,10 @@
     "Native Chrome verifies all eighteen actual connector housings/pins seat on their real Pi/sensor headers or reserved breadboard holes. Actual fitted wire paths clear conservative bounds of other model hardware.",
     "All twenty-seven jumper wire/end owners pass actual pointer clicking, matching surface anchor, material highlight and a visibly rendered label. Full fitted wiring render visually reviewed.",
     "Composite nineteen-action lesson controller passes assembly ordering, exact power boundary, sparse/dense clocks, temperature threshold LED, capture button, CRC failure and independent CPU fan checks. All twenty-nine focused Pi tests pass. Supply/display geometry and public learner integration remain unfinished.",
-    "Private integrated preview completes all nineteen actual UI actions in native Chrome. Room warming/cooling changes the actual LED lens emission; independent CPU input changes fan level. Stopping Python leaves powered fan control intact; model supply-off stops it. Regression passes after memoizing unchanged board geometry and keeping stable switch callbacks. Strict focused TypeScript passes. This is not yet a complete public workshop: supply/display hardware and final learner UI remain unfinished."
+    "Private integrated preview completes all nineteen actual UI actions in native Chrome. Room warming/cooling changes the actual LED lens emission; independent CPU input changes fan level. Stopping Python leaves powered fan control intact; model supply-off stops it. Regression passes after memoizing unchanged board geometry and keeping stable switch callbacks. Strict focused TypeScript passes. This is not yet a complete public workshop: supply/display hardware and final learner UI remain unfinished.",
+    "Added an authored closed adapter matching the photographed supply form, covered reference outlet, continuous 300 mm low-voltage cable, two strain reliefs, insulated plug grip, hollow USB-C shell and reference contacts. Enclosure dimensions/cable length are teaching geometry, not production data or real power-negotiation measurements.",
+    "All eight power-hardware owners pass actual native pointer selection, actual material highlight, matching surface anchor and visible labels. Three plug poses retain fixed cable length and actual tube/connector endpoints. The seated rendered metal shell fits the actual Pi socket wall/floor envelope. Full power/wiring scene visually reviewed.",
+    "Physical supply is integrated into the private nineteen-action lesson. A native regression verifies all actions, actual final plug position before model power, real lens emission response and separate fan/stop/supply controls. All thirty focused Pi tests and focused strict TypeScript pass. Display/input hardware and the final public learner experience are still pending."
   ],
   "sources": {
     "piMechanical": "asset-sources/pi-climate/raspberry-pi-5-mechanical-drawing.pdf",

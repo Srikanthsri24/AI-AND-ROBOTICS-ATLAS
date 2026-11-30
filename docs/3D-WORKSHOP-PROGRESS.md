@@ -3063,3 +3063,9 @@ The nineteen-action composite lesson now enforces card, cooler, components, nine
 Native Chrome completes all nineteen actual interface actions from the new virtual kit through program start. The rendered lens switches on/off with room temperature, while the separate CPU reference controls the fan. Stop Python preserves the powered fan; supply-off stops both. A second native regression passes after memoizing unchanged boards and stabilizing switch callbacks. Focused strict TypeScript passes. Private preview: `scripts/fixtures/pi-climate-lesson.html`.
 
 The public workshop remains unregistered. Supply/display geometry and the final learner UI still require completion and browser verification. Counts remain 89/150 Phase 1 and 61 unpublished Phase 2 guides.
+
+### Pi physical power checkpoint (private, 2026-11-30)
+
+Added the photographed closed-supply form, covered reference outlet, separate strain reliefs, continuous reference cable and hollow USB-C connector with internal reference contacts. All eight owners pass actual clicking/highlighting/visible labels. Cable endpoints and fixed length pass at three physical plug poses; actual shell bounds clear the real Pi socket wall/floor envelope. Full scene visually reviewed. These authored envelopes are teaching references, not manufacturing or USB negotiation simulations.
+
+The private lesson now animates the physical power plug. Native regression completes all nineteen actions and verifies the seated plug before model power, LED temperature response and independent fan/stop/supply behaviour. Thirty Pi tests and focused strict TypeScript pass. Display/input hardware, final learner UI and public release remain pending; no workshop registration or production deployment. Counts remain 89/150 Phase 1, with 61 Phase 1 and 61 Phase 2 guides remaining.
