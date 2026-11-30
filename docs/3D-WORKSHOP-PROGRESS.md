@@ -2,9 +2,9 @@
 
 ## Phase 1 — 150 published Guided Builds
 
-Current verified total: **90 / 150 workshops**. **60** remain in Phase 1; **61** additional guides remain in Phase 2. Counts and in-progress descriptions in earlier checkpoint notes describe those earlier states.
+Current verified total: **91 / 150 workshops**. **59** remain in Phase 1; **61** additional guides remain in Phase 2. Counts and in-progress descriptions in earlier checkpoint notes describe those earlier states.
 
-Latest completed: **Raspberry Pi 5 Advanced Hardware Prototyping (`directory-43`)**. Next Phase 1 guide in catalog order: **Interactive Detection Systems (Radar, Ultrasonic, RFID) (`directory-44`)**.
+Latest completed: **Interactive Detection Systems (Radar, Ultrasonic, RFID) (`directory-44`)**. Next Phase 1 guide in catalog order: **Advanced Microcontroller Setups (ESP32-CAM, MPU6050) (`directory-45`)**.
 
 Cohort correction: earlier totals included Air Quality (`directory-38`), which is outside the frozen Phase 1 list. Its verified code is preserved for Phase 2; it is no longer prematurely published. True Phase 1 progress increased from 86 to 87 with the door-lock release. The original 150 + 61 scope is unchanged.
 
@@ -3189,3 +3189,22 @@ Three new guide/lesson tests pass, including every guarded assembly action, full
 Native learner UI passes all 26 actions, independent fresh results, complete local sketch/download, visible captioned fitting, pause stability and exact restoration of practice hardware. The initial test request URL was corrected to resolve the actual anchor URL. Mobile at 390 px has no horizontal page overflow; the primary action has white text on Atlas purple and a 57 px tap height. Built desktop and mobile stage renders were reviewed. Full strict project TypeScript also passes. Complete native captioned replay is running.
 
 Complete native captioned lesson replay passes: actual controller inspection and connection explanation, visible support fitting, full assembly and sketch start, independent target experiments, physical USB power shutdown, and restoration of the original prepared practice hardware. The 147.4-second authored lesson has 67 caption/action events; the caption render was reviewed. All 54 detection tests, full strict TypeScript and whitespace checks pass. Public six-stage integration, route/mobile/runtime and production-build verification remain pending before registration. No production build, registration or deployment was made for this private UI checkpoint.
+
+
+### Detection public integration and navigation regression (2026-11-30)
+
+Integrated the detailed detection bench into the sixth Workshop route and fifth Finished demo. The four original assembly chapters now name the actual gold patch face, insulating mounting kit, separate +5 V/GND five-hole ties and default v1.3 PN532 I²C selector state. Program & test explicitly reserves D2/D4 and explains the default open solder selectors. The reader camera reframes once a badge finishes moving so the settled loop/card can be inspected clearly.
+
+Initial native public replay passes all six stages, component-photo loads/readiness, controlled live demo results, loose-kit assembly guards, code download, public mobile overflow/button theme and basic back links. A stronger regression then proved that leaving the workshop and coming back loses the selected assembly step and fitted supports. Release is pending session restoration plus final build/replay. The temporary registration addition is a verification candidate, not a completion claim; confirmed completed count remains 90 until these checks pass.
+
+
+Stage-return correction: the native regression fails before the fix and passes after it. Workshop practice now survives SPA stage navigation with its actual fitted parts and selected step. Leaving during a paused captioned lesson restores practice rather than saving replay state. Guided and prepared-demo modes have independent immutable in-tab snapshots; Infinity scheduler deadlines are preserved without JSON. Three tests cover restoration, deadline integrity, mode isolation/reset and invalid steps. All 57 detection tests pass. Full reload persistence is not claimed. Disabled buttons now explicitly keep full opacity over the application’s global fade rule. Final public replay and updated production build are running.
+
+
+### Detection bench release — 91/150 Phase 1 workshops (2026-11-30)
+
+Directory-44 is now complete and registered. Workshop starts with an unassembled three-station kit, and Finished demo starts from the explicitly prepared kit. Both use the same 360-owner scene, guarded mechanical/lead/USB actions and microsecond sketch reference. The 26-step learner guide and 147.4-second, 67-event captioned lesson explain what, why, connection and expected results. Physical reflector movement/hold, 40/80 cm sonar square/tilt trials, A/B/plain cards and power withdrawal produce independent, fresh reference outputs. Actual surfaces highlight and carry the selected-part callout; source-based board footprints, contacts, real bores and fitted hardware retain the detailed geometry checks from earlier checkpoints.
+
+All 57 focused detection tests pass. Final full strict TypeScript and Vite build pass. The complete native public replay passes all six routes on the development server and again against the compiled dist on a temporary preview server: loaded component photos/readiness, programming/library/selector instructions and sketch download, actual target controls producing expected reports, unassembled workshop guards, mobile layout/button theme, full-opacity disabled controls and restored selected-step/fitted-part state after stage navigation. The separate regression also proves leaving during a paused captioned lesson restores practice instead of the replay. Public render and mobile stage screenshots were reviewed. Compiled JS/CSS and local assets load correctly; no browser errors or public debug world globals are present.
+
+Inventory audit confirms 91 registered workshops and matching render branches in the frozen 150-guide cohort; 59 remain in Phase 1. Phase 2 remains 61 unpublished guides. The temporary production-preview server was stopped; development continues at port 5190. Dist was rebuilt locally; no AWS deployment was made. Existing application-wide large-chunk advisory remains; the detection workshop itself is a lazy 142.35 kB JS chunk (45.69 kB gzip). Next Phase 1 project: directory-45 ESP32-CAM/MPU6050 tilt-capture bench.

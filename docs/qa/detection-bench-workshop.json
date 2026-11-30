@@ -1,9 +1,9 @@
 {
   "project": "directory-44",
-  "status": "in-progress-private-guided-ui-verified",
-  "publishedWorkshop": false,
-  "scope": "Three sensor stations sharing one Uno: SEN0192 motion-edge counter, HC-SR04 timed range and Adafruit PN532 classroom tag identity. The previous public demo remains in use until the complete new workshop is verified.",
-  "verifiedTests": 54,
+  "status": "verified-public-workshop",
+  "publishedWorkshop": true,
+  "scope": "Three physical detection stations sharing one Uno: SEN0192 motion-edge counter, HC-SR04 timed range and Adafruit PN532 classroom tag identity. Workshop begins with the unassembled kit; Finished demo uses an explicitly prepared kit. Both public stages use the same detailed geometry, guarded world controller, part inspector and captioned lesson.",
+  "verifiedTests": 57,
   "verified": [
     "Reference runtime preserves the actual sketch ten-microsecond trigger, integer echo conversion, one-second report-start windows, reader initialization latch, missing/invalid echoes and distinct example tag identifiers.",
     "Executed the unchanged downloadable detection_bench.ino under compiled reference Arduino/PN532 adapters. Serial rows, report completion times and uint16 interrupt counters agree for six input scenarios with both successful and failed reader initialization. Interrupts inside the trigger, echo wait and RFID wait enter the next report, not the prior snapshot.",
@@ -71,7 +71,14 @@
     "Three new tests execute all learner steps without skips and the complete captioned build/experiment sequence. They verify concurrent motion/80 cm/Tag A, still/tilted/plain-card outcomes, physical power shutdown, isolated initial practice and equal sparse/dense replay. All 54 detection tests pass.",
     "A private learner-facing workshop screen now includes Atlas-colour buttons, camera presets, actual part inspector, guided actions, program/library/board/port/115200-baud instructions, complete local Arduino sketch/download, independent physical trial controls, fresh result cards and historical serial rows. The first desktop layout was visually reviewed; browser replay and full project TypeScript are in progress.",
     "Native learner UI passes all 26 actual fitting actions, fresh concurrent sensor outcomes through visible controls, full local sketch text/download, visibly moving captioned support, pause-time stability and exact practice-hardware restoration. At 390 px, document width has no horizontal overflow, the primary button renders white on purple with a 57 px tap height, and the camera stage remains available. Desktop built and mobile stage screenshots were reviewed. Full strict project TypeScript passes.",
-    "Complete native captioned lesson replay passes: actual controller surface selection with its label and connection explanation, visible support fitting, complete kit assembly and sketch start, concurrent correct fields, held/tilted/plain-card comparisons, physical USB shutdown, and restoration of the original prepared practice hardware. The final caption render was reviewed. The authored sequence lasts 147.4 seconds at 1× and contains 67 caption/action events."
+    "Complete native captioned lesson replay passes: actual controller surface selection with its label and connection explanation, visible support fitting, complete kit assembly and sketch start, concurrent correct fields, held/tilted/plain-card comparisons, physical USB shutdown, and restoration of the original prepared practice hardware. The final caption render was reviewed. The authored sequence lasts 147.4 seconds at 1× and contains 67 caption/action events.",
+    "Integrated the new project-specific component into Workshop and Finished demo, aligned the original assembly text with the actual mounting/distribution kit, and added explicit PN532 default I²C instructions to Program & test. The first public replay passes all six stages, loaded component images and readiness, real controlled demo outputs, loose-kit assembly guards, 390 px theme/overflow, local sketch download and stage links. Reader framing now tightens when the badge finishes moving; the public demo render was reviewed. A stronger back-navigation regression reproduced lost practice state, so release remains pending session restoration and repeat verification.",
+    "Reproduced the stage-return regression in native Chrome before the fix, then verified the same test after the fix: returning from Program & test restores fitted supports and the selected second assembly action. Leaving during a paused captioned lesson also restores the separate practice state rather than the replay state.",
+    "Practice snapshots are retained independently for guided and prepared-demo modes within the browser tab module session. No backend or JSON serialization is used; Infinity event deadlines stay intact. Three tests verify unchanged deadlines, immutable advancement, mode isolation, reset replacement and invalid-step rejection. All 57 detection tests pass.",
+    "Disabled workshop buttons now explicitly retain full opacity to override the application’s global faded disabled style. Final public theme checks include this rule.",
+    "Final native public replay passes all six development-server stages after restoration: loaded component photos/readiness, accurate setup/download text, controlled concurrent motion/80 cm/Tag A reports, no production debug globals, loose-kit guard and first fitting action, selected-step restoration, 390 px layout, white-on-purple primary action and full-opacity disabled buttons.",
+    "Final full strict project TypeScript and Vite production build pass. The compiled dist is served separately on port 5191 and the same complete six-stage browser replay passes against the compiled application, including dynamic module/CSS loading, photos, sketch download, controlled outputs, mobile theme/overflow and exact stage return. The temporary preview is stopped afterward; the development server remains available on 5190.",
+    "Frozen-cohort inventory audit passes with 91 registered Phase 1 workshops and matching render branches, 59 Phase 1 guides awaiting workshops, and all 61 Phase 2 guides still unpublished. Directory-44 is now registered after its project-specific source, geometry, guided lesson, public route, mobile and production checks. No AWS deployment was made."
   ],
   "sources": {
     "manifest": "asset-sources/detection-bench/sources.json",
@@ -92,20 +99,20 @@
     "The Uno/PN532 board footprints retain original source metadata and notices. Component body heights and blind-post/fastener geometry are authored reference dimensions.",
     "The guide uses stackable shield headers to expose the external project pins. These fitted connectors are a kit choice beyond the underlying board photograph; no exact photo scan or manufacturing tolerance is implied.",
     "The screw motion uses an authored 0.45 mm reference advance; no torque, thread deformation or manufactured-fit validation is simulated.",
-    "Sonar uses an ideal finite flat-card specular reference, not an acoustic field, material, multipath or detection-probability solver. Slowed visible pulse rings are a teaching overlay. The private target trial starts with prepared reference wiring; the combined controller now guards actual fitting and power, while the learner-facing workflow now has private browser verification; public-route verification remains pending.",
+    "Sonar uses an ideal finite flat-card specular reference, not an acoustic field, material, multipath or detection-probability solver. Slowed visible pulse rings are a teaching overlay. The private target trial starts with prepared reference wiring; the combined controller now guards actual fitting and power, while the learner-facing workflow now has private browser verification; public-route verification now passes on development and compiled production builds.",
     "Mini-board contact springs and housing are authored teaching geometry using the existing 47 × 35 × 10 mm source envelope; no manufacturing CAD or contact-force behaviour is claimed.",
     "Cable housing, contact and keyed-plug geometry are authored kit references, not manufacturer connector CAD. Reference leads use 150, 350 and 450 mm lengths to fit this layout; verify the real kit or move stations closer. The service bend preserves length but does not solve elastic/gravity dynamics.",
-    "Cable clearance checks cover sampled assembly progress and rendered centreline rings; closed-box clearance is not a complete arbitrary-mesh or manufacturing-tolerance collision proof. USB power/programming and the final worktop now have dedicated checks; the integrated learner-facing workflow now has private browser verification; public-route verification remains pending.",
+    "Cable clearance checks cover sampled assembly progress and rendered centreline rings; closed-box clearance is not a complete arbitrary-mesh or manufacturing-tolerance collision proof. USB power/programming and the final worktop now have dedicated checks; the integrated learner-facing workflow now has private browser verification; public-route verification now passes on development and compiled production builds.",
     "Laptop, table and USB connector bodies are authored reference geometry. Exact contact overlaps describe this visual model, not a manufacturer specification. USB enumeration, operating-system boot, hot-plug transients and AVR reset latency are not simulated.",
-    "The private USB preview starts with already prepared hardware and leads; the explicit wiring check guards the final powered connection. The guarded controller and target actors are implemented; the complete learner-facing assembly flow is now privately verified; public-route verification remains pending. The laptop renders local programming instructions and reference serial output; it does not compile or upload to a real board.",
+    "The private USB preview starts with already prepared hardware and leads; the explicit wiring check guards the final powered connection. The guarded controller and target actors are implemented; the complete learner-facing assembly flow is now privately verified; public-route verification now passes on development and compiled production builds. The laptop renders local programming instructions and reference serial output; it does not compile or upload to a real board.",
     "The card presentation band is an authored pose reference, not a calibrated PN532 RF field, antenna design or guaranteed physical read distance. Badge UIDs are example fixtures, not scanned personal cards.",
     "Card trajectories are rigid teaching animations without a simulated hand, contact force or flexure. The printed surfaces and hidden-inlay descriptions are authored examples; no claim of manufacturer card CAD is made.",
-    "The private RFID trial holds the nonfocused radar/sonar inputs fixed; it does not solve radio/acoustic cross-sensitivity between every moving object on the bench. The combined trial scene is implemented; the full learner-facing guided workflow is now privately verified; public-route verification remains pending.",
-    "Reflector dimensions, rail carriage and displacement threshold are authored teaching references. This is not an electromagnetic field solver or a calibrated SEN0192 sensitivity model. All three sensor inputs remain controlled reference actors, not cross-sensitive radio/acoustic simulation."
+    "The private RFID trial holds the nonfocused radar/sonar inputs fixed; it does not solve radio/acoustic cross-sensitivity between every moving object on the bench. The combined trial scene is implemented; the full learner-facing guided workflow is now privately verified; public-route verification now passes on development and compiled production builds.",
+    "Reflector dimensions, rail carriage and displacement threshold are authored teaching references. This is not an electromagnetic field solver or a calibrated SEN0192 sensitivity model. All three sensor inputs remain controlled reference actors, not cross-sensitive radio/acoustic simulation.",
+    "Practice restoration lasts while this browser tab keeps the application loaded. A full reload starts a new module session; no account, backend or long-term storage is implied.",
+    "The production build retains the application’s existing large-chunk advisory. The detection workshop itself is dynamically loaded (142.35 kB JS, 45.69 kB gzip in this build); this release does not claim a full application performance audit."
   ],
-  "remaining": [
-    "Integrate the verified workshop into all six public stages, then verify routes/mobile/runtime/production build before registering directory-44."
-  ],
+  "remaining": [],
   "reproduce": [
     "node --test tests/detection-bench-*.test.mjs",
     "node scripts/inspect-detection-radar.cjs",
@@ -133,6 +140,24 @@
     "node scripts/inspect-detection-world.cjs",
     "node --test tests/detection-workshop-guide.test.mjs",
     "node scripts/inspect-detection-workshop.cjs",
-    "node scripts/inspect-detection-lesson.cjs"
-  ]
+    "node scripts/inspect-detection-lesson.cjs",
+    "node scripts/inspect-detection-public.cjs",
+    "node scripts/inspect-detection-navigation.cjs",
+    "node --test tests/detection-practice.test.mjs",
+    "ATLAS_TEST_ORIGIN=http://127.0.0.1:5191 node scripts/inspect-detection-public.cjs"
+  ],
+  "releaseEvidence": {
+    "date": "2026-11-30",
+    "focusedTestsPassed": 57,
+    "fullStrictTypeScript": true,
+    "viteProductionBuild": true,
+    "nativeDevelopmentSixStages": true,
+    "nativeCompiledSixStages": true,
+    "nativeStageRestoration": true,
+    "mobileViewportWidth": 390,
+    "phase1Verified": 91,
+    "phase1Remaining": 59,
+    "phase2Unpublished": 61,
+    "deployed": false
+  }
 }
