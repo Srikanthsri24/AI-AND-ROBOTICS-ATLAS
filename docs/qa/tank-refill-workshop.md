@@ -160,3 +160,14 @@ Focused strict TypeScript and14 layout tests pass. The new test checks circuit e
 Remaining: USB logic-power connection, integrated visible controller/pump/water trials, full assembly instructions/animation and release verification. Directory-54 remains private and unregistered;100/150 completed.
 
 The focused supply-lead test also passes after strengthening barrel-cord clearance to2.3 mm (wire and cord radii plus margin), while keeping1.25 mm for the smaller conductors.
+
+
+## USB logic-power hardware checkpoint
+
+Added a separately positioned programming computer, actual open USB-A/B shields and contact inserts, grips/strain reliefs and a routed USB jacket. The Uno face is derived from its source X2 socket. The host platform and port are translated together beside the rig. The refill screen title is project-specific. Shared USB hardware accepts optional names/placement/pose/title while preserving tap defaults.
+
+A local animated USB connection uses the existing ordered motion helper: computer first, then Uno; disconnect Uno before computer. Logic power and the actual Uno ON indicator require both visible ends to be seated. A local slack-height solver retains an illustrated200 mm jacket through fitting; this is an authored service length, not a manufacturer specification. The host has no real USB/browser device access. Controller reports and automatic water transfer are not yet integrated.
+
+Focused strict TypeScript and three new USB tests pass: exact Uno/host endpoints and service length, ordered/time-partition-independent connection gating, and sampled radius-separated cord clearance to installed conductor families through11 connection states. Native `inspect-refill-usb.cjs` passes desktop/phone four actual Uno contact pairs and four host pairs, cord-to-grip endpoints, radius clearance to actual hardware bounds, two-phase connection/power gating and disconnect power-off. The actual rendered tube's motion path keeps200 mm throughout sampled intermediate frames, and all121 rendered cross-section centres agree with that path in both free and mated states. All12 actual computer/USB part selections/highlights/visible labels pass, without page errors or horizontal overflow. Desktop and phone bench renders reviewed. Existing `inspect-tap-usb.cjs` passes original contact pairs, cable clearance, all12 selections and connect/disconnect power gating. These checks concern authored educational geometry and simulated logic power, not USB hardware certification.
+
+Remaining: integrate controller, driver indicators and visible pump/water transfer trials; full assembly instructions/animation and release verification. Directory-54 remains private and unregistered;100/150 completed.
