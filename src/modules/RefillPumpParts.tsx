@@ -1,4 +1,4 @@
-import {useMemo,useRef,useState,useLayoutEffect,type ReactNode} from 'react';
+import {Fragment,useMemo,useRef,useState,useLayoutEffect,type ReactNode} from 'react';
 import {useFrame,type ThreeEvent} from '@react-three/fiber';
 import {Shape,Path,Vector3,Quaternion,type Group} from 'three';
 import Pump from './TapPeristalticPump';
@@ -11,11 +11,19 @@ export default function RefillPumpParts({running,cutaway,selected,choose,control
  const part=(id:string,node:ReactNode)=><group key={id} name={id} userData={{partId:id}} onClick={(e:ThreeEvent<MouseEvent>)=>{e.stopPropagation();choose(id);}}>{node}</group>;
  const box=(id:string,at:[number,number,number],size:[number,number,number])=><mesh position={at} castShadow><boxGeometry args={size}/>{material(id,'#9b91ac')}</mesh>;
  return <>
+ <group name="refill-pump-stand-assembly">
  {part('refill-pump-foot',<mesh name="refill-pump-foot-plate" position={[0,0,f.z]} rotation={[-Math.PI/2,0,0]} castShadow receiveShadow><extrudeGeometry args={[shapes.foot,{depth:4,bevelEnabled:false,curveSegments:32}]}/>{material('refill-pump-foot','#a59baf')}</mesh>)}
  {part('refill-pump-stand',<><mesh name="refill-pump-bracket-plate" position={[0,p[1],p[2]-15]} castShadow><extrudeGeometry args={[shapes.bracket,{depth:3,bevelEnabled:false,curveSegments:48}]}/>{material('refill-pump-stand','#9c92aa')}</mesh>{[-30,30].map(x=><group key={x}>{box('refill-pump-stand',[x,(p[1]-20)/2,-85],[4,p[1]-28,4])}{box('refill-pump-stand',[x,p[1]-23,(p[2]-99)/2],[4,2,p[2]+75])}<mesh position={[x,brace.centre.y,brace.centre.z]} quaternion={brace.rotation} castShadow><cylinderGeometry args={[1.5,1.5,brace.length,20]}/>{material('refill-pump-stand','#9b91ac')}</mesh></group>)}</>)}
- <group position={[...p]}><Mechanism {...{running,cutaway,selected,choose,controlledPhase}}/>
- {[-25,25].map((x,i)=>{const id='refill-pump-flange-'+i;return part(id,<group position={[x,0,0]}><mesh name={id+'-shank'} position={[0,0,-13]} rotation={[Math.PI/2,0,0]}><cylinderGeometry args={[1.5,1.5,9,24]}/>{material(id,'#b8c1c5')}</mesh><mesh position={[0,0,-9]}><extrudeGeometry args={[shapes.washer,{depth:.5,bevelEnabled:false}]}/>{material(id,'#b8c1c5')}</mesh><mesh position={[0,0,-7.5]} rotation={[Math.PI/2,0,0]}><cylinderGeometry args={[2.75,2.75,2,32]}/>{material(id,'#b8c1c5')}</mesh><mesh position={[0,0,-17]}><extrudeGeometry args={[shapes.nut,{depth:2,bevelEnabled:false}]}/>{material(id,'#b8c1c5')}</mesh></group>);})}
  </group>
- {refillPumpAnchors.map((a,i)=>{const id='refill-pump-anchor-'+i;return part(id,<group position={[a.x,0,a.z]}><mesh name={id+'-shank'} position={[0,-1.5,0]}><cylinderGeometry args={[1.5,1.5,12,24]}/>{material(id,'#b8c1c5')}</mesh><mesh position={[0,4,0]} rotation={[-Math.PI/2,0,0]}><extrudeGeometry args={[shapes.washer,{depth:.5,bevelEnabled:false}]}/>{material(id,'#b8c1c5')}</mesh><mesh position={[0,5.5,0]}><cylinderGeometry args={[2.75,2.75,2,32]}/>{material(id,'#b8c1c5')}</mesh><mesh position={[0,-6.5,0]} rotation={[-Math.PI/2,0,0]}><extrudeGeometry args={[shapes.nut,{depth:2.5,bevelEnabled:false}]}/>{material(id,'#b8c1c5')}</mesh></group>);})}
+ <group name="refill-pump-assembly" position={[...p]}><Mechanism {...{running,cutaway,selected,choose,controlledPhase}}/>
+ </group>
+ {[-25,25].map((x,i)=>{const id='refill-pump-flange-'+i,nut=id+'-nut';return <Fragment key={id}>
+ {part(id,<group position={[x,p[1],p[2]]}><mesh name={id+'-shank'} position={[0,0,-13]} rotation={[Math.PI/2,0,0]}><cylinderGeometry args={[1.5,1.5,9,24]}/>{material(id,'#b8c1c5')}</mesh><mesh name={id+'-washer'} position={[0,0,-9]}><extrudeGeometry args={[shapes.washer,{depth:.5,bevelEnabled:false}]}/>{material(id,'#b8c1c5')}</mesh><mesh name={id+'-head'} position={[0,0,-7.5]} rotation={[Math.PI/2,0,0]}><cylinderGeometry args={[2.75,2.75,2,32]}/>{material(id,'#b8c1c5')}</mesh></group>)}
+ {part(nut,<mesh name={nut+'-body'} position={[x,p[1],p[2]-17]}><extrudeGeometry args={[shapes.nut,{depth:2,bevelEnabled:false}]}/>{material(nut,'#b8c1c5')}</mesh>)}
+ </Fragment>;})}
+ {refillPumpAnchors.map((a,i)=>{const id='refill-pump-anchor-'+i,nut=id+'-nut';return <Fragment key={id}>
+ {part(id,<group position={[a.x,0,a.z]}><mesh name={id+'-shank'} position={[0,-1.5,0]}><cylinderGeometry args={[1.5,1.5,12,24]}/>{material(id,'#b8c1c5')}</mesh><mesh name={id+'-washer'} position={[0,4,0]} rotation={[-Math.PI/2,0,0]}><extrudeGeometry args={[shapes.washer,{depth:.5,bevelEnabled:false}]}/>{material(id,'#b8c1c5')}</mesh><mesh name={id+'-head'} position={[0,5.5,0]}><cylinderGeometry args={[2.75,2.75,2,32]}/>{material(id,'#b8c1c5')}</mesh></group>)}
+ {part(nut,<mesh name={nut+'-body'} position={[a.x,-6.5,a.z]} rotation={[-Math.PI/2,0,0]}><extrudeGeometry args={[shapes.nut,{depth:2.5,bevelEnabled:false}]}/>{material(nut,'#b8c1c5')}</mesh>)}
+ </Fragment>;})}
  </>;
 }
