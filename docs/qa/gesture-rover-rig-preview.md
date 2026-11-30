@@ -150,3 +150,10 @@ Expanded assembly to 44 stages with separate insulating pads, motor cases and at
 Focused TypeScript and nine assembly/geometry tests passed. The complete 44-stage native run passed on desktop and phone, and the prepared operating regression passed on desktop before the final bank-pad addition. The subsequent targeted mount run passed desktop selections and sweep probes but reported an intermediate phone motor-pad / left output-neck bounding-box overlap. This remains unresolved; a bounding-box probe does not establish exact mesh contact. Do not treat this as final mechanical clearance approval.
 
 Still private and unregistered; published inventory remains 99/150. Resolve insertion clearance, caster/AA holder fit, remaining mechanical and supply assembly, full coverage and final production checks before release.
+
+
+### Motor approach clearance correction
+
+The previous straight forward insertion could carry the projecting output neck across an already installed insulating pad. Motor placement now approaches 14 mm below the final seat, completes its forward movement during the first 70 percent, then lifts vertically between the pad stations. Both attached shafts use the same placement transform. Instructions describe the two motions.
+
+Focused strict TypeScript and nine assembly/geometry tests pass. The targeted native mount check now passes all six fitting stages on desktop and phone, including sampled bounding-box clearances, shaft/case alignment, bore probes, bank screw clearance, real part clicks, highlights and labels. Desktop close-up visually reviewed. These remain sampled probes rather than a continuous full-mesh collision proof. The earlier unresolved sampled motor-pad overlap is resolved in this run; other release gates remain unchanged.
