@@ -188,3 +188,10 @@ Focused strict TypeScript and ten geometry/assembly tests pass, including441 pai
 The complete51-stage native sequence passed desktop and phone before the shell refinement, including both independent USB insertion motions, fixed500 mm centreline and the existing supply/Next gates. Replaced the two solid plugs with0.4 mm hollow extruded shells; USB-B has authored upper chamfers. The bank body now has a14x6 mm opening, a matching recessed rim, retained tongue/contact detail and a closed rear cap. These are teaching dimensions, not manufacturing or connector certification geometry.
 
 Focused strict TypeScript passes after integration. New native `inspect-gesture-rover-usb-shells.cjs` passes desktop and phone on actual rendered meshes: centre rays miss both hollow plug shells and the bank opening/body, while offset rays hit their walls. This establishes open cavities, not full contact mating, key rejection, every swept collision, or internal electrical contact correctness. Those fitting probes and the remaining display/retention/all-part/production gates remain pending.
+
+
+### Sampled USB mating probes
+
+Added `inspect-gesture-rover-usb-fit.cjs`. On desktop and phone it checks actual plug geometry against socket wall envelopes and internal tongue geometry at41 axial positions per end. The run reports34,998 tongue samples inside the respective plug holes and37,392 wall samples without reported intrusion per layout. The bank-body wall check accounts for its pierced opening. This improves the earlier centre-ray check but remains vertex sampling plus conservative wall envelopes; it is not a continuous triangle collision proof, contact-force model or electrical mating certification. Both runs pass.
+
+An exhaustive private-rig catalogue surface-selection audit is now running separately; record its uncovered IDs before final release.
