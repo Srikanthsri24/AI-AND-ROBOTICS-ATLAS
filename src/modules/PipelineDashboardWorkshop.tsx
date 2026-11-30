@@ -1,4 +1,4 @@
-import { useEffect, useRef, useState } from 'react';
+import { Suspense, lazy, useEffect, useRef, useState } from 'react';
 import { Activity, ArrowLeft, ArrowRight, Check, Clock3, Database, Download, Layers3, Play, ShieldCheck } from 'lucide-react';
 import fixture from '../data/pipeline-dashboard-fixtures.json';
 import { resultStatus, reviewResult, runInference, staleAfterSeconds, type PipelineResult } from '../data/pipeline-dashboard-engine.mjs';
@@ -7,8 +7,9 @@ import { pipelineProject } from '../data/pipeline-dashboard-project';
 import { download } from './state';
 import '../styles/pipeline-dashboard.css';
 
-const names=['Overview','Components','Assembly','Program & test','Finished demo'];
-const routes=['overview','components','assembly','test','demo'];
+const stages=['Overview','Components','Assembly','Program & test','Finished demo','3D Workshop'];
+const PipelineBench=lazy(()=>import('./PipelineBench'));
+const routes=['overview','components','assembly','test','demo','workshop'];
 const root='#/project-builder';
 const link=(stage:number)=>`${root}/${pipelineProject.id}/${routes[stage]}`;
 const start=Date.parse(fixture.clock);
@@ -73,9 +74,9 @@ export default function PipelineDashboardWorkshop({stage}:{stage:number}) {
   return <div className="gp-page gp-build pd-page">
     <a className="gp-back" href={root}><ArrowLeft size={16}/>All projects</a>
     <header className="gp-title"><h1>{pipelineProject.title}</h1><p>{pipelineProject.outcome}</p></header>
-    <nav className="gp-stages" aria-label="Project stages">{names.map((name,i)=><a key={name} href={link(i)} aria-current={i===stage?'step':undefined}><span>{i+1}</span>{name}</a>)}</nav>
+    <nav className="gp-stages" aria-label="Project stages">{stages.map((name,i)=><a key={name} href={link(i)} aria-current={i===stage?'step':undefined}><span>{i+1}</span>{name}</a>)}</nav>
     <section className="gp-panel" aria-labelledby="pd-stage">
-      <h2 id="pd-stage" ref={heading} tabIndex={-1}>{names[stage]}</h2>
+      <h2 id="pd-stage" ref={heading} tabIndex={-1}>{stages[stage]}</h2>
       {stage===0&&<div className="gp-split">
         <PipelineArt/>
         <div className="gp-guide">
@@ -179,10 +180,11 @@ export default function PipelineDashboardWorkshop({stage}:{stage:number}) {
           </tr>)}</tbody>
         </table></div>}
       </div>}
+      {stage===5&&<><p>The workshop is a separate hands-on replay exercise. Its assembly, results and clock persist when you visit another stage; the Finished demo has its own replay state. Use Start a new pipeline bench for a clean workshop.</p><Suspense fallback={<p role="status">Loading telemetry workbench…</p>}><PipelineBench/></Suspense></>}
     </section>
     <nav className="gp-footer" aria-label="Stage navigation">
-      {stage>0?<a className="gp-button gp-secondary" href={link(stage-1)}><ArrowLeft size={16}/>{names[stage-1]}</a>:<span/>}
-      {stage<4&&<a className="gp-button" href={link(stage+1)}>{names[stage+1]}<ArrowRight size={16}/></a>}
+      {stage>0?<a className="gp-button gp-secondary" href={link(stage-1)}><ArrowLeft size={16}/>{stages[stage-1]}</a>:<span/>}
+      {stage<5&&<a className="gp-button" href={link(stage+1)}>{stages[stage+1]}<ArrowRight size={16}/></a>}
     </nav>
   </div>;
 }

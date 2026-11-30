@@ -36,6 +36,7 @@ for(const spec of[
  {id:'directory-46',project:'publishingProject',wrapper:'PublishingWorkshop',component:'PublishingStudio'},
  {id:'directory-47',project:'analyticsProject',wrapper:'PythonAnalyticsWorkshop',component:'AnalyticsBench'},
  {id:'directory-48',project:'schoolProject',wrapper:'SchoolWorkspaceWorkshop',component:'SchoolDesk'},
+ {id:'directory-49',project:'pipelineProject',wrapper:'PipelineDashboardWorkshop',component:'PipelineBench'},
 ]){
  const wrapper=source('src/modules/'+spec.wrapper+'.tsx');
  assert.deepEqual(array(variable(wrapper,'routes')).map(primitive),['overview','components','assembly','test','demo','workshop']);

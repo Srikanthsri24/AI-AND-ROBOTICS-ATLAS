@@ -2,9 +2,9 @@
 
 ## Phase 1 — 150 published Guided Builds
 
-Current verified total: **95 / 150 workshops**. **55** remain in Phase 1; **61** additional guides remain in Phase 2. Counts and in-progress descriptions in earlier checkpoint notes describe those earlier states.
+Current verified total: **96 / 150 workshops**. **54** remain in Phase 1; **61** additional guides remain in Phase 2. Counts and in-progress descriptions in earlier checkpoint notes describe those earlier states.
 
-Latest completed: **Multi-tenant School ERP and CRM Web Applications (`directory-48`)**. Next Phase 1 guide in catalog order: **Custom web dashboards integrated with AI pipelines (`directory-49`)**.
+Latest completed: **Custom Web Dashboards Integrated with AI Pipelines (`directory-49`)**. Next Phase 1 guide in catalog order: **NEP 2020 aligned STEM & robotics laboratory setups (`directory-50`)**.
 
 School release: two-archive service desk with 18 real selectable owner groups, badges/selector, permission gate/token, scoped record display and animated admissions cards. Twelve tests, 1,624 sampled geometry positions, moving labels, rollback, retained data/activity/view/reset, six application stages, full TypeScript, final build, downloadable rule-package execution and independent compiled desktop/phone workflows pass. Primary/selected button hovers and instant label colours are verified in school and analytics. This is an explicit fictional-data software metaphor, not a server authorization boundary; the separate desk/Finished-demo exercise scope is stated in the UI. See `docs/qa/school-desk-release.md`.
 
@@ -14,7 +14,7 @@ Publishing release: project-specific four-station software-workflow teaching des
 
 Camera release: source-based ESP32-CAM / MPU-6050 / FTDI geometry, actual clickable parts and wires, board and connector assembly animations, guarded upload/reset/calibration, real lens-view JPEGs with conservative serial completion, persistent stage-return state and a clean new-build reset. All 35 tilt tests, desktop/phone public interaction and geometry checks, all six development/compiled routes, standalone compiled operating flow, full TypeScript, production build and scope inventory pass. The hinge/frame are an explicitly prepared teaching fixture; optics, hardware dimensions and motion assumptions remain documented in the QA report.
 
-In progress: the custom web-dashboard/AI-pipeline guide has a private motor telemetry bench with seven passing controller/motion tests, native desktop/phone actual-part selections, pause/replay/freshness/review checks, retained-state/reset checks and 1,202 sampled packet clearances after correcting a gate-post collision. Public integration, remaining component/connection realism and compiled release verification are pending. It is not registered or counted complete. See `docs/qa/pipeline-bench-checkpoint.md`.
+Pipeline dashboard release: four mountable motor/validation/model/review stations, two animated leads with actual bored sockets and seating, twenty selectable actual part groups, moving plug labels, fixed-model source replay, rejection routing, exact freshness/review boundaries and retained state/reset. Ten tests, native six-stage/geometry checks, full TypeScript/build and independent compiled desktop/phone flows with executed downloads pass. The teaching-fixture and fictional-data scope is explicit. See `docs/qa/pipeline-bench-release.md`. Next: inspect directory-50 and author its own workshop.
 
 Cohort correction: earlier totals included Air Quality (`directory-38`), which is outside the frozen Phase 1 list. Its verified code is preserved for Phase 2; it is no longer prematurely published. True Phase 1 progress increased from 86 to 87 with the door-lock release. The original 150 + 61 scope is unchanged.
 

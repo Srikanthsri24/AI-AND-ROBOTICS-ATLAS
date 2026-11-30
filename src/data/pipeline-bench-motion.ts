@@ -16,3 +16,14 @@ export function pipelinePacketPoint(progress:number,invalid:boolean):PipelinePoi
  if(p<.85)return between(v[3],v[4],(p-.65)/.2);
  return between(v[4],v[5],(p-.85)/.15);
 }
+
+/** The prepared plug starts on the bench, lifts clear, then approaches along its X-axis. */
+export function pipelineLeadPose(lead:'vibration'|'temperature',progress:number):PipelinePoint{
+ if(!Number.isFinite(progress))throw new RangeError('Invalid connector progress');
+ const p=Math.max(0,Math.min(1,progress)),targetY=lead==='vibration'?62:54,z=lead==='vibration'?0:8;
+ if(p<.3){const t=p/.3;return[-222,43.5+(targetY+12-43.5)*t,z];}
+ if(p<.75){const t=(p-.3)/.45;return[-222+30*t,targetY+12*(1-t),z];}
+ return[-192+14*(p-.75)/.25,targetY,z];
+}
+
+export const pipelineReviewAngle=(progress:number)=>.7*Math.sin(Math.PI*Math.max(0,Math.min(1,progress)));

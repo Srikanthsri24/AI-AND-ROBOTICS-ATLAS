@@ -4,11 +4,11 @@
   "counts": {
     "catalog": 211,
     "publishedGuides": 150,
-    "registeredWorkshops": 95,
-    "registeredRenderBranches": 95,
+    "registeredWorkshops": 96,
+    "registeredRenderBranches": 96,
     "phase1Cohort": 150,
-    "phase1Registered": 95,
-    "phase1AwaitingWorkshop": 55,
+    "phase1Registered": 96,
+    "phase1AwaitingWorkshop": 54,
     "phase2Cohort": 61,
     "phase2Published": 0,
     "phase2Registered": 0,
@@ -300,6 +300,9 @@
     ],
     "directory-48": [
       "SchoolDesk"
+    ],
+    "directory-49": [
+      "PipelineBench"
     ]
   },
   "registeredWorkshops": [
@@ -682,13 +685,13 @@
     {
       "id": "directory-48",
       "title": "Multi-tenant school ERP and CRM web applications"
-    }
-  ],
-  "phase1AwaitingWorkshop": [
+    },
     {
       "id": "directory-49",
       "title": "Custom web dashboards integrated with AI pipelines"
-    },
+    }
+  ],
+  "phase1AwaitingWorkshop": [
     {
       "id": "directory-50",
       "title": "NEP 2020 aligned STEM & robotics laboratory setups"

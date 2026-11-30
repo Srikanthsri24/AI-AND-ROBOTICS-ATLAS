@@ -19,3 +19,5 @@ The final desktop native run samples 601 valid and 601 invalid packet-centre pos
 Added an explicit new-bench reset and module-session retention of completed results, replay clock, fitted stations, activity and view. Unmount cancels the unfinished action before retaining the session. The new reset clears the scene anchor as well as data. A workshop under construction remains private and is not counted as completed.
 
 Checkpoint gate: full application TypeScript (`tsc -b`) passes. The frozen-scope inventory audit passes at 95 registered Phase 1 workshops, 55 awaiting workshops, and 61 unpublished Phase 2 guides. No production build, public registration or deployment was made in this private checkpoint.
+
+Subsequent release: directory-49 now has its verified public sixth stage. The final ten-test, actual connector/lever geometry and compiled desktop/phone evidence is recorded in `pipeline-bench-release.md`. Earlier private checkpoint counts above are historical.
