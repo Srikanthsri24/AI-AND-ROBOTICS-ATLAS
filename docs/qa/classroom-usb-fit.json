@@ -1,0 +1,70 @@
+[
+  {
+    "id": "class-switch-usb-contact-lower-left",
+    "gapMm": -0.00025500878697570784,
+    "supportGapMm": -0.000009998679217915196,
+    "overlapXmm": 5.0000100135803764,
+    "overlapZmm": 0.8999999761581574
+  },
+  {
+    "id": "class-switch-usb-contact-lower-right",
+    "gapMm": -0.00025500878697570784,
+    "supportGapMm": -0.000009998679217915196,
+    "overlapXmm": 5.0000100135803764,
+    "overlapZmm": 0.8999999761581574
+  },
+  {
+    "id": "class-switch-usb-contact-upper-left",
+    "gapMm": -0.0002550087868276781,
+    "supportGapMm": -0.000009998679217915196,
+    "overlapXmm": 5.0000100135803764,
+    "overlapZmm": 0.8999999761581574
+  },
+  {
+    "id": "class-switch-usb-contact-upper-right",
+    "gapMm": -0.0002550087868276781,
+    "supportGapMm": -0.000009998679217915196,
+    "overlapXmm": 5.0000100135803764,
+    "overlapZmm": 0.8999999761581574
+  },
+  {
+    "station": "switch",
+    "plugBottomClearanceMm": 0.8997450092806206,
+    "plugTopClearanceMm": 0.9997449997810233,
+    "sideClearanceMm": 1.0499999891966743
+  },
+  {
+    "id": "class-range-usb-contact-lower-left",
+    "gapMm": -0.00025500878697570784,
+    "supportGapMm": -0.000009998679217915196,
+    "overlapXmm": 5.00001001358034,
+    "overlapZmm": 0.8999999761581574
+  },
+  {
+    "id": "class-range-usb-contact-lower-right",
+    "gapMm": -0.00025500878697570784,
+    "supportGapMm": -0.000009998679217915196,
+    "overlapXmm": 5.00001001358034,
+    "overlapZmm": 0.8999999761581574
+  },
+  {
+    "id": "class-range-usb-contact-upper-left",
+    "gapMm": -0.0002550087868276781,
+    "supportGapMm": -0.000009998679217915196,
+    "overlapXmm": 5.00001001358034,
+    "overlapZmm": 0.8999999761581574
+  },
+  {
+    "id": "class-range-usb-contact-upper-right",
+    "gapMm": -0.0002550087868276781,
+    "supportGapMm": -0.000009998679217915196,
+    "overlapXmm": 5.00001001358034,
+    "overlapZmm": 0.8999999761581574
+  },
+  {
+    "station": "range",
+    "plugBottomClearanceMm": 0.8997450092806206,
+    "plugTopClearanceMm": 0.9997449997810233,
+    "sideClearanceMm": 1.0499999891966743
+  }
+]

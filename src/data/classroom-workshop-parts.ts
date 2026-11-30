@@ -1,8 +1,10 @@
+import{classroomUsbContactParts}from'./classroom-workshop-usb';
 import{classroomSonarFixingParts}from'./classroom-sonar-mount';
 import{classBoardParts}from'./classroom-circuit';
 const uno=[['uno-pcb','Uno R3 circuit board'],['uno-mcu','ATmega328P controller'],['uno-headers','Labelled Uno sockets'],['uno-usb','USB-B supply and upload port'],['uno-bridge','USB serial interface'],['uno-power','Power-conditioning components'],['uno-reset','Reset pushbutton'],['uno-tracks','Board copper routes'],['uno-programming','ICSP programming headers'],['uno-leds','Board indicators']];
 export const classroomParts=[
  ...classBoardParts,
+ ...classroomUsbContactParts,
  ...classroomSonarFixingParts,
  ...(['switch','range']as const).flatMap(station=>[
  {id:'class-'+station+'-computer',label:(station==='switch'?'Switch':'Range')+' station computer',description:'An authored prepared computer supplies one Uno and displays its reference sketch result.',connection:'The USB-A end is prepared at the computer. Seat the USB-B end at the matching Uno before its experiment runs. This is a local teaching model, not a connection to your computer’s USB hardware.'},

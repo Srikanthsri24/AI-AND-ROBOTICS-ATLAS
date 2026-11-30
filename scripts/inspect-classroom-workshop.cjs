@@ -3,6 +3,9 @@ async function click(id,meshName=""){const point=await p.evaluate(async({id,mesh
 let n=0;for(const id of['switch','range','route']){await p.getByRole('button',{name:'Place: '+id+' station',exact:true}).click();await p.waitForFunction(n=>window.__classroomWorkshop.state.fitted.length===n&&!window.__classroomWorkshop.state.motion,++n);}
 await require('./lib/classroom-assembly.cjs')(p,click);
 if(process.env.ATLAS_CLASSROOM_ASSEMBLY_ONLY){await p.getByRole('button',{name:'Switch contacts',exact:true}).click();await p.locator('.classbench-scene').screenshot({path:'/tmp/classroom-cables-switch.png'});await p.getByRole('button',{name:'Range contacts',exact:true}).click();await p.locator('.classbench-scene').screenshot({path:'/tmp/classroom-cables-range.png'});console.log('Assembly-only rendered movement and surface-label check PASS',width);return;}
+await p.getByRole('button',{name:'See inside the housings',exact:true}).click();
+for(const station of['switch','range'])for(const row of['lower','upper'])for(const side of['left','right']){const id='class-'+station+'-usb-contact-'+row+'-'+side;await click(id,id+'-pad');}
+await p.getByRole('button',{name:'Hide contact interiors',exact:true}).click();
 for(const station of(process.env.ATLAS_CLASSROOM_USB_ONLY?['switch']:['switch','range'])){
  await p.getByRole('button',{name:'Connect USB: '+station+' station',exact:true}).click();
  await p.waitForFunction(station=>window.__classroomWorkshop.state.motion?.kind==='usb'&&window.__classroomWorkshop.state.motion.station===station,station);
@@ -23,7 +26,7 @@ await p.getByRole('button',{name:'Move target to 60 cm',exact:true}).click();awa
 await p.getByRole('button',{name:'3 · Manual route',exact:true}).click();await p.getByRole('button',{name:'Move forward one square',exact:true}).click();assert.equal(await p.evaluate(()=>window.__classroomWorkshop.state.commands.length),0);
 for(const cmd of['Turn right','Move forward one square','Move forward one square','Turn left','Move forward one square','Move forward one square','Move forward one square']){await p.getByRole('button',{name:cmd,exact:true}).click();await done();}
 assert.deepEqual(await p.evaluate(()=>window.__classroomWorkshop.state.rover),{row:2,col:3,direction:0});
-for(const id of await p.evaluate(()=>window.__classroomWorkshop.parts.map(p=>p.id).filter(id=>id!=='class-pulse'))){
+for(const id of await p.evaluate(()=>window.__classroomWorkshop.parts.map(p=>p.id).filter(id=>id!=='class-pulse'&&!id.includes('-usb-contact-')))){
  const inside=id.includes('-bb-tie-')||id.endsWith('-bb-unused')||id.includes('-bb-rail-')||/^cr-sonar-(vcc|trigger|echo|ground)$/.test(id),on=await p.getByRole('button',{name:'Hide contact interiors',exact:true}).count();
  if(inside&&!on)await p.getByRole('button',{name:'See inside the housings',exact:true}).click();
  if(!inside&&on)await p.getByRole('button',{name:'Hide contact interiors',exact:true}).click();

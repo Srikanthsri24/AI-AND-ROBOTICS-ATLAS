@@ -29,7 +29,7 @@ export default function ClassroomWorkshopModel({state,selected,choose,cutaway=fa
  {tables.map(t=><group key={t.id} position={[t.x,0,t.z]}>
  {part('class-'+t.id+'-table',<>{box('class-'+t.id+'-table','class-'+t.id+'-top',[0,top-12,0],[t.w,24,t.d],'#c9bdce')}{[-1,1].flatMap(x=>[-1,1].map(z=>box('class-'+t.id+'-table',t.id+'-leg-'+x+'-'+z,[x*(t.w/2-25),348,z*(t.d/2-25)],[25,696,25],'#72788a',.6)))}{text(t.id==='switch'?'01 · SWITCH & LED':t.id==='range'?'02 · MEASURE DISTANCE':'03 · MANUAL ROUTE',[0,top+1,t.d/2-25],9,t.w-20,true,'#5e456e')}</>)}
  <group name={'class-kit-'+t.id} position={[0,top+lift(t.id),0]}>
- {t.id!=='route'&&<ClassroomUsbParts state={state} station={t.id as 'switch'|'range'} selected={selected} choose={choose}/>}
+ {t.id!=='route'&&<ClassroomUsbParts cutaway={cutaway} state={state} station={t.id as 'switch'|'range'} selected={selected} choose={choose}/>}
  {t.id==='switch'&&<>
  <group scale={50}>{board('cs-',[-70/50,10/50,-70/50])}</group>
  <CircuitParts assembly={assembly} bench="switch" closed={classroomContact(state)} buttonTravel={classroomButtonTravel(state)} powered={state.powered.includes('switch')} selected={selected} choose={choose} cutaway={cutaway}/>
