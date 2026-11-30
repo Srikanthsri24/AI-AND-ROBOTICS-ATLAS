@@ -1,6 +1,6 @@
 {
   "project": "directory-43",
-  "status": "in-progress-private-pi-and-sensor-geometry",
+  "status": "in-progress-private-cooler-verified",
   "publishedWorkshop": false,
   "scope": "Raspberry Pi 5 climate/capture bench using the photographed Adafruit SHT31-D STEMMA QT revision. The new workshop remains unregistered. Browser inputs are reference values, not live sensor measurements.",
   "verified": [
@@ -16,7 +16,15 @@
     "Native Chrome verifies all six mounting/clip openings and six actual open connector mouths (USB-A stacks, Ethernet, USB-C and both micro-HDMI). The connectors have inner shells, tongues and contacts rather than painted front faces.",
     "All 66 Pi owners pass direct native pointer selection, actual material highlighting, matching triangle-anchored owner and a visibly displayed callout. Includes all forty contacts, storage/card, two ribbon interfaces, fan socket, power/status parts and main packages.",
     "Added offline procedural studio fill for readable metal finishes. Board rendering was visually reviewed; final assembled-bench finish/material acceptance remains pending.",
-    "All eleven focused tests and the full TypeScript project check pass. A later focused strict check also covers the final Pi/lighting/fixture changes."
+    "All eleven focused tests and the full TypeScript project check pass. A later focused strict check also covers the final Pi/lighting/fixture changes.",
+    "Added the reference cooler footprint, 162 bevelled fin segments, open inlet/volute/outlet, 26 curved radial blades, three fixing screws, three illustrated factory pads/backings and two spring-loaded clips. Component heights/pad dimensions remain visual estimates.",
+    "Fitting controller removes backing, lowers the cooler, presses both clips simultaneously and seats the original fan plug. Powered fitting is blocked; replay creates a new virtual kit rather than teaching routine removal.",
+    "Native Chrome measures the actual 63.5 \u00d7 42.5 mm base envelope, three package/pad contacts, compressed retaining barbs passing the PCB holes and expanded barbs entirely below the PCB.",
+    "Four separately selectable conductors follow the official red 5 V / blue PWM / black GND / yellow tachometer assignment. Each retains a 55 mm reference length through fitting/seating and remains separated from the other insulated conductors and the rotor.",
+    "Native moving-geometry checks compare actual tube endpoints directly with the grommet holes and plug wire entries. The final plug envelope fits within the top-entry socket; contact blades and four separate plug channels align.",
+    "Actual rotor vertices clear the base, roof and volute. The top inlet is a physical opening. The slowed rendered rotor responds to an independent CPU reference with documented fan bands/hysteresis, and stops with power.",
+    "All 21 cooler owners pass native actual pointer selection, material highlight, matching triangle/instance surface anchors and visibly rendered labels at their exposed fitting stage. All 66 Pi owners pass regression after the fan-socket refinement.",
+    "All 17 focused tests and full strict TypeScript pass. Private cooler rendering visually reviewed; no workshop registration or production deployment was performed."
   ],
   "sources": {
     "piMechanical": "asset-sources/pi-climate/raspberry-pi-5-mechanical-drawing.pdf",
@@ -27,20 +35,22 @@
     "coolerReference": "https://www.raspberrypi.com/products/active-cooler/",
     "license": "Original Adafruit README and CC BY-SA license retained alongside source. Pi drawing is reference-only and explicitly excludes production tolerances.",
     "coolerMechanical": "asset-sources/pi-climate/raspberry-pi-active-cooler-mechanical-drawing.pdf",
-    "piDatums": "src/data/pi-climate-pi-reference.json"
+    "piDatums": "src/data/pi-climate-pi-reference.json",
+    "coolerAssembly": "asset-sources/pi-climate/raspberry-pi-active-cooler-product-brief.pdf",
+    "fanPinoutAndBands": "https://www.raspberrypi.com/documentation/computers/raspberry-pi.html#raspberry-pi-5-fan-connector-pinout"
   },
   "remaining": [
-    "Detailed active cooler with factory pads, spring-loaded clip fitting and separate fan lead. Follow the manufacturer\u2019s guidance to avoid teaching routine cooler removal.",
-    "Physical GPIO socket/jumper ends, complete breadboard/resistor/LED/switch circuit, supply and programming/display setup.",
-    "Physical assembly sequencer, learner layout, captioned lesson and integrated working demonstration.",
+    "Physical GPIO jumper ends and complete breadboard/resistor/LED/switch circuit, supply and programming/display setup.",
+    "Integrated assembly sequencer, learner layout, captioned lesson and working climate/capture demonstration.",
     "Final assembled-bench material/lighting review and public route/mobile/build verification before registration."
   ],
-  "verifiedTests": 11,
+  "verifiedTests": 17,
   "reproduce": [
     "node --test tests/pi-climate-*.test.mjs",
     "python3 scripts/importers/pi-climate-sensor.py",
     "node scripts/inspect-pi-climate-sensor.cjs",
     "python3 scripts/importers/pi-climate-pi-reference.py (requires PyMuPDF)",
-    "node scripts/inspect-pi-climate-pi.cjs"
+    "node scripts/inspect-pi-climate-pi.cjs",
+    "node scripts/inspect-pi-climate-cooler.cjs"
   ]
 }
