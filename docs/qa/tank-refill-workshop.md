@@ -107,3 +107,14 @@ Focused strict TypeScript passes. Native `inspect-refill-driver-plug.cjs` passes
 Added a separate fixed-step educational transfer model using the already sketch-verified controller loop. It conserves illustrated tank water, separates D9 command from load supply/wiring/plug gates, advances motor phase only with a complete circuit, and allows a blocked tube to rotate without water before the sketch timeout. Six tests pass: normal refill/upper stop and conservation, independent circuit gates, source-low stop/recovery, blocked-flow45-second lock/reset, conflict settling/lock/reset and input/clock wrap validation. Focused strict transfer TypeScript passes. The8 mL/s test flow and60 RPM visual phase are authored teaching values, not measured pump specifications. This model is not yet connected to the scene.
 
 Remaining: driver and pump leads, logic and separate load supplies, automatic visible transfer integration, assembly animation/instructions and full release verification. Directory-54 stays private and unregistered;100/150 complete.
+
+
+## D9 lead and animated keyed fitting checkpoint
+
+The white driver SIG factory lead now reaches the actual Uno D9 socket with its own exposed male contact, insulated boot and selected wire surface. Its authored120 mm service route is kept constant by a slack-curve solver through the plug pose. This length is an illustrative scene choice, not a manufacturer specification. VIN and GND tails remain unconnected.
+
+The plug and attached lead now share a smooth local fitting phase, including the source plug's lift/slide trajectory. Toggling seated/unplugged retains the current selection so its actual surface label follows the moving mesh or changing tube triangles. The fixed D9 pin and boot stay in their socket. This local fitting animation is groundwork for the full assembly sequence.
+
+Ten layout tests and focused strict TypeScript pass. The new test checks the exact source D9 coordinates, actual plug-tail endpoints, curve tangents, constant length and radius-separated sampled clearance to sensor/factory/feed wiring at21 fitting positions. `inspect-refill-driver-signal.cjs` passes desktop and phone: inherited plug/contact fit and all part selections, actual signal-wire selection/highlight/label, intermediate animated phases, constant rendered path length, retained selection/visible label, moving barycentric surface anchor and matching wire-to-tail/boot endpoints. No page errors or overflow; final phone bench render reviewed. Clearance samples do not certify cable mechanics or physical manufacturing tolerances.
+
+Remaining: motor leads, common reference and independent load/USB supplies, automatic visible transfer integration, full assembly flow and release verification. Directory-54 remains private and unregistered;100/150 completed.
