@@ -48,7 +48,7 @@ export default function AndroidSnakeElectronics({selected,select,powered=false,c
  const root=useRef<Group>(null);
  useEffect(()=>{root.current?.traverse(object=>{if(object.userData.partId&&!object.children.some(child=>child.userData.partId===object.userData.partId))object.name='snake-part:'+object.userData.partId;});},[]);
  return <group name="snake-electronics" ref={root}>
- <SnakePart id="electronics-base" selected={selected} select={select}><Box at={[65,3,-158]} size={[360,6,160]} color="#5b526f"/>{[-95,235].flatMap(x=>[-220,-95].map(z=><Box key={`${x}-${z}`} at={[x,-1,z]} size={[16,2,16]} color="#343645"/>))}</SnakePart>
+ <SnakePart id="electronics-base" selected={selected} select={select}><Box at={[65,3,-169]} size={[360,6,182]} color="#5b526f"/>{[-95,235].flatMap(x=>[-220,-95].map(z=><Box key={`${x}-${z}`} at={[x,-1,z]} size={[16,2,16]} color="#343645"/>))}</SnakePart>
  <SnakePart id="electronics-mounts" selected={selected} select={select}><BoardSupports/></SnakePart>
  <group position={[...placement.uno]} scale={50}><Uno partPrefix="snake-" selected={selected} select={select} powered={powered} individualHeaders cpuGlyphs flatUsbContacts/></group>
  <group position={[...placement.radio]} scale={1/.03}><Radio kind="bluefruit" idPrefix="snake-radio" selected={selected} select={select} powered={powered} connected={connected} uart={uart} individualHeaders cpuGlyphs flatHeaderPins/></group>

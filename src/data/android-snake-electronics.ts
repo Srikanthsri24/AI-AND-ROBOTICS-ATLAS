@@ -1,3 +1,5 @@
+import {snakePowerClampJacket} from './android-snake-power';
+export {snakeBusPositions} from './android-snake-power';
 import uno from './uno-r3-board-layout.json';
 import {bluetoothHeaderPoint,bluetoothBoardScale,bluetoothBoardLayouts} from './bluetooth-board-geometry';
 import {snakeHarnessBenchEnd} from './android-snake-harness';
@@ -12,7 +14,6 @@ export function snakeRadioContact(name:string):SnakeElectricalPoint{
  return [at[0]+point[0]/bluetoothBoardScale,at[1]+point[1]/bluetoothBoardScale,at[2]+point[2]/bluetoothBoardScale];
 }
 export const snakeSignalPins=['D5','D6','D9'] as const;
-export const snakeBusPositions={groundZ:-140,powerZ:-130,bottom:8,top:9,left:-15,right:230} as const;
 export const snakeElectricalConnections=[
  {id:'radio-vin',from:'uno:5V',to:'radio:VIN',net:'logic-5v'},
  {id:'radio-ground',from:'uno:GND-P1',to:'radio:GND',net:'ground'},
@@ -57,5 +58,5 @@ export const snakeLogicLeads:SnakeLogicLead[]=[
  {id:'radio-ground',label:'Uno GND → Bluefruit GND',color:'#505363',from:unoJacket('GND-P1'),to:radioJacket('GND'),points:[unoJacket('GND-P1'),[-96,39,-89],[-101,39,-159],raised(radioJacket('GND'),7),radioJacket('GND')],connection:'The breakout and Uno share a logic reference through GND-P1.'},
  {id:'radio-cts',label:'Bluefruit CTS → Uno GND',color:'#697184',from:radioJacket('CTS'),to:unoJacket('GND-D'),points:[radioJacket('CTS'),raised(radioJacket('CTS'),9),raised(unoJacket('GND-D'),9),unoJacket('GND-D')],connection:'This jumper keeps CTS low through the Uno digital-bank GND socket. That socket shares the PCB ground reference; each used pin has only one plug.'},
  {id:'radio-uart',label:'Bluefruit TXO → Uno D2',color:'#5eaae0',from:radioJacket('TXO'),to:unoJacket('D2'),points:[radioJacket('TXO'),raised(radioJacket('TXO'),13),raised(unoJacket('D2'),10),unoJacket('D2')],connection:'One-way 9600-baud UART delivers uppercase W, L, R or S to SoftwareSerial RX on D2. D3 stays unwired.'},
- {id:'ground-reference',label:'Uno GND → servo ground bus',color:'#635245',from:unoJacket('GND-P2'),to:[-10,9,-140],points:[unoJacket('GND-P2'),[-24,33,-86],[-18,25,-118],[-10,9,-140]],connection:'Connects GND-P2 to the external negative distribution bus. It does not join the two positive supplies.'},
+ {id:'ground-reference',label:'Uno GND → servo ground bus',color:'#635245',from:unoJacket('GND-P2'),to:snakePowerClampJacket('reference'),points:[unoJacket('GND-P2'),[-24,33,-86],[-18,25,-118],[14,25,-140],[14,25,-156],[10,10.2,-150],snakePowerClampJacket('reference')],connection:'Connects GND-P2 to the external negative distribution bus. It does not join the two positive supplies.'},
 ];

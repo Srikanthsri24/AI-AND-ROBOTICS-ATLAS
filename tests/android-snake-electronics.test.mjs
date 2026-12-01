@@ -21,7 +21,7 @@ test('board contact heights and placements use each source board scale',()=>{
 });
 test('each visible jumper terminates on its assigned board pin, with one plug per used contact',()=>{
  const occupied=new Set();
- const endFor=tag=>{const [type,name,channel]=tag.split(':');if(type==='uno'){assert.ok(!occupied.has(tag),tag);occupied.add(tag);const p=e.snakeUnoContact(name);return[p[0],p[1]+5,p[2]];}if(type==='radio'){assert.ok(!occupied.has(tag),tag);occupied.add(tag);const p=e.snakeRadioContact(name);return[p[0],p[1]+3.2,p[2]];}if(type==='port'){assert.equal(channel,'signal');const p=e.snakeServoPortContact(+name,2);return[p[0],14,p[2]];}assert.equal(tag,'bus:ground');return[-10,9,e.snakeBusPositions.groundZ];};
+ const endFor=tag=>{const [type,name,channel]=tag.split(':');if(type==='uno'){assert.ok(!occupied.has(tag),tag);occupied.add(tag);const p=e.snakeUnoContact(name);return[p[0],p[1]+5,p[2]];}if(type==='radio'){assert.ok(!occupied.has(tag),tag);occupied.add(tag);const p=e.snakeRadioContact(name);return[p[0],p[1]+3.2,p[2]];}if(type==='port'){assert.equal(channel,'signal');const p=e.snakeServoPortContact(+name,2);return[p[0],14,p[2]];}assert.equal(tag,'bus:ground');return[10,10.2,e.snakeBusPositions.groundZ-6];};
  for(const lead of e.snakeLogicLeads){const plan=e.snakeElectricalConnections.find(w=>w.id===lead.id);assert.ok(plan);assert.deepEqual(lead.from,endFor(plan.from),lead.id+' source');assert.deepEqual(lead.to,endFor(plan.to),lead.id+' destination');}
  assert.equal(occupied.size,12);
 });
