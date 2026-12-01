@@ -582,6 +582,7 @@ const projectCards = [
 ];
 const categories = [...new Set(projectCards.map(item=>item.category))].sort();
 const pageSize = 15;
+const availableWorkshopCount = projectCards.filter(project=>workshopProjectIds.has(project.id)).length;
 
 function visiblePageNumbers(page: number, total: number) {
   if (total <= 7) return Array.from({length:total},(_,index)=>index+1);
@@ -591,6 +592,7 @@ function visiblePageNumbers(page: number, total: number) {
 }
 
 export default function GuidedProjects({id, view}: {id?: string | null;view?: string | null}) {
+  const [availability,setAvailability] = useState<'workshops'|'all'>('workshops');
   const [query,setQuery] = useState('');
   const [category,setCategory] = useState('');
   const [page,setPage] = useState(0);
@@ -602,7 +604,7 @@ export default function GuidedProjects({id, view}: {id?: string | null;view?: st
   }
   const item = catalog.find(entry=>entry.project.id===id);
   const search = query.trim().toLowerCase();
-  const matches = projectCards.filter(entry=>(!category || entry.category===category)
+  const matches = projectCards.filter(entry=>(availability==='all'||workshopProjectIds.has(entry.id)) && (!category || entry.category===category)
     && (entry.number!==undefined && [String(entry.number),String(entry.number).padStart(2,'0')].includes(search)
       || `${entry.title} ${entry.summary} ${entry.category}`.toLowerCase().includes(search)));
   const count = matches.length;
@@ -637,7 +639,11 @@ export default function GuidedProjects({id, view}: {id?: string | null;view?: st
       <h1>Project Builder</h1>
       <p>Choose a project, gather the parts, and follow the build from first connection to finished demo.</p>
     </header>
-    <div className="gp-section-heading"><h2>Guided builds</h2><span>{projectCards.length} projects</span></div>
+    <div className="gp-section-heading"><h2>Guided builds</h2><span>{availableWorkshopCount} with workshops · {projectCards.length} projects</span></div>
+    <div className="gp-availability" role="group" aria-label="Project availability">
+      <button type="button" aria-pressed={availability==='workshops'} onClick={()=>{setAvailability('workshops');setPage(0);}}>With workshop <span>{availableWorkshopCount}</span></button>
+      <button type="button" aria-pressed={availability==='all'} onClick={()=>{setAvailability('all');setPage(0);}}>All projects <span>{projectCards.length}</span></button>
+    </div>
     <div className="gp-catalog-controls">
       <label>Search projects<input type="search" value={query} placeholder="Try soil, gears, or camera" onChange={event=>{setQuery(event.target.value);setPage(0);}}/></label>
       <label><span id="gp-category-label">Category</span><select aria-labelledby="gp-category-label" value={category} onChange={event=>{setCategory(event.target.value);setPage(0);}}><option value="">All categories</option>{categories.map(name=><option key={name}>{name}</option>)}</select></label>
@@ -646,7 +652,7 @@ export default function GuidedProjects({id, view}: {id?: string | null;view?: st
     <div className="gp-gallery">
       {matches.slice(page*pageSize,(page+1)*pageSize).map(({id,title,category,summary,cover},index)=><a className="gp-card" key={id} href={link(id)}>
         {cover && <img src={cover} alt="" loading={index>2 ? 'lazy' : undefined}/>}
-        <div><span className="gp-overline">{category}</span><h3>{title}</h3><p>{summary}</p>
+        <div><span className="gp-overline">{category}</span><span className={`gp-workshop-badge${workshopProjectIds.has(id)?' is-ready':''}`}>{workshopProjectIds.has(id)?'3D Workshop included':'5-stage guided project'}</span><h3>{title}</h3><p>{summary}</p>
           <strong>Open build <ChevronRight size={16}/></strong></div>
       </a>)}
     </div>

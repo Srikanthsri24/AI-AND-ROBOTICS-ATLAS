@@ -1,0 +1,9 @@
+# Project catalog availability — 1 December 2026
+
+The user requested a pause on all remaining workshop development. Project Builder now opens with the 101 published projects that have a registered sixth 3D Workshop. The adjacent All projects filter retains all 150 published five-stage projects. The 61 unpublished catalog entries remain excluded. Counts derive from the published card list and workshop registry rather than hard-coded display totals.
+
+Both availability choices combine with category and search, reset pagination to page one, and retain 15 cards per page. Cards distinguish a workshop-inclusive build from a five-stage guided project. Selected controls use the Atlas purple/white theme with accessible pressed states and visible focus styling.
+
+Inventory audit confirms 150 published guides, 101 registered/rendered workshops, 49 published guides awaiting workshops and 61 unpublished Phase 2 guides. Full TypeScript and the standard production Vite build pass; existing large-chunk warnings remain. Native Chrome checks pass at 1300 and 390 px: default 101 collection, 11 cards on its final page, switching to 150 resets pagination, search intersects availability, an unregistered snake guide appears only in All projects, badges match availability, and no horizontal overflow/runtime errors. The phone render was visually reviewed.
+
+Remaining workshop work is paused. The uncommitted snake connector experiment was preserved separately in the local git stash named “Paused snake connector work before requested catalog filter”; it is not registered or part of this release. That experiment still needs its exact connector-saturation floating-point failure resolved and full native verification before use. The committed snake foundation remains a private candidate, not the 102nd published workshop.
