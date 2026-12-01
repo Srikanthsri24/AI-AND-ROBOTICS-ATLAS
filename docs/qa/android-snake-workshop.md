@@ -1,0 +1,13 @@
+# Android-controlled snake workshop candidate
+
+## Controller and mechanical foundation — 1 December 2026
+
+Private candidate for directory-55. Not registered or counted as a completed workshop. Public inventory remains 101/150; 49 Phase 1 workshops and 61 unpublished Phase 2 guides remain.
+
+Added an isolated controller matching the existing downloadable android_snake.ino: ordered UART command consumption, 20 ms update gate, rounded sinusoidal targets, ±2-degree per-write slew, four-second burst expiry and slewed return to neutral. A host C++ harness compiles the unchanged download with Arduino IO stubs. All 7,391 deterministic/random loop comparisons pass; separate checks cover delayed calls and uint32 clock rollover. Host compilation verifies control flow, not AVR timing or physical servo response. The existing public fifth-stage demo has not been replaced yet.
+
+The authored mechanism uses four 85 × 45 mm card links, 96 mm neutral centre spacing, and three separate servo axes with rigid horn/drop-bracket attachments. Reinforcement, card-edge corrugations, felt skids, servo housings/shafts, mounting hardware, horns and retained screws have individual geometry. Seventeen mechanical groups carry part-specific function/connection explanations and actual surface selection/highlight. Units and dimensions are authored classroom construction dimensions, not manufacturer CAD.
+
+Six focused controller/mechanism tests pass. Mechanical checks cover 2,197 sampled combinations of three offsets in the commanded ±18-degree range: rigid pivot/attachment consistency and nonoverlapping card rectangles. These checks cover the cards and linkage kinematics, not all hardware, mounting bores or future wire clearance. Focused strict TypeScript passes for the component and private fixture. Native Chrome checks fixed-head / three real joint rotations at left bend, a visible servo surface click, actual material highlight, its explanation and clean runtime. The initial mechanism render was reviewed. Fixture is scripts/fixtures/android-snake-mechanism.html on local Vite only.
+
+Still required before release: refined fastener/mount interfaces, electronics and rated independent servo distribution, actual individual connector/wire geometry with joint slack, Android/radio model and supply/connection gates, stepwise physical assembly, classroom controls and labels, working experiments, desktop/phone visual and interaction review, full type/build/public-route verification. The current private fixture is an inspection tool, not the finished student UI. No forward crawling is claimed for this supported bench mechanism.
