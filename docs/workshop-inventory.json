@@ -4,11 +4,11 @@
   "counts": {
     "catalog": 211,
     "publishedGuides": 150,
-    "registeredWorkshops": 100,
-    "registeredRenderBranches": 100,
+    "registeredWorkshops": 101,
+    "registeredRenderBranches": 101,
     "phase1Cohort": 150,
-    "phase1Registered": 100,
-    "phase1AwaitingWorkshop": 50,
+    "phase1Registered": 101,
+    "phase1AwaitingWorkshop": 49,
     "phase2Cohort": 61,
     "phase2Published": 0,
     "phase2Registered": 0,
@@ -16,6 +16,9 @@
     "phase2Unpublished": 61
   },
   "renderedWorkshopComponents": {
+    "directory-54": [
+      "TankRefillWorkshop"
+    ],
     "directory-53": [
       "GestureRoverRigPreview"
     ],
@@ -717,13 +720,13 @@
     {
       "id": "directory-53",
       "title": "Gesture-Controlled Robot Using Arduino"
-    }
-  ],
-  "phase1AwaitingWorkshop": [
+    },
     {
       "id": "directory-54",
       "title": "Smart Water Level Monitoring and Automatic Pump Control"
-    },
+    }
+  ],
+  "phase1AwaitingWorkshop": [
     {
       "id": "directory-55",
       "title": "Arduino based Snake Robot Controlled via Android"

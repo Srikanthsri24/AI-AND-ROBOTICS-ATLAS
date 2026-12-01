@@ -1,8 +1,8 @@
 import {CatmullRomCurve3,Vector3} from 'three';
 import {tapPowerParts} from './tap-power';
 export const refillPowerPlacement={adapter:[70,92,-73] as const,source:[0,-4,-210] as const};
-/** Bend the factory cord slack while its barrel end travels; never stretch it. */
-function cordRoute(withdrawal:number,slack:number){return new CatmullRomCurve3([new Vector3(23-withdrawal,99,-73),new Vector3(10-withdrawal,99,-55),new Vector3(-100-slack,70,-55),new Vector3(-110-slack,20,-170),new Vector3(-60,14,-170),new Vector3(0,14,-160),new Vector3(0,14,-180)],false,'centripetal');}
+/** Raise the forward service bend during barrel travel; keep the rear leg clear of sensor cables. */
+function cordRoute(withdrawal:number,slack:number){return new CatmullRomCurve3([new Vector3(23-withdrawal,99,-73),new Vector3(10-withdrawal,99,-55),new Vector3(-100,70+slack,-55+slack/2),new Vector3(-110,20,-170),new Vector3(-60,14,-170),new Vector3(0,14,-160),new Vector3(0,14,-180)],false,'centripetal');}
 export const refillPowerCordLength=cordRoute(0,0).getLength();
 export function refillPowerCord(withdrawal=0){
  if(!Number.isFinite(withdrawal)||withdrawal<0||withdrawal>16)throw new RangeError('Invalid refill barrel travel');
