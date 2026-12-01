@@ -313,3 +313,13 @@ The assembly controls now say Build step by step / Play this step / Next step / 
 Focused strict TypeScript passes. Desktop/phone UI checks traverse the first eight physical actions, advance to electronics, verify the eight chapter entries and completed/current states, chapter progress (0/20 on entering electronics), enabled primary text colours, runtime errors and horizontal overflow. Mobile actor changes scroll the new chapter below the sticky 300 px preview; a separate check verifies the heading remains below the preview instead of obscured behind it. The desktop instruction card, mobile full layout and final actual mobile viewport were visually reviewed. Progress styling and hero-to-content spacing use the existing navy/purple theme and are scoped to refill elements.
 
 Whole-workbench clearance, remaining presentation and complete public release gates still remain. Directory-54 stays private; published workshop count remains 100/150.
+
+## USB host-grip approach and whole-bench centreline scan (private)
+
+The wider scan found a USB jacket bend returning through the computer-end grip in its withdrawn position, away from the intentional strain-relief joint. The final approach guides now stay ahead of the grip before entering its strain relief. Its 200 mm jacket and both endpoint joins are retained; both raised and seated host positions use the corrected route.
+
+Two new tests cover all 169 integer-millimetre combinations of independent 0–12 mm plug withdrawal, fixed jacket length, endpoint joins and sampled insulation clearance from both grip envelopes outside the 3.5 mm terminal-join regions. Eight USB-related checks and focused strict TypeScript pass. The existing desktop/phone USB regression passes actual contact pairs, jacket geometry/clearance/endpoints, connect/disconnect order, logic gating and all twelve surface selections/highlights/labels. Desktop and phone host-grip captures were generated; the phone capture was reviewed and the jacket leaves the strain relief without the old backward crossing.
+
+A repeatable whole-bench inspection now traces 28 actual wire centrelines against 963 visible hardware meshes in both disconnected and connected USB states. Both states pass with no detected crossings. This uses 400 centreline intervals, ordinary mesh raycasts and a 3 mm trim at intentional endpoint joins. It is a gross-intersection check, not proof of all insulation-to-hardware distances, wire-to-wire clearance, hidden-volume containment or every intermediate assembly state. The earlier source-extension control-hull and actual-vertex clearance checks retain their separate, stronger scope.
+
+Full release/presentation verification remains open. Directory-54 remains private; published workshop count stays 100/150.
