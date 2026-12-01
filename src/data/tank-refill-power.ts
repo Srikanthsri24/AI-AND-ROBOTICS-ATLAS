@@ -11,4 +11,4 @@ export function refillPowerCord(withdrawal=0){
  for(let i=0;i<36;i++){const mid=(low+high)/2;if(cordRoute(withdrawal,mid).getLength()<refillPowerCordLength)low=mid;else high=mid;}
  return cordRoute(withdrawal,(low+high)/2);
 }
-export const refillPowerParts=tapPowerParts.map(([id,label,description])=>({id:id.replace(/^tap-/,'refill-'),label,description,connection:'Independent regulated 5 V motor supply. Its separate VIN/GND leads now join the clamps to the keyed driver plug. The Uno sensor 5 V rail stays separate. Inspect the barrel contacts with the plug withdrawn; no internal mains circuitry is shown.'}));
+export const refillPowerParts=tapPowerParts.map(([id,label,description])=>({id:id.replace(/^tap-/,'refill-'),label,description,connection:'Independent regulated 5 V motor supply. Connect its separate VIN/GND leads to the matching adapter clamps before seating the keyed driver plug. The Uno sensor 5 V rail stays separate. Inspect the barrel contacts with the plug withdrawn; no internal mains circuitry is shown.'}));
