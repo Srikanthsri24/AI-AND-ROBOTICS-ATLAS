@@ -1,7 +1,10 @@
-import {useRef, type ReactNode} from 'react';
-import {useFrame, type ThreeEvent} from '@react-three/fiber';
+import {useEffect,useMemo,useRef} from 'react';
+import {useFrame} from '@react-three/fiber';
 import {Text} from '@react-three/drei';
-import {Group} from 'three';
+import {Group,Shape,Path,ExtrudeGeometry} from 'three';
+import SnakeHarness from './AndroidSnakeHarness';
+import {snakeMount as mount} from '../data/android-snake-mount';
+import {SnakePart} from './AndroidSnakePart';
 import {snakeJointPoses,snakeLinkPoses,snakeMechanism as dims} from '../data/android-snake-mechanism';
 
 export const snakeMechanicalParts = Array.from({length:4},(_,index)=>[
@@ -14,59 +17,75 @@ export const snakeMechanicalParts = Array.from({length:4},(_,index)=>[
  ]:[]),
 ]).flat();
 type XYZ=[number,number,number];
-type Props={offsets:readonly number[];selected:string;select:(id:string)=>void;assembled?:number};
+type Props={offsets:readonly number[];selected:string;select:(id:string)=>void;assembled?:number;wires?:boolean};
 function Solid({at,size,color,metal=0}:{at:XYZ;size:XYZ;color:string;metal?:number}){
  return <mesh position={at} castShadow receiveShadow><boxGeometry args={size}/><meshStandardMaterial color={color} metalness={metal} roughness={metal?.32:.73}/></mesh>;
 }
-function Screw({at}:{at:XYZ}){
- return <group position={at}><mesh position={[0,-2,0]}><cylinderGeometry args={[.8,.8,5,12]}/><meshStandardMaterial color="#adb3bc" metalness={.8} roughness={.3}/></mesh><mesh><cylinderGeometry args={[1.9,1.9,1.4,18]}/><meshStandardMaterial color="#bcc2cb" metalness={.8} roughness={.26}/></mesh><Solid at={[0,.72,0]} size={[2.4,.12,.36]} color="#333643"/><Solid at={[0,.73,0]} size={[.36,.12,2.4]} color="#333643"/></group>;
+function BoredPlate({bounds,bottom,top,holes=[],opening,color}:{bounds:readonly[number,number,number,number];bottom:number;top:number;holes?:readonly(readonly[number,number])[];opening?:readonly[number,number,number,number];color:string}){
+ const boundsKey=bounds.join(','),holesKey=JSON.stringify(holes),openingKey=opening?.join(',');
+ const geometry=useMemo(()=>{
+  const shape=new Shape(),[left,right,front,back]=bounds;
+  shape.moveTo(left,front);shape.lineTo(right,front);shape.lineTo(right,back);shape.lineTo(left,back);shape.closePath();
+  if(opening){const [l,r,f,b]=opening,hole=new Path();hole.moveTo(l,f);hole.lineTo(l,b);hole.lineTo(r,b);hole.lineTo(r,f);hole.closePath();shape.holes.push(hole);}
+  holes.forEach(([x,z])=>{const hole=new Path();hole.absarc(x,z,mount.boreRadius,0,Math.PI*2,true);shape.holes.push(hole);});
+  return new ExtrudeGeometry(shape,{depth:top-bottom,bevelEnabled:false,curveSegments:16});
+ },[boundsKey,bottom,top,holesKey,openingKey]);
+ useEffect(()=>()=>geometry.dispose(),[geometry]);
+ return <mesh geometry={geometry} rotation={[Math.PI/2,0,0]} position={[0,top,0]} castShadow receiveShadow><meshStandardMaterial color={color} metalness={.15} roughness={.5}/></mesh>;
 }
-function Part({id,selected,select,children}:{id:string;selected:string;select:Props['select'];children:ReactNode}){
- const group=useRef<Group>(null);
- useFrame(()=>{if(!group.current)return;group.current.traverse(object=>{if(!('material' in object))return;const materials=Array.isArray(object.material)?object.material:[object.material];for(const material of materials){if(!material?.emissive)continue;material.emissive.set(selected===id?'#7c3aed':'#000000');material.emissiveIntensity=selected===id?.38:0;}});});
- return <group ref={group} name={`snake-part:${id}`} onClick={(event:ThreeEvent<MouseEvent>)=>{event.stopPropagation();select(id);}}>{children}</group>;
+function Ring({at,outer,inner,height,color,metal=.6}:{at:XYZ;outer:number;inner:number;height:number;color:string;metal?:number}){
+ const geometry=useMemo(()=>{const shape=new Shape();shape.absarc(0,0,outer,0,Math.PI*2,false);const hole=new Path();hole.absarc(0,0,inner,0,Math.PI*2,true);shape.holes.push(hole);return new ExtrudeGeometry(shape,{depth:height,bevelEnabled:false,curveSegments:24});},[outer,inner,height]);
+ useEffect(()=>()=>geometry.dispose(),[geometry]);
+ return <mesh geometry={geometry} position={at} rotation={[-Math.PI/2,0,0]} castShadow><meshStandardMaterial color={color} metalness={metal} roughness={.32}/></mesh>;
+}
+function Screw({at,length=5}:{at:XYZ;length?:number}){
+ return <group position={at}><mesh position={[0,-.7-length/2,0]}><cylinderGeometry args={[mount.shaftRadius,mount.shaftRadius,length,12]}/><meshStandardMaterial color="#adb3bc" metalness={.8} roughness={.3}/></mesh><mesh><cylinderGeometry args={[mount.headRadius,mount.headRadius,mount.headThickness,18]}/><meshStandardMaterial color="#bcc2cb" metalness={.8} roughness={.26}/></mesh><Solid at={[0,.72,0]} size={[2.4,.12,.36]} color="#333643"/><Solid at={[0,.73,0]} size={[.36,.12,2.4]} color="#333643"/></group>;
 }
 function Card({index,selected,select}:{index:number;selected:string;select:Props['select']}){
  const part={selected,select};
  return <>
- <Part id={`link-${index}`} {...part}>
+ <SnakePart id={`link-${index}`} {...part}>
   <Solid at={[0,11.6,0]} size={[85,2.4,45]} color="#aa784e"/>
   <Solid at={[0,10.2,0]} size={[85,.4,45]} color="#c7a175"/>
   <Solid at={[0,12.8,0]} size={[85,.4,45]} color="#d7b88a"/>
   {[-30,30].map(x=><Solid key={x} at={[x,14.5,0]} size={[24,3,45]} color="#be966c"/>)}
   {[-22.5,22.5].map(z=><group key={z}>{Array.from({length:43},(_,i)=><mesh key={i} position={[-42+i*2,11.6,z]}><torusGeometry args={[.71,.16,4,9,Math.PI]}/><meshStandardMaterial color="#e3c397" roughness={.95}/></mesh>)}</group>)}
   <Text position={[0,13.05,-9]} rotation={[-Math.PI/2,0,0]} fontSize={4} color="#533b34" anchorX="center">{index===0?'HEAD':index===3?'TAIL':`LINK ${index+1}`}</Text>
- </Part>
- <Part id={`skids-${index}`} {...part}>{[-24,24].map(x=><Solid key={x} at={[x,5,0]} size={[dims.skidLength,10,dims.skidWidth]} color="#3e4653"/>)}</Part>
+ </SnakePart>
+ <SnakePart id={`skids-${index}`} {...part}>{[-24,24].map(x=><Solid key={x} at={[x,5,0]} size={[dims.skidLength,10,dims.skidWidth]} color="#3e4653"/>)}</SnakePart>
  </>;
 }
 function Servo({index,selected,select}:{index:number;selected:string;select:Props['select']}){
  const p={selected,select};
  return <>
- <Part id={`mount-${index}`} {...p}><Solid at={[34,17,0]} size={[34,2,22]} color="#a086aa"/>{[21,47].map(x=><Screw key={x} at={[x,20,0]}/>)}</Part>
- <Part id={`servo-${index}`} {...p}>
+ <SnakePart id={`mount-${index}`} {...p}>
+  <BoredPlate bounds={[17,51,-11,11]} bottom={mount.plate.bottom} top={mount.plate.top} opening={[22,46,-6.5,6.5]} holes={[...mount.servoHoles.map(x=>[x,0] as const),...mount.cardHoles]} color="#a086aa"/>
+  {mount.servoHoles.map(x=><group key={x}><Screw at={[x,mount.servoHeadY,0]}/>{x===48&&<Ring at={[x,14.8,0]} outer={1.8} inner={mount.boreRadius} height={1.2} color="#afb4c0"/>}</group>)}
+  {mount.cardHoles.map(([x,z])=><Screw key={`${x}-${z}`} at={[x,mount.cardHeadY,z]} length={8}/>)}
+ </SnakePart>
+ <SnakePart id={`servo-${index}`} {...p}>
   <Solid at={[34,26,0]} size={[23,18,12]} color="#2370b4"/>
   <Solid at={[34,35.8,0]} size={[23,1.6,12]} color="#4495cf"/>
-  <Solid at={[34,18.8,0]} size={[32,2,12]} color="#23649b"/>
+  <BoredPlate bounds={[18,50,-6,6]} bottom={mount.servoTab.bottom} top={mount.servoTab.top} holes={mount.servoHoles.map(x=>[x,0] as const)} color="#23649b"/>
   <Solid at={[34,25,6.12]} size={[14,8,.25]} color="#e2e9e7"/>
   <Text position={[34,25,6.3]} fontSize={2.1} color="#233b57">MICRO SERVO</Text>
-  <mesh position={[40,37.2,0]}><cylinderGeometry args={[3.2,3.2,2.4,24]}/><meshStandardMaterial color="#c5a34f" metalness={.7} roughness={.3}/></mesh>
+  <Ring at={[40,36,0]} outer={mount.horn.shaftRadius} inner={mount.boreRadius} height={2.4} color="#c5a34f"/>
   <Solid at={[22.2,22,0]} size={[1.4,5,4]} color="#1b2537"/>
- </Part>
+ </SnakePart>
  </>;
 }
 function Horn({index,selected,select}:{index:number;selected:string;select:Props['select']}){
- return <Part id={`horn-${index}`} selected={selected} select={select}>
-  <mesh position={[0,39,0]}><cylinderGeometry args={[4,4,2,24]}/><meshStandardMaterial color="#ece8da" roughness={.42}/></mesh>
-  <Solid at={[10,39,0]} size={[23,2,6]} color="#eee9dc"/>
-  <Screw at={[0,40.1,0]}/>
+ return <SnakePart id={`horn-${index}`} selected={selected} select={select}>
+  <Ring at={[0,38,0]} outer={4} inner={mount.horn.socketRadius} height={.6} color="#ece8da" metal={0}/><Ring at={[0,38.6,0]} outer={4} inner={mount.horn.boreRadius} height={1.4} color="#ece8da" metal={0}/>
+  <BoredPlate bounds={[3.3,21.5,-3,3]} bottom={38} top={40} color="#eee9dc"/>
+  <Screw at={[0,mount.horn.headY,0]}/>
   <Solid at={[19.5,28,0]} size={[3,20,12]} color="#a086aa"/>
-  <Solid at={[24,17.2,0]} size={[12,2.4,16]} color="#a086aa"/>
-  {[-5,5].map(z=><Screw key={z} at={[26,19.2,z]}/>)}
- </Part>;
+  <BoredPlate bounds={[18,30,-8,8]} bottom={16} top={18.4} holes={[[26,-5],[26,5]]} color="#a086aa"/>
+  {[-5,5].map(z=><Screw key={z} at={[26,19.1,z]}/>)}
+ </SnakePart>;
 }
 /** Four separate rigid bodies. Every horn shares its physical pivot with the downstream link. */
-export default function AndroidSnakeMechanism({offsets,selected,select,assembled=1}:Props){
+export default function AndroidSnakeMechanism({offsets,selected,select,assembled=1,wires=false}:Props){
  const links=useRef<(Group|null)[]>([]),horns=useRef<(Group|null)[]>([]);
  useFrame(()=>{
   const poses=snakeLinkPoses(offsets),joints=snakeJointPoses(offsets);
@@ -76,5 +95,6 @@ export default function AndroidSnakeMechanism({offsets,selected,select,assembled
  return <group name="android-snake-mechanism" scale={.01} position={[-1.44,0,0]}>
   {[0,1,2,3].map(index=><group key={index} ref={node=>{links.current[index]=node;}}><Card index={index} selected={selected} select={select}/>{index<3&&<Servo index={index} selected={selected} select={select}/>}</group>)}
   {[0,1,2].map(index=><group key={index} ref={node=>{horns.current[index]=node;}}><Horn index={index} selected={selected} select={select}/></group>)}
+  {wires&&<SnakeHarness offsets={offsets} selected={selected} select={select}/>}
  </group>;
 }
