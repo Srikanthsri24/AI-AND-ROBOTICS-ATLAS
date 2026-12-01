@@ -5,9 +5,11 @@ import {OrbitControls,Html} from '@react-three/drei';
 import {Box3,Vector3,type Group} from 'three';
 import Mechanism,{snakeMechanicalParts} from '../../src/modules/AndroidSnakeMechanism';
 import {snakeControllerInitial,snakeControllerLoop} from '../../src/data/android-snake-controller';
+import {snakeLogicWireParts} from '../../src/modules/AndroidSnakeLogicWires';
+import Electronics,{snakeElectronicsParts} from '../../src/modules/AndroidSnakeElectronics';
 import {snakeHarnessParts} from '../../src/modules/AndroidSnakeHarness';
 import type {SnakeCommand} from '../../src/data/android-snake';
-const allParts=[...snakeMechanicalParts,...snakeHarnessParts];
+const allParts=[...snakeMechanicalParts,...snakeHarnessParts,...snakeElectronicsParts,...snakeLogicWireParts];
 function Scene({selected,select,state}:{selected:string;select:(id:string)=>void;state:ReturnType<typeof snakeControllerInitial>}){
  const root=useRef<Group>(null),anchor=useRef<Group>(null),three=useThree();
  useFrame(()=>{
@@ -17,7 +19,7 @@ function Scene({selected,select,state}:{selected:string;select:(id:string)=>void
  });
  return <><color attach="background" args={['#e9e6f2']}/><ambientLight intensity={1.1}/><directionalLight position={[2,7,4]} intensity={2.4} castShadow/><directionalLight position={[-3,3,-4]} intensity={1.2} color="#d1d5ff"/>
  <mesh rotation={[-Math.PI/2,0,0]} position={[0,-.015,0]} receiveShadow><planeGeometry args={[12,8]}/><meshStandardMaterial color="#d3cede" roughness={.85}/></mesh>
- <group ref={root}><Mechanism wires offsets={state.angles.map(a=>a-90)} selected={selected} select={select}/></group>
+ <group ref={root}><Mechanism wires offsets={state.angles.map(a=>a-90)} selected={selected} select={select}/><group scale={.01} position={[-1.44,0,0]}><Electronics selected={selected} select={select}/></group></group>
  <group ref={anchor}>{selected&&<Html center style={{pointerEvents:'none',whiteSpace:'nowrap',background:'#292249',color:'white',padding:'8px 12px',borderRadius:8,font:'14px sans-serif'}}>{allParts.find(p=>p.id===selected)?.label}</Html>}</group>
  <OrbitControls makeDefault target={[0,.15,0]} minDistance={2} maxDistance={9}/></>;
 }
