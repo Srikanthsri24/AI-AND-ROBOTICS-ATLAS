@@ -3,12 +3,13 @@ import type { Build } from './guided-projects';
 export const solarLoads = [440,660,0] as const;
 export type SolarLoad = typeof solarLoads[number];
 
-// A classroom approximation of a silicon panel's current plateau and voltage knee.
+// Classroom approximation using the photographed panel's nominal 7.7 V open
+// circuit, 6.5 V knee and 180 mA reference. Not measured I–V characterization.
 export function solarReading(light:number,load:SolarLoad) {
   const fraction=light/100;
-  const openVoltage=fraction===0?0:Math.max(0,7.1+.65*Math.log(fraction));
-  const currentLimit=.167*fraction;
-  const knee=openVoltage*.82;
+  const openVoltage=fraction===0?0:Math.max(0,7.7+.65*Math.log(fraction));
+  const currentLimit=.180*fraction;
+  const knee=openVoltage*(6.5/7.7);
   const totalResistance=load+.1;
   const amps=load===0||currentLimit===0?0:Math.min(
     currentLimit, openVoltage/(totalResistance+(openVoltage-knee)/currentLimit),
