@@ -3,6 +3,7 @@ import {useFrame} from '@react-three/fiber';
 import {Text} from '@react-three/drei';
 import {Group,Shape,Path,ExtrudeGeometry} from 'three';
 import SnakeHarness from './AndroidSnakeHarness';
+import type {SnakeHarnessInsertion} from '../data/android-snake-harness';
 import {snakeMount as mount} from '../data/android-snake-mount';
 import {SnakePart} from './AndroidSnakePart';
 import {snakeJointPoses,snakeLinkPoses,snakeMechanism as dims} from '../data/android-snake-mechanism';
@@ -20,7 +21,7 @@ export const snakeMechanicalParts = Array.from({length:4},(_,index)=>[
  ]:[]),
 ]).flat();
 type XYZ=[number,number,number];
-type Props={offsets:readonly number[];selected:string;select:(id:string)=>void;assembled?:number;wires?:boolean};
+type Props={offsets:readonly number[];selected:string;select:(id:string)=>void;assembled?:number;wires?:boolean;harnessMotion?:readonly SnakeHarnessInsertion[]};
 function Solid({at,size,color,metal=0}:{at:XYZ;size:XYZ;color:string;metal?:number}){
  return <mesh position={at} castShadow receiveShadow><boxGeometry args={size}/><meshStandardMaterial color={color} metalness={metal} roughness={metal?.32:.73}/></mesh>;
 }
@@ -89,7 +90,7 @@ function Horn({index,selected,select}:{index:number;selected:string;select:Props
  </SnakePart></>;
 }
 /** Four separate rigid bodies. Every horn shares its physical pivot with the downstream link. */
-export default function AndroidSnakeMechanism({offsets,selected,select,assembled=1,wires=false}:Props){
+export default function AndroidSnakeMechanism({offsets,selected,select,assembled=1,wires=false,harnessMotion}:Props){
  const links=useRef<(Group|null)[]>([]),horns=useRef<(Group|null)[]>([]);
  useFrame(()=>{
   const poses=snakeLinkPoses(offsets),joints=snakeJointPoses(offsets);
@@ -99,6 +100,6 @@ export default function AndroidSnakeMechanism({offsets,selected,select,assembled
  return <group name="android-snake-mechanism" scale={.01} position={[-1.44,0,0]}>
   {[0,1,2,3].map(index=><group key={index} ref={node=>{links.current[index]=node;}}><Card index={index} selected={selected} select={select}/>{index<3&&<Servo index={index} selected={selected} select={select}/>}</group>)}
   {[0,1,2].map(index=><group key={index} ref={node=>{horns.current[index]=node;}}><Horn index={index} selected={selected} select={select}/></group>)}
-  {wires&&<SnakeHarness offsets={offsets} selected={selected} select={select}/>}
+  {wires&&<SnakeHarness motion={harnessMotion} offsets={offsets} selected={selected} select={select}/>}
  </group>;
 }
