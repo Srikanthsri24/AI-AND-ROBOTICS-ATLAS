@@ -1,0 +1,19 @@
+INA219 STEMMA QT board adaptation
+Designed by Limor Fried/Ladyada for Adafruit Industries.
+Source: https://github.com/adafruit/Adafruit-INA219-Current-Sensor-PCB
+Revision: f7ef6a540648572549d64ff2b9b1932f17173e40
+File: Adafruit INA219 STEMMA QT.brd
+SHA256: 2a114d101bf924a550649b8eadee45d16584debab93e88410f6f2ab86a05fb45
+
+The original README is distributed unchanged. It specifies Creative Commons
+Attribution/Share-Alike and refers to license.txt, which is absent from that
+revision. No more specific license version is asserted by this adaptation.
+The board-derived layout and rendered board adaptation retain the same
+Attribution/Share-Alike terms. Source file is retained in asset-sources/adafruit-ina219.
+
+Changes: Eagle outline, mounting/pad positions, six header nets, element
+placements, top copper and printed labels extracted to an offline JSON layout.
+Package heights, finishes, prepared through-hole header and hollow connector
+interiors are authored classroom envelopes; they are not manufacturer mechanical
+CAD, tolerances, current ratings or fabrication instructions. The adapted board
+matches the STEMMA QT revision in the application's existing component photo.
