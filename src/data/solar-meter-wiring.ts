@@ -9,7 +9,7 @@ function unoPort(name:string):SolarWirePort{const p=uno.headers.find(p=>p.name==
 function inaPort(net:string):SolarWirePort{const p=solarInaHeader(net);return{id:'solar-ina-header-'+net,node:'ina:'+net,kind:'female',at:[solarBench.ina[0]+p[0],solarBench.ina[1]+p[1]+3.2,solarBench.ina[2]+p[2]],axis:[0,1,0]};}
 function bread(column:number,row:number):SolarWirePort{return{id:`solar-bread-${column+1}${'ABCDE'[row]}`,node:'strip:'+(column+1),kind:'male',at:solarLoadHole(column,row,-1,15),axis:[0,1,0]};}
 function terminal(positive:boolean):SolarWirePort{const pad=solarInaPads.find(p=>p.element==='J1'&&p.pad===(positive?'2':'1'))!,p=solarInaPoint(pad.x,pad.y);return{id:'solar-ina-terminal-'+(positive?'VIN+':'VIN-'),node:'ina:'+(positive?'VIN+':'VIN-'),kind:'bare',at:[solarBench.ina[0]+p[0],solarBench.ina[1]+p[1]+solarInaClamp.coreHeight,solarBench.ina[2]+p[2]-5],axis:[0,0,-1]};}
-const adapter=(positive:boolean):SolarWirePort=>({id:'solar-adapter-'+(positive?'positive':'return'),node:'adapter:'+(positive?'+':'-'),kind:'fixed',at:[24,positive?11.1:8.9,-72],axis:[0,0,0]});
+const adapter=(positive:boolean):SolarWirePort=>({id:'solar-adapter-'+(positive?'positive':'return'),node:'adapter:'+(positive?'+':'-'),kind:'fixed',at:[solarBench.adapter[0]+24,solarBench.adapter[1]+(positive?1.1:-1.1),solarBench.adapter[2]],axis:[0,0,0]});
 /** Nine individually wired conductors. Breadboard columns here are electrical
  * five-contact strips; physical hole IDs remain distinct for each plug. */
 export function solarMeterWires(load:SolarLoad=440):SolarWire[]{if(![0,440,660].includes(load))throw new RangeError('Choose 440 Ω, 660 Ω or open load');return[

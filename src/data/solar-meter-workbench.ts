@@ -4,7 +4,7 @@ import uno from './uno-r3-board-layout.json';
 export type SolarPoint=readonly[number,number,number];
 /** Photo-matched Adafruit/Voltaic 3809 outer envelope; internal cosmetic
  * cell artwork and Atlas stand are authored teaching geometry. */
-export const solarBench={panel:{at:[-68,46,-32] as SolarPoint,angle:25*Math.PI/180,width:113,length:89,thickness:5},base:{at:[-68,4,-32] as SolarPoint,width:110,length:100,top:7},ina:[20,9,-44] as SolarPoint,uno:[58,12,24] as SolarPoint,breadboard:[-20,1,58] as SolarPoint};
+export const solarBench={adapter:[0,10,-104] as SolarPoint,panel:{at:[-68,46,-32] as SolarPoint,angle:25*Math.PI/180,width:113,length:89,thickness:5},base:{at:[-68,4,-32] as SolarPoint,width:110,length:100,top:7},ina:[20,9,-44] as SolarPoint,uno:[58,12,24] as SolarPoint,breadboard:[-20,1,58] as SolarPoint};
 export function solarPanelPoint(p:SolarPoint):SolarPoint{const {at,angle}=solarBench.panel,c=Math.cos(angle),s=Math.sin(angle);return[at[0]+p[0],at[1]+p[1]*c-p[2]*s,at[2]+p[1]*s+p[2]*c];}
 export const solarStandRails=[-43,43].map(x=>({x:solarBench.panel.at[0]+x,ends:[-35.5,35.5].map(z=>solarPanelPoint([x,-4.5,z]))}));
 export function solarLoadHole(column:number,row:number,bank:-1|1=-1,height=10):SolarPoint{const p=carMiniHole(column,bank,row);return[solarBench.breadboard[0]+p[0]*50,solarBench.breadboard[1]+height,solarBench.breadboard[2]+p[2]*50];}

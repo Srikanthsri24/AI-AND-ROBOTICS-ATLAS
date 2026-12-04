@@ -3,12 +3,12 @@ import {solarBench,solarPanelPoint,type SolarPoint as P} from './solar-meter-wor
 export const solarPanelCordLength=260;
 export const solarPanelPlugTravel=24;
 export const solarPanelCordRadius=1.5;
-export const solarPanelPlugRear:P=[0,10,-72];
-export const solarPanelSocketAt:P=[8,10,-72];
+export const solarPanelPlugRear:P=solarBench.adapter;
+export const solarPanelSocketAt:P=[solarBench.adapter[0]+8,solarBench.adapter[1],solarBench.adapter[2]];
 export const solarPanelCordStart=solarPanelPoint([0,-5,9.5]);
 /** Installed nominal 260 mm factory jacket; the adjustable rear service loop
  * keeps the jacket length fixed while the illustrated plug withdraws. */
-function points(withdrawal:number,slack:number):P[]{const p=solarPanelCordStart,a=solarBench.panel.angle;return[p,[p[0],p[1]-8*Math.sin(a),p[2]+8*Math.cos(a)],[-55,24,-21],[-29,24,-33],[-8,18,-45],[-8,23,-82],[-8,9,-100-slack],[-23,6,-112-slack],[-38,6,-100-slack],[-38,10,-85],[-12-withdrawal,10,-72],[-withdrawal,10,-72]];}
+function points(withdrawal:number,slack:number):P[]{const p=solarPanelCordStart,a=solarBench.panel.angle,z=solarBench.adapter[2];return[p,[p[0],p[1]-8*Math.sin(a),p[2]+8*Math.cos(a)],[-55,24,-21],[-55,16,-85],[-80,10,-112-slack],[-60,10,-130-slack],[-45,10,-116-slack],[-12-withdrawal,10,z],[-withdrawal,10,z]];}
 function curve(w:number,s:number){return new CatmullRomCurve3(points(w,s).map(p=>new Vector3(...p)),false,'centripetal');}
 export function solarPanelCableCurve(withdrawal=0){if(!Number.isFinite(withdrawal)||withdrawal<0||withdrawal>solarPanelPlugTravel)throw new RangeError('Panel plug withdrawal must be 0–24 mm');let low=-10,high=100;if(curve(withdrawal,low).getLength()>solarPanelCordLength||curve(withdrawal,high).getLength()<solarPanelCordLength)throw new RangeError('Panel factory cord cannot reach');for(let i=0;i<32;i++){const mid=(low+high)/2;if(curve(withdrawal,mid).getLength()<solarPanelCordLength)low=mid;else high=mid;}return curve(withdrawal,(low+high)/2);}
 export const solarPanelCableParts=[
