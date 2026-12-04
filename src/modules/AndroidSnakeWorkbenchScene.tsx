@@ -11,9 +11,12 @@ import {snakeLogicWireParts} from './AndroidSnakeLogicWires';
 import Power,{snakePowerParts} from './AndroidSnakePower';
 import Electronics,{snakeElectronicsParts} from './AndroidSnakeElectronics';
 import {snakeHarnessParts} from './AndroidSnakeHarness';
-export const snakeWorkbenchParts=[...snakeMechanicalParts,...snakeHarnessParts,...snakeElectronicsParts,...snakeLogicWireParts,...snakePowerParts];
+import Usb from './AndroidSnakeUsbParts';
+import View,{type SnakeViewRequest} from './AndroidSnakeView';
+import {snakeUsbParts} from '../data/android-snake-usb';
+export const snakeWorkbenchParts=[...snakeMechanicalParts,...snakeHarnessParts,...snakeElectronicsParts,...snakeLogicWireParts,...snakePowerParts,...snakeUsbParts];
 export type SnakeFoundationView={active:boolean;cursor:number;playing:boolean;target:number;focusKey:number};
-export default function AndroidSnakeWorkbenchScene({selected,select,state,settings,foundation,harnessMotion,connectorFocus}:{selected:string;select:(id:string)=>void;state:SnakeSession;settings:SnakeSessionSettings;foundation:SnakeFoundationView;harnessMotion?:readonly SnakeHarnessInsertion[];connectorFocus?:SnakeConnectorFocus}){
+export default function AndroidSnakeWorkbenchScene({selected,select,state,settings,foundation,harnessMotion,connectorFocus,usbRequested=false,onUsbPowerChange=()=>{},onUsbBusyChange,viewRequest}:{selected:string;select:(id:string)=>void;state:SnakeSession;settings:SnakeSessionSettings;foundation:SnakeFoundationView;harnessMotion?:readonly SnakeHarnessInsertion[];connectorFocus?:SnakeConnectorFocus;usbRequested?:boolean;onUsbPowerChange?:(powered:boolean)=>void;onUsbBusyChange?:(busy:boolean)=>void;viewRequest?:SnakeViewRequest}){
  const root=useRef<Group>(null),anchor=useRef<Group>(null),three=useThree();
  useFrame(()=>{
   const object=root.current?.getObjectByName(`snake-part:${selected}`);
@@ -22,7 +25,8 @@ export default function AndroidSnakeWorkbenchScene({selected,select,state,settin
  });
  return <><color attach="background" args={['#e9e6f2']}/><ambientLight intensity={1.1}/><directionalLight position={[2,7,4]} intensity={2.4} castShadow/><directionalLight position={[-3,3,-4]} intensity={1.2} color="#d1d5ff"/>
  <mesh rotation={[-Math.PI/2,0,0]} position={[0,-.015,0]} receiveShadow><planeGeometry args={[12,8]}/><meshStandardMaterial color="#d3cede" roughness={.85}/></mesh>
- <group ref={root}><Mechanism harnessMotion={harnessMotion} wires offsets={state.shafts.map(a=>a-90)} selected={selected} select={select}/><group scale={.01} position={[-1.44,0,0]}><Electronics harnessMotion={harnessMotion} selected={selected} select={select} powered={settings.usb} connected={settings.usb&&settings.phone} uart={settings.uartMode}/><Power selected={selected} select={select} enabled={settings.servoPower}/></group></group>
+ <group ref={root}><Mechanism harnessMotion={harnessMotion} wires offsets={state.shafts.map(a=>a-90)} selected={selected} select={select}/><group scale={.01} position={[-1.44,0,0]}><Electronics harnessMotion={harnessMotion} selected={selected} select={select} powered={settings.usb} connected={settings.usb&&settings.phone} uart={settings.uartMode}/><Power selected={selected} select={select} enabled={settings.servoPower}/>{!foundation.active&&<Usb requested={usbRequested} selected={selected} choose={select} onPowerChange={onUsbPowerChange} onBusyChange={onUsbBusyChange} rows={[`Command: ${state.controller.mode}`,`Simulated angles: ${state.shafts.join(', ')} deg`,'Not sketch serial output']}/>}</group></group>
+ <View root={root} request={viewRequest} disabled={foundation.active}/>
  <ConnectorFocus root={root} request={connectorFocus} disabled={foundation.active}/>
  <FoundationMotion root={root} active={foundation.active} cursor={foundation.cursor} focusKey={foundation.focusKey}/>
  <group ref={anchor}>{selected&&<Html center calculatePosition={(object,camera,size)=>{const p=new Vector3().setFromMatrixPosition(object.matrixWorld).project(camera);const halfWidth=Math.min(142,(size.width-24)/2);return [Math.max(halfWidth+8,Math.min(size.width-halfWidth-8,(p.x*.5+.5)*size.width)),Math.max(28,Math.min(size.height-28,(-p.y*.5+.5)*size.height))];}} style={{pointerEvents:'none',whiteSpace:'normal',width:240,maxWidth:'calc(100vw - 64px)',textAlign:'center',background:'#292249',color:'white',padding:'8px 12px',borderRadius:8,font:'14px sans-serif'}}>{snakeWorkbenchParts.find(p=>p.id===selected)?.label}</Html>}</group>
