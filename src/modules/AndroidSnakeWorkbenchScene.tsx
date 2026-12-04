@@ -12,11 +12,14 @@ import Power,{snakePowerParts} from './AndroidSnakePower';
 import Electronics,{snakeElectronicsParts} from './AndroidSnakeElectronics';
 import {snakeHarnessParts} from './AndroidSnakeHarness';
 import Usb from './AndroidSnakeUsbParts';
+import Phone from './AndroidSnakePhone';
+import {snakePhoneParts} from '../data/android-snake-phone';
+import type {SnakeCommand} from '../data/android-snake';
 import View,{type SnakeViewRequest} from './AndroidSnakeView';
 import {snakeUsbParts} from '../data/android-snake-usb';
-export const snakeWorkbenchParts=[...snakeMechanicalParts,...snakeHarnessParts,...snakeElectronicsParts,...snakeLogicWireParts,...snakePowerParts,...snakeUsbParts];
+export const snakeWorkbenchParts=[...snakeMechanicalParts,...snakeHarnessParts,...snakeElectronicsParts,...snakeLogicWireParts,...snakePowerParts,...snakeUsbParts,...snakePhoneParts];
 export type SnakeFoundationView={active:boolean;cursor:number;playing:boolean;target:number;focusKey:number};
-export default function AndroidSnakeWorkbenchScene({selected,select,state,settings,foundation,harnessMotion,connectorFocus,usbRequested=false,onUsbPowerChange=()=>{},onUsbBusyChange,viewRequest}:{selected:string;select:(id:string)=>void;state:SnakeSession;settings:SnakeSessionSettings;foundation:SnakeFoundationView;harnessMotion?:readonly SnakeHarnessInsertion[];connectorFocus?:SnakeConnectorFocus;usbRequested?:boolean;onUsbPowerChange?:(powered:boolean)=>void;onUsbBusyChange?:(busy:boolean)=>void;viewRequest?:SnakeViewRequest}){
+export default function AndroidSnakeWorkbenchScene({selected,select,state,settings,foundation,harnessMotion,connectorFocus,usbRequested=false,onUsbPowerChange=()=>{},onUsbBusyChange,viewRequest,onPhoneToggle=()=>{},onPhoneCommand=()=>{}}:{selected:string;select:(id:string)=>void;state:SnakeSession;settings:SnakeSessionSettings;foundation:SnakeFoundationView;harnessMotion?:readonly SnakeHarnessInsertion[];connectorFocus?:SnakeConnectorFocus;usbRequested?:boolean;onUsbPowerChange?:(powered:boolean)=>void;onUsbBusyChange?:(busy:boolean)=>void;viewRequest?:SnakeViewRequest;onPhoneToggle?:()=>void;onPhoneCommand?:(code:SnakeCommand)=>void}){
  const root=useRef<Group>(null),anchor=useRef<Group>(null),three=useThree();
  useFrame(()=>{
   const object=root.current?.getObjectByName(`snake-part:${selected}`);
@@ -25,7 +28,7 @@ export default function AndroidSnakeWorkbenchScene({selected,select,state,settin
  });
  return <><color attach="background" args={['#e9e6f2']}/><ambientLight intensity={1.1}/><directionalLight position={[2,7,4]} intensity={2.4} castShadow/><directionalLight position={[-3,3,-4]} intensity={1.2} color="#d1d5ff"/>
  <mesh rotation={[-Math.PI/2,0,0]} position={[0,-.015,0]} receiveShadow><planeGeometry args={[12,8]}/><meshStandardMaterial color="#d3cede" roughness={.85}/></mesh>
- <group ref={root}><Mechanism harnessMotion={harnessMotion} wires offsets={state.shafts.map(a=>a-90)} selected={selected} select={select}/><group scale={.01} position={[-1.44,0,0]}><Electronics harnessMotion={harnessMotion} selected={selected} select={select} powered={settings.usb} connected={settings.usb&&settings.phone} uart={settings.uartMode}/><Power selected={selected} select={select} enabled={settings.servoPower}/>{!foundation.active&&<Usb requested={usbRequested} selected={selected} choose={select} onPowerChange={onUsbPowerChange} onBusyChange={onUsbBusyChange} rows={[`Command: ${state.controller.mode}`,`Simulated angles: ${state.shafts.join(', ')} deg`,'Not sketch serial output']}/>}</group></group>
+ <group ref={root}><Mechanism harnessMotion={harnessMotion} wires offsets={state.shafts.map(a=>a-90)} selected={selected} select={select}/><group scale={.01} position={[-1.44,0,0]}><Electronics harnessMotion={harnessMotion} selected={selected} select={select} powered={settings.usb} connected={settings.usb&&settings.phone} uart={settings.uartMode}/><Power selected={selected} select={select} enabled={settings.servoPower}/>{!foundation.active&&<Usb requested={usbRequested} selected={selected} choose={select} onPowerChange={onUsbPowerChange} onBusyChange={onUsbBusyChange} rows={[`Command: ${state.controller.mode}`,`Simulated angles: ${state.shafts.join(', ')} deg`,'Not sketch serial output']}/>}{!foundation.active&&<Phone selected={selected} select={select} settings={settings} onConnectToggle={onPhoneToggle} onCommand={onPhoneCommand}/>}</group></group>
  <View root={root} request={viewRequest} disabled={foundation.active}/>
  <ConnectorFocus root={root} request={connectorFocus} disabled={foundation.active}/>
  <FoundationMotion root={root} active={foundation.active} cursor={foundation.cursor} focusKey={foundation.focusKey}/>
