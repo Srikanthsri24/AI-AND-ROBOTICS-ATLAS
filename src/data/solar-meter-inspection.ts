@@ -1,0 +1,3 @@
+import{Box3,Mesh,InstancedMesh,type Object3D}from'three';
+/** Hidden future assembly components must not displace a visible-part label. */
+export function solarVisibleBox(root:Object3D){const box=new Box3();root.updateWorldMatrix(true,true);root.traverse(o=>{for(let p:Object3D|null=o;p;p=p.parent)if(!p.visible)return;if(o instanceof InstancedMesh){o.computeBoundingBox();if(o.boundingBox)box.union(o.boundingBox.clone().applyMatrix4(o.matrixWorld));}else if(o instanceof Mesh){o.geometry.computeBoundingBox();if(o.geometry.boundingBox)box.union(o.geometry.boundingBox.clone().applyMatrix4(o.matrixWorld));}});return box;}

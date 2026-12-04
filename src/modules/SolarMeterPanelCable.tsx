@@ -12,6 +12,7 @@ export default function SolarMeterPanelCable({selected='',choose=()=>{},withdraw
  const shapes=useMemo(()=>({outer:sleeve(1.75,1.5),inner:sleeve(.75,.55),separator:sleeve(1.5,.75),socket:sleeve(3.5,1.95),return:sleeve(1.85,1.75)}),[]);
  const c=(id:string,color:string)=>selected===id?'#b78be8':color,tag=(id:string,node:ReactNode)=><group name={id} userData={{partId:id}} onClick={e=>{e.stopPropagation();choose(id);}}>{node}</group>,box=(id:string,p:P,size:P,color:string)=><mesh position={[...p]} castShadow><boxGeometry args={[...size]}/><meshStandardMaterial color={c(id,color)} roughness={.6}/></mesh>,solid=(id:string,x:number,length:number,radius:number,color:string,metal=.7)=><mesh position={[x+length/2,0,0]} rotation={[0,0,Math.PI/2]} castShadow><cylinderGeometry args={[radius,radius,length,28]}/><meshStandardMaterial color={c(id,color)} metalness={metal} roughness={metal?.3:.6}/></mesh>,tube=(id:string,shape:Shape,x:number,length:number,color:string,metal=.7)=><mesh position={[x,0,0]} rotation={[0,Math.PI/2,0]} castShadow><extrudeGeometry args={[shape,{depth:length,bevelEnabled:false,curveSegments:32}]}/><meshStandardMaterial color={c(id,color)} metalness={metal} roughness={metal?.3:.6}/></mesh>;
  return<group ref={root} name="solar-panel-cord-and-adapter" userData={{withdrawal,length:260}}>
+ <group name="solar-panel-cord-moving-unit">
  {tag('solar-panel-factory-cable',<mesh name="solar-panel-factory-jacket" geometry={cord} castShadow><meshStandardMaterial color={c('solar-panel-factory-cable','#b84f51')} roughness={.55}/></mesh>)}
  <group ref={mover} name="solar-panel-plug-mover" position={[rear[0],rear[1],rear[2]]}>
  {tag('solar-panel-male-body',<>{solid('solar-panel-male-body',0,8,3,'#3a3c44',0)}{[0,1,2].map(i=><group key={i}>{solid('solar-panel-male-body',i*.9, .45,3.15,'#33363c',0)}</group>)}</>)}
@@ -19,11 +20,14 @@ export default function SolarMeterPanelCable({selected='',choose=()=>{},withdraw
  {tag('solar-panel-inner-contact',tube('solar-panel-inner-contact',shapes.inner,8,9.8,'#bca26a'))}
  {tag('solar-panel-plug-insulator',tube('solar-panel-plug-insulator',shapes.separator,8,10.01,'#ddd7c7',0))}
  </group>
+ </group>
+ <group name="solar-panel-adapter-unit">
  <group name="solar-panel-adapter" position={[0,10,-72]}>
  {tag('solar-panel-socket-body',<>{tube('solar-panel-socket-body',shapes.socket,8,16,'#303641',0)}{solid('solar-panel-socket-body',22,2,3.5,'#303641',0)}</>)}
  {tag('solar-panel-socket-return',tube('solar-panel-socket-return',shapes.return,10,7,'#b8a66e'))}
  {tag('solar-panel-socket-positive',solid('solar-panel-socket-positive',9,13,.55,'#c4ad72'))}
  </group>
  {tag('solar-panel-adapter-base',<>{box('solar-panel-adapter-base',[16,2.5,-72],[30,5,14],'#665a7b')}{[17,21].map(x=><group key={x}>{box('solar-panel-adapter-base',[x,5.75,-72],[2,1.5,3],'#393b45')}</group>)}</>)}
+ </group>
  </group>;
 }

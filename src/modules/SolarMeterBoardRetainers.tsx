@@ -12,7 +12,7 @@ export default function SolarMeterBoardRetainers({selected,choose}:{selected:str
  return<group name="solar-board-retainers">{solarBoardRetainers.map((r,i)=>{const color=selected===r.id?'#b78be8':'#e1dce7';return<group key={r.id} name={r.id} position={[...r.at]} userData={{partId:r.id}} onClick={e=>{e.stopPropagation();choose(r.id);}}>
  <mesh name={r.id+'-washer'} rotation={[-Math.PI/2,0,0]} geometry={washer} castShadow><meshStandardMaterial color={color} roughness={.63}/></mesh>
  <group name={r.id+'-screw'} position={[0,.3,0]}>
- <mesh name={r.id+'-shaft'} position={[0,-r.length/2,0]}><cylinderGeometry args={[.86,.86,r.length,24]}/><meshStandardMaterial color={color} roughness={.58}/></mesh>
+ <mesh name={r.id+'-shaft'} position={[0,-r.length/2,0]}><cylinderGeometry args={[.75,.75,r.length,24]}/><meshStandardMaterial color={color} roughness={.58}/></mesh>
  <mesh name={r.id+'-thread'} geometry={threads[i<4?0:1]}><meshStandardMaterial color={color} roughness={.58}/></mesh>
  <mesh position={[0,.3,0]} castShadow><cylinderGeometry args={[1.7,1.7,.6,32]}/><meshStandardMaterial color={color} roughness={.58}/></mesh>
  {halves.map((g,j)=><mesh key={j} name={r.id+'-slot-half-'+j} position={[0,.6,0]} rotation={[-Math.PI/2,0,0]} geometry={g} castShadow><meshStandardMaterial color={color} roughness={.58}/></mesh>)}
