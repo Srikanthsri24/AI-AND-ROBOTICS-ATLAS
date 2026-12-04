@@ -3431,3 +3431,6 @@ Solar-meter private harness checkpoint: nine distinct constant-length jackets an
 
 
 Solar-meter private retaining-hardware checkpoint: eight individually selectable nylon screws/washers now align to actual board mounting holes, with helical thread envelopes and open blind screwdriver slots. All 24 solar tests and focused TypeScript pass. Desktop/phone native checks pass eight direct surface clicks/highlights/explanations, rendered slot depths/shaft lengths/washer bores and existing supports/load/shade regressions. Retainer assembly motion, USB/readings and final release remain pending; count stays 102/150.
+
+
+Solar-meter private USB checkpoint: added a project-specific computer/650 mm constant-length cable, actual Uno/host mating interfaces, host-first insertion, reverse removal and pause-aware physical logic power. All 28 solar tests and focused TypeScript pass. Desktop/phone native checks pass twelve actual selections/labels, physical contacts, GPU joins/length, ordered movement and power/pause gates; 2,125 sampled cable/harness comparisons pass. Firmware/readings and final guided assembly/release remain pending. Registry stays 102/150.
