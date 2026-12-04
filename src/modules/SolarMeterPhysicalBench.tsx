@@ -1,6 +1,7 @@
 import{useEffect,useMemo,useRef,memo,type ReactNode}from'react';import{useFrame}from'@react-three/fiber';import{Text}from'@react-three/drei';import{Shape,Path,Group,CurvePath,LineCurve3,QuadraticBezierCurve3,Vector3,TubeGeometry}from'three';
 import{carMiniHole}from'../data/bluetooth-mini-breadboard';
 import Wires from'./SolarMeterWires';
+import Retainers from'./SolarMeterBoardRetainers';
 import type{SolarInaClampKey,SolarInaClampPhase}from'../data/solar-meter-board';
 import type{SolarLoad}from'../data/solar-meter';
 import type{SolarWireId}from'../data/solar-meter-wiring';
@@ -29,6 +30,7 @@ export default function SolarMeterPhysicalBench({selected='',choose=()=>{},shade
  </group>
  {tag('solar-electronics-base',<>{box('solar-electronics-base',[20,3,-44],[50,6,40],'#5b526f')}{box('solar-electronics-base',[58,3,24],[82,6,64],'#5b526f')}</>)}
  {tag('solar-board-supports',<>{[...solarInaSupports,...solarUnoSupports].map((p,i)=><mesh key={i} position={[...p]} rotation={[-Math.PI/2,0,0]} castShadow><extrudeGeometry args={[support,{depth:i<4?2.2:5.2,bevelEnabled:false,curveSegments:24}]}/><meshStandardMaterial color={c('solar-board-supports','#d4c6e3')}/></mesh>)}</>)}
+ <Retainers selected={selected} choose={choose}/>
  <group position={[...B.ina]}><StableIna {...{selected,choose,clamps,onClampPhase}} clampPaused={wiresPaused} powered={usb}/></group>
  <group name="solar-uno-unit" position={[...B.uno]} scale={50}><StableUno selected={selected} select={choose} powered={usb} individualHeaders cpuGlyphs flatUsbContacts partPrefix="solar-"/></group>
  <group position={[...B.breadboard]} scale={50}>{tag('solar-load-board',<><StableBreadboard selected={selected==='solar-load-board'} flatBase cpuGlyphs markStrips={false} supplyLabel="" returnLabel=""/>{Array.from({length:17},(_,i)=>[-1,1].map(side=><group key={i+':'+side}>{print(String(i+1),[(i-8)*.0508,.201,side*.324],.022,'#675f70')}</group>))}{([-1,1]as const).flatMap(bank=>Array.from({length:5},(_,row)=><group key={bank+':'+row}>{print((bank<0?'ABCDE':'FGHIJ')[row],[-.45,.201,carMiniHole(0,bank,row)[2]],.022,'#675f70')}</group>))}</>)}</group>

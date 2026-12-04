@@ -60,3 +60,10 @@ Four new unit tests pass; all 23 solar tests passed. The exact segment-distance 
 Earlier native checks found a clipped caption and a real plug-position reset during React rerender. Captions now project within the canvas with a leader to the selected part; stable initial-position vectors let the frame controller own actual plug movement without prop resets. The final passing interaction run includes both corrections. A missing local Playwright lookup was resolved by using the installed runtime module path before the final hardware check.
 
 Not yet a released workshop: retaining fasteners, USB/computer, firmware/readings integration, staged student assembly, load-transfer animation and final six-stage release checks remain pending. Registry stays 102/150.
+
+
+## Eight individual PCB retainers — private checkpoint
+
+Both boards now have four separate nylon M2 teaching retainers aligned to their source mounting coordinates. Each includes an insulating pierced washer, a threaded shaft and a real blind screwdriver slot. The INA219 uses nominal 6 mm under-head length and the Uno 9 mm; each reaches into its prepared insulating base. Washer planes meet the rendered mounting-ring planes. These are Atlas-authored nominal envelopes, not supplier CAD or manufacturing/thread-tolerance certification. Retainer motion and staged tightening instructions are not implemented yet.
+
+All 24 solar unit checks and focused strict fixture TypeScript pass. Native Chrome at desktop 1300 and mobile 390 px verifies all eight actual retainer surface clicks, changed material highlights and function/connection explanations. Downward rays distinguish the actual recessed slot floor from the higher head halves; nominal shaft lengths and washer bores are checked on rendered meshes. Existing resistor/contact, base-foot and shade-motion regressions also pass with the new hardware present. No runtime errors or horizontal overflow. Whole-bench desktop render reviewed. No public registration/count change; USB, readings, student assembly and final release checks remain pending.
