@@ -1,8 +1,16 @@
-# Solar power measurement workshop — private build
+# Solar power measurement workshop — release
 
-Directory-56 is not registered as a completed sixth stage. The published workshop count remains 102/150; 48 Phase 1 workshops and 61 Phase 2 guides remain.
+Directory-56 is registered as completed workshop **103/150**. Phase 1 has **47** workshops remaining; Phase 2 has **61** unpublished guides remaining. The full 211-guide goal remains active.
 
-Current private build: 27 staged mechanical placements, 21 staged wiring/clamp/panel-connector actions and physical USB/sketch-driven measurement inspection. Animated 11A↔15A/open-return changes are also implemented. The combined commissioning flow, trials/final shell, material-list/fifth-stage coherence and compiled release verification remain pending. Mechanical preview: `http://127.0.0.1:5190/scripts/fixtures/solar-meter-assembly.html`; wiring preview: `http://127.0.0.1:5190/scripts/fixtures/solar-meter-wiring.html`; running circuit preview: `http://127.0.0.1:5190/scripts/fixtures/solar-meter-bench.html?usb=1`. Load-transfer preview: `http://127.0.0.1:5190/scripts/fixtures/solar-meter-load-transfer.html`. These are development fixtures, not published workshops.
+## Combined release verification
+
+The public sixth stage combines all 27 mechanical placements and 21 wiring/clamp/connector actions, physical USB connection, simulated programming, measurement commissioning and experiments. The fifth-stage finished demo uses this same detailed workbench. The component inventory distinguishes six photographed electronics from instructor-prepared fixtures; assembly instructions name the actual resistor contact columns and distinguish INA219 logic VIN from measured VIN+/VIN−.
+
+All 53 solar tests pass, including fresh-read observation gates, CSV samples, safe checkpoint restoration, controller/sketch reference, geometry, wire routing, USB and load-transfer behavior. Full TypeScript and standard Vite production build pass. Native desktop/phone combined-flow checks complete every placement and wiring step, upload, shade/light observations, both resistive loads and open return, CSV export, guide return, review, reset and reload. Cover comparison automatically captures actual sunny and covered readings. Public development and compiled-preview checks exercise all six routes at 1300 and 390 px, downloaded sketch identity, photograph loading, demo behavior and real assembly controls with no runtime errors or horizontal overflow.
+
+Final navigation regression found a Drei HTML-label cleanup attempting to remove a detached DOM child when leaving the canvas. The caption now owns and safely removes its overlay, retaining the projected label and actual 3D leader. Development desktop/phone public routes and full 27+21-step workflows pass after this correction. Whole-workbench framing uses visible geometry, and enabled primary-button hover text remains white on the Atlas purple background.
+
+The browser simulates firmware preparation and circuit response; it does not program real hardware. Panel response is an educational curve, not measured supplier performance. Source-derived board layout and authored connector/fixture geometry retain the limits and attribution described below. Previous private checkpoints are retained as historical development evidence.
 
 ## Photo-matched INA219 board, 5 December 2026
 

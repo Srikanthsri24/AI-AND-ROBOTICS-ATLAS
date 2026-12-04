@@ -9,6 +9,6 @@ export default function SolarMeterRuntimeBridge({runtime,physical,target,load,li
  const loose:SolarWireId[]=solarMeterWires(load).filter(w=>{const m=scene.getObjectByName('solar-wire-assembly-'+w.id)?.userData;return!m||m.from!==0||m.to!==0;}).map(w=>w.id);
  physical.current={usb:usb?.powered===true,usbBusy:usb?.busy??true,panelMated:panel?.mated===true,shade,load,light,loose,clampsClosed:clamps?.['VIN+']===0&&clamps?.['VIN-']===0};
  runtime.current=solarRuntimeAdvance(runtime.current,Math.min(dt,.05)*1000,target,physical.current);
- const key=JSON.stringify([runtime.current.programmed,runtime.current.uploading,Math.floor(runtime.current.uploadMs/100),runtime.current.session.controller,Math.round(shade*10),load,light,physical.current.usb,physical.current.usbBusy,physical.current.panelMated,loose,physical.current.clampsClosed,runtime.current.notice]);if(key!==last.current){last.current=key;onUpdate(runtime.current,physical.current);}
+ const key=JSON.stringify([runtime.current.programmed,runtime.current.uploading,Math.floor(runtime.current.uploadMs/100),runtime.current.session.controller,Math.round(shade*10),shade===0,shade===1,load,light,physical.current.usb,physical.current.usbBusy,physical.current.panelMated,loose,physical.current.clampsClosed,runtime.current.notice]);if(key!==last.current){last.current=key;onUpdate(runtime.current,physical.current);}
  },.0);return null;
 }
