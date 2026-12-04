@@ -5,6 +5,7 @@ import Uno from './BluetoothCarUno';
 import Radio,{bluetoothBoardParts} from './BluetoothWorkshopBoards';
 import LogicWires from './AndroidSnakeLogicWires';
 import {SnakePart} from './AndroidSnakePart';
+import type {SnakeWireState} from '../data/android-snake-wiring';
 import type {SnakeHarnessInsertion} from '../data/android-snake-harness';
 import unoLayout from '../data/uno-r3-board-layout.json';
 import {bluetoothRadioHeaderNames} from '../data/bluetooth-board-geometry';
@@ -47,7 +48,7 @@ function BoardSupports({fasteners=false,board}:{fasteners?:boolean;board?:string
  return <>{snakeBoardMounts.filter(mount=>!board||mount.board===board).map(mount=><group name={fasteners?'snake-fastener':undefined} key={mount.id} position={[mount.at[0],0,mount.at[2]]}><>{!fasteners&&<mesh geometry={geometry} position={[0,6,0]} rotation={[-Math.PI/2,0,0]}><meshStandardMaterial color="#d6c8e5" roughness={.6}/></mesh>}{fasteners&&<><mesh position={[0,9.8,0]}><cylinderGeometry args={[.85,.85,6,16]}/><meshStandardMaterial color="#b5bbc7" metalness={.8} roughness={.3}/></mesh><mesh position={[0,13.5,0]}><cylinderGeometry args={[1.8,1.8,1.4,20]}/><meshStandardMaterial color="#bbc1cc" metalness={.8} roughness={.3}/></mesh><Box at={[0,14.23,0]} size={[2,.08,.4]} color="#394152"/></>}</></group>)}</>;
 }
 function MetalBranch({points}:{points:Point[]}){const key=JSON.stringify(points),geometry=useMemo(()=>new TubeGeometry(new CatmullRomCurve3(points.map(p=>new Vector3(...p)),false,'centripetal'),32,.65,8,false),[key]);useEffect(()=>()=>geometry.dispose(),[geometry]);return <mesh geometry={geometry}><meshStandardMaterial color="#c59866" metalness={.75} roughness={.35}/></mesh>;}
-export default function AndroidSnakeElectronics({selected,select,powered=false,connected=false,uart=true,harnessMotion}:{selected:string;select:(id:string)=>void;powered?:boolean;connected?:boolean;uart?:boolean;harnessMotion?:readonly SnakeHarnessInsertion[]}){
+export default function AndroidSnakeElectronics({selected,select,powered=false,connected=false,uart=true,harnessMotion,wireState}:{selected:string;select:(id:string)=>void;powered?:boolean;connected?:boolean;uart?:boolean;harnessMotion?:readonly SnakeHarnessInsertion[];wireState?:SnakeWireState}){
  const root=useRef<Group>(null);
  useEffect(()=>{root.current?.traverse(object=>{if(object.userData.partId&&!object.children.some(child=>child.userData.partId===object.userData.partId))object.name='snake-part:'+object.userData.partId;});},[]);
  return <group name="snake-electronics" ref={root}>
@@ -62,7 +63,7 @@ export default function AndroidSnakeElectronics({selected,select,powered=false,c
   {[0,1,2].map(joint=>{const point=snakeServoPortContact(joint,id==='servo-ground-bus'?0:1);return <MetalBranch key={joint} points={[[point[0],14,point[2]],[point[0],12,point[2]-6],[point[0],9,Number(z)]]}/>;})}
  </SnakePart>)}
  {[0,1,2].map(joint=><group key={joint} name={`snake-bench-plug-mover-${joint}`} position={[0,harnessMotion?.[joint]?.benchWithdrawal??0,0]}><SnakePart id={`bench-plug-${joint}`} selected={selected} select={select}><group position={[20+96*joint,0,-110]}>{[-2.54,0,2.54].map(x=><group key={x}><Box at={[x,27,0]} size={[2.3,6,2.3]} color="#303644"/><Box at={[x,22,0]} size={[.64,4,.64]} color="#cfaf6d" metal={.8}/></group>)}</group></SnakePart></group>)}
- <LogicWires selected={selected} select={select}/>
+ <LogicWires selected={selected} select={select} wireState={wireState}/>
  {[0,1,2].map(joint=><SnakePart key={joint} id={`servo-port-${joint}`} selected={selected} select={select}><group position={[20+96*joint,0,-110]}><Box at={[0,10,0]} size={[14,8,12]} color="#b9abc9"/><VerticalSocket/><Text position={[0,14.2,10]} rotation={[-Math.PI/2,0,0]} fontSize={3} color="#32284f">{`J${joint+1}  G  +5  S`}</Text></group></SnakePart>)}
  </group>;
 }

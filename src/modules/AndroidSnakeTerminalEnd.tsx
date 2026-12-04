@@ -1,0 +1,5 @@
+import {useMemo,useEffect} from 'react';
+import {Shape,Path,ExtrudeGeometry} from 'three';
+import {snakePowerClamps,type SnakePowerClamp} from '../data/android-snake-power';
+/** The conductor and sleeve belong to the removable lead, not the stationary clamp. */
+export default function AndroidSnakeTerminalEnd({name}:{name:SnakePowerClamp}){const c=snakePowerClamps[name],geometry=useMemo(()=>{const s=new Shape();s.absarc(0,0,.85,0,Math.PI*2,false);const h=new Path();h.absarc(0,0,.62,0,Math.PI*2,true);s.holes.push(h);return new ExtrudeGeometry(s,{depth:3,bevelEnabled:false,curveSegments:20});},[]);useEffect(()=>()=>geometry.dispose(),[geometry]);return <><mesh name={'snake-terminal-conductor-'+name} position={[c.x,10.2,c.z+c.side*3]} rotation={[Math.PI/2,0,0]}><cylinderGeometry args={[.6,.6,6,16]}/><meshStandardMaterial color="#c59c6d" metalness={.8}/></mesh><mesh geometry={geometry} position={[c.x,10.2,c.z+(c.side===-1?-6:3)]}><meshStandardMaterial color={name==='positive'?'#b54051':'#3a4051'} roughness={.4}/></mesh></>;}
