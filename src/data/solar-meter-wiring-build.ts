@@ -17,7 +17,7 @@ export const solarWiringSteps:readonly SolarWiringStep[]=[
  {id:'panel-plug',title:'Seat the covered panel connector',what:'Keep the opaque shade closed. Align the matching 3.5 × 1.1 mm plug and socket, then slide the plug straight in.',why:'The illustrated adapter is centre-positive; verify real hardware polarity before wiring. Solar positive goes through the shunt and resistor load, never to Uno 5 V.',check:'The plug is fully seated, both terminal plates are closed and the USB cable remains disconnected.',part:'solar-panel-male-body',duration:1600,action:{panel:true}},
 ];
 export type SolarWiringState={step:number;progress:number;playing:boolean};
-export type SolarWiringPose={motions:SolarWireMotions;clamps:Partial<Record<SolarInaClampKey,number>>;panelWithdrawal:number;visibleWires:readonly SolarWireId[]};
+export type SolarWiringPose={returnContact?:number;motions:SolarWireMotions;clamps:Partial<Record<SolarInaClampKey,number>>;panelWithdrawal:number;visibleWires:readonly SolarWireId[]};
 export const solarWiringInitial=():SolarWiringState=>({step:0,progress:0,playing:false});
 export function solarWiringAdvance(s:SolarWiringState,ms:number):SolarWiringState{if(!Number.isFinite(ms)||ms<0||ms>100)throw new RangeError('Use 0–100 ms wiring frames');if(!s.playing)return s;const progress=Math.min(1,s.progress+ms/solarWiringSteps[s.step].duration);return{...s,progress,playing:progress<1};}
 export function solarWiringNext(s:SolarWiringState){return!s.playing&&s.progress===1&&s.step<solarWiringSteps.length-1?{step:s.step+1,progress:0,playing:false}:s;}

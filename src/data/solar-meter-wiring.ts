@@ -10,6 +10,9 @@ function inaPort(net:string):SolarWirePort{const p=solarInaHeader(net);return{id
 function bread(column:number,row:number):SolarWirePort{return{id:`solar-bread-${column+1}${'ABCDE'[row]}`,node:'strip:'+(column+1),kind:'male',at:solarLoadHole(column,row,-1,15),axis:[0,1,0]};}
 function terminal(positive:boolean):SolarWirePort{const pad=solarInaPads.find(p=>p.element==='J1'&&p.pad===(positive?'2':'1'))!,p=solarInaPoint(pad.x,pad.y);return{id:'solar-ina-terminal-'+(positive?'VIN+':'VIN-'),node:'ina:'+(positive?'VIN+':'VIN-'),kind:'bare',at:[solarBench.ina[0]+p[0],solarBench.ina[1]+p[1]+solarInaClamp.coreHeight,solarBench.ina[2]+p[2]-5],axis:[0,0,-1]};}
 const adapter=(positive:boolean):SolarWirePort=>({id:'solar-adapter-'+(positive?'positive':'return'),node:'adapter:'+(positive?'+':'-'),kind:'fixed',at:[solarBench.adapter[0]+24,solarBench.adapter[1]+(positive?1.1:-1.1),solarBench.adapter[2]],axis:[0,0,0]});
+/** Position of the lifted return contact between real 11A and 15A holes.
+ * Intermediate positions are disconnected, not fictional fractional holes. */
+export function solarLoadReturnPort(contact:number):SolarWirePort{if(!Number.isFinite(contact)||contact<0||contact>1)throw new RangeError('Use 0–1 return contact travel');const a=bread(10,0),b=bread(14,0);if(contact===0)return a;if(contact===1)return b;return{...a,id:'solar-load-return-free',node:'disconnected:load-return',at:a.at.map((n,i)=>n+(b.at[i]-n)*contact) as unknown as Point};}
 /** Nine individually wired conductors. Breadboard columns here are electrical
  * five-contact strips; physical hole IDs remain distinct for each plug. */
 export function solarMeterWires(load:SolarLoad=440):SolarWire[]{if(![0,440,660].includes(load))throw new RangeError('Choose 440 Ω, 660 Ω or open load');return[
