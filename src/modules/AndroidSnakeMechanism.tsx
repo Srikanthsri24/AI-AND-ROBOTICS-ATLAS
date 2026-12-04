@@ -1,4 +1,4 @@
-import {useEffect,useMemo,useRef} from 'react';
+import {useEffect,useMemo,useRef,memo} from 'react';
 import {useFrame} from '@react-three/fiber';
 import {Text} from '@react-three/drei';
 import {Group,Shape,Path,ExtrudeGeometry} from 'three';
@@ -13,6 +13,7 @@ export const snakeMechanicalParts = Array.from({length:4},(_,index)=>[
  {id:`skids-${index}`,label:`Link ${index+1} felt skids`,what:'Two felt pads support the card at a shared height and let it slide as the joints turn.',connection:'The pads attach below the card. They carry vertical load; the servo horn provides the turning motion.'},
  ...(index<3?[
  {id:`servo-${index}`,label:`Joint ${index+1} servo · D${[5,6,9][index]}`,what:'A positional micro servo turns its output shaft toward the commanded angle using its internal geared feedback control.',connection:`Its body is fixed to link ${index+1}; its horn carries link ${index+2}. Orange signal goes to Uno D${[5,6,9][index]}, red to external regulated 5 V and brown to common ground.`},
+ {id:`shaft-${index}`,label:`Joint ${index+1} output shaft`,what:'The geared output turns independently of the case. Its witness mark makes the shaft rotation visible while the horn is removed.',connection:'Centre the shaft at 90° before attaching the horn. The mark is an authored teaching detail, not a manufacturer spline reference.'},
  {id:`horn-${index}`,label:`Joint ${index+1} horn & drop bracket`,what:'The keyed horn and retaining screw transfer shaft torque into the next card link. The drop bracket keeps all four cards at the same height.',connection:`The horn rotates with joint ${index+1}. Two small fasteners retain the bracket on link ${index+2}; its near end remains clear of the preceding card.`},
  {id:`plate-fasteners-${index}`,label:`Joint ${index+1} saddle screws`,what:'Four screws secure the saddle to the reinforced card.',connection:'Fit the plate before tightening these screws. Keep their heads clear of the servo case opening.'},
  {id:`servo-retainers-${index}`,label:`Joint ${index+1} servo retaining screws`,what:'Two screws retain the fixed servo ears on the saddle.',connection:'The supported ear screws into the reinforced card; the overhanging ear uses the captive nut.'},
@@ -21,9 +22,9 @@ export const snakeMechanicalParts = Array.from({length:4},(_,index)=>[
  ]:[]),
 ]).flat();
 type XYZ=[number,number,number];
-type Props={offsets:readonly number[];selected:string;select:(id:string)=>void;assembled?:number;wires?:boolean;harnessMotion?:readonly SnakeHarnessInsertion[]};
-function Solid({at,size,color,metal=0}:{at:XYZ;size:XYZ;color:string;metal?:number}){
- return <mesh position={at} castShadow receiveShadow><boxGeometry args={size}/><meshStandardMaterial color={color} metalness={metal} roughness={metal?.32:.73}/></mesh>;
+type Props={offsets:readonly number[];selected:string;select:(id:string)=>void;assembled?:number;wires?:boolean;harnessMotion?:readonly SnakeHarnessInsertion[];shaftAngles?:readonly number[]};
+function Solid({at,size,color,metal=0,fixedContrast=false}:{at:XYZ;size:XYZ;color:string;metal?:number;fixedContrast?:boolean}){
+ return <mesh position={at} userData={{fixedContrast}} castShadow receiveShadow><boxGeometry args={size}/><meshStandardMaterial color={color} metalness={metal} roughness={metal?.32:.73}/></mesh>;
 }
 function BoredPlate({bounds,bottom,top,holes=[],opening,color}:{bounds:readonly[number,number,number,number];bottom:number;top:number;holes?:readonly(readonly[number,number])[];opening?:readonly[number,number,number,number];color:string}){
  const boundsKey=bounds.join(','),holesKey=JSON.stringify(holes),openingKey=opening?.join(',');
@@ -56,10 +57,10 @@ function Card({index,selected,select}:{index:number;selected:string;select:Props
   {[-22.5,22.5].map(z=><group key={z}>{Array.from({length:43},(_,i)=><mesh key={i} position={[-42+i*2,11.6,z]}><torusGeometry args={[.71,.16,4,9,Math.PI]}/><meshStandardMaterial color="#e3c397" roughness={.95}/></mesh>)}</group>)}
   <Text position={[0,13.05,-9]} rotation={[-Math.PI/2,0,0]} fontSize={4} color="#533b34" anchorX="center">{index===0?'HEAD':index===3?'TAIL':`LINK ${index+1}`}</Text>
  </SnakePart>
- <SnakePart id={`skids-${index}`} {...part}>{[-24,24].map(x=><Solid key={x} at={[x,5,0]} size={[dims.skidLength,10,dims.skidWidth]} color="#3e4653"/>)}</SnakePart>
+ <SnakePart id={`skids-${index}`} {...part}>{[-24,24].map(x=><Solid key={x} at={[x,dims.linkBottom-dims.skidThickness/2,0]} size={[dims.skidLength,dims.skidThickness,dims.skidWidth]} color="#3e4653"/>)}</SnakePart>
  </>;
 }
-function Servo({index,selected,select}:{index:number;selected:string;select:Props['select']}){
+function Servo({index,selected,select,shaftAngle}:{index:number;selected:string;select:Props['select'];shaftAngle:number}){
  const p={selected,select};
  return <>
  <SnakePart id={`mount-${index}`} {...p}>
@@ -74,9 +75,10 @@ function Servo({index,selected,select}:{index:number;selected:string;select:Prop
   <BoredPlate bounds={[18,50,-6,6]} bottom={mount.servoTab.bottom} top={mount.servoTab.top} holes={mount.servoHoles.map(x=>[x,0] as const)} color="#23649b"/>
   <Solid at={[34,25,6.12]} size={[14,8,.25]} color="#e2e9e7"/>
   <Text position={[34,25,6.3]} fontSize={2.1} color="#233b57">MICRO SERVO</Text>
-  <Ring at={[40,36,0]} outer={mount.horn.shaftRadius} inner={mount.boreRadius} height={2.4} color="#c5a34f"/>
+
   <Solid at={[22.2,22,0]} size={[1.4,5,4]} color="#1b2537"/>
  </SnakePart>
+ <SnakePart id={`shaft-${index}`} {...p}><group name={`snake-shaft-rotor-${index}`} position={[40,0,0]} rotation={[0,-(shaftAngle-90)*Math.PI/180,0]}><Ring at={[0,36,0]} outer={mount.horn.shaftRadius} inner={mount.boreRadius} height={2.4} color="#c5a34f"/><Solid at={[2.1,38.45,0]} size={[1.8,.1,.4]} color="#383246" fixedContrast/></group></SnakePart>
  </>;
 }
 function Horn({index,selected,select}:{index:number;selected:string;select:Props['select']}){
@@ -89,17 +91,18 @@ function Horn({index,selected,select}:{index:number;selected:string;select:Props
   <Screw at={[0,mount.horn.headY,0]}/>{[-5,5].map(z=><Screw key={z} at={[26,19.1,z]}/>)}
  </SnakePart></>;
 }
+const CardPart=memo(Card),ServoPart=memo(Servo),HornPart=memo(Horn);
 /** Four separate rigid bodies. Every horn shares its physical pivot with the downstream link. */
-export default function AndroidSnakeMechanism({offsets,selected,select,assembled=1,wires=false,harnessMotion}:Props){
+export default function AndroidSnakeMechanism({offsets,selected,select,assembled=1,wires=false,harnessMotion,shaftAngles}:Props){
  const links=useRef<(Group|null)[]>([]),horns=useRef<(Group|null)[]>([]);
  useFrame(()=>{
   const poses=snakeLinkPoses(offsets),joints=snakeJointPoses(offsets);
   poses.forEach((pose,index)=>{const group=links.current[index];if(!group)return;group.position.set(pose.center[0],(1-assembled)*(index+1)*35,pose.center[1]);group.rotation.y=-pose.heading;});
   joints.forEach((joint,index)=>{const group=horns.current[index];if(!group)return;group.position.set(joint.pivot[0],(1-assembled)*(index+2)*35,joint.pivot[1]);group.rotation.y=-joint.hornHeading;});
- });
+ },-.1);
  return <group name="android-snake-mechanism" scale={.01} position={[-1.44,0,0]}>
-  {[0,1,2,3].map(index=><group key={index} ref={node=>{links.current[index]=node;}}><Card index={index} selected={selected} select={select}/>{index<3&&<Servo index={index} selected={selected} select={select}/>}</group>)}
-  {[0,1,2].map(index=><group key={index} ref={node=>{horns.current[index]=node;}}><Horn index={index} selected={selected} select={select}/></group>)}
+  {[0,1,2,3].map(index=><group key={index} ref={node=>{links.current[index]=node;}}><CardPart index={index} selected={selected} select={select}/>{index<3&&<ServoPart index={index} selected={selected} select={select} shaftAngle={shaftAngles?.[index]??90+offsets[index]}/>}</group>)}
+  {[0,1,2].map(index=><group key={index} ref={node=>{horns.current[index]=node;}}><HornPart index={index} selected={selected} select={select}/></group>)}
   {wires&&<SnakeHarness motion={harnessMotion} offsets={offsets} selected={selected} select={select}/>}
  </group>;
 }

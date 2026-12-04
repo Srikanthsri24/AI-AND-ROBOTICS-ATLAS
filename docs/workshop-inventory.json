@@ -4,11 +4,11 @@
   "counts": {
     "catalog": 211,
     "publishedGuides": 150,
-    "registeredWorkshops": 101,
-    "registeredRenderBranches": 101,
+    "registeredWorkshops": 102,
+    "registeredRenderBranches": 102,
     "phase1Cohort": 150,
-    "phase1Registered": 101,
-    "phase1AwaitingWorkshop": 49,
+    "phase1Registered": 102,
+    "phase1AwaitingWorkshop": 48,
     "phase2Cohort": 61,
     "phase2Published": 0,
     "phase2Registered": 0,
@@ -16,6 +16,9 @@
     "phase2Unpublished": 61
   },
   "renderedWorkshopComponents": {
+    "directory-55": [
+      "AndroidSnakeWorkshop"
+    ],
     "directory-54": [
       "TankRefillWorkshop"
     ],
@@ -724,13 +727,13 @@
     {
       "id": "directory-54",
       "title": "Smart Water Level Monitoring and Automatic Pump Control"
-    }
-  ],
-  "phase1AwaitingWorkshop": [
+    },
     {
       "id": "directory-55",
       "title": "Arduino based Snake Robot Controlled via Android"
-    },
+    }
+  ],
+  "phase1AwaitingWorkshop": [
     {
       "id": "directory-56",
       "title": "Arduino Based System To Measure Solar Power"

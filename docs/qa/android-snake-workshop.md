@@ -1,4 +1,4 @@
-# Android-controlled snake workshop candidate
+# Android-controlled snake workshop
 
 ## Controller and mechanical foundation — 1 December 2026
 
@@ -115,3 +115,16 @@ One mid-motion inspector initially compared a live pin to an older React inspect
 The candidate is still private: 101/150 published workshops, 49 Phase 1 and 61 Phase 2 guides pending. Integrating upload/centring before horn attachment, a persistent student build flow, final Atlas interface and complete release route/production checks remain required before registration.
 
 The completion/cancellation restoration check additionally compares every actual wire-mover position and clamp screw pose to the fitted baseline, plus camera/target, after both the completed reference and a paused mid-screw action. Both widths pass. The geometry inspector restores the shared event raycaster limits after its hardware scan so later pointer checks are not affected by the probe.
+
+
+## Integrated student workshop release — 5 December 2026
+
+Released directory-55 as workshop **102/150** after the integrated route checks below. The previous private-candidate notes describe earlier checkpoints. Phase 1 has 48 workshops left; Phase 2 remains 61 unpublished guides.
+
+The persistent, Atlas-themed student flow contains 28 mechanical placements with horns absent, 29 physical wiring actions, simulated Arduino C++ upload, bare-shaft centring under the independent supply, six horn/fastener placements with both sources disconnected, and a working W/L/R/S handset trial. Each assembly action has Why / Do / Check instructions, framing, pause and replay. Programming presents the correct board/connection choices, the actual local sketch, real-board instructions and explicit simulation wording. An interrupted USB upload aborts; completed simulated firmware survives disconnection. Servo shafts rotate independently of the cards until their horns are retained. Dark teaching witness marks remain legible during shaft highlighting. Session navigation restores progress with supplies off and no queued phone command.
+
+The complete native student-flow run passes at 1300 and 390 px: all 63 physical actions, wrong-target/upload guards, interrupted upload/retry, actual sketch text, uncovered shaft motion to 90°, stationary uncoupled cards, cold horn fitting, independent servo power, actual linked L/W/S rotations and cold reload restoration. The final public-route runner passes at both widths against development and compiled static assets: all six stages, a single workshop canvas, direct first-hit visible mesh clicks on each servo case followed by its separate output shaft, material highlighting, connection explanations, selected-part framing, byte-identical sketch download, live L/W demo, no runtime errors and no horizontal overflow. The compiled run includes the case-to-shaft selection change so a preselected shaft cannot satisfy the click check by itself. Desktop and phone renders were inspected.
+
+All 47 snake tests pass, including controller/sketch host agreement, wire/mount/USB tests, seven persistent-build tests and the common floor datum. Full repository `tsc -b`, Vite production build and frozen-cohort inventory audit pass. Fresh output is in `dist`; Vite retains its existing large-chunk advisory. The actual surface-click runner is `scripts/inspect-android-snake-release.cjs`; the full 63-action runner is `scripts/inspect-android-snake-build.cjs`.
+
+This is an authored educational supported mechanism, not manufacturer CAD or a validated locomotion robot. W creates a travelling bend; no forward crawl is claimed. Upload is simulated; no real USB/Bluetooth device is accessed, code is not compiled in the frontend, and displayed shaft angles are simulated values rather than serial feedback. Whole-bench framing reserves the sampled ±18° joint motion envelope; component framing lets students inspect the detailed parts. Previous sampled clearance limits still apply.

@@ -3,7 +3,7 @@ export const snakeMechanism = {
   linkLength:85,linkWidth:45,cardThickness:3,
   reinforcementLength:24,reinforcementThickness:3,
   centerPitch:96,shaftFromCenter:40,nextCenterFromShaft:56,
-  linkBottom:10,skidThickness:10,skidLength:18,skidWidth:30,
+  benchFloor:-1.5,linkBottom:10,skidThickness:11.5,skidLength:18,skidWidth:30,
   servoCase:[23,23,12] as const,
   servoAxisHeight:38,hornRadius:4,hornReach:23,hornThickness:2,
   maxBendDegrees:18,

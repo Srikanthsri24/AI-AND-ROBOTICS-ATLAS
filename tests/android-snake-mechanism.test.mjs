@@ -28,3 +28,8 @@ test('joint horn attachment and downstream link stay rigid through the complete 
 test('invalid poses cannot silently deform or overdrive the mechanism',()=>{
  for(const angles of [[],[0,0],[0,0,0,0],[19,0,0],[0,-19,0],[0,0,NaN]])assert.throws(()=>links(angles),RangeError);
 });
+
+test('felt support tops meet the card underside while their bottoms share the bench datum',()=>{
+ const {snakeMechanism:d}=require('../src/data/android-snake-mechanism.ts');
+ assert.equal(d.benchFloor+d.skidThickness,d.linkBottom);
+});
