@@ -15,5 +15,5 @@ function Wire({id,selected,choose,target,paused,onMotion}:{id:LockerWireId;selec
  {(['from','to'] as const).map((end,i)=>{const part='locker-wire-'+id+'-'+end;return tag(part,<group name={part+'-mover'} ref={end==='from'?from:to} position={lockerPortAt(w[end],actual.current[end])} quaternion={q[i]}><PortEnd port={{...w[end],at:[...w[end].at],axis:[...w[end].axis]}} id={part} selected={selected}/></group>);})}
  </group>;
 }
-function FingerprintLockerWires({selected,choose,motions={},paused=false,onMotion=noop}:{selected:string;choose:(id:string)=>void;motions?:LockerWireMotions;paused?:boolean;onMotion?:(id:LockerWireId,m:LockerWireMotion)=>void}){return <group name="locker-distribution-wires">{lockerDistributionWireIds.map(id=><Wire key={id} {...{id,selected,choose,paused,onMotion}} target={motions[id]??fitted}/>)}</group>;}
+function FingerprintLockerWires({selected,choose,motions={},paused=false,onMotion=noop,ids=lockerDistributionWireIds}:{selected:string;choose:(id:string)=>void;motions?:LockerWireMotions;paused?:boolean;onMotion?:(id:LockerWireId,m:LockerWireMotion)=>void;ids?:readonly LockerWireId[]}){return <group name="locker-distribution-wires">{ids.map(id=><Wire key={id} {...{id,selected,choose,paused,onMotion}} target={motions[id]??fitted}/>)}</group>;}
 export default memo(FingerprintLockerWires);
