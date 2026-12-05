@@ -1,0 +1,8 @@
+import{useRef,useEffect,type RefObject}from'react';
+import{useFrame,useThree}from'@react-three/fiber';
+import{Mesh,Vector3,type Object3D}from'three';
+import{scopeAssemblyPose,scopeAssemblySteps,type ScopeAssemblyState}from'../data/scope-assembly';
+const noHit:Mesh['raycast']=()=>{};
+/** Moves actual source-board/support/carrier groups. Mesh raycasts follow the
+ * complete ancestor visibility chain, so a future hidden part cannot be picked. */
+export default function ScopeAssemblyDriver({assembly}:{assembly:RefObject<ScopeAssemblyState>}){const{scene}=useThree(),original=useRef(new WeakMap<Object3D,Vector3>()),rays=useRef(new Map<Mesh,Mesh['raycast']>());useEffect(()=>()=>{for(const[o,ray]of rays.current)o.raycast=ray;rays.current.clear();},[]);useFrame(()=>{const root=scene.getObjectByName('scope-workshop-bench');if(!root)return;for(const p of scopeAssemblyPose(assembly.current))for(const id of p.movers){const o=root.getObjectByName(id);if(!o)continue;if(!original.current.has(o))original.current.set(o,o.position.clone());o.position.copy(original.current.get(o)!);o.position.y+=p.y;o.visible=p.visible;}const complete=assembly.current.completed===scopeAssemblySteps.length;for(const id of['scope-computer-station','scope-dc-pod-station']){const o=root.getObjectByName(id);if(o)o.visible=complete;}root.updateWorldMatrix(true,true);root.traverse(o=>{if(!(o instanceof Mesh))return;if(!rays.current.has(o))rays.current.set(o,o.raycast);let visible=true;for(let p:Object3D|null=o;p;p=p.parent)if(!p.visible){visible=false;break;}o.raycast=visible?rays.current.get(o)!:noHit;});},-.2);return null;}

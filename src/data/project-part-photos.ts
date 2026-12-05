@@ -1,3 +1,4 @@
+import{scopeGuideKitPhotos}from'./scope-guide-photos';
 import{balanceGuideKitPhotos}from'./balance-guide-kits';
 import{pickGuideKitPhotos}from'./pick-rover-guide-kits';
 import{raGuideKitPhotos}from'./rover-arm-guide-kits';
@@ -327,5 +328,6 @@ const photos: Record<string, Photo[]> = {
   'Matte dark card and bright targets': [{path:'./images/project-parts/corrugated-card.jpg',label:'Card stock material reference · Aaakhalil, CC BY-SA 4.0. Use a matte dark backing and bright cutouts.',source:'https://commons.wikimedia.org/wiki/File:Corrugated_fiberboard_cross-section_2024-01-02_08-43-00vv.jpg'}],
   'Fixed stand and diffuse lamp': [{path:'./images/project-parts/camera-counter-lamp.jpg',label:'Adjustable work light reference · IKEA TERTIAL',source:'https://www.ikea.com/us/en/p/tertial-work-lamp-light-blue-70504295/'}],
   'USB webcam': [catalog('camera','USB webcam example',5733)],
+  ...scopeGuideKitPhotos,
 };
 export const projectPartPhotos = (name: string) => photos[name] ?? [];

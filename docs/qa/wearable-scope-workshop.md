@@ -1,6 +1,21 @@
-# Wearable oscilloscope workshop — in development
+# Wearable oscilloscope workshop — released
 
-`directory-59` belongs to the frozen original 150-guide Phase 1 cohort. It is not registered for a sixth workshop yet. The current total remains 104/150; 46 Phase 1 workshops and all 61 Phase 2 guides remain pending.
+`directory-59` is registered in the frozen original 150-guide Phase 1 cohort. The current verified total is **105/150**; **45** Phase 1 workshops and **61** Phase 2 guides remain pending.
+
+## Final public release verification
+
+- All six hash routes render in the compiled static frontend. Nine unique component images load, including six 1000 × 600 renders of the actual prepared kit. Selected component 3D views use that same geometry.
+- All 32 assembly actions complete through the public UI. Individual spacer/cup fitting, carrier clearance holes and hollow cap/stem clearances are checked. Lead completion waits for actual endpoint seating. Pause, resume, reverse order and hidden-part picking gates are verified.
+- Computer preparation, actual USB seating, simulated upload, physical TIME/HOLD controls and safe reload are verified. Persisted checkpoints retain stable assembly/firmware settings; USB, HOLD and captured RAM restore off/empty.
+- The finished narrated demo completes square-wave capture, wide TIME, HOLD, guarded DC-source changeover, knob calibration, retained-frame/resume and power-bank handoff. Saved workshop progress remains byte-identical. Phone pause/resume controls and reading order are verified.
+- All **45 scope unit tests** pass. Full application TypeScript and production build pass; subsequent UI changes pass focused strict checks and the final production rebuild. Existing chunk-size advisories remain.
+- Compiled public-route full-flow checks pass at **1300 and 390 px**. The initial combined run passed desktop but encountered a phone test polling race during Canvas initialization; optional readiness polling was corrected and the complete phone flow reran successfully. No application fix was needed for that test race.
+- Separate compiled restored-fixture tests physically click a different visible owner, then the actual hollow cup, support column and Nano D4 reset-pin surfaces. Selection, explanations and real material highlight pass at both widths. The explicit completed fixture supports picking evidence only; assembly completion is separately exercised through all 32 public actions.
+- Frozen-cohort regression verifies 105 workshops / 150 guides, six routes for directory-59, existing locker/solar workshops and the continued exclusion of held directory-57 at both widths. No horizontal overflow or browser page errors are reported.
+
+Evidence: `/tmp/scope-final-guide-tests.log`, `/tmp/scope-guided-build.log`, `/tmp/scope-final-ui-types.log`, `/tmp/scope-release-production-build.log`, `/tmp/scope-compiled-release.log` (desktop pass), `/tmp/scope-compiled-phone-release.log`, `/tmp/scope-restored-parts-release.log`, `/tmp/scope-cohort-release.log`. Scripts are retained under `scripts/inspect-scope-*.cjs` and `scripts/inspect-workshop-cohort-publication.cjs`.
+
+This is source-derived educational geometry and a sketch-verified browser teaching simulation, not manufacturer mechanical CAD, a real hardware upload or a general electrical simulator. Source XY/pads/traces are extracted; body heights, materials, flexible wiring and bench fixtures are authored. I²C edge timing, reset pulse timing and display-transfer latency are not emulated. The following sections retain historical implementation checkpoints; their private/unregistered statements describe those earlier checkpoints, not the released state.
 
 ## Source-board and capture-reference checkpoint
 
