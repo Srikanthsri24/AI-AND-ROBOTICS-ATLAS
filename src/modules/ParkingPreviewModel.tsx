@@ -1,7 +1,7 @@
 import {useRef,useLayoutEffect,type RefObject} from 'react';
 import {useFrame} from '@react-three/fiber';
 import {Group} from 'three';
-import Mechanics from './BluetoothCarMechanics';import Uno from './BluetoothCarUno';import Driver from './BluetoothWorkshopBoards';import Sonar from './ParkingSonar';
+import Mechanics from './BluetoothCarMechanics';import Uno from './BluetoothCarUno';import Driver from './BluetoothWorkshopBoards';import Sonar from './ParkingSonar';import Harness from './ParkingHarness';
 import {bluetoothCarLayout,bluetoothCarMountPoints,bluetoothCarBreakoutScale,type CarPoint} from '../data/bluetooth-car-layout';
 import {parkingSensorBoards,type ParkingWorld} from '../data/self-parking-world';
 const mounts=bluetoothCarMountPoints().filter(m=>!m.name.startsWith('bluefruit'));
@@ -12,7 +12,7 @@ export default function ParkingPreviewModel({world,selected,choose,motorPower,lo
  useLayoutEffect(()=>{body.current?.traverse(o=>{if(o.userData.partId&&!o.name)o.name='parking-owner-'+o.userData.partId;});},[selected]);
  useFrame(()=>{const p=world.current.pose;if(!body.current)return;body.current.position.set(p.x,0,p.z);body.current.rotation.y=p.yaw;for(const[id,a]of[['bluetooth-left-wheel-spin',p.leftAngle],['bluetooth-right-wheel-spin',p.rightAngle],['bluetooth-caster-roll',(p.leftAngle+p.rightAngle)/2*3.25]] as const){const o=body.current.getObjectByName(id);if(o)o.rotation.x=a;}},-.1);
  const color=(id:string,normal:string)=>selected===id?'#b78be8':normal;
- return <group ref={body} name="parking-preview-car"><group scale={50} position={[0,-7,0]}>
+ return <group ref={body} name="parking-preview-car"><Harness selected={selected} choose={choose}/><group scale={50} position={[0,-7,0]}>
  <Mechanics stage={9} selected={selected} select={choose} aa={motorPower} usb={logicPower} mountsOverride={mounts} rearLabel="THREE-SONAR PARKING" frontLabelAt={[0,1.0,-1.95]} cpuGlyphs controlledAssembly partPoses={poses} drillPoints={holes}/>
  <group position={bluetoothCarLayout.uno.at} rotation={[0,bluetoothCarLayout.uno.rotation,0]}><Uno partPrefix="parking-" selected={selected} select={choose} powered={logicPower} individualHeaders cpuGlyphs exactContacts/></group>
  <group position={bluetoothCarLayout.driver.at} scale={bluetoothCarBreakoutScale}><Driver kind="tb6612" idPrefix="parking-driver" selected={selected} select={choose} powered={logicPower} individualHeaders cpuGlyphs flatHeaderPins/></group></group>
