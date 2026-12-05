@@ -1,4 +1,5 @@
 import {lockerElectronicParts,lockerUnoMounts,lockerDistribution} from './fingerprint-locker-electronics';
+import {lockerFeedthroughs} from './fingerprint-locker-harness';
 import {lockerSupplyParts} from './fingerprint-locker-supply';
 import type {LockerPoint} from './fingerprint-locker-mechanics';
 /** Cabinet panel fitting and eight prepared folded retaining strips. */
@@ -40,6 +41,9 @@ export const lockerShellSteps=[
  {id:'locker-breadboard',targets:['locker-breadboard',...lockerDistribution.map(p=>p.id)],title:'Place the prepared distribution board',offset:[0,35,0],why:'Separate five-contact strips keep the logic and motor positive supplies isolated.',how:'Lower the complete 170-contact board onto the bench with its lettered banks visible. Its internal clips are supplied fitted; they are not separate loose wires.',check:'The flat board base meets the bench. The labelled 1A–1E and 1F–1J strips remain electrically separate.'},
  {id:'locker-supply-case',targets:['locker-independent-supply'],reveals:lockerSupplyParts.map(p=>p.id),title:'Place the enclosed independent servo source',offset:[0,40,0],why:'Servo current must come from the separate prepared regulated 5 V source, not the Uno logic rail.',how:'Lower the complete enclosed low-voltage source onto its four feet. Leave its rocker OFF and both output contacts disconnected.',check:'All four feet meet the bench. The display reads OFF. Wiring and powered tests follow after assembly.'},
 
+ {id:'locker-contact-carrier',title:'Place the bored contact terminal holder',offset:[0,20,0],why:'The two contact terminations need support before their extensions can be fitted from above.',how:'Lower the prepared four-foot insulating holder onto the marked bench position. Keep its two cable-entry bores open.',check:'All feet touch the bench. The holder is insulating and does not join the two electrical paths.'},
+ ...lockerFeedthroughs.map(g=>({id:g.id,title:'Fit the '+g.label.toLowerCase(),offset:[25,0,0] as LockerPoint,why:'A soft liner protects the factory cable jacket from the cut cardboard edge.',how:'Before threading any cable, pinch the prepared soft grommet lips, move the sleeve inward through the marked side-wall bore, then let the inner lip open after it clears the wall. The animation illustrates compression; it does not calculate rubber forces.',check:'The sleeve lines the full wall thickness and the two relaxed flanges meet the inside and outside faces. The centre remains open for the later cable.'})),
+
 ] as const satisfies readonly {id:string;title:string;offset:LockerPoint;why:string;how:string;check:string;targets?:readonly string[];select?:string;end?:LockerPoint;reveals?:readonly string[]}[];
 export type LockerShellState={completed:number;progress:number;direction:-1|0|1};
 export const lockerShellInitial=():LockerShellState=>({completed:0,progress:0,direction:0});
@@ -59,7 +63,7 @@ export function lockerShellAdvance(s:LockerShellState,ms:number,paused=false):Lo
 }
 export function lockerShellPart(s:LockerShellState,index:number){
  if(!Number.isInteger(index)||index<0||index>=lockerShellSteps.length)throw new RangeError('Unknown shell panel');
- const fitted=index<s.completed,active=index===s.completed&&s.direction!==0,p=fitted?1:active?s.progress:0,e=p*p*(3-2*p);
+ const fitted=index<s.completed,active=index===s.completed&&s.direction!==0,p=fitted?1:active?s.progress:0,u=lockerFeedthroughs.some(g=>g.id===lockerShellSteps[index].id)?Math.max(0,Math.min(1,(p-.15)/.7)):p,e=u*u*(3-2*u);
  const step=lockerShellSteps[index],end:LockerPoint='end'in step?(step.end??[0,0,0]):[0,0,0];
  return{visible:fitted||active,offset:step.offset.map((v,i)=>end[i]+(e===1?0:v*(1-e))) as [number,number,number]};
 }
@@ -70,3 +74,6 @@ export function lockerShellSelection(index:number){const step=lockerShellSteps[i
 export function lockerShellDoor(s:LockerShellState){const i=lockerShellSteps.findIndex(p=>p.id==='locker-open-for-latch');if(s.completed>i)return 105;if(s.completed<i||s.direction===0)return 0;return 105*s.progress*s.progress*(3-2*s.progress);}
 
 export function lockerShellReveals(index:number):readonly string[]{const step=lockerShellSteps[index];if(!step)throw new RangeError('Unknown assembly step');return 'reveals'in step?(step.reveals??[]):[];}
+
+/** Authored pinch/insert/release illustration, not an elastic-material solver. */
+export function lockerGrommetCompression(s:LockerShellState,id:string){const i=lockerShellSteps.findIndex(step=>step.id===id);if(!lockerFeedthroughs.some(g=>g.id===id)||i<0)throw new RangeError('Unknown locker grommet');const p=i<s.completed?1:i===s.completed&&s.direction!==0?s.progress:0;const smooth=(t:number)=>t*t*(3-2*t);return p<.15?1-.18*smooth(p/.15):p>.85?.82+.18*smooth((p-.85)/.15):.82;}
