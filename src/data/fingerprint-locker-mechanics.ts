@@ -2,7 +2,7 @@ import {Vector3} from 'three';
 export type LockerPoint=readonly[number,number,number];
 /** Authored classroom cabinet in mm. Scanner envelope follows the pictured
  * older optical module; cabinet and latch dimensions are teaching fixtures. */
-export const lockerRig={width:220,height:180,depth:180,card:3,hinge:[-95.5,0,92.5] as LockerPoint,servo:[98,90,76.5] as LockerPoint,reader:[170,15,160] as LockerPoint,contact:[101.5,150,82] as LockerPoint,magnetLocal:[179.5,150,-6.5] as LockerPoint,contactRange:18.1};
+export const lockerRig={width:220,height:180,depth:180,card:3,hinge:[-95.5,0,92.5] as LockerPoint,servo:[98,90,76.5] as LockerPoint,reader:[170,15,160] as LockerPoint,contact:[99,150,82] as LockerPoint,magnetLocal:[178,150,-6.5] as LockerPoint,contactRange:18.1};
 export function lockerDoorPoint(p:LockerPoint,degrees:number):LockerPoint{const a=degrees*Math.PI/180,c=Math.cos(a),s=Math.sin(a),h=lockerRig.hinge;return[h[0]+p[0]*c-p[2]*s,p[1],h[2]+p[0]*s+p[2]*c];}
 export function lockerContactGap(degrees:number){const a=lockerDoorPoint(lockerRig.magnetLocal,degrees),b=lockerRig.contact;return Math.hypot(...a.map((v,i)=>v-b[i]));}
 export const lockerContactClosed=(angle:number)=>lockerContactGap(angle)<=lockerRig.contactRange;
