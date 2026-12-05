@@ -7,7 +7,7 @@ export function lockerDoorPoint(p:LockerPoint,degrees:number):LockerPoint{const 
 export function lockerContactGap(degrees:number){const a=lockerDoorPoint(lockerRig.magnetLocal,degrees),b=lockerRig.contact;return Math.hypot(...a.map((v,i)=>v-b[i]));}
 export const lockerContactClosed=(angle:number)=>lockerContactGap(angle)<=lockerRig.contactRange;
 export type LockerObb={centre:LockerPoint;half:LockerPoint;axes:readonly LockerPoint[]};
-export const lockerKeeper=[{name:'rear bridge',centre:[83,90,82] as LockerPoint,half:[7,8.5,1] as LockerPoint},{name:'upper spacer',centre:[83,97,87] as LockerPoint,half:[7,1.5,4] as LockerPoint},{name:'lower spacer',centre:[83,83,87] as LockerPoint,half:[7,1.5,4] as LockerPoint}];
+export const lockerKeeper=[{name:'rear bridge',centre:[79.25,90,82] as LockerPoint,half:[10.75,8.5,1] as LockerPoint},{name:'upper spacer',centre:[83,97,87] as LockerPoint,half:[7,1.5,4] as LockerPoint},{name:'lower spacer',centre:[70,83,87] as LockerPoint,half:[1.5,1.5,4] as LockerPoint}];
 export function lockerTabBox(angle:number):LockerObb{const a=(angle-20)*Math.PI/180,c=Math.cos(a),s=Math.sin(a);return{centre:[98-14*c,90-14*s,85],half:[11,2.5,.75],axes:[[c,s,0],[-s,c,0],[0,0,1]]};}
 export function lockerKeeperBoxes(door:number):LockerObb[]{const a=door*Math.PI/180,c=Math.cos(a),s=Math.sin(a);return lockerKeeper.map(k=>({centre:lockerDoorPoint([k.centre[0]-lockerRig.hinge[0],k.centre[1],k.centre[2]-lockerRig.hinge[2]],door),half:k.half,axes:[[c,0,s],[0,1,0],[-s,0,c]]}));}
 /** Separating-axis test on actual rectangular tab/keeper teaching geometry. */
@@ -25,7 +25,7 @@ export const lockerMechanicalParts=[
  {id:'locker-hinge-upper',label:'Upper tape hinge',does:'Retains the upper part of the door while its paper span flexes.',connects:'One patch sticks to the fixed frame and one to the moving door.'},
  {id:'locker-hinge-lower',label:'Lower tape hinge',does:'Shares the door load and keeps the vertical axis aligned.',connects:'Works with the upper hinge; both follow the same physical door rotation.'},
  {id:'locker-handle',label:'Door pull',does:'Provides a grip on the free edge of the door.',connects:'Its two posts attach to the moving panel. It does not bypass the latch.'},
- {id:'locker-keeper',label:'Hollow keeper and retaining bridge',does:'Receives the cardboard tab in an open channel.',connects:'Moves with the door. Its rear bridge meets the locked tab if the door is pulled outward.'},
+ {id:'locker-keeper',label:'Open keeper and retaining bridge',does:'Holds the locked tab behind a bridge while leaving its downward rotational path open.',connects:'An upper pad and offset lower-left pad bond the bridge to the door. The tab clears both supports while retracting; its locked position blocks door opening.'},
  {id:'locker-magnet',label:'Door magnet and pad',does:'Moves the magnetic field with the actual door.',connects:'Approaches the fixed contact only near the seated door. The range is an authored illustration.'},
  {id:'locker-contact',label:'Fixed magnetic door contact',does:'Reports the closed door to the eventual D4 pull-up circuit.',connects:'It stays on the frame while the magnet moves. Its two terminals will connect D4 and ground.'},
  {id:'locker-platform',label:'Dry interior shelf',does:'Supports the blue demonstration object.',connects:'Rests on two prepared card ledges and stays clear of the latch sweep.'},
