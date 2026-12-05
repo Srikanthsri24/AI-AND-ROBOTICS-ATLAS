@@ -118,3 +118,9 @@ The weather board now has fixed source-layout mounting, four independent male-to
 Review also found and corrected floating panel grid lines and far-view depth/texture shimmer. Nine strips now sit on the face; filtered/mipmapped texture sampling and depth offsets render the panel cleanly in reviewed desktop overview/close-up images. See `solar-tracker-weather-layout.md` for source placements, wire mapping, evidence and limits.
 
 Next: actual servo factory leads, separate regulated distribution and reference/signal connections, then USB/programming, full assembly/trials/persistence and release checks. No public workshop route is added; total remains 105/150.
+
+## Moving servo-lead checkpoint
+
+Both case outlets now have three real strain-relief channels and routed three-core leads ending in continuous three-cavity plugs with actual sleeve/spring/crimp contacts. The curves follow the true inverted-pan and indexed-tilt transforms, preserve a nominal 300 mm bundle centerline and fan into the contact pitch. Independent-core intersections and cradle-edge collisions in the first drafts were corrected; the final route passes 38 sampled travel/plug configurations against actual hardware and other wires. All 16 physical owners pass desktop/phone click/highlight/explanation checks, and all 16 labels stay on rendered surfaces at three poses. Two data tests, source-outlet/bore checks and focused strict TypeScript pass.
+
+The free plugs remain explicitly unconnected: this is not yet a powered servo demonstration. `solar-tracker-servo-cables.md` records the source transforms, checks, limits and proposed mating geometry for the next separate 5 V distributor. Next are the actual source/headers, D9/D10/common reference, USB/programming, full assembly/trials/persistence and release checks. Count remains 105/150; the full 211-guide goal is unchanged.

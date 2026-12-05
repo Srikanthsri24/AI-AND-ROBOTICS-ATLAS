@@ -49,6 +49,6 @@ export const trackerMechanicalParts = [
     [`tracker-${axis}-label`,`${axis==='pan'?'Pan':'Tilt'} servo identification`,'The 9 g micro-servo label distinguishes this motor from larger hobby servos. The two axes use the same kit servo size.'],
     [`tracker-${axis}-ears`,`${axis==='pan'?'Pan':'Tilt'} mounting ears`,'Two bored mounting ears locate the case. These holes are outside the body; fasteners must not pass through the motor compartment.'],
     [`tracker-${axis}-case-screws`,`${axis==='pan'?'Pan':'Tilt'} case screws`,'Factory case screws hold the blue shell together. Keep these assembled while attaching the kit brackets.'],
-    [`tracker-${axis}-grommet`,`${axis==='pan'?'Pan':'Tilt'} cable strain relief`,'The rubber outlet protects the three-conductor servo lead. The service loop and electrical connections are added in the wiring stage.'],
+    [`tracker-${axis}-grommet`,`${axis==='pan'?'Pan':'Tilt'} cable strain relief`,'Three small passages carry the permanent brown return, red supply and orange command conductors out of the moving case. The rubber supports the lead; keep its service loop clear of bracket edges and make its electrical connections in the wiring stage.'],
   ]),
 ].map(([id,name,why])=>({id,name,why}));

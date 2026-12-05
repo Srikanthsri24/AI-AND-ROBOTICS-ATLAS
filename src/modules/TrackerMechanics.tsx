@@ -14,6 +14,7 @@ export default function TrackerMechanics({selected='',choose=()=>{},pan=90,tilt=
   useEffect(()=>()=>etfe.dispose(),[etfe]);
   const s=useMemo(()=>{
     const base=rect(37,33);for(const[x,,z]of M.baseHoles)hole(base,x,-z,1.6);hole(base,0,0,.7);for(const[x,z]of[[-6,0],[6,0],[0,-6],[0,6]])hole(base,x,-z,.65);
+    const grommets=Object.fromEntries((['pan','tilt'] as const).map(axis=>{const p=rect(4,3);for(const lane of[-1,0,1])hole(p,axis==='tilt'?-lane*1.2:0,axis==='pan'?lane*.9:0,.35);return[axis,p];})) as Record<'pan'|'tilt',Shape>;
     const servoShell=rect(23,12,5.5);windowHole(servoShell,5.5,0,21.4,10.4);
     const ears=[rect(4.3,12,-8.15),rect(4.3,12,19.15)];for(let i=0;i<2;i++)hole(ears[i],i===0?-8.15:19.15,0,1.1);
     const gearcase=rect(23,12,5.5);hole(gearcase,0,0,2.4);
@@ -26,7 +27,7 @@ export default function TrackerMechanics({selected='',choose=()=>{},pan=90,tilt=
     const lug=rect(8,16,0,4);hole(lug,0,0,1.4);
     const top=rect(38,36);for(const[x,z]of[[-12,-11],[12,-11],[-12,11],[12,11]])hole(top,x,z,1.1);
     const backing=rect(67,67);for(const x of[-15,15])windowHole(backing,x,-27,10.6,7.6);const shaft=ring(1.95,.6),head=ring(1.7,0);head.holes=[];const cross=new Path();cross.moveTo(-.175,-1.25);for(const[x,y]of[[.175,-1.25],[.175,-.175],[1.25,-.175],[1.25,.175],[.175,.175],[.175,1.25],[-.175,1.25],[-.175,.175],[-1.25,.175],[-1.25,-.175],[-.175,-.175]])cross.lineTo(x,y);cross.closePath();head.holes.push(cross);
-    return {base,servoShell,ears,gearcase,panHorn,seamLug,floor:[floorHalf(true),floorHalf(false)],fork,rightFork,pocketFork,tiltArm,carrierPlate,lug,top,shaft,head,backing};
+    return {base,grommets,servoShell,ears,gearcase,panHorn,seamLug,floor:[floorHalf(true),floorHalf(false)],fork,rightFork,pocketFork,tiltArm,carrierPlate,lug,top,shaft,head,backing};
   },[]);
   const c=(id:string,color:string)=>selected===id?'#b78be8':color;
   const tag=(id:string,children:ReactNode)=><group name={id} key={id} userData={{partId:id}} onClick={e=>{e.stopPropagation();choose(id);}}>{children}</group>;
@@ -40,7 +41,7 @@ export default function TrackerMechanics({selected='',choose=()=>{},pan=90,tilt=
     {tag(id('ears'),<>{s.ears.map((ear,i)=><group key={i}>{ex(id('ears'),ear,[0,-10.5,0],2,'#2451ad',undefined,true)}</group>)}</>)}
     {tag(id('label'),<group position={[5.5,-17,6.02]}>{box(id('label'),[0,0,0],[16,11,.08],'#d7bc77')}{box(id('label'),[0,0,.055],[15,10,.04],'#28282c')}<Text ref={m=>{if(m)m.gpuAccelerateSDF=false;}} raycast={()=>{}} position={[0,2.5,.1]} font={font} fontSize={1.55} color="#d7bc77">MICRO SERVO</Text><Text ref={m=>{if(m)m.gpuAccelerateSDF=false;}} raycast={()=>{}} position={[0,-1,.1]} font={font} fontSize={2.4} color="#d7bc77">SG90 · 9g</Text></group>)}
     {tag(id('case-screws'),<>{[-4.6,15.6].flatMap(x=>[-4.7,4.7].map(z=><group key={x+','+z}>{disc(id('case-screws'),[x,-17.5,z],.35,20.5,'#b6bfc6',.7)}{disc(id('case-screws'),[x,-27.7,z],.9,.45,'#9ba6b1',.7)}</group>))}</>)}
-    {tag(id('grommet'),box(id('grommet'),[17.8,-24.2,0],[2.5,3,4],'#282a30'))}
+    {tag(id('grommet'),ex(id('grommet'),s.grommets[axis],[16.55,-24.2,0],2.5,'#282a30',[0,Math.PI/2,0]))}
   </>;};
   return <group name="tracker-mechanics" userData={{units:'mm',dimensions:M}}>
     {tag('tracker-base',ex('tracker-base',s.base,[0,0,0],3,'#22262c'))}
