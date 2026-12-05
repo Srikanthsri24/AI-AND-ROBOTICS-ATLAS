@@ -1,0 +1,488 @@
+{
+  "parking-wire-5v-feed-from": {
+    "direction": [
+      0,
+      0.7071067811865475,
+      -0.7071067811865475
+    ],
+    "amplitude": 3.89752197265625,
+    "windowMm": 24
+  },
+  "parking-wire-5v-feed-to": {
+    "direction": [
+      0,
+      0,
+      1
+    ],
+    "amplitude": 6.08087158203125,
+    "windowMm": 39.60000190814704
+  },
+  "parking-wire-ground-feed-from": {
+    "direction": [
+      0.5773502691896258,
+      0.5773502691896258,
+      -0.5773502691896258
+    ],
+    "amplitude": 3.50494384765625,
+    "windowMm": 24
+  },
+  "parking-wire-ground-feed-to": {
+    "direction": [
+      -0.7071067811865475,
+      0,
+      0.7071067811865475
+    ],
+    "amplitude": 6.86102294921875,
+    "windowMm": 24
+  },
+  "parking-wire-side-vcc-from": {
+    "direction": [
+      -0.7071067811865475,
+      -0.7071067811865475,
+      0
+    ],
+    "amplitude": 6.34088134765625,
+    "windowMm": 24
+  },
+  "parking-wire-side-vcc-to": {
+    "direction": [
+      -0.7071067811865475,
+      0.7071067811865475,
+      0
+    ],
+    "amplitude": 2.60150146484375,
+    "windowMm": 24
+  },
+  "parking-wire-side-gnd-from": {
+    "direction": [
+      -0.7071067811865475,
+      -0.7071067811865475,
+      0
+    ],
+    "amplitude": 6.40533447265625,
+    "windowMm": 24
+  },
+  "parking-wire-side-gnd-to": {
+    "direction": [
+      -0.7071067811865475,
+      0.7071067811865475,
+      0
+    ],
+    "amplitude": 2.87872314453125,
+    "windowMm": 24
+  },
+  "parking-wire-side-trig-from": {
+    "direction": [
+      -0.7071067811865475,
+      0.7071067811865475,
+      0
+    ],
+    "amplitude": 2.73895263671875,
+    "windowMm": 24
+  },
+  "parking-wire-side-trig-to": {
+    "direction": [
+      -0.7071067811865475,
+      0.7071067811865475,
+      0
+    ],
+    "amplitude": 2.68365478515625,
+    "windowMm": 24
+  },
+  "parking-wire-side-echo-from": {
+    "direction": [
+      -0.5773502691896258,
+      -0.5773502691896258,
+      -0.5773502691896258
+    ],
+    "amplitude": 5.51165771484375,
+    "windowMm": 24
+  },
+  "parking-wire-side-echo-to": {
+    "direction": [
+      -0.7071067811865475,
+      0.7071067811865475,
+      0
+    ],
+    "amplitude": 2.57049560546875,
+    "windowMm": 24
+  },
+  "parking-wire-front-vcc-from": {
+    "direction": [
+      -1,
+      0,
+      0
+    ],
+    "amplitude": 3.24859619140625,
+    "windowMm": 24
+  },
+  "parking-wire-front-vcc-to": {
+    "direction": [
+      0,
+      0.7071067811865475,
+      0.7071067811865475
+    ],
+    "amplitude": 2.90362548828125,
+    "windowMm": 24
+  },
+  "parking-wire-front-gnd-from": {
+    "direction": [
+      0.5773502691896258,
+      0.5773502691896258,
+      0.5773502691896258
+    ],
+    "amplitude": 4.61248779296875,
+    "windowMm": 24
+  },
+  "parking-wire-front-gnd-to": {
+    "direction": [
+      0,
+      0.7071067811865475,
+      0.7071067811865475
+    ],
+    "amplitude": 2.70880126953125,
+    "windowMm": 24
+  },
+  "parking-wire-front-trig-from": {
+    "direction": [
+      -0.7071067811865475,
+      0.7071067811865475,
+      0
+    ],
+    "amplitude": 2.47760009765625,
+    "windowMm": 40
+  },
+  "parking-wire-front-trig-to": {
+    "direction": [
+      0,
+      0.7071067811865475,
+      0.7071067811865475
+    ],
+    "amplitude": 2.59942626953125,
+    "windowMm": 24
+  },
+  "parking-wire-front-echo-from": {
+    "direction": [
+      -0.7071067811865475,
+      0.7071067811865475,
+      0
+    ],
+    "amplitude": 2.73052978515625,
+    "windowMm": 40
+  },
+  "parking-wire-front-echo-to": {
+    "direction": [
+      0,
+      0.7071067811865475,
+      0.7071067811865475
+    ],
+    "amplitude": 2.57476806640625,
+    "windowMm": 24
+  },
+  "parking-wire-rear-vcc-from": {
+    "direction": [
+      -0.5773502691896258,
+      -0.5773502691896258,
+      -0.5773502691896258
+    ],
+    "amplitude": 5.30523681640625,
+    "windowMm": 24
+  },
+  "parking-wire-rear-vcc-to": {
+    "direction": [
+      0,
+      0.7071067811865475,
+      -0.7071067811865475
+    ],
+    "amplitude": 2.93267822265625,
+    "windowMm": 24
+  },
+  "parking-wire-rear-gnd-from": {
+    "direction": [
+      0,
+      0.7071067811865475,
+      -0.7071067811865475
+    ],
+    "amplitude": 2.37847900390625,
+    "windowMm": 73.04000007595073
+  },
+  "parking-wire-rear-gnd-to": {
+    "direction": [
+      0,
+      1,
+      0
+    ],
+    "amplitude": 1.53155517578125,
+    "windowMm": 48
+  },
+  "parking-wire-rear-trig-from": {
+    "direction": [
+      -0.7071067811865475,
+      0.7071067811865475,
+      0
+    ],
+    "amplitude": 2.79852294921875,
+    "windowMm": 40
+  },
+  "parking-wire-rear-trig-to": {
+    "direction": [
+      0,
+      0.7071067811865475,
+      -0.7071067811865475
+    ],
+    "amplitude": 2.37432861328125,
+    "windowMm": 24
+  },
+  "parking-wire-rear-echo-from": {
+    "direction": [
+      -0.5773502691896258,
+      0.5773502691896258,
+      -0.5773502691896258
+    ],
+    "amplitude": 3.12359619140625,
+    "windowMm": 40
+  },
+  "parking-wire-rear-echo-to": {
+    "direction": [
+      0,
+      0.7071067811865475,
+      -0.7071067811865475
+    ],
+    "amplitude": 2.32525634765625,
+    "windowMm": 24
+  },
+  "parking-wire-driver-vcc-from": {
+    "direction": [
+      -0.5773502691896258,
+      0.5773502691896258,
+      -0.5773502691896258
+    ],
+    "amplitude": 3.42974853515625,
+    "windowMm": 40
+  },
+  "parking-wire-driver-vcc-to": {
+    "direction": [
+      0.5773502691896258,
+      0.5773502691896258,
+      -0.5773502691896258
+    ],
+    "amplitude": 4.84844970703125,
+    "windowMm": 32
+  },
+  "parking-wire-driver-ground-from": {
+    "direction": [
+      -0.5773502691896258,
+      0.5773502691896258,
+      -0.5773502691896258
+    ],
+    "amplitude": 4.57879638671875,
+    "windowMm": 40
+  },
+  "parking-wire-driver-ground-to": {
+    "direction": [
+      -0.5773502691896258,
+      -0.5773502691896258,
+      -0.5773502691896258
+    ],
+    "amplitude": 7.30145263671875,
+    "windowMm": 24
+  },
+  "parking-wire-pwma-from": {
+    "direction": [
+      -0.7071067811865475,
+      0,
+      0.7071067811865475
+    ],
+    "amplitude": 5.08929443359375,
+    "windowMm": 24
+  },
+  "parking-wire-pwma-to": {
+    "direction": [
+      0,
+      0,
+      1
+    ],
+    "amplitude": 5.21466064453125,
+    "windowMm": 40
+  },
+  "parking-wire-pwmb-from": {
+    "direction": [
+      -1,
+      0,
+      0
+    ],
+    "amplitude": 5.05474853515625,
+    "windowMm": 40
+  },
+  "parking-wire-pwmb-to": {
+    "direction": [
+      0.5773502691896258,
+      -0.5773502691896258,
+      0.5773502691896258
+    ],
+    "amplitude": 7.97149658203125,
+    "windowMm": 24
+  },
+  "parking-wire-ain1-from": {
+    "direction": [
+      -0.5773502691896258,
+      0.5773502691896258,
+      -0.5773502691896258
+    ],
+    "amplitude": 4.75897216796875,
+    "windowMm": 24
+  },
+  "parking-wire-ain1-to": {
+    "direction": [
+      0.7071067811865475,
+      0,
+      -0.7071067811865475
+    ],
+    "amplitude": 6.60955810546875,
+    "windowMm": 24
+  },
+  "parking-wire-ain2-from": {
+    "direction": [
+      -0.5773502691896258,
+      -0.5773502691896258,
+      -0.5773502691896258
+    ],
+    "amplitude": 5.98590087890625,
+    "windowMm": 24
+  },
+  "parking-wire-ain2-to": {
+    "direction": [
+      -0.7071067811865475,
+      0,
+      0.7071067811865475
+    ],
+    "amplitude": 5.98638916015625,
+    "windowMm": 24
+  },
+  "parking-wire-bin1-from": {
+    "direction": [
+      -0.5773502691896258,
+      0.5773502691896258,
+      -0.5773502691896258
+    ],
+    "amplitude": 2.66387939453125,
+    "windowMm": 24
+  },
+  "parking-wire-bin1-to": {
+    "direction": [
+      0.7071067811865475,
+      0,
+      -0.7071067811865475
+    ],
+    "amplitude": 6.29718017578125,
+    "windowMm": 24
+  },
+  "parking-wire-bin2-from": {
+    "direction": [
+      0.5773502691896258,
+      0.5773502691896258,
+      -0.5773502691896258
+    ],
+    "amplitude": 6.34063720703125,
+    "windowMm": 32
+  },
+  "parking-wire-bin2-to": {
+    "direction": [
+      1,
+      0,
+      0
+    ],
+    "amplitude": 6.70330810546875,
+    "windowMm": 24
+  },
+  "parking-wire-stby-from": {
+    "direction": [
+      0,
+      0.7071067811865475,
+      -0.7071067811865475
+    ],
+    "amplitude": 2.54119873046875,
+    "windowMm": 32
+  },
+  "parking-wire-stby-to": {
+    "direction": [
+      0.7071067811865475,
+      0,
+      -0.7071067811865475
+    ],
+    "amplitude": 5.23431396484375,
+    "windowMm": 24
+  },
+  "parking-wire-a01-from": {
+    "direction": [
+      -0.5773502691896258,
+      0.5773502691896258,
+      -0.5773502691896258
+    ],
+    "amplitude": 3.17071533203125,
+    "windowMm": 32
+  },
+  "parking-wire-a02-from": {
+    "direction": [
+      -0.5773502691896258,
+      0.5773502691896258,
+      -0.5773502691896258
+    ],
+    "amplitude": 3.01666259765625,
+    "windowMm": 40
+  },
+  "parking-wire-b01-from": {
+    "direction": [
+      0,
+      0.7071067811865475,
+      -0.7071067811865475
+    ],
+    "amplitude": 2.80889892578125,
+    "windowMm": 40
+  },
+  "parking-wire-b02-from": {
+    "direction": [
+      -0.5773502691896258,
+      0.5773502691896258,
+      -0.5773502691896258
+    ],
+    "amplitude": 2.53204345703125,
+    "windowMm": 40
+  },
+  "parking-wire-vm-to": {
+    "direction": [
+      0.5773502691896258,
+      0.5773502691896258,
+      -0.5773502691896258
+    ],
+    "amplitude": 4.24285888671875,
+    "windowMm": 32
+  },
+  "parking-wire-aa-return-to": {
+    "direction": [
+      0.5773502691896258,
+      0.5773502691896258,
+      -0.5773502691896258
+    ],
+    "amplitude": 5.40972900390625,
+    "windowMm": 40
+  },
+  "parking-wire-start-from": {
+    "direction": [
+      -0.5773502691896258,
+      0.5773502691896258,
+      -0.5773502691896258
+    ],
+    "amplitude": 3.92193603515625,
+    "windowMm": 24
+  },
+  "parking-wire-start-ground-from": {
+    "direction": [
+      0.7071067811865475,
+      0,
+      -0.7071067811865475
+    ],
+    "amplitude": 3.37591552734375,
+    "windowMm": 24
+  }
+}

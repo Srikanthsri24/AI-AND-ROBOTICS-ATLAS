@@ -223,11 +223,11 @@
       ],
       [
         3.81,
-        64,
+        55,
         99
       ]
     ],
-    "lengthMm": 160
+    "lengthMm": 166
   },
   "parking-wire-rear-trig": {
     "via": [
