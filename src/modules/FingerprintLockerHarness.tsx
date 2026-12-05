@@ -1,14 +1,20 @@
-import {memo,useMemo,useEffect,type ReactNode} from 'react';
-import {Shape,Path,TubeGeometry} from 'three';
+import {memo,useMemo,useEffect,useRef,type RefObject,type ReactNode} from 'react';
+import {useFrame} from '@react-three/fiber';
+import {lockerReaderCurve} from '../data/fingerprint-locker-reader-motion';
+import {rewriteCubeSatTube} from './cubesat-tube-motion';
+import {Shape,Path,TubeGeometry,type Group} from 'three';
 import {lockerFeedthroughs,lockerFactoryWires,lockerFactoryCurve} from '../data/fingerprint-locker-harness';
 function rectangle(w:number,h:number){const s=new Shape();s.moveTo(-w/2,-h/2);s.lineTo(w/2,-h/2);s.lineTo(w/2,h/2);s.lineTo(-w/2,h/2);s.closePath();return s;}
 function hole(s:Shape,x:number,y:number,w:number,h:number){const p=new Path();p.moveTo(x-w/2,y-h/2);p.lineTo(x-w/2,y+h/2);p.lineTo(x+w/2,y+h/2);p.lineTo(x+w/2,y-h/2);p.closePath();s.holes.push(p);}
 function ring(outer:number,inner:number){const s=new Shape();s.absarc(0,0,outer,0,Math.PI*2);const p=new Path();p.absarc(0,0,inner,0,Math.PI*2,true);s.holes.push(p);return s;}
-function FingerprintLockerHarness({selected,choose}:{selected:string;choose:(id:string)=>void}){
+function FingerprintLockerHarness({selected,choose,readerMotion}:{selected:string;choose:(id:string)=>void;readerMotion?:RefObject<number>}){
+ const root=useRef<Group>(null),last=useRef(NaN);
  const curves=useMemo(()=>lockerFactoryWires.map(w=>new TubeGeometry(lockerFactoryCurve(w.id),260,.5,10,false)),[]);useEffect(()=>()=>curves.forEach(g=>g.dispose()),[curves]);
+ useFrame(()=>{if(!readerMotion||!root.current||last.current===readerMotion.current)return;const withdrawal=readerMotion.current;if(!Number.isFinite(withdrawal)||withdrawal<0||withdrawal>12)throw new RangeError('Reader plug travel is 0–12 mm');for(let i=0;i<4;i++){rewriteCubeSatTube(curves[i],lockerReaderCurve('reader-'+i,withdrawal));const source=root.current.getObjectByName('locker-factory-wire-reader-'+i+'-source');if(source)source.position.z=-withdrawal;}const plug=root.current.getObjectByName('locker-reader-plug');if(plug)plug.position.z=-withdrawal;root.current.userData.readerWithdrawal=withdrawal;last.current=withdrawal;},-.06);
+
  const shapes=useMemo(()=>{const carrier=rectangle(13,7);for(const x of[-1.27,1.27]){const h=new Path();h.absarc(x,0,.7,0,Math.PI*2,true);carrier.holes.push(h);}const socket=rectangle(1.1,1.1);hole(socket,0,0,.64,.64);const receptacle=(count:number)=>{const s=rectangle(count*2.54,2.54);for(let i=0;i<count;i++)hole(s,(i-(count-1)/2)*2.54,0,1.3,1.3);return s;};const plug=rectangle(10.16,2.54);for(let i=0;i<4;i++)hole(plug,(i-1.5)*2.54,0,.66,.66);return{carrier,socket,reader:receptacle(4),servo:receptacle(3),plug};},[]);
  const mat=(id:string,c:string,metal=0)=>({color:selected===id?'#b78be8':c,metalness:metal,roughness:metal?.3:.62}),tag=(id:string,node:ReactNode)=><group name={id} key={id} userData={{partId:id}} onClick={e=>{e.stopPropagation();choose(id);}}>{node}</group>;
- return <group name="locker-factory-harnesses">
+ return <group ref={root} name="locker-factory-harnesses">
  {tag('locker-contact-carrier',<group name="locker-contact-terminal-holder" position={[138.27,0,100]}><mesh name="locker-contact-carrier-plate" position={[0,2,0]} rotation={[-Math.PI/2,0,0]} castShadow><extrudeGeometry args={[shapes.carrier,{depth:2,bevelEnabled:false,curveSegments:28}]}/><meshStandardMaterial {...mat('locker-contact-carrier','#8f78ad')}/></mesh>{[-4.5,4.5].flatMap(x=>[-2.5,2.5].map(z=><mesh key={x+':'+z} name={'locker-contact-holder-foot-'+x+'-'+z} position={[x,1,z]}><cylinderGeometry args={[.7,.7,2,20]}/><meshStandardMaterial {...mat('locker-contact-carrier','#74617e')}/></mesh>))}</group>)}
  {lockerFeedthroughs.map(g=>tag(g.id,<group position={[108.5,g.y,g.z]} rotation={[0,Math.PI/2,0]}>
  <mesh name={g.id+'-liner'} position={[0,0,-1.5]}><extrudeGeometry args={[ring(g.r-.05,g.inner),{depth:3,bevelEnabled:false,curveSegments:40}]}/><meshStandardMaterial {...mat(g.id,'#51465f')}/></mesh>

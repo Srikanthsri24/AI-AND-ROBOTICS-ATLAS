@@ -1,5 +1,5 @@
 import {lockerElectronicParts,lockerUnoMounts,lockerDistribution} from './fingerprint-locker-electronics';
-import {lockerFeedthroughs} from './fingerprint-locker-harness';
+import {lockerFeedthroughs,lockerFactoryWires} from './fingerprint-locker-harness';
 import {lockerSupplyParts} from './fingerprint-locker-supply';
 import type {LockerPoint} from './fingerprint-locker-mechanics';
 /** Cabinet panel fitting and eight prepared folded retaining strips. */
@@ -44,6 +44,8 @@ export const lockerShellSteps=[
  {id:'locker-contact-carrier',title:'Place the bored contact terminal holder',offset:[0,20,0],why:'The two contact terminations need support before their extensions can be fitted from above.',how:'Lower the prepared four-foot insulating holder onto the marked bench position. Keep its two cable-entry bores open.',check:'All feet touch the bench. The holder is insulating and does not join the two electrical paths.'},
  ...lockerFeedthroughs.map(g=>({id:g.id,title:'Fit the '+g.label.toLowerCase(),offset:[25,0,0] as LockerPoint,why:'A soft liner protects the factory cable jacket from the cut cardboard edge.',how:'Before threading any cable, pinch the prepared soft grommet lips, move the sleeve inward through the marked side-wall bore, then let the inner lip open after it clears the wall. The animation illustrates compression; it does not calculate rubber forces.',check:'The sleeve lines the full wall thickness and the two relaxed flanges meet the inside and outside faces. The centre remains open for the later cable.'})),
 
+ {id:'locker-reader-plug',targets:[],reveals:['locker-reader-plug','locker-reader-receptacle',...lockerFactoryWires.filter(w=>w.family==='reader').flatMap(w=>['locker-factory-wire-'+w.id,'locker-factory-wire-'+w.id+'-source','locker-factory-wire-'+w.id+'-end'])],title:'Seat the prepared four-way reader harness',offset:[0,0,0],why:'The adapter must connect all four labelled power/UART conductors without guessing a universal pin order.',how:'With USB and the servo source disconnected, lay the prepared cable and bench receptacle as shown. Align its four male pins with the reader adapter and slide the plug straight forward. The service bends move while the bench sockets stay fixed.',check:'The plug body meets the adapter face and all four pins overlap their own contacts. The fixed-length jackets remain joined to both ends. The later extensions will cross reader TX to D2 and reader RX to D3.'},
+
 ] as const satisfies readonly {id:string;title:string;offset:LockerPoint;why:string;how:string;check:string;targets?:readonly string[];select?:string;end?:LockerPoint;reveals?:readonly string[]}[];
 export type LockerShellState={completed:number;progress:number;direction:-1|0|1};
 export const lockerShellInitial=():LockerShellState=>({completed:0,progress:0,direction:0});
@@ -77,3 +79,5 @@ export function lockerShellReveals(index:number):readonly string[]{const step=lo
 
 /** Authored pinch/insert/release illustration, not an elastic-material solver. */
 export function lockerGrommetCompression(s:LockerShellState,id:string){const i=lockerShellSteps.findIndex(step=>step.id===id);if(!lockerFeedthroughs.some(g=>g.id===id)||i<0)throw new RangeError('Unknown locker grommet');const p=i<s.completed?1:i===s.completed&&s.direction!==0?s.progress:0;const smooth=(t:number)=>t*t*(3-2*t);return p<.15?1-.18*smooth(p/.15):p>.85?.82+.18*smooth((p-.85)/.15):.82;}
+
+export function lockerReaderWithdrawal(s:LockerShellState){const i=lockerShellSteps.findIndex(p=>p.id==='locker-reader-plug');const p=s.completed>i?1:s.completed===i&&s.direction!==0?s.progress:0;return 12*(1-p*p*(3-2*p));}
