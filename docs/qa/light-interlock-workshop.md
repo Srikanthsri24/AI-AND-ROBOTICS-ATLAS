@@ -2,6 +2,18 @@
 
 `directory-57` is not registered as a completed workshop. The verified catalog remains **103/150**, with **47** Phase 1 workshops and **61** Phase 2 guides outstanding. This checkpoint does not replace the existing public demo or publish an unfinished sixth stage.
 
+## Contact-lead threading checkpoint
+
+The private `/scripts/fixtures/light-interlock-thread.html` now animates both actual factory contact leads through their respective front openings. Each finished male plug moves 28 mm along the real passage axis while its factory joint stays fixed. Unused cable rests in a supported loose spiral on the dry platform. Stored turns decrease as the plug feeds out; cable lengths remain the same 525 mm signal / 500 mm return used by the existing harness model. This is a distinct threading operation; its final plug is still disconnected from D2/17H, and the fixture explicitly says so.
+
+The same tested plug, pin, crimp and factory-joint meshes are reused. A threading-only material option preserves the metal colour while highlighting the actual plastic housing. Shadowed opening and overhead-coil views show the plug depth and the raised tail of the coil. Pause, resume, seek and reset operate on the same tube buffers and endpoint transforms. This is an authored constant-length teaching curve, not a stiffness/friction simulation.
+
+Two additional tests bring the total to **17**. They check unchanged service length, fixed factory joins, exact plug travel, monotonic unwinding, support footprint, block clearance and the passage-axis crossing. A dense 42-pose check finds 0.963 mm minimum sampled non-neighbour cable self-clearance (0.563 mm after its 0.4 mm allowance). Opposite harnesses remain on separate sides of the enclosure.
+
+Native 1300/390 px checks pass all six actual jacket/end pointer selections and material highlights, pause/resume, fixed opposite harness, factory joint and curve joins, constant length, visible coil unwinding, selected-part leader motion and actual plug-axis orientation. Actual plug vertices cross the wall slab within its 4 mm opening; the coil tube rests at the platform height. A separate check evaluates 10 poses / 10,260 samples against 1,093 rendered non-support mesh/instance envelopes. None lie within its 1.5 mm search radius, leaving a 0.70 mm lower bound after jacket radius and sampling allowance. The platform is excluded from obstruction testing because it is the intended support, with actual support height checked separately.
+
+The complete wiring chapter remains unfinished: the threaded leads still need continuous layout onto the outside service routes, followed by staged terminal seating and sleeve placement, safe reversal/restore and integration with the mechanical chapter. USB/programming, powered trials and public release verification also remain pending. No registration or completed-count increase is included here.
+
 ## Current mechanical assembly checkpoint
 
 The private `/scripts/fixtures/light-interlock-assembly.html` runs **33 mechanical steps** using the existing real model groups: base and four walls, four inside seam strips, four exterior corner patches, platform and block, prepared contact, prepared lid/magnet, both paper hinges, Uno support/base and board, four separate washer/screw pairs, breadboard, Start switch, resistor and the axially inserted LED. The eight new retained wall joints bring the current explained-target metadata to **104** (21 enclosure + 57 electronics + 26 wiring/sleeve targets). Nothing is added to the completed-workshop registry yet.
