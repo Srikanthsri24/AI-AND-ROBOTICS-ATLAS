@@ -22,9 +22,9 @@ const assert=require('node:assert/strict'),{chromium}=require('playwright');
         for(let i=0;i<gold.length;i++){
           const box=new Box3().setFromObject(gold[i]);let best=null;
           for(let j=0;j<target.length;j++){
-            const socket=new Box3().setFromObject(target[j]);if(!box.intersectsBox(socket))continue;
-            const overlap=box.clone().intersect(socket).getSize(new Vector3());
-            if(overlap.x>.2&&overlap.y>.2&&overlap.z>2)best={socket:j,overlapMm:overlap.toArray()};
+            const socket=new Box3().setFromObject(target[j]);
+            const overlapX=Math.min(box.max.x,socket.max.x)-Math.max(box.min.x,socket.min.x),overlapZ=Math.min(box.max.z,socket.max.z)-Math.max(box.min.z,socket.min.z),faceGap=Math.min(Math.abs(box.min.y-socket.max.y),Math.abs(box.max.y-socket.min.y));
+            if(overlapX>.2&&overlapZ>2&&faceGap<1e-5)best={socket:j,faceGapMm:faceGap,overlapXZ:[overlapX,overlapZ]};
           }
           if(!best)failures.push(end+' contact '+i+' misses socket metal');
           else {if(used.has(best.socket))failures.push(end+' double contact');used.add(best.socket);contacts.push({end,contact:i,...best});}
@@ -39,5 +39,5 @@ const assert=require('node:assert/strict'),{chromium}=require('playwright');
     await page.locator('.parking-preview-scene').scrollIntoViewIfNeeded();
     await page.screenshot({path:'/tmp/parking-usb-car-1300.png',fullPage:false});
     await page.close();
-  }finally{await browser.close();}
-})().catch(e=>{console.error(e);process.exitCode=1;});
+  }finally{if(browser.isConnected()){const disconnected=new Promise(resolve=>browser.once('disconnected',resolve));await Promise.race([browser.close(),disconnected]);assert(!browser.isConnected());}console.log('Native USB contacts browser closed');}
+})().then(()=>process.exit(0)).catch(e=>{console.error(e);process.exit(1)});
