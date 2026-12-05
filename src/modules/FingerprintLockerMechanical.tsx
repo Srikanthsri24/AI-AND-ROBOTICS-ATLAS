@@ -98,7 +98,7 @@ function Servo({angle,selected,choose,cutaway}:Pick<Props,'selected'|'choose'|'c
 function FingerprintLockerMechanical({door,servo,selected,choose,cutaway=false,scan=false,motion}:Props){
  const root=useRef<Group>(null),displayDoor=motion?.current.door??door,displayServo=motion?.current.servo??servo;
  useFrame(()=>{if(!root.current)return;const d=motion?.current.door??door,a=motion?.current.servo??servo,closed=lockerContactClosed(d),hinge=root.current.getObjectByName('locker-door-hinge'),rotor=root.current.getObjectByName('locker-servo-rotor');if(hinge)hinge.rotation.y=-d*Math.PI/180;if(rotor)rotor.rotation.z=(a-20)*Math.PI/180;for(const[name,factor]of[['motor',22/12],['middle',-22/18],['output',1]]as const){const gear=root.current.getObjectByName('locker-servo-gear-'+name);if(gear)gear.rotation.z=(a-20)*Math.PI/180*factor;}for(const sign of[-1,1]){const reed=root.current.getObjectByName('locker-reed-'+sign);if(reed)reed.position.y=sign*(5+(closed?0:.15));}root.current.userData={door:d,servo:a,contactClosed:closed};},-.05);
- const mat=(id:string,color:string)=>({color:selected===id?'#b78be8':color,roughness:.75}),tag=(id:string,node:ReactNode)=><Tag key={id} {...{id,choose}}>{node}</Tag>,box=(id:string,p:P,size:P,color:string)=><mesh key={id+p.join(',')} position={[...p]} castShadow receiveShadow><boxGeometry args={[...size]}/><meshStandardMaterial {...mat(id,color)}/></mesh>,panel=(id:string,p:P,rotation:P,w:number,h:number)=><Tag key={id} {...{id,choose}}><group position={[...p]} rotation={[...rotation]}><Card width={w} height={h} selected={selected===id} holes={id==='locker-right-wall'?lockerRightWallHoles:undefined}/></group></Tag>;
+ const mat=(id:string,color:string)=>({color:selected===id||(selected==='locker-cabinet-seams'&&id.startsWith('locker-seam-'))?'#b78be8':color,roughness:.75}),tag=(id:string,node:ReactNode)=><Tag key={id} {...{id,choose}}>{node}</Tag>,box=(id:string,p:P,size:P,color:string)=><mesh key={id+p.join(',')} position={[...p]} castShadow receiveShadow><boxGeometry args={[...size]}/><meshStandardMaterial {...mat(id,color)}/></mesh>,panel=(id:string,p:P,rotation:P,w:number,h:number)=><Tag key={id} {...{id,choose}}><group position={[...p]} rotation={[...rotation]}><Card width={w} height={h} selected={selected===id} holes={id==='locker-right-wall'?lockerRightWallHoles:undefined}/></group></Tag>;
  const closed=lockerContactClosed(displayDoor);
  return <group ref={root} name="fingerprint-locker-mechanical" userData={{door:displayDoor,servo:displayServo,contactClosed:closed}}>
  {panel('locker-floor',[0,1.5,0],[-Math.PI/2,0,0],220,180)}
@@ -107,11 +107,11 @@ function FingerprintLockerMechanical({door,servo,selected,choose,cutaway=false,s
  {panel('locker-right-wall',[108.5,90,0],[0,Math.PI/2,0],174,174)}
  {panel('locker-rear-wall',[0,90,-88.5],[0,0,0],214,174)}
  {tag('locker-cabinet-seams',<>
- {[-1,1].flatMap(sign=>[
-  box('locker-cabinet-seams',[sign*102,3.08,0],[10,.16,154],'#d6bc8b'),box('locker-cabinet-seams',[sign*106.92,8,0],[.16,10,154],'#d6bc8b'),
-  ...[-1,1].flatMap(front=>[box('locker-cabinet-seams',[sign*106.92,90,front*82],[.16,150,10],'#d6bc8b'),box('locker-cabinet-seams',[sign*102,90,front*86.92],[10,150,.16],'#d6bc8b')])
- ])}
- {[-1,1].flatMap(sign=>[box('locker-cabinet-seams',[0,3.08,sign*82],[sign<0?194:178,.16,10],'#d6bc8b'),box('locker-cabinet-seams',[0,8,sign*86.92],[sign<0?194:178,10,.16],'#d6bc8b')])}
+ {([-1,1] as const).flatMap(sign=>{const side=sign<0?'left':'right';return[
+ tag('locker-seam-'+side+'-base',<>{box('locker-seam-'+side+'-base',[sign*102,3.08,0],[10,.16,154],'#d6bc8b')}{box('locker-seam-'+side+'-base',[sign*106.92,8,0],[.16,10,154],'#d6bc8b')}</>),
+ ...([-1,1] as const).map(front=>{const id='locker-seam-'+side+'-'+(front<0?'rear':'front');return tag(id,<>{box(id,[sign*106.92,90,front*82],[.16,150,10],'#d6bc8b')}{box(id,[sign*102,90,front*86.92],[10,150,.16],'#d6bc8b')}</>);})
+ ];})}
+ {([-1,1] as const).map(sign=>{const id='locker-seam-'+(sign<0?'rear':'front')+'-base';return tag(id,<>{box(id,[0,3.08,sign*82],[sign<0?194:178,.16,10],'#d6bc8b')}{box(id,[0,8,sign*86.92],[sign<0?194:178,10,.16],'#d6bc8b')}</>);})}
  </>)}
  {tag('locker-frame',<>{[-101.5,101.5].map(x=>box('locker-frame',[x,90,88.5],[17,174,3],'#b38c58'))}{[8.5,171.5].map(y=>box('locker-frame',[0,y,88.5],[186,11,3],'#b38c58'))}</>)}
  {tag('locker-platform',<>

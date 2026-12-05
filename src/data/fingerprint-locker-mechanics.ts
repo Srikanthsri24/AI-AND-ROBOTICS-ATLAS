@@ -15,7 +15,15 @@ export function lockerBoxesIntersect(a:LockerObb,b:LockerObb,allowance=0){const 
 /** The keeper can meet the tab only near the closed door. Sample its initial
  * five-degree sweep at 0.05° with a conservative 0.2 mm expansion per box. */
 export function lockerLatchClear(angle:number){if(!Number.isFinite(angle)||angle<20||angle>85)throw new RangeError('Servo range is 20–85 degrees');const tab=lockerTabBox(angle);for(let n=0;n<=100;n++)if(lockerKeeperBoxes(n*.05).some(k=>lockerBoxesIntersect(tab,k,.2)))return false;return true;}
+export const lockerSeamParts=[
+ ...(['left','right'] as const).flatMap(side=>[
+  {id:'locker-seam-'+side+'-base',label:side+' base retaining fold',does:'Retains the side wall against the base with two adhesive faces.',connects:'One patch bonds to the base top and one to the inside wall. Support the wall while pressing both faces.'},
+  ...(['rear','front'] as const).map(edge=>({id:'locker-seam-'+side+'-'+edge,label:side+' '+edge+' corner retaining fold',does:'Keeps the adjacent upright panels aligned at this corner.',connects:'The two prepared tape faces meet the side wall and the '+edge+' panel. Keep the door opening and cable bores clear.'}))
+ ]),
+ ...(['rear','front'] as const).map(edge=>({id:'locker-seam-'+edge+'-base',label:edge+' base retaining fold',does:'Retains the upright '+edge+' panel against the base.',connects:'Press the two prepared adhesive faces onto the base and the inside panel, without covering the door opening.'}))
+];
 export const lockerMechanicalParts=[
+ ...lockerSeamParts,
  {id:'locker-floor',label:'Corrugated cabinet base',does:'Supports the cabinet walls and small display object.',connects:'The 3 mm panel rests on the bench. Prepared tape seams retain the walls.'},
  {id:'locker-top',label:'Cabinet top',does:'Closes the top of the vertical-door locker.',connects:'Meets the side and rear panels without moving with the door.'},
  ...(['left','right','rear'] as const).map(side=>({id:'locker-'+side+'-wall',label:side[0].toUpperCase()+side.slice(1)+' cabinet wall',does:'Forms the stationary corrugated enclosure.',connects:'Retained at the base, top and neighbouring wall by prepared folded tape.'})),
