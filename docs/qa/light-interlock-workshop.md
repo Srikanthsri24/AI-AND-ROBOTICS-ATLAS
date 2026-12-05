@@ -2,6 +2,16 @@
 
 `directory-57` is not registered as a completed workshop. The verified catalog remains **103/150**, with **47** Phase 1 workshops and **61** Phase 2 guides outstanding. This checkpoint does not replace the existing public demo or publish an unfinished sixth stage.
 
+## Contact-cable layout checkpoint
+
+The private `/scripts/fixtures/light-interlock-layout.html` fills the geometric transition between the threading and terminal fixtures. It begins with exactly the threaded lead, including its existing factory joint, supported coil and plug position. The plug settles onto the outside service route and then follows that route around the enclosure, instead of crossing the enclosure to reach its terminal. The incoming interior span moves around the outer coil edge while the stored turns unwind; the last small bight relaxes to the rim route. It finishes with exactly the loose-end route used by the terminal chapter, 12 mm above the target contact. Both endpoints are compared point-for-point by tests.
+
+An initial interpolation of the entire coiled path crossed itself and was rejected. The implemented feed path instead removes turns and keeps the incoming span outside the coil. A safeguarded length solve retains the same prepared 525/500 mm cables at each checkpoint; it does not scale the cable. This is authored teaching geometry, not wire stiffness/friction simulation. The close-up follow view shows the actual rotating plug and its attached label throughout the feed. No terminal is seated and no power is supplied in this subchapter.
+
+Two additional tests bring the interlock total to **22 passing tests**. Across 122 sampled layout poses, minimum non-neighbour jacket self-clearance is 0.963 mm (0.563 mm after sampling allowance). Across 169 independent pairs of signal/return layout checkpoints, no opposite jacket enters the 2.9 mm gap search bound, leaving a 2.5 mm lower bound after sampling allowance. A rendered-hardware check covers 26 poses, 26,676 samples and 1,093 non-support mesh/instance envelopes. None enter the 1.5 mm centreline search radius, leaving a 0.70 mm lower bound after jacket radius and sample allowance. The platform is an intended support and is excluded from obstruction testing.
+
+Focused strict TypeScript passes. Native Chrome at 1300/390 px passes all six actual harness/end pointer selections and material highlights, full animation, plug orientation at the final terminal, fixed joint/opposite lead, prepared length and actual curve/connector joins. Caption verification uses the rendered part centre as the plug rotates; translating the root alone would be an incorrect anchor test. Pause/resume and reset pass. Final close-up and rim screenshots were inspected. The unchanged threading mode also passes its full native desktop/phone regression, including wall passage vertices, coil support, length, label and pause checks. These checks establish the transition subchapter, not a completed public workshop.
+
 ## Terminal seating checkpoint
 
 The private `/scripts/fixtures/light-interlock-connections.html` adds sixteen ordered actions: two hollow LED sleeves and all fourteen removable conductor ends. Factory reed joints remain fixed. Ground is seated before signal endpoints. Each action moves the actual connector along its insertion axis; unused jumpers stay hidden and cannot intercept pointer rays. The conductor curve retains its authored length and its opposite endpoint. The fixture explicitly assumes that the contact harnesses have already been threaded and laid on the outside routes; it does not yet animate the transition between those two layouts.
@@ -20,7 +30,7 @@ Two additional tests bring the total to **17**. They check unchanged service len
 
 Native 1300/390 px checks pass all six actual jacket/end pointer selections and material highlights, pause/resume, fixed opposite harness, factory joint and curve joins, constant length, visible coil unwinding, selected-part leader motion and actual plug-axis orientation. Actual plug vertices cross the wall slab within its 4 mm opening; the coil tube rests at the platform height. A separate check evaluates 10 poses / 10,260 samples against 1,093 rendered non-support mesh/instance envelopes. None lie within its 1.5 mm search radius, leaving a 0.70 mm lower bound after jacket radius and sampling allowance. The platform is excluded from obstruction testing because it is the intended support, with actual support height checked separately.
 
-The complete wiring chapter remains unfinished: the threaded leads still need continuous layout onto the outside service routes, and integration of the separately implemented terminal seating/sleeve subchapter with the mechanical chapter. USB/programming, powered trials and public release verification also remain pending. No registration or completed-count increase is included here.
+The complete wiring chapter remains unfinished: the separately verified threading, outside-layout and terminal seating/sleeve subchapters still need an integrated sequence and integration with the mechanical chapter. USB/programming, powered trials and public release verification also remain pending. No registration or completed-count increase is included here.
 
 ## Current mechanical assembly checkpoint
 
@@ -83,8 +93,8 @@ An initial transform probe read the selection wrapper instead of the magnet-body
 ## Still required before release
 
 - Complete the electronics presentation and final component-photo comparison in the guide.
-- Integrate the routed conductors and factory harnesses into staged wiring steps; add retained enclosure wall joints and verify combined part access during the finished flow.
-- Complete the staged wiring chapter and its fitting/threading checks, then combine it with the verified mechanical sequence and safe reverse/cancel behavior.
+- Combine the verified thread/layout/terminal subchapters into one continuous wiring sequence, with part access and safe reversal across chapter boundaries. Retained wall joints are already included in the mechanical sequence.
+- Combine wiring with the verified mechanical sequence and safe whole-flow reverse/cancel behavior.
 - Physical USB/programming flow, sketch preparation and connected controller driving the actual LED.
 - Student trials for blocked Start, normal eight-second completion, lid interruption, unplugged input and fresh-press recovery; clear readings and explanations.
 - Safe navigation/resume, fifth/sixth-stage hardware coherence, compiled desktop/phone verification and final visual review.

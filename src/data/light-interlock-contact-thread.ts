@@ -5,3 +5,6 @@ function path(id:InterlockContactId,progress:number,turns:number){const wire=int
 /** The same prepared cable feeds through the wall; stored length unwinds from
  * a supported loose spiral. No terminal is connected during this operation. */
 export function interlockContactThread(id:InterlockContactId,progress:number,length:number){if(!Number.isFinite(progress)||progress<0||progress>1||!Number.isFinite(length)||length<=0)throw new RangeError('Bounded thread progress and service length required');let low=.4,high=6;if(path(id,progress,low).curve.getLength()>length||path(id,progress,high).curve.getLength()<length)throw new RangeError('Prepared contact cable cannot reach');for(let i=0;i<30;i++){const mid=(low+high)/2;if(path(id,progress,mid).curve.getLength()<length)low=mid;else high=mid;}return path(id,progress,(low+high)/2);}
+
+/** Prepared loose-coil shape before solving for a specific service length. */
+export function interlockContactCoil(id:InterlockContactId,turns:number){if(!Number.isFinite(turns)||turns<.4||turns>6)throw new RangeError('Use a supported coil');return path(id,1,turns);}
