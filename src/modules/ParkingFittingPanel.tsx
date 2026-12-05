@@ -14,7 +14,7 @@ export function ParkingFitAnimator({state,update}:{state:ParkingFitPractice;upda
     update(parkingFitAdvance(state,step));
   },-.9);return null;
 }
-export default function ParkingFittingPanel({state,update,begin,frame}:{state:ParkingFitPractice;update:(state:ParkingFitPractice)=>void;begin:()=>void;frame:(contact:number)=>void}){
+export default function ParkingFittingPanel({state,update,begin,frame,disabled=false}:{state:ParkingFitPractice;update:(state:ParkingFitPractice)=>void;begin:()=>void;frame:(contact:number)=>void;disabled?:boolean}){
   const [preparedFor,prepared]=useState<number|null>(null);
   useEffect(()=>{
     if(!state.active)return;
@@ -31,7 +31,7 @@ export default function ParkingFittingPanel({state,update,begin,frame}:{state:Pa
   return <section className="parking-fitting" aria-labelledby="parking-fitting-title">
     <div className="parking-fitting-heading"><div><span>PREPARED KIT · WIRING PRACTICE</span><h2 id="parking-fitting-title">See how each plug fits</h2></div><b>{state.contact+1} / {parkingFitContacts.length}</b></div>
     <p>Practise the 54 removable connections, one at a time. The mechanical kit and soldered pigtails are prepared; solder joints stay fixed. Both sources stay off during fitting.</p>
-    {!state.active?<button onClick={begin}>Start connector fitting</button>:<>
+    {!state.active?<button disabled={disabled} onClick={begin}>Start connector fitting</button>:<>
       <label>Choose a connection<select aria-label="Fitting contact" value={state.contact} disabled={!seated||busy} onChange={e=>move(Number(e.target.value))}>{parkingFitContacts.map((p,i)=><option key={p.id} value={i}>{String(i+1).padStart(2,'0')}. {p.port.label}</option>)}</select></label>
       <div className="parking-fitting-card"><span>{item.port.kind==='male-jumper'?'Male jumper into socket':'Female jumper onto header pin'}</span><h3>{item.port.label}</h3><p>{item.lead.why}</p><dl><div><dt>Other end</dt><dd>{item.lead.ends[item.end?0:1].label}</dd></div><div><dt>Visible travel</dt><dd><output aria-label="Connector withdrawal">{state.withdrawal.toFixed(1)} mm</output></dd></div></dl></div>
       <ol><li>Hold the plastic housing. Keep the pin and socket aligned.</li><li>Use Withdraw to see the metal contact separate. The cable bends near this plug.</li><li>Fit it straight back to its stop, then inspect the next connection.</li></ol>
