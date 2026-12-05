@@ -1,6 +1,14 @@
 # Visible-light interlock workshop — development foundation
 
-`directory-57` is not registered as a completed workshop. The verified catalog remains **103/150**, with **47** Phase 1 workshops and **61** Phase 2 guides outstanding. This checkpoint does not replace the existing public demo or publish an unfinished sixth stage.
+`directory-57` belongs to the frozen **Phase 2 cohort** and remains unpublished. It must not be registered or released until the original 150 Phase 1 workshops are complete. Earlier progress notes incorrectly named it as the next Phase 1 guide; the release audit found and corrected that ordering error. The verified catalog remains **103/150**, with **47** Phase 1 workshops and **61** Phase 2 guides outstanding. This checkpoint does not replace the existing public demo or publish an unfinished sixth stage.
+
+## Held application integration
+
+A reusable application UI now combines the verified build and powered stages, with matching Atlas styling, action-specific instructions, three source-driven guided demonstrations, actual signal/light readouts, observations and CSV export. Strict saved-state validation pauses exact in-flight progress and returns with USB disconnected, the lid open and Start released. Historical observations survive an interrupted re-upload. Resetting a build clears its program/observations.
+
+Four new tests bring the total to **34 passing tests**. The standalone application component passed full 1300/390 px workflows: all 53 gates, an actual paused-layout reload, three guided demonstrations, actual LED-return fault, recorded observations/CSV, safe reload and clean reset. This run caught a real pause-persistence bug (a paused unchanged frame was not saved); persisting every paused update corrected it. Visual review then moved playback and live controls directly beside the model for phone usability. Those final layout adjustments, public-route integration and release checks remain deferred with this Phase 2 guide. The existing guide/demo/cover remain unchanged. An attempted new cover capture included UI outside the clipped canvas and failed visual review, so it was discarded. A clean detailed-model cover and five-stage integration remain Phase 2 release work.
+
+The attempted registration was removed when the immutable cohort audit identified the Phase 2 placement. The original scope and counts remain unchanged. Full project TypeScript and the production build pass. Compiled desktop/phone checks confirm 103 workshops / 150 published guides, direct access to this held guide is unavailable, directory-58 keeps its original five stages and the released solar meter workshop still loads. Resume Phase 1 at `directory-58`; do not publish this guide early.
 
 ## USB programming and powered-trial checkpoint
 
