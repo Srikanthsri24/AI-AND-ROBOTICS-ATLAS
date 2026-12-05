@@ -2,6 +2,18 @@
 
 `directory-57` is not registered as a completed workshop. The verified catalog remains **103/150**, with **47** Phase 1 workshops and **61** Phase 2 guides outstanding. This checkpoint does not replace the existing public demo or publish an unfinished sixth stage.
 
+## Routed wiring foundation
+
+The private wiring fixture (`/scripts/fixtures/light-interlock-wiring.html`) now has eight separate conductors and 26 new explained targets: eight jackets, sixteen individually selectable endpoints and two hollow LED insulating sleeves. Together with the earlier electronics/enclosure metadata this makes **96 explained targets**; this is still not a completed or registered workshop.
+
+Prepared reed joints leave the real housing lead bores, pass through the two front-card openings and reach D2/common ground. Start uses opposite switch banks at 4A and 4J. D9 feeds 11E → 220 Ω resistor → 15E → upper LED anode; the lower cathode returns to 17G. Uno GND at 17F supplies the shared 17F–17J strip. No hole is occupied by two male plugs and no fictitious breadboard power rail is used. Female LED receptacles contain hollow metal contacts and separate leaves; fixed insulating sleeves stay on the bare LED leads when the receptacles move.
+
+Cable paths use rounded bends and nested service loops near the work surface, rather than stretching straight conductors. Each removable endpoint can independently travel 12 mm along its actual insertion axis; factory reed joints stay fixed. Pause/resume holds the same geometry, keeps the opposite end still, and retains the authored service length. Source and destination callouts attach to the actual moving plug. The lid/contact geometry and current plug contact overlap drive an unpowered continuity prediction; USB, sketch execution and LED current remain absent. Nominal contact overlap follows the rendered male pin/spring or LED lead/female leaf. Interlock-only exact spring-contact envelopes keep the Uno overlap calculation aligned; the shared Uno component's other consumers retain their original default geometry.
+
+Four wiring tests cover the eight-conductor topology, distinct holes, return paths, missing wires/resistor, exact connector joins, length retention across independent travel and a two-loose-end assembly envelope. There are **12 controller/layout/electronics/wiring tests** in total. A dense route check samples **278 independent and dual-end states** against other fitted jackets: minimum sampled surface gap is 0.8015 mm, with a 0.3 mm curve-sampling allowance leaving 0.5015 mm. The fitted jacket gap is 1.44 mm. Front/side-card clearance checks pass. These are authored teaching geometry checks, not measured wire mechanics or certified electrical contacts.
+
+Native desktop/phone checks directly click all 26 new jacket/end/sleeve owners, inspect their actual material changes and explanations, and exercise all fourteen removable ends with independent travel, pause, opposite-end retention, constant length, exact curve joins and a moving selected-part leader. Representative Uno pin/spring and LED/female-leaf overlaps are compared with the continuity display. A separate actual-hardware closest-triangle check samples the rendered jackets against the visible enclosure/electronics meshes; the documented final run reports 8,593 samples against 1,084 mesh/instance envelopes and a 0.45 mm minimum sampled surface gap (0.20 mm after its sampling allowance). Initial crossing paths were corrected before these passing route checks. The full combined published-workshop coverage and student-facing flow remain release requirements.
+
 ## Electronics foundation
 
 The unregistered electronics fixture (`/scripts/fixtures/light-interlock-electronics.html`) now combines the enclosure with a source-layout Arduino Uno, individual named sockets, four bored insulating supports and nylon retainers, a 170-contact breadboard with printed contact coordinates, a four-leg tactile Start switch, a 220 Ω red-red-brown-gold resistor and a 5 mm white LED facing into the box. Its real flange seats against the outside cardboard face. Separate lead/reflector/die/bond-wire geometry distinguishes anode and cathode. The tactile body and metal cover have open actuator bores. No wiring, USB power, simulated upload or operating LED circuit is claimed yet.
@@ -37,7 +49,7 @@ An initial transform probe read the selection wrapper instead of the magnet-body
 ## Still required before release
 
 - Complete the electronics presentation and final component-photo comparison in the guide.
-- Routed contact/LED leads and individual jumpers meeting actual sockets and breadboard holes, including enclosure feed-throughs and retained adhesive joints.
+- Integrate the routed conductors and factory harnesses into staged wiring steps; add retained enclosure wall joints and verify combined part access during the finished flow.
 - Project-specific mechanical and wiring placement animations, reverse/cancel behavior and fitting checks.
 - Physical USB/programming flow, sketch preparation and connected controller driving the actual LED.
 - Student trials for blocked Start, normal eight-second completion, lid interruption, unplugged input and fresh-press recovery; clear readings and explanations.
