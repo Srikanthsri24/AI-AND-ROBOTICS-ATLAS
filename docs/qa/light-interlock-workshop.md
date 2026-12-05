@@ -2,6 +2,14 @@
 
 `directory-57` is not registered as a completed workshop. The verified catalog remains **103/150**, with **47** Phase 1 workshops and **61** Phase 2 guides outstanding. This checkpoint does not replace the existing public demo or publish an unfinished sixth stage.
 
+## Terminal seating checkpoint
+
+The private `/scripts/fixtures/light-interlock-connections.html` adds sixteen ordered actions: two hollow LED sleeves and all fourteen removable conductor ends. Factory reed joints remain fixed. Ground is seated before signal endpoints. Each action moves the actual connector along its insertion axis; unused jumpers stay hidden and cannot intercept pointer rays. The conductor curve retains its authored length and its opposite endpoint. The fixture explicitly assumes that the contact harnesses have already been threaded and laid on the outside routes; it does not yet animate the transition between those two layouts.
+
+Three additional tests bring the current interlock total to **20 passing tests**, including the unchanged downloadable sketch checks. The unpowered continuity predictor excludes absent leads and only closes each path after positive metal overlap. Across 80 staged poses, sampled jacket-to-jacket clearance is 0.799 mm, with a 0.399 mm lower bound after the 0.4 mm sampling allowance. This is sampled evidence for authored cables, not a mechanical tolerance guarantee.
+
+Focused strict TypeScript passes. Native Chrome at 1300 and 390 px passes all sixteen actual part selections/highlights, moving callout anchors, insertion-axis travel, fixed opposite endpoints, unchanged cable lengths and continuity boundaries. Pause/resume, previous step, cancellation back to fully connected inspection, restored pointer picking and restart visibility also pass. Final desktop/phone canvas screenshots were inspected. The existing independent wiring inspector also passes desktop/phone regression: all 26 conductor/end/sleeve selections and all fourteen removable endpoint motions, pause, cable lengths and joins. These checks cover this private subchapter, not an integrated or published workshop.
+
 ## Contact-lead threading checkpoint
 
 The private `/scripts/fixtures/light-interlock-thread.html` now animates both actual factory contact leads through their respective front openings. Each finished male plug moves 28 mm along the real passage axis while its factory joint stays fixed. Unused cable rests in a supported loose spiral on the dry platform. Stored turns decrease as the plug feeds out; cable lengths remain the same 525 mm signal / 500 mm return used by the existing harness model. This is a distinct threading operation; its final plug is still disconnected from D2/17H, and the fixture explicitly says so.
@@ -12,7 +20,7 @@ Two additional tests bring the total to **17**. They check unchanged service len
 
 Native 1300/390 px checks pass all six actual jacket/end pointer selections and material highlights, pause/resume, fixed opposite harness, factory joint and curve joins, constant length, visible coil unwinding, selected-part leader motion and actual plug-axis orientation. Actual plug vertices cross the wall slab within its 4 mm opening; the coil tube rests at the platform height. A separate check evaluates 10 poses / 10,260 samples against 1,093 rendered non-support mesh/instance envelopes. None lie within its 1.5 mm search radius, leaving a 0.70 mm lower bound after jacket radius and sampling allowance. The platform is excluded from obstruction testing because it is the intended support, with actual support height checked separately.
 
-The complete wiring chapter remains unfinished: the threaded leads still need continuous layout onto the outside service routes, followed by staged terminal seating and sleeve placement, safe reversal/restore and integration with the mechanical chapter. USB/programming, powered trials and public release verification also remain pending. No registration or completed-count increase is included here.
+The complete wiring chapter remains unfinished: the threaded leads still need continuous layout onto the outside service routes, and integration of the separately implemented terminal seating/sleeve subchapter with the mechanical chapter. USB/programming, powered trials and public release verification also remain pending. No registration or completed-count increase is included here.
 
 ## Current mechanical assembly checkpoint
 
