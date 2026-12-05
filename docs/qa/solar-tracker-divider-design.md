@@ -8,10 +8,10 @@ The 400-contact board uses the existing drilled 83 × 55 mm classroom board, wit
 
 | Cell | Head input hole | Later Uno ADC hole | 10 kΩ leads | Return-wire hole | Front return rail slot |
 | --- | --- | --- | --- | --- | --- |
-| TL / A0 | B4 | E4 | D4, G4 | J4 | 2 |
-| TR / A1 | B11 | E11 | D11, G11 | J11 | 8 |
-| BL / A2 | B18 | E18 | D18, G18 | J18 | 14 |
-| BR / A3 | B25 | E25 | D25, G25 | J25 | 20 |
+| TL / A0 | B4 | C4 | D4, G4 | J4 | 2 |
+| TR / A1 | B11 | C11 | D11, G11 | J11 | 8 |
+| BL / A2 | B18 | C18 | D18, G18 | J18 | 14 |
+| BR / A3 | B25 | C25 | D25, G25 | J25 | 20 |
 
 Rail slots above are zero-based source indices, not printed breadboard column numbers. B1/E1 are reserved for the head/Uno 5 V feed. They are not joined to the four sensor-input strips or the return rail in this subassembly.
 

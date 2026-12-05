@@ -6,7 +6,7 @@ export const trackerDividerOrigin:Point=[95,0,0];
 export const trackerDividerChannels=trackerHeadCells.map((c,i)=>{
   const column=[3,10,17,24][i],slot=[2,8,14,20][i];
   return{...c,column,slot,resistorId:'tracker-divider-'+c.key,wireId:'tracker-return-'+c.key,
-    headHole:classHoleName(column,-1,1),adcHole:classHoleName(column,-1,4),
+    headHole:classHoleName(column,-1,1),adcHole:classHoleName(column,-1,2),
     resistorHoles:[classHoleName(column,-1,3),classHoleName(column,1,1)],
     returnHole:classHoleName(column,1,4)};
 });

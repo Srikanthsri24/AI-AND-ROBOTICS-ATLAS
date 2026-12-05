@@ -76,3 +76,9 @@ The fixed return subassembly is ready for integration. The moving head tether, U
 ## Remaining release work
 
 Integrate the detailed pan/tilt, panel, four-cell head and 12-action fixed divider bench into public assembly; add the source-layout Uno and rated servo distribution; build the actual head tether, ADC/reference feeds and weather wiring with pivot service loops; sequential assembly/undo/pause and physical lead seating; USB and guarded simulated programming; scene-derived power/continuity admission; sketch-derived tracking, dark hold and weather trials; safe saved checkpoints; matching five-stage guide and narrated working finished demo; compiled desktop/phone six-stage checks. Register only after those requirements pass. The existing simplified fifth-stage demo is not evidence that the new workshop is complete.
+
+## Moving tether data checkpoint
+
+The private tether data now defines five independently disconnectable 350 mm service leads, indexed head transforms retaining square-pin roll, bounded insertion/pause, and passive continuity. A workspace grid checks fixed analytic length and both connector endpoints through 25 pan/tilt combinations with three withdrawal poses per lead. Contact tests verify head and breadboard thresholds independently and preserve the four nominal 10 kΩ returns. ADC connection holes moved to C4/C11/C18/C25 to clear resistor leads while retaining their matching input strips. Eleven focused divider/tether tests pass.
+
+This checkpoint is mathematical and electrical groundwork only. The tether renderer, actual hardware/lead clearance, connector animation, native click/highlight tests and complete public workshop integration remain pending. It does not increase the published workshop count.
