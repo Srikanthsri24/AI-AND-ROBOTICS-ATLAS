@@ -3,3 +3,6 @@
 .tracker-assembly .tracker-prep-details{padding:18px 22px;background:#fff;border:1px solid #ded6ec;border-radius:14px;margin:0 0 18px}.tracker-prep-details p,.tracker-prep-details li{font-size:13px}
 
 .tracker-assembly-inspector>button{margin-top:10px}
+
+/* The shell's full-height navigation rule is for the side menu only. */
+.tracker-assembly-return{height:auto;min-height:0;position:static;inset:auto;flex-wrap:wrap}

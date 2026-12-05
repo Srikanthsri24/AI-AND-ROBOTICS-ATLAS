@@ -5,3 +5,8 @@
 
 .tracker-lamp-heading{display:flex;align-items:center;justify-content:space-between;gap:10px;margin-bottom:10px}.tracker-lamp-heading h3{margin:0}.tracker-lamp-heading button{font-size:10px;min-height:32px;padding:6px 8px;white-space:nowrap}
 @media(max-width:800px){.tracker-viewport-card{display:contents}.tracker-live-scene{position:sticky;top:8px;z-index:20;height:260px;border-radius:16px;border:1px solid #43455e;box-shadow:0 8px 22px #20223833}.tracker-scene-toolbar,.tracker-live-message,.tracker-telemetry,.tracker-inspector{background:#fff;border:1px solid var(--tracker-border);border-radius:16px}.tracker-live-message{background:#f1ebfa}.tracker-live-layout{gap:12px}.tracker-telemetry{padding:16px}.tracker-live-scene canvas{border-radius:15px}}
+
+/* Embedded workshop headers must not inherit the application shell layout. */
+.tracker-live .tracker-live-hero{height:auto;min-height:0;display:block;position:static;inset:auto;border-bottom:0;align-items:normal;justify-content:normal}
+.tracker-live .tracker-live-hero :is(h1,h2){font-size:clamp(27px,3vw,40px);line-height:1.2;margin:10px 0;color:inherit}
+.tracker-scene-toolbar>div:has(>button){display:flex;flex-wrap:wrap;gap:8px}

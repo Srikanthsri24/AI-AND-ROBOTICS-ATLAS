@@ -48,7 +48,7 @@ The phone’s fractional canvas origin exposed a separate genuine hit issue: Mou
 
 Logs: `/tmp/tracker-assembly-native.log`, `/tmp/tracker-assembly-geometry.log`, `/tmp/tracker-assembly-parts.log`, `/tmp/tracker-assembly-handoff.log`, `/tmp/tracker-assembly-unit.log`, `/tmp/tracker-assembly-types.log`. Native Chrome jobs are terminal and closed. Desktop base/tilt/head-connector views were visually reviewed; the screenshots show actual parts, not replacement diagrams. Images include `/tmp/tracker-assembly-0-1300.png`, `/tmp/tracker-assembly-11-1300.png`, `/tmp/tracker-assembly-38-1300.png`, corresponding phone captures, and `/tmp/tracker-assembly-working-1300.png` / `390.png`.
 
-## Remaining release scope
+## Release scope at the private checkpoint (superseded below)
 
 Align the five public guide stages and component mappings with this prepared kit, fixture, off-panel head and indexed carrier; finalize narration/checkpoint continuity and integrate the sixth route; then verify public navigation, filters and responsive behaviour before registering directory-60. The existing 150 published guide / 105 registered workshop inventory remains unchanged. Keep all 45 remaining Phase 1 workshops and 61 Phase 2 guides/workshops in scope (211 total).
 
@@ -57,3 +57,27 @@ Align the five public guide stages and component mappings with this prepared kit
 The full tracker suite passes **61/61** together. Full `tsc -b` and Vite production build succeed; the bundle phase took 35.09 seconds. The existing large-chunk warning remains. `dist` is refreshed (677 MB), includes the unchanged-byte centring sketch, and excludes the private fixture. The centring sketch also served byte-for-byte from the local application URL. The inventory audit passes unchanged: 150 published guides, 105 registered workshops, 45 remaining Phase 1 workshops and 61 Phase 2 guides/workshops.
 
 No source changes were made while a native GPU job was running. The final staged-selection run passes all 28 positive cases and both hidden-part rejections after the client-coordinate correction. The final handoff run passes restart/restore, actual completed-configuration transfer, model programming and two-axis tracking on both widths. Publication remains gated on the release scope above.
+
+
+## Public workshop integration — 6 December 2026
+
+Directory-60 now owns its sixth public stage at `#/project-builder/directory-60/workshop`. The detailed 80-step assembly transfers the actual completed connections into the live programming/tracking trial. Public mode uses section roots and h2 headings within the application shell; private fixtures remain available. Standalone trials still start prepared, while this route requires the completed assembly. Assembly count persists; browser practice installation intentionally starts afresh when leaving the trial, as the UI states.
+
+The written guide now has ten grouped assembly instructions matching the fixture, inverted pan, 35° carrier index, separate off-panel light head, panel-pad insulation, exact breadboard holes and separate supplies. Its existing component-name mappings are retained. Instructor-prepared supports and fixings are explained on Components. Program & test supplies separate fixed-centering and tracking downloads, physical setup instructions, command limits and boot-latched weather troubleshooting. The servo-centering procedure no longer relies on covering the light cells.
+
+Release checks:
+- All ten written assembly selections and both sketch links pass at 1300 and 390 px, without page errors or horizontal overflow.
+- The public completed-configuration handoff passes restart/restore, atomic saved progress, power-off entry, programming, weather admission and actual two-axis lamp following at both widths (`/tmp/tracker-public-handoff.log`).
+- All 28 staged real-surface clicks, physical highlights and explanations, plus both hidden-future-part rejections, pass on the public route (`/tmp/tracker-public-parts.log`).
+- The six-stage navigation regression exposed a real DOM cleanup error when leaving the live trial for Overview. Tracker captions now own a plain DOM node with idempotent removal instead of a nested React label root. Both widths then pass all stage transitions, saved return and no page errors (`/tmp/tracker-public-route.log`). Eight representative real-surface clicks recheck visible caption text, clearing, highlights and the original surface anchor after that fix; both hidden-part checks also pass (`/tmp/tracker-public-caption.log`).
+- Shell header/navigation rules previously caused a large blank gap. Scoped styles now restore the workshop's own header and return navigation. Measured return bars are 38 px desktop and 66 px phone, with zero gap before the trial root, block hero layout, 39/27 px hero titles and no overflow. Screenshots `/tmp/tracker-public-layout-1300.png` and `390.png` were visually reviewed.
+- The tracker unit suite passes 61/61 (`/tmp/tracker-guide-units.log`). Final source build results are recorded in the release checkpoint below.
+
+Reproduce the public parts check with `TRACKER_ASSEMBLY_URL=http://127.0.0.1:5190/#/project-builder/directory-60/workshop node scripts/inspect-tracker-assembly-parts.cjs`; set `TRACKER_PART_SMOKE=1` for the four caption regression owners per width. The handoff script accepts the same URL override. Run `node scripts/inspect-tracker-public-route.cjs` for the stage/layout regression.
+
+The audited inventory is now **150 published guides / 106 registered workshops**. **44 Phase 1 workshops and all 61 Phase 2 guides/workshops remain pending**. This checkpoint completes the tracker workshop, not the full 211-guide goal. The model retains the earlier documented teaching-envelope and illustrative optical/motor-response limits; no screw-thread/torque, cable physics or calibrated sunlight simulation is claimed.
+
+
+### Final public release build
+
+Full `tsc -b` and the final Vite build pass; the final bundle phase takes 38.49 seconds. The existing chunk-size warning remains. The refreshed `dist` also passes a production-preview phone check: the lazy workshop loads, the new caption renders, toolbar buttons have 8 px spacing, trial-to-assembly return works, all stage navigation remains functional and completed progress survives return, with no page errors or overflow (`/tmp/tracker-production-route.log`). All native browser jobs are terminal and closed. No model physics, motor behaviour or circuit admission rule changed in this release integration.

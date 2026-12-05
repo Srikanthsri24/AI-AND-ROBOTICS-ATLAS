@@ -4,11 +4,11 @@
   "counts": {
     "catalog": 211,
     "publishedGuides": 150,
-    "registeredWorkshops": 105,
-    "registeredRenderBranches": 105,
+    "registeredWorkshops": 106,
+    "registeredRenderBranches": 106,
     "phase1Cohort": 150,
-    "phase1Registered": 105,
-    "phase1AwaitingWorkshop": 45,
+    "phase1Registered": 106,
+    "phase1AwaitingWorkshop": 44,
     "phase2Cohort": 61,
     "phase2Published": 0,
     "phase2Registered": 0,
@@ -16,6 +16,9 @@
     "phase2Unpublished": 61
   },
   "renderedWorkshopComponents": {
+    "directory-60": [
+      "TrackerAssemblyWorkbench"
+    ],
     "directory-59": [
       "ScopeWorkshop"
     ],
@@ -752,13 +755,13 @@
     {
       "id": "directory-59",
       "title": "Wearable Oscilloscope Smart Watch Arduino Nano"
-    }
-  ],
-  "phase1AwaitingWorkshop": [
+    },
     {
       "id": "directory-60",
       "title": "Dual Axis Solar Tracking System with Weather Sensor"
-    },
+    }
+  ],
+  "phase1AwaitingWorkshop": [
     {
       "id": "directory-61",
       "title": "Advanced Automatic Self-Car Parking"
