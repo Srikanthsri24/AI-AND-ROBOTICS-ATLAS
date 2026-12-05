@@ -28,6 +28,20 @@ Six controller/mechanical tests pass. Native Chrome checks at 1300 and 390 px pa
 
 Full wiring and factory harnesses, independent regulated supply/common ground, Uno/breadboard, USB/programming, assembly steps, enrollment rehearsal, powered trials, persistence, fifth-stage demo coherence and six-route release verification remain pending. The mechanical fixture is explicitly unpowered and does not perform biometric acquisition. Do not register it as a completed workshop. Publication remains 103/150, with 47 Phase 1 workshops and 61 Phase 2 guides outstanding.
 
+## Controller and distribution placement checkpoint
+
+The private electronics fixture adds 52 actual explained owners to the 30 mechanical targets. The source-layout Uno uses individually selectable sockets, four aligned bored supports, an insulating base and four pierced nylon retainers. The PCB underside meets the support tops at 11.2 mm and the washers meet its upper face at 12.8 mm. All six assigned socket positions agree with the rendered housing axes. Board placement remains outside the cabinet and door envelope.
+
+The mini-board has real numbered/lettered holes. Four assigned five-contact strips expose independently selectable metal bars, rims and spring contacts; they are not coloured diagram markers. The generic board omits those four metal instances so the separately owned contacts do not overlap duplicate geometry. Default callers still render all 34 bars, 170 rims and 340 spring contacts at the original positions, verified in the interlock fixture.
+
+The planned connections distinguish scanner USB-derived 5 V (1A–1E) from independent regulated servo positive (1F–1J). Logic return (5A–5E) and servo return (5F–5J) require an explicit common-reference link. D2 receives reader TX, D3 sends to reader RX, D4 reads the pull-up door contact and D9 supplies only the servo command. Other Uno sockets are explicitly unused. This checkpoint places and explains the hardware; it does not yet add these wires or energize the supplies.
+
+Nine controller/layout/mechanical tests and focused strict fixture TypeScript pass. Desktop and 390 px native tests pass all 52 actual electronic surface clicks, highlights and function/connection explanations, all twenty assigned breadboard contact positions, four support bore/washer fits and source-coordinate socket positions. No page errors or horizontal overflow were observed. The corrected socket-bound probe measures housing meshes separately from their printed labels. The mobile controller inspection render was reviewed. Wiring, supplies, assembly and powered integration remain outstanding; the workshop remains private and publication counts are unchanged.
+
 ## Repository verification
 
 The full project TypeScript check and production Vite build pass with this controller foundation. Existing chunk-size advisories remain. Compiled native Chrome checks at 1300/390 px confirm 103 workshops / 150 published guides, the Phase 2 interlock route remains unavailable, directory-58 retains its existing five stages, and the existing solar meter sixth-stage workshop still loads. This proves the rollout guard and build stability; it does not prove a completed fingerprint-locker 3D workshop.
+
+The full application TypeScript check and refreshed Vite production build pass after the electronics placement change. The build uses the cached workspace Node runtime: the desktop-app Node binary could not load the existing unsigned Rollup native dependency. No dependency or lockfile change was required. Existing large-chunk advisories remain.
+
+Compiled Chrome checks at 1300/390 px pass the frozen 103-workshop / 150-guide catalog, Phase 2 exclusion, the existing five-stage fingerprint guide and the completed solar-meter six-stage route. This checkpoint is not a public fingerprint-workshop release.
