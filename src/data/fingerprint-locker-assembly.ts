@@ -1,3 +1,4 @@
+import {lockerThreadIds,type LockerFactoryMotions} from './fingerprint-locker-factory-thread';
 import {lockerElectronicParts,lockerUnoMounts,lockerDistribution} from './fingerprint-locker-electronics';
 import {lockerFeedthroughs,lockerFactoryWires} from './fingerprint-locker-harness';
 import {lockerSupplyParts} from './fingerprint-locker-supply';
@@ -46,7 +47,13 @@ export const lockerShellSteps=[
 
  {id:'locker-reader-plug',targets:[],reveals:['locker-reader-plug','locker-reader-receptacle',...lockerFactoryWires.filter(w=>w.family==='reader').flatMap(w=>['locker-factory-wire-'+w.id,'locker-factory-wire-'+w.id+'-source','locker-factory-wire-'+w.id+'-end'])],title:'Seat the prepared four-way reader harness',offset:[0,0,0],why:'The adapter must connect all four labelled power/UART conductors without guessing a universal pin order.',how:'With USB and the servo source disconnected, lay the prepared cable and bench receptacle as shown. Align its four male pins with the reader adapter and slide the plug straight forward. The service bends move while the bench sockets stay fixed.',check:'The plug body meets the adapter face and all four pins overlap their own contacts. The fixed-length jackets remain joined to both ends. The later extensions will cross reader TX to D2 and reader RX to D3.'},
 
-] as const satisfies readonly {id:string;title:string;offset:LockerPoint;why:string;how:string;check:string;targets?:readonly string[];select?:string;end?:LockerPoint;reveals?:readonly string[]}[];
+ ...lockerThreadIds.flatMap(id=>{const w=lockerFactoryWires.find(w=>w.id===id)!,parts=['locker-factory-wire-'+id,'locker-factory-wire-'+id+'-source','locker-factory-wire-'+id+'-end'];return[
+ {id:'locker-thread-'+id,select:'locker-factory-wire-'+id+'-end',targets:[],reveals:parts,title:'Thread the servo '+w.signal+' terminal',duration:3000,offset:[0,0,0] as LockerPoint,why:w.why,how:'Keep both power sources disconnected. The factory joint stays attached to the servo. Feed this individual bare female crimp through its labelled lane in the lower grommet; its supported interior loop opens as the tip moves outward. The three-way plastic housing stays off until all three leads are routed.',check:'The metal terminal and jacket clear the protected opening. Do not try to push the wider three-way plastic housing through the grommet.'},
+ {id:'locker-layout-'+id,select:'locker-factory-wire-'+id,targets:[],reveals:parts,title:'Lay out the servo '+w.signal+' cable',duration:4000,offset:[0,0,0] as LockerPoint,why:'The same prepared cable must reach its bench connector without stretching or dragging the terminal through the bench.',how:'Guide the terminal onto the shown outside service path. Keep it raised while rounding the low bend, then settle it into its final bench position as the supported interior loop relaxes.',check:'The original factory joint stays fixed, the complete jacket length stays constant and the terminal points toward the later extension connector.'}
+ ];}),
+ {id:'locker-servo-receptacle',title:'Fit the three-way servo connector housing',offset:[0,0,20],why:'Individual terminals fit through the grommet; the wider housing is fitted only after routing.',how:'With all three routed female terminals aligned, slide the prepared bored housing back over them from the front. Keep brown, red and signal in their individually labelled positions.',check:'The three hollow metal sockets sit in separate plastic channels. The housing bottom meets the bench and its front contacts remain open for the removable extensions.'},
+
+] as const satisfies readonly {id:string;title:string;offset:LockerPoint;why:string;how:string;check:string;targets?:readonly string[];select?:string;end?:LockerPoint;reveals?:readonly string[];duration?:number}[];
 export type LockerShellState={completed:number;progress:number;direction:-1|0|1};
 export const lockerShellInitial=():LockerShellState=>({completed:0,progress:0,direction:0});
 export function lockerShellCommand(s:LockerShellState,command:'fit'|'undo'|'cancel'):LockerShellState{
@@ -58,7 +65,8 @@ export function lockerShellCommand(s:LockerShellState,command:'fit'|'undo'|'canc
 export function lockerShellAdvance(s:LockerShellState,ms:number,paused=false):LockerShellState{
  if(!Number.isFinite(ms)||ms<0||ms>100)throw new RangeError('Assembly frames must be 0–100 ms');
  if(paused||s.direction===0)return s;
- const raw=s.progress+s.direction*ms/1400,progress=raw>1-1e-10?1:raw<1e-10?0:raw;
+ const step=lockerShellSteps[s.completed],duration='duration'in step?(step.duration??1400):1400;
+ const raw=s.progress+s.direction*ms/duration,progress=raw>1-1e-10?1:raw<1e-10?0:raw;
  if(progress===1&&s.direction===1)return{completed:s.completed+1,progress:0,direction:0};
  if(progress===0&&s.direction===-1)return{completed:s.completed,progress:0,direction:0};
  return{...s,progress};
@@ -81,3 +89,5 @@ export function lockerShellReveals(index:number):readonly string[]{const step=lo
 export function lockerGrommetCompression(s:LockerShellState,id:string){const i=lockerShellSteps.findIndex(step=>step.id===id);if(!lockerFeedthroughs.some(g=>g.id===id)||i<0)throw new RangeError('Unknown locker grommet');const p=i<s.completed?1:i===s.completed&&s.direction!==0?s.progress:0;const smooth=(t:number)=>t*t*(3-2*t);return p<.15?1-.18*smooth(p/.15):p>.85?.82+.18*smooth((p-.85)/.15):.82;}
 
 export function lockerReaderWithdrawal(s:LockerShellState){const i=lockerShellSteps.findIndex(p=>p.id==='locker-reader-plug');const p=s.completed>i?1:s.completed===i&&s.direction!==0?s.progress:0;return 12*(1-p*p*(3-2*p));}
+
+export function lockerServoAssemblyMotions(s:LockerShellState):LockerFactoryMotions{const result:LockerFactoryMotions={};for(const id of lockerThreadIds){const thread=lockerShellSteps.findIndex(step=>step.id==='locker-thread-'+id),layout=lockerShellSteps.findIndex(step=>step.id==='locker-layout-'+id),active=(i:number)=>s.completed>i||s.completed===i&&s.direction!==0;if(!active(thread))continue;result[id]=active(layout)?{phase:'layout',progress:s.completed>layout?1:s.progress}:{phase:'thread',progress:s.completed>thread?1:s.progress};}return result;}

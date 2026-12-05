@@ -1,16 +1,20 @@
 import {memo,useMemo,useEffect,useRef,type RefObject,type ReactNode} from 'react';
 import {useFrame} from '@react-three/fiber';
+import {lockerFactoryThread,lockerFactoryLayout,type LockerFactoryMotions} from '../data/fingerprint-locker-factory-thread';
 import {lockerReaderCurve} from '../data/fingerprint-locker-reader-motion';
 import {rewriteCubeSatTube} from './cubesat-tube-motion';
-import {Shape,Path,TubeGeometry,type Group} from 'three';
+import {Shape,Path,TubeGeometry,Vector3,type Group} from 'three';
 import {lockerFeedthroughs,lockerFactoryWires,lockerFactoryCurve} from '../data/fingerprint-locker-harness';
 function rectangle(w:number,h:number){const s=new Shape();s.moveTo(-w/2,-h/2);s.lineTo(w/2,-h/2);s.lineTo(w/2,h/2);s.lineTo(-w/2,h/2);s.closePath();return s;}
 function hole(s:Shape,x:number,y:number,w:number,h:number){const p=new Path();p.moveTo(x-w/2,y-h/2);p.lineTo(x-w/2,y+h/2);p.lineTo(x+w/2,y+h/2);p.lineTo(x+w/2,y-h/2);p.closePath();s.holes.push(p);}
 function ring(outer:number,inner:number){const s=new Shape();s.absarc(0,0,outer,0,Math.PI*2);const p=new Path();p.absarc(0,0,inner,0,Math.PI*2,true);s.holes.push(p);return s;}
-function FingerprintLockerHarness({selected,choose,readerMotion}:{selected:string;choose:(id:string)=>void;readerMotion?:RefObject<number>}){
- const root=useRef<Group>(null),last=useRef(NaN);
- const curves=useMemo(()=>lockerFactoryWires.map(w=>new TubeGeometry(lockerFactoryCurve(w.id),260,.5,10,false)),[]);useEffect(()=>()=>curves.forEach(g=>g.dispose()),[curves]);
- useFrame(()=>{if(!readerMotion||!root.current||last.current===readerMotion.current)return;const withdrawal=readerMotion.current;if(!Number.isFinite(withdrawal)||withdrawal<0||withdrawal>12)throw new RangeError('Reader plug travel is 0–12 mm');for(let i=0;i<4;i++){rewriteCubeSatTube(curves[i],lockerReaderCurve('reader-'+i,withdrawal));const source=root.current.getObjectByName('locker-factory-wire-reader-'+i+'-source');if(source)source.position.z=-withdrawal;}const plug=root.current.getObjectByName('locker-reader-plug');if(plug)plug.position.z=-withdrawal;root.current.userData.readerWithdrawal=withdrawal;last.current=withdrawal;},-.06);
+function FingerprintLockerHarness({selected,choose,readerMotion,factoryMotions}:{selected:string;choose:(id:string)=>void;readerMotion?:RefObject<number>;factoryMotions?:RefObject<LockerFactoryMotions>}){
+ const root=useRef<Group>(null),last=useRef(NaN),factoryLast=useRef(new Map<string,string>());
+ const curves=useMemo(()=>lockerFactoryWires.map(w=>new TubeGeometry(lockerFactoryCurve(w.id),factoryMotions&&w.family!=='reader'?640:260,.5,10,false)),[]);useEffect(()=>()=>curves.forEach(g=>g.dispose()),[curves]);
+
+ useFrame(()=>{if(!root.current)return;if(readerMotion&&last.current!==readerMotion.current){const withdrawal=readerMotion.current;if(!Number.isFinite(withdrawal)||withdrawal<0||withdrawal>12)throw new RangeError('Reader plug travel is 0–12 mm');for(let i=0;i<4;i++){rewriteCubeSatTube(curves[i],lockerReaderCurve('reader-'+i,withdrawal));const source=root.current.getObjectByName('locker-factory-wire-reader-'+i+'-source');if(source)source.position.z=-withdrawal;}const plug=root.current.getObjectByName('locker-reader-plug');if(plug)plug.position.z=-withdrawal;root.current.userData.readerWithdrawal=withdrawal;last.current=withdrawal;}
+ if(factoryMotions)for(const [id,motion] of Object.entries(factoryMotions.current)){if(!motion)continue;const key=motion.phase+'/'+motion.progress;if(factoryLast.current.get(id)===key)continue;const index=lockerFactoryWires.findIndex(w=>w.id===id),pose=motion.phase==='thread'?lockerFactoryThread(id as keyof LockerFactoryMotions,motion.progress):lockerFactoryLayout(id as keyof LockerFactoryMotions,motion.progress);rewriteCubeSatTube(curves[index],pose.curve);const end=root.current.getObjectByName('locker-factory-wire-'+id+'-end')?.children[0];if(end){end.position.copy(pose.root);end.quaternion.setFromUnitVectors(new Vector3(0,0,1),pose.axis);}root.current.userData[id]={phase:motion.phase,progress:motion.progress,length:pose.curve.getLength(),root:pose.root.toArray(),axis:pose.axis.toArray()};factoryLast.current.set(id,key);}
+ },-.06);
 
  const shapes=useMemo(()=>{const carrier=rectangle(13,7);for(const x of[-1.27,1.27]){const h=new Path();h.absarc(x,0,.7,0,Math.PI*2,true);carrier.holes.push(h);}const socket=rectangle(1.1,1.1);hole(socket,0,0,.64,.64);const receptacle=(count:number)=>{const s=rectangle(count*2.54,2.54);for(let i=0;i<count;i++)hole(s,(i-(count-1)/2)*2.54,0,1.3,1.3);return s;};const plug=rectangle(10.16,2.54);for(let i=0;i<4;i++)hole(plug,(i-1.5)*2.54,0,.66,.66);return{carrier,socket,reader:receptacle(4),servo:receptacle(3),plug};},[]);
  const mat=(id:string,c:string,metal=0)=>({color:selected===id?'#b78be8':c,metalness:metal,roughness:metal?.3:.62}),tag=(id:string,node:ReactNode)=><group name={id} key={id} userData={{partId:id}} onClick={e=>{e.stopPropagation();choose(id);}}>{node}</group>;
