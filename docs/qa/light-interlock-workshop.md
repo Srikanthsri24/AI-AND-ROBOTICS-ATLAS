@@ -2,6 +2,12 @@
 
 `directory-57` is not registered as a completed workshop. The verified catalog remains **103/150**, with **47** Phase 1 workshops and **61** Phase 2 guides outstanding. This checkpoint does not replace the existing public demo or publish an unfinished sixth stage.
 
+## Integrated unpowered build checkpoint
+
+`/scripts/fixtures/light-interlock-build.html` combines 33 mechanical actions, two factory-lead threading actions, two outside cable-layout actions and sixteen terminal/sleeve actions into one 53-action flow. One master clock drives the existing actors and conductors; child placement states stay paused so they cannot advance twice. The mechanical build remains seated during all wiring actions. Each harness stays fixed while the other is threaded or laid out. The layout and terminal scenes exchange the exact same prepared cable positions at their boundary.
+
+The fixture supplies action-specific what/why/check instructions, actual-part selection/highlighting, automatic part framing, previous/next gates, play/pause, replay, finished unpowered inspection and a clean restart. No USB or powered light cycle is claimed. Two additional state-machine tests bring the current total to **24 passing tests**. Focused strict TypeScript covers the integrated fixture and modules. Per-component native evidence in earlier sections remains applicable; integrated verification specifically exercises chapter handoffs rather than treating those separate fixtures as a complete workflow. Native 1300/390 px checks pass all 53 action gates and traverse every chapter. They animate the final mechanical LED fit, both thread actions, both layouts, sleeve fitting, initial ground connection and final contact signal. Actual selections/highlights, unchanged opposite lead, insertion/curve positions, pause and final completion pass. Previous/next exchanges compare sampled cable shapes and plug roots at both transport boundaries. Cancellation restores fitted inspection; restart removes all conductors and hides future mechanical parts. A separate desktop/phone navigation check also pauses the final connector mid-motion, leaves for fitted inspection, resumes the same progress with identical plug roots and sampled cable shapes, and completes the action. This is in-view retention; durable public-route retention is still pending. Final desktop/phone canvas screenshots were inspected. These are integrated unpowered-build checks, not powered-workshop or public-route release evidence.
+
 ## Contact-cable layout checkpoint
 
 The private `/scripts/fixtures/light-interlock-layout.html` fills the geometric transition between the threading and terminal fixtures. It begins with exactly the threaded lead, including its existing factory joint, supported coil and plug position. The plug settles onto the outside service route and then follows that route around the enclosure, instead of crossing the enclosure to reach its terminal. The incoming interior span moves around the outer coil edge while the stored turns unwind; the last small bight relaxes to the rim route. It finishes with exactly the loose-end route used by the terminal chapter, 12 mm above the target contact. Both endpoints are compared point-for-point by tests.
@@ -30,7 +36,7 @@ Two additional tests bring the total to **17**. They check unchanged service len
 
 Native 1300/390 px checks pass all six actual jacket/end pointer selections and material highlights, pause/resume, fixed opposite harness, factory joint and curve joins, constant length, visible coil unwinding, selected-part leader motion and actual plug-axis orientation. Actual plug vertices cross the wall slab within its 4 mm opening; the coil tube rests at the platform height. A separate check evaluates 10 poses / 10,260 samples against 1,093 rendered non-support mesh/instance envelopes. None lie within its 1.5 mm search radius, leaving a 0.70 mm lower bound after jacket radius and sampling allowance. The platform is excluded from obstruction testing because it is the intended support, with actual support height checked separately.
 
-The complete wiring chapter remains unfinished: the separately verified threading, outside-layout and terminal seating/sleeve subchapters still need an integrated sequence and integration with the mechanical chapter. USB/programming, powered trials and public release verification also remain pending. No registration or completed-count increase is included here.
+The later integrated unpowered build now combines threading, outside layout, terminal seating and mechanical placement (see above). USB/programming, powered trials and public release verification remain pending. No registration or completed-count increase is included here.
 
 ## Current mechanical assembly checkpoint
 
@@ -93,8 +99,7 @@ An initial transform probe read the selection wrapper instead of the magnet-body
 ## Still required before release
 
 - Complete the electronics presentation and final component-photo comparison in the guide.
-- Combine the verified thread/layout/terminal subchapters into one continuous wiring sequence, with part access and safe reversal across chapter boundaries. Retained wall joints are already included in the mechanical sequence.
-- Combine wiring with the verified mechanical sequence and safe whole-flow reverse/cancel behavior.
+- Finish the student-facing workshop presentation and navigation around the verified integrated unpowered build. Retained wall joints, thread/layout/terminal handoffs and whole-build reverse/cancel are implemented; durable route-return checkpoints still need release integration.
 - Physical USB/programming flow, sketch preparation and connected controller driving the actual LED.
 - Student trials for blocked Start, normal eight-second completion, lid interruption, unplugged input and fresh-press recovery; clear readings and explanations.
 - Safe navigation/resume, fifth/sixth-stage hardware coherence, compiled desktop/phone verification and final visual review.
