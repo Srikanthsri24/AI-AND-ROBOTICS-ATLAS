@@ -3,9 +3,10 @@
 #include <Adafruit_SSD1306.h>
 
 constexpr byte WIDTH = 128, HEIGHT = 64;
-constexpr byte TIME_PIN = 2, HOLD_PIN = 3, SOURCE_PIN = 9;
+constexpr byte TIME_PIN = 2, HOLD_PIN = 3, SOURCE_PIN = 9, OLED_RESET_PIN = 4;
 constexpr unsigned long DEBOUNCE_MS = 28;
-Adafruit_SSD1306 oled(WIDTH, HEIGHT, &Wire, -1);
+// The pictured legacy eight-pin PID 326 board needs a dedicated reset line.
+Adafruit_SSD1306 oled(WIDTH, HEIGHT, &Wire, OLED_RESET_PIN);
 byte frame[WIDTH];
 byte sampleIndex = 0;
 bool hasFrame = false, hold = false;

@@ -2576,7 +2576,7 @@ function WearableScopeTest() {
       <section className="gp-program-card"><h3><ListChecks size={20}/> Capture a known waveform</h3>
         <ol className="gp-program-steps">
           <li><strong>Install and upload.</strong> Install Adafruit SSD1306 and its dependencies in Library Manager. Select Arduino Nano under Arduino AVR Boards and choose ATmega328P. Some older classic Nanos require ATmega328P (Old Bootloader). Open and upload the sketch.</li>
-          <li><strong>Check the screen.</strong> With D9 connected to A0 through 1 kΩ, see a square trace. If the screen stays blank, open Serial Monitor at 115200 baud. The sketch checks I²C addresses 0x3C and 0x3D.</li>
+          <li><strong>Check the screen.</strong> With D9 connected to A0 through 1 kΩ, see a square trace. The pictured legacy OLED needs prepared I²C bridges and RST connected to D4. If the screen stays blank, check those five connections and open Serial Monitor at 115200 baud. The sketch checks I²C addresses 0x3C and 0x3D.</li>
           <li><strong>Count periods.</strong> At 2 ms/sample, count about 2½ periods between the first and last columns. Press TIME once. About five periods fit at 4 ms/sample.</li>
           <li><strong>Freeze a measurement.</strong> Press HOLD and compare consecutive frames. With the optional DC pot already wired, turn it while holding, then resume. The trace only moves after resuming.</li>
         </ol>

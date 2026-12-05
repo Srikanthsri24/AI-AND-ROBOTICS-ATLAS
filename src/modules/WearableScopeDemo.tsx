@@ -84,7 +84,7 @@ function Watch({samples,period,hold,selected,select,switchTime,switchHold,source
     {source.shape==='square'?<Line points={[[.096,.498,-.91],[.55,.47,-.86],[1.41,.18,-.65],[1.33,.23,.30]]} color="#ebbc63" lineWidth={3}/>:<Line points={[[1.55,.29,.40],[1.33,.23,.30]]} color="#ebbc63" lineWidth={3}/>}
     <Line points={[[1.06,.23,.30],[.73,.16,.22],[.58,.40,-.72],[.15,.498,-.86]]} color={selected===4?'#ffe18b':'#d69b51'} lineWidth={3}/>
     <Line points={[[1.73,.29,.40],[1.27,.18,.20],[.50,.39,-.49],[.12,.497,-.38]]} color="#182634" lineWidth={3}/>
-    {['#cc695d','#202936','#73cba2','#6eb2da'].map((color,i)=><Line key={color} points={[
+    {['#cc695d','#202936','#73cba2','#6eb2da','#aa83bf'].map((color,i)=><Line key={color} points={[
       [-.60+.09*i,.60,-.15],[-.61+.12*i,.54,-.31],[-.74+.15*i,.499,-.39],
     ]} color={color} lineWidth={2.5}/>)}
     <Line points={[[.64,.50,-.36],[.58,.46,-.61],[-.01,.498,-.35]]} color="#6cbad2" lineWidth={2.4}/>
