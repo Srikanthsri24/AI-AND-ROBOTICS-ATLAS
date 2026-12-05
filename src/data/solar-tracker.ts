@@ -32,7 +32,7 @@ export const solarTracker:Build={
   parts:[
     ['Arduino Uno R3','1','Compares the four light readings, commands both servos and reports weather readings over USB.'],
     ['Mini pan-tilt kit with two servos','1 set','Adafruit 1967 or a comparable two-axis bracket. The base servo pans horizontally and the upper servo tilts the panel.'],
-    ['Voltaic P123 mini solar panel','1','Use the lightweight ETFE panel as the target surface. Insulate its output connector. The Uno and servos use separate power supplies.'],
+    ['Voltaic P123 mini solar panel','1','Use the lightweight ETFE panel as the target surface. Insulate its two unused rear solder pads separately. The Uno and servos use separate power supplies.'],
     ['Four CdS sensors and 10 kΩ resistors','4 of each','Make four voltage dividers. Each sensor sits in a different quadrant of the shade cross.'],
     ['Adafruit SHT31-D breakout','1','Measures surrounding air temperature and relative humidity over I²C. Mount it on the fixed base away from the lamp and servo heat.'],
     ['External regulated arm servo supply','1 set','Provide 5 V with enough current for both servos at stall. Feed them through rated terminals and share ground with the Uno.'],
