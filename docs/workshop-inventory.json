@@ -4,11 +4,11 @@
   "counts": {
     "catalog": 211,
     "publishedGuides": 150,
-    "registeredWorkshops": 103,
-    "registeredRenderBranches": 103,
+    "registeredWorkshops": 104,
+    "registeredRenderBranches": 104,
     "phase1Cohort": 150,
-    "phase1Registered": 103,
-    "phase1AwaitingWorkshop": 47,
+    "phase1Registered": 104,
+    "phase1AwaitingWorkshop": 46,
     "phase2Cohort": 61,
     "phase2Published": 0,
     "phase2Registered": 0,
@@ -16,6 +16,9 @@
     "phase2Unpublished": 61
   },
   "renderedWorkshopComponents": {
+    "directory-58": [
+      "FingerprintLockerWorkshop"
+    ],
     "directory-56": [
       "SolarMeterWorkshop"
     ],
@@ -738,13 +741,13 @@
     {
       "id": "directory-56",
       "title": "Arduino Based System To Measure Solar Power"
-    }
-  ],
-  "phase1AwaitingWorkshop": [
+    },
     {
       "id": "directory-58",
       "title": "Fingerprint Based Bank Locker System"
-    },
+    }
+  ],
+  "phase1AwaitingWorkshop": [
     {
       "id": "directory-59",
       "title": "Wearable Oscilloscope Smart Watch Arduino Nano"

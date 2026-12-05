@@ -229,3 +229,29 @@ Verified in this checkpoint:
 - No page errors or horizontal overflow were observed. Screenshots: `/tmp/fingerprint-integrated-workshop-1300.png` and `/tmp/fingerprint-integrated-workshop-390.png`. Logs: `/tmp/fingerprint-integrated-workshop.log`, `/tmp/fingerprint-integrated-tests.log`, `/tmp/fingerprint-integrated-build.log`.
 
 The integrated browser flow does not independently replay all 85 fits: intermediate assembly and cable positions have the separate recorded geometry/state/browser checks. It does not prove material strength, motor torque, biometric security or real USB programming. The public count stays 103. Remaining release work includes the existing guide’s power-description/finished-demo consistency, canonical assembly reentry after powered trials, mobile control adjacency and public-route registration/verification.
+
+## Sixth-stage registration and matching finished-demo release
+
+The guide now registers `FingerprintLockerWorkshop` for `directory-58`. Registration/render/publication auditing reports 104/150 Phase 1 workshops, 46 pending, and all 61 Phase 2 guides still unpublished. The original frozen cohorts are unchanged. The first remaining Phase 1 guide is `directory-59`.
+
+Guide consistency changes:
+
+- The component purposes, five assembly chapters and Arduino preparation instructions now agree with the model: USB-derived Uno/reader logic, an independent regulated servo source, shared ground and separate positive domains.
+- The connection table derives its fourteen named endpoint pairs from the actual wire definitions, plus a separate USB row. The downloadable `.ino` remains unchanged.
+- The former simplified fifth-stage scene is replaced with the same detailed project model and runtime used in the workshop. The demo supplies prepared virtual ID/firmware, then narrates connection, denial, sample removal, acceptance, actual retraction, opening, open access and close/relock. Its director advances on actual physical/controller events, not substituted angle/door states. Replay turns off motor power, withdraws USB in order and reconnects before another cycle.
+- The finished demo never reads or writes the saved workshop session. Workshop restores stay unpowered and retain completed boundaries. Powered trials cannot silently jump back to the assembly pose: power and USB must be off before an explicitly labelled replay reconstruction enables undo/refit.
+- Compact phone/tablet controls are adjacent to the canvas; detailed instructions precede the selected-part article. Trial actions select the relevant source, reader, contact or keeper. Production routes do not expose the private scene monitor.
+- The embedded hero explicitly overrides the application's global fixed header height. Canvas scrolling accounts for the sticky app header. Locker labels use a 30 px screen offset; the shared caption default remains unchanged for other projects.
+
+Verification:
+
+- All 53 fingerprint-locker unit tests pass, including physical-event demo progression, pause/timing gates, explained owner IDs and exact guide-to-model wiring relationships.
+- Full application TypeScript and production Vite build pass; only existing chunk-size advisories remain.
+- `inspect-fingerprint-locker-finished.cjs` passes at 1300/390 px: complete actual cycle, unknown denial, real release/open/relock, pause, ordered physical USB replay, and no workshop-storage writes.
+- `inspect-fingerprint-locker-workshop.cjs` passes at 1300/390 px: original integrated flow plus visible phone fit controls, powered replay guards, explicit canonical replay restoration, actual last-lead withdrawal/refit and retained state.
+- `inspect-fingerprint-locker-part-label.cjs` passes at 1300/390 px: actual optical-window surface click selects its owner, changes its physical material to the highlight, leaves the leader on its exact world centre and keeps the caption off that part centre.
+- Compiled publication checks cover all six routes, eight component photo cards, the fifteen-row wiring map, sketch download, no private monitor, the actual finished cycle and saved workshop isolation. The final responsive run passes at 1300, 1024 and 390 px, additionally asserting all hero text fits within its banner and the 1024 px viewer occupies the full widget width.
+
+Logs: `/tmp/fingerprint-public-tests.log`, `/tmp/fingerprint-final-build.log`, `/tmp/fingerprint-release-integrated.log`, `/tmp/fingerprint-finished.log`, `/tmp/fingerprint-part-label.log`, `/tmp/fingerprint-final-publication.log`, `/tmp/fingerprint-final-cohort.log`, `/tmp/fingerprint-responsive-types.log`, `/tmp/fingerprint-responsive-build.log`, `/tmp/fingerprint-responsive-publication.log`. Public screenshots are `/tmp/fingerprint-public-demo-{width}.png`.
+
+These checks preserve the earlier authored mechanical/wiring geometry evidence. They do not constitute manufacturer CAD, material/adhesive strength, motor torque, biometric security or real USB programming certification.
