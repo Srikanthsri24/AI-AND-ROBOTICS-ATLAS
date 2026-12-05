@@ -5,7 +5,7 @@ export function interlockUnoPoint(name:string,height=9.3):InterlockPoint{const p
 export const interlockUnoMounts=uno.holes.map((h,i)=>({id:'interlock-uno-retainer-'+i,board:'Uno',at:[interlockElectronics.uno[0]+Number(h.x)-34.29,12.85,interlockElectronics.uno[2]+26.67-Number(h.y)] as InterlockPoint,length:9 as const}));
 export const interlockStartAt:InterlockPoint=[interlockBreadHole(4,-1,4)[0],0,45];
 export const interlockResistor={from:interlockBreadHole(10,-1,1,5.4),to:interlockBreadHole(14,-1,1,5.4)};
-export const interlockFeedthroughs={left:[{x:-20,y:8.5,r:2.6}],front:[{x:-18,y:18.5,r:1.2},{x:18,y:18.5,r:1.2}]};
+export const interlockFeedthroughs={left:[{x:-20,y:8.5,r:2.6}],front:[{x:-18,y:18.5,r:2},{x:18,y:18.5,r:2}]};
 const connection='D2 reads the rim contact; D3 reads Start; D9 drives the LED through 220 Ω. INPUT_PULLUP supplies both input biases. USB supplies 5 V logic; the barrel socket and 5 V breadboard rail are unused.';
 export const interlockElectronicParts=[
  ...[

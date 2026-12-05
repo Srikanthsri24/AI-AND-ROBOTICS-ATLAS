@@ -1,10 +1,12 @@
+import{interlockWallTapeParts}from'./light-interlock-wall-tape';
 export type InterlockPoint=[number,number,number];
 /** Millimetres. Authored classroom fixture, not vendor mechanical CAD. */
-export const interlockBox={width:200,depth:150,height:80,card:3,hinge:[0,81.5,-75] as InterlockPoint,magnet:[0,-5,140] as InterlockPoint,contact:[0,68,65] as InterlockPoint,contactRange:13.5};
+export const interlockBox={width:200,depth:150,height:80,card:3,hinge:[0,81.5,-75] as InterlockPoint,magnet:[0,-5,139] as InterlockPoint,contact:[0,68,65] as InterlockPoint,contactRange:13.5};
 export function interlockLidPoint(local:InterlockPoint,degrees:number):InterlockPoint{const a=-degrees*Math.PI/180,c=Math.cos(a),s=Math.sin(a),h=interlockBox.hinge;return[h[0]+local[0],h[1]+local[1]*c-local[2]*s,h[2]+local[1]*s+local[2]*c];}
 export function interlockMagnetGap(degrees:number){const p=interlockLidPoint(interlockBox.magnet,degrees),q=interlockBox.contact;return Math.hypot(...p.map((v,i)=>v-q[i]));}
 export function interlockContactClosed(degrees:number,connected=true){return connected&&interlockMagnetGap(degrees)<=interlockBox.contactRange;}
 export const interlockEnclosureParts=[
+ ...interlockWallTapeParts,
  {id:'interlock-floor',label:'Corrugated base · 200 × 150 mm',does:'Supports the removable platform and four walls.',connects:'Three-millimetre card meets the taped wall bottoms. Keep the electronics on the outside bench.'},
  {id:'interlock-left-wall',label:'Left wall · 150 × 77 mm',does:'Forms one side of the dry cardboard enclosure.',connects:'Meets the base, rear and front walls. The LED feed-through will use this side.'},
  {id:'interlock-right-wall',label:'Right wall · 150 × 77 mm',does:'Keeps the enclosure square and supports the lid edge.',connects:'Its top meets the underside of the closed lid; it does not move with the hinge.'},
