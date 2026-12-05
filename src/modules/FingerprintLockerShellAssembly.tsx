@@ -8,7 +8,7 @@ import {lockerSupplyParts} from '../data/fingerprint-locker-supply';
 import {lockerMechanicalParts} from '../data/fingerprint-locker-mechanics';
 import {lockerAssemblyWireMotions,lockerShellAdvance,lockerShellPart,lockerShellSteps,lockerShellTargets,lockerShellReveals,lockerShellDoor,lockerGrommetCompression,lockerReaderWithdrawal,lockerFactoryAssemblyMotions,type LockerShellState} from '../data/fingerprint-locker-assembly';
 /** Dedicated unpowered shell chapter. Actual model owners move; labels follow them. */
-export default function FingerprintLockerShellAssembly({state,paused,onUpdate,motion,readerMotion,factoryMotions,wireMotions}:{state:RefObject<LockerShellState>;paused:boolean;wireMotions?:RefObject<LockerWireMotions>;factoryMotions?:RefObject<LockerFactoryMotions>;readerMotion?:RefObject<number>;motion?:RefObject<{door:number;servo:number}>;onUpdate:(s:LockerShellState)=>void}){
+export default function FingerprintLockerShellAssembly({state,paused,onUpdate,motion,readerMotion,factoryMotions,wireMotions,priority=-.08}:{priority?:number;state:RefObject<LockerShellState>;paused:boolean;wireMotions?:RefObject<LockerWireMotions>;factoryMotions?:RefObject<LockerFactoryMotions>;readerMotion?:RefObject<number>;motion?:RefObject<{door:number;servo:number}>;onUpdate:(s:LockerShellState)=>void}){
  const{scene}=useThree(),bases=useRef(new Map<string,[number,number,number]>());useFrame((_,dt)=>{state.current=lockerShellAdvance(state.current,Math.min(dt*1000,50),paused);if(wireMotions)wireMotions.current=lockerAssemblyWireMotions(state.current);if(factoryMotions)factoryMotions.current=lockerFactoryAssemblyMotions(state.current);if(readerMotion)readerMotion.current=lockerReaderWithdrawal(state.current);if(motion)motion.current={door:lockerShellDoor(state.current),servo:20};const root=scene.getObjectByName('locker-guided-assembly')??scene.getObjectByName('fingerprint-locker-mechanical');if(!root)return;
  for(let i=0;i<lockerShellSteps.length;i++)for(const id of lockerShellTargets(i)){const o=root.getObjectByName(id);if(o)o.visible=false;}
  for(const p of [...lockerMechanicalParts,...lockerHarnessParts,...lockerElectronicParts,...lockerSupplyParts,...lockerWireParts(lockerAllWireIds)]){const o=root.getObjectByName(p.id);if(o)o.visible=p.id==='locker-cabinet-seams';}
@@ -18,5 +18,5 @@ export default function FingerprintLockerShellAssembly({state,paused,onUpdate,mo
  for(const g of lockerFeedthroughs)for(const side of[-1,1]){const lip=root.getObjectByName(g.id+'-flange-'+side);if(lip){const scale=lockerGrommetCompression(state.current,g.id);lip.scale.set(scale,scale,1);}}
 
  onUpdate(state.current);
- },-.08);return null;
+ },priority);return null;
 }
