@@ -1,3 +1,4 @@
+import {lockerWires,type LockerWireMotions} from './fingerprint-locker-wiring';
 import {lockerThreadIds,lockerServoThreadIds,lockerContactThreadIds,type LockerFactoryMotions} from './fingerprint-locker-factory-thread';
 import {lockerElectronicParts,lockerUnoMounts,lockerDistribution} from './fingerprint-locker-electronics';
 import {lockerFeedthroughs,lockerFactoryWires} from './fingerprint-locker-harness';
@@ -59,6 +60,15 @@ export const lockerShellSteps=[
  {id:'locker-boot-'+id,select:'locker-factory-wire-'+id+'-end',targets:['locker-factory-wire-'+id+'-end-boot'],title:'Seat the contact '+w.signal+' insulating boot',offset:[0,0,12] as LockerPoint,why:'The hollow boot covers the crimp while leaving the male tip available for its removable extension.',how:'Slide the prepared hollow boot down the upright bare pin after its lead enters the holder. Keep the bore aligned with the metal; do not push the wider boot through the holder channel.',check:'The boot base meets the 4 mm holder top, its internal channel clears the crimp and the exposed tip remains above it.'}
  ];}),
 
+ ...lockerWires.flatMap(w=>(['from','to'] as const).map(end=>({
+ id:'locker-fit-'+w.id+'-'+end,select:'locker-wire-'+w.id+'-'+end,targets:[],
+ reveals:['locker-wire-'+w.id,'locker-wire-'+w.id+'-from','locker-wire-'+w.id+'-to'],
+ title:'Fit '+w[end].label,duration:2000,offset:[0,0,0] as LockerPoint,
+ why:w.why,
+ how:'Keep USB disconnected and the independent source OFF. '+(end==='from'?'Lay out this prepared lead with both ends clear of their sockets. ':'Keep the first end seated. ')+'Align the '+w[end].label+' with its labelled contact and push straight along the connector axis. Follow the highlighted actual terminal, not a neighbouring socket.',
+ check:'This end is fully seated in '+w[end].label+'. '+(end==='from'?'The opposite end remains withdrawn; this wire is not yet a complete connection.':'Both ends now connect '+w.from.label+' to '+w.to.label+'.')+' The service bend takes up movement without changing cable length.'
+ }))),
+
 ] as const satisfies readonly {id:string;title:string;offset:LockerPoint;why:string;how:string;check:string;targets?:readonly string[];select?:string;end?:LockerPoint;reveals?:readonly string[];duration?:number}[];
 export type LockerShellState={completed:number;progress:number;direction:-1|0|1};
 export const lockerShellInitial=():LockerShellState=>({completed:0,progress:0,direction:0});
@@ -97,3 +107,10 @@ export function lockerGrommetCompression(s:LockerShellState,id:string){const i=l
 export function lockerReaderWithdrawal(s:LockerShellState){const i=lockerShellSteps.findIndex(p=>p.id==='locker-reader-plug');const p=s.completed>i?1:s.completed===i&&s.direction!==0?s.progress:0;return 12*(1-p*p*(3-2*p));}
 
 export function lockerFactoryAssemblyMotions(s:LockerShellState):LockerFactoryMotions{const result:LockerFactoryMotions={};for(const id of lockerThreadIds){const thread=lockerShellSteps.findIndex(step=>step.id==='locker-thread-'+id),layout=lockerShellSteps.findIndex(step=>step.id==='locker-layout-'+id),active=(i:number)=>i>=0&&(s.completed>i||s.completed===i&&s.direction!==0);if(!active(thread))continue;result[id]=active(layout)?{phase:'layout',progress:s.completed>layout?1:s.progress}:{phase:'thread',progress:s.completed>thread?1:s.progress};}return result;}
+
+/** Exact guided endpoint poses; the other end stays at its own fitting boundary. */
+export function lockerAssemblyWireMotions(s:LockerShellState):LockerWireMotions{
+ const motions:LockerWireMotions={};
+ for(const w of lockerWires){const pose={from:12,to:12};for(const end of ['from','to'] as const){const i=lockerShellSteps.findIndex(step=>step.id==='locker-fit-'+w.id+'-'+end),p=s.completed>i?1:s.completed===i&&s.direction!==0?s.progress:0;pose[end]=12*(1-p*p*(3-2*p));}motions[w.id]=pose;}
+ return motions;
+}
