@@ -5,23 +5,24 @@ export const trackerMechanics = {
   base: [37,3,33] as TrackerPoint,
   baseHoles: [[-15,0,-13],[15,0,-13],[-15,0,13],[15,0,13]] as TrackerPoint[],
   panShaft: [0,6,0] as TrackerPoint,
-  tiltPivot: [0,47,15] as TrackerPoint,
+  tiltPivot: [0,55,15] as TrackerPoint,
   topPlatform: [38,1.5,36] as TrackerPoint,
   platformTop: 67,
   panel: [65.5,3.1,65.5] as TrackerPoint,
-  panelLocalBottom: 21.5,
+  panelLocalBottom: 13.5,
+  payloadOffset: -8,
   panLimits: [45,135] as const,
   tiltLimits: [55,125] as const,
 };
 const radians=(n:number)=>n*Math.PI/180;
-export function trackerMechanicalPose(pan:number,tilt:number){
-  if(!Number.isFinite(pan)||!Number.isFinite(tilt))throw new RangeError('Use finite servo degrees');
-  return {yaw:radians(Math.max(45,Math.min(135,pan))-90),tilt:radians(Math.max(55,Math.min(125,tilt))-90)};
+export function trackerMechanicalPose(pan:number,tilt:number,tiltIndex=0){
+  if(!Number.isFinite(pan)||!Number.isFinite(tilt)||!Number.isFinite(tiltIndex))throw new RangeError('Use finite servo degrees');
+  return {yaw:radians(Math.max(45,Math.min(135,pan))-90),tilt:radians(Math.max(55,Math.min(125,tilt))-90+tiltIndex)};
 }
 export function trackerMovingPoint(point:TrackerPoint,pan:number,tilt:number):TrackerPoint {
   const a=trackerMechanicalPose(pan,tilt),[x,y,z]=point;
   const ry=y*Math.cos(a.tilt)-z*Math.sin(a.tilt),rz=y*Math.sin(a.tilt)+z*Math.cos(a.tilt)+15;
-  return [x*Math.cos(a.yaw)+rz*Math.sin(a.yaw),ry+47,-x*Math.sin(a.yaw)+rz*Math.cos(a.yaw)];
+  return [x*Math.cos(a.yaw)+rz*Math.sin(a.yaw),ry+55,-x*Math.sin(a.yaw)+rz*Math.cos(a.yaw)];
 }
 export const trackerMechanicalParts = [
   ['tracker-base','Four-hole nylon base','The 37 × 33 mm base stays fixed to the bench. Its four open fixing holes are on 30 × 26 mm centres.'],
