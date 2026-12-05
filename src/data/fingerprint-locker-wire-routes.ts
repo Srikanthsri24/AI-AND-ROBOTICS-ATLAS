@@ -1,0 +1,14 @@
+import {CurvePath,LineCurve3,QuadraticBezierCurve3,CubicBezierCurve3,Vector3} from 'three';
+import {lockerWires,lockerDistributionWireIds,lockerPortAt,type LockerWireId,type LockerWireMotion} from './fingerprint-locker-wiring';
+import type {LockerPoint as P} from './fingerprint-locker-mechanics';
+function rounded(ps:Vector3[]){const c=new CurvePath<Vector3>();let cursor=ps[0];for(let i=1;i<ps.length-1;i++){const p=ps[i],a=ps[i-1],b=ps[i+1],trim=Math.min(7,p.distanceTo(a)*.3,p.distanceTo(b)*.3),entry=p.clone().addScaledVector(a.clone().sub(p).normalize(),trim),exit=p.clone().addScaledVector(b.clone().sub(p).normalize(),trim);if(cursor.distanceTo(entry)>1e-8)c.add(new LineCurve3(cursor,entry));c.add(new QuadraticBezierCurve3(entry,p,exit));cursor=exit;}if(cursor.distanceTo(ps.at(-1)!)>1e-8)c.add(new LineCurve3(cursor,ps.at(-1)!));return c;}
+function route(id:LockerWireId,m:LockerWireMotion,slack:number){const w=lockerWires.find(w=>w.id===id);if(!w||!lockerDistributionWireIds.includes(id))throw new RangeError('Distribution route is not authored for '+id);const a=lockerPortAt(w.from,m.from),b=lockerPortAt(w.to,m.to);if(id==='common-reference')return new CubicBezierCurve3(a,a.clone().add(new Vector3(0,slack+12,0)),b.clone().add(new Vector3(0,slack+12,0)),b);const f=a.clone().addScaledVector(new Vector3(...w.from.axis),8),t=b.clone().addScaledVector(new Vector3(...w.to.axis),8);if(id==='supply-return')f.add(new Vector3(0,0,4));const h=Math.max(id==='logic-feed'?44:id==='ground-feed'?32:id==='supply-positive'?65:27,a.y+16,b.y+16);let middle:P[];
+ switch(id){
+ case'logic-feed':middle=[[a.x,h,a.z],[172-slack,h,a.z],[172-slack,h,b.z],[b.x,h,b.z]];break;
+ case'ground-feed':middle=[[a.x,h,a.z],[250+slack,h,a.z],[250+slack,h,b.z],[b.x,h,b.z]];break;
+ case'supply-positive':middle=[[a.x,h,f.z],[330,h,f.z],[330,h,220+slack],[175,h,220+slack],[175,h,b.z],[b.x,h,b.z]];break;
+ case'supply-return':middle=[[a.x,h,f.z],[320,h,f.z],[320,h,210+slack],[250,h,210+slack],[250,h,b.z],[b.x,h,b.z]];break;
+ default:throw new RangeError('Unknown distribution route');
+ }return rounded([a,f,...middle.map(p=>new Vector3(...p)),t,b].filter((p,i,all)=>!i||p.distanceTo(all[i-1])>1e-8));}
+export const lockerWireLengths=Object.fromEntries(lockerDistributionWireIds.map(id=>{let max=0;for(const from of[0,12])for(const to of[0,12])max=Math.max(max,route(id,{from,to},id==='common-reference'?30:0).getLength());return[id,Math.ceil((max+18)/5)*5];})) as Partial<Record<LockerWireId,number>>;
+export function lockerWireCurve(id:LockerWireId,m:LockerWireMotion={from:0,to:0}){const length=lockerWireLengths[id];if(!length)throw new RangeError('No physical route for '+id);let lo=0,hi=250;if(route(id,m,lo).getLength()>length||route(id,m,hi).getLength()<length)throw new RangeError('Locker service length cannot reach');for(let n=0;n<28;n++){const mid=(lo+hi)/2;if(route(id,m,mid).getLength()<length)lo=mid;else hi=mid;}return route(id,m,(lo+hi)/2);}

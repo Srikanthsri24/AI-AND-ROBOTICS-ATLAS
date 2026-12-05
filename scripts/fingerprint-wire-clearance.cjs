@@ -1,0 +1,5 @@
+// Conservative capsule probes around the exact centre segments used by rendered tubes.
+function segments(curve,n){const p=curve.getSpacedPoints(n);return p.slice(1).map((b,i)=>{const a=p[i].toArray();b=b.toArray();return{a,b,lo:a.map((v,k)=>Math.min(v,b[k])),hi:a.map((v,k)=>Math.max(v,b[k]))};});}
+function distance(a,b){const u=a.b.map((v,i)=>v-a.a[i]),v=b.b.map((v,i)=>v-b.a[i]),w=a.a.map((v,i)=>v-b.a[i]),dot=(a,b)=>a.reduce((n,x,i)=>n+x*b[i],0),A=dot(u,u),B=dot(u,v),C=dot(v,v),D=dot(u,w),E=dot(v,w),den=A*C-B*B,clamp=x=>Math.max(0,Math.min(1,x)),sq=(s,t)=>w.reduce((n,x,i)=>n+(x+s*u[i]-t*v[i])**2,0);let best=Math.min(sq(0,clamp(E/C)),sq(1,clamp((E+B)/C)),sq(clamp(-D/A),0),sq(clamp((B-D)/A),1));if(den>1e-12){const s=(B*E-C*D)/den,t=(A*E-B*D)/den;if(s>=0&&s<=1&&t>=0&&t<=1)best=Math.min(best,sq(s,t));}return Math.sqrt(best);}
+function collision(a,b,gap=1.02){for(let i=0;i<a.length;i++)for(let j=0;j<b.length;j++){const p=a[i],q=b[j];if(p.lo.some((v,k)=>v>q.hi[k]+gap||p.hi[k]<q.lo[k]-gap))continue;const d=distance(p,q);if(d<gap)return{distance:d,i,j,a:p,b:q};}return null;}
+module.exports={segments,collision};
