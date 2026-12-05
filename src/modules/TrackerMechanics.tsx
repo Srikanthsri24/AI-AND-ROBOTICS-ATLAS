@@ -1,6 +1,6 @@
 import {useMemo,useEffect,type ReactNode} from 'react';
 import {Text} from '@react-three/drei';
-import {Path,Shape,DataTexture,RepeatWrapping,SRGBColorSpace} from 'three';
+import {Path,Shape,DataTexture,RepeatWrapping,SRGBColorSpace,LinearFilter,LinearMipmapLinearFilter} from 'three';
 import {trackerMechanicalPose,trackerMechanics as M,type TrackerPoint as Point} from '../data/solar-tracker-mechanics';
 type Props={selected?:string;choose?:(id:string)=>void;pan?:number;tilt?:number;panel?:boolean;tiltIndex?:number;children?:ReactNode};
 const font=new URL('./fonts/NotoSans-Regular.ttf',document.baseURI).href;
@@ -10,7 +10,7 @@ function windowHole(s:Shape,x:number,y:number,w:number,h:number){const p=new Pat
 function ring(r:number,bore:number){const s=new Shape();s.absarc(0,0,r,0,Math.PI*2,false);hole(s,0,0,bore);return s;}
 export default function TrackerMechanics({selected='',choose=()=>{},pan=90,tilt=90,panel=true,tiltIndex=0,children}:Props){
   const pose=trackerMechanicalPose(pan,tilt,tiltIndex);
-  const etfe=useMemo(()=>{const pixels=new Uint8Array(32*32*4);for(let y=0;y<32;y++)for(let x=0;x<32;x++){const dx=x%8-3.5,dy=y%8-3.5,r=Math.hypot(dx,dy),glint=r<2.8?Math.round((2.8-r)*4+dx*1.2):0;pixels.set([47+glint,57+glint,73+glint,255],(y*32+x)*4);}const texture=new DataTexture(pixels,32,32);texture.wrapS=texture.wrapT=RepeatWrapping;texture.repeat.set(32,32);texture.colorSpace=SRGBColorSpace;texture.needsUpdate=true;return texture;},[]);
+  const etfe=useMemo(()=>{const pixels=new Uint8Array(32*32*4);for(let y=0;y<32;y++)for(let x=0;x<32;x++){const dx=x%8-3.5,dy=y%8-3.5,r=Math.hypot(dx,dy),glint=r<2.8?Math.round((2.8-r)*4+dx*1.2):0;pixels.set([47+glint,57+glint,73+glint,255],(y*32+x)*4);}const texture=new DataTexture(pixels,32,32);texture.wrapS=texture.wrapT=RepeatWrapping;texture.repeat.set(32,32);texture.colorSpace=SRGBColorSpace;texture.magFilter=LinearFilter;texture.minFilter=LinearMipmapLinearFilter;texture.generateMipmaps=true;texture.anisotropy=8;texture.needsUpdate=true;return texture;},[]);
   useEffect(()=>()=>etfe.dispose(),[etfe]);
   const s=useMemo(()=>{
     const base=rect(37,33);for(const[x,,z]of M.baseHoles)hole(base,x,-z,1.6);hole(base,0,0,.7);for(const[x,z]of[[-6,0],[6,0],[0,-6],[0,6]])hole(base,x,-z,.65);
@@ -60,7 +60,7 @@ export default function TrackerMechanics({selected='',choose=()=>{},pan=90,tilt=
         <group position={[19,0,0]} rotation={[0,0,-Math.PI/2]}>{servo('tilt')}</group>
         {[8.15,-19.15].map((y,i)=><group key={y} position={[10.5,y,0]} rotation={[0,0,-Math.PI/2]}>{screw('tracker-tilt-mount-'+i,[0,0,0],4)}</group>)}
         {panel&&<>{tag('tracker-backing',ex('tracker-backing',s.backing,[0,12,0],1.5,'#bca477'))}
-        {tag('tracker-panel',<>{box('tracker-panel',[0,15.05,0],M.panel,'#a9adb3')}<mesh position={[0,16.625,0]} rotation={[-Math.PI/2,0,0]}><planeGeometry args={[63.5,63.5]}/><meshPhysicalMaterial map={etfe} color={selected==='tracker-panel'?'#b78be8':'#d0d7e2'} roughness={.43} clearcoat={.48} clearcoatRoughness={.5}/></mesh>{Array.from({length:9},(_,i)=><group key={i}>{box('tracker-panel',[(i-4)*6.2,24.637,0],[.06,.012,62],'#30394a')}</group>)}{[-1,1].map(side=><group key={side}>{box('tracker-panel',[side*15,13.48,27],[7,.04,4],'#b5a067',.7)}</group>)}</>)}
+        {tag('tracker-panel',<>{box('tracker-panel',[0,15.05,0],M.panel,'#a9adb3')}<mesh position={[0,16.625,0]} rotation={[-Math.PI/2,0,0]}><planeGeometry args={[63.5,63.5]}/><meshPhysicalMaterial map={etfe} polygonOffset polygonOffsetFactor={-1} polygonOffsetUnits={-1} color={selected==='tracker-panel'?'#b78be8':'#d0d7e2'} roughness={.43} clearcoat={.48} clearcoatRoughness={.5}/></mesh>{Array.from({length:9},(_,i)=><group key={i}><mesh position={[(i-4)*6.2,16.637,0]}><boxGeometry args={[.06,.012,62]}/><meshStandardMaterial color={c('tracker-panel','#30394a')} roughness={.58} polygonOffset polygonOffsetFactor={-2} polygonOffsetUnits={-2}/></mesh></group>)}{[-1,1].map(side=><group key={side}>{box('tracker-panel',[side*15,13.48,27],[7,.04,4],'#b5a067',.7)}</group>)}</>)}
         {tag('tracker-panel-insulation',<>{[-1,1].map(side=><group key={side}>{box('tracker-panel-insulation',[side*15,13.36,27],[10,.2,7],'#30323a')}</group>)}</>)}
         </>}
         <group name="tracker-payload-datum" position={[0,M.payloadOffset,0]}>{children}</group>

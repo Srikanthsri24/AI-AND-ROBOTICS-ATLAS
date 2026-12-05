@@ -30,4 +30,6 @@ Logs: `/tmp/tracker-logic-fixture-types.log`, `/tmp/tracker-logic-native.log`, `
 
 The readiness graph requires USB, supply, ground, the matching ADC lead and matching prepared head/divider path; it never connects servo positive. The private bench intentionally has no USB source, so a connected path stays unpowered. Prepared subassemblies are explicitly restored rather than counted as newly performed assembly steps.
 
-Remaining: SHT31 wiring, rated separate servo distribution, USB/programming, source-sketch tracking/weather trials, saved and sequential full assembly, aligned five-stage guide, and full six-stage release verification. The public workshop is still unfinished. Published count remains 105/150; the 61 Phase 2 guides remain unpublished.
+SHT31 fixed mounting and four-lead integration are now verified in `solar-tracker-weather-layout.md`.
+
+Remaining: rated separate servo distribution, USB/programming, source-sketch tracking/weather trials, saved and sequential full assembly, aligned five-stage guide, and full six-stage release verification. The public workshop is still unfinished. Published count remains 105/150; the 61 Phase 2 guides remain unpublished.
