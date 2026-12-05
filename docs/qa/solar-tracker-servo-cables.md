@@ -25,12 +25,10 @@ The prepared **bundle centerline** retains 300 mm as either axis or free plug mo
 
 Evidence: `/tmp/tracker-servo-unit.log`, `/tmp/tracker-servo-types.log`, `/tmp/tracker-servo-native.log`, `/tmp/tracker-servo-clearance.log`, `/tmp/tracker-servo-parts.log`, `/tmp/tracker-servo-labels.log`; initial overview images `/tmp/tracker-servo-cables-1300.png` and `/tmp/tracker-servo-cables-390.png`. All native browser jobs finished and closed.
 
-## Next integration — planned, not implemented
+## Separate source integration checkpoint
 
-Add a separate regulated **5 V** source/distributor with individually explained output switch, indicator, two three-pin male outputs and separate command/reference inputs. Match the real kit's current capability; the authored enclosure does not certify a rating. Keep its positive rail separate from Uno sensor 5 V and keep motor return current off the breadboard.
+The separate regulated **5 V** source/distributor is now implemented in the private servo-hub bench. See `solar-tracker-servo-hub.md` for actual mating geometry and verification. Its positive rail remains separate from Uno sensor 5 V and motor return current stays off the breadboard. The enclosure is an authored classroom representation, not manufacturer CAD or a certified current rating.
 
-The prepared free-plug datums are pan [−10,28.55,80] and tilt [−30,28.55,80] mm, with pole X offsets −2.54 / 0 / +2.54 for GND / +5 V / command. A proposed source enclosure around [−20,0,85] mm, approximately 60 × 38 × 20 mm, can place output-header plastic tops at Y22.5 and male tips at Y26.25. The female sleeve bottom at Y22.55 would then give 3.7 mm overlap and a 0.05 mm plastic gap. These are **mating targets only; no headers or supply are present yet**.
-
-Bring D9, D10 and an unused Uno GND socket (GND-P2 is available) to dedicated source-side command/reference contacts. Motor supply presence, common reference, each whole-plug contact and each command path must remain separate conditions; later USB/programming must also be required before simulated commands move the axes. Do not reuse a 6 V source label or connect its positive to Uno 5 V.
+Both final moving cable guides now sit at Y42 mm, above the three input jumper pins. This replaces the earlier Y28 mm route. The revised factory bundles and the three command/reference leads pass the integrated hub clearance sweep; the original standalone clearance evidence above describes the earlier route.
 
 Then finish USB/programming, controller-derived light/weather trials, sequential assembly/undo and saved checkpoints, aligned guide stages, narrated working demo and full six-stage desktop/phone release verification. Directory-60 remains unregistered. The original scope remains 150 Phase 1 workshops, then 61 Phase 2 guides/workshops: 211 total. Current published workshop count remains 105/150.
