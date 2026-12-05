@@ -12,14 +12,14 @@ export function updateTrackerGroundGeometry(g:BufferGeometry,channel:number,ends
  p.needsUpdate=true;n.needsUpdate=true;g.computeBoundingBox();g.computeBoundingSphere();g.userData={length:curve.getLength(),ends:[...ends]};
 }
 function guardedRay(this:Mesh,raycaster:Parameters<Mesh['raycast']>[0],hits:Parameters<Mesh['raycast']>[1]){let p:Group|Mesh|null=this;while(p){if(!p.visible)return;p=p.parent as Group|null;}Mesh.prototype.raycast.call(this,raycaster,hits);}
-export default function TrackerDividerBench({assembly,selected='',choose=()=>{},cutaway=false,onBoundary=()=>{}}:{assembly:RefObject<TrackerDividerAssembly>;selected?:string;choose?:(id:string)=>void;cutaway?:boolean;onBoundary?:()=>void}){
+export default function TrackerDividerBench({assembly,selected='',choose=()=>{},cutaway=false,controlled=false,onBoundary=()=>{}}:{assembly:RefObject<TrackerDividerAssembly>;selected?:string;choose?:(id:string)=>void;cutaway?:boolean;controlled?:boolean;onBoundary?:()=>void}){
  const root=useRef<Group>(null),last=useRef<TrackerDividerPose|null>(null),contacts=useRef(''),initial=trackerDividerPose(assembly.current);
  const geometry=useMemo(()=>channels.map((_,i)=>{const g=makeJacket();updateTrackerGroundGeometry(g,i,initial.ends[i]);return g;}),[]);
  const resistorLeads=useMemo(()=>channels.map(c=>c.resistorHoles.map((hole,i)=>{const target=trackerDividerHole(hole),sign=i===0?-1:1;return trackerHeadWireCurve([[0,14.6,sign*3.1],[0,14.6,target[2]],[0,6,target[2]]]);})),[]);
  const profile=useMemo(()=>[[0,-3.15],[.7,-3.15],[.95,-2.8],[1.05,-2.35],[1.05,2.35],[.95,2.8],[.7,3.15],[0,3.15]].map(([x,y])=>new Vector2(x,y)),[]);
  const boot=useMemo(()=>{const s=new Shape();s.absarc(0,0,.62,0,Math.PI*2,false);const h=new Path();h.absarc(0,0,.43,0,Math.PI*2,true);s.holes.push(h);return s;},[]);
  useEffect(()=>()=>geometry.forEach(g=>g.dispose()),[geometry]);
- useFrame((_,dt)=>{if(!root.current)return;const before=assembly.current,next=trackerDividerAdvance(before,document.hidden?0:Math.min(100,dt*1000));assembly.current=next;const pose=trackerDividerPose(next),visible=trackerDividerVisible(next);
+ useFrame((_,dt)=>{if(!root.current)return;const before=assembly.current,next=controlled?before:trackerDividerAdvance(before,document.hidden?0:Math.min(100,dt*1000));assembly.current=next;const pose=trackerDividerPose(next),visible=trackerDividerVisible(next);
   for(let i=0;i<4;i++){const c=channels[i],resistor=root.current.getObjectByName(c.resistorId)!;resistor.position.y=pose.resistors[i];resistor.visible=visible.has(c.resistorId);for(const[end,suffix]of[[0,'tie-end'],[1,'rail-end']] as const){const tip=root.current.getObjectByName(c.wireId+'-'+suffix)!;tip.position.y=pose.ends[i][end];tip.visible=visible.has(c.wireId);}const jacket=root.current.getObjectByName(c.wireId)!;jacket.visible=visible.has(c.wireId);if(!last.current||pose.ends[i].some((v,j)=>v!==last.current!.ends[i][j]))updateTrackerGroundGeometry(geometry[i],i,pose.ends[i]);}
   root.current.userData={pose,assembly:next};last.current=pose;const signature=trackerDividerPaths(pose).map(p=>`${p.resistor}/${p.tie}/${p.rail}`).join('|'),changed=signature!==contacts.current;contacts.current=signature;if(before.completed!==next.completed||changed)onBoundary();
  },-.2);
