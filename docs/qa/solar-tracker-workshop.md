@@ -132,3 +132,9 @@ The private tracker now includes a separate 5 V source/distributor with actual m
 The controller coupling foundation now samples the actual optically shaded head at the physical servo pose, separates requested/actual motion, and preserves weather boot-latching, failed reads, dark hold and USB/upload gates. It remains a tested data foundation, not a released working-demo scene. See `solar-tracker-servo-hub.md` for dimensions, evidence and limitations.
 
 Next: actual USB/programming scene, rendered controller-driven trials, complete sequential assembly/undo/persistence, aligned guide stages and full public release verification. Directory-60 remains private. Inventory audit passes unchanged: 105/150 Phase 1 workshops, 45 Phase 1 pending, then 61 Phase 2 guides/workshops; 211 total scope remains active.
+
+## USB fitting checkpoint
+
+The prepared tracker now has a computer and independently animated USB-A/B plugs, a tracker-specific 650 mm route and actual contact mating. Sixteen sampled travel/fitting clearance configurations pass; both widths pass ordered seating, pause/resume, true physical-power transitions, Uno LED on/off, motor/USB/programming separation, retained cable buffers, all twelve new actual part clicks/highlights/explanations and seated/withdrawn label anchors. Two data tests and focused strict TypeScript pass. See `solar-tracker-usb.md` for evidence and limits.
+
+The private USB study intentionally keeps programming false. Next is the Arduino C++ instruction/programming UI and rendered geometric light-tracking/weather trials, followed by full sequential assembly/persistence, aligned guide stages and release checks. No public route is registered; inventory remains 105/150 Phase 1 plus 61 pending Phase 2 guides/workshops.
