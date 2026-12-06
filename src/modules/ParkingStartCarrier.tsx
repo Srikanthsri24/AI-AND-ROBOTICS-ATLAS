@@ -2,7 +2,8 @@ import {useMemo,type ReactNode} from 'react';
 import {DoubleSide,Path,Shape} from 'three';
 import type {ParkingAssemblyPose} from '../data/self-parking-assembly';
 
-export const parkingStartMounts=[[-5.5,-5.5],[-5.5,5.5],[5.5,-5.5],[5.5,5.5]] as const;
+import {parkingStartMounts,parkingStartRearEdge} from '../data/parking-mechanical-layout';
+export {parkingStartMounts} from '../data/parking-mechanical-layout';
 export const parkingStartMountParts=parkingStartMounts.flatMap((_,i)=>[
   {id:'parking-start-spacer-'+i,label:'Start carrier · bored spacer '+(i+1),why:'This 5.7 mm insulating spacer holds the carrier above the chassis. Its central 1.7 mm bore accepts the M1.5 bolt without trapping the switch leads. The spacer sits between the chassis top and the underside of the carrier.'},
   {id:'parking-start-bolt-'+i,label:'Start carrier · through-bolt '+(i+1),why:'The M1.5 teaching bolt and washer pass through the carrier bore, insulating spacer and chassis hole. Hold the lower nut while tightening gently; the head bears on the washer, not the switch or a wire.'},
@@ -19,7 +20,7 @@ function SlottedCap({color}:{color:string}){
 export default function ParkingStartCarrier({selected,choose,poses}:{selected:string;choose:(id:string)=>void;poses?:Readonly<Record<string,ParkingAssemblyPose>>}){
   const c=(id:string,color:string)=>selected===id?'#b78be8':color;
   const tag=(id:string,node:ReactNode)=>{const p=poses?.[id];return p&&!p.visible?null:<group key={id} name={id} position={p?.offset} userData={{partId:id}} onClick={e=>{e.stopPropagation();choose(id);}}>{node}</group>;};
-  const board=useMemo(()=>{const s=new Shape();s.moveTo(-7,-7);s.lineTo(7,-7);s.lineTo(7,7);s.lineTo(-7,7);s.closePath();for(const[x,z]of parkingStartMounts){const h=new Path();h.absarc(x,-z,.85,0,Math.PI*2,true);s.holes.push(h);}return s;},[]);
+  const board=useMemo(()=>{const s=new Shape();s.moveTo(-7,-parkingStartRearEdge);s.lineTo(7,-parkingStartRearEdge);s.lineTo(7,7);s.lineTo(-7,7);s.closePath();for(const[x,z]of parkingStartMounts){const h=new Path();h.absarc(x,-z,.85,0,Math.PI*2,true);s.holes.push(h);}return s;},[]);
   return <group name="parking-start-panel" position={[25,49,12]}>
     {tag('parking-start-board',<mesh position={[0,-.8,0]} rotation={[-Math.PI/2,0,0]} castShadow><extrudeGeometry args={[board,{depth:1.6,bevelEnabled:false,curveSegments:32}]}/><meshStandardMaterial color={c('parking-start-board','#27676c')} roughness={.6}/></mesh>)}
     {parkingStartMounts.map(([x,z],i)=><group key={i} position={[x,0,z]}>

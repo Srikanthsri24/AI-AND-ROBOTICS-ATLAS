@@ -1,3 +1,4 @@
+import {parkingSonarBaseXs,parkingSonarBaseHardware as baseHardware} from '../data/parking-mechanical-layout';
 import {useMemo,type ReactNode} from 'react';
 import {Text} from '@react-three/drei';
 import {DoubleSide,Path,Shape} from 'three';
@@ -27,7 +28,7 @@ export default function ParkingSonar({kind,selected,select,poses,carrierZ=0}:{ki
  };
  const shape=useMemo(()=>{const s=new Shape();s.moveTo(-22.5,-10);s.lineTo(22.5,-10);s.lineTo(22.5,10);s.lineTo(-22.5,10);s.closePath();for(const x of[-20,20])for(const y of[-7.5,7.5]){const h=new Path();h.absarc(x,y,1.3,0,Math.PI*2,true);s.holes.push(h);}return s;},[]);
  const frame=useMemo(()=>{const s=new Shape();s.moveTo(-23,-10);s.lineTo(23,-10);s.lineTo(23,10);s.lineTo(-23,10);s.closePath();const open=new Path();open.moveTo(-17,-6);open.lineTo(-17,6);open.lineTo(17,6);open.lineTo(17,-6);open.closePath();s.holes.push(open);for(const x of[-20,20])for(const y of[-7.5,7.5]){const h=new Path();h.absarc(x,y,1.3,0,Math.PI*2,true);s.holes.push(h);}return s;},[]);
- const base=useMemo(()=>{const s=new Shape();s.moveTo(-24,2);s.lineTo(24,2);s.lineTo(24,12);s.lineTo(-24,12);s.closePath();for(const x of[-17.5,17.5]){const h=new Path();h.absarc(x,7,1.3,0,Math.PI*2,true);s.holes.push(h);}return s;},[]);
+ const base=useMemo(()=>{const s=new Shape();s.moveTo(-24,2);s.lineTo(kind==='side'?35:24,2);s.lineTo(kind==='side'?35:24,12);s.lineTo(-24,12);s.closePath();for(const x of parkingSonarBaseXs(kind)){const h=new Path();h.absarc(x,7,1.3,0,Math.PI*2,true);s.holes.push(h);}return s;},[kind]);
  return <group name={'parking-'+kind+'-module'}>
  {tag('pcb',<><mesh position={[0,0,-.8]} castShadow><extrudeGeometry args={[shape,pcbOptions]}/><meshStandardMaterial color={color('pcb','#147795')} roughness={.5}/></mesh><Print at={[0,7.3,.85]} text="HC-SR04" size={2}/><Print at={[-12,-8.4,.86]} text="T" size={2}/><Print at={[12,-8.4,.86]} text="R" size={2}/></>)}
  {[-12,12].map((x,i)=><group key={x} position={[x,0,0]}>{tag(i?'rx':'tx',<Can color={color(i?'rx':'tx','#c9d0d2')}/>)}</group>)}
@@ -42,9 +43,9 @@ export default function ParkingSonar({kind,selected,select,poses,carrierZ=0}:{ki
   {tag(bolt,<group position={[x,y,0]}><Ring outer={2.4} inner={1.2} depth={.6} color={color(bolt,'#c5cbd0','board-fixings')} at={[0,0,.8]}/><Ring outer={2} inner={.8} depth={1} color={color(bolt,'#b3bec4','board-fixings')} at={[0,0,1.4]}/><mesh position={[0,0,-2.2]} rotation={[Math.PI/2,0,0]}><cylinderGeometry args={[1,1,7.2,16]}/><meshStandardMaterial color={color(bolt,'#abb6bd','board-fixings')} metalness={.7}/></mesh></group>)}
   {tag(nut,<group position={[x,y,-5.8]} rotation={[0,0,poses?.[prefix+nut]?.turnRadians??0]}><Ring outer={2.2} inner={1.1} depth={1.4} hex color={color(nut,'#a9b6bc','board-fixings')} at={[0,0,0]}/></group>)}
  </group>;}))}</>)}
- {tag('base-fixings',<>{[-17.5,17.5].map((x,i)=>{const bolt='base-bolt-'+i,nut='base-nut-'+i;return <group key={i}>
-  {tag(bolt,<group position={[x,0,-7]}><Ring outer={2.4} inner={1.2} depth={.6} color={color(bolt,'#b9c3c8','base-fixings')} at={[0,-39.5,0]} rotation={[-Math.PI/2,0,0]}/><Ring outer={2} inner={.8} depth={1.2} color={color(bolt,'#b3bec4','base-fixings')} at={[0,-38.9,0]} rotation={[-Math.PI/2,0,0]}/><mesh position={[0,-43.2,0]}><cylinderGeometry args={[1,1,8.6,16]}/><meshStandardMaterial color={color(bolt,'#abb6bd','base-fixings')} metalness={.7}/></mesh></group>)}
-  {tag(nut,<group position={[x,-47.5,-7]} rotation={[0,poses?.[prefix+nut]?.turnRadians??0,0]}><Ring outer={2.2} inner={1.1} depth={2} hex color={color(nut,'#a9b6bc','base-fixings')} at={[0,0,0]} rotation={[-Math.PI/2,0,0]}/></group>)}
+ {tag('base-fixings',<>{parkingSonarBaseXs(kind).map((x,i)=>{const bolt='base-bolt-'+i,nut='base-nut-'+i;return <group key={i}>
+  {tag(bolt,<group position={[x,0,-7]}><Ring outer={2.4} inner={1.2} depth={baseHardware.washerHeight} color={color(bolt,'#b9c3c8','base-fixings')} at={[0,-39.5,0]} rotation={[-Math.PI/2,0,0]}/><Ring outer={2} inner={.8} depth={1.2} color={color(bolt,'#b3bec4','base-fixings')} at={[0,-39.5+baseHardware.washerHeight,0]} rotation={[-Math.PI/2,0,0]}/><mesh position={[0,-39.5+baseHardware.washerHeight-baseHardware.shaftLength/2,0]}><cylinderGeometry args={[1,1,baseHardware.shaftLength,16]}/><meshStandardMaterial color={color(bolt,'#abb6bd','base-fixings')} metalness={.7}/></mesh></group>)}
+  {tag(nut,<group position={[x,-45.5-baseHardware.nutHeight,-7]} rotation={[0,poses?.[prefix+nut]?.turnRadians??0,0]}><Ring outer={2.2} inner={1.1} depth={baseHardware.nutHeight} hex color={color(nut,'#a9b6bc','base-fixings')} at={[0,0,0]} rotation={[-Math.PI/2,0,0]}/></group>)}
  </group>;})}</>)}
  </group>;
 }
