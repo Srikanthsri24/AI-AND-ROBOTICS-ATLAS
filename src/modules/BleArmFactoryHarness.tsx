@@ -1,7 +1,7 @@
 import {rewriteCubeSatTube} from './cubesat-tube-motion';
 import {memo,useMemo,useRef,useLayoutEffect} from 'react';
-import {Shape,Path,type Mesh,type TubeGeometry} from 'three';
-import {bleArmCouplers,bleArmFactoryCurve,bleArmHarnessRows,bleArmHarnessRadius,bleArmServoFrames,type BleArmHarness} from '../data/ble-arm-harness';
+import {Shape,Path,Matrix4,type Mesh,type TubeGeometry} from 'three';
+import {bleArmCouplers,bleArmCouplerLocalFrame,bleArmFactoryCurve,bleArmHarnessRows,bleArmHarnessRadius,bleArmServoFrames,type BleArmHarness} from '../data/ble-arm-harness';
 const socketOptions={depth:11.5,bevelEnabled:false};
 /** Private factory-lead geometry. Extension branches are deliberately separate;
  * this component does not assert an electrical connection to the distribution. */
@@ -16,7 +16,7 @@ const Socket=memo(function Socket({channel,withdrawal,selected,choose}:{channel:
   const s=new Shape();s.moveTo(-3.8,-1.65);s.lineTo(3.8,-1.65);s.lineTo(3.8,1.65);s.lineTo(-3.8,1.65);s.closePath();
   for(const z of[-2.54,0,2.54]){const p=new Path();p.moveTo(z-.875,-.75);p.lineTo(z-.875,.75);p.lineTo(z+.875,.75);p.lineTo(z+.875,-.75);p.closePath();s.holes.push(p);}return s;
  },[]);
- return <group name={id} position={[c.rearX-withdrawal,c.y,c.z]} userData={{partId:id}} onClick={e=>{e.stopPropagation();choose(id);}}>
+ return <group name={id} matrix={bleArmCouplerLocalFrame(channel).multiply(new Matrix4().makeTranslation(-withdrawal,0,0))} matrixAutoUpdate={false} userData={{partId:id}} onClick={e=>{e.stopPropagation();choose(id);}}>
  <mesh rotation={[0,Math.PI/2,0]} castShadow><extrudeGeometry args={[shape,socketOptions]}/><meshStandardMaterial color={selected===id?'#c4a2ff':'#2e3546'} roughness={.56}/></mesh>
  {bleArmHarnessRows.map(row=>[-1,1].map(side=><mesh key={row.id+side} position={[7.25,side*.39,row.row*2.54]} castShadow><boxGeometry args={[8.5,.16,1.35]}/><meshStandardMaterial color={selected===id?'#c4a2ff':'#c0a56a'} metalness={.8} roughness={.27}/></mesh>))}
  </group>;

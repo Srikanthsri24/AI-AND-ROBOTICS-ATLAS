@@ -48,8 +48,8 @@ test('factory wires preserve their own cut length and meet actual relief/connect
   const c=h.bleArmFactoryCurve(ch,row.id,u),coupler=h.bleArmCouplers[ch];
   assert(Math.abs(c.getLength()-h.bleArmFactoryWireLengths[ch][r])<.002);
   assert(c.getPoint(0).distanceTo(new Vector3(32.8,-35.4,row.row*1.05))<1e-8);
-  assert(c.getPoint(1).distanceTo(new Vector3(coupler.rearX-u,coupler.y,coupler.z+row.row*2.54))<1e-8);
-  assert(c.getTangent(0).x>.9999&&c.getTangent(1).x>.9999);
+  assert(c.getPoint(1).distanceTo(new Vector3(coupler.rearX,coupler.y,coupler.z).addScaledVector(coupler.axis,-u).addScaledVector(coupler.rowAxis,row.row*2.54))<1e-8);
+  assert(c.getTangent(0).x>.9999&&c.getTangent(1).dot(coupler.axis)>.9999);
  }
 });
 test('all connector travel APIs reject invalid values before building geometry',()=>{
@@ -84,7 +84,7 @@ test('prepared extensions reach all upstream joint-limit corner poses at both se
 test('rendered extension routes retain cut length, real plug/terminal joins and bored guide axes',()=>{
  for(let ch=0;ch<6;ch++)for(const row of h.bleArmHarnessRows)for(const [male,end] of [[0,0],[12,0],[0,12],[12,12],[6,3]]){
   const curve=h.bleArmExtensionCurve(ch,row.id,neutral,male,end);
-  assert(Math.abs(curve.getLength()-2500)<.003,`${ch} ${row.id} ${male}/${end}: ${curve.getLength()}`);
+  assert(Math.abs(curve.getLength()-h.bleArmExtensionLength)<.003,`${ch} ${row.id} ${male}/${end}: ${curve.getLength()}`);
   assert(curve.getPoint(0).distanceTo(h.bleArmCouplerPoint(ch,'male',male,row.id,neutral))<1e-7);
   assert(curve.getPoint(1).distanceTo(h.bleArmHarnessEndPose(ch,row.id,end).exit)<1e-7);
   const entry=h.bleArmHarnessEntry(ch,row.id),exit=h.bleArmHarnessExit(ch,row.id);
@@ -106,7 +106,14 @@ test('solved extensions preserve length and endpoints throughout sampled source-
  const {bleArmCalibration:cal}=require('../src/data/ble-arm-bench.ts');
  for(let mask=0;mask<32;mask++){
   const a=cal.map((c,i)=>mask&(1<<i)?c.maxAngle:c.minAngle);
-  for(let ch=0;ch<6;ch++)for(const row of h.bleArmHarnessRows){const curve=h.bleArmExtensionCurve(ch,row.id,a);assert(Math.abs(curve.getLength()-2500)<.003);assert(curve.getPoint(0).distanceTo(h.bleArmCouplerPoint(ch,'male',0,row.id,a))<1e-6);assert(curve.getPoint(1).distanceTo(h.bleArmHarnessEndPose(ch,row.id,0).exit)<1e-6);}
+  for(let ch=0;ch<6;ch++)for(const row of h.bleArmHarnessRows){const curve=h.bleArmExtensionCurve(ch,row.id,a);assert(Math.abs(curve.getLength()-h.bleArmExtensionLength)<.003);assert(curve.getPoint(0).distanceTo(h.bleArmCouplerPoint(ch,'male',0,row.id,a))<1e-6);assert(curve.getPoint(1).distanceTo(h.bleArmHarnessEndPose(ch,row.id,0).exit)<1e-6);}
  }
- for(const t of [.2,.4,.6,.8]){const a=cal.map((c,i)=>c.minAngle+(c.maxAngle-c.minAngle)*(i%2?t:1-t));for(let ch=0;ch<6;ch++)for(const row of h.bleArmHarnessRows){const curve=h.bleArmExtensionCurve(ch,row.id,a,6,6);assert(Math.abs(curve.getLength()-2500)<.003);assert(curve.getPoint(0).distanceTo(h.bleArmCouplerPoint(ch,'male',6,row.id,a))<1e-6);}}
+ for(const t of [.2,.4,.6,.8]){const a=cal.map((c,i)=>c.minAngle+(c.maxAngle-c.minAngle)*(i%2?t:1-t));for(let ch=0;ch<6;ch++)for(const row of h.bleArmHarnessRows){const curve=h.bleArmExtensionCurve(ch,row.id,a,6,6);assert(Math.abs(curve.getLength()-h.bleArmExtensionLength)<.003);assert(curve.getPoint(0).distanceTo(h.bleArmCouplerPoint(ch,'male',6,row.id,a))<1e-6);}}
+});
+test('outward connector frames stay right handed and factory centre wires keep their nominal 320 mm cut length',()=>{
+ for(let ch=0;ch<6;ch++){
+  assert(Math.abs(h.bleArmCouplerLocalFrame(ch).determinant()-1)<1e-10);
+  assert(Math.abs(h.bleArmFactoryWireLengths[ch][1]-h.bleArmFactoryLength)<.05);
+  const c=h.bleArmCouplers[ch];assert(Math.abs(c.axis.dot(c.rowAxis))<1e-10);assert(Math.abs(c.axis.dot(c.up))<1e-10);
+ }
 });

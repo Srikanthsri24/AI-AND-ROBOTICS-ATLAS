@@ -1,13 +1,13 @@
 import {memo,useMemo,useRef,useLayoutEffect} from 'react';
-import {DoubleSide,Shape,Path,type Mesh,type TubeGeometry} from 'three';
-import {bleArmCouplers,bleArmServoFrames,bleArmExtensionCurve,bleArmHarnessRows,bleArmHarnessRadius,bleArmHarnessEndPose,type BleArmHarness,type HarnessRow} from '../data/ble-arm-harness';
+import {DoubleSide,Shape,Path,Matrix4,type Mesh,type TubeGeometry} from 'three';
+import {bleArmCouplers,bleArmCouplerLocalFrame,bleArmServoFrames,bleArmExtensionCurve,bleArmHarnessRows,bleArmHarnessRadius,bleArmHarnessEndPose,type BleArmHarness,type HarnessRow} from '../data/ble-arm-harness';
 import {rewriteCubeSatTube} from './cubesat-tube-motion';
 import TerminalLabels from './BleArmTerminalLabels';
 import {bleArmCouplerPoint} from '../data/ble-arm-harness';
 const sleeveOptions={depth:11.5,bevelEnabled:false};
 const Male=memo(function Male({ch,fit,selected,choose}:{ch:number;fit:BleArmHarness;selected:string;choose:(id:string)=>void}){
  const c=bleArmCouplers[ch],id=`ble-arm-servo-${ch}-extension-plug`,colour=selected===id?'#c4a2ff':'#353c50';
- return <group name={id} position={[c.rearX+fit.male[ch],c.y,c.z]} userData={{partId:id}} onClick={e=>{e.stopPropagation();choose(id);}}>
+ return <group name={id} matrix={bleArmCouplerLocalFrame(ch).multiply(new Matrix4().makeTranslation(fit.male[ch],0,0))} matrixAutoUpdate={false} userData={{partId:id}} onClick={e=>{e.stopPropagation();choose(id);}}>
  <mesh name={id+'-body'} position={[18,0,0]} castShadow><boxGeometry args={[12,3.3,7.6]}/><meshStandardMaterial color={colour} roughness={.5}/></mesh>
  {bleArmHarnessRows.map(r=><mesh key={r.id} name={id+'-'+r.id+'-pin'} position={[8.75,0,r.row*2.54]} castShadow><boxGeometry args={[10.5,.64,.64]}/><meshStandardMaterial color={selected===id?'#c4a2ff':'#bba672'} metalness={.8} roughness={.28}/></mesh>)}
  </group>;

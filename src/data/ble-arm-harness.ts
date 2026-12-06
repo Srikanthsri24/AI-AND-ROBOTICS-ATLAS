@@ -1,11 +1,11 @@
 import {RaArmRibbonFrame} from './rover-arm-ribbon';
-import {Matrix4,Vector3,CatmullRomCurve3,Curve,CurvePath,LineCurve3,CubicBezierCurve3,QuadraticBezierCurve3} from 'three';
+import {Matrix4,Vector3,Curve,CurvePath,LineCurve3,CubicBezierCurve3,QuadraticBezierCurve3} from 'three';
 import {raArmDimensions as D,raArmJoints} from './rover-arm-mechanics';
 import {raArmPcaAt} from './rover-arm-electronics';
 import {bleArmServoTerminal,bleArmPowerLever,type BleArmPower,type BleArmPowerTerminal} from './ble-arm-power';
 export type HarnessRow='ground'|'power'|'signal';
 export const bleArmHarnessRows=[{id:'ground',label:'Brown return',colour:'#745244',row:-1},{id:'power',label:'Red motor supply',colour:'#c45e61',row:0},{id:'signal',label:'Orange pulse command',colour:'#c59b58',row:1}] as const;
-export const bleArmFactoryLength=320,bleArmExtensionLength=2500;
+export const bleArmFactoryLength=320,bleArmExtensionLength=2800;
 export const bleArmHarnessRadius=.45;
 export type BleArmHarness={female:number[];male:number[];ends:Record<HarnessRow,number[]>};
 export const bleArmHarnessInitial=():BleArmHarness=>({female:Array(6).fill(0),male:Array(6).fill(0),ends:{ground:Array(6).fill(0),power:Array(6).fill(0),signal:Array(6).fill(0)}});
@@ -17,7 +17,15 @@ export function bleArmServoFrames(a:readonly number[]){
  const base=T(0,48,0),shoulder=base.clone().multiply(RY(a[0])).multiply(T(0,D.shoulderHeight-48,0)),elbow=shoulder.clone().multiply(RZ(a[1])).multiply(T(0,D.upperLink,D.jointStack)),pitch=elbow.clone().multiply(RZ(a[2])).multiply(T(0,D.forearm,D.jointStack)),roll=pitch.clone().multiply(RZ(a[3])).multiply(T(0,D.wrist,D.rollOffset)),grip=roll.clone().multiply(RY(a[4])).multiply(T(0,D.palm,0));
  return[base,shoulder.clone().multiply(RX()),elbow.clone().multiply(RX()),pitch.clone().multiply(RX()),roll,grip];
 }
-export const bleArmCouplers=raArmJoints.map((j,ch)=>({channel:ch,label:j.label,rearX:100,z:ch===3?60:ch>=4?-60:8,y:ch===5?-125:ch===4?-60:-35.4,sign:ch===0?1:-1}));
+/** Plug X points out of the articulated arm plane rather than along a link.
+ * Row and up vectors form a right-handed local connector frame. */
+export const bleArmCouplers=raArmJoints.map((j,ch)=>({channel:ch,label:j.label,
+ rearX:ch===5?15:ch===4?0:35,y:ch===0?-30:ch<4?70+ch*10:ch===4?-35:-45,z:ch===0?80:ch<4?-35.4:ch===4?100:60,
+ axis:new Vector3(0,ch>0&&ch<4?1:0,ch>0&&ch<4?0:1),up:new Vector3(ch>0&&ch<4?1:0,ch>0&&ch<4?0:1,0),
+ rowAxis:new Vector3(ch>0&&ch<4?0:-1,0,ch>0&&ch<4?-1:0),
+ coil:new Vector3(ch===5?42:65,ch===0||ch===4?-15:ch===5?-35:0,ch===0?12:ch<4?-35.4:ch===4?10:-5)
+}));
+export function bleArmCouplerLocalFrame(ch:number){checkChannel(ch);const c=bleArmCouplers[ch];return new Matrix4().makeBasis(c.axis,c.up,c.rowAxis).setPosition(c.rearX,c.y,c.z);}
 const rowIndex=(row:HarnessRow)=>{const i=bleArmHarnessRows.findIndex(r=>r.id===row);if(i<0)throw new RangeError('Unknown servo conductor');return i;};
 const checkTravel=(value:number)=>{if(!Number.isFinite(value)||value<0||value>12)throw new RangeError('Use 0–12 mm connector travel');};
 const checkChannel=(ch:number)=>{if(!Number.isInteger(ch)||ch<0||ch>5)throw new RangeError('Unknown servo channel');};
@@ -39,50 +47,58 @@ export function bleArmHarnessLever(s:BleArmHarness,power:BleArmPower,bank:number
  if(value<power.levers[bank][port])for(let ch=0;ch<6;ch++)for(const row of ['ground','power'] as const){const t=bleArmHarnessTerminal(ch,row);if(t.bank===bank&&t.port===port&&s.ends[row][ch]!==0)throw new Error('Seat the servo conductor fully before closing its lever');}
  return next;
 }
-function factoryCentre(ch:number,withdrawal:number,height:number,divisions=256){const c=bleArmCouplers[ch],offset=0,points=[new Vector3(32.8,-35.4,offset),new Vector3(45,-35.4,offset)];
- for(let n=0;n<=32;n++){const t=n/32,a=t*Math.PI*2;points.push(new Vector3(70+25*Math.sin(a),c.y+c.sign*height*(1-Math.cos(a)),c.z*t+offset));}
- points.push(new Vector3(80,c.y,c.z));
- points.push(new Vector3(c.rearX-15,c.y,c.z));points.push(new Vector3(c.rearX-withdrawal,c.y,c.z+offset*2.54));
- const curve=new CatmullRomCurve3(points,false,'centripetal');curve.arcLengthDivisions=divisions;const tangent=curve.getTangent.bind(curve);curve.getTangent=(t:number,target=new Vector3())=>t<=0||t>=1?target.set(1,0,0):tangent(t,target);return curve;
+class FactoryHelix extends Curve<Vector3>{
+ constructor(readonly ch:number,readonly radius:number){super();}
+ getPoint(t:number,target=new Vector3()){const c=bleArmCouplers[this.ch],angle=4*Math.PI*t;return target.copy(c.coil).addScaledVector(c.axis,16*t).addScaledVector(c.up,this.radius*Math.cos(angle)).addScaledVector(c.rowAxis,this.radius*Math.sin(angle));}
+ getPointAt(t:number,target=new Vector3()){return this.getPoint(t,target);}
+ getTangent(t:number,target=new Vector3()){const c=bleArmCouplers[this.ch],angle=4*Math.PI*t;return target.copy(c.axis).multiplyScalar(16).addScaledVector(c.up,-4*Math.PI*this.radius*Math.sin(angle)).addScaledVector(c.rowAxis,4*Math.PI*this.radius*Math.cos(angle)).normalize();}
+ getTangentAt(t:number,target=new Vector3()){return this.getTangent(t,target);}
+ getLength(){return Math.hypot(4*Math.PI*this.radius,16);}
+}
+function factoryCentre(ch:number,withdrawal:number,radius:number,divisions=256){
+ const c=bleArmCouplers[ch],helix=new FactoryHelix(ch,radius),first=helix.getPoint(0),last=helix.getPoint(1),relief=new Vector3(32.8,-35.4,0),lead=relief.clone().add(new Vector3(15,0,0)),tail=new Vector3(c.rearX,c.y,c.z).addScaledVector(c.axis,-24),end=new Vector3(c.rearX,c.y,c.z).addScaledVector(c.axis,-withdrawal),curve=new CurvePath<Vector3>();
+ const enter=new CubicBezierCurve3(lead,lead.clone().add(new Vector3(12,0,0)),first.clone().addScaledVector(helix.getTangent(0),-8),first),leave=new CubicBezierCurve3(last,last.clone().addScaledVector(helix.getTangent(1),8),tail.clone().addScaledVector(c.axis,-8),tail);enter.arcLengthDivisions=leave.arcLengthDivisions=divisions;
+ for(const p of[new LineCurve3(relief,lead),enter,helix,leave,new LineCurve3(tail,end)])curve.add(p);curve.arcLengthDivisions=divisions;return curve;
 }
 class FactoryConductor extends Curve<Vector3>{
  readonly ribbon:RaArmRibbonFrame|null;
- constructor(readonly centre:CatmullRomCurve3,readonly row:number,divisions:number){super();this.arcLengthDivisions=divisions;this.ribbon=row===0?null:new RaArmRibbonFrame(centre,new Vector3(0,0,1),new Vector3(0,0,1),[{t:.005,normal:new Vector3(0,0,1)},{t:.995,normal:new Vector3(0,0,1)}]);}
+ constructor(readonly centre:Curve<Vector3>,readonly row:number,readonly channel:number,divisions:number){super();this.arcLengthDivisions=divisions;const end=bleArmCouplers[channel].rowAxis;this.ribbon=row===0?null:new RaArmRibbonFrame(centre,new Vector3(0,0,1),end,[{t:.005,normal:new Vector3(0,0,1)},{t:.995,normal:end}]);}
  getPoint(t:number,target=new Vector3()){this.centre.getPointAt(t,target);const f=Math.max(0,Math.min(1,(t-.9)/.095)),spread=1.05+(2.54-1.05)*f*f*(3-2*f);return this.ribbon?target.addScaledVector(this.ribbon.normal(t),this.row*spread):target;}
- getTangent(t:number,target=new Vector3()){return t<=0||t>=1?target.set(1,0,0):super.getTangent(t,target);}
+ getTangent(t:number,target=new Vector3()){return t<=0?target.set(1,0,0):t>=1?target.copy(bleArmCouplers[this.channel].axis):super.getTangent(t,target);}
 }
-function factoryPath(ch:number,row:number,u:number,height:number,divisions=256){return new FactoryConductor(factoryCentre(ch,u,height,Math.max(256,divisions)),bleArmHarnessRows[row].row,divisions);}
+function factoryPath(ch:number,row:number,u:number,radius:number,divisions=256){return new FactoryConductor(factoryCentre(ch,u,radius,Math.max(256,divisions)),bleArmHarnessRows[row].row,ch,divisions);}
 function solve(make:(value:number,divisions:number)=>Curve<Vector3>,length:number,low:number,high:number){
  if(make(low,256).getLength()>length)throw new RangeError('Prepared cable cannot reach this pose');if(make(high,256).getLength()<length)throw new RangeError('Service loop cannot store this cable');
  for(let n=0;n<20;n++){const mid=(low+high)/2;if(make(mid,128).getLength()<length)low=mid;else high=mid;}let value=(low+high)/2;
  for(let n=0;n<3;n++){const measured=make(value,1024).getLength(),slope=(make(value+.02,256).getLength()-make(value-.02,256).getLength())/.04;if(Math.abs(slope)<1e-8)throw new Error('Degenerate cable service loop');value-=(measured-length)/slope;}
  return make(value,1024);
 }
-export const bleArmFactoryHeights=bleArmCouplers.map((_,ch)=>{const c=solve((h,d)=>factoryCentre(ch,0,h,d),bleArmFactoryLength,5,150) as CatmullRomCurve3;return Math.abs(c.points[18].y-bleArmCouplers[ch].y)/2;});
-export const bleArmFactoryWireLengths=bleArmCouplers.map((_,ch)=>bleArmHarnessRows.map((_,row)=>factoryPath(ch,row,0,bleArmFactoryHeights[ch],1024).getLength()));
-export function bleArmFactoryCurve(ch:number,row:HarnessRow,withdrawal=0){checkChannel(ch);const r=rowIndex(row);if(!Number.isFinite(withdrawal)||withdrawal<0||withdrawal>12)throw new RangeError('Invalid factory-plug travel');return solve((h,d)=>factoryPath(ch,r,withdrawal,h,d),bleArmFactoryWireLengths[ch][r],5,150);}
-export function bleArmCouplerPoint(ch:number,part:'female'|'male',withdrawal:number,row:HarnessRow,a:readonly number[]){checkChannel(ch);checkTravel(withdrawal);const c=bleArmCouplers[ch],r=bleArmHarnessRows[rowIndex(row)].row,frame=bleArmServoFrames(a)[ch],x=c.rearX+(part==='female'?-withdrawal:24+withdrawal);return new Vector3(x,c.y,c.z+r*2.54).applyMatrix4(frame);}
+export const bleArmFactoryRadii=bleArmCouplers.map((_,ch)=>{let low=5,high=40;for(let n=0;n<40;n++){const mid=(low+high)/2;if(factoryCentre(ch,0,mid,1024).getLength()<bleArmFactoryLength)low=mid;else high=mid;}return(low+high)/2;});
+export const bleArmFactoryWireLengths=bleArmCouplers.map((_,ch)=>bleArmHarnessRows.map((_,row)=>factoryPath(ch,row,0,bleArmFactoryRadii[ch],1024).getLength()));
+export function bleArmFactoryCurve(ch:number,row:HarnessRow,withdrawal=0){checkChannel(ch);const r=rowIndex(row);checkTravel(withdrawal);return solve((radius,d)=>factoryPath(ch,r,withdrawal,radius,d),bleArmFactoryWireLengths[ch][r],5,40);}
+export function bleArmCouplerPoint(ch:number,part:'female'|'male',withdrawal:number,row:HarnessRow,a:readonly number[]){checkChannel(ch);checkTravel(withdrawal);const r=bleArmHarnessRows[rowIndex(row)].row;return new Vector3(part==='female'?-withdrawal:24+withdrawal,0,r*2.54).applyMatrix4(bleArmCouplerLocalFrame(ch)).applyMatrix4(bleArmServoFrames(a)[ch]);}
 export function bleArmHarnessEndPose(ch:number,row:HarnessRow,withdrawal:number){checkTravel(withdrawal);const t=bleArmHarnessTerminal(ch,row),at=new Vector3(...t.at).addScaledVector(new Vector3(...t.out),withdrawal);return{terminal:t,at,exit:row==='signal'?at.clone().add(new Vector3(0,8.9,0)):at.clone()};}
-export function bleArmHarnessEntry(ch:number,row:HarnessRow){checkChannel(ch);return new Vector3(160,-12,80+ch*10+rowIndex(row)*2);}
+export function bleArmHarnessEntry(ch:number,row:HarnessRow){checkChannel(ch);return new Vector3(-100+ch*40+rowIndex(row)*2,-12,330+ch*10);}
 export function bleArmHarnessExit(ch:number,row:HarnessRow){const t=bleArmHarnessTerminal(ch,row);return new Vector3(t.at[0],-12,row==='signal'?-30:t.at[2]+t.out[2]*18);}
-export function bleArmHarnessGuide(ch:number,row:HarnessRow){const entry=bleArmHarnessEntry(ch,row),centre=new Vector3(280,80+ch*30,entry.z),direction=new Vector3(160-centre.x,10-centre.y,0).normalize();return{centre,direction};}
+export function bleArmHarnessGuide(ch:number,row:HarnessRow){const entry=bleArmHarnessEntry(ch,row),centre=new Vector3(entry.x,80+ch*30,300+ch*10),direction=new Vector3(0,0,1),rowAxis=new Vector3(1,0,0);return{centre,direction,rowAxis};}
 export function bleArmHarnessLayer(ch:number,row:HarnessRow){return-38-ch*22-rowIndex(row)*2;}
 class Quintic extends Curve<Vector3>{constructor(readonly points:Vector3[]){super();this.arcLengthDivisions=256;}getPoint(t:number,target=new Vector3()){const u=1-t,w=[u**5,5*u**4*t,10*u**3*t*t,10*u*u*t**3,5*u*t**4,t**5];target.set(0,0,0);this.points.forEach((p,i)=>target.addScaledVector(p,w[i]));return target;}}
 class MovingRibbonWire extends Curve<Vector3>{
  readonly frame:RaArmRibbonFrame;
- constructor(readonly centre:Curve<Vector3>,readonly row:number,startNormal:Vector3){super();this.arcLengthDivisions=512;this.frame=new RaArmRibbonFrame(centre,startNormal,new Vector3(0,0,1),[{t:.005,normal:startNormal},{t:.995,normal:new Vector3(0,0,1)}]);}
+ constructor(readonly centre:Curve<Vector3>,readonly row:number,startNormal:Vector3){super();this.arcLengthDivisions=512;this.frame=new RaArmRibbonFrame(centre,startNormal,new Vector3(1,0,0),[{t:.005,normal:startNormal},{t:.995,normal:new Vector3(1,0,0)}]);}
  getPoint(t:number,target=new Vector3()){const blend=t*t*(3-2*t);return this.centre.getPointAt(t,target).addScaledVector(this.frame.normal(t),this.row*(2.54-.54*blend));}
 }
 function rounded(points:Vector3[],radius=4){const c=new CurvePath<Vector3>();let previous=points[0];for(let i=1;i<points.length-1;i++){const point=points[i],incoming=previous.clone().sub(point),outgoing=points[i+1].clone().sub(point),r=Math.min(radius,incoming.length()*.35,outgoing.length()*.35),a=point.clone().add(incoming.normalize().multiplyScalar(r)),b=point.clone().add(outgoing.normalize().multiplyScalar(r));c.add(new LineCurve3(previous,a));c.add(new QuadraticBezierCurve3(a,point,b));previous=b;}c.add(new LineCurve3(previous,points.at(-1)!));return c;}
 class StoredHelix extends Curve<Vector3>{constructor(readonly radius:number,readonly level:number){super();}getPoint(t:number,target=new Vector3()){const a=4*Math.PI*t;return target.set(this.radius*Math.cos(a),this.level-12*t,-126+this.radius*Math.sin(a));}getPointAt(t:number,target=new Vector3()){return this.getPoint(t,target);}getTangent(t:number,target=new Vector3()){const a=4*Math.PI*t;return target.set(-4*Math.PI*this.radius*Math.sin(a),-12,4*Math.PI*this.radius*Math.cos(a)).normalize();}getTangentAt(t:number,target=new Vector3()){return this.getTangent(t,target);}getLength(){return Math.hypot(4*Math.PI*this.radius,12);}}
+export const bleArmMovingLifts:readonly number[]=[120,120,120,-60,0,60];
 export function bleArmExtensionBuilder(ch:number,row:HarnessRow,a:readonly number[],male:number,end:number){
  checkChannel(ch);rowIndex(row);checkTravel(male);checkTravel(end);
- const axis=new Vector3(1,0,0).transformDirection(bleArmServoFrames(a)[ch]),g=bleArmHarnessGuide(ch,row),rear=g.centre.clone().addScaledVector(g.direction,-6),after=g.centre.clone().addScaledVector(g.direction,6),input=bleArmHarnessEntry(ch,row),output=bleArmHarnessExit(ch,row),level=bleArmHarnessLayer(ch,row),target=bleArmHarnessEndPose(ch,row,end).exit,prefix:Curve<Vector3>[]=[],suffix:Curve<Vector3>[]=[];
- const middle=bleArmCouplerPoint(ch,'male',male,'power',a),guideMiddle=bleArmHarnessGuide(ch,'power'),rearMiddle=guideMiddle.centre.clone().addScaledVector(g.direction,-6),centre=new CurvePath<Vector3>(),normal=new Vector3(0,0,1).transformDirection(bleArmServoFrames(a)[ch]);
- centre.add(new LineCurve3(middle,middle.clone().addScaledVector(axis,20)));centre.add(new Quintic([middle.clone().addScaledVector(axis,20),middle.clone().addScaledVector(axis,40),middle.clone().addScaledVector(axis,60).add(new Vector3(0,120,0)),rearMiddle.clone().addScaledVector(g.direction,-40),rearMiddle.clone().addScaledVector(g.direction,-12),rearMiddle]));
+ const axis=bleArmCouplers[ch].axis.clone().transformDirection(bleArmServoFrames(a)[ch]),g=bleArmHarnessGuide(ch,row),rear=g.centre.clone().addScaledVector(g.direction,-6),after=g.centre.clone().addScaledVector(g.direction,6),input=bleArmHarnessEntry(ch,row),output=bleArmHarnessExit(ch,row),level=bleArmHarnessLayer(ch,row),target=bleArmHarnessEndPose(ch,row,end).exit,prefix:Curve<Vector3>[]=[],suffix:Curve<Vector3>[]=[];
+ const middle=bleArmCouplerPoint(ch,'male',male,'power',a),guideMiddle=bleArmHarnessGuide(ch,'power'),rearMiddle=guideMiddle.centre.clone().addScaledVector(g.direction,-6),centre=new CurvePath<Vector3>(),normal=bleArmCouplers[ch].rowAxis.clone().transformDirection(bleArmServoFrames(a)[ch]);
+ const stem=20;centre.add(new LineCurve3(middle,middle.clone().addScaledVector(axis,stem)));centre.add(new Quintic([middle.clone().addScaledVector(axis,stem),middle.clone().addScaledVector(axis,stem+20),middle.clone().addScaledVector(axis,stem+40).add(new Vector3(0,bleArmMovingLifts[ch],0)),rearMiddle.clone().addScaledVector(g.direction,-40),rearMiddle.clone().addScaledVector(g.direction,-12),rearMiddle]));
  prefix.push(new MovingRibbonWire(centre,bleArmHarnessRows[rowIndex(row)].row,normal),new LineCurve3(rear,after));
  const above=input.clone().setY(10);prefix.push(new CubicBezierCurve3(after,after.clone().addScaledVector(g.direction,15),above.clone().add(new Vector3(0,30,0)),above),new LineCurve3(above,input.clone().setY(-24)));
- prefix.push(...rounded([input.clone().setY(-24),input.clone().setY(level),new Vector3(150,level,input.z),new Vector3(150,level,-130),new Vector3(140,level,-130)]).curves);
+ prefix.push(...rounded([input.clone().setY(-24),input.clone().setY(level),new Vector3(input.x,level,input.z+12+rowIndex(row)*6),new Vector3(150,level,input.z+12+rowIndex(row)*6),new Vector3(150,level,-130),new Vector3(140,level,-130)]).curves);
  const lane=output.x+(row==='ground'?-1.3:row==='power'?1.3:0),A=new Vector3(lane,-35,output.z),B=output.clone().setY(-24),exit=output.clone().setY(1);
  suffix.push(...rounded([new Vector3(140,level-12,-122),new Vector3(150,level-12,-122),new Vector3(150,level-12,40),new Vector3(lane,level-12,40),new Vector3(lane,level-12,output.z),A]).curves,new CubicBezierCurve3(A,A.clone().add(new Vector3(0,4,0)),B.clone().add(new Vector3(0,-4,0)),B),new LineCurve3(B,exit));
  if(row==='signal')suffix.push(new Quintic([exit,exit.clone().add(new Vector3(0,12,0)),new Vector3(exit.x,45,-24),new Vector3(exit.x,45,-5),target.clone().add(new Vector3(0,12,0)),target]));else{const out=new Vector3(...bleArmHarnessTerminal(ch,row).out);suffix.push(new CubicBezierCurve3(exit,exit.clone().add(new Vector3(0,8,0)),target.clone().addScaledVector(out,8),target));}
