@@ -3544,3 +3544,10 @@ This remains a private foundation checkpoint. Review planner performance and tem
 Bounded shared obstacle caches and a safeguarded stored-loop solver reduce the six-case CPU routing benchmark from3357 to1000 ms (3.36×), with sampled geometry differences below0.00005 mm. This is not rendered FPS. All23 bench/harness/routing tests, strict focused TypeScript,32-corner combined clearance and six native joint-motion checks pass. A dedicated desktop/phone check also proves the actual gripper finger moves while all18 extension buffers/paths remain unchanged after removing settled residual drift. Logs and raw comparisons are retained in `docs/qa/ble-arm-workshop.md` and its evidence links.
 
 Continue calibrated assembly and the finished contact-driven transfer demo; directory64 remains private. Published totals stay108/150 (42 Phase1 remaining), with61 Phase2 guides pending and the full211-guide objective active.
+
+
+## Bluetooth arm unloaded checks and mechanical flow core — 7 December 2026 (private, UI pending)
+
+A separate single-servo service state now runs H and the selected lowercase/uppercase jog through the BLE controller/driver, requiring observed neutral/jog/return before a powered-off horn-index record. Six such records unlock the ordered real mechanical fitting state; neither calibration nor fixture setup pre-completes hardware. All12 new source/guard/ordered-fitting tests and focused strict TypeScript pass. This is the state core, not a completed calibration screen or native 3D assembly workflow.
+
+Next build the service-jig and mechanical views from this state, then verify actual part fitting, labels and source responses. Electronics/final wiring, contact transfer and public release gates remain. Published counts stay108/150 with42 Phase1 workshops remaining and61 Phase2 guides pending. The original211-guide goal remains active.
