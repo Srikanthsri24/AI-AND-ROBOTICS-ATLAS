@@ -1,13 +1,5 @@
 import type { Build } from './guided-projects';
 
-export const parkingPhases=[
-  {name:'Scan the curb',ms:4700,x:2.37,z:-.51,heading:0},
-  {name:'Reverse toward the bay',ms:1150,x:1.36,z:-.19,heading:38},
-  {name:'Countersteer',ms:1150,x:.36,z:.63,heading:0},
-  {name:'Center in the bay',ms:600,x:-.08,z:.64,heading:0},
-] as const;
-export const parkingOrigin={x:-3.05,z:-.51,heading:0};
-
 export const selfParking:Build={
   id:'directory-61',title:'Advanced Automatic Self-Car Parking',
   outcome:'Build a three-sonar, two-wheel parking car. See how the right sensor times a curb opening, the two driven wheels create reverse arcs, and the front and rear sensors check travel clearance. Assemble the prepared classroom kit, calibrate each sensor and compare a wide bay, a short bay and an obstructed bay.',
