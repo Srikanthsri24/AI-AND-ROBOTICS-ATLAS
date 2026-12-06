@@ -1,0 +1,59 @@
+import {unoR3HeaderPoint} from './bluetooth-car-layout';
+import {mimicDigitGeometry,type MimicPoint} from './mimic-hand-mechanics';
+
+/** Millimetres; endpoints are shared by the physical models and wires. */
+export const mimicUnoAt:MimicPoint=[-150,10,130];
+export const mimicServoPins=[3,5,6,9,10] as const;
+export const mimicBreadboardZ=60;
+export const mimicDividerX=(i:number)=>-140+i*15.24;
+export const mimicJunction=(i:number,z=5):MimicPoint=>[mimicDividerX(i),17,mimicBreadboardZ+z];
+export const mimicRail=(i:number,positive:boolean):MimicPoint=>[mimicDividerX(i),17,mimicBreadboardZ+(positive?-10:25)];
+export const mimicUnoSocket=(name:string):MimicPoint=>unoR3HeaderPoint(name).map((v,i)=>v*50+mimicUnoAt[i]) as MimicPoint;
+export function mimicFlexContact(i:number,ground=false):MimicPoint {
+ const d=mimicDigitGeometry[i],x=ground?1.2:-1.2,z=i===0?22:12,c=Math.cos(d.yaw),s=Math.sin(d.yaw);
+ return[-160+d.at[0]+x*c+z*s,128.5,-45+d.at[2]-x*s+z*c];
+}
+export const mimicServoContact=(i:number,kind:'signal'|'power'|'ground'):MimicPoint=>[145+(i-2)*29+({signal:3,power:0,ground:-3})[kind],24,187];
+export const mimicBusContact=(i:number,positive:boolean):MimicPoint=>[87+i*29,16,positive?222:205];
+export const mimicSupplyContact=(positive:boolean):MimicPoint=>[positive?250:270,19,168];
+export const mimicButtonContacts={signal:[-211,16,188] as MimicPoint,ground:[-199,16,188] as MimicPoint};
+export type MimicWire={id:string;label:string;why:string;net:string;color:string;radius:number;points:MimicPoint[]};
+const between=(a:MimicPoint,b:MimicPoint,y:number,z:number):MimicPoint[]=>{
+ const points:MimicPoint[]=[a,[a[0],y,a[2]],[a[0],y,z],[b[0],y,z],[b[0],y,b[2]],b];
+ return points.filter((p,i)=>!i||p.some((v,k)=>v!==points[i-1][k]));
+};
+export const mimicWires:MimicWire[]=[];
+function wire(id:string,label:string,why:string,net:string,color:string,a:MimicPoint,b:MimicPoint,y:number,z:number,radius=.65){
+ let points=between(a,b,y,z);
+ if(id.startsWith('servo-signal-')){
+  const i=Number(id.at(-1)),top=32+i*2,lane=95-i*2;
+  points=[a,[a[0],top,a[2]],[a[0],top,lane],[a[0],y,lane],[b[0],y,lane],[b[0],y,b[2]],b];
+ }
+ if(id==='common-ground')points=[a,[a[0],35,a[2]],[a[0],35,172],[b[0],35,172],[b[0],y,172],[b[0],y,b[2]],b];
+ mimicWires.push({id:'mimic-wire-'+id,label,why,net,color,radius,points});
+}
+for(let i=0;i<5;i++){
+ const digit=mimicDigitGeometry[i].name,pin=mimicServoPins[i];
+ wire('flex-'+i,digit+' flex → divider',`This lead joins the ${digit.toLowerCase()} flex strip to its 10 kΩ divider junction. The same connected five-hole strip feeds Uno A${i}; it carries a sensor voltage, not servo power.`,'A'+i,'#d9bc70',mimicFlexContact(i),mimicJunction(i,7.54),132+i*1.5,36+i*3);
+ wire('flex-ground-'+i,digit+' flex → logic ground','The second flex lead returns to the ground rail. Together with the 10 kΩ pull-up it makes a variable voltage divider; bending raises resistance and the ADC reading.','GND','#687480',mimicFlexContact(i,true),mimicRail(i,false),131+i*1.5,55+i*3);
+ wire('adc-'+i,'Divider → Uno A'+i,`A${i} reads only the ${digit.toLowerCase()} junction. The sketch discards one reading and averages the next four. The adjacent divider channels are electrically separate.`,'A'+i,'#bb9ad7',mimicJunction(i,15.16),mimicUnoSocket('A'+i),26+i*2,75+i*3);
+ wire('servo-signal-'+i,'Uno D'+pin+' → '+digit+' signal',`D${pin} controls this servo independently. The supplied sketch commands 90°–115° after all five flex channels pass open/curl calibration.`,'D'+pin,'#d0a953',mimicUnoSocket('D'+pin),mimicServoContact(i,'signal'),14+i*1.5,100+i*3);
+ wire('servo-power-'+i,'Servo +5 V → '+digit,`This red lead runs from the separate regulated supply through the positive distribution block to the ${digit.toLowerCase()} servo. It must not draw motor current through the Uno or sensor breadboard.`,'SERVO_5V','#cf6868',mimicBusContact(i,true),mimicServoContact(i,'power'),20+i*.5,196+i*1.2,.9);
+ wire('servo-ground-'+i,'Servo ground → '+digit,'The return lead runs to the rated ground distribution block. All five servos and the Uno share this reference, but their positive supplies remain separate.','GND','#565e6e',mimicBusContact(i,false),mimicServoContact(i,'ground'),19+i*.5,192+i*1.2,.9);
+}
+wire('logic-five','Uno 5 V → sensor rail','USB supplies the Uno and the five low-current sensor dividers. The independent servo positive rail is never connected to this rail.','LOGIC_5V','#ca6b76',mimicUnoSocket('5V'),mimicRail(-1,true),25,91);
+wire('logic-ground','Uno GND → sensor rail','This connection provides the reference for all five ADC voltage dividers and the calibration input.','GND','#687480',mimicUnoSocket('GND-P1'),mimicRail(-1,false),23,94);
+wire('common-ground','Uno GND → servo ground block','A common ground lets each servo interpret the Uno signal. Only ground is shared between the USB logic supply and the independent regulated servo supply.','GND','#687480',mimicUnoSocket('GND-P2'),mimicBusContact(5,false),10,151,.9);
+wire('supply-five','Regulated +5 V → positive block','Use a current-limited regulated 5 V source sized for the combined stall-current specification of the five chosen servos, with suitable wiring, connectors and protection. This block carries actuator current.','SERVO_5V','#cf6868',mimicSupplyContact(true),mimicBusContact(5,true),16,233,1.2);
+wire('supply-ground','Supply return → ground block','This heavier return completes the separate servo power circuit and meets the Uno reference at the ground block.','GND','#565e6e',mimicSupplyContact(false),mimicBusContact(5,false),14,237,1.2);
+wire('calibrate','Uno D2 → calibration switch','INPUT_PULLUP holds D2 high when released. Pressing the momentary switch connects D2 to GND; the sketch accepts a fresh press after 35 ms of debounce.','D2','#83b8c4',mimicUnoSocket('D2'),mimicButtonContacts.signal,22,175);
+wire('calibrate-ground','Calibration switch → GND','The switch connects only the digital input to ground. It does not switch servo power and is not an emergency stop.','GND','#687480',mimicUnoSocket('GND-D'),mimicButtonContacts.ground,20,178);
+
+export const mimicElectricalParts=[
+ {id:'mimic-breadboard',label:'Five sensor dividers',why:'Each numbered channel uses one separate five-hole connected strip. A 10 kΩ resistor pulls that junction to the USB-powered Uno 5 V rail. The flex sensor is the lower leg to GND. The servo supply does not pass through this board.'},
+ ...mimicDigitGeometry.map((d,i)=>({id:'mimic-resistor-'+i,label:d.name+' · 10 kΩ pull-up',why:`Brown–black–orange–gold: 10 kΩ, 5% tolerance. One lead reaches the logic +5 V rail; the other reaches the ${d.name.toLowerCase()} junction on A${i}. The flex strip then returns from that junction to GND.`})),
+ {id:'mimic-positive-bus',label:'Separate servo +5 V block',why:'Six internally common rated screw terminals distribute the independent regulated +5 V supply to five servos. This positive bus is isolated from Uno 5 V.'},
+ {id:'mimic-ground-bus',label:'Servo return / common ground block',why:'Six internally common rated terminals return five servo currents to the supply. The Uno reference is also connected here. The sensor breadboard is outside the motor-current path.'},
+ {id:'mimic-supply',label:'Independent regulated 5 V supply',why:'This classroom bench-supply representation has separate positive and negative output terminals. Select its current limit, cable gauge and protection using the combined stall-current ratings of the actual five servos. USB powers Uno logic separately.'},
+ {id:'mimic-calibration-button',label:'Momentary calibration button',why:'Press and release to store the open glove, then press and release with the glove curled. D2 is pulled up internally; pressing connects it to GND. All five readings must rise by at least 25 ADC counts before LIVE mode.'},
+];
