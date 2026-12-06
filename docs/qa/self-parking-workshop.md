@@ -117,7 +117,7 @@ Evidence:
 
 ## Required before public registration
 
-1. The full 56-step mechanical sequence now passes the sampled mesh-clearance, real UI journey and normal caster fitting checks below. Finish cover/part-image correspondence and studio lighting. Preserve the stated sampling and nominal teaching-hardware limits.
+1. The full 56-step mechanical sequence now passes the sampled mesh-clearance, real UI journey and normal caster fitting checks below. Finish cover/part-image correspondence; local studio reflections are now implemented and checked below. Preserve the stated sampling and nominal teaching-hardware limits.
 2. Connector, cable and USB admission is now connected in the private guided journey below. Ordered two-tail installation and both installation/practice housing sweeps are verified. Preserve the stated sampled-jacket and prepared-joint limits. Do not imply an open STBY pin is automatically safe: the retained driver board has a pull-up.
 3. The private unified journey and atomic checkpoint flow below now join all 56 mechanical and 55 harness steps, USB fitting, programming and the working demo. Individual practice remains separate from full-build completion.
 4. The virtual programming/calibration/trial lesson now includes the isolated, animated computer USB handoff below and retains full-build admission. It does not program physical hardware. Preserve the documented early-Start and missing-echo limitations when integrating the public guide.
@@ -252,3 +252,11 @@ Evidence on the final geometry:
 Mechanical approach/access and full-build interaction checks are now available on the revised kit. Studio lighting/detail review, cover/component-image correspondence and alignment of all five public guide stages still precede public sixth-route/navigation verification and registration. This remains **private, not workshop 107**. Inventory is unchanged: **150 published guides / 106 registered workshops**, with **44 Phase 1 workshops and 61 Phase 2 guides/workshops pending**.
 
 Production Vite build passes in 32.86 s (`/tmp/parking-mechanical-production-build.log`); `dist` is refreshed for the currently published application. The existing large-chunk warning remains. Final focused TypeScript passes (`/tmp/parking-mechanical-release-types.log`), and the inventory audit still passes at 150 guides / 106 workshops. The private parking fixture remains excluded from public registration.
+
+## Local studio reflections — 6 December 2026
+
+`ParkingStudioLighting.tsx` supplies the private parking scene and its isolated computer handoff with a locally generated RoomEnvironment/PMREM. No HDR URL or remote asset is used. The neutral studio reflections make the metal fasteners legible while a restrained lavender fill retains the application theme. The original scene background, geometry, camera controls, labels, source gating and physical controller are unchanged. Environment textures are disposed and the previous scene environment/intensity restored when the scene unmounts.
+
+Focused strict TypeScript passes. `inspect-parking-caster-motion.cjs` passes at 1300 px and 390 px with the new environment: actual nut motion and rotation, above-fork clearance, pause/reverse/reload, recessed chassis topology, no browser errors or horizontal overflow. Both new screenshots were visually inspected. This verifies the revised inspection view; it does not complete public cover matching, guide alignment or registration.
+
+The isolated computer handoff also passes at 1300 px and 390 px with the studio environment: all 11 real UI actions, pause/resume, close/reopen without false load admission, four actual USB face contacts, six actual surface selections/highlights per width, final return-to-bank and calibration admission. Both handoff screenshots were visually inspected; there are no browser errors or horizontal overflow. Native browsers closed normally. Vite production build passes in 38.01 s and refreshes `dist`. Inventory audit remains 150 guides / 106 registered workshops, 44 Phase 1 and 61 Phase 2 pending.
