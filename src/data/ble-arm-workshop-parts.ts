@@ -1,3 +1,4 @@
+import {bleArmPowerParts} from './ble-arm-power';
 import {bleArmUsbParts} from './ble-arm-usb';
 import {bleArmLogicParts} from './ble-arm-logic-harness';
 import {raArmParts,raArmJoints} from './rover-arm-mechanics';
@@ -16,10 +17,10 @@ const pinRole:Record<string,string>={
  SDA:'A duplicate of A4/SDA, not a second independent I²C bus.',SCL:'A duplicate of A5/SCL, not a second independent I²C bus.',RESET:'Restarts the sketch. Setup initializes the six PWM channels FULL OFF and waits for H.',
  };
 export const bleArmWorkshopParts=[
- ...bleArmLogicParts,...bleArmUsbParts,
+ ...bleArmLogicParts,...bleArmUsbParts,...bleArmPowerParts,
  {id:'ble-arm-host-support',label:'Computer support platform',description:'The low insulating platform supports the computer feet at the same bench height as the arm fixture. The USB lead runs outside the fixture and does not feed the servo motors.'},
  {id:'ble-arm-logic-tie',label:'Five-hole logic supply and return ties',description:'Only the five contacts in each marked outer bank are internally connected. The left marked strip distributes Uno 5 V; the right marked strip distributes logic ground and grounds CTS. Other columns are separate. Servo current stays outside this board.'},
- ...raArmParts(),...raArmJoints.flatMap(j=>raServoParts('ra-arm-'+j.id+'-servo',j.label)),...raArmAnchorParts,...raPcaParts(),
+ ...raArmParts(),...raArmJoints.flatMap(j=>raServoParts('ra-arm-'+j.id+'-servo',j.label)),...raArmAnchorParts,...raPcaParts().map(p=>({...p,description:p.id==='ra-pca-logic-oe'?'Leave OE unwired in this guide. The authored breakout holds it low; the sketch arms with H and the channel FULL OFF registers, rather than switching this pin.':p.id==='ra-pca-terminal'||p.id==='ra-pca-terminal-positive'||p.id==='ra-pca-terminal-return'||p.id==='ra-pca-logic-vplus'?'Unused actuator-supply connection in this build. Motor current uses the separate lever-splice distribution and bypasses the PCA V+ rail. Leave this terminal/header unwired.':/^ra-pca-ch-\d+-(power|ground)$/.test(p.id)?'Unused in this build. The servo power and return conductors go to the external splice distribution. Only the channel signal pin connects to the pulse lead.':p.id.startsWith('ra-pca-header-')?'Only channels 0–5 signal pins are used. Servo power and return bypass this three-row header and use the external distribution. Leave other contacts unwired.':p.id==='ra-pca-capacitor'?'This capacitor is across the unused PCA actuator V+ rail. It is not connected to the external servo distribution in this build.':p.description})),
  ...(['uno','pca','radio'] as const).flatMap(board=>['spacers','fasteners','nuts'].map(kind=>({id:`ble-arm-${board}-${kind}`,label:({uno:'Uno',pca:'PWM driver',radio:'Bluefruit'})[board]+' · '+kind,description:kind==='spacers'?(board==='radio'?'Two':'Four')+' hollow insulating spacers support this PCB at its mounting bores. The underside solder joints clear the fixture.':kind==='fasteners'?'Screws and spreader washers pass through the actual board holes and the hollow spacers. They retain the board without clamping a socket.':'The underside nuts retain the screws below the drilled fixture. The raised feet leave clearance beneath them.'}))),
  {id:'ble-arm-benchplate',label:'Drilled insulating workbench fixture',description:'The six-servo arm, Uno, Bluefruit and PCA9685 share a drilled fixture. Board holes align with the insulating spacers; four separate anchors secure the arm base. Raised feet leave room for the underside nuts.'},
  ...[

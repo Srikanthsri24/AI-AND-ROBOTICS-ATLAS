@@ -1,4 +1,4 @@
-import {memo,useMemo,useRef,useLayoutEffect} from 'react';import {useFrame,useThree} from '@react-three/fiber';import {Mesh,Path,Shape,Vector3,type TubeGeometry} from 'three';
+import {memo,useMemo,useRef,useLayoutEffect} from 'react';import TerminalLabels from './BleArmTerminalLabels';import {Mesh,Path,Shape,Vector3,type TubeGeometry} from 'three';
 import {bleArmLogicWires,bleArmLogicCurve,bleArmTerminalPose,bleArmTieAt,type BleArmLogicFit} from '../data/ble-arm-logic-harness';
 import MiniBoard from './BluetoothMiniBreadboard';import {rewriteCubeSatTube} from './cubesat-tube-motion';
 const socketOptions={depth:11.5,bevelEnabled:false};
@@ -13,9 +13,4 @@ const Lead=memo(function Lead({index,offset,selected,choose}:{index:number;offse
  </group>;
 });
 export default function BleArmLogicHarness({fit,selected,choose}:{fit:BleArmLogicFit;selected:string;choose:(id:string)=>void}){return <><group name="ble-arm-logic-tie" userData={{partId:'ble-arm-logic-tie'}} position={[...bleArmTieAt]} scale={50} onClick={e=>{e.stopPropagation();choose('ble-arm-logic-tie');}}><MiniBoard selected={selected==='ble-arm-logic-tie'} flatBase cpuGlyphs/></group>{bleArmLogicWires.map((w,i)=><Lead key={w.id} index={i} offset={fit[w.id]} {...{selected,choose}}/>)}</>;}
-function EndLabel({index,end,fit}:{index:number;end:0|1;fit:BleArmLogicFit}){
- const s=useThree(),point=useMemo(()=>new Vector3(),[]),node=useMemo(()=>{const n=document.createElement('div');n.className='ba-end-label';n.dataset.baEnd=String(end);n.appendChild(document.createElement('span'));return n;},[end]),wire=bleArmLogicWires[index];
- useLayoutEffect(()=>{s.gl.domElement.parentElement?.appendChild(node);return()=>node.remove();},[node,s.gl]);useLayoutEffect(()=>{node.firstElementChild!.textContent=(end?'To · ':'From · ')+wire.ends[end].label;},[node,index,end]);
- useFrame(()=>{const at=bleArmTerminalPose(wire.ends[end],fit[wire.id][end]).at;point.set(...at).project(s.camera);const visible=Math.abs(point.x)<.98&&Math.abs(point.y)<.98&&point.z>=-1&&point.z<=1;node.style.display=visible?'block':'none';if(!visible)return;const x=(point.x+1)*s.size.width/2,y=(1-point.y)*s.size.height/2,span=node.firstElementChild as HTMLElement;span.style.maxWidth=(s.size.width-16)+'px';const half=span.offsetWidth/2+8,dx=Math.max(half,Math.min(s.size.width-half,x))-x,below=end===1?y<s.size.height-60:y<60;node.style.transform=`translate(${x}px,${y}px)`;span.style.left=dx+'px';span.style.top=below?'14px':'-14px';span.style.transform=below?'translate(-50%,0)':'translate(-50%,-100%)';});return null;
-}
-export function BleArmLogicLabels({fit,selected}:{fit:BleArmLogicFit;selected:string}){const i=bleArmLogicWires.findIndex(w=>selected==='ble-arm-wire-'+w.id||selected.startsWith('ble-arm-wire-'+w.id+'-end-'));return i<0?null:<><EndLabel index={i} end={0} fit={fit}/><EndLabel index={i} end={1} fit={fit}/></>;}
+export function BleArmLogicLabels({fit,selected}:{fit:BleArmLogicFit;selected:string}){const wire=bleArmLogicWires.find(w=>selected==='ble-arm-wire-'+w.id||selected.startsWith('ble-arm-wire-'+w.id+'-end-'));return wire?<TerminalLabels kind="" points={wire.ends.map((t,end)=>new Vector3(...bleArmTerminalPose(t,fit[wire.id][end]).at))} text={wire.ends.map((t,end)=>(end?'To · ':'From · ')+t.label)}/>:null;}
