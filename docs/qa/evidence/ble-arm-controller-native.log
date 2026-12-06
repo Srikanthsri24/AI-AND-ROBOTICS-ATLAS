@@ -1,0 +1,39 @@
+Source-driven unloaded check and powered-off record PASS 1300 0
+Source-driven unloaded check and powered-off record PASS 1300 1
+Source-driven unloaded check and powered-off record PASS 1300 2
+Source-driven unloaded check and powered-off record PASS 1300 3
+Source-driven unloaded check and powered-off record PASS 1300 4
+Source-driven unloaded check and powered-off record PASS 1300 5
+Read-only step review, actual overview framing and final part metadata PASS 1300
+Ordered real mechanism fittings and paused actual-part motion PASS 1300 43
+Actual open PCB bores, solid controls and underside clearance PASS 1300 uno {"holes":4,"underside":2.0999999999999996}
+Actual underside nut animation visible PASS 1300 uno
+Actual retained stack, PCB click/highlight/description and read-only review PASS 1300 uno
+Actual open PCB bores, solid controls and underside clearance PASS 1300 pca {"holes":4,"underside":1.7000001907348636}
+Actual underside nut animation visible PASS 1300 pca
+Actual retained stack, PCB click/highlight/description and read-only review PASS 1300 pca
+Actual open PCB bores, solid controls and underside clearance PASS 1300 radio {"holes":2,"underside":2.2}
+Actual underside nut animation visible PASS 1300 radio
+Actual retained stack, PCB click/highlight/description and read-only review PASS 1300 radio
+All twelve controller fittings completed with both sources off PASS 1300
+Actual part click/highlight/description PASS 1300 ra-arm-grip-servo-body
+Source-driven unloaded check and powered-off record PASS 390 0
+Source-driven unloaded check and powered-off record PASS 390 1
+Source-driven unloaded check and powered-off record PASS 390 2
+Source-driven unloaded check and powered-off record PASS 390 3
+Source-driven unloaded check and powered-off record PASS 390 4
+Source-driven unloaded check and powered-off record PASS 390 5
+Read-only step review, actual overview framing and final part metadata PASS 390
+Ordered real mechanism fittings and paused actual-part motion PASS 390 43
+Actual open PCB bores, solid controls and underside clearance PASS 390 uno {"holes":4,"underside":2.0999999999999996}
+Actual underside nut animation visible PASS 390 uno
+Actual retained stack, PCB click/highlight/description and read-only review PASS 390 uno
+Actual open PCB bores, solid controls and underside clearance PASS 390 pca {"holes":4,"underside":1.7000001907348636}
+Actual underside nut animation visible PASS 390 pca
+Actual retained stack, PCB click/highlight/description and read-only review PASS 390 pca
+Actual open PCB bores, solid controls and underside clearance PASS 390 radio {"holes":2,"underside":2.2}
+Actual underside nut animation visible PASS 390 radio
+Actual retained stack, PCB click/highlight/description and read-only review PASS 390 radio
+All twelve controller fittings completed with both sources off PASS 390
+Actual part click/highlight/description PASS 390 ra-arm-grip-servo-body
+Assembly flow native browser closed

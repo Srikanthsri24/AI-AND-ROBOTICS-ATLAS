@@ -3560,3 +3560,7 @@ The source-driven core now has an interactive 3D service-jig/calibration screen 
 Both desktop and phone native journeys complete all six checks and43 fittings, verify actual paused part movement, real triangle selections, overview framing and unchanged progress during review. A separate phone test measures actual shaft rotation while inline commands remain on screen. All12 core tests and strict focused TypeScript pass; browsers closed cleanly and captures were reviewed. See `docs/qa/ble-arm-workshop.md` and `docs/qa/evidence/ble-arm-assembly-*`.
 
 Next complete controller mounting and final wiring, then operating/contact-transfer and full-guide/public route/back/persistence gates. This remains private and unregistered. Counts stay108/150 workshops,42 Phase1 remaining and61 Phase2 guides pending. The full211-guide goal stays active.
+
+### 7 December 2026 — private Bluetooth-arm controller assembly
+
+Added and verified12 ordered real controller fittings after the six calibration checks and43 mechanical steps. Unique actual Uno/PCA/Bluefruit board geometry uses4/4/2 real mounting holes, with retained hardware, underside camera animations and clickable explanatory surfaces. Strict TypeScript,17 core tests and full native desktop/phone flows pass; evidence in `docs/qa/ble-arm-workshop.md`. Published remains108/150 workshops; directory64 is private pending guided final wiring, operation/contact trial, guide images and public routing/persistence gates. Phase2 remains61 guides.

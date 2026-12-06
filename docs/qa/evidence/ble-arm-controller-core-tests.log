@@ -1,0 +1,25 @@
+✔ empty flow cannot skip calibration or prepopulate a mechanical fitting (5.552586ms)
+✔ six source-driven checks unlock ordered real-part fitting and partial animation (54.319779ms)
+✔ invalid intervals and duplicate fits cannot alter the flow (33.970162ms)
+✔ board stage starts empty and cannot bypass mechanical assembly (5.453246ms)
+✔ mounts use four Uno holes, four driver holes and the two real radio holes (0.825878ms)
+✔ ordered source-checked build animates all twelve controller fittings before becoming ready (62.46404ms)
+✔ powered, duplicate and active controller fittings are rejected (32.058687ms)
+✔ invalid intervals, unknown fits and future hardware stay unready (32.627324ms)
+✔ service jig starts unpowered with no calibration or completed assembly evidence (5.33251ms)
+✔ only the selected unloaded channel receives a real output (33.282818ms)
+✔ all six channels use H and their own lowercase/uppercase source jog commands (50.44483ms)
+✔ power order, channel changes and pending requests are guarded (0.721671ms)
+✔ observations require actual delivered pulse, settled pose and single-servo isolation (6.295921ms)
+✔ recording requires all three observations, both sources off and an unloaded horn (9.231819ms)
+✔ a new power cycle clears stale observations and six results remain separate from mechanical completion (43.463742ms)
+✔ a verified unloaded result unlocks the real horn fitting without skipping preceding hardware (5.72113ms)
+✔ a service jig with another connected servo or failed driver cannot supply calibration evidence (6.406803ms)
+ℹ tests 17
+ℹ suites 0
+ℹ pass 17
+ℹ fail 0
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 2119.05673
