@@ -64,3 +64,23 @@ export const mimicElectricalParts=[
  {id:'mimic-supply',label:'Independent regulated 5 V supply',why:'This classroom bench-supply representation has separate positive and negative output terminals. Select its current limit, cable gauge and protection using the combined stall-current ratings of the actual five servos. USB powers Uno logic separately.'},
  {id:'mimic-calibration-button',label:'Momentary calibration button',why:'Press and release to store the open glove, then press and release with the glove curled. D2 is pulled up internally; pressing connects it to GND. All five readings must rise by at least 25 ADC counts before LIVE mode.'},
 ];
+export function mimicWireTerminalLabels(id:string):[string,string]|null{
+ const match=id.match(/^mimic-wire-(flex-ground|flex|adc|servo-signal|servo-power|servo-ground)-(\d)$/);
+ if(match){const i=Number(match[2]),digit=mimicDigitGeometry[i]?.name;if(!digit)return null;return({
+  flex:[digit+' flex lead',digit+' divider junction'],
+  'flex-ground':[digit+' return lead','Logic GND rail'],
+  adc:[digit+' divider junction','Uno A'+i],
+  'servo-signal':['Uno D'+mimicServoPins[i],digit+' servo SIG'],
+  'servo-power':['Servo +5 V block',digit+' servo V+'],
+  'servo-ground':['Servo GND block',digit+' servo GND'],
+ } as Record<string,[string,string]>)[match[1]];}
+ return({
+  'mimic-wire-logic-five':['Uno 5 V (USB logic)','Sensor +5 V rail'],
+  'mimic-wire-logic-ground':['Uno GND-P1','Sensor GND rail'],
+  'mimic-wire-common-ground':['Uno GND-P2','Servo GND reference'],
+  'mimic-wire-supply-five':['Supply +5 V output','Servo +5 V input'],
+  'mimic-wire-supply-ground':['Supply negative output','Servo GND input'],
+  'mimic-wire-calibrate':['Uno D2','Calibrate switch input'],
+  'mimic-wire-calibrate-ground':['Uno GND-D','Calibrate switch return'],
+ } as Record<string,[string,string]>)[id]??null;
+}

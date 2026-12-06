@@ -1,0 +1,6 @@
+import {useLayoutEffect} from 'react';import {useThree} from '@react-three/fiber';import {PMREMGenerator} from 'three';import {RoomEnvironment} from 'three/addons/environments/RoomEnvironment.js';
+/** Local environment, one bounded shadow map; no external image requests. */
+export default function MimicStudioLighting(){
+ const {gl,scene}=useThree();useLayoutEffect(()=>{const previous=scene.environment,intensity=scene.environmentIntensity,room=new RoomEnvironment(),pmrem=new PMREMGenerator(gl),target=pmrem.fromScene(room,.05);scene.environment=target.texture;scene.environmentIntensity=.6;room.dispose();pmrem.dispose();return()=>{scene.environment=previous;scene.environmentIntensity=intensity;target.dispose();};},[gl,scene]);
+ return <><hemisphereLight args={['#f0f3ff','#3e4354',.9]}/><directionalLight position={[-250,650,250]} intensity={1.8} color="#fff3e3" castShadow shadow-mapSize-width={1024} shadow-mapSize-height={1024} shadow-camera-left={-370} shadow-camera-right={370} shadow-camera-top={370} shadow-camera-bottom={-370} shadow-camera-near={50} shadow-camera-far={1500} shadow-bias={-.0002} shadow-normalBias={.35}/><directionalLight position={[450,300,-200]} intensity={.65} color="#d7d5ff"/></>;
+}

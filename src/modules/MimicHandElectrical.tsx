@@ -1,5 +1,6 @@
 import {useMemo,useEffect} from 'react';
 import {Quaternion,Vector3,TubeGeometry} from 'three';
+import {MimicMaterial} from './MimicWorkshopMaterials';
 import {mimicCableCurve} from '../data/mimic-cable-curve';
 import {mimicWires,mimicDividerX,mimicBusContact,mimicSupplyContact,mimicButtonContacts,mimicFlexContact,mimicBreadboardZ,mimicUsbBFace,mimicUsbRoute} from '../data/mimic-hand-electrical';
 import type {MimicPoint} from '../data/mimic-hand-mechanics';
@@ -14,7 +15,7 @@ function Path({points,r,color}:{points:MimicPoint[];r:number;color:string}){
  const coordinateKey=points.flat().join(',');
  const geometry=useMemo(()=>{const curve=mimicCableCurve(points,Math.max(1,r*4));return new TubeGeometry(curve,Math.min(512,Math.max(48,Math.ceil(curve.getLength()/2))),r,10,false);},[coordinateKey,r]);
  useEffect(()=>()=>geometry.dispose(),[geometry]);
- return <mesh geometry={geometry} castShadow><meshStandardMaterial color={color} roughness={.58}/></mesh>;
+ return <mesh geometry={geometry} castShadow><MimicMaterial surface="cable" color={color}/></mesh>;
 }
 function Screw({at,color}:{at:MimicPoint;color:string}){return <group position={at}><mesh><cylinderGeometry args={[2.2,2.2,1,20]}/><meshStandardMaterial color={color} metalness={.7} roughness={.35}/></mesh><Solid at={[0,.53,0]} size={[3.1,.15,.45]} color="#384252"/></group>;}
 export default function MimicHandElectrical({selected,choose,pressed}:Props){
