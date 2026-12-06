@@ -117,3 +117,14 @@ test('outward connector frames stay right handed and factory centre wires keep t
   const c=h.bleArmCouplers[ch];assert(Math.abs(c.axis.dot(c.rowAxis))<1e-10);assert(Math.abs(c.axis.dot(c.up))<1e-10);
  }
 });
+test('moving retainers constrain each conductor through its own bore without sharing row paths',()=>{
+ const {bleArmCalibration:cal}=require('../src/data/ble-arm-bench.ts');
+ for(const r of h.bleArmMovingRetainers)for(const angles of [neutral,cal.map(c=>c.minAngle),cal.map(c=>c.maxAngle)])for(const row of h.bleArmHarnessRows)for(const male of[0,6,12]){
+  const world=h.bleArmServoFrames(angles)[r.channel].clone().multiply(h.bleArmRetainerLocalFrame(r.channel)),inverse=world.clone().invert(),route=h.bleArmExtensionBuilder(r.channel,row.id,angles,male,0)(40).curves[0],segments=route.curves;
+  assert.equal(segments.length,3);assert(segments[0].getPoint(0).distanceTo(h.bleArmCouplerPoint(r.channel,'male',male,row.id,angles))<1e-7);
+  const pose=h.bleArmRetainerPose(r.channel,row.id,angles);assert(segments[0].getPoint(1).distanceTo(pose.before)<1e-7);assert(segments[1].getPoint(0).distanceTo(pose.before)<1e-7);assert(segments[1].getPoint(1).distanceTo(pose.after)<1e-7);assert(segments[2].getPoint(0).distanceTo(pose.after)<1e-7);
+  for(const t of[0,.25,.5,.75,1]){const p=segments[1].getPoint(t).applyMatrix4(inverse);assert(Math.abs(p.x-(-6+12*t))<1e-7);assert(Math.abs(p.y)<1e-7);assert(Math.abs(p.z-row.row*2.54)<1e-7);}
+ }
+ for(const ch of[-1,6,NaN])assert.throws(()=>h.bleArmRetainerPose(ch,'power',neutral),RangeError);
+ assert.throws(()=>h.bleArmRetainerLocalFrame(0),RangeError);
+});
