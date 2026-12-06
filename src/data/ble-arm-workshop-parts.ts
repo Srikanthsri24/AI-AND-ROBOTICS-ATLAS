@@ -1,3 +1,4 @@
+import {bleArmCouplers,bleArmHarnessRows} from './ble-arm-harness';
 import {bleArmPowerParts} from './ble-arm-power';
 import {bleArmUsbParts} from './ble-arm-usb';
 import {bleArmLogicParts} from './ble-arm-logic-harness';
@@ -17,6 +18,10 @@ const pinRole:Record<string,string>={
  SDA:'A duplicate of A4/SDA, not a second independent I²C bus.',SCL:'A duplicate of A5/SCL, not a second independent I²C bus.',RESET:'Restarts the sketch. Setup initializes the six PWM channels FULL OFF and waits for H.',
  };
 export const bleArmWorkshopParts=[
+ ...bleArmCouplers.flatMap(c=>[
+  ...bleArmHarnessRows.map(r=>({id:`ble-arm-servo-${c.channel}-${r.id}-factory`,label:c.label+' · '+r.label+' factory lead',description:(r.id==='ground'?'Returns motor current to the brown contact.':r.id==='power'?'Carries the separate motor supply to the red contact.':'Carries the channel pulse command to the orange contact.')+' This individual insulated conductor leaves the actual servo strain relief and meets its own female contact. The service loop follows the fixed case, not its rotating output shaft. Extension wiring and full moving-clearance verification are still in progress.'})),
+  {id:`ble-arm-servo-${c.channel}-factory-socket`,label:c.label+' · three-way female servo socket',description:'Three separate open cavities contain paired metal contact leaves. Brown is return, red is motor supply and orange is pulse command. This socket belongs to the factory lead and follows the servo case. Its matching extension plug and independent seating animation are still in progress; the visible factory socket alone does not prove a live connection.'}
+ ]),
  ...bleArmLogicParts,...bleArmUsbParts,...bleArmPowerParts,
  {id:'ble-arm-host-support',label:'Computer support platform',description:'The low insulating platform supports the computer feet at the same bench height as the arm fixture. The USB lead runs outside the fixture and does not feed the servo motors.'},
  {id:'ble-arm-logic-tie',label:'Five-hole logic supply and return ties',description:'Only the five contacts in each marked outer bank are internally connected. The left marked strip distributes Uno 5 V; the right marked strip distributes logic ground and grounds CTS. Other columns are separate. Servo current stays outside this board.'},
