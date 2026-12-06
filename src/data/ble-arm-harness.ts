@@ -97,6 +97,12 @@ export const bleArmMovingRetainers=[
  {channel:3,at:new Vector3(65,184,-35.4)},
  {channel:4,at:new Vector3(0,-65,164)},
 ];
+/** The renderer and clearance audit use the same case-relative support rods. */
+export function bleArmRetainerSupportPoints(ch:number){
+ checkChannel(ch);const r=bleArmMovingRetainers.find(r=>r.channel===ch);if(!r)throw new RangeError('This channel has no moving retainer');const top=r.at.clone().addScaledVector(bleArmCouplers[ch].up,4),start=new Vector3(45,-17.8,-13.5);
+ // Keep the pitch support outside the factory lead's approach to its coil.
+ return ch===3?[start,new Vector3(45,-17.8,20),new Vector3(90,-17.8,20),new Vector3(90,r.at.y,20),new Vector3(90,r.at.y,r.at.z),top]:[start,new Vector3(90,-17.8,-13.5),new Vector3(90,-17.8,r.at.z),new Vector3(90,top.y,r.at.z),top];
+}
 export function bleArmRetainerLocalFrame(ch:number){checkChannel(ch);const r=bleArmMovingRetainers.find(r=>r.channel===ch);if(!r)throw new RangeError('This channel has no moving retainer');const c=bleArmCouplers[ch];return new Matrix4().makeBasis(c.axis,c.up,c.rowAxis).setPosition(r.at);}
 export function bleArmRetainerPose(ch:number,row:HarnessRow,a:readonly number[]){checkChannel(ch);const n=bleArmHarnessRows[rowIndex(row)].row,m=bleArmServoFrames(a)[ch].clone().multiply(bleArmRetainerLocalFrame(ch));return{before:new Vector3(-6,0,n*2.54).applyMatrix4(m),after:new Vector3(6,0,n*2.54).applyMatrix4(m)};}
 class ParallelOffset extends Curve<Vector3>{constructor(readonly centre:Curve<Vector3>,readonly normal:Vector3,readonly offset:number){super();this.arcLengthDivisions=512;}getPoint(t:number,target=new Vector3()){return this.centre.getPointAt(t,target).addScaledVector(this.normal,this.offset);}}

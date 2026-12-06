@@ -21,3 +21,8 @@ test('roll/gripper regression checks complete interpolated wire routes at grid p
  const angles=cal.map((c,i)=>i<5?c.minAngle+(c.maxAngle-c.minAngle)*(Math.floor(194/3**i)%3)/2:c.minAngle);
  const result=check(angles);assert.deepEqual(result.fail,[]);assert(result.min>=1.05);
 });
+test('pitch support detour clears the neutral factory loom and moving extensions',()=>{
+ const {check}=require('../scripts/check-ble-arm-support-clearance.cjs');
+ const result=check([0,-.3,-.7,.35,0,.25]);
+ assert.deepEqual(result.fail,[]);assert(result.min>=1.65);
+});
