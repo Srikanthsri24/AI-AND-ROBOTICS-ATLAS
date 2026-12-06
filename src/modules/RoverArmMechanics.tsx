@@ -2,7 +2,7 @@ import{raArmAnchors}from'../data/rover-arm-anchors';
 import {memo,useMemo,useLayoutEffect,useRef,type ReactNode} from 'react';
 import type {ThreeEvent} from '@react-three/fiber';
 import {Shape,Path,Mesh,type Group} from 'three';
-import{raGripPinion,raGripTooth,raGripToothX,raGripRackZ}from'../data/rover-arm-gripper';
+import{raGrip,raGripFinger,raGripPinion,raGripTooth,raGripToothX,raGripRackZ}from'../data/rover-arm-gripper';
 import{raArmAssemblyPart,type RaArmAssembly}from'../data/rover-arm-assembly';
 import{floodVisible}from'../data/flood-surface';
 import Servo from './RoverArmServoParts';
@@ -37,9 +37,9 @@ function RoverArmMechanics({selected,choose,angles=raArmNeutral,assembly}:Props)
  const servo=(joint:string,angle:number)=>{const id=`ra-arm-${joint}-servo`,body=fit(id),horn=fit(id+'-horn');return <><group visible={body.visible} position={[0,lift(body.progress),0]}><Servo prefix={id} selected={selected} choose={choose} angle={angle} hornFit={horn.visible?horn.progress:0} leadVisible={false}/></group>{cradle(joint)}</>;};
  const flatLink=(joint:string,shape:Shape,length:number)=>{const id=`ra-arm-${joint}-link`,back=(joint==='pitch'?0:D.jointStack)-16.6;return tag(id,<><mesh position={[0,0,3.6]}><extrudeGeometry args={[shape,plateOptions]}/><meshStandardMaterial {...mat(id)}/></mesh>{box(id,[0,length-14.3,(back+7)/2],[25,2.4,7-back])}{[[7.2,0],[-7.2,0],[0,7.2],[0,-7.2]].map(([x,y],i)=><group key={i} position={[x,y,3.6]} rotation={[Math.PI/2,0,0]}><mesh><cylinderGeometry args={[1.3,1.3,8,16]}/><meshStandardMaterial {...mat(id,'#aab4bd')}/></mesh><mesh position={[0,3.8,0]}><cylinderGeometry args={[2.3,2.3,1.5,6]}/><meshStandardMaterial {...mat(id,'#b3bdc6')}/></mesh></group>)}</>);};
  const horizontalHorn=(id:string,shape:Shape)=><><mesh position={[0,3.6,0]} rotation={[-Math.PI/2,0,0]}><extrudeGeometry args={[shape,plateOptions]}/><meshStandardMaterial {...mat(id)}/></mesh>{[[7.2,0],[-7.2,0],[0,7.2],[0,-7.2]].map(([x,z],i)=><group key={i} position={[x,3,z]}><mesh><cylinderGeometry args={[1.3,1.3,8,16]}/><meshStandardMaterial {...mat(id,'#aab4bd')}/></mesh><mesh position={[0,3.75,0]}><cylinderGeometry args={[2.3,2.3,1.5,6]}/><meshStandardMaterial {...mat(id,'#b3bdc6')}/></mesh></group>)}</>;
- const finger=(side:-1|1)=>{const id=`ra-arm-${side<0?'left':'right'}-finger`,gap=24-7.6*a(5),z=-side*raGripRackZ;return <group position={[side*gap,0,z]} name={id+'-slide'}>{tag(id,<>
+ const finger=(side:-1|1)=>{const id=`ra-arm-${side<0?'left':'right'}-finger`,gap=raGripFinger.openGap-raGrip.radius*a(5),z=-side*raGripRackZ;return <group position={[side*gap,0,z]} name={id+'-slide'}>{tag(id,<>
  {box(id,[side*-13,0,0],[34,5,4])}{raGripToothX(side).map((x,n)=><mesh key={n} position={[x,-2.5,-z]} rotation={[-Math.PI/2,0,0]}><extrudeGeometry args={[side<0?s.leftTooth:s.rightTooth,rackOptions]}/><meshStandardMaterial {...mat(id)}/></mesh>)}
- {box(id,[0,10,0],[5,20,4])}{box(id,[0,19,-z/2],[5,5,Math.abs(z)+5])}{box(id,[0,41,-z],[5,44,10])}{box(id,[-side*3.2,55,-z],[1.4,13,10],'#625580',.03)}
+ {box(id,[0,10,0],[5,20,4])}{box(id,[0,19,-z/2],[5,5,Math.abs(z)+5])}{box(id,[0,41,-z],[5,44,10])}{box(id,[-side*raGripFinger.padInset,raGripFinger.padLocalY,-z],[raGripFinger.padThickness,raGripFinger.padHeight,raGripFinger.padDepth],'#625580',.03)}
  </>)}</group>;};
  return <group ref={root} name="ra-arm-mechanics" userData={{units:'mm',authoredTeachingGeometry:true}}>
  {tag('ra-arm-baseplate',<><mesh rotation={[-Math.PI/2,0,0]}><extrudeGeometry args={[s.base,baseOptions]}/><meshStandardMaterial {...mat('ra-arm-baseplate','#373c47')}/></mesh>{[-18,39].flatMap(x=>[-13,13].map(z=><group key={x+':'+z}>{box('ra-arm-baseplate',[x,17,z],[3,24,3])}</group>))}</>)}
@@ -60,7 +60,7 @@ function RoverArmMechanics({selected,choose,angles=raArmNeutral,assembly}:Props)
  <group position={[0,D.palm,0]}>{servo('grip',a(5))}
  {tag('ra-arm-palm',<><mesh position={[0,4.8,0]} rotation={[-Math.PI/2,0,0]}><extrudeGeometry args={[s.palm,plateOptions]}/><meshStandardMaterial {...mat('ra-arm-palm')}/></mesh>{[-21.7,42.7].map(x=>box('ra-arm-palm',[x,-6,0],[2.4,24,28]))}{[-1,1].map(side=><group key={side}>{box('ra-arm-palm',[0,11,side*15],[70,8,2.4])}{[-22.5,22.5].map(x=><group key={x}>{box('ra-arm-palm',[x,11,side*5],[25,8,2.4])}</group>)}</group>)}</>)}
  <group rotation={[0,a(5),0]}>{tag('ra-arm-pinion',<><mesh position={[0,8,0]} rotation={[-Math.PI/2,0,0]}><extrudeGeometry args={[s.pinion,plateOptions]}/><meshStandardMaterial {...mat('ra-arm-pinion','#9cabb9')}/></mesh><mesh position={[0,3.6,0]} rotation={[-Math.PI/2,0,0]}><extrudeGeometry args={[s.hub,hubOptions]}/><meshStandardMaterial {...mat('ra-arm-pinion','#9cabb9')}/></mesh></>)}</group>
- <group position={[0,10.5,0]}>{finger(-1)}{finger(1)}</group>
+ <group position={[0,raGripFinger.rackLift,0]}>{finger(-1)}{finger(1)}</group>
  </group></group></group></group></group></group></group></group></group></group></group>
  </group>;
 }

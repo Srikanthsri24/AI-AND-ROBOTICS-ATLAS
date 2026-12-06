@@ -1,0 +1,41 @@
+✔ empty flow cannot skip calibration or prepopulate a mechanical fitting (10.165186ms)
+✔ six source-driven checks unlock ordered real-part fitting and partial animation (88.896793ms)
+✔ invalid intervals and duplicate fits cannot alter the flow (60.493522ms)
+✔ board stage starts empty and cannot bypass mechanical assembly (6.928927ms)
+✔ mounts use four Uno holes, four driver holes and the two real radio holes (0.527252ms)
+✔ ordered source-checked build animates all twelve controller fittings before becoming ready (88.939494ms)
+✔ powered, duplicate and active controller fittings are rejected (55.554789ms)
+✔ invalid intervals, unknown fits and future hardware stay unready (33.104142ms)
+✔ service jig starts unpowered with no calibration or completed assembly evidence (5.689953ms)
+✔ only the selected unloaded channel receives a real output (49.370369ms)
+✔ all six channels use H and their own lowercase/uppercase source jog commands (83.518467ms)
+✔ power order, channel changes and pending requests are guarded (1.320146ms)
+✔ observations require actual delivered pulse, settled pose and single-servo isolation (9.750653ms)
+✔ recording requires all three observations, both sources off and an unloaded horn (16.214865ms)
+✔ a new power cycle clears stale observations and six results remain separate from mechanical completion (61.140776ms)
+✔ a verified unloaded result unlocks the real horn fitting without skipping preceding hardware (7.811882ms)
+✔ a service jig with another connected servo or failed driver cannot supply calibration evidence (6.426178ms)
+✔ operating stage requires all real final connections and begins off, unarmed and unchecked (8.821963ms)
+✔ H and six source jog/return pairs require actual settled pulses and assembled poses on all channels (87.514227ms)
+✔ power sequence prevents USB removal under servo power and clears stale observations without resetting the held pose (7.510153ms)
+✔ a missing lead, wrong mode, unsettled joint or failed driver cannot be confirmed (13.795611ms)
+✔ disconnecting the phone does not fake completed motion checks or cancel source targets (14.91332ms)
+✔ transfer is gated by all operating checks and uses the rendered rack/pad reach (139.899122ms)
+✔ seven UART-driven stages actually grasp, carry and release the block before completing (148.692532ms)
+✔ a misplaced block cannot be attached or reported transferred by the storyboard (41.198111ms)
+✔ pause holds actual command clock and block pose; resuming completes without a reset (64.455011ms)
+✔ opening away from either cradle releases to gravity instead of snapping to the target (55.387452ms)
+✔ an incorrectly oriented block and an unpowered gripper do not create opposing-pad contact (30.008758ms)
+✔ final wiring starts disconnected and does not reuse the prewired service jig (4.341034ms)
+✔ seventy-six unique operations cover all real endpoints and close every lever (0.632588ms)
+✔ real source-checked assembly gates final wiring and all actual contacts finish disconnected from power (103.683805ms)
+✔ order, concurrent fitting, powered edits, unknown steps and invalid time are rejected (2.169804ms)
+✔ camera directions face actual connector entry sides instead of looking through their housings (3.828693ms)
+ℹ tests 33
+ℹ suites 0
+ℹ pass 33
+ℹ fail 0
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 2571.997034

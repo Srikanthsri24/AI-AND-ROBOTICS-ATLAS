@@ -1,0 +1,7 @@
+Actual rendered pad/foam faces meet; fork solids clear fingers; pause holds controller and block PASS 1300 {"leftDistance":0.000005666209275921239,"rightDistance":0.000005666209193811959,"actualGap":32.67798065036699,"foamWidth":32.677991982785464,"overlaps":[],"place":"held","position":[318.48557974355543,75.20270651160541,77.01658955749753]}
+Carried foam follows actual opposed pads across workspace PASS 1300 {"leftDistance":0.000005666209255275033,"rightDistance":0.000005666209269239617,"actualGap":32.67798065036696,"foamWidth":32.677991982785485,"overlaps":[],"place":"held","position":[269.1903036923472,119.70224443700529,-181.63686156106482]}
+Actual pickup, carry, supported release, empty-arm home, labels, direct selections and reset PASS 1300
+Actual rendered pad/foam faces meet; fork solids clear fingers; pause holds controller and block PASS 390 {"leftDistance":0.000005666209275921239,"rightDistance":0.000005666209193811959,"actualGap":32.67798065036699,"foamWidth":32.677991982785464,"overlaps":[],"place":"held","position":[318.48557974355543,75.20270651160541,77.01658955749753]}
+Carried foam follows actual opposed pads across workspace PASS 390 {"leftDistance":0.000005666209254938226,"rightDistance":0.00000566620926890281,"actualGap":32.67798065036696,"foamWidth":32.677991982785485,"overlaps":[],"place":"held","position":[269.0962911760266,119.70224443700529,-181.776112718472]}
+Actual pickup, carry, supported release, empty-arm home, labels, direct selections and reset PASS 390
+Transfer native browser closed

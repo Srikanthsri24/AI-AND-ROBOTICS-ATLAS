@@ -1,3 +1,4 @@
+import {bleArmOperatingChecks} from '../../src/data/ble-arm-operation';
 /** Private fixture: replay guarded source/assembly actions rather than synthesizing fitted state. */
 import {bleArmAssemblyInitial,bleArmAssemblyAct,type BleArmAssemblyAction} from '../../src/data/ble-arm-assembly-flow';
 import {raArmMechanicalFits} from '../../src/data/rover-arm-assembly';
@@ -15,3 +16,5 @@ export function preparedWiring(before:string|null=null,complete=false){let s=ble
  if(before||complete)for(const fit of bleArmWireFits){if(fit.id===before)break;act({type:'fit',id:fit.id});act({type:'advance',ms:1200});}
  return s;
 }
+
+export function preparedOperating(){let s=preparedWiring(null,true);const act=(a:BleArmAssemblyAction)=>{s=bleArmAssemblyAct(s,a);};act({type:'begin-operation'});act({type:'operating-power',source:'logic',on:true});act({type:'operating-power',source:'servo',on:true});act({type:'operating-connect',connected:true});for(const check of bleArmOperatingChecks){act({type:'operating-request',id:check.id});act({type:'advance',ms:1500});act({type:'operating-observe',id:check.id});}return s;}

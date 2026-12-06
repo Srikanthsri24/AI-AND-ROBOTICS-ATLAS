@@ -3,6 +3,7 @@ import{Shape,Path}from'three';
  * proportions; 20 teeth avoid the low-tooth-count undercut of the old sketch.
  * Reference: https://www.sdp-si.com/resources/elements-of-metric-gear-technology/index.php */
 export const raGrip={radius:7.6,teeth:20,module:.76,pressure:20*Math.PI/180,backlash:.025};
+export const raGripFinger={openGap:24,padInset:3.2,padThickness:1.4,padHeight:13,padDepth:10,rackLift:10.5,padLocalY:55} as const;
 export const raGripPitch=Math.PI*raGrip.module;
 export const raGripRoot=raGrip.radius+1.25*raGrip.module;
 export const raGripRackZ=raGripRoot+2;
