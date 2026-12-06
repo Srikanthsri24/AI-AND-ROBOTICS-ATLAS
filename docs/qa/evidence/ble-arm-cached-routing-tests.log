@@ -1,0 +1,31 @@
+✔ real FULL OFF startup needs H before delivered PWM can move the detailed arm (12.256774ms)
+✔ phone loss does not invent a stop; S discards pending travel but servo power remains independent (5.160412ms)
+✔ separate actuator loss holds only the visual pose; delivered registers and MCU continue, then re-power tracks (4.550982ms)
+✔ a failed boot remains halted after the board returns; a reboot and new H are required (0.797092ms)
+✔ settled visual channels hold exact targets while the gripper alone moves (12.009894ms)
+✔ servo cases follow upstream joints and exclude their own shaft rotation (3.926588ms)
+✔ six independent three-wire connections open only their own channel or conductor (2.308525ms)
+✔ servo splice levers cannot close on withdrawn wire; other physical guards remain active (1.643278ms)
+✔ factory wires preserve their own cut length and meet actual relief/connector axes (1421.210351ms)
+✔ all connector travel APIs reject invalid values before building geometry (0.931606ms)
+✔ bench outputs use the physical servo endpoints rather than virtual branches (146.766813ms)
+✔ prepared extensions reach all upstream joint-limit corner poses at both seating extremes (25129.791376ms)
+✔ rendered extension routes retain cut length, real plug/terminal joins and bored guide axes (1418.840347ms)
+✔ a missing servo endpoint holds that illustrated joint while another channel still moves (40.710021ms)
+✔ solved extensions preserve length and endpoints throughout sampled source-limit and interior poses (6742.815353ms)
+✔ outward connector frames stay right handed and factory centre wires keep their nominal 320 mm cut length (0.365482ms)
+✔ moving retainers constrain each conductor through its own bore without sharing row paths (1961.448095ms)
+✔ unobstructed slack preserves the exact authored curve (3.272264ms)
+✔ interpolated slack clears a crossing loom while keeping both approaches fixed (15.332055ms)
+✔ roll/gripper regression checks complete interpolated wire routes at grid pose 194 (978.308351ms)
+✔ pitch support detour clears the neutral factory loom and moving extensions (918.8474ms)
+✔ all-channel routes clear the known support crossings without moving their plug exits (4317.359745ms)
+✔ routing caches survive eviction and match isolated computations for neighboring plug states (3282.109027ms)
+ℹ tests 23
+ℹ suites 0
+ℹ pass 23
+ℹ fail 0
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 37936.871685

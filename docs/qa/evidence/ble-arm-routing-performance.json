@@ -1,0 +1,23 @@
+{
+  "scope": "CPU route preparation only; 18 complete extensions in each of six pose/fitting cases; not rendered FPS",
+  "beforeMs": [
+    661.009487,
+    569.0963569999999,
+    564.844722,
+    528.9947470000002,
+    514.1250609999997,
+    519.296773
+  ],
+  "afterMs": [
+    170.89137199999993,
+    184.11865699999998,
+    161.06990600000017,
+    151.79950599999984,
+    164.0598269999998,
+    167.94052299999998
+  ],
+  "speedup": 3.3577707812678463,
+  "sampledPointCount": 3996,
+  "maximumPointDifferenceMm": 4.451306187027733e-05,
+  "maximumLengthDifferenceMm": 8.153994349413551e-05
+}

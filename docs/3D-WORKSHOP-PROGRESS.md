@@ -3537,3 +3537,10 @@ Twelve harness tests and focused TypeScript pass. Desktop/phone native checks pa
 Shared compact roll-support geometry and all-channel approach/free-span routing now pass the combined243-pose wire/support grid: zero failing poses, compared with86 prior support failures. All17 harness/routing tests, focused strict TypeScript, six native joint-motion checks and16 desktop/phone support selections/highlights/labels pass; browsers closed cleanly. Prepared wire lengths, source behavior and joint ranges remain unchanged. See `docs/qa/ble-arm-workshop.md` and `docs/qa/evidence/ble-arm-all-channel-*`.
 
 This remains a private foundation checkpoint. Review planner performance and temporal/fitting/mechanism clearance, then finish calibrated assembly, matched images, contact-driven transfer and public-stage/persistence gates. No new published workshop is claimed: Phase1 remains108/150 with42 remaining, Phase2 remains61 pending. The full211-guide goal stays active.
+
+
+## Bluetooth arm routing performance — 7 December 2026 (private)
+
+Bounded shared obstacle caches and a safeguarded stored-loop solver reduce the six-case CPU routing benchmark from3357 to1000 ms (3.36×), with sampled geometry differences below0.00005 mm. This is not rendered FPS. All23 bench/harness/routing tests, strict focused TypeScript,32-corner combined clearance and six native joint-motion checks pass. A dedicated desktop/phone check also proves the actual gripper finger moves while all18 extension buffers/paths remain unchanged after removing settled residual drift. Logs and raw comparisons are retained in `docs/qa/ble-arm-workshop.md` and its evidence links.
+
+Continue calibrated assembly and the finished contact-driven transfer demo; directory64 remains private. Published totals stay108/150 (42 Phase1 remaining), with61 Phase2 guides pending and the full211-guide objective active.

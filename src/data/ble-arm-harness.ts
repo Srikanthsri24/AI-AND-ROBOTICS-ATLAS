@@ -84,9 +84,14 @@ export function bleArmHarnessExit(ch:number,row:HarnessRow){const t=bleArmHarnes
 export function bleArmHarnessGuide(ch:number,row:HarnessRow){const entry=bleArmHarnessEntry(ch,row),centre=new Vector3(entry.x,80+ch*30,300+ch*10),direction=new Vector3(0,0,1),rowAxis=new Vector3(1,0,0);return{centre,direction,rowAxis};}
 export function bleArmHarnessLayer(ch:number,row:HarnessRow){return-38-ch*22-rowIndex(row)*2;}
 class Quintic extends Curve<Vector3>{constructor(readonly points:Vector3[]){super();this.arcLengthDivisions=256;}getPoint(t:number,target=new Vector3()){const u=1-t,w=[u**5,5*u**4*t,10*u**3*t*t,10*u*u*t**3,5*u*t**4,t**5];target.set(0,0,0);this.points.forEach((p,i)=>target.addScaledVector(p,w[i]));return target;}}
+const movingRibbonFrames=new WeakMap<Curve<Vector3>,Map<string,RaArmRibbonFrame>>();
+function movingRibbonFrame(centre:Curve<Vector3>,normal:Vector3){
+ let frames=movingRibbonFrames.get(centre);if(!frames){frames=new Map();movingRibbonFrames.set(centre,frames);}const key=normal.toArray().join(',');let frame=frames.get(key);
+ if(!frame){frame=new RaArmRibbonFrame(centre,normal,new Vector3(1,0,0),[{t:.005,normal},{t:.995,normal:new Vector3(1,0,0)}]);frames.set(key,frame);}return frame;
+}
 class MovingRibbonWire extends Curve<Vector3>{
  readonly frame:RaArmRibbonFrame|null;
- constructor(readonly centre:Curve<Vector3>,readonly row:number,startNormal:Vector3){super();this.arcLengthDivisions=512;this.frame=row===0?null:new RaArmRibbonFrame(centre,startNormal,new Vector3(1,0,0),[{t:.005,normal:startNormal},{t:.995,normal:new Vector3(1,0,0)}]);}
+ constructor(readonly centre:Curve<Vector3>,readonly row:number,startNormal:Vector3){super();this.arcLengthDivisions=512;this.frame=row===0?null:movingRibbonFrame(centre,startNormal);}
  getPoint(t:number,target=new Vector3()){const blend=t*t*(3-2*t);this.centre.getPointAt(t,target);return this.frame?target.addScaledVector(this.frame.normal(t),this.row*(2.54-.54*blend)):target;}
 }
 function rounded(points:Vector3[],radius=4){const c=new CurvePath<Vector3>();let previous=points[0];for(let i=1;i<points.length-1;i++){const point=points[i],incoming=previous.clone().sub(point),outgoing=points[i+1].clone().sub(point),r=Math.min(radius,incoming.length()*.35,outgoing.length()*.35),a=point.clone().add(incoming.normalize().multiplyScalar(r)),b=point.clone().add(outgoing.normalize().multiplyScalar(r));c.add(new LineCurve3(previous,a));c.add(new QuadraticBezierCurve3(a,point,b));previous=b;}c.add(new LineCurve3(previous,points.at(-1)!));return c;}
@@ -121,24 +126,46 @@ export function bleArmExtensionBuilder(ch:number,row:HarnessRow,a:readonly numbe
  if(row==='signal')suffix.push(new Quintic([exit,exit.clone().add(new Vector3(0,12,0)),new Vector3(exit.x,45,-24),new Vector3(exit.x,45,-5),target.clone().add(new Vector3(0,12,0)),target]));else{const out=new Vector3(...bleArmHarnessTerminal(ch,row).out);suffix.push(new CubicBezierCurve3(exit,exit.clone().add(new Vector3(0,8,0)),target.clone().addScaledVector(out,8),target));}
  return(radius:number,divisions=256)=>{const c=new CurvePath<Vector3>(),k=.5522847498*4,slope=12/(4*Math.PI*radius),inlet=new Vector3(radius+4,level,-130),first=new Vector3(radius,level,-126),last=new Vector3(radius,level-12,-126),outlet=new Vector3(radius+4,level-12,-122),enter=new CubicBezierCurve3(inlet,inlet.clone().add(new Vector3(-k,0,0)),first.clone().add(new Vector3(0,k*slope,-k)),first),leave=new CubicBezierCurve3(last,last.clone().add(new Vector3(0,-k*slope,k)),outlet.clone().add(new Vector3(-k,0,0)),outlet);enter.arcLengthDivisions=leave.arcLengthDivisions=divisions;for(const part of[...prefix,new LineCurve3(new Vector3(140,level,-130),inlet),enter,new StoredHelix(radius,level),leave,new LineCurve3(outlet,new Vector3(140,level-12,-122)),...suffix])c.add(part);return c;};
 }
+type MovingSlackScene={factories:SlackCapsule[][];corrected:Map<number,SlackCapsule[]>;retainers:{channel:number;body:SlackCapsule;rods:SlackCapsule[]}[]};
+const movingSlackScenes=new Map<string,MovingSlackScene>();
+function movingSlackScene(a:readonly number[],fits:BleArmHarness){
+ const key=[...a.slice(0,5),...fits.male,...fits.female,...bleArmMovingLifts].join(',');const cached=movingSlackScenes.get(key);if(cached)return cached;
+ const frames=bleArmServoFrames(a),factories=frames.map((frame,ch)=>{
+  const factory=bleArmFactoryCurve(ch,'power',fits.female[ch]),world=new class extends Curve<Vector3>{constructor(){super();}getPoint(t:number,target=new Vector3()){return factory.getPointAt(t,target).applyMatrix4(frame);}};
+  return slackCapsules(world,7);
+ }),retainers=bleArmMovingRetainers.map(r=>{
+  const p=bleArmRetainerPose(r.channel,'power',a),points=bleArmRetainerSupportPoints(r.channel).map(p=>p.applyMatrix4(frames[r.channel]));
+  return{channel:r.channel,body:{a:p.before,b:p.after,clearance:9.4},rods:points.slice(1).map((b,i)=>({a:points[i],b,clearance:4.3}))};
+ });
+ const scene:MovingSlackScene={factories,retainers,corrected:new Map()};movingSlackScenes.set(key,scene);if(movingSlackScenes.size>8)movingSlackScenes.delete(movingSlackScenes.keys().next().value!);return scene;
+}
 const movingSlackCache=new Map<string,Curve<Vector3>>();
 function movingSlackCentre(channel:number,section:'approach'|'free',base:Curve<Vector3>,a:readonly number[],male:number,context?:BleArmHarness){
  const initial=context??bleArmHarnessInitial(),males=[...initial.male];males[channel]=male;const fits={...initial,male:males};
  const key=[channel,section,...a.slice(0,5),...males,...fits.female,...bleArmMovingLifts].join(',');const cached=movingSlackCache.get(key);if(cached)return cached;
- const obstacles:SlackCapsule[]=[],frames=bleArmServoFrames(a);
- // Stable channel ordering avoids circular replanning and unnecessary detours
- // around later reference paths that will themselves be corrected.
+ const obstacles:SlackCapsule[]=[],scene=movingSlackScene(a,fits);
+ // Preserve obstacle order: the correction is sequential. Shared samples are
+ // read-only; each channel still owns its final route and transported ribbon.
  for(let ch=0;ch<6;ch++){
-  if(ch<channel){const c=bleArmExtensionBuilder(ch,'power',a,males[ch],0,fits)(40).curves[0];obstacles.push(...slackCapsules(c,7));}
-  const frame=frames[ch],factory=bleArmFactoryCurve(ch,'power',fits.female[ch]),world=new class extends Curve<Vector3>{constructor(){super();}getPoint(t:number,target=new Vector3()){return factory.getPointAt(t,target).applyMatrix4(frame);}};obstacles.push(...slackCapsules(world,7));
+  if(ch<channel){let corrected=scene.corrected.get(ch);if(!corrected){const c=bleArmExtensionBuilder(ch,'power',a,males[ch],0,fits)(40).curves[0];corrected=slackCapsules(c,7);scene.corrected.set(ch,corrected);}obstacles.push(...corrected);}
+  obstacles.push(...scene.factories[ch]);
  }
- for(const r of bleArmMovingRetainers){
-  if(r.channel!==channel){const p=bleArmRetainerPose(r.channel,'power',a);obstacles.push({a:p.before,b:p.after,clearance:9.4});}
-  const points=bleArmRetainerSupportPoints(r.channel).map(p=>p.applyMatrix4(frames[r.channel]));
-  for(let i=1;i<points.length;i++)obstacles.push({a:points[i-1],b:points[i],clearance:4.3});
- }
+ for(const r of scene.retainers){if(r.channel!==channel)obstacles.push(r.body);obstacles.push(...r.rods);}
  const result=clearSlackCurve(base,obstacles).curve;movingSlackCache.set(key,result);if(movingSlackCache.size>128)movingSlackCache.delete(movingSlackCache.keys().next().value!);return result;
 }
 export function bleArmExtensionPath(ch:number,row:HarnessRow,a:readonly number[],male:number,end:number,radius:number,divisions=256){return bleArmExtensionBuilder(ch,row,a,male,end)(radius,divisions);}
-export function bleArmExtensionCurve(ch:number,row:HarnessRow,a:readonly number[],male=0,end=0,context?:BleArmHarness){checkChannel(ch);rowIndex(row);for(const v of[male,end])if(!Number.isFinite(v)||v<0||v>12)throw new RangeError('Invalid extension connector travel');return solve(bleArmExtensionBuilder(ch,row,a,male,end,context),bleArmExtensionLength,8,120) as CurvePath<Vector3>;}
+/** The stored helix length is monotone over the authored radius bracket.
+ * A safeguarded secant reaches the same prepared length without rebuilding
+ * twenty binary-search candidates on every animated pose. */
+function solveStoredExtension(make:(radius:number,divisions:number)=>Curve<Vector3>){
+ let low=8,high=120,lower=make(low,256).getLength(),upper=make(high,256).getLength();
+ if(lower>bleArmExtensionLength)throw new RangeError('Prepared cable cannot reach this pose');if(upper<bleArmExtensionLength)throw new RangeError('Service loop cannot store this cable');
+ for(let n=0;n<8;n++){
+  const radius=low+(high-low)*(bleArmExtensionLength-lower)/(upper-lower),curve=make(radius,1024),length=curve.getLength();
+  if(Math.abs(length-bleArmExtensionLength)<.0001)return curve;
+  if(length<bleArmExtensionLength){low=radius;lower=length;}else{high=radius;upper=length;}
+ }
+ return solve(make,bleArmExtensionLength,8,120);
+}
+export function bleArmExtensionCurve(ch:number,row:HarnessRow,a:readonly number[],male=0,end=0,context?:BleArmHarness){checkChannel(ch);rowIndex(row);for(const v of[male,end])if(!Number.isFinite(v)||v<0||v>12)throw new RangeError('Invalid extension connector travel');return solveStoredExtension(bleArmExtensionBuilder(ch,row,a,male,end,context)) as CurvePath<Vector3>;}
 export const bleArmHarnessHoles=raArmJoints.flatMap((_,ch)=>bleArmHarnessRows.flatMap(r=>[bleArmHarnessEntry(ch,r.id),bleArmHarnessExit(ch,r.id)]));

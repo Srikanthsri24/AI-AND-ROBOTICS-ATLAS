@@ -17,3 +17,13 @@ test('separate actuator loss holds only the visual pose; delivered registers and
 test('a failed boot remains halted after the board returns; a reboot and new H are required',()=>{
  let s=b.bleArmBenchPower({...b.bleArmBenchInitial(),driverFound:false},'logic',true);s=b.bleArmBenchConnection(s,true);s=b.bleArmBenchSend(s,'H');s=b.bleArmBenchAdvance({...s,driverFound:true},100);assert(s.controller.halted);assert.equal(s.queue.length,1);s=b.bleArmBenchPower(s,'logic',false);s=b.bleArmBenchPower(s,'logic',true);assert(!s.controller.halted&&!s.controller.armed);assert.throws(()=>b.bleArmBenchSend(s,'H'));
 });
+test('settled visual channels hold exact targets while the gripper alone moves',()=>{
+ let s=b.bleArmBenchAdvance(b.bleArmBenchSend(ready(),'H'),1000);
+ assert(s.pose.status.every(status=>status==='settled'));
+ assert.deepEqual(s.pose.angles,s.pose.targets);
+ const other=s.pose.angles.slice(0,5),ticks=s.driver.ticks.slice(0,5);
+ s=b.bleArmBenchAdvance(b.bleArmBenchSend(s,'ffffffffff'),1500);
+ assert.equal(s.controller.current[5],20);assert.deepEqual(s.pose.angles.slice(0,5),other);assert.deepEqual(s.driver.ticks.slice(0,5),ticks);
+ assert(s.pose.status.every(status=>status==='settled'));const settled=[...s.pose.angles];
+ s=b.bleArmBenchAdvance(s,1000);assert.deepEqual(s.pose.angles,settled);assert.deepEqual(s.pose.angles,s.pose.targets);
+});

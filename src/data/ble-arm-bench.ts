@@ -58,6 +58,9 @@ export function bleArmBenchAdvance(previous:BleArmBench,ms:number):BleArmBench{
  if(!Number.isFinite(ms)||ms<0||ms>60000)throw new RangeError('Use a finite elapsed interval up to one minute');
  const s:BleArmBench={...previous,carry:previous.carry+ms,queue:[...previous.queue],radioQueue:[...previous.radioQueue]};
  while(s.carry>=1){const dt=Math.min(5,Math.floor(s.carry));s.carry-=dt;s.pose=raArmPoseAdvance(s.pose,bleArmBenchOutputs(s),bleArmCalibration,dt);
+  // The private visual response has reached its existing 1e-4 rad settling
+  // tolerance. Hold the exact target instead of rerouting wires for residuals.
+  s.pose={...s.pose,angles:s.pose.angles.map((angle,i)=>s.pose.status[i]==='settled'&&s.pose.targets[i]!==null?s.pose.targets[i]!:angle)};
   if(!s.logic)continue;s.clock=(s.clock+dt)>>>0;
   if(bleArmRadioPowered(s)&&s.uart&&fitted(s,'radio-cts')&&s.radioQueue.length){const byte=s.radioQueue.shift()!;if(fitted(s,'radio-txo'))s.queue.push(byte);}
   const received=!s.controller.halted&&s.queue.length?s.queue.shift()!:null;s.controller=bleArmControllerLoop(s.controller,s.clock,received);deliver(s);

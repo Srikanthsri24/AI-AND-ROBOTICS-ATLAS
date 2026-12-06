@@ -34,3 +34,15 @@ test('all-channel routes clear the known support crossings without moving their 
   for(let ch=0;ch<6;ch++)for(const row of h.bleArmHarnessRows){const path=h.bleArmExtensionBuilder(ch,row.id,angles,0,0)(40);assert(path.getPoint(0).distanceTo(h.bleArmCouplerPoint(ch,'male',0,row.id,angles))<1e-6);}
  }
 });
+test('routing caches survive eviction and match isolated computations for neighboring plug states',()=>{
+ const modulePath=require.resolve('../src/data/ble-arm-harness.ts'),h=require(modulePath),neutral=[0,-.3,-.7,.35,0,.25];
+ const sample=(api,fit)=>api.bleArmExtensionCurve(5,'ground',neutral,fit.male[5],0,fit).getSpacedPoints(36).map(p=>p.toArray());
+ const initial=h.bleArmHarnessInitial(),expected=sample(h,initial);
+ for(let i=1;i<=20;i++)h.bleArmExtensionCurve(5,'ground',[i*.001,-.3,-.7,.35,0,.25]);
+ assert.deepEqual(sample(h,initial),expected,'eviction changed the recomputed route');
+ for(const [part,ch,travel]of[['female',3,6],['male',2,12],['female',4,12]]){
+  const fit=h.bleArmHarnessInitial();fit[part][ch]=travel;
+  const cached=sample(h,fit);delete require.cache[modulePath];const isolated=sample(require(modulePath),fit);
+  assert.deepEqual(cached,isolated,`${part} ${ch} reused stale neighboring geometry`);
+ }
+});
