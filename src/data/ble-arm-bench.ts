@@ -1,4 +1,5 @@
 import {armLimits} from './ble-arm';
+import {bleArmLogicFitInitial,bleArmLogicConnected,bleArmLogicFitEnd,type BleArmLogicFit} from './ble-arm-logic-harness';
 import {bleArmControllerSetup,bleArmControllerLoop,type BleArmController} from './ble-arm-controller';
 import {raArmNeutral} from './rover-arm-mechanics';
 import {raArmDriverInitial,raArmDriverPower,raArmDriverConfigure50,raArmDriverWrite,raArmDriverOutputs,type RaArmDriver, type RaArmBus} from './rover-arm-driver';
@@ -14,36 +15,42 @@ export const bleArmCalibration:readonly RaArmCalibration[]=armLimits.map(([low,h
  const pulseA=bleArmDeliveredPulse(1500+8*low),pulseB=bleArmDeliveredPulse(1500+8*high),angle=(pulse:number)=>raArmNeutral[i]+(pulse-neutralPulse)*Math.PI/180/8,angleA=angle(pulseA),angleB=angle(pulseB);
  return{pulseA,pulseB,angleA,angleB,minAngle:Math.min(angleA,angleB),maxAngle:Math.max(angleA,angleB),responseMs:80};
 });
-export type BleArmBench={logic:boolean;servo:boolean;connected:boolean;uart:boolean;driverFound:boolean;clock:number;carry:number;queue:number[];controller:BleArmController;driver:RaArmDriver;pose:RaArmPose};
-export const bleArmBenchInitial=():BleArmBench=>({logic:false,servo:false,connected:false,uart:true,driverFound:true,clock:0,carry:0,queue:[],controller:bleArmControllerSetup(),driver:raArmDriverInitial(),pose:raArmPoseInitial(raArmNeutral)});
-const bus=(s:BleArmBench):RaArmBus=>({unoPowered:s.logic,ground:true,sda:true,scl:true,address40:s.driverFound});
+export type BleArmBench={logic:boolean;servo:boolean;connected:boolean;uart:boolean;driverFound:boolean;clock:number;carry:number;queue:number[];radioQueue:number[];logicFit:BleArmLogicFit;controller:BleArmController;driver:RaArmDriver;pose:RaArmPose};
+export const bleArmBenchInitial=():BleArmBench=>({logic:false,servo:false,connected:false,uart:true,driverFound:true,clock:0,carry:0,queue:[],radioQueue:[],logicFit:bleArmLogicFitInitial(),controller:bleArmControllerSetup(),driver:raArmDriverInitial(),pose:raArmPoseInitial(raArmNeutral)});
+const fitted=(s:BleArmBench,id:string)=>bleArmLogicConnected(s.logicFit,id);
+export const bleArmRadioPowered=(s:BleArmBench)=>s.logic&&fitted(s,'five-feed')&&fitted(s,'ground-feed')&&fitted(s,'radio-vin')&&fitted(s,'radio-ground');
+export const bleArmPcaPowered=(s:BleArmBench)=>s.logic&&fitted(s,'five-feed')&&fitted(s,'ground-feed')&&fitted(s,'pca-vcc')&&fitted(s,'pca-ground');
+const bus=(s:BleArmBench):RaArmBus=>({unoPowered:s.logic,ground:fitted(s,'ground-feed')&&fitted(s,'pca-ground'),sda:fitted(s,'sda'),scl:fitted(s,'scl'),address40:s.driverFound});
+export function bleArmBenchFitEnd(s:BleArmBench,id:string,end:0|1,withdrawal:number):BleArmBench{return{...s,logicFit:bleArmLogicFitEnd(s.logicFit,id,end,withdrawal,s.logic||s.servo)};}
+
 export const bleArmBenchOutputs=(s:BleArmBench)=>raArmDriverOutputs(s.driver,{servoSupply:s.servo,outputEnabled:true,leads:Array.from({length:6},()=>({signal:true,power:true,ground:true}))});
 function deliver(s:BleArmBench){for(const w of s.controller.writes)s.driver=raArmDriverWrite(s.driver,bus(s),{...w,kind:'servo',id:s.driver.accepted,atUs:s.clock*1000});}
 export function bleArmBenchPower(previous:BleArmBench,source:'logic'|'servo',on:boolean):BleArmBench{
  if(previous[source]===on)return previous;const s={...previous,[source]:on};
  if(source==='logic'){
-  s.driver=raArmDriverPower(s.driver,on);s.connected=false;s.queue=[];s.carry=0;
-  if(on){s.clock=0;s.controller=bleArmControllerSetup(s.driverFound);if(s.driverFound){s.driver=raArmDriverConfigure50(s.driver,bus(s));deliver(s);}}
+  s.driver=raArmDriverPower(s.driver,on&&bleArmPcaPowered(s));s.connected=false;s.queue=[];s.radioQueue=[];s.carry=0;
+  if(on){s.clock=0;s.controller=bleArmControllerSetup(s.driverFound&&bleArmPcaPowered(s)&&fitted(s,'sda')&&fitted(s,'scl'));if(!s.controller.halted){s.driver=raArmDriverConfigure50(s.driver,bus(s));deliver(s);}}
  }
  return s;
 }
 export function bleArmBenchConnection(s:BleArmBench,connected:boolean):BleArmBench{
- if(connected&&!s.logic)throw new Error('Power the radio before connecting the phone');return{...s,connected};
+ if(connected&&!bleArmRadioPowered(s))throw new Error('Complete the radio supply and reference before connecting the phone');return{...s,connected};
 }
 export function bleArmBenchSend(s:BleArmBench,text:string):BleArmBench{
- if(!s.logic||!s.connected||!s.uart)throw new Error('The phone needs a powered UART/Data connection');
+ if(!bleArmRadioPowered(s)||!s.connected||!s.uart)throw new Error('The phone needs a powered UART/Data connection');
  if(!text.length||text.length>128||[...text].some(ch=>ch.charCodeAt(0)>255))throw new RangeError('Send 1–128 single-byte characters');
  // This is a bounded teaching FIFO, not an AVR SoftwareSerial buffer emulator.
- if(s.queue.length+text.length>256)throw new Error('Wait for the pending teaching UART bytes to drain');
- return{...s,queue:[...s.queue,...[...text].map(ch=>ch.charCodeAt(0))]};
+ if(s.queue.length+s.radioQueue.length+text.length>256)throw new Error('Wait for the pending teaching UART bytes to drain');
+ return{...s,radioQueue:[...s.radioQueue,...[...text].map(ch=>ch.charCodeAt(0))]};
 }
 /** Browser polls one source loop per ≤5 ms teaching quantum. It does not
  * reproduce BLE packets, UART electrical timing or AVR execution cycles. */
 export function bleArmBenchAdvance(previous:BleArmBench,ms:number):BleArmBench{
  if(!Number.isFinite(ms)||ms<0||ms>60000)throw new RangeError('Use a finite elapsed interval up to one minute');
- const s:BleArmBench={...previous,carry:previous.carry+ms,queue:[...previous.queue]};
+ const s:BleArmBench={...previous,carry:previous.carry+ms,queue:[...previous.queue],radioQueue:[...previous.radioQueue]};
  while(s.carry>=1){const dt=Math.min(5,Math.floor(s.carry));s.carry-=dt;s.pose=raArmPoseAdvance(s.pose,bleArmBenchOutputs(s),bleArmCalibration,dt);
   if(!s.logic)continue;s.clock=(s.clock+dt)>>>0;
+  if(bleArmRadioPowered(s)&&s.uart&&fitted(s,'radio-cts')&&s.radioQueue.length){const byte=s.radioQueue.shift()!;if(fitted(s,'radio-txo'))s.queue.push(byte);}
   const received=!s.controller.halted&&s.queue.length?s.queue.shift()!:null;s.controller=bleArmControllerLoop(s.controller,s.clock,received);deliver(s);
  }
  return s;

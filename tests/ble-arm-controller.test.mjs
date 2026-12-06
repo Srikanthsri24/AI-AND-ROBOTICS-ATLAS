@@ -1,5 +1,5 @@
 import{test}from'node:test';import assert from'node:assert/strict';import fs from'node:fs';import{createRequire}from'node:module';
-const require=createRequire(import.meta.url),ts=require('typescript');require.extensions['.ts']=(m,f)=>m._compile(ts.transpileModule(fs.readFileSync(f,'utf8'),{compilerOptions:{target:ts.ScriptTarget.ES2022,module:ts.ModuleKind.CommonJS}}).outputText,f);
+const require=createRequire(import.meta.url),ts=require('typescript');require.extensions['.ts']=(m,f)=>m._compile(ts.transpileModule(fs.readFileSync(f,'utf8'),{compilerOptions:{target:ts.ScriptTarget.ES2022,module:ts.ModuleKind.CommonJS,esModuleInterop:true,resolveJsonModule:true}}).outputText,f);
 const c=require('../src/data/ble-arm-controller.ts'),host=require('../scripts/check-ble-arm-sketch.cjs');
 test('retained sketch parity covers setup, UART bytes, clamps, all writes, serial CRLF hashes and uint32 rollover',()=>{
  const keys='HSabcdefABCDEFxyz\r\n',rows=[];let seed=619,now=0;

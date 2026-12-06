@@ -3481,3 +3481,9 @@ Directory-64 now has a retained-sketch-compared controller and a detailed privat
 All ten focused tests, strict fixture TypeScript, complete native desktop/390 × 844 source-to-rendered-joint checks and 68 representative actual surface clicks/highlights/labels pass. A shared servo mesh overlap found in close-up review was corrected to two real outboard tabs; the standalone servo envelope/slot/lead/part-pick/moving-horn-label regression also passes. Production build passes. See `docs/qa/ble-arm-workshop.md` for proof and limits.
 
 The project stays private and unregistered. Complete actual wiring/supply/USB, swept mechanical and cable clearance, unloaded indexing, animated assembly, matching images and a contact-based transfer demo, then verify all public stages and return/persistence before registering workshop 109. Phase 1 remains **108 / 150**, with **42** remaining; Phase 2 still contains **61** pending guides. The overall goal remains active.
+
+## Bluetooth arm physical logic harness — 6 December 2026 (private)
+
+Directory-64 now has ten unique physical logic leads, twenty independently animated connectors and two actual five-hole power/reference ties. The retained controller responds to physical supply/I²C connectivity; CTS hold and TXO byte loss differ from pairing. Desktop/phone checks pass every connector stroke, fixed cable length and rendered joins, 60 actual wire/plug selections and paired endpoint labels. Continuous seating envelopes separate all 45 wire pairs; 15 focused tests pass. The six actuator routes, source/USB, full assembly and transfer demo remain required. See `docs/qa/ble-arm-workshop.md` for evidence and limits.
+
+Published inventory remains **108 / 150** workshops; **42** Phase 1 and **61** Phase 2 guides remain. Directory-64 stays private until the full release checks pass. The overall goal remains active.

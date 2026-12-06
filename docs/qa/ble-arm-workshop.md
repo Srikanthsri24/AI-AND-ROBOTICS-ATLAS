@@ -26,7 +26,7 @@ Visual review corrected dark captions, excessive framing space and a real coplan
 
 ## Verification evidence
 
-- All **10** focused tests pass: four retained-source/controller checks, four powered-bench integration checks, two real tab/slot geometry checks.
+- All **15** focused tests pass: four retained-source/controller checks, four powered-bench integration checks, five physical logic-harness checks and two real tab/slot geometry checks.
 - Strict TypeScript passes for the complete private fixture closure.
 - Native Chrome at 1300 × 1100 and 390 × 844 passes six independent source UART → nominal PCA → actual shaft/link movements. It checks the rendered local rotations against the paused calibrated pose, current/target/request values and nominal ticks. Pausing flushes the displayed pose and freezes the controller.
 - Each viewport passes **34** actual surface selections, material highlights, visible labels and role/connection descriptions (**68** total). This covers representative links/servo bodies and horns, gripper, anchors, board ICs/contacts, radio mode/antenna, fasteners, underside nuts and insulating supports. It is not all-part release coverage.
@@ -42,4 +42,20 @@ Visual review corrected dark captions, excessive framing space and a real coplan
 4. Add a realistic full transfer trial tied to the actual rendered gripper and object contact. Do not reuse the old normalized demo's jaw position formula or teleport a block into the jaws.
 5. Capture matching component and whole-project images, integrate the selected-part viewer, revise the five public stages around the actual source units/pulses, and add the sixth stage only after desktop/phone and compiled-route verification.
 
-No current/torque/gravity/physical fail-safe or grasp contact model is claimed. Power/pulse loss retains the last visual pose; a real unpowered arm can relax. The private preview currently uses a prechecked virtual connection path while its physical wires are pending.
+No current/torque/gravity/physical fail-safe or grasp contact model is claimed. Power/pulse loss retains the last visual pose; a real unpowered arm can relax. The six actuator leads and their source are still virtual; the ten logic leads below are physical and connectivity-driven.
+
+## Physical logic harness checkpoint — 6 December 2026
+
+Ten individually routed leads connect Uno 5V/GND to two independent five-hole mini-board ties, PCA VCC/GND/SDA/SCL and Bluefruit VIN/GND/CTS/TXO. Twenty separate actual terminals avoid putting two connectors in one Uno socket. Every lead has a selectable jacket and two selectable connector housings, with hollow female inserts/spring leaves or male pins. Both physical terminal captions follow the fitting parts. The mini-board ties are five-hole groups, not long power rails.
+
+Each connector withdraws independently through 12 mm while the opposite end stays fixed. An eased 1.2 s fitting animation updates retained GPU tube buffers; the cable remains joined to the actual housing exits. A quintic service arch preserves each authored cut length as either end moves. Pause freezes both fitting and the controller. Fitting requires both sources off; live floating grounds, phantom power and transient unplugging are not simulated.
+
+Conservative de Casteljau control-hull envelopes bound the full independent seating travel, including intermediate heights, rather than just checking fitted endpoints. All 45 wire pairs pass a 1.15 mm centreline separation bound against 0.9 mm jacket diameter, using 256 arch subdivisions. Tests also sample every intermediate arch against its enclosing patches. This is clearance between these ten authored wires only; it does not establish full arm, source, servo-loom or manufacturing-tolerance clearance.
+
+Physical power/I²C leads determine whether the retained sketch can initialize. A missing connection produces its actual halted setup and requires USB restart after correction. Radio supply loss prevents connection, CTS holds transmitted bytes, and a disconnected TXO loses bytes without arming the MCU. These distinctions follow the [Bluefruit UART pinout](https://learn.adafruit.com/introducing-the-adafruit-bluefruit-le-uart-friend/pinouts): CTS defaults high and must be grounded to enable transmission. Phone pairing alone does not prove MCU receipt.
+
+Native Chrome at 1300 × 1100 and 390 × 844 passes all twenty connector withdrawal/reinsertion sequences per viewport, independent opposite-end positions, pause/resume, retained GPU buffer identity, actual rendered tube-cap/housing joins and fixed centreline lengths. All 30 jacket/end surfaces per viewport are clicked and highlighted (60 total), and both physical endpoint captions are visible for all ten whole-lead views per viewport. Missing SDA, CTS hold, TXO loss, source-off fitting guards, restoration and actual driven-arm movement pass with no page errors or horizontal overflow. The browser disconnection is awaited.
+
+The earlier six-joint/34-surface native regression was rerun with the harness in place and passes at both viewport sizes: 12 independent joint movements and 68 representative hardware picks/highlights/labels. No page errors or horizontal overflow were found.
+
+This remains a private checkpoint, not workshop 109. Complete the remaining source/USB and six moving servo routes, full mechanical clearance, assembly/calibration, matching captures and actual gripper-contact demo before release.

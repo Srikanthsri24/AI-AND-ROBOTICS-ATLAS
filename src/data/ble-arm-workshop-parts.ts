@@ -1,3 +1,4 @@
+import {bleArmLogicParts} from './ble-arm-logic-harness';
 import {raArmParts,raArmJoints} from './rover-arm-mechanics';
 import {raServoParts} from './rover-arm-servo';
 import {raPcaParts} from './rover-arm-pca';
@@ -14,6 +15,8 @@ const pinRole:Record<string,string>={
  SDA:'A duplicate of A4/SDA, not a second independent I²C bus.',SCL:'A duplicate of A5/SCL, not a second independent I²C bus.',RESET:'Restarts the sketch. Setup initializes the six PWM channels FULL OFF and waits for H.',
  };
 export const bleArmWorkshopParts=[
+ ...bleArmLogicParts,
+ {id:'ble-arm-logic-tie',label:'Five-hole logic supply and return ties',description:'Only the five contacts in each marked outer bank are internally connected. The left marked strip distributes Uno 5 V; the right marked strip distributes logic ground and grounds CTS. Other columns are separate. Servo current stays outside this board.'},
  ...raArmParts(),...raArmJoints.flatMap(j=>raServoParts('ra-arm-'+j.id+'-servo',j.label)),...raArmAnchorParts,...raPcaParts(),
  ...(['uno','pca','radio'] as const).flatMap(board=>['spacers','fasteners','nuts'].map(kind=>({id:`ble-arm-${board}-${kind}`,label:({uno:'Uno',pca:'PWM driver',radio:'Bluefruit'})[board]+' · '+kind,description:kind==='spacers'?(board==='radio'?'Two':'Four')+' hollow insulating spacers support this PCB at its mounting bores. The underside solder joints clear the fixture.':kind==='fasteners'?'Screws and spreader washers pass through the actual board holes and the hollow spacers. They retain the board without clamping a socket.':'The underside nuts retain the screws below the drilled fixture. The raised feet leave clearance beneath them.'}))),
  {id:'ble-arm-benchplate',label:'Drilled insulating workbench fixture',description:'The six-servo arm, Uno, Bluefruit and PCA9685 share a drilled fixture. Board holes align with the insulating spacers; four separate anchors secure the arm base. Raised feet leave room for the underside nuts.'},
