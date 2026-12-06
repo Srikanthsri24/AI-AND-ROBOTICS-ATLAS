@@ -7,7 +7,13 @@ function inspectCurves(curves,segments=1000,threshold=1.05){const grid=new Map()
 for(let c=0;c<curves.length;c++){const points=curves[c].curve.getSpacedPoints(segments);for(let i=0;i<points.length-1;i++){const a=points[i],b=points[i+1],low=a.clone().min(b).addScalar(-threshold),high=a.clone().max(b).addScalar(threshold),seen=new Set();for(let x=Math.floor(low.x/6);x<=Math.floor(high.x/6);x++)for(let y=Math.floor(low.y/6);y<=Math.floor(high.y/6);y++)for(let z=Math.floor(low.z/6);z<=Math.floor(high.z/6);z++){const key=x+','+y+','+z,cell=grid.get(key)||[];for(const other of cell){if(other.c===c&&Math.abs(other.i-i)<8)continue;const check=other.c+':'+other.i;if(seen.has(check))continue;seen.add(check);const gap=distance(a,b,other.a,other.b);min=Math.min(min,gap);if(gap<threshold-1e-8){const pair=curves[other.c].id+' / '+curves[c].id,old=fail.get(pair);if(!old||old.gap>gap)fail.set(pair,{gap,at:a.toArray(),i,otherI:other.i});}}cell.push({c,i,a,b});grid.set(key,cell);}}}
 return {min,fail:[...fail]};}
 module.exports={check,inspectCurves};
-if(require.main===module){if(process.argv.includes('--corners')){
+if(require.main===module){if(process.argv.includes('--pose')){
+ const value=process.argv[process.argv.indexOf('--pose')+1],pose=Number(value);
+ if(value===undefined||!Number.isInteger(pose)||pose<0||pose>=243)throw new RangeError('--pose requires a grid index from 0 to 242');
+ const {bleArmCalibration:cal}=require('../src/data/ble-arm-bench.ts');
+ const a=cal.map((c,i)=>i<5?c.minAngle+(c.maxAngle-c.minAngle)*(Math.floor(pose/3**i)%3)/2:c.minAngle),result=check(a);
+ console.log(JSON.stringify({pose,angles:a,...result}));if(result.fail.length)process.exitCode=1;
+}else if(process.argv.includes('--corners')){
  const {bleArmCalibration:cal}=require('../src/data/ble-arm-bench.ts');let failed=0;
  for(let mask=0;mask<32;mask++){const a=cal.map((c,i)=>mask&(1<<i)?c.maxAngle:c.minAngle),result=check(a);console.log(JSON.stringify({mask,...result}));if(result.fail.length)failed++;}
  if(failed)process.exitCode=1;
