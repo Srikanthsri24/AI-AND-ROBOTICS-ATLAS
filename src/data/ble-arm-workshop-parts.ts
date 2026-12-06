@@ -1,0 +1,45 @@
+import {raArmParts,raArmJoints} from './rover-arm-mechanics';
+import {raServoParts} from './rover-arm-servo';
+import {raPcaParts} from './rover-arm-pca';
+import {raArmAnchorParts} from './rover-arm-anchors';
+import uno from './uno-r3-board-layout.json';
+import {bluetoothRadioHeaderNames} from './bluetooth-board-geometry';
+const pinRole:Record<string,string>={
+ A4:'I²C SDA carries six-channel requests to the PCA9685 at 0x40.',A5:'I²C SCL clocks those requests. The servo pulse outputs come from the PCA9685, not these sockets.',
+ D2:'Receives the Bluefruit TXO UART bytes at 9600 baud through SoftwareSerial.',D3:'The sketch reserves this SoftwareSerial TX pin but leaves it unwired. The phone sends commands through Bluefruit TXO to D2.',
+ '5V':'USB-powered logic supply for Bluefruit VIN and PCA9685 VCC. The independent actuator positive supply stays separate.',
+ 'GND-P1':'Logic reference for the Bluefruit and PCA9685.', 'GND-P2':'Reference shared with the independent servo supply negative. Servo motor current uses the rated actuator return.',
+ 'GND-D':'An additional common ground socket; do not confuse it with a positive supply.',
+ D0:'Hardware UART RX is used by the USB serial/upload interface. Bluefruit uses D2 instead.',D1:'Hardware UART TX carries Serial Monitor messages at 115200 baud to the USB bridge.',
+ SDA:'A duplicate of A4/SDA, not a second independent I²C bus.',SCL:'A duplicate of A5/SCL, not a second independent I²C bus.',RESET:'Restarts the sketch. Setup initializes the six PWM channels FULL OFF and waits for H.',
+ };
+export const bleArmWorkshopParts=[
+ ...raArmParts(),...raArmJoints.flatMap(j=>raServoParts('ra-arm-'+j.id+'-servo',j.label)),...raArmAnchorParts,...raPcaParts(),
+ ...(['uno','pca','radio'] as const).flatMap(board=>['spacers','fasteners','nuts'].map(kind=>({id:`ble-arm-${board}-${kind}`,label:({uno:'Uno',pca:'PWM driver',radio:'Bluefruit'})[board]+' · '+kind,description:kind==='spacers'?(board==='radio'?'Two':'Four')+' hollow insulating spacers support this PCB at its mounting bores. The underside solder joints clear the fixture.':kind==='fasteners'?'Screws and spreader washers pass through the actual board holes and the hollow spacers. They retain the board without clamping a socket.':'The underside nuts retain the screws below the drilled fixture. The raised feet leave clearance beneath them.'}))),
+ {id:'ble-arm-benchplate',label:'Drilled insulating workbench fixture',description:'The six-servo arm, Uno, Bluefruit and PCA9685 share a drilled fixture. Board holes align with the insulating spacers; four separate anchors secure the arm base. Raised feet leave room for the underside nuts.'},
+ ...[
+  ['pcb','Uno R3 logic board','Runs this project’s six-channel Bluetooth sketch. USB supplies the logic domain.'],
+  ['mcu','ATmega328P controller','Consumes one available UART byte per loop, clamps the selected target, then advances each moving channel by at most one source unit per due 25 ms update.'],
+  ['usb','Uno USB-B socket','Connects the computer for upload, logic power and Serial Monitor at 115200 baud. It does not feed the servo positive rail.'],
+  ['bridge','USB serial bridge','Carries upload and diagnostic traffic. The phone command path is a separate 9600-baud SoftwareSerial input on D2.'],
+  ['power','Logic supply conditioning','Regulators and capacitors condition the Uno supply. The barrel connector is unused in this USB-powered guide.'],
+  ['reset','Reset button','Restarts setup, initializes the driver channels FULL OFF and waits for H. It is not a servo-power disconnect.'],
+  ['tracks','Uno copper tracks','Join the MCU, headers and support components. A4/A5 carry I²C while D2 receives the radio bytes.'],
+  ['programming','ICSP programming headers','Remain unused for the USB upload in this guide.'],
+  ['leds','Uno power and activity indicators','ON follows logic power. These indicators are not proof that the external servo supply is on.'],
+  ['headers','Uno socket banks','Use D2, A4, A5, logic 5 V and ground according to this guide; servo signals are on driver channels 0–5.'],
+ ].map(([id,label,description])=>({id:'ble-arm-uno-'+id,label,description})),
+ ...uno.headers.map(h=>({id:'ble-arm-uno-socket-'+h.name,label:'Uno socket · '+h.name,description:pinRole[h.name]??'Unused by this six-channel Bluetooth arm sketch. Leave this socket unwired unless a guide step explicitly names it.'})),
+ ...[
+  ['pcb','Bluefruit LE UART Friend PCB','Supports the BLE radio, antenna, UART mode switch, regulator and eight breakout contacts.'],
+  ['module','MDBT40 BLE radio','Receives phone UART text and presents the bytes at TXO. The Arduino sketch does not contain a phone-disconnection timeout.'],
+  ['antenna','Radio antenna','Keep the antenna end clear of the arm’s metal brackets and the servo supply.'],
+  ['mode','UART / CMD switch','UART/Data mode forwards received text to TXO. CMD mode is for radio configuration, not arm jog commands.'],
+  ['regulator','Bluefruit 3.3 V regulator','Converts the VIN logic supply for the radio. It is outside the actuator-current path.'],
+  ['components','Radio support components','Soldered supply bypass and UART support components connect the radio to its breakout contacts.'],
+  ['tracks','Bluefruit copper tracks','Follow the imported manufacturer PCB layout between component and header pads.'],
+  ['mounting-pads','Radio mounting rings','The plated rings surround the actual open board bores, aligned to the insulating supports.'],
+  ['leds','Bluefruit MODE and CONN indicators','Show radio mode and simulated BLE connection. A connection indicator does not arm the six servo outputs.'],
+ ].map(([id,label,description])=>({id:'ble-arm-radio-'+id,label,description})),
+ ...bluetoothRadioHeaderNames.map(name=>({id:'ble-arm-radio-headers-pin-'+name,label:'Bluefruit contact · '+name,description:({VIN:'Receives Uno 5 V logic power; never connect the servo positive rail here.',GND:'Shares the Uno logic reference.',CTS:'Connect to ground to permit the radio’s UART transmit output.',TXO:'Connect to Uno D2, the SoftwareSerial receive pin.',RXI:'Unused: this sketch receives phone commands but does not transmit replies through the radio.',DFU:'Leave unused; this is a radio firmware-update control.',RTS:'Unused flow-control output for this one-way classroom command link.',MOD:'Leave unused; select UART/Data using the board mode switch.'} as Record<string,string>)[name]})),
+];

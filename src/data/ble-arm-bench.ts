@@ -1,0 +1,50 @@
+import {armLimits} from './ble-arm';
+import {bleArmControllerSetup,bleArmControllerLoop,type BleArmController} from './ble-arm-controller';
+import {raArmNeutral} from './rover-arm-mechanics';
+import {raArmDriverInitial,raArmDriverPower,raArmDriverConfigure50,raArmDriverWrite,raArmDriverOutputs,type RaArmDriver, type RaArmBus} from './rover-arm-driver';
+import {raArmPoseInitial,raArmPoseAdvance,type RaArmPose,type RaArmCalibration} from './rover-arm-motion';
+
+const nominalTickUs=122/25;
+export const bleArmDeliveredPulse=(requested:number)=>Math.trunc(requested/nominalTickUs)*nominalTickUs;
+const neutralPulse=bleArmDeliveredPulse(1500);
+/** An explicitly authored unloaded response, not a manufacturer's pulse-angle
+ * specification. Two nominal delivered-pulse endpoints cover each source limit.
+ * Neutral horn indexing follows the physical teaching kit's assembled pose. */
+export const bleArmCalibration:readonly RaArmCalibration[]=armLimits.map(([low,high],i)=>{
+ const pulseA=bleArmDeliveredPulse(1500+8*low),pulseB=bleArmDeliveredPulse(1500+8*high),angle=(pulse:number)=>raArmNeutral[i]+(pulse-neutralPulse)*Math.PI/180/8,angleA=angle(pulseA),angleB=angle(pulseB);
+ return{pulseA,pulseB,angleA,angleB,minAngle:Math.min(angleA,angleB),maxAngle:Math.max(angleA,angleB),responseMs:80};
+});
+export type BleArmBench={logic:boolean;servo:boolean;connected:boolean;uart:boolean;driverFound:boolean;clock:number;carry:number;queue:number[];controller:BleArmController;driver:RaArmDriver;pose:RaArmPose};
+export const bleArmBenchInitial=():BleArmBench=>({logic:false,servo:false,connected:false,uart:true,driverFound:true,clock:0,carry:0,queue:[],controller:bleArmControllerSetup(),driver:raArmDriverInitial(),pose:raArmPoseInitial(raArmNeutral)});
+const bus=(s:BleArmBench):RaArmBus=>({unoPowered:s.logic,ground:true,sda:true,scl:true,address40:s.driverFound});
+export const bleArmBenchOutputs=(s:BleArmBench)=>raArmDriverOutputs(s.driver,{servoSupply:s.servo,outputEnabled:true,leads:Array.from({length:6},()=>({signal:true,power:true,ground:true}))});
+function deliver(s:BleArmBench){for(const w of s.controller.writes)s.driver=raArmDriverWrite(s.driver,bus(s),{...w,kind:'servo',id:s.driver.accepted,atUs:s.clock*1000});}
+export function bleArmBenchPower(previous:BleArmBench,source:'logic'|'servo',on:boolean):BleArmBench{
+ if(previous[source]===on)return previous;const s={...previous,[source]:on};
+ if(source==='logic'){
+  s.driver=raArmDriverPower(s.driver,on);s.connected=false;s.queue=[];s.carry=0;
+  if(on){s.clock=0;s.controller=bleArmControllerSetup(s.driverFound);if(s.driverFound){s.driver=raArmDriverConfigure50(s.driver,bus(s));deliver(s);}}
+ }
+ return s;
+}
+export function bleArmBenchConnection(s:BleArmBench,connected:boolean):BleArmBench{
+ if(connected&&!s.logic)throw new Error('Power the radio before connecting the phone');return{...s,connected};
+}
+export function bleArmBenchSend(s:BleArmBench,text:string):BleArmBench{
+ if(!s.logic||!s.connected||!s.uart)throw new Error('The phone needs a powered UART/Data connection');
+ if(!text.length||text.length>128||[...text].some(ch=>ch.charCodeAt(0)>255))throw new RangeError('Send 1–128 single-byte characters');
+ // This is a bounded teaching FIFO, not an AVR SoftwareSerial buffer emulator.
+ if(s.queue.length+text.length>256)throw new Error('Wait for the pending teaching UART bytes to drain');
+ return{...s,queue:[...s.queue,...[...text].map(ch=>ch.charCodeAt(0))]};
+}
+/** Browser polls one source loop per ≤5 ms teaching quantum. It does not
+ * reproduce BLE packets, UART electrical timing or AVR execution cycles. */
+export function bleArmBenchAdvance(previous:BleArmBench,ms:number):BleArmBench{
+ if(!Number.isFinite(ms)||ms<0||ms>60000)throw new RangeError('Use a finite elapsed interval up to one minute');
+ const s:BleArmBench={...previous,carry:previous.carry+ms,queue:[...previous.queue]};
+ while(s.carry>=1){const dt=Math.min(5,Math.floor(s.carry));s.carry-=dt;s.pose=raArmPoseAdvance(s.pose,bleArmBenchOutputs(s),bleArmCalibration,dt);
+  if(!s.logic)continue;s.clock=(s.clock+dt)>>>0;
+  const received=!s.controller.halted&&s.queue.length?s.queue.shift()!:null;s.controller=bleArmControllerLoop(s.controller,s.clock,received);deliver(s);
+ }
+ return s;
+}
