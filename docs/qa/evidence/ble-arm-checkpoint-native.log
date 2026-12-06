@@ -1,0 +1,6 @@
+Reload and real project-overview/back preserve actual partial fitting, selected part and resumed completion PASS 1300
+Running demo resumes same guarded stage paused; actual completed transfer survives reload PASS 1300
+Reload and real project-overview/back preserve actual partial fitting, selected part and resumed completion PASS 390
+Running demo resumes same guarded stage paused; actual completed transfer survives reload PASS 390
+Unavailable browser storage reports an actual alert without disabling the workshop PASS
+Checkpoint native browser closed

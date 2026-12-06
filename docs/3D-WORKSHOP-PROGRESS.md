@@ -3576,3 +3576,9 @@ Added source-driven H and six move/return pairs on the fully wired mechanism. Ac
 ### 7 December 2026 — private Bluetooth-arm contact transfer
 
 Implemented the sixth internal stage with a real source-command approach/grip/lift/carry/place/release/home sequence, reachable fork fixtures, textured foam, actual pad-gap compression, contact-dependent attachment/release, captions, story explanations, pause/resume and reset. Thirty-three combined core tests and native desktop/phone geometry/contact, direct-selection, final-placement and layout checks pass. Actual rendered pad/foam contacts and fork clearances were probed, rather than inferred from the storyboard. QA/evidence in `docs/qa/ble-arm-workshop.md`. Directory64 remains private until matched imagery and public route/back/persistence gates pass. Published108/150,42 Phase1 workshops and61 Phase2 guides remain.
+
+## Bluetooth arm public integration — 7 December 2026
+
+Directory64 now has its sixth public3D Workshop and a matching realistic-geometry Finished demo. The guide uses11 distinct high-resolution authored component references, the actual selected component in Assembly3D, updated BOM/wiring/Arduino instructions and versioned guarded progress recovery. The demo performs the source-driven contact transfer without completing learner work. Native desktop and phone public journeys pass every selected component, route, actual transfer and progress recovery; compiled production journeys also pass both viewports.83 BLE-arm tests, full TypeScript and production build pass. QA, limitations and reproducible evidence are in `docs/qa/ble-arm-workshop.md`.
+
+Verified Phase1 workshops: **109/150**, with **41 remaining**. Phase2: **61 pending**, for **102 workshops/guides still pending** toward the211-guide objective. The full goal remains active. Only the verified workshop was added to availability; no new pending guide was exposed. This checkpoint is a source publication, not an AWS deployment.
