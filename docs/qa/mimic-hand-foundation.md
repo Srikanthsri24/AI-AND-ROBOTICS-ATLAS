@@ -12,11 +12,12 @@ The private fixture is `/scripts/fixtures/mimic-preview.html` on the local devel
 - Actual mesh clicks and highlights pass for the proximal link, distal tape hinge, horn, nylon tendon, return elastic, glove input and Uno MCU at both sizes. Thin threads can be inspected using a close-up camera without enlarging their geometry.
 - The private electrical assembly now includes a five-channel signal breadboard, five colour-banded 10 kΩ resistors, a momentary calibration button, separate servo positive/ground distribution blocks, a regulated-supply representation and 37 individually inspectable wire routes.
 - Four electrical tests pass: actual CAD socket endpoints, five independent divider strips, source pin assignment, isolated positive rails, common ground, valid wire segments and upward socket exits. Logic rail feeds use spare breadboard holes. The board is placed beyond the glove cuff and servo signal leads descend outside the Uno perimeter.
-- The expanded native check passes 19 actual mesh click/highlight targets at both 1300 px and 390 px, including the breadboard, resistor, both blocks, supply, switch and six representative electrical wires. Calibration, finger geometry and pause checks still pass. This is not a claim that all 37 wire surfaces have been individually exercised.
+- Electrical wires now use rounded tube geometry, retaining their designated endpoints without spline overshoot. A USB-A/USB-B cable fits the displayed Uno socket and a small computer-port representation. Two cable tests pass endpoint, route bounds, tangent continuity and USB alignment checks. This visual model does not simulate USB packets or electrical current.
+- The expanded native check passes 56 actual mesh click/highlight targets at each of 1300 px and 390 px (112 checks): all 37 electrical wires, all 12 electrical components including the USB cable/port, plus seven mechanical/Uno targets. Calibration, finger geometry, pause, console and horizontal overflow checks still pass. This does not yet cover all individual mechanical parts.
 
 ## Required before release
 
-- Finish the harness presentation, rounded cable bends, strain relief, USB logic connection and supply controls. Current wire routes have been checked against designated endpoints; full collision and all-wire interaction coverage remain pending.
+- Finish harness strain relief and supply controls. Current wire routes and rounded bends have been checked against designated endpoints and all electrical wires have actual-surface interaction coverage; full collision coverage remains pending.
 - Improve glove, servo mount and mechanical assembly details and final visual presentation.
 - Add guided assembly animations, explicit wiring and calibration instructions, matching component images and a source-aligned finished demo.
 - Verify all public stages, return navigation, persistence and desktop/mobile interactions before registering workshop 108.

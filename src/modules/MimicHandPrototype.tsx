@@ -10,6 +10,13 @@ import Electrical from './MimicHandElectrical';
 import {mimicElectricalParts,mimicWires,mimicUnoAt} from '../data/mimic-hand-electrical';
 import './tracker-live-workbench.css';import './mimic-hand-prototype.css';
 const StableUno=memo(Uno);
+function inspectionSurface(target:Object3D){
+ const mesh=target.children.find(o=>(o as any).isMesh) as any;if(!mesh)return null;
+ const geometry=mesh.geometry,params=geometry.parameters;
+ if(geometry.type==='TubeGeometry'){const vertices=geometry.attributes.position,index=Math.floor(vertices.count*.08);return mesh.localToWorld(new Vector3().fromBufferAttribute(vertices,index));}
+ return mesh.localToWorld(new Vector3(params.radiusTop,-params.height*.42,0));
+}
+
 const purple='#b78be8',zero=[0,0,0,0,0],colours=['#bd8e67','#b29b55','#769974','#6d9bad','#9b81b1'];
 function description(id:string){
  const electrical=[...mimicElectricalParts,...mimicWires].find(p=>p.id===id);if(electrical)return electrical;
@@ -57,8 +64,8 @@ function Runtime({controller,curl,pulse,paused,publish,selected}:{controller:Ref
  const s=useThree(),clock=useRef(0),elapsed=useRef(0),carry=useRef(0),focus=useRef(''),anchor=useRef<Group>(null),framed=useRef(false);
  useFrame((_,dt)=>{if(!paused&&!document.hidden){let remaining=carry.current+Math.min(100,dt*1000);while(remaining>=5){clock.current=(clock.current+5)>>>0;const before=controller.current;controller.current=mimicControllerLoop(before,{now:clock.current,pressed:pulse.current>0,adc:mimicGloveAdc(curl.current)});pulse.current=Math.max(0,pulse.current-5);remaining-=5;}carry.current=remaining;elapsed.current+=dt*1000;if(elapsed.current>35){elapsed.current=0;publish(controller.current);}}
   if(!framed.current&&s.controls){s.camera.position.set(-470,520,600);(s.controls as any).target.set(0,50,-10);(s.controls as any).update();framed.current=true;}
-  let target:Object3D|null=null;s.scene.traverse(o=>{if(!target&&o.userData.partId===selected)target=o;});let at=target?trackerSurfaceAnchor(target):null;if(target&&focus.current===selected&&/^mimic-(tendon|return|wire)-/.test(selected)){const mesh=(target as Object3D).children.find(o=>(o as any).isMesh) as any;if(mesh)at=mesh.localToWorld(new Vector3(mesh.geometry.parameters.radiusTop,-mesh.geometry.parameters.height*.42,0));}if(anchor.current){anchor.current.visible=!!at;if(at)anchor.current.position.copy(at);}
-  const frame=(id?:string,direction:[number,number,number]=[-1,1.1,1.2])=>{s.scene.updateMatrixWorld(true);let target:Object3D=s.scene;if(id)s.scene.traverse(o=>{if(o.userData.partId===id)target=o;});let box=new Box3().setFromObject(target);focus.current=id??'';if(id&&/^mimic-(tendon|return|wire)-/.test(id)){const mesh=target.children.find(o=>(o as any).isMesh) as any;if(mesh){const point=mesh.localToWorld(new Vector3(mesh.geometry.parameters.radiusTop,-mesh.geometry.parameters.height*.42,0));box=new Box3().setFromCenterAndSize(point,new Vector3(15,15,15));}}const center=box.getCenter(new Vector3()),span=Math.max(...box.getSize(new Vector3()).toArray(),10),distance=span*1.8/Math.min(1,s.size.width/s.size.height);s.camera.position.copy(center).add(new Vector3(...direction).normalize().multiplyScalar(distance));(s.controls as any)?.target.copy(center);(s.controls as any)?.update();};
+  let target:Object3D|null=null;s.scene.traverse(o=>{if(!target&&o.userData.partId===selected)target=o;});let at=target?trackerSurfaceAnchor(target):null;if(target&&focus.current===selected&&/^mimic-(tendon|return|wire)-/.test(selected)){const point=inspectionSurface(target);if(point)at=point;}if(anchor.current){anchor.current.visible=!!at;if(at)anchor.current.position.copy(at);}
+  const frame=(id?:string,direction:[number,number,number]=[-1,1.1,1.2])=>{s.scene.updateMatrixWorld(true);let target:Object3D=s.scene;if(id)s.scene.traverse(o=>{if(o.userData.partId===id)target=o;});let box=new Box3().setFromObject(target);focus.current=id??'';if(id&&/^mimic-(tendon|return|wire)-/.test(id)){const point=inspectionSurface(target);if(point)box=new Box3().setFromCenterAndSize(point,new Vector3(15,15,15));}const center=box.getCenter(new Vector3()),span=Math.max(...box.getSize(new Vector3()).toArray(),10),distance=span*1.8/Math.min(1,s.size.width/s.size.height);s.camera.position.copy(center).add(new Vector3(...direction).normalize().multiplyScalar(distance));(s.controls as any)?.target.copy(center);(s.controls as any)?.update();};
   (window as any).__mimicPrototype={...s,frame,controller:controller.current,clock:clock.current,curl:curl.current,selected,mechanics:mimicDigitGeometry.map((_,i)=>mimicJointFromServo(i,controller.current.angle[i])),points:mimicDigitGeometry.map((_,i)=>mimicFingerPoints(i,mimicJointFromServo(i,controller.current.angle[i]).joint))};
  });useEffect(()=>()=>{if((window as any).__mimicPrototype?.scene===s.scene)delete(window as any).__mimicPrototype;},[s.scene]);
  return <group ref={anchor}><Label anchor={anchor} text={description(selected).label}/></group>;

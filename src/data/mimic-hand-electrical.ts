@@ -1,5 +1,6 @@
 import {unoR3HeaderPoint} from './bluetooth-car-layout';
 import {mimicDigitGeometry,type MimicPoint} from './mimic-hand-mechanics';
+import uno from './uno-r3-board-layout.json';
 
 /** Millimetres; endpoints are shared by the physical models and wires. */
 export const mimicUnoAt:MimicPoint=[-150,10,130];
@@ -17,6 +18,10 @@ export const mimicServoContact=(i:number,kind:'signal'|'power'|'ground'):MimicPo
 export const mimicBusContact=(i:number,positive:boolean):MimicPoint=>[87+i*29,16,positive?222:205];
 export const mimicSupplyContact=(positive:boolean):MimicPoint=>[positive?250:270,19,168];
 export const mimicButtonContacts={signal:[-211,16,188] as MimicPoint,ground:[-199,16,188] as MimicPoint};
+const usbElement=uno.elements.find(e=>e.name==='X2')!;
+/** Matches the exposed opening of the displayed Uno USB-B receptacle. */
+export const mimicUsbBFace:MimicPoint=[mimicUnoAt[0]+Number(usbElement.x)-34.29-8,mimicUnoAt[1]+.8+5.5,mimicUnoAt[2]+26.67-Number(usbElement.y)];
+export const mimicUsbRoute:MimicPoint[]=[[-211,mimicUsbBFace[1],mimicUsbBFace[2]],[-224,16.3,118.57],[-239,10,133],[-225,10,155],[-225,15,175],[-234,15,175]];
 export type MimicWire={id:string;label:string;why:string;net:string;color:string;radius:number;points:MimicPoint[]};
 const between=(a:MimicPoint,b:MimicPoint,y:number,z:number):MimicPoint[]=>{
  const points:MimicPoint[]=[a,[a[0],y,a[2]],[a[0],y,z],[b[0],y,z],[b[0],y,b[2]],b];
@@ -50,6 +55,8 @@ wire('calibrate','Uno D2 → calibration switch','INPUT_PULLUP holds D2 high whe
 wire('calibrate-ground','Calibration switch → GND','The switch connects only the digital input to ground. It does not switch servo power and is not an emergency stop.','GND','#687480',mimicUnoSocket('GND-D'),mimicButtonContacts.ground,20,178);
 
 export const mimicElectricalParts=[
+ {id:'mimic-usb-cable',label:'USB-A → USB-B logic cable',why:'The USB-B plug fits the Uno socket and the USB-A end represents the computer connection. This cable uploads the sketch, powers Uno logic and carries serial messages at 115200 baud. It does not supply the separate five-servo positive rail. USB enumeration and packet timing are not simulated.'},
+ {id:'mimic-computer-port',label:'Computer USB port',why:'This small enclosure represents the computer-side USB port; the computer itself is omitted from the bench. Upload using the Arduino IDE and read the calibration messages in Serial Monitor at 115200 baud. Keep servo motor power on its own regulated supply.'},
  {id:'mimic-breadboard',label:'Five sensor dividers',why:'Each numbered channel uses one separate five-hole connected strip. A 10 kΩ resistor pulls that junction to the USB-powered Uno 5 V rail. The flex sensor is the lower leg to GND. The servo supply does not pass through this board.'},
  ...mimicDigitGeometry.map((d,i)=>({id:'mimic-resistor-'+i,label:d.name+' · 10 kΩ pull-up',why:`Brown–black–orange–gold: 10 kΩ, 5% tolerance. One lead reaches the logic +5 V rail; the other reaches the ${d.name.toLowerCase()} junction on A${i}. The flex strip then returns from that junction to GND.`})),
  {id:'mimic-positive-bus',label:'Separate servo +5 V block',why:'Six internally common rated screw terminals distribute the independent regulated +5 V supply to five servos. This positive bus is isolated from Uno 5 V.'},

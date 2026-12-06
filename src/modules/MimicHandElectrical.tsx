@@ -1,6 +1,7 @@
-import {useMemo} from 'react';
-import {Quaternion,Vector3} from 'three';
-import {mimicWires,mimicDividerX,mimicBusContact,mimicSupplyContact,mimicButtonContacts,mimicFlexContact,mimicBreadboardZ} from '../data/mimic-hand-electrical';
+import {useMemo,useEffect} from 'react';
+import {Quaternion,Vector3,TubeGeometry} from 'three';
+import {mimicCableCurve} from '../data/mimic-cable-curve';
+import {mimicWires,mimicDividerX,mimicBusContact,mimicSupplyContact,mimicButtonContacts,mimicFlexContact,mimicBreadboardZ,mimicUsbBFace,mimicUsbRoute} from '../data/mimic-hand-electrical';
 import type {MimicPoint} from '../data/mimic-hand-mechanics';
 type Props={selected:string;choose:(id:string)=>void;pressed:boolean};
 const highlight='#b78be8';
@@ -9,12 +10,31 @@ function Rod({a,b,r,color,metal=0}:{a:MimicPoint;b:MimicPoint;r:number;color:str
  const [mid,q,length]=useMemo(()=>{const start=new Vector3(...a),end=new Vector3(...b),delta=end.clone().sub(start);return[start.add(end).multiplyScalar(.5),new Quaternion().setFromUnitVectors(new Vector3(0,1,0),delta.clone().normalize()),delta.length()] as const;},[...a,...b]);
  return <mesh position={mid} quaternion={q} castShadow><cylinderGeometry args={[r,r,length,12]}/><meshStandardMaterial color={color} roughness={metal?.3:.55} metalness={metal}/></mesh>;
 }
-function Path({points,r,color}:{points:MimicPoint[];r:number;color:string}){return <>{points.slice(1).map((b,i)=><Rod key={i} a={points[i]} b={b} r={r} color={color}/>)}</>;}
+function Path({points,r,color}:{points:MimicPoint[];r:number;color:string}){
+ const coordinateKey=points.flat().join(',');
+ const geometry=useMemo(()=>{const curve=mimicCableCurve(points,Math.max(1,r*4));return new TubeGeometry(curve,Math.min(512,Math.max(48,Math.ceil(curve.getLength()/2))),r,10,false);},[coordinateKey,r]);
+ useEffect(()=>()=>geometry.dispose(),[geometry]);
+ return <mesh geometry={geometry} castShadow><meshStandardMaterial color={color} roughness={.58}/></mesh>;
+}
 function Screw({at,color}:{at:MimicPoint;color:string}){return <group position={at}><mesh><cylinderGeometry args={[2.2,2.2,1,20]}/><meshStandardMaterial color={color} metalness={.7} roughness={.35}/></mesh><Solid at={[0,.53,0]} size={[3.1,.15,.45]} color="#384252"/></group>;}
 export default function MimicHandElectrical({selected,choose,pressed}:Props){
  const c=(id:string,base:string)=>selected===id?highlight:base;
  const part=(id:string,children:React.ReactNode)=><group key={id} name={id} userData={{partId:id}} onClick={e=>{e.stopPropagation();choose(id);}}>{children}</group>;
  return <>
+  {part('mimic-usb-cable',<>
+   <Solid at={[mimicUsbBFace[0]-1.5,mimicUsbBFace[1],mimicUsbBFace[2]]} size={[6,7.8,7.8]} color={c('mimic-usb-cable','#b0b8bf')}/>
+   <Solid at={[-201.5,mimicUsbBFace[1],mimicUsbBFace[2]]} size={[18,10,11]} color={c('mimic-usb-cable','#403b5d')}/>
+   {[0,1,2,3].map(i=><Solid key={i} at={[-207+i*2,mimicUsbBFace[1]+5.1,mimicUsbBFace[2]]} size={[.8,.4,10]} color={c('mimic-usb-cable','#665b7d')}/>)}
+   <Path points={mimicUsbRoute} r={2.1} color={c('mimic-usb-cable','#514667')}/>
+   <Solid at={[-240.5,15,175]} size={[13,7,12]} color={c('mimic-usb-cable','#403b5d')}/>
+   <Solid at={[-251.5,15,175]} size={[9,4.4,11]} color={c('mimic-usb-cable','#abb5bd')}/>
+  </>)}
+  {part('mimic-computer-port',<>
+   <Solid at={[-277,15,175]} size={[54,20,54]} color={c('mimic-computer-port','#758191')}/>
+   <Solid at={[-249.7,15,175]} size={[.5,7.5,14]} color="#202a3a"/>
+   {[-1,1].map(side=><group key={side}><Solid at={[-249.3,15+side*3.6,175]} size={[1,.5,14]} color={c('mimic-computer-port','#b6bfc7')}/><Solid at={[-249.3,15,175+side*6.8]} size={[1,7.5,.5]} color={c('mimic-computer-port','#b6bfc7')}/></group>)}
+   {Array.from({length:7},(_,i)=><Solid key={i} at={[-286+i*3,25.1,175]} size={[1,.3,31]} color="#455469"/>)}
+  </>)}
   {part('mimic-breadboard',<group position={[0,0,mimicBreadboardZ]}>
    <Solid at={[-110,11,7.5]} size={[140,10,60]} color={c('mimic-breadboard','#e2e0d7')}/>
    <Solid at={[-110,16.1,-15]} size={[128,.2,.7]} color="#bb6676"/><Solid at={[-110,16.1,30]} size={[128,.2,.7]} color="#648bb3"/>
