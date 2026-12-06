@@ -32,7 +32,7 @@ export const bleArmPowerLinks=[
  {id:'negative-bridge',label:'Return splice A → return splice B',colour:'#60677a',radius:1.2,bareRadius:.55,why:'Joins the two return splices. It carries the return for channels 3–5 and connects splice A to the separate logic reference on splice B.',ends:[bleArmSpliceTerminal(2,1),bleArmSpliceTerminal(3,0)]},
  {id:'logic-reference',label:'Return splice B → Uno GND-P2',colour:'#9b84ba',radius:.45,bareRadius:.27,why:'Gives the servo pulse inputs the Uno/PCA logic reference. It is not the main motor-current return. Without it, the motor rail may exist but the illustrated servo does not accept pulses.',ends:[bleArmSpliceTerminal(3,4,.27),reference]},
 ] satisfies {id:string;label:string;colour:string;radius:number;bareRadius:number;why:string;ends:[BleArmPowerTerminal,BleArmPowerTerminal]}[];
-export function bleArmSpliceContactRadius(bank:number,port:number){for(const l of bleArmPowerLinks)for(const t of l.ends)if(t.bank===bank&&t.port===port)return l.bareRadius;return 0;}
+export function bleArmSpliceContactRadius(bank:number,port:number){for(const l of bleArmPowerLinks)for(const t of l.ends)if(t.bank===bank&&t.port===port)return l.bareRadius;for(let ch=0;ch<6;ch++)for(const positive of[false,true]){const t=bleArmServoTerminal(ch,positive);if(t.bank===bank&&t.port===port)return .27;}return 0;}
 export type BleArmPower={fit:Record<string,[number,number]>;levers:number[][]};
 export const bleArmPowerInitial=():BleArmPower=>({fit:Object.fromEntries(bleArmPowerLinks.map(l=>[l.id,[0,0]])),levers:bleArmPowerBanks.map(()=>Array(5).fill(0))});
 const link=(id:string)=>{const l=bleArmPowerLinks.find(l=>l.id===id);if(!l)throw new RangeError('Unknown actuator connection');return l;};

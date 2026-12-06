@@ -60,3 +60,53 @@ test('all connector travel APIs reject invalid values before building geometry',
   assert.throws(()=>h.bleArmExtensionBuilder(0,'signal',neutral,0,value),RangeError);
  }
 });
+test('bench outputs use the physical servo endpoints rather than virtual branches',()=>{
+ const b=require('../src/data/ble-arm-bench.ts');
+ const arm=s=>{s=b.bleArmBenchPower(s,'logic',true);s=b.bleArmBenchPower(s,'servo',true);s=b.bleArmBenchConnection(s,true);return b.bleArmBenchAdvance(b.bleArmBenchSend(s,'H'),100);};
+ for(let ch=0;ch<6;ch++)for(const part of ['female','male','ground','power','signal']){
+  let s=b.bleArmBenchInitial();if(part==='ground'||part==='power'){const t=h.bleArmHarnessTerminal(ch,part);s=b.bleArmBenchPowerLever(s,t.bank,t.port,1);}
+  s=b.bleArmBenchFitHarness(s,ch,part,12);if(part==='ground'||part==='power'){const t=h.bleArmHarnessTerminal(ch,part);assert.throws(()=>b.bleArmBenchPowerLever(s,t.bank,t.port,0),/Seat/);}
+  s=arm(s);const out=b.bleArmBenchOutputs(s);assert(out.every(o=>o.headerPulseUs!==null));out.forEach((o,i)=>{if(i!==ch)assert(o.powered&&o.pulseUs!==null);else if(part==='signal')assert(o.powered&&o.pulseUs===null);else assert(!o.powered);});
+  assert.throws(()=>b.bleArmBenchFitHarness(s,ch,part,0),/off/);
+ }
+});
+test('prepared extensions reach all upstream joint-limit corner poses at both seating extremes',()=>{
+ const {bleArmCalibration:cal}=require('../src/data/ble-arm-bench.ts');let lower=0,upper=Infinity;
+ for(let mask=0;mask<32;mask++){
+  const a=cal.map((c,i)=>mask&(1<<i)?c.maxAngle:c.minAngle);
+  for(let ch=0;ch<6;ch++)for(const row of h.bleArmHarnessRows)for(const [male,end]of[[0,0],[12,12],[0,12],[12,0]]){
+   const make=h.bleArmExtensionBuilder(ch,row.id,a,male,end);lower=Math.max(lower,make(8).getLength());upper=Math.min(upper,make(120).getLength());
+  }
+ }
+ assert(lower<h.bleArmExtensionLength&&upper>h.bleArmExtensionLength,JSON.stringify({lower,upper}));
+ // This is a corner-pose reach check, not proof of continuous mechanical clearance.
+});
+test('rendered extension routes retain cut length, real plug/terminal joins and bored guide axes',()=>{
+ for(let ch=0;ch<6;ch++)for(const row of h.bleArmHarnessRows)for(const [male,end] of [[0,0],[12,0],[0,12],[12,12],[6,3]]){
+  const curve=h.bleArmExtensionCurve(ch,row.id,neutral,male,end);
+  assert(Math.abs(curve.getLength()-2500)<.003,`${ch} ${row.id} ${male}/${end}: ${curve.getLength()}`);
+  assert(curve.getPoint(0).distanceTo(h.bleArmCouplerPoint(ch,'male',male,row.id,neutral))<1e-7);
+  assert(curve.getPoint(1).distanceTo(h.bleArmHarnessEndPose(ch,row.id,end).exit)<1e-7);
+  const entry=h.bleArmHarnessEntry(ch,row.id),exit=h.bleArmHarnessExit(ch,row.id);
+  for(const hole of [entry,exit])assert(curve.curves.some(c=>{const a=c.getPoint(0),b=c.getPoint(1);return Math.abs(a.x-hole.x)<1e-8&&Math.abs(b.x-hole.x)<1e-8&&Math.abs(a.z-hole.z)<1e-8&&Math.abs(b.z-hole.z)<1e-8&&Math.min(a.y,b.y)<=-18&&Math.max(a.y,b.y)>=-12;}),'Missing straight tabletop penetration');
+ }
+});
+test('a missing servo endpoint holds that illustrated joint while another channel still moves',()=>{
+ const b=require('../src/data/ble-arm-bench.ts');
+ for(let ch=0;ch<6;ch++)for(const row of ['ground','power','signal']){
+  let s=b.bleArmBenchInitial();if(row!=='signal'){const t=h.bleArmHarnessTerminal(ch,row);s=b.bleArmBenchPowerLever(s,t.bank,t.port,1);}s=b.bleArmBenchFitHarness(s,ch,row,12);
+  const original=[...s.pose.angles],other=(ch+1)%6;
+  s=b.bleArmBenchPower(s,'logic',true);s=b.bleArmBenchPower(s,'servo',true);s=b.bleArmBenchConnection(s,true);s=b.bleArmBenchAdvance(b.bleArmBenchSend(s,'H'),500);
+  s=b.bleArmBenchAdvance(b.bleArmBenchSend(s,String.fromCharCode(97+ch).repeat(5)+String.fromCharCode(97+other).repeat(5)),1000);
+  assert.equal(s.controller.current[ch],10);assert.equal(s.controller.current[other],10);
+  assert.equal(s.pose.angles[ch],original[ch]);assert(Math.abs(s.pose.angles[other]-original[other])>.1);
+ }
+});
+test('solved extensions preserve length and endpoints throughout sampled source-limit and interior poses',()=>{
+ const {bleArmCalibration:cal}=require('../src/data/ble-arm-bench.ts');
+ for(let mask=0;mask<32;mask++){
+  const a=cal.map((c,i)=>mask&(1<<i)?c.maxAngle:c.minAngle);
+  for(let ch=0;ch<6;ch++)for(const row of h.bleArmHarnessRows){const curve=h.bleArmExtensionCurve(ch,row.id,a);assert(Math.abs(curve.getLength()-2500)<.003);assert(curve.getPoint(0).distanceTo(h.bleArmCouplerPoint(ch,'male',0,row.id,a))<1e-6);assert(curve.getPoint(1).distanceTo(h.bleArmHarnessEndPose(ch,row.id,0).exit)<1e-6);}
+ }
+ for(const t of [.2,.4,.6,.8]){const a=cal.map((c,i)=>c.minAngle+(c.maxAngle-c.minAngle)*(i%2?t:1-t));for(let ch=0;ch<6;ch++)for(const row of h.bleArmHarnessRows){const curve=h.bleArmExtensionCurve(ch,row.id,a,6,6);assert(Math.abs(curve.getLength()-2500)<.003);assert(curve.getPoint(0).distanceTo(h.bleArmCouplerPoint(ch,'male',6,row.id,a))<1e-6);}}
+});

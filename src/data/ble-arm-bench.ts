@@ -1,4 +1,5 @@
-import {bleArmPowerInitial,bleArmPowerRoutes,bleArmPowerFitEnd,bleArmPowerLever,type BleArmPower} from './ble-arm-power';
+import {bleArmHarnessInitial,bleArmHarnessMove,bleArmHarnessLeads,bleArmHarnessLever,type BleArmHarness,type HarnessRow} from './ble-arm-harness';
+import {bleArmPowerInitial,bleArmPowerRoutes,bleArmPowerFitEnd,type BleArmPower} from './ble-arm-power';
 import {bleArmUsbFitEnd,type BleArmUsbFit} from './ble-arm-usb';
 import {raArmUsbConnected} from './rover-arm-usb';
 import {armLimits} from './ble-arm';
@@ -18,8 +19,8 @@ export const bleArmCalibration:readonly RaArmCalibration[]=armLimits.map(([low,h
  const pulseA=bleArmDeliveredPulse(1500+8*low),pulseB=bleArmDeliveredPulse(1500+8*high),angle=(pulse:number)=>raArmNeutral[i]+(pulse-neutralPulse)*Math.PI/180/8,angleA=angle(pulseA),angleB=angle(pulseB);
  return{pulseA,pulseB,angleA,angleB,minAngle:Math.min(angleA,angleB),maxAngle:Math.max(angleA,angleB),responseMs:80};
 });
-export type BleArmBench={host:boolean;usbFit:BleArmUsbFit;power:BleArmPower;logic:boolean;servo:boolean;connected:boolean;uart:boolean;driverFound:boolean;clock:number;carry:number;queue:number[];radioQueue:number[];logicFit:BleArmLogicFit;controller:BleArmController;driver:RaArmDriver;pose:RaArmPose};
-export const bleArmBenchInitial=():BleArmBench=>({host:false,usbFit:[0,0],power:bleArmPowerInitial(),logic:false,servo:false,connected:false,uart:true,driverFound:true,clock:0,carry:0,queue:[],radioQueue:[],logicFit:bleArmLogicFitInitial(),controller:bleArmControllerSetup(),driver:raArmDriverInitial(),pose:raArmPoseInitial(raArmNeutral)});
+export type BleArmBench={host:boolean;usbFit:BleArmUsbFit;power:BleArmPower;harness:BleArmHarness;logic:boolean;servo:boolean;connected:boolean;uart:boolean;driverFound:boolean;clock:number;carry:number;queue:number[];radioQueue:number[];logicFit:BleArmLogicFit;controller:BleArmController;driver:RaArmDriver;pose:RaArmPose};
+export const bleArmBenchInitial=():BleArmBench=>({host:false,usbFit:[0,0],power:bleArmPowerInitial(),harness:bleArmHarnessInitial(),logic:false,servo:false,connected:false,uart:true,driverFound:true,clock:0,carry:0,queue:[],radioQueue:[],logicFit:bleArmLogicFitInitial(),controller:bleArmControllerSetup(),driver:raArmDriverInitial(),pose:raArmPoseInitial(raArmNeutral)});
 const fitted=(s:BleArmBench,id:string)=>bleArmLogicConnected(s.logicFit,id);
 export const bleArmRadioPowered=(s:BleArmBench)=>s.logic&&fitted(s,'five-feed')&&fitted(s,'ground-feed')&&fitted(s,'radio-vin')&&fitted(s,'radio-ground');
 export const bleArmPcaPowered=(s:BleArmBench)=>s.logic&&fitted(s,'five-feed')&&fitted(s,'ground-feed')&&fitted(s,'pca-vcc')&&fitted(s,'pca-ground');
@@ -29,8 +30,8 @@ export function bleArmBenchFitEnd(s:BleArmBench,id:string,end:0|1,withdrawal:num
 export function bleArmBenchFitUsb(s:BleArmBench,end:0|1,withdrawal:number):BleArmBench{return{...s,usbFit:bleArmUsbFitEnd(s.usbFit,end,withdrawal,s.host||s.servo)};}
 
 export function bleArmBenchFitPower(s:BleArmBench,id:string,end:0|1,value:number):BleArmBench{return{...s,power:bleArmPowerFitEnd(s.power,id,end,value,s.host||s.servo)};}
-export function bleArmBenchPowerLever(s:BleArmBench,bank:number,port:number,value:number):BleArmBench{return{...s,power:bleArmPowerLever(s.power,bank,port,value,s.host||s.servo)};}
-export const bleArmBenchOutputs=(s:BleArmBench)=>{const r=bleArmPowerRoutes(s.power);return raArmDriverOutputs(s.driver,{servoSupply:s.servo&&r.sourceReady,outputEnabled:true,leads:r.channels});};
+export function bleArmBenchPowerLever(s:BleArmBench,bank:number,port:number,value:number):BleArmBench{return{...s,power:bleArmHarnessLever(s.harness,s.power,bank,port,value,s.host||s.servo)};}
+export const bleArmBenchOutputs=(s:BleArmBench)=>{const r=bleArmPowerRoutes(s.power),physical=bleArmHarnessLeads(s.harness,s.power),leads=r.channels.map((lead,ch)=>({power:lead.power&&physical[ch].power,ground:lead.ground&&physical[ch].ground,signal:lead.signal&&physical[ch].signal}));return raArmDriverOutputs(s.driver,{servoSupply:s.servo&&r.sourceReady,outputEnabled:true,leads});};
 function deliver(s:BleArmBench){for(const w of s.controller.writes)s.driver=raArmDriverWrite(s.driver,bus(s),{...w,kind:'servo',id:s.driver.accepted,atUs:s.clock*1000});}
 export function bleArmBenchPower(previous:BleArmBench,source:'logic'|'servo',on:boolean):BleArmBench{
  if((source==='logic'?previous.host:previous.servo)===on)return previous;const s={...previous,[source]:on};
@@ -63,3 +64,5 @@ export function bleArmBenchAdvance(previous:BleArmBench,ms:number):BleArmBench{
  }
  return s;
 }
+
+export function bleArmBenchFitHarness(s:BleArmBench,ch:number,part:'female'|'male'|HarnessRow,value:number):BleArmBench{return{...s,harness:bleArmHarnessMove(s.harness,s.power,ch,part,value,s.host||s.servo)};}

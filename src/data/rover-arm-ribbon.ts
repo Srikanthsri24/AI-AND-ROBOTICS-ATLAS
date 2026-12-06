@@ -1,9 +1,9 @@
-import{CatmullRomCurve3,Vector3}from'three';
+import{Vector3,type Curve}from'three';
 /** A continuously transported ribbon orientation. Projecting a fixed world axis
  * at every sample can reverse the wire order at a vertical tangent. */
 export class RaArmRibbonFrame{
  readonly frames;readonly anchors:{t:number;angle:number}[];
- constructor(readonly route:CatmullRomCurve3,startNormal:Vector3,endNormal:Vector3,constraints:readonly{t:number;normal:Vector3}[]=[]){
+ constructor(readonly route:Curve<Vector3>,startNormal:Vector3,endNormal:Vector3,constraints:readonly{t:number;normal:Vector3}[]=[]){
   this.frames=route.computeFrenetFrames(512,false);
   const angle=(t:number,direction:Vector3)=>{const at=t*512,lo=Math.min(511,Math.floor(at)),tangent=route.getTangentAt(t),normal=this.frames.normals[lo].clone().lerp(this.frames.normals[lo+1],at-lo);normal.addScaledVector(tangent,-normal.dot(tangent)).normalize();const projected=direction.clone().addScaledVector(tangent,-direction.dot(tangent)).normalize();return Math.atan2(tangent.dot(normal.clone().cross(projected)),normal.dot(projected));};
   this.anchors=[{t:0,normal:startNormal},...constraints,{t:1,normal:endNormal}].map(({t,normal})=>({t,angle:angle(t,normal)}));
