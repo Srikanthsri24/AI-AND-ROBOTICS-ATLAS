@@ -8,3 +8,5 @@
 .parking-assembly dl{margin:18px 0;line-height:1.6}
 .parking-assembly dt{font-weight:750;color:#453466;margin-top:12px}
 .parking-assembly dd{margin:4px 0 0}
+
+.parking-loom-active .tracker-inspector{display:block}
