@@ -2520,24 +2520,33 @@ function BellowsSimulatorTest() {
 function SelfParkingTest() {
   return <div className="gp-guide gp-program">
     <div className="gp-program-meta">
-      <div><span>Language</span><strong>Arduino C++</strong></div>
-      <div><span>Tools</span><strong>Arduino IDE, Serial Monitor, ruler, tape and a stopwatch</strong></div>
+      <div><span>Language</span><strong>Arduino C++ · Uno R3 / AVR</strong></div>
+      <div><span>Tools</span><strong>Arduino IDE, USB data cable, Serial Monitor and ruler</strong></div>
+      <div><span>Libraries</span><strong>Built-in Arduino functions · 115200 baud</strong></div>
     </div>
     <div className="gp-program-grid">
-      <section className="gp-program-card"><h3><ListChecks size={20}/> Tune the gap scan and reverse arcs</h3>
+      <section className="gp-program-card"><h3><ListChecks size={20}/> From first upload to a measured parking trial</h3>
         <ol className="gp-program-steps">
-          <li><strong>Upload with motor power off.</strong> Select Arduino Uno and its USB port. The sketch uses built-in functions. Open Serial Monitor at 115200 baud.</li>
-          <li><strong>Check direction and clearance.</strong> Raise both wheels. With valid front and rear targets in view, start and observe both wheels drive forward. Check that moving the front target inside 16 cm stops the drive. Check that another Start press stops the run. Use the battery cutoff before changing any leads.</li>
-          <li><strong>Measure the minimum gap.</strong> Run at the scan speed on the intended floor. Estimate centimeters per second from a marked 30 cm trial. Divide the minimum usable bay length by that speed and multiply by 1000 for a starting MIN_GAP_MS.</li>
-          <li><strong>Tune the entry and recovery.</strong> For a wide bay, adjust FIRST_ARC_MS to enter the gap and SECOND_ARC_MS to straighten. Adjust CENTER_MS after both turns work. Compare a short bay, then repeat a wide-bay trial with a target behind the rover.</li>
+          <li><strong>Keep motor power off.</strong> Switch off the AA pack and raise the wheels. Unplug the cable at the bank, clear the jumper leads, and connect that USB-A plug to the computer. Keep USB-B seated in the Uno. Only one USB source may be connected.</li>
+          <li><strong>Measure before driving.</strong> Download the sensor diagnostic below. In Arduino IDE, select Arduino Uno, the Arduino AVR Boards core and the actual USB port. Open the .ino, Verify and Upload. Open Serial Monitor at 115200 baud. For right, front and rear in turn, place a broad target 20 cm and then 40 cm from the acoustic faces. Record all six readings. A small timing/rounding difference is expected; No echo is not a zero-distance reading.</li>
+          <li><strong>Read and upload the parking sketch.</strong> Open automatic_self_parking.ino. Find START on D2, the three A0–A5 trigger/echo pairs, the D3/D5 speed outputs and D12 STBY. Verify and Upload with motor power still off. There are no extra libraries to install.</li>
+          <li><strong>Return to the driving supply.</strong> Disconnect USB-A from the computer and return the same cable to the bank. Wait one second for all three sensors to be sampled and release Start before pressing it again. The workshop shows live readings; the physical bank-powered car has no screen. A held button at boot does not start the car. The workshop rehearses this connection and a virtual load; it does not compile or upload to physical hardware.</li>
+          <li><strong>Check the wheels above the bench.</strong> Give front and rear sensors valid targets beyond 16 cm. Enable AA power and make one fresh Start press. Confirm both wheel directions. Press Start again to stop; moving the front target below 16 cm should stop forward scanning. Turn AA power off before correcting a motor lead pair.</li>
+          <li><strong>Try the wide bay first.</strong> Use broad curb targets at sensor height. Start beside the first block and watch Scan → first reverse arc → countersteer → centre. The actual supplied defaults are MIN_GAP_MS = 2100, FIRST_ARC_MS = 1150, SECOND_ARC_MS = 1150 and CENTER_MS = 600. The model uses a 130 cm opening; a physical floor needs its own speed and turn measurements.</li>
+          <li><strong>Compare the failure cases.</strong> Reset to the same start and try the 45 cm short bay, then the wide bay with a target in the travel path. Check a fresh Stop press and a missing travel-direction echo. Keep the motor cutoff accessible. A successful trial ends with the whole footprint inside the bay and no target contact.</li>
+          <li><strong>Tune a physical build from measurements.</strong> Time a marked 30 cm scan on the intended floor. Divide the desired bay length by measured speed and multiply by 1000 for a starting MIN_GAP_MS. Change one arc timing at a time, re-upload with AA power off, and repeat both successful and rejected trials.</li>
         </ol>
         <div className="gp-check"><Check size={19}/><div><strong>Expected result</strong><p>{selfParking.test}</p></div></div>
       </section>
       <section className="gp-program-card">
-        <h3>From echo to movement</h3>
-        <p>The three sensors ping individually to reduce interference. The right sensor times the space between curb targets. The active travel sensor checks for at least 16 cm of clearance and stops the motors if its echo is missing.</p>
-        <p>Gap length and reverse arcs depend on surface grip and battery voltage. Repeat measurements on the same floor after changing the wheels or supply.</p>
-        <a className="gp-button gp-secondary" href="./project-files/automatic_self_parking.ino" download>Download Arduino sketch</a>
+        <h3>Why three sensors?</h3>
+        <p>The right sensor times an opening after finding the first curb. It confirms an opening for 220 ms and accepts a measured interval of at least 2100 ms. Front and rear readings check clearance for the current travel direction. One module pings every 60 ms, so each of the three is sampled about every 180 ms.</p>
+        <h3>What makes the car turn?</h3>
+        <p>The H-bridge gives the two wheels different direction and PWM commands. This produces two timed reverse arcs, then a short centring movement. The sketch does not map the environment or measure wheel position. Floor grip, battery voltage and motor differences affect a physical result.</p>
+        <h3>Understand the limits</h3>
+        <p>A missing right echo after the first curb is treated as open space by this source. A missing front or rear echo stops travel in its direction. D12 LOW disables the driver, but old PWM register values can remain visible: a nonzero PWM value alone does not mean the wheels are powered.</p>
+        <a className="gp-button gp-secondary" href="./project-files/parking_sonar_calibration.ino" download>Download sensor diagnostic</a>
+        <a className="gp-button gp-secondary" href="./project-files/automatic_self_parking.ino" download>Download parking sketch</a>
       </section>
     </div>
   </div>;
