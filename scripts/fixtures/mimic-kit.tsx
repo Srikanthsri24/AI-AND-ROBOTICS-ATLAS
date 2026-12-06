@@ -1,0 +1,2 @@
+import {useState} from 'react';import {createRoot} from 'react-dom/client';import Kit from '../../src/modules/MimicGuidePartView';const query=new URLSearchParams(location.search);
+function Fixture(){const [index,setIndex]=useState(Number(query.get('part')??0));(window as any).__setMimicKitIndex=setIndex;return <Kit index={index} capture={query.get('capture')!=='0'}/>;}createRoot(document.getElementById('root')!).render(<Fixture/>);

@@ -1,0 +1,469 @@
+[
+  {
+    "index": 0,
+    "slug": "uno",
+    "ids": [
+      "mimic-uno-pcb",
+      "mimic-uno-tracks",
+      "mimic-uno-socket-D0",
+      "mimic-uno-headers",
+      "mimic-uno-socket-D1",
+      "mimic-uno-socket-D2",
+      "mimic-uno-socket-D3",
+      "mimic-uno-socket-D4",
+      "mimic-uno-socket-D5",
+      "mimic-uno-socket-D6",
+      "mimic-uno-socket-D7",
+      "mimic-uno-socket-D8",
+      "mimic-uno-socket-D9",
+      "mimic-uno-socket-D10",
+      "mimic-uno-socket-D11",
+      "mimic-uno-socket-D12",
+      "mimic-uno-socket-D13",
+      "mimic-uno-socket-GND-D",
+      "mimic-uno-socket-AREF",
+      "mimic-uno-socket-SDA",
+      "mimic-uno-socket-SCL",
+      "mimic-uno-socket-A0",
+      "mimic-uno-socket-A1",
+      "mimic-uno-socket-A2",
+      "mimic-uno-socket-A3",
+      "mimic-uno-socket-A4",
+      "mimic-uno-socket-A5",
+      "mimic-uno-socket-NC",
+      "mimic-uno-socket-IOREF",
+      "mimic-uno-socket-RESET",
+      "mimic-uno-socket-3V3",
+      "mimic-uno-socket-5V",
+      "mimic-uno-socket-GND-P1",
+      "mimic-uno-socket-GND-P2",
+      "mimic-uno-socket-VIN",
+      "mimic-uno-mcu",
+      "mimic-uno-usb",
+      "mimic-uno-bridge",
+      "mimic-uno-power",
+      "mimic-uno-reset",
+      "mimic-uno-programming",
+      "mimic-uno-leds"
+    ],
+    "bounds": {
+      "isBox3": true,
+      "min": {
+        "x": -189.10600008046626,
+        "y": 9.1,
+        "z": 103.32999984741213
+      },
+      "max": {
+        "x": -115.7099981689453,
+        "y": 22.300250002369285,
+        "z": 156.67000000000002
+      }
+    },
+    "sha256": "9ba88a612137e60ed4814eef3f0018261f5e6d71f43edc046355593f74427871",
+    "width": 1600,
+    "height": 1200
+  },
+  {
+    "index": 1,
+    "slug": "flex-resistors",
+    "ids": [
+      "mimic-glove-0",
+      "mimic-resistor-0",
+      "mimic-glove-1",
+      "mimic-resistor-1",
+      "mimic-glove-2",
+      "mimic-resistor-2",
+      "mimic-glove-3",
+      "mimic-resistor-3",
+      "mimic-glove-4",
+      "mimic-resistor-4"
+    ],
+    "bounds": {
+      "isBox3": true,
+      "min": {
+        "x": -29.204999923706055,
+        "y": 0.04999994277954123,
+        "z": -73.66
+      },
+      "max": {
+        "x": 29.204999923706055,
+        "y": 7.330000019073488,
+        "z": 25.28000020980835
+      }
+    },
+    "sha256": "365cd61495d927605814c2be4aba65c81e876edabc06b5064f8f822fa4d2f76c",
+    "width": 1600,
+    "height": 1200
+  },
+  {
+    "index": 2,
+    "slug": "servos",
+    "ids": [
+      "mimic-servo-0",
+      "mimic-servo-mount-0",
+      "mimic-horn-0",
+      "mimic-servo-1",
+      "mimic-servo-mount-1",
+      "mimic-horn-1",
+      "mimic-servo-2",
+      "mimic-servo-mount-2",
+      "mimic-horn-2",
+      "mimic-servo-3",
+      "mimic-servo-mount-3",
+      "mimic-horn-3",
+      "mimic-servo-4",
+      "mimic-servo-mount-4",
+      "mimic-horn-4"
+    ],
+    "bounds": {
+      "isBox3": true,
+      "min": {
+        "x": 69.5,
+        "y": 5,
+        "z": 171
+      },
+      "max": {
+        "x": 220.5,
+        "y": 39.64999999910593,
+        "z": 189
+      }
+    },
+    "sha256": "42b74c5bfc5c136cd226f3984c3c06febe2c0527582fe244b71958697b446d61",
+    "width": 1600,
+    "height": 1200
+  },
+  {
+    "index": 3,
+    "slug": "servo-supply",
+    "ids": [
+      "mimic-ground-bus",
+      "mimic-positive-bus",
+      "mimic-supply",
+      "mimic-wire-supply-five",
+      "mimic-wire-supply-ground"
+    ],
+    "bounds": {
+      "isBox3": true,
+      "min": {
+        "x": 76.5,
+        "y": 5,
+        "z": 95
+      },
+      "max": {
+        "x": 290.5,
+        "y": 43.250000005960466,
+        "z": 238.14126586914062
+      }
+    },
+    "sha256": "2e32b565dc928ac05ed3ff8a81eba0a4712aa1ff32ba80d0e648d5b1958d6f8f",
+    "width": 1600,
+    "height": 1200
+  },
+  {
+    "index": 4,
+    "slug": "card-hand",
+    "ids": [
+      "mimic-stand",
+      "mimic-palm-clamps",
+      "mimic-palm",
+      "mimic-hinge-base-0",
+      "mimic-proximal-0",
+      "mimic-hinge-tip-0",
+      "mimic-distal-0",
+      "mimic-hinge-base-1",
+      "mimic-proximal-1",
+      "mimic-hinge-tip-1",
+      "mimic-distal-1",
+      "mimic-hinge-base-2",
+      "mimic-proximal-2",
+      "mimic-hinge-tip-2",
+      "mimic-distal-2",
+      "mimic-hinge-base-3",
+      "mimic-proximal-3",
+      "mimic-hinge-tip-3",
+      "mimic-distal-3",
+      "mimic-hinge-base-4",
+      "mimic-proximal-4",
+      "mimic-hinge-tip-4",
+      "mimic-distal-4",
+      "mimic-return-0",
+      "mimic-return-1",
+      "mimic-return-2",
+      "mimic-return-3",
+      "mimic-return-4"
+    ],
+    "bounds": {
+      "isBox3": true,
+      "min": {
+        "x": 60.018628274337246,
+        "y": 5,
+        "z": -183.20000076293945
+      },
+      "max": {
+        "x": 226,
+        "y": 127.91000000357627,
+        "z": 7
+      }
+    },
+    "sha256": "26ff6ac5acea130f27066d9779eff1c3606803e6628edaf47dbf60df298f99ac",
+    "width": 1600,
+    "height": 1200
+  },
+  {
+    "index": 5,
+    "slug": "calibration-button",
+    "ids": [
+      "mimic-calibration-button"
+    ],
+    "bounds": {
+      "isBox3": true,
+      "min": {
+        "x": -217.5,
+        "y": 5,
+        "z": 171
+      },
+      "max": {
+        "x": -192.5,
+        "y": 23,
+        "z": 193
+      }
+    },
+    "sha256": "3c6b1a81097b3350025d8d906346c9b80e8d2afb1f07fc47bb665c50c8b2647b",
+    "width": 1600,
+    "height": 1200
+  },
+  {
+    "index": 6,
+    "slug": "input-assembly",
+    "ids": [
+      "mimic-glove-support",
+      "mimic-glove-0",
+      "mimic-glove-1",
+      "mimic-glove-2",
+      "mimic-glove-3",
+      "mimic-glove-4",
+      "mimic-breadboard",
+      "mimic-resistor-0",
+      "mimic-resistor-1",
+      "mimic-resistor-2",
+      "mimic-resistor-3",
+      "mimic-resistor-4",
+      "mimic-wire-flex-0",
+      "mimic-wire-flex-ground-0",
+      "mimic-wire-flex-1",
+      "mimic-wire-flex-ground-1",
+      "mimic-wire-flex-2",
+      "mimic-wire-flex-ground-2",
+      "mimic-wire-flex-3",
+      "mimic-wire-flex-ground-3",
+      "mimic-wire-flex-4",
+      "mimic-wire-flex-ground-4"
+    ],
+    "bounds": {
+      "isBox3": true,
+      "min": {
+        "x": -246.32418474173718,
+        "y": 5,
+        "z": -184
+      },
+      "max": {
+        "x": -40,
+        "y": 138.64999389648438,
+        "z": 97.5
+      }
+    },
+    "sha256": "9a9fe2652a78c10ca27f9a4bdfd8b6a1f9b6c3da6edc62bc8e0a473c8456033d",
+    "width": 1600,
+    "height": 1200
+  },
+  {
+    "index": 7,
+    "slug": "usb-cable",
+    "ids": [
+      "mimic-usb-cable"
+    ],
+    "bounds": {
+      "isBox3": true,
+      "min": {
+        "x": -256,
+        "y": 7.902225017547607,
+        "z": 113.07000000000002
+      },
+      "max": {
+        "x": -186.98,
+        "y": 21.60000000298023,
+        "z": 181
+      }
+    },
+    "sha256": "a928e54d9ae27156d1e1f98aeee8e5a0a99a1325a14bd4cda2c8e054b6e55a15",
+    "width": 1600,
+    "height": 1200
+  },
+  {
+    "index": 8,
+    "slug": "complete-hand",
+    "ids": [
+      "mimic-stand",
+      "mimic-palm-clamps",
+      "mimic-palm",
+      "mimic-hinge-base-0",
+      "mimic-proximal-0",
+      "mimic-hinge-tip-0",
+      "mimic-distal-0",
+      "mimic-hinge-base-1",
+      "mimic-proximal-1",
+      "mimic-hinge-tip-1",
+      "mimic-distal-1",
+      "mimic-hinge-base-2",
+      "mimic-proximal-2",
+      "mimic-hinge-tip-2",
+      "mimic-distal-2",
+      "mimic-hinge-base-3",
+      "mimic-proximal-3",
+      "mimic-hinge-tip-3",
+      "mimic-distal-3",
+      "mimic-hinge-base-4",
+      "mimic-proximal-4",
+      "mimic-hinge-tip-4",
+      "mimic-distal-4",
+      "mimic-servo-0",
+      "mimic-servo-mount-0",
+      "mimic-horn-0",
+      "mimic-tendon-0",
+      "mimic-return-0",
+      "mimic-servo-1",
+      "mimic-servo-mount-1",
+      "mimic-horn-1",
+      "mimic-tendon-1",
+      "mimic-return-1",
+      "mimic-servo-2",
+      "mimic-servo-mount-2",
+      "mimic-horn-2",
+      "mimic-tendon-2",
+      "mimic-return-2",
+      "mimic-servo-3",
+      "mimic-servo-mount-3",
+      "mimic-horn-3",
+      "mimic-tendon-3",
+      "mimic-return-3",
+      "mimic-servo-4",
+      "mimic-servo-mount-4",
+      "mimic-horn-4",
+      "mimic-tendon-4",
+      "mimic-return-4",
+      "mimic-glove-support",
+      "mimic-glove-0",
+      "mimic-glove-1",
+      "mimic-glove-2",
+      "mimic-glove-3",
+      "mimic-glove-4",
+      "mimic-usb-cable",
+      "mimic-computer-port",
+      "mimic-breadboard",
+      "mimic-resistor-0",
+      "mimic-resistor-1",
+      "mimic-resistor-2",
+      "mimic-resistor-3",
+      "mimic-resistor-4",
+      "mimic-ground-bus",
+      "mimic-positive-bus",
+      "mimic-supply",
+      "mimic-calibration-button",
+      "mimic-wire-flex-0",
+      "mimic-wire-flex-ground-0",
+      "mimic-wire-adc-0",
+      "mimic-wire-servo-signal-0",
+      "mimic-wire-servo-power-0",
+      "mimic-wire-servo-ground-0",
+      "mimic-wire-flex-1",
+      "mimic-wire-flex-ground-1",
+      "mimic-wire-adc-1",
+      "mimic-wire-servo-signal-1",
+      "mimic-wire-servo-power-1",
+      "mimic-wire-servo-ground-1",
+      "mimic-wire-flex-2",
+      "mimic-wire-flex-ground-2",
+      "mimic-wire-adc-2",
+      "mimic-wire-servo-signal-2",
+      "mimic-wire-servo-power-2",
+      "mimic-wire-servo-ground-2",
+      "mimic-wire-flex-3",
+      "mimic-wire-flex-ground-3",
+      "mimic-wire-adc-3",
+      "mimic-wire-servo-signal-3",
+      "mimic-wire-servo-power-3",
+      "mimic-wire-servo-ground-3",
+      "mimic-wire-flex-4",
+      "mimic-wire-flex-ground-4",
+      "mimic-wire-adc-4",
+      "mimic-wire-servo-signal-4",
+      "mimic-wire-servo-power-4",
+      "mimic-wire-servo-ground-4",
+      "mimic-wire-logic-five",
+      "mimic-wire-logic-ground",
+      "mimic-wire-common-ground",
+      "mimic-wire-supply-five",
+      "mimic-wire-supply-ground",
+      "mimic-wire-calibrate",
+      "mimic-wire-calibrate-ground",
+      "mimic-uno-pcb",
+      "mimic-uno-tracks",
+      "mimic-uno-socket-D0",
+      "mimic-uno-headers",
+      "mimic-uno-socket-D1",
+      "mimic-uno-socket-D2",
+      "mimic-uno-socket-D3",
+      "mimic-uno-socket-D4",
+      "mimic-uno-socket-D5",
+      "mimic-uno-socket-D6",
+      "mimic-uno-socket-D7",
+      "mimic-uno-socket-D8",
+      "mimic-uno-socket-D9",
+      "mimic-uno-socket-D10",
+      "mimic-uno-socket-D11",
+      "mimic-uno-socket-D12",
+      "mimic-uno-socket-D13",
+      "mimic-uno-socket-GND-D",
+      "mimic-uno-socket-AREF",
+      "mimic-uno-socket-SDA",
+      "mimic-uno-socket-SCL",
+      "mimic-uno-socket-A0",
+      "mimic-uno-socket-A1",
+      "mimic-uno-socket-A2",
+      "mimic-uno-socket-A3",
+      "mimic-uno-socket-A4",
+      "mimic-uno-socket-A5",
+      "mimic-uno-socket-NC",
+      "mimic-uno-socket-IOREF",
+      "mimic-uno-socket-RESET",
+      "mimic-uno-socket-3V3",
+      "mimic-uno-socket-5V",
+      "mimic-uno-socket-GND-P1",
+      "mimic-uno-socket-GND-P2",
+      "mimic-uno-socket-VIN",
+      "mimic-uno-mcu",
+      "mimic-uno-usb",
+      "mimic-uno-bridge",
+      "mimic-uno-power",
+      "mimic-uno-reset",
+      "mimic-uno-programming",
+      "mimic-uno-leds"
+    ],
+    "bounds": {
+      "isBox3": true,
+      "min": {
+        "x": -304,
+        "y": 5,
+        "z": -184
+      },
+      "max": {
+        "x": 290.5,
+        "y": 138.64999389648438,
+        "z": 238.14126586914062
+      }
+    },
+    "sha256": "f1f46fc134a52558a21670180c36b92b7d07780798b0a088ff442822cf2b0468",
+    "width": 1600,
+    "height": 1200
+  }
+]

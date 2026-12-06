@@ -1,6 +1,7 @@
 import {unoR3HeaderPoint} from './bluetooth-car-layout';
 import {mimicDigitGeometry,type MimicPoint} from './mimic-hand-mechanics';
 import uno from './uno-r3-board-layout.json';
+import {mimicFlex,mimicFlexAnchor} from './mimic-flex-sensor';
 
 /** Millimetres; endpoints are shared by the physical models and wires. */
 export const mimicUnoAt:MimicPoint=[-150,10,130];
@@ -11,7 +12,7 @@ export const mimicJunction=(i:number,z=5):MimicPoint=>[mimicDividerX(i),17,mimic
 export const mimicRail=(i:number,positive:boolean):MimicPoint=>[mimicDividerX(i),17,mimicBreadboardZ+(positive?-10:25)];
 export const mimicUnoSocket=(name:string):MimicPoint=>unoR3HeaderPoint(name).map((v,i)=>v*50+mimicUnoAt[i]) as MimicPoint;
 export function mimicFlexContact(i:number,ground=false):MimicPoint {
- const d=mimicDigitGeometry[i],x=ground?1.2:-1.2,z=i===0?22:12,c=Math.cos(d.yaw),s=Math.sin(d.yaw);
+ const d=mimicDigitGeometry[i],x=(ground?1:-1)*mimicFlex.pitch/2,z=mimicFlexAnchor(i)+mimicFlex.lead-.5,c=Math.cos(d.yaw),s=Math.sin(d.yaw);
  return[-160+d.at[0]+x*c+z*s,128.5,-45+d.at[2]-x*s+z*c];
 }
 export const mimicServoContact=(i:number,kind:'signal'|'power'|'ground'):MimicPoint=>[145+(i-2)*29+({signal:3,power:0,ground:-3})[kind],24,187];

@@ -29,5 +29,5 @@ export function mimicControllerLoop(previous:MimicController,input:MimicInput):M
  * Each channel is a 10 kΩ pull-up with a modelled flex resistance to ground. */
 export function mimicGloveAdc(curl:readonly number[]):MimicFive{
  if(curl.length!==5||curl.some(v=>!Number.isFinite(v)||v<0||v>1))throw new RangeError('Use five glove curls from zero to one');
- const flat=[10000,10500,9800,11000,10200],change=[40000,42000,41000,38000,39000];return curl.map((v,i)=>{const resistance=flat[i]+change[i]*v;return Math.round(1023*resistance/(10000+resistance));}) as MimicFive;
+ const flat=[25000,26000,24500,27000,25500],change=[75000,78000,76000,73000,74000];return curl.map((v,i)=>{const resistance=flat[i]+change[i]*v;return Math.round(1023*resistance/(10000+resistance));}) as MimicFive;
 }
