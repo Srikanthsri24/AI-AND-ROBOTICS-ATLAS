@@ -3530,3 +3530,10 @@ Pitch and roll looms now pass through separate case-mounted, three-bore guides o
 Twelve harness tests and focused TypeScript pass. Desktop/phone native checks pass148 actual selections in total, all30 fitting endpoints at both sizes, actual guide/screw bores, GPU jacket passages and real cradle/jaw/screw contacts. A native42-crimp check verifies the metal interfaces and entry/header clearances. Six source-driven joint motions preserve real tube-end joins, guide case frames and rendered guide passages. Browsers closed cleanly; renders reviewed.
 
 **Private, not release-ready:** remaining extension clashes decreased from10 to4 of243 grid poses and from2 to1 of32 corner poses. Current positive failure reports are retained as `docs/qa/evidence/ble-arm-retainer-{grid,corners}.jsonl`. Correct the gripper free span around the moving guides next; full support/mechanism/wiring clearance, assembly/indexing, matching captures, contact transfer and public-stage/persistence gates remain. Published totals stay108/150 (42 Phase1 remaining), plus61 Phase2 guides. The full211-guide goal remains active.
+
+
+## Bluetooth arm all-channel support routing — 7 December 2026 (private)
+
+Shared compact roll-support geometry and all-channel approach/free-span routing now pass the combined243-pose wire/support grid: zero failing poses, compared with86 prior support failures. All17 harness/routing tests, focused strict TypeScript, six native joint-motion checks and16 desktop/phone support selections/highlights/labels pass; browsers closed cleanly. Prepared wire lengths, source behavior and joint ranges remain unchanged. See `docs/qa/ble-arm-workshop.md` and `docs/qa/evidence/ble-arm-all-channel-*`.
+
+This remains a private foundation checkpoint. Review planner performance and temporal/fitting/mechanism clearance, then finish calibrated assembly, matched images, contact-driven transfer and public-stage/persistence gates. No new published workshop is claimed: Phase1 remains108/150 with42 remaining, Phase2 remains61 pending. The full211-guide goal stays active.

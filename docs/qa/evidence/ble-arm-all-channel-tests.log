@@ -1,0 +1,25 @@
+✔ servo cases follow upstream joints and exclude their own shaft rotation (4.798228ms)
+✔ six independent three-wire connections open only their own channel or conductor (6.714952ms)
+✔ servo splice levers cannot close on withdrawn wire; other physical guards remain active (2.117488ms)
+✔ factory wires preserve their own cut length and meet actual relief/connector axes (1282.334018ms)
+✔ all connector travel APIs reject invalid values before building geometry (1.088995ms)
+✔ bench outputs use the physical servo endpoints rather than virtual branches (158.402522ms)
+✔ prepared extensions reach all upstream joint-limit corner poses at both seating extremes (74301.46548ms)
+✔ rendered extension routes retain cut length, real plug/terminal joins and bored guide axes (4345.993242ms)
+✔ a missing servo endpoint holds that illustrated joint while another channel still moves (39.583282ms)
+✔ solved extensions preserve length and endpoints throughout sampled source-limit and interior poses (26967.950115ms)
+✔ outward connector frames stay right handed and factory centre wires keep their nominal 320 mm cut length (0.374615ms)
+✔ moving retainers constrain each conductor through its own bore without sharing row paths (6170.990128ms)
+✔ unobstructed slack preserves the exact authored curve (3.048699ms)
+✔ interpolated slack clears a crossing loom while keeping both approaches fixed (13.743772ms)
+✔ roll/gripper regression checks complete interpolated wire routes at grid pose 194 (1369.5199ms)
+✔ pitch support detour clears the neutral factory loom and moving extensions (1473.855349ms)
+✔ all-channel routes clear the known support crossings without moving their plug exits (5977.867845ms)
+ℹ tests 17
+ℹ suites 0
+ℹ pass 17
+ℹ fail 0
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 114239.749588

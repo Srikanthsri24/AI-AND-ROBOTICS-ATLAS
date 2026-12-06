@@ -29,14 +29,21 @@ export function clearSlackCurve(base:Curve<Vector3>,capsules:readonly SlackCapsu
  // correction to a short neighborhood so a single point cannot form a kink.
  for(let pass=0;pass<32;pass++){
   const fitted=new CatmullRomCurve3(points,false,'centripetal'),corrections=points.map(()=>new Vector3());let penetrated=false;
-  for(let i=0;i<steps;i++)for(const fraction of[.25,.5,.75]){
+  for(let i=0;i<steps;i++){
+   const samples=Math.max(4,Math.min(128,Math.ceil(Math.max(points[i].distanceTo(points[i+1]),i?points[i-1].distanceTo(points[i]):0,i+2<points.length?points[i+1].distanceTo(points[i+2]):0))));
+   for(let sample=1;sample<samples;sample++){const fraction=sample/samples;
    const at=(i+fraction)/steps,p=fitted.getPoint(at),push=new Vector3();
    for(const j of candidates(p)){const c=capsules[j];v.copy(c.b).sub(c.a);const vv=v.lengthSq(),t=vv?Math.max(0,Math.min(1,delta.copy(p).sub(c.a).dot(v)/vv)):0;closest.copy(c.a).addScaledVector(v,t);delta.copy(p).sub(closest);const distance=delta.length(),radius=c.clearance+.6;if(distance>=radius)continue;
-    side.copy(preference);if(vv)side.addScaledVector(v,-side.dot(v)/vv);if(side.lengthSq()<1e-8)side.copy(delta);side.normalize();const signed=delta.dot(side),other=Math.max(0,delta.lengthSq()-signed*signed),needed=other<radius*radius?Math.sqrt(radius*radius-other)-signed:0;
-    const candidate=side.clone().multiplyScalar(Math.max(0,needed));if(candidate.lengthSq()>push.lengthSq())push.copy(candidate);
+    // All interpolation corrections use one world direction. Per-obstacle
+    // perpendicular directions can push adjacent samples back into one another.
+    const distanceAlong=(travel:number)=>{const q=p.clone().addScaledVector(preference,travel),u=vv?Math.max(0,Math.min(1,q.clone().sub(c.a).dot(v)/vv)):0;return q.distanceTo(c.a.clone().addScaledVector(v,u));};
+    let low=0,high=radius*2;for(let n=0;n<12&&distanceAlong(high)<radius;n++)high*=2;
+    for(let n=0;n<20;n++){const mid=(low+high)/2;if(distanceAlong(mid)<radius)low=mid;else high=mid;}
+    const candidate=preference.clone().multiplyScalar(high);if(candidate.lengthSq()>push.lengthSq())push.copy(candidate);
    }
    if(push.lengthSq()<1e-8)continue;penetrated=true;
    for(let k=Math.max(1,i-4);k<=Math.min(steps-1,i+5);k++){const influence=Math.max(0,1-Math.abs(k-i-fraction)/6),correction=push.clone().multiplyScalar(influence*weights[k]);if(correction.lengthSq()>corrections[k].lengthSq())corrections[k].copy(correction);}
+  }
   }
   if(!penetrated)break;
   for(let i=1;i<steps;i++)points[i].add(corrections[i]);

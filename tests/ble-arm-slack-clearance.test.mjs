@@ -26,3 +26,11 @@ test('pitch support detour clears the neutral factory loom and moving extensions
  const result=check([0,-.3,-.7,.35,0,.25]);
  assert.deepEqual(result.fail,[]);assert(result.min>=1.65);
 });
+test('all-channel routes clear the known support crossings without moving their plug exits',()=>{
+ const {check}=require('../scripts/check-ble-arm-support-clearance.cjs'),h=require('../src/data/ble-arm-harness.ts'),{bleArmCalibration:cal}=require('../src/data/ble-arm-bench.ts');
+ for(const pose of[0,51,54,78,132]){
+  const angles=cal.map((c,i)=>i<5?c.minAngle+(c.maxAngle-c.minAngle)*(Math.floor(pose/3**i)%3)/2:c.minAngle);
+  assert.deepEqual(check(angles).fail,[],`support crossing at pose ${pose}`);
+  for(let ch=0;ch<6;ch++)for(const row of h.bleArmHarnessRows){const path=h.bleArmExtensionBuilder(ch,row.id,angles,0,0)(40);assert(path.getPoint(0).distanceTo(h.bleArmCouplerPoint(ch,'male',0,row.id,angles))<1e-6);}
+ }
+});
