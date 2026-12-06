@@ -4,9 +4,9 @@ import {MimicUsbBPlug,MimicUsbAPlug,MimicCableBoot} from './MimicUsbHardware';
 import {Quaternion,Vector3,TubeGeometry} from 'three';
 import {MimicMaterial} from './MimicWorkshopMaterials';
 import {mimicCableCurve} from '../data/mimic-cable-curve';
-import {mimicWires,mimicDividerX,mimicBusContact,mimicSupplyContact,mimicButtonContacts,mimicFlexContact,mimicBreadboardZ,mimicUsbBFace,mimicUsbRoute} from '../data/mimic-hand-electrical';
+import {mimicWires,mimicDividerX,mimicBusContact,mimicBusTerminal,mimicSupplyContact,mimicButtonContacts,mimicFlexContact,mimicBreadboardZ,mimicUsbBFace,mimicUsbRoute} from '../data/mimic-hand-electrical';
 import type {MimicPoint} from '../data/mimic-hand-mechanics';
-type Props={selected:string;choose:(id:string)=>void;pressed:boolean};
+type Props={selected:string;choose:(id:string)=>void;pressed:boolean;outputEnabled?:boolean};
 const highlight='#b78be8';
 function Solid({at,size,color}:{at:MimicPoint;size:MimicPoint;color:string}){return <mesh position={at} castShadow receiveShadow><boxGeometry args={size}/><meshStandardMaterial color={color} roughness={.65}/></mesh>;}
 function Rod({a,b,r,color,metal=0}:{a:MimicPoint;b:MimicPoint;r:number;color:string;metal?:number}){
@@ -20,8 +20,8 @@ function Path({points,r,color}:{points:MimicPoint[];r:number;color:string}){
  return <mesh geometry={geometry} castShadow><MimicMaterial surface="cable" color={color}/></mesh>;
 }
 function Screw({at,color}:{at:MimicPoint;color:string}){return <group position={at}><mesh><cylinderGeometry args={[2.2,2.2,1,20]}/><meshStandardMaterial color={color} metalness={.7} roughness={.35}/></mesh><Solid at={[0,.53,0]} size={[3.1,.15,.45]} color="#384252"/></group>;}
-export function MimicDividerResistor({i,selected=false}:{i:number;selected?:boolean}){const x=mimicDividerX(i),c=(color:string)=>selected?highlight:color;return <group position={[0,0,mimicBreadboardZ]}><Path points={[[x,17,-10],[x,23,-10],[x,23,5],[x,17,5]]} r={.28} color={c('#b4b5b7')}/><Rod a={[x,23,-5.5]} b={[x,23,.5]} r={1.2} color={c('#bfa779')}/>{['#6e4739','#252729','#db9b50','#c7aa5f'].map((color,n)=><Rod key={n} a={[x,23,-5+n*1.4]} b={[x,23,-4.6+n*1.4]} r={1.23} color={c(color)}/>)}</group>;}
-export default function MimicHandElectrical({selected,choose,pressed}:Props){
+export function MimicDividerResistor({i,selected=false}:{i:number;selected?:boolean}){const x=mimicDividerX(i),c=(color:string)=>selected?highlight:color;return <group position={[0,0,mimicBreadboardZ]}><Path points={[[x,15.5,-10],[x,23,-10],[x,23,5],[x,15.5,5]]} r={.28} color={c('#b4b5b7')}/><Rod a={[x,23,-5.5]} b={[x,23,.5]} r={1.2} color={c('#bfa779')}/>{['#6e4739','#252729','#db9b50','#c7aa5f'].map((color,n)=><Rod key={n} a={[x,23,-5+n*1.4]} b={[x,23,-4.6+n*1.4]} r={1.23} color={c(color)}/>)}</group>;}
+export default function MimicHandElectrical({selected,choose,pressed,outputEnabled}:Props){
  const c=(id:string,base:string)=>selected===id?highlight:base;
  const part=(id:string,children:React.ReactNode)=><group key={id} name={id} userData={{partId:id}} onClick={e=>{e.stopPropagation();choose(id);}}>{children}</group>;
  return <>
@@ -48,11 +48,11 @@ export default function MimicHandElectrical({selected,choose,pressed}:Props){
   {[false,true].map(positive=>{const id=positive?'mimic-positive-bus':'mimic-ground-bus';return <group key={id}>{part(id,<>
    <Solid at={[159.5,9,positive?222:205]} size={[166,8,13]} color={c(id,positive?'#93525e':'#404957')}/>
    <Solid at={[159.5,13.2,positive?222:205]} size={[153,1,5]} color={c(id,'#bba372')}/>
-   {Array.from({length:6},(_,i)=>{const p=mimicBusContact(i,positive);return <group key={i}><Solid at={[p[0],15,p[2]]} size={[8,4,9]} color={c(id,'#bda879')}/><Screw at={[p[0],17.5,p[2]]} color={c(id,'#c8ced0')}/>{i<5&&<Solid at={[p[0]+14.5,14,p[2]]} size={[1,8,13]} color={c(id,positive?'#93525e':'#404957')}/>}</group>;})}
+   {Array.from({length:6},(_,i)=>{const p=mimicBusTerminal(i,positive);return <group key={i}><Solid at={[p[0],15,p[2]]} size={[8,4,9]} color={c(id,'#bda879')}/><Screw at={[p[0],17.5,p[2]]} color={c(id,'#c8ced0')}/>{i<5&&<Solid at={[p[0]+14.5,14,p[2]]} size={[1,8,13]} color={c(id,positive?'#93525e':'#404957')}/>}</group>;})}
   </>)}</group>;})}
   {part('mimic-supply',<>
    <Solid at={[260,24,130]} size={[61,38,70]} color={c('mimic-supply','#c9d0d5')}/><Solid at={[260,24,165.5]} size={[57,33,1]} color={c('mimic-supply','#374660')}/>
-   <Solid at={[248,30,166.2]} size={[24,12,.6]} color="#8fae9c"/><Text ref={t=>{if(t)t.gpuAccelerateSDF=false;}} position={[248,33.4,166.6]} font={new URL('./fonts/NotoSans-Regular.ttf',document.baseURI).href} fontSize={1.8} color="#254a36" anchorX="center" anchorY="middle">SET</Text><Text ref={t=>{if(t)t.gpuAccelerateSDF=false;}} position={[248,28.2,166.6]} font={new URL('./fonts/NotoSans-Regular.ttf',document.baseURI).href} fontSize={3.4} color="#254a36" anchorX="center" anchorY="middle">5.0 V</Text>
+   <Solid at={[248,30,166.2]} size={[24,12,.6]} color="#8fae9c"/><Text ref={t=>{if(t)t.gpuAccelerateSDF=false;}} position={[248,33.4,166.6]} font={new URL('./fonts/NotoSans-Regular.ttf',document.baseURI).href} fontSize={1.8} color="#254a36" anchorX="center" anchorY="middle">SET</Text><Text ref={t=>{if(t)t.gpuAccelerateSDF=false;}} position={[248,28.2,166.6]} font={new URL('./fonts/NotoSans-Regular.ttf',document.baseURI).href} fontSize={3.4} color="#254a36" anchorX="center" anchorY="middle">5.0 V</Text>{outputEnabled!==undefined&&<Text ref={t=>{if(t)t.gpuAccelerateSDF=false;}} position={[248,24.9,166.6]} font={new URL('./fonts/NotoSans-Regular.ttf',document.baseURI).href} fontSize={1.2} color="#254a36" anchorX="center" anchorY="middle">{outputEnabled?'OUTPUT ON':'OUTPUT OFF'}</Text>}
    {[false,true].map(positive=>{const at=mimicSupplyContact(positive);return <group key={String(positive)}><Rod a={[at[0],at[1],165.7]} b={at} r={3.5} color={positive?'#ba6169':'#303a4b'}/><Rod a={at} b={[at[0],at[1],169]} r={1.2} color="#b5b9be" metal={.7}/></group>;})}
    {Array.from({length:7},(_,i)=><Solid key={i} at={[260,43.1,105+i*4]} size={[32,.3,1.2]} color="#5c697b"/>)}
   </>)}
@@ -61,8 +61,8 @@ export default function MimicHandElectrical({selected,choose,pressed}:Props){
    <Solid at={[-205,14.5,182]} size={[12,3,12]} color={c('mimic-calibration-button','#303a4b')}/><Solid at={[-205,16.25,182]} size={[12,.5,12]} color={c('mimic-calibration-button','#b7bdc0')}/>
    <mesh position={[-205,pressed?18:20,182]} castShadow><cylinderGeometry args={[3.5,3.7,6,32]}/><meshStandardMaterial color={c('mimic-calibration-button','#9c6ac0')} roughness={.5}/></mesh>
    {[-1,1].flatMap(x=>[-1,1].map(z=><mesh key={x+','+z} position={[-205+x*4.6,16.65,182+z*4.6]} castShadow><cylinderGeometry args={[.6,.6,.3,12]}/><meshStandardMaterial color={c('mimic-calibration-button','#aab4bb')} metalness={.7}/></mesh>))}
-   {[-1,1].map(side=><group key={side}><Path points={[[-205+side*6,14.5,185.5],[-205+side*6,14.5,187],[-205+side*6,16,188]]} r={.45} color={c('mimic-calibration-button','#b5b9be')}/><Path points={[[-205+side*6,14.5,178.5],[-205+side*7,14.5,178.5],[-205+side*7,13,176.5]]} r={.45} color={c('mimic-calibration-button','#b5b9be')}/></group>)}
+   {[-1,1].map(side=><group key={side}><Path points={[[-205+side*6,14.5,185.5],[-205+side*8,14.5,185.5],[-205+side*8,14.5,188]]} r={.45} color={c('mimic-calibration-button','#b5b9be')}/><Path points={[[-205+side*6,14.5,178.5],[-205+side*7,14.5,178.5],[-205+side*7,13,176.5]]} r={.45} color={c('mimic-calibration-button','#b5b9be')}/></group>)}
   </>)}
-  {mimicWires.map(w=>part(w.id,<Path key={w.id} points={w.points} r={w.radius} color={c(w.id,w.color)}/>))}
+  {mimicWires.map(w=>part(w.id,<><Path points={w.points} r={w.radius} color={c(w.id,w.color)}/>{[w.points[0],w.points.at(-1)!].filter(p=>p[1]===17||Math.abs(p[1]-19.3)<1e-8).map((p,i)=><Rod key={i} a={p} b={[p[0],p[1]===17?15.5:14,p[2]]} r={.22} color={c(w.id,'#b9bfc2')} metal={.65}/>)}</>))}
  </>;
 }

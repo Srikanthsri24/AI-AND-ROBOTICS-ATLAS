@@ -38,8 +38,8 @@ export default function MimicHandAssemblyMotion({state,publish}:{state:RefObject
   if(lastFrame.current!==key&&targets.length&&controls){
    scene.updateMatrixWorld(true);const box=new Box3();targets.forEach(o=>box.union(new Box3().setFromObject(o)));
    const offset=new Vector3(...mimicFitSteps[s.index].approach);box.union(box.clone().translate(offset.negate()));
-   const center=box.getCenter(new Vector3()),span=Math.max(35,...box.getSize(new Vector3()).toArray()),distance=span*1.35/Math.min(1,size.width/size.height);
-   camera.position.copy(center).add(new Vector3(-1,1.1,1.2).normalize().multiplyScalar(distance));(controls as any).target.copy(center);(controls as any).update();lastFrame.current=key;
+   const center=box.getCenter(new Vector3()),direction=new Vector3(-1,1.1,1.2).normalize(),right=new Vector3(0,1,0).cross(direction).normalize(),up=direction.clone().cross(right).normalize(),vertical=Math.tan(42*Math.PI/360)/1.3,horizontal=vertical*size.width/size.height;let distance=65;for(const x of[box.min.x,box.max.x])for(const y of[box.min.y,box.max.y])for(const z of[box.min.z,box.max.z]){const corner=new Vector3(x,y,z).sub(center),depth=corner.dot(direction);distance=Math.max(distance,depth+Math.abs(corner.dot(right))/horizontal,depth+Math.abs(corner.dot(up))/vertical);}
+   camera.position.copy(center).addScaledVector(direction,distance);(controls as any).target.copy(center);(controls as any).update();lastFrame.current=key;
   }
  },-1);
  return null;

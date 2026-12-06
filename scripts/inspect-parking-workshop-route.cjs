@@ -3,7 +3,7 @@ async function closeBrowser(b){if(!b.isConnected())return;const off=new Promise(
 (async()=>{const browser=await chromium.launch({channel:'chrome',args:['--enable-unsafe-swiftshader']});try{for(const port of[5190,5191])for(const width of[1300,390]){
  const page=await browser.newPage({viewport:{width,height:1100}}),errors=[];page.setDefaultTimeout(120000);page.on('pageerror',e=>{errors.push(e.stack);console.error(e.stack)});
  await page.goto('http://127.0.0.1:'+port+'/#/project-builder');await page.getByRole('heading',{name:'Guided builds',exact:true}).waitFor();
- assert.match(await page.locator('.gp-section-heading').innerText(),/107 with workshops.*150 projects/);
+ assert.match(await page.locator('.gp-section-heading').innerText(),/108 with workshops.*150 projects/);
  await page.getByLabel('Search projects',{exact:true}).fill('self-car');const card=page.locator('.gp-card').filter({hasText:'Advanced Automatic Self-Car Parking'});assert.equal(await card.count(),1);assert.match(await card.innerText(),/3D Workshop included/);await card.click();
  const nav=page.getByRole('navigation',{name:'Project stages',exact:true});await nav.waitFor({state:'visible'});assert.equal(await nav.getByRole('link').count(),6);
  for(const [index,title]of['Overview','Components','Assembly','Program & test','Finished demo','3D Workshop'].entries()){
@@ -24,5 +24,5 @@ async function closeBrowser(b){if(!b.isConnected())return;const off=new Promise(
  assert.deepEqual(await page.evaluate(()=>[window.__parkingPreview.settings.logicPower,window.__parkingPreview.settings.motorPower]),[false,false]);
  await page.locator('.parking-preview-scene').scrollIntoViewIfNeeded();const bounds=await page.locator('.parking-preview-scene').boundingBox();assert(bounds&&bounds.y>=64&&bounds.height>=250,'Workshop scene must stay below the application header');
  await page.screenshot({path:'/tmp/parking-public-workshop-'+port+'-'+width+'.png'});assert.deepEqual(errors,[]);assert(!await page.evaluate(()=>document.documentElement.scrollWidth>innerWidth));
- console.log('Catalog 107/150, all 6 stages, exact images, real plate fit, settled SPA return, sources off, visible scene PASS '+port+' '+width);await page.close();
+ console.log('Catalog 108/150, all 6 stages, exact images, real plate fit, settled SPA return, sources off, visible scene PASS '+port+' '+width);await page.close();
  }}finally{await closeBrowser(browser);console.log('Native public workshop navigation browser closed');}})().then(()=>process.exit(0)).catch(e=>{console.error(e);process.exit(1)});

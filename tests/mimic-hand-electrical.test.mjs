@@ -28,7 +28,7 @@ test('independent servo positive supply bypasses Uno/breadboard while common gro
  assert.equal(wire('logic-five').net,'LOGIC_5V');
  assert.deepEqual(wire('common-ground').points[0],e.mimicUnoSocket('GND-P2'));
  assert.deepEqual(wire('common-ground').points.at(-1),e.mimicBusContact(5,false));
- assert.deepEqual(wire('supply-ground').points.at(-1),e.mimicBusContact(5,false));
+ assert.deepEqual(wire('supply-ground').points.at(-1),e.mimicBusContact(5,false,'rear'));
  for(let i=0;i<5;i++){
   assert.deepEqual(wire('servo-signal-'+i).points[0],e.mimicUnoSocket('D'+[3,5,6,9,10][i]));
   assert.deepEqual(wire('servo-signal-'+i).points.at(-1),e.mimicServoContact(i,'signal'));

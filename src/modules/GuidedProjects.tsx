@@ -16,6 +16,7 @@ import { horizonTracker } from '../data/horizon-tracker';
 import { gsmEnergy } from '../data/gsm-energy';
 import { bleArm, armNames, armKeys } from '../data/ble-arm';
 import { mimicHand } from '../data/mimic-hand';
+import {mimicGuideKitPhotos} from '../data/mimic-guide-kit';
 import { voiceWater } from '../data/voice-water';
 import { piObjectFollower } from '../data/pi-object-follower';
 import { piBinMonitor } from '../data/pi-bin-monitor';
@@ -132,6 +133,9 @@ const HorizonTrackerDemo = lazy(() => import('./HorizonTrackerDemo'));
 const GsmEnergyDemo = lazy(() => import('./GsmEnergyDemo'));
 const BleArmDemo = lazy(() => import('./BleArmDemo'));
 const MimicHandDemo = lazy(() => import('./MimicHandDemo'));
+const MimicHandWorkshop=lazy(()=>import('./MimicHandWorkshop'));
+const MimicGuidePartView=lazy(()=>import('./MimicGuidePartView'));
+const MimicHandProgram=lazy(()=>import('./MimicHandProgram'));
 const DialGaugeDemo = lazy(() => import('./DialGaugeDemo'));
 const DrawbridgeDemo = lazy(() => import('./DrawbridgeDemo'));
 const LetterSorterDemo = lazy(() => import('./LetterSorterDemo'));
@@ -376,7 +380,7 @@ const TrackerAssemblyWorkbench=lazy(()=>import('./TrackerAssemblyWorkbench'));
 const SolarMeterWorkshop=lazy(()=>import('./SolarMeterWorkshop'));
 const AndroidSnakeWorkshop=lazy(()=>import('./AndroidSnakeWorkshop'));
 const TankRefillWorkshop=lazy(()=>import('./TankRefillWetPreview'));
-const workshopProjectIds = new Set(['directory-61','directory-60','directory-59','directory-58','directory-56','directory-55','directory-54','directory-53','directory-52','directory-51','directory-50','directory-49','directory-48','directory-47','directory-46','directory-45','directory-44','directory-43','directory-42','directory-40','directory-39','directory-37','directory-36','directory-35','directory-27','directory-26','directory-25','directory-24','directory-23','directory-22','directory-21','directory-20','directory-19','directory-18','directory-17','directory-16','directory-15','directory-14','directory-13','directory-12','directory-11','directory-10','directory-9','directory-8','directory-7','directory-6','directory-5','directory-4','directory-3','directory-2','directory-1','rover-project','hand-project','soil-observer','home-project','ambient-light','traffic-sequencer','button-indicator','mechanism-study','desktop-arm','vision-counter','model-streetlight','wardrobe-light','reading-corner-indicator','greenhouse-shade-monitor','display-case-light','stair-model-marker','window-shadow-detector','school-diorama-night-mode','camping-model-lantern','tunnel-model-light','terrarium-temperature-flag','desk-comfort-monitor','seed-tray-temperature-flag','sunlit-window-monitor','model-incubator-temperature-alert','aquarium-model-temperature-alert','solar-oven-model-monitor','vent-outlet-temperature-indicator','cold-pack-warming-indicator','equipment-enclosure-monitor','basil-pot-moisture-flag','seedling-tray-moisture-check','sandy-soil-calibration','clay-soil-calibration','mulch-moisture-experiment','drainage-bottle-experiment','plant-pot-depth-comparison','capillary-watering-model','soil-drying-timer-study','window-box-comparison','library-help-button','quiz-desk-response-button','model-doorbell-panel','model-elevator-call-light','accessible-desk-switch','model-crossing-request','mailbox-test-flag','drawer-closed-indicator','handheld-signal-paddle','game-controller-input-tester','model-parking-barrier','cardboard-dial-gauge','mini-drawbridge-model','model-letter-sorter-flap','desktop-camera-pan-model','model-wind-vane-pointer']);
+const workshopProjectIds = new Set(['directory-63','directory-61','directory-60','directory-59','directory-58','directory-56','directory-55','directory-54','directory-53','directory-52','directory-51','directory-50','directory-49','directory-48','directory-47','directory-46','directory-45','directory-44','directory-43','directory-42','directory-40','directory-39','directory-37','directory-36','directory-35','directory-27','directory-26','directory-25','directory-24','directory-23','directory-22','directory-21','directory-20','directory-19','directory-18','directory-17','directory-16','directory-15','directory-14','directory-13','directory-12','directory-11','directory-10','directory-9','directory-8','directory-7','directory-6','directory-5','directory-4','directory-3','directory-2','directory-1','rover-project','hand-project','soil-observer','home-project','ambient-light','traffic-sequencer','button-indicator','mechanism-study','desktop-arm','vision-counter','model-streetlight','wardrobe-light','reading-corner-indicator','greenhouse-shade-monitor','display-case-light','stair-model-marker','window-shadow-detector','school-diorama-night-mode','camping-model-lantern','tunnel-model-light','terrarium-temperature-flag','desk-comfort-monitor','seed-tray-temperature-flag','sunlit-window-monitor','model-incubator-temperature-alert','aquarium-model-temperature-alert','solar-oven-model-monitor','vent-outlet-temperature-indicator','cold-pack-warming-indicator','equipment-enclosure-monitor','basil-pot-moisture-flag','seedling-tray-moisture-check','sandy-soil-calibration','clay-soil-calibration','mulch-moisture-experiment','drainage-bottle-experiment','plant-pot-depth-comparison','capillary-watering-model','soil-drying-timer-study','window-box-comparison','library-help-button','quiz-desk-response-button','model-doorbell-panel','model-elevator-call-light','accessible-desk-switch','model-crossing-request','mailbox-test-flag','drawer-closed-indicator','handheld-signal-paddle','game-controller-input-tester','model-parking-barrier','cardboard-dial-gauge','mini-drawbridge-model','model-letter-sorter-flap','desktop-camera-pan-model','model-wind-vane-pointer']);
 const stages = ['Overview','Components','Assembly','Program & test','Finished demo'];
 const routes = ['overview','components','assembly','test','demo','workshop'];
 const image = (id: string) => `./images/blueprint-illustrations/${id}.webp`;
@@ -405,7 +409,7 @@ const gpsGsmCover = './images/project-covers/gps-gsm-location.jpg';
 const horizonTrackerCover = './images/project-covers/horizon-tracker.jpg';
 const gsmEnergyCover = './images/project-covers/gsm-energy.jpg';
 const bleArmCover = './images/project-covers/bluetooth-arm.jpg';
-const mimicHandCover = './images/project-covers/animatronic-mimic-hand.jpg';
+const mimicHandCover = './images/mimic-hand-kit/complete-hand.png';
 const dialGaugeCover = './images/project-covers/cardboard-dial-gauge.jpg';
 const drawbridgeCover = './images/project-covers/mini-drawbridge-model.jpg';
 const letterSorterCover = './images/project-covers/model-letter-sorter-flap.jpg';
@@ -692,7 +696,7 @@ function VirtualAsset({index,kind}: {index:number;kind?:'mine'|'orbit'}) {
   return <div className="gp-rocket-asset"><Icon size={42} aria-hidden="true"/></div>;
 }
 function PartPhotos({name,projectId}: {name:string; projectId:string}) {
-  const photos = projectId==='directory-61'?parkingGuideKitPhotos(name):projectPartPhotos(name);
+  const photos = projectId==='directory-63'?mimicGuideKitPhotos(name):projectId==='directory-61'?parkingGuideKitPhotos(name):projectPartPhotos(name);
   return <div className="gp-part-photos">
     {photos.length ? photos.map(photo => <figure key={photo.path}>
       <img src={photo.path} alt={photo.label}/>
@@ -1050,30 +1054,7 @@ function BleArmTest() {
   </div>;
 }
 
-function MimicHandTest() {
-  return <div className="gp-guide gp-program">
-    <div className="gp-program-meta">
-      <div><span>Language</span><strong>Arduino C++</strong></div>
-      <div><span>Tools</span><strong>Arduino IDE, Arduino Servo library, USB Serial Monitor</strong></div>
-    </div>
-    <div className="gp-program-grid">
-      <section className="gp-program-card"><h3><ListChecks size={20}/> Capture the glove's motion</h3>
-        <ol className="gp-program-steps">
-          <li><strong>Upload and center.</strong> Install Servo by Arduino. Upload to the Uno and open Serial Monitor at 115200 baud. Check each servo at its 90° rest position before attaching a tendon.</li>
-          <li><strong>Capture both endpoints.</strong> With the glove open, press Calibrate. Curl all five digits comfortably and press again. If the log names an input, check that strip’s divider and placement and repeat.</li>
-          <li><strong>Test one channel.</strong> Move the index finger while keeping the others still. The index tendon should pull gradually. Repeat on the other four digits before copying a point or pinch.</li>
-          <li><strong>Set safe travel.</strong> Start with light tendon tension. Change the per-finger endpoint in the curled array if any linkage binds or needs the opposite pull direction. Press Calibrate again to record both glove poses from scratch.</li>
-        </ol>
-        <div className="gp-check"><Check size={19}/><div><strong>Expected result</strong><p>{mimicHand.test}</p></div></div>
-      </section>
-      <section className="gp-program-card">
-        <h3>Follow one channel</h3>
-        <p>A1 reads the index divider. The Uno maps the reading between the two captured counts to the index servo angles, limits it to that range, and adjusts D5 in small steps. The elastic return straightens the finger when the horn releases the tendon.</p>
-        <a className="gp-button gp-secondary" href="./project-files/animatronic_mimic_hand.ino" download>Download Arduino sketch</a>
-      </section>
-    </div>
-  </div>;
-}
+function MimicHandTest() {return <Suspense fallback={<p role="status">Loading the hand programming guide…</p>}><MimicHandProgram/></Suspense>;}
 
 function DialGaugeTest() {
   return <div className="gp-guide gp-program">
@@ -3216,6 +3197,7 @@ export function Build({project, stage, art, expansion}: {project: Project;stage:
       <a key={name} href={link(project.id,i)} aria-current={i===stage?'step':undefined}><span>{i+1}</span>{name}</a>)}</nav>
     <section className="gp-panel" aria-labelledby="gp-stage">
       <h2 id="gp-stage" ref={heading} tabIndex={-1}>{buildStages[stage]}</h2>
+      {stage===5 && isMimicHand && <Suspense fallback={<p role="status">Loading the five-channel hand workshop…</p>}><MimicHandWorkshop/></Suspense>}
       {stage===5 && isSelfParking && <Suspense fallback={<p role="status">Loading the three-sonar parking workshop…</p>}><ParkingWorkshop embedded/></Suspense>}
       {stage===5 && project.id==='directory-60' && <Suspense fallback={<p role="status">Loading the dual-axis tracker workshop…</p>}><TrackerAssemblyWorkbench embedded/></Suspense>}
       {stage===5 && project.id==='directory-59' && <Suspense fallback={<p role="status">Preparing the wearable oscilloscope workshop…</p>}><ScopeWorkshop/></Suspense>}
@@ -3442,7 +3424,7 @@ export function Build({project, stage, art, expansion}: {project: Project;stage:
             <figure className="gp-assembly-model">
               <figcaption><strong>3D part view</strong><span>Drag to rotate · Scroll to zoom</span></figcaption>
               <Suspense fallback={<p role="status">Loading the 3D part…</p>}>
-                <>{isSelfParking?<ParkingGuidePartView index={currentPart}/>:isWearableScope?<ScopeGuidePartView index={currentPart}/>:isAutomaticTap?<TapGuidePartView index={currentPart}/>:project.id==='directory-35'?<RoverArmGuidePartView index={currentPart}/>:isPickBalance&&balanceGuidePartModes[currentPart]?<BalanceGuidePartView index={currentPart} name={partName}/>:isPickBalance&&pickGuidePartModes[currentPart]?<PickRoverGuidePartView index={currentPart} name={partName}/>:<ProjectPartView name={partName}/>}</>
+                <>{isMimicHand?<MimicGuidePartView index={currentPart}/>:isSelfParking?<ParkingGuidePartView index={currentPart}/>:isWearableScope?<ScopeGuidePartView index={currentPart}/>:isAutomaticTap?<TapGuidePartView index={currentPart}/>:project.id==='directory-35'?<RoverArmGuidePartView index={currentPart}/>:isPickBalance&&balanceGuidePartModes[currentPart]?<BalanceGuidePartView index={currentPart} name={partName}/>:isPickBalance&&pickGuidePartModes[currentPart]?<PickRoverGuidePartView index={currentPart} name={partName}/>:<ProjectPartView name={partName}/>}</>
               </Suspense>
             </figure>
             <div className="gp-part-preview">

@@ -4,11 +4,11 @@
   "counts": {
     "catalog": 211,
     "publishedGuides": 150,
-    "registeredWorkshops": 107,
-    "registeredRenderBranches": 107,
+    "registeredWorkshops": 108,
+    "registeredRenderBranches": 108,
     "phase1Cohort": 150,
-    "phase1Registered": 107,
-    "phase1AwaitingWorkshop": 43,
+    "phase1Registered": 108,
+    "phase1AwaitingWorkshop": 42,
     "phase2Cohort": 61,
     "phase2Published": 0,
     "phase2Registered": 0,
@@ -16,6 +16,9 @@
     "phase2Unpublished": 61
   },
   "renderedWorkshopComponents": {
+    "directory-63": [
+      "MimicHandWorkshop"
+    ],
     "directory-61": [
       "ParkingWorkshop"
     ],
@@ -766,13 +769,13 @@
     {
       "id": "directory-61",
       "title": "Advanced Automatic Self-Car Parking"
-    }
-  ],
-  "phase1AwaitingWorkshop": [
+    },
     {
       "id": "directory-63",
       "title": "Animatronic Hand mimicking human gestures"
-    },
+    }
+  ],
+  "phase1AwaitingWorkshop": [
     {
       "id": "directory-64",
       "title": "Robotic Arm controlled via Bluetooth"

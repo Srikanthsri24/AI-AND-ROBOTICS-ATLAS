@@ -4,7 +4,7 @@ import './mimic-guide-kit.css';
 const neutral=mimicControllerSetup(),open=[0,0,0,0,0];
 function LooseFlexKit({selected,choose}:{selected:string;choose:(id:string)=>void}){return <>{open.map((_,i)=><group key={i}>
  <group position={[(i-2)*13,-mimicFlex.radius+mimicFlex.thickness/2+.05,-mimicFlexAnchor(i)]} userData={{partId:'mimic-glove-'+i}} onClick={e=>{e.stopPropagation();choose('mimic-glove-'+i);}}><FlexStrip i={i} selected={selected==='mimic-glove-'+i}/></group>
- <group position={[(i-2)*13-mimicDividerX(i),-16.9,20-mimicBreadboardZ]} userData={{partId:'mimic-resistor-'+i}} onClick={e=>{e.stopPropagation();choose('mimic-resistor-'+i);}}><MimicDividerResistor i={i} selected={selected==='mimic-resistor-'+i}/></group>
+ <group position={[(i-2)*13-mimicDividerX(i),-15.45,20-mimicBreadboardZ]} userData={{partId:'mimic-resistor-'+i}} onClick={e=>{e.stopPropagation();choose('mimic-resistor-'+i);}}><MimicDividerResistor i={i} selected={selected==='mimic-resistor-'+i}/></group>
  </group>)}</>;}
 function isVisible(o:Object3D){for(let p:Object3D|null=o;p;p=p.parent)if(!p.visible)return false;return true;}
 function bounds(root:Object3D){const box=new Box3();root.updateWorldMatrix(true,true);root.traverse(o=>{if((o as Mesh).isMesh&&isVisible(o))box.union(new Box3().setFromObject(o));});return box;}
