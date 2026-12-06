@@ -1,20 +1,23 @@
+import {bleArmOperationInitial,bleArmOperationPower,bleArmOperationConnect,bleArmOperationAdvance,bleArmOperationRequest,bleArmOperationObserve,type BleArmOperation} from './ble-arm-operation';
 import {bleArmWiringInitial,bleArmWiringStart,bleArmWiringAdvance,type BleArmWiring} from './ble-arm-wiring';
 import {bleArmBoardAssemblyInitial,bleArmBoardFitStart,bleArmBoardFitAdvance,bleArmSecuredBoards,type BleArmBoardAssembly} from './ble-arm-board-assembly';
 import {bleArmServiceInitial,bleArmServiceSelect,bleArmServicePower,bleArmServiceConnect,bleArmServiceCommand,bleArmServiceAdvance,bleArmServiceObserve,bleArmServiceRecord,type BleArmServiceBench,type BleArmCalibrationCheck} from './ble-arm-calibration';
 import {raArmAssemblyInitial,raArmAssemblyStart,raArmAssemblyAdvance,raArmMechanicalFits,type RaArmAssembly} from './rover-arm-assembly';
 /** Source-driven unloaded checks, mechanism and controller mounting. Final
  * connections and the operating/contact trial are separate workshop stages. */
-export type BleArmAssemblyFlow={phase:'unloaded-checks'|'mechanics'|'boards'|'wiring';service:BleArmServiceBench;assembly:RaArmAssembly;boards:BleArmBoardAssembly;wiring:BleArmWiring};
+export type BleArmAssemblyFlow={phase:'unloaded-checks'|'mechanics'|'boards'|'wiring'|'operation';service:BleArmServiceBench;assembly:RaArmAssembly;boards:BleArmBoardAssembly;wiring:BleArmWiring;operation:BleArmOperation|null};
 export type BleArmAssemblyAction=
  |{type:'select';channel:number}|{type:'power';source:'logic'|'servo';on:boolean}|{type:'connect';connected:boolean}
- |{type:'request'|'observe';check:BleArmCalibrationCheck}|{type:'record'}|{type:'begin-mechanics'}|{type:'begin-boards'}|{type:'begin-wiring'}
+ |{type:'request'|'observe';check:BleArmCalibrationCheck}|{type:'record'}|{type:'begin-mechanics'}|{type:'begin-boards'}|{type:'begin-wiring'}|{type:'begin-operation'}
+ |{type:'operating-power';source:'logic'|'servo';on:boolean}|{type:'operating-connect';connected:boolean}|{type:'operating-request'|'operating-observe';id:string}
  |{type:'fit';id:string}|{type:'advance';ms:number};
-export const bleArmAssemblyInitial=():BleArmAssemblyFlow=>({phase:'unloaded-checks',service:bleArmServiceInitial(),assembly:raArmAssemblyInitial(),boards:bleArmBoardAssemblyInitial(),wiring:bleArmWiringInitial()});
+export const bleArmAssemblyInitial=():BleArmAssemblyFlow=>({phase:'unloaded-checks',service:bleArmServiceInitial(),assembly:raArmAssemblyInitial(),boards:bleArmBoardAssemblyInitial(),wiring:bleArmWiringInitial(),operation:null});
 export const bleArmMechanicsReady=(s:BleArmAssemblyFlow)=>s.phase==='mechanics'&&!s.assembly.active&&raArmMechanicalFits.every(f=>s.assembly.completed.includes(f.id));
 export const bleArmControllersReady=(s:BleArmAssemblyFlow)=>s.phase==='boards'&&!s.boards.active&&bleArmSecuredBoards(s.boards).length===3;
 export function bleArmAssemblyAct(s:BleArmAssemblyFlow,action:BleArmAssemblyAction):BleArmAssemblyFlow{
  if(action.type==='advance'){
   if(!Number.isFinite(action.ms)||action.ms<0||action.ms>60000)throw new RangeError('Use a finite workshop interval up to one minute');
+  if(s.phase==='operation')return{...s,operation:bleArmOperationAdvance(s.operation!,action.ms)};
   if(s.phase==='wiring')return{...s,wiring:bleArmWiringAdvance(s.wiring,action.ms)};
   return s.phase==='unloaded-checks'?{...s,service:bleArmServiceAdvance(s.service,action.ms)}:s.phase==='mechanics'?{...s,assembly:raArmAssemblyAdvance(s.assembly,action.ms)}:{...s,boards:bleArmBoardFitAdvance(s.boards,action.ms)};
  }
@@ -27,6 +30,19 @@ export function bleArmAssemblyAct(s:BleArmAssemblyFlow,action:BleArmAssemblyActi
  if(action.type==='begin-boards'){
   if(!bleArmMechanicsReady(s)||s.service.bench.host||s.service.bench.servo)throw new Error('Finish the mechanical assembly with both sources off first');
   return{...s,phase:'boards'};
+ }
+ if(action.type==='begin-operation'){
+  if(s.phase!=='wiring')throw new Error('Complete final wiring before operating checks');
+  return{...s,phase:'operation',operation:bleArmOperationInitial(s.wiring)};
+ }
+ if(action.type==='operating-power'||action.type==='operating-connect'||action.type==='operating-request'||action.type==='operating-observe'){
+  if(s.phase!=='operation'||!s.operation)throw new Error('Complete final wiring before operating checks');
+  switch(action.type){
+   case'operating-power':return{...s,operation:bleArmOperationPower(s.operation,action.source,action.on)};
+   case'operating-connect':return{...s,operation:bleArmOperationConnect(s.operation,action.connected)};
+   case'operating-request':return{...s,operation:bleArmOperationRequest(s.operation,action.id)};
+   case'operating-observe':return{...s,operation:bleArmOperationObserve(s.operation,action.id)};
+  }
  }
  if(action.type==='begin-wiring'){
   if(!bleArmControllersReady(s)||s.service.bench.host||s.service.bench.servo)throw new Error('Finish all controller mounting before final wiring');

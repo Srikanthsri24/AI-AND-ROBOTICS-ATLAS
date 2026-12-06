@@ -1,0 +1,35 @@
+✔ empty flow cannot skip calibration or prepopulate a mechanical fitting (6.090833ms)
+✔ six source-driven checks unlock ordered real-part fitting and partial animation (93.055906ms)
+✔ invalid intervals and duplicate fits cannot alter the flow (47.79268ms)
+✔ board stage starts empty and cannot bypass mechanical assembly (7.99753ms)
+✔ mounts use four Uno holes, four driver holes and the two real radio holes (0.739631ms)
+✔ ordered source-checked build animates all twelve controller fittings before becoming ready (76.856126ms)
+✔ powered, duplicate and active controller fittings are rejected (37.335248ms)
+✔ invalid intervals, unknown fits and future hardware stay unready (26.665713ms)
+✔ service jig starts unpowered with no calibration or completed assembly evidence (7.638518ms)
+✔ only the selected unloaded channel receives a real output (45.503204ms)
+✔ all six channels use H and their own lowercase/uppercase source jog commands (73.485259ms)
+✔ power order, channel changes and pending requests are guarded (1.225334ms)
+✔ observations require actual delivered pulse, settled pose and single-servo isolation (6.196961ms)
+✔ recording requires all three observations, both sources off and an unloaded horn (13.142799ms)
+✔ a new power cycle clears stale observations and six results remain separate from mechanical completion (44.461324ms)
+✔ a verified unloaded result unlocks the real horn fitting without skipping preceding hardware (4.533974ms)
+✔ a service jig with another connected servo or failed driver cannot supply calibration evidence (4.569714ms)
+✔ operating stage requires all real final connections and begins off, unarmed and unchecked (7.934552ms)
+✔ H and six source jog/return pairs require actual settled pulses and assembled poses on all channels (76.307012ms)
+✔ power sequence prevents USB removal under servo power and clears stale observations without resetting the held pose (8.030261ms)
+✔ a missing lead, wrong mode, unsettled joint or failed driver cannot be confirmed (10.024924ms)
+✔ disconnecting the phone does not fake completed motion checks or cancel source targets (9.595107ms)
+✔ final wiring starts disconnected and does not reuse the prewired service jig (12.300914ms)
+✔ seventy-six unique operations cover all real endpoints and close every lever (0.499632ms)
+✔ real source-checked assembly gates final wiring and all actual contacts finish disconnected from power (86.770805ms)
+✔ order, concurrent fitting, powered edits, unknown steps and invalid time are rejected (0.905749ms)
+✔ camera directions face actual connector entry sides instead of looking through their housings (3.005203ms)
+ℹ tests 27
+ℹ suites 0
+ℹ pass 27
+ℹ fail 0
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 1795.958444
