@@ -118,10 +118,10 @@ Evidence:
 ## Required before public registration
 
 1. Verify the full mechanical assembly sequence’s moving clearances; finish cover/part-image correspondence and studio lighting. The 56-step mechanical sequence and interaction checks below are authored; full moving-clearance admission is still pending.
-2. Join the validated connector, cable and USB checks below into full assembly/program admission. Ordered two-tail installation and both installation/practice housing sweeps are now verified. Preserve the stated sampled-jacket and prepared-joint limits. Do not imply an open STBY pin is automatically safe: the retained driver board has a pull-up.
-3. Join the 56-step mechanical sequence and the 55-step ordered harness installation below into one narrated build journey and checkpoint flow. Keep the individual inspection/practice modes available without treating them as full-build completion.
+2. Connector, cable and USB admission is now connected in the private guided journey below. Ordered two-tail installation and both installation/practice housing sweeps are verified. Preserve the stated sampled-jacket and prepared-joint limits. Do not imply an open STBY pin is automatically safe: the retained driver board has a pull-up.
+3. The private unified journey and atomic checkpoint flow below now join all 56 mechanical and 55 harness steps, USB fitting, programming and the working demo. Individual practice remains separate from full-build completion.
 4. Integrate the validated virtual programming/calibration/trial lesson with the verified kit USB fitting, remaining animated computer source-transfer and full-build admission flow. The current virtual load does not animate a computer connection or program physical hardware. Preserve the documented early-Start and missing-echo limitations.
-5. Integrate the working controller demo, new measured calibration/trial and remaining guided experiments into the complete student narrative; align all five existing guide stages and component images with the final kit.
+5. The private journey now integrates calibration, the trial and a separate one-click working demo with phase explanations. Align all five public guide stages and component images with the final kit; finish the remaining guided experiments.
 6. Integrate the sixth public route only after desktop/phone interaction, fit/connection, navigation/return and production-build verification. Then advance the count to 107. Continue the remaining frozen Phase 1 cohort before the 61 Phase 2 guides.
 
 ## Private mechanical practice checkpoint — 6 December 2026
@@ -187,3 +187,20 @@ Evidence:
 The ordered harness itself is implemented and verified. The private preview still needs the unified mechanical-to-electrical-to-programming journey, animated computer source transfer, final mechanical moving-clearance/cover correspondence checks and public guide/route integration. It is not registered as workshop 107. Inventory remains **150 published guides / 106 registered workshops**; 44 Phase 1 workshops and 61 Phase 2 guides/workshops remain pending.
 
 Production Vite build passes in 39.90 s (`/tmp/parking-loom-production-build.log`); `dist` is refreshed for the currently published application. The existing large-chunk warning remains. The new ordered installation stays in the private parking preview until the remaining public-registration requirements are met.
+
+## Private unified guided build — 6 December 2026
+
+The private parking preview now connects actual mechanical assembly, ordered harness installation, both USB fitting checks, programming/calibration and a separate working parking demo. Continue controls require the real controller evidence, not completion checkboxes. One versioned atomic checkpoint saves the matching lesson and physical fitting states only at settled positions. Interrupted driving reloads safely into demo-ready with sources off, preserving the completed build.
+
+The final Play action resets the course, waits for fresh sensor readings, then starts the actual controller. Plain-language captions describe scanning, reversing arcs and centering. Completion requires all observed phases, no collision and the whole car inside the bay. Inspection pauses an active run; Resume returns to the same run. Stop/reset preserves assembly. Finishing saves the completed journey, with separate replay and individual-practice actions.
+
+Evidence:
+
+- All **63 parking regression tests pass**, including six new journey tests for stage gates, actual USB open/refit evidence, programming admission, real demo completion and atomic checkpoint validation/recovery (`/tmp/parking-journey-release-regression.log`).
+- Strict focused TypeScript passes for the preview/import closure (`/tmp/parking-journey-release-types.log`).
+- The full 390 px phone branch of `scripts/inspect-parking-journey.cjs` completed all 56 mechanical steps, all 55 harness steps, partial-stage reloads, both USB cycles, programming, six scene-derived calibration records, the actual trial, separate one-click demo, pause/resume, Finish and completed reload. No page errors or horizontal overflow (`/tmp/parking-journey-native.log`). Its subsequent desktop fixture initially overwrote saved checkpoints on every reload; that test fixture was corrected to seed only an absent record. The combined default runner has not been rerun end-to-end after that fixture correction.
+- The corrected desktop branch independently passes with `PARKING_JOURNEY_RESUME_ONLY=1 node scripts/inspect-parking-journey.cjs`: completed checkpoint restoration, replay, actual scanning, inspection/pause/resume, stop/reset, interrupted-drive reload with sources off and build retained, and no overflow. The completed fixture is generated through the actual data controllers. Final browser closure is confirmed (`/tmp/parking-journey-release-resume.log`).
+
+This remains private, not workshop 107. Animated computer source transfer, full mechanical moving-clearance verification, final cover/image/lighting correspondence, public guide alignment and route/navigation verification remain outstanding. Inventory is **150 published guides / 106 workshops**, with **44 Phase 1 workshops and 61 Phase 2 guides/workshops pending**.
+
+Production Vite build passes in 34.63 s (`/tmp/parking-journey-production-build.log`); `dist` is refreshed. The existing large-chunk warning remains. The private fixture is still excluded from public workshop registration.
