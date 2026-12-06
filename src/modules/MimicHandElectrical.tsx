@@ -42,7 +42,7 @@ export default function MimicHandElectrical({selected,choose,pressed}:Props){
   </group>)}
   {Array.from({length:5},(_,i)=>{const x=mimicDividerX(i),id='mimic-resistor-'+i;return <group key={i}>
    {part(id,<group position={[0,0,mimicBreadboardZ]}><Path points={[[x,17,-10],[x,23,-10],[x,23,5],[x,17,5]]} r={.28} color={c(id,'#b4b5b7')}/><Rod a={[x,23,-5.5]} b={[x,23,.5]} r={1.2} color={c(id,'#bfa779')}/>{['#6e4739','#252729','#db9b50','#c7aa5f'].map((color,n)=><Rod key={n} a={[x,23,-5+n*1.4]} b={[x,23,-4.6+n*1.4]} r={1.23} color={c(id,color)}/>)}</group>)}
-   {[false,true].map(ground=><mesh key={String(ground)} position={mimicFlexContact(i,ground)}><boxGeometry args={[.9,.3,2]}/><meshStandardMaterial color="#c4ab70" metalness={.7}/></mesh>)}
+   <group userData={{assemblyId:'mimic-flex-contacts-'+i}}>{[false,true].map(ground=><mesh key={String(ground)} position={mimicFlexContact(i,ground)}><boxGeometry args={[.9,.3,2]}/><meshStandardMaterial color="#c4ab70" metalness={.7}/></mesh>)}</group>
   </group>;})}
   {[false,true].map(positive=>{const id=positive?'mimic-positive-bus':'mimic-ground-bus';return <group key={id}>{part(id,<>
    <Solid at={[159.5,9,positive?222:205]} size={[166,8,13]} color={c(id,positive?'#93525e':'#404957')}/>
