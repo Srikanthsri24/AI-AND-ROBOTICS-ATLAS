@@ -68,7 +68,7 @@ function Inspection({live,world,view,selected,onParts}:{live:RefObject<ParkingDe
   else if(anchor.current)anchor.current.visible=false;
   (window as any).__parkingDemo={...state,state:live.current,world:world.current,selected,view,frame,find:(id:string)=>owner(state.scene,id),insideBay:parkingInsideBay(world.current.pose,parkingCourse(live.current.narrow,live.current.obstacle))};
  });
- useEffect(()=>()=>{delete (window as any).__parkingDemo;},[]);
+ useEffect(()=>()=>{if((window as any).__parkingDemo?.scene===state.scene)delete (window as any).__parkingDemo;},[state.scene]);
  return <group ref={anchor}><Label anchor={anchor} text={parkingPreviewParts.find(p=>p.id===selected)?.label??''}/></group>;
 }
 function Rays({world,course,missing}:{world:ParkingWorld;course:ParkingCourse;missing:readonly number[]}){

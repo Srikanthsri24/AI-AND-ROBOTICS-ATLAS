@@ -1,0 +1,33 @@
+const assert=require('node:assert/strict'),fs=require('node:fs'),crypto=require('node:crypto'),{chromium}=require('playwright'),pick=require('./helpers/parking-kit-pick.cjs');
+const slugs=['uno','sonars','driver','motors','chassis','aa-holder','start-carrier','distribution','usb-bank','course'],chapters=[1,1,1,0,0,3,3,3,3,6],targets=['parking-uno-mcu','parking-rear-tx','parking-driver-chip','left-wheel','chassis','aa-switch','parking-start-actuator','parking-wire-5v-feed','parking-usb-b','parking-course-second-curb'];
+async function closeBrowser(b){if(!b.isConnected())return;const disconnected=new Promise(resolve=>b.once('disconnected',resolve));await Promise.race([b.close(),disconnected]);assert(!b.isConnected());}
+(async()=>{const hashes=new Set();for(const name of[...slugs,'calibration','harness','complete-car']){const image=fs.readFileSync('public/images/parking-kit/'+name+'.png');assert.equal(image.readUInt32BE(16),1600);assert.equal(image.readUInt32BE(20),1200);hashes.add(crypto.createHash('sha256').update(image).digest('hex'));}assert.equal(hashes.size,13);
+ const b=await chromium.launch({channel:'chrome',args:['--enable-unsafe-swiftshader']});try{for(const width of[1300,390]){
+  const p=await b.newPage({viewport:{width,height:1100}}),errors=[];p.setDefaultTimeout(120000);p.on('pageerror',e=>{errors.push(e.stack);console.error(e.stack)});
+  await p.goto('http://127.0.0.1:5190/#/project-builder/directory-61/components');await p.getByRole('heading',{name:'Components',exact:true}).waitFor();
+  assert.equal(await p.locator('.gp-parts article').count(),10);assert.equal(await p.locator('.gp-parts img').count(),12);
+  for(const image of await p.locator('.gp-parts img').all()){await image.scrollIntoViewIfNeeded();await image.evaluate(e=>e.decode());assert(await image.evaluate(e=>e.naturalWidth===1600&&e.naturalHeight===1200));assert((await image.getAttribute('src')).includes('/parking-kit/'));}
+  assert.equal(await p.locator('.gp-parts a[target=_blank]').count(),0);
+  await p.getByRole('navigation',{name:'Project stages',exact:true}).getByRole('link',{name:/Assembly/}).click();await p.getByRole('heading',{name:'Assembly',exact:true}).waitFor();
+  const steps=p.getByRole('navigation',{name:'Assembly steps',exact:true}).getByRole('button');
+  const clickPart=async id=>{
+   await p.getByLabel('Parking component detail').selectOption('');await p.evaluate(id=>window.__parkingKit.frame(id),id);await p.locator('.pkit-scene').scrollIntoViewIfNeeded();await p.waitForTimeout(100);
+   const at=await pick(p,id);assert(at,'No visible actual surface '+id);await p.mouse.click(at.x,at.y);await p.waitForFunction(id=>window.__parkingKit.selected===id,id);
+   assert(await p.evaluate(id=>{let lit=false;window.__parkingKit.root.traverse(o=>{if(o.userData.partId===id)o.traverse(m=>{const materials=Array.isArray(m.material)?m.material:[m.material];if(materials.some(material=>['b78be8','655075'].includes(material?.color?.getHexString())))lit=true;});});return lit;},id));
+   assert((await p.locator('[data-parking-component-explanation]').innerText()).length>50);assert.equal(await p.locator('.tracker-live-label').innerText(),await p.getByLabel('Parking component detail').locator('option:checked').innerText());
+  };
+  for(let index=0;index<10;index++){
+   await steps.nth(chapters[index]).click();const selector=p.locator('.gp-part-selector button');let slot=-1;for(let j=0;j<await selector.count();j++)if(Number((await selector.nth(j).innerText()).match(/^\d+/)?.[0])===index+1)slot=j;assert(slot>=0);
+   await selector.nth(slot).click();await p.waitForFunction(i=>window.__parkingKit?.index===i&&window.__parkingKit.ready,index);
+   assert.equal(await p.locator('.gp-assembly-model .ppv-canvas').count(),0,'Generic part viewer should not be rendered');
+   const ids=await p.evaluate(()=>window.__parkingKit.visibleIds);assert(ids.includes(targets[index]),'Selected component missing its real geometry '+index);
+   if(index!==0)assert(!ids.includes('parking-uno-mcu'),'Unrelated Uno leaked into selected component '+index);
+   const source=await p.locator('.gp-part-preview img').first().getAttribute('src');assert(source.endsWith('/'+slugs[index]+'.png'));
+   await clickPart(targets[index]);console.log('Actual selected component/image, mesh click, highlight and surface label PASS '+width+' '+slugs[index]);
+   if(index===7){await p.getByRole('button',{name:'All 32 prepared leads',exact:true}).click();await p.waitForFunction(()=>window.__parkingKit.harness&&window.__parkingKit.ready);assert(await p.evaluate(async()=>{const {parkingLeads}=await import('/src/data/self-parking-wiring.ts');return parkingLeads.length===32&&parkingLeads.every(w=>window.__parkingKit.visibleIds.includes(w.id));}));await clickPart('parking-wire-side-trig');await p.getByRole('button',{name:'Distribution close-up',exact:true}).click();}
+   if(index===9){await p.getByRole('button',{name:'Calibration station',exact:true}).click();for(const cm of[20,40]){await p.getByLabel('Calibration reference distance').selectOption(String(cm));await p.waitForFunction(cm=>window.__parkingKit.calibration&&window.__parkingKit.cm===cm&&window.__parkingKit.ready,cm);assert(await p.evaluate(async cm=>{const{Box3}=await import('/node_modules/.vite/deps/three.js'),s=window.__parkingKit,target=s.scene.getObjectByName('calibration-target').children.find(o=>o.isMesh&&o.geometry.parameters.height===130),face=new Box3().setFromObject(target).min.x,line=s.scene.getObjectByName('parking-measurement-line'),start=line.geometry.attributes.instanceStart.getX(0),end=line.geometry.attributes.instanceEnd.getX(0);return Math.abs(start-93.3)<.001&&Math.abs(end-start-cm*10)<.001&&Math.abs(face-end)<.001;},cm),'Actual calibration line must meet the actual target face');}await clickPart('parking-course-calibration-target');await p.screenshot({path:'/tmp/parking-public-kit-calibration-'+width+'.png'});}
+  }
+  assert(!await p.evaluate(()=>document.documentElement.scrollWidth>innerWidth));assert.deepEqual(errors,[]);
+  await p.getByRole('navigation',{name:'Project stages',exact:true}).getByRole('link',{name:/Overview/}).click();await p.getByRole('heading',{name:'Overview',exact:true}).waitFor();const cover=p.locator('.gp-panel > .gp-split > figure img');assert((await cover.getAttribute('src')).endsWith('/parking-kit/complete-car.png'));await cover.evaluate(e=>e.decode());
+  console.log('All ten matching component views, full 32-lead harness, real 20/40 cm geometry, 13 unique images and public navigation PASS '+width);await p.close();
+ }}finally{await closeBrowser(b);console.log('Native parking guide kit browser closed');}})().then(()=>process.exit(0)).catch(e=>{console.error(e);process.exit(1)});

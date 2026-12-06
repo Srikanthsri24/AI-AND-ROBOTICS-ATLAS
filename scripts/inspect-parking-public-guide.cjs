@@ -8,7 +8,7 @@ async function closeBrowser(b){if(!b.isConnected())return;const disconnected=new
   await page.goto('http://127.0.0.1:5190/#/project-builder/directory-61/overview');
   const stages=page.getByRole('navigation',{name:'Project stages',exact:true});
   await page.getByRole('heading',{name:'Advanced Automatic Self-Car Parking',exact:true}).waitFor();
-  assert.equal(await stages.locator('a').count(),5,'Private workshop must not be advertised before public integration');
+  assert.equal(await stages.locator('a').count(),6,'The completed parking guide must expose its sixth Workshop stage');
   await stages.getByRole('link',{name:/Components/}).click();
   await page.getByRole('heading',{name:'Components',exact:true}).waitFor();
   assert.equal(await page.locator('.gp-parts article').count(),10);

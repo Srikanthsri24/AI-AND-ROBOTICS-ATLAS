@@ -10,3 +10,5 @@
 .parking-assembly dd{margin:4px 0 0}
 
 .parking-loom-active .tracker-inspector{display:block}
+
+.parking-workshop-intro{padding:16px 18px;margin:0 0 18px;border:1px solid #d5c7e9;border-radius:14px;background:#f5f0fc;color:#514260;font-size:13px;line-height:1.7}.parking-embedded{padding:0;max-width:none;margin:0;width:100%}.parking-embedded.parking-fitting-active .tracker-viewport-card,.parking-embedded.parking-journey-active .tracker-viewport-card{top:84px}@media(max-width:760px){.parking-embedded.parking-fitting-active .tracker-viewport-card,.parking-embedded.parking-journey-active .tracker-viewport-card{top:76px}.parking-embedded.parking-fitting-active .parking-preview-scene,.parking-embedded.parking-journey-active .parking-preview-scene{top:76px}}

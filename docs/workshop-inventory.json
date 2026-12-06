@@ -4,11 +4,11 @@
   "counts": {
     "catalog": 211,
     "publishedGuides": 150,
-    "registeredWorkshops": 106,
-    "registeredRenderBranches": 106,
+    "registeredWorkshops": 107,
+    "registeredRenderBranches": 107,
     "phase1Cohort": 150,
-    "phase1Registered": 106,
-    "phase1AwaitingWorkshop": 44,
+    "phase1Registered": 107,
+    "phase1AwaitingWorkshop": 43,
     "phase2Cohort": 61,
     "phase2Published": 0,
     "phase2Registered": 0,
@@ -16,6 +16,9 @@
     "phase2Unpublished": 61
   },
   "renderedWorkshopComponents": {
+    "directory-61": [
+      "ParkingWorkshop"
+    ],
     "directory-60": [
       "TrackerAssemblyWorkbench"
     ],
@@ -759,13 +762,13 @@
     {
       "id": "directory-60",
       "title": "Dual Axis Solar Tracking System with Weather Sensor"
-    }
-  ],
-  "phase1AwaitingWorkshop": [
+    },
     {
       "id": "directory-61",
       "title": "Advanced Automatic Self-Car Parking"
-    },
+    }
+  ],
+  "phase1AwaitingWorkshop": [
     {
       "id": "directory-63",
       "title": "Animatronic Hand mimicking human gestures"
