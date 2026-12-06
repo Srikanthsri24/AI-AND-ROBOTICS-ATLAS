@@ -1,0 +1,23 @@
+import {test} from 'node:test';
+import assert from 'node:assert/strict';
+import fs from 'node:fs';
+import {createRequire} from 'node:module';
+const require=createRequire(import.meta.url),ts=require('typescript');
+require.extensions['.ts']=(m,f)=>m._compile(ts.transpileModule(fs.readFileSync(f,'utf8'),{compilerOptions:{target:ts.ScriptTarget.ES2022,module:ts.ModuleKind.CommonJS,esModuleInterop:true}}).outputText,f);
+const {LineCurve3,Vector3}=require('three'),{clearSlackCurve}=require('../src/data/ble-arm-slack-clearance.ts');
+test('unobstructed slack preserves the exact authored curve',()=>{
+ const base=new LineCurve3(new Vector3(0,20,0),new Vector3(150,20,0));
+ const result=clearSlackCurve(base,[{a:new Vector3(70,100,-20),b:new Vector3(70,100,20),clearance:7}]);
+ assert.equal(result.curve,base);assert.equal(result.active,false);assert.equal(result.maximumShift,0);
+});
+test('interpolated slack clears a crossing loom while keeping both approaches fixed',()=>{
+ const base=new LineCurve3(new Vector3(0,20,0),new Vector3(150,20,0)),a=new Vector3(75,20,-30),b=new Vector3(75,20,30),result=clearSlackCurve(base,[{a,b,clearance:7}]);
+ assert(result.active);assert(result.maximumShift>7);
+ for(const t of[0,1]){assert(result.curve.getPoint(t).distanceTo(base.getPoint(t))<1e-8);assert(result.curve.getTangent(t).distanceTo(base.getTangent(t))<1e-8);}
+ for(const p of result.curve.getPoints(2000)){const z=Math.max(a.z,Math.min(b.z,p.z));assert(p.distanceTo(new Vector3(75,20,z))>=6.95,'rendered interpolation penetrates the protected loom');}
+});
+test('roll/gripper regression checks complete interpolated wire routes at grid pose 194',()=>{
+ const {check}=require('../scripts/check-ble-arm-extension-clearance.cjs'),{bleArmCalibration:cal}=require('../src/data/ble-arm-bench.ts');
+ const angles=cal.map((c,i)=>i<5?c.minAngle+(c.maxAngle-c.minAngle)*(Math.floor(194/3**i)%3)/2:c.minAngle);
+ const result=check(angles);assert.deepEqual(result.fail,[]);assert(result.min>=1.05);
+});
