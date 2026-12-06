@@ -26,7 +26,7 @@ Visual review corrected dark captions, excessive framing space and a real coplan
 
 ## Verification evidence
 
-- All **15** focused tests pass: four retained-source/controller checks, four powered-bench integration checks, five physical logic-harness checks and two real tab/slot geometry checks.
+- All **17** focused tests pass: four retained-source/controller checks, four powered-bench integration checks, five physical logic-harness checks, two USB checks and two real tab/slot geometry checks.
 - Strict TypeScript passes for the complete private fixture closure.
 - Native Chrome at 1300 × 1100 and 390 × 844 passes six independent source UART → nominal PCA → actual shaft/link movements. It checks the rendered local rotations against the paused calibrated pose, current/target/request values and nominal ticks. Pausing flushes the displayed pose and freezes the controller.
 - Each viewport passes **34** actual surface selections, material highlights, visible labels and role/connection descriptions (**68** total). This covers representative links/servo bodies and horns, gripper, anchors, board ICs/contacts, radio mode/antenna, fasteners, underside nuts and insulating supports. It is not all-part release coverage.
@@ -36,7 +36,7 @@ Visual review corrected dark captions, excessive framing space and a real coplan
 
 ## Required before release
 
-1. Add the complete project-specific physical harness, source/USB hardware, strain relief, labels at both actual endpoints and connectivity-driven behavior. Keep actuator current outside the Uno and sensor breadboard; use appropriately rated distribution and a protected low-voltage supply.
+1. Finish the six-servo physical harness, actuator source, common reference, strain relief, actual endpoint labels and connectivity-driven behavior. The ten logic leads and the two-ended USB path are now physical. Keep actuator current outside the Uno and sensor breadboard; use appropriately rated distribution and a protected low-voltage supply.
 2. Verify moving service loops/actual joins and mechanical clearance over the configured source ranges, including combined joint poses. The current browser run verifies representative poses; it does not establish full swept-volume clearance.
 3. Add unloaded centering/calibration, horn indexing, complete animated assembly with clear why/check instructions, and route/reload persistence. Remove preview-only boot-detection controls from the student workflow.
 4. Add a realistic full transfer trial tied to the actual rendered gripper and object contact. Do not reuse the old normalized demo's jaw position formula or teleport a block into the jaws.
@@ -58,4 +58,18 @@ Native Chrome at 1300 × 1100 and 390 × 844 passes all twenty connector withdra
 
 The earlier six-joint/34-surface native regression was rerun with the harness in place and passes at both viewport sizes: 12 independent joint movements and 68 representative hardware picks/highlights/labels. No page errors or horizontal overflow were found.
 
-This remains a private checkpoint, not workshop 109. Complete the remaining source/USB and six moving servo routes, full mechanical clearance, assembly/calibration, matching captures and actual gripper-contact demo before release.
+This remains a private checkpoint, not workshop 109. Complete the remaining actuator source and six moving servo routes, full mechanical clearance, assembly/calibration, matching captures and actual gripper-contact demo before release.
+
+## Physical USB checkpoint — 6 December 2026
+
+The private bench now includes a supported workshop computer and a complete USB-A to USB-B cable. The common detailed USB hardware is reused; its optional cable-curve input lets this project route its own constant-length service loop outside the fixture. Both hollow metal shields, grips, strain reliefs, supported inserts, four contact fingers at each end, host socket and Uno socket remain actual selectable geometry. Host power is separate from Uno logic power. Either open plug prevents logic, PWM initialization and radio operation. After correcting the connection with both sources off, restarting the host initializes FULL OFF and a new H is required. The static frontend does not compile, upload or communicate with real hardware.
+
+Both plug ends independently animate through 12 mm on their actual socket axes. The opposite plug stays fixed, and the 3 mm jacket stays joined to the two real strain-relief exits. A prepared-length quintic service arch takes up the difference without stretching the cable. The tube geometry and position buffer are retained across motion. Fitting requires host and actuator power off, including when an open USB plug has already left the Uno unpowered. Pausing freezes the fitting animation.
+
+The continuous USB seating envelope passes against all ten independently moving logic-lead envelopes at a 2.2 mm centreline separation bound (1.5 mm USB radius + 0.45 mm jumper radius, plus 0.25 mm). Sampled intermediate USB arches lie within the bounding patches. This checks the authored cable-to-logic-harness geometry only; full actuator-loom and moving-mechanism clearance remains outstanding.
+
+Native desktop and 390 × 844 checks pass both independent withdrawal/reinsertion sequences, mid-stroke pause, held opposite ends, actual GPU tube-cap/boot joins, fixed length, retained buffers, four metal contacts at each end engaged when seated and separated when open, missing-plug power guards and the restored FULL OFF/new-H boot. All 14 computer/USB/support surfaces are clicked, highlighted, labelled and explained at each size (28 total). Internal contact inserts are inspected with the relevant plug withdrawn, as explained in the student panel. The common USB's original standalone regression also passes its full default cable, socket, contact, moving-label and power checks after adding the optional path input. Browser disconnections are awaited.
+
+Visual review found overlapping USB captions on the phone. The complete-cable view now shows only the two actual terminal captions, places them apart within the canvas and draws leaders to their physical plugs. Separate desktop/phone native checks verify both captions are visible and non-overlapping and each leader anchor stays within 0.05 screen pixel of the actual projected plug. The final screenshots were reviewed after this correction.
+
+Actuator distribution, all six moving servo routes, full mechanical clearance, unloaded horn indexing, guided assembly, matched captures and the contact-driven transfer demo are still required. Directory-64 remains private and is not counted as workshop 109.

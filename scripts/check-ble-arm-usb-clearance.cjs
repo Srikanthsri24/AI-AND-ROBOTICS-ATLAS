@@ -1,0 +1,9 @@
+const fs=require('node:fs'),ts=require('typescript'),assert=require('node:assert/strict');require.extensions['.ts']=(m,f)=>m._compile(ts.transpileModule(fs.readFileSync(f,'utf8'),{compilerOptions:{target:ts.ScriptTarget.ES2022,module:ts.ModuleKind.CommonJS,esModuleInterop:true,resolveJsonModule:true}}).outputText,f);
+const u=require('../src/data/ble-arm-usb.ts'),h=require('../src/data/ble-arm-logic-harness.ts'),{envelope,overlaps}=require('./ble-arm-wire-envelope.cjs');
+function split(points){let row=points.map(p=>p.clone());const a=[row[0]],b=[row.at(-1)];while(row.length>1){row=row.slice(1).map((p,i)=>row[i].clone().lerp(p,.5));a.push(row[0]);b.push(row.at(-1));}return[a,b.reverse()];}
+function partition(points){let p=[points];for(let i=0;i<8;i++)p=p.flatMap(split);return p;}
+const box=points=>({lo:[0,1,2].map(k=>Math.min(...points.map(p=>p.getComponent(k)))-.002),hi:[0,1,2].map(k=>Math.max(...points.map(p=>p.getComponent(k)))+.002)});
+const low=u.bleArmUsbCurve([0,0]),high=u.bleArmUsbCurve([12,12]),a=partition(low.curves[1].points),b=partition(high.curves[1].points.map((p,i)=>p.clone().add({x:0,y:i===2||i===3?.001:0,z:0}))),bounds=[box([low.curves[0].v1,low.curves[0].v2]),...a.map((p,i)=>box([...p,...b[i]])),box([low.curves[2].v1,low.curves[2].v2])],fail=[];
+for(let i=0;i<10;i++)if(overlaps(bounds,envelope(i,h.bleArmLogicProfiles[i],8),2.2,1))fail.push(h.bleArmLogicWires[i].id);
+for(let x=0;x<=12;x+=3)for(let y=0;y<=12;y+=3){const curve=u.bleArmUsbCurve([x,y]).curves[1];for(let n=0;n<=256;n++){const p=curve.getPoint(n/256),k=Math.min(255,n);assert(bounds.slice(1,-1).slice(Math.max(0,k-1),k+2).some(box=>[0,1,2].every(axis=>p.getComponent(axis)>=box.lo[axis]&&p.getComponent(axis)<=box.hi[axis])));}}
+console.log(JSON.stringify({mode:'full independent seating envelopes',usbDiameter:3,logicDiameter:.9,centrelineGap:2.2,pairs:10,fail}));assert.deepEqual(fail,[]);

@@ -1,6 +1,6 @@
 import {memo,useMemo,useLayoutEffect,useRef,type ReactNode} from 'react';
 import {Text} from '@react-three/drei';
-import {CatmullRomCurve3,Group,Mesh,Path,Shape,Vector3,type Texture,type TubeGeometry} from 'three';
+import {CatmullRomCurve3,Group,Mesh,Path,Shape,Vector3,type Texture,type TubeGeometry,type Curve} from 'three';
 import {raArmUsbConnected,raArmUsbHostFace,raArmUsbPose} from '../data/rover-arm-usb';
 import type{RaArmUsbPoint as P}from'../data/rover-arm-usb';
 import {rewriteCubeSatTube as rewriteTube} from './cubesat-tube-motion';
@@ -15,15 +15,15 @@ function bShield(){
  const h=new Path();h.moveTo(-4.55,-4.05);h.lineTo(-4.55,2.86);h.lineTo(-3.36,4.05);h.lineTo(3.36,4.05);h.lineTo(4.55,2.86);h.lineTo(4.55,-4.05);h.closePath();s.holes.push(h);return s;
 }
 /** Actual authored receptacle fits, supported contacts and a continuous two-ended cable. Native mm. */
-function RoverArmUsbParts({selected,select,unoWithdrawal=0,hostWithdrawal=0,usb=false,screen=null}:{selected:string;select:(id:string)=>void;unoWithdrawal?:number;hostWithdrawal?:number;usb?:boolean;screen?:Texture|null}){
- const root=useRef<Group>(null),last=useRef('');
+function RoverArmUsbParts({selected,select,unoWithdrawal=0,hostWithdrawal=0,usb=false,screen=null,cableCurve}:{selected:string;select:(id:string)=>void;unoWithdrawal?:number;hostWithdrawal?:number;usb?:boolean;screen?:Texture|null;cableCurve?:Curve<Vector3>}){
+ const root=useRef<Group>(null),last=useRef(''),lastCurve=useRef<Curve<Vector3>|undefined>(undefined);
  const connected=raArmUsbConnected(usb,unoWithdrawal,hostWithdrawal),mated=unoWithdrawal===0&&hostWithdrawal===0;
  const geometry=useMemo(()=>{
   const side=new Shape();side.moveTo(100,2);side.lineTo(200,2);side.lineTo(200,10);side.lineTo(100,10);side.closePath();opening(side,165,6,13,5.6);
-  return{side,hostSocket:rectangularRing(6.4,2.7,.35),a:rectangularRing(5.9,2.2,.35),b:bShield(),curve:new CatmullRomCurve3(raArmUsbPose().points.map(p=>new Vector3(...p)),false,'centripetal')};
+  return{side,hostSocket:rectangularRing(6.4,2.7,.35),a:rectangularRing(5.9,2.2,.35),b:bShield(),curve:cableCurve??new CatmullRomCurve3(raArmUsbPose().points.map(p=>new Vector3(...p)),false,'centripetal')};
  },[]);
- function update(u:number,h:number){const key=u+'/'+h;if(last.current===key)return;const pose=raArmUsbPose(u,h),r=root.current!;r.getObjectByName('ra-arm-usb-b-body')!.position.set(...pose.uno);r.getObjectByName('ra-arm-usb-a-body')!.position.set(...pose.host);rewriteTube((r.getObjectByName('ra-arm-usb-cable-tube') as Mesh<TubeGeometry>).geometry,new CatmullRomCurve3(pose.points.map(p=>new Vector3(...p)),false,'centripetal'));last.current=key;}
- useLayoutEffect(()=>{update(unoWithdrawal,hostWithdrawal);},[unoWithdrawal,hostWithdrawal]);
+ function update(u:number,h:number){const key=u+'/'+h;if(last.current===key&&lastCurve.current===cableCurve)return;const pose=raArmUsbPose(u,h),r=root.current!;r.getObjectByName('ra-arm-usb-b-body')!.position.set(...pose.uno);r.getObjectByName('ra-arm-usb-a-body')!.position.set(...pose.host);rewriteTube((r.getObjectByName('ra-arm-usb-cable-tube') as Mesh<TubeGeometry>).geometry,cableCurve??new CatmullRomCurve3(pose.points.map(p=>new Vector3(...p)),false,'centripetal'));last.current=key;lastCurve.current=cableCurve;}
+ useLayoutEffect(()=>{update(unoWithdrawal,hostWithdrawal);},[unoWithdrawal,hostWithdrawal,cableCurve]);
  const tag=(id:string,node:ReactNode)=><group key={id} name={id} userData={{partId:id}} onClick={e=>{e.stopPropagation();select(id);}}>{node}</group>;
  const material=(id:string,c:string,metal=0)=><meshStandardMaterial color={selected===id?'#b78be8':c} metalness={metal} roughness={metal?.3:.6}/>;
  const box=(id:string,at:P,size:P,c:string,metal=0)=><mesh position={at} castShadow receiveShadow><boxGeometry args={size}/>{material(id,c,metal)}</mesh>;
