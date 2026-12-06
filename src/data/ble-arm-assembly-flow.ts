@@ -26,7 +26,7 @@ export function bleArmAssemblyAct(s:BleArmAssemblyFlow,action:BleArmAssemblyActi
  }
  if(s.phase!=='unloaded-checks')throw new Error('Keep power disconnected while fitting the mechanism');
  switch(action.type){
-  case'select':return{...s,service:bleArmServiceSelect(s.service,action.channel)};
+  case'select':if(s.assembly.calibrated.some(c=>c.channel===action.channel))throw new Error('This servo check is already recorded');return{...s,service:bleArmServiceSelect(s.service,action.channel)};
   case'power':return{...s,service:bleArmServicePower(s.service,action.source,action.on)};
   case'connect':return{...s,service:bleArmServiceConnect(s.service,action.connected)};
   case'request':return{...s,service:bleArmServiceCommand(s.service,action.check)};

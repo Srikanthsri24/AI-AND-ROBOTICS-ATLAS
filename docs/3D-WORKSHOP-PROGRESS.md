@@ -3551,3 +3551,12 @@ Continue calibrated assembly and the finished contact-driven transfer demo; dire
 A separate single-servo service state now runs H and the selected lowercase/uppercase jog through the BLE controller/driver, requiring observed neutral/jog/return before a powered-off horn-index record. Six such records unlock the ordered real mechanical fitting state; neither calibration nor fixture setup pre-completes hardware. All12 new source/guard/ordered-fitting tests and focused strict TypeScript pass. This is the state core, not a completed calibration screen or native 3D assembly workflow.
 
 Next build the service-jig and mechanical views from this state, then verify actual part fitting, labels and source responses. Electronics/final wiring, contact transfer and public release gates remain. Published counts stay108/150 with42 Phase1 workshops remaining and61 Phase2 guides pending. The original211-guide goal remains active.
+
+
+## Bluetooth arm guided calibration and mechanical screens — 7 December 2026 (private)
+
+The source-driven core now has an interactive 3D service-jig/calibration screen and an ordered43-fitting mechanical screen at `/scripts/fixtures/ble-arm-assembly.html`. They include real-part selection/highlight/labels, clear action/reason/check text, power/pulse feedback, read-only step review, pause/resume and phone inline controls beside the visible shaft. No calibration or hardware is pre-completed.
+
+Both desktop and phone native journeys complete all six checks and43 fittings, verify actual paused part movement, real triangle selections, overview framing and unchanged progress during review. A separate phone test measures actual shaft rotation while inline commands remain on screen. All12 core tests and strict focused TypeScript pass; browsers closed cleanly and captures were reviewed. See `docs/qa/ble-arm-workshop.md` and `docs/qa/evidence/ble-arm-assembly-*`.
+
+Next complete controller mounting and final wiring, then operating/contact-transfer and full-guide/public route/back/persistence gates. This remains private and unregistered. Counts stay108/150 workshops,42 Phase1 remaining and61 Phase2 guides pending. The full211-guide goal stays active.

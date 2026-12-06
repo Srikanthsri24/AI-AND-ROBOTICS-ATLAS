@@ -1,0 +1,20 @@
+✔ empty flow cannot skip calibration or prepopulate a mechanical fitting (5.16432ms)
+✔ six source-driven checks unlock ordered real-part fitting and partial animation (60.057858ms)
+✔ invalid intervals and duplicate fits cannot alter the flow (47.600171ms)
+✔ service jig starts unpowered with no calibration or completed assembly evidence (7.843736ms)
+✔ only the selected unloaded channel receives a real output (28.123695ms)
+✔ all six channels use H and their own lowercase/uppercase source jog commands (45.413541ms)
+✔ power order, channel changes and pending requests are guarded (0.647937ms)
+✔ observations require actual delivered pulse, settled pose and single-servo isolation (3.192588ms)
+✔ recording requires all three observations, both sources off and an unloaded horn (9.241453ms)
+✔ a new power cycle clears stale observations and six results remain separate from mechanical completion (50.143848ms)
+✔ a verified unloaded result unlocks the real horn fitting without skipping preceding hardware (4.414375ms)
+✔ a service jig with another connected servo or failed driver cannot supply calibration evidence (3.527873ms)
+ℹ tests 12
+ℹ suites 0
+ℹ pass 12
+ℹ fail 0
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 1303.466471

@@ -12,7 +12,7 @@ test('empty flow cannot skip calibration or prepopulate a mechanical fitting',()
  assert.throws(()=>f.bleArmAssemblyAct(s,{type:'begin-mechanics'}),/all six/);assert.throws(()=>f.bleArmAssemblyAct(s,{type:'fit',id:'anchor-base'}),/unloaded/);
 });
 test('six source-driven checks unlock ordered real-part fitting and partial animation',()=>{
- let s=f.bleArmAssemblyInitial();for(let ch=0;ch<6;ch++){s=calibrate(s,ch);if(ch<5)assert.throws(()=>f.bleArmAssemblyAct(s,{type:'begin-mechanics'}),/all six/);}
+ let s=f.bleArmAssemblyInitial();for(let ch=0;ch<6;ch++){s=calibrate(s,ch);assert.throws(()=>f.bleArmAssemblyAct(s,{type:'select',channel:ch}),/already recorded/);if(ch<5)assert.throws(()=>f.bleArmAssemblyAct(s,{type:'begin-mechanics'}),/all six/);}
  s=f.bleArmAssemblyAct(s,{type:'begin-mechanics'});assert.equal(s.phase,'mechanics');assert.deepEqual(s.assembly.completed,[]);
  assert.throws(()=>f.bleArmAssemblyAct(s,{type:'power',source:'servo',on:true}),/power disconnected/);
  assert.throws(()=>f.bleArmAssemblyAct(s,{type:'fit',id:'base-horn'}),/preceding/);
