@@ -1,0 +1,30 @@
+✔ empty flow cannot skip calibration or prepopulate a mechanical fitting (5.891609ms)
+✔ six source-driven checks unlock ordered real-part fitting and partial animation (109.55376ms)
+✔ invalid intervals and duplicate fits cannot alter the flow (81.53773ms)
+✔ board stage starts empty and cannot bypass mechanical assembly (6.191363ms)
+✔ mounts use four Uno holes, four driver holes and the two real radio holes (1.01534ms)
+✔ ordered source-checked build animates all twelve controller fittings before becoming ready (114.46525ms)
+✔ powered, duplicate and active controller fittings are rejected (78.54531ms)
+✔ invalid intervals, unknown fits and future hardware stay unready (57.77809ms)
+✔ service jig starts unpowered with no calibration or completed assembly evidence (8.84361ms)
+✔ only the selected unloaded channel receives a real output (48.909663ms)
+✔ all six channels use H and their own lowercase/uppercase source jog commands (79.133216ms)
+✔ power order, channel changes and pending requests are guarded (1.134956ms)
+✔ observations require actual delivered pulse, settled pose and single-servo isolation (8.874172ms)
+✔ recording requires all three observations, both sources off and an unloaded horn (17.56714ms)
+✔ a new power cycle clears stale observations and six results remain separate from mechanical completion (75.441605ms)
+✔ a verified unloaded result unlocks the real horn fitting without skipping preceding hardware (10.192729ms)
+✔ a service jig with another connected servo or failed driver cannot supply calibration evidence (8.669462ms)
+✔ final wiring starts disconnected and does not reuse the prewired service jig (6.750558ms)
+✔ seventy-six unique operations cover all real endpoints and close every lever (0.875138ms)
+✔ real source-checked assembly gates final wiring and all actual contacts finish disconnected from power (137.946676ms)
+✔ order, concurrent fitting, powered edits, unknown steps and invalid time are rejected (1.3169ms)
+✔ camera directions face actual connector entry sides instead of looking through their housings (5.579708ms)
+ℹ tests 22
+ℹ suites 0
+ℹ pass 22
+ℹ fail 0
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 1899.784048

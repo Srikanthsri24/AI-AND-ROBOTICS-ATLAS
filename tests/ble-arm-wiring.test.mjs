@@ -1,0 +1,29 @@
+import {test} from 'node:test';import assert from 'node:assert/strict';import fs from 'node:fs';import {createRequire} from 'node:module';
+const require=createRequire(import.meta.url),ts=require('typescript');require.extensions['.ts']=(m,f)=>m._compile(ts.transpileModule(fs.readFileSync(f,'utf8'),{compilerOptions:{target:ts.ScriptTarget.ES2022,module:ts.ModuleKind.CommonJS,esModuleInterop:true}}).outputText,f);
+const w=require('../src/data/ble-arm-wiring.ts'),f=require('../src/data/ble-arm-assembly-flow.ts'),a=require('../src/data/rover-arm-assembly.ts'),d=require('../src/data/ble-arm-board-assembly.ts'),b=require('../src/data/ble-arm-bench.ts'),p=require('../src/data/ble-arm-power.ts'),h=require('../src/data/ble-arm-harness.ts');
+function mounted(){let s=f.bleArmAssemblyInitial();for(let channel=0;channel<6;channel++){
+ for(const action of[{type:'select',channel},{type:'power',source:'logic',on:true},{type:'power',source:'servo',on:true},{type:'connect',connected:true}])s=f.bleArmAssemblyAct(s,action);
+ for(const check of['neutral','jog','return'])for(const action of[{type:'request',check},{type:'advance',ms:1500},{type:'observe',check}])s=f.bleArmAssemblyAct(s,action);
+ for(const action of[{type:'power',source:'servo',on:false},{type:'power',source:'logic',on:false},{type:'record'}])s=f.bleArmAssemblyAct(s,action);
+ }s=f.bleArmAssemblyAct(s,{type:'begin-mechanics'});for(const fit of a.raArmMechanicalFits){s=f.bleArmAssemblyAct(s,{type:'fit',id:fit.id});s=f.bleArmAssemblyAct(s,{type:'advance',ms:1000});}s=f.bleArmAssemblyAct(s,{type:'begin-boards'});for(const fit of d.bleArmBoardFits){s=f.bleArmAssemblyAct(s,{type:'fit',id:fit.id});s=f.bleArmAssemblyAct(s,{type:'advance',ms:1000});}return s;}
+test('final wiring starts disconnected and does not reuse the prewired service jig',()=>{
+ const s=w.bleArmWiringInitial();assert(!w.bleArmWiringReady(s));assert(!s.bench.host&&!s.bench.servo&&!s.bench.logic);assert.deepEqual(s.bench.usbFit,[12,12]);assert(Object.values(s.bench.logicFit).every(v=>v.every(n=>n===12)));assert(Object.values(s.bench.power.fit).every(v=>v.every(n=>n===12)));assert(s.bench.power.levers.every(v=>v.every(n=>n===1)));assert(s.bench.harness.male.every(n=>n===12));assert(s.bench.harness.female.every(n=>n===0));assert(Object.values(s.bench.harness.ends).every(v=>v.every(n=>n===12)));assert(h.bleArmHarnessLeads(s.bench.harness,s.bench.power).every(v=>!v.signal&&!v.power&&!v.ground));
+});
+test('seventy-six unique operations cover all real endpoints and close every lever',()=>{
+ const fits=w.bleArmWireFits;assert.equal(fits.length,76);assert.equal(new Set(fits.map(v=>v.id)).size,76);assert.equal(new Set(fits.map(v=>v.part)).size,76);for(const [kind,n]of[['logic',20],['power',10],['harness',24],['lever',20],['usb',2]])assert.equal(fits.filter(f=>f.target.kind===kind).length,n);assert(fits.every(f=>f.instruction.length>70&&f.why.length>70&&f.check.length>50));
+});
+test('real source-checked assembly gates final wiring and all actual contacts finish disconnected from power',()=>{
+ assert.throws(()=>f.bleArmAssemblyAct(f.bleArmAssemblyInitial(),{type:'begin-wiring'}),/controller mounting/);
+ let s=f.bleArmAssemblyAct(mounted(),{type:'begin-wiring'});assert.equal(s.phase,'wiring');assert.equal(s.wiring.completed.length,0);assert.throws(()=>f.bleArmAssemblyAct(s,{type:'power',source:'logic',on:true}),/Keep power disconnected/);
+ for(const fit of w.bleArmWireFits){s=f.bleArmAssemblyAct(s,{type:'fit',id:fit.id});s=f.bleArmAssemblyAct(s,{type:'advance',ms:600});assert.equal(s.wiring.progress,.5);assert(!w.bleArmWiringReady(s.wiring));s=f.bleArmAssemblyAct(s,{type:'advance',ms:600});assert(!s.wiring.active);assert(!s.wiring.bench.host&&!s.wiring.bench.servo);}
+ assert(w.bleArmWiringReady(s.wiring));assert.equal(s.assembly.calibrated.length,6);assert.equal(s.assembly.completed.length,43);assert.equal(s.boards.completed.length,12);assert(h.bleArmHarnessLeads(s.wiring.bench.harness,s.wiring.bench.power).every(v=>v.signal&&v.power&&v.ground));assert(p.bleArmPowerRoutes(s.wiring.bench.power).sourceReady);
+ let bench=b.bleArmBenchPower(s.wiring.bench,'logic',true);bench=b.bleArmBenchPower(bench,'servo',true);bench=b.bleArmBenchConnection(bench,true);bench=b.bleArmBenchSend(bench,'H');bench=b.bleArmBenchAdvance(bench,1500);assert(bench.controller.armed&&!bench.controller.halted);assert(b.bleArmBenchOutputs(bench).every(o=>o.pulseUs!==null));
+});
+test('order, concurrent fitting, powered edits, unknown steps and invalid time are rejected',()=>{
+ const s=w.bleArmWiringInitial(),id=w.bleArmWireFits[0].id;assert.throws(()=>w.bleArmWiringStart(s,'usb-1'),/in order/);assert.throws(()=>w.bleArmWiringStart(s,'missing'),/Unknown/);assert.throws(()=>w.bleArmWiringStart({...s,bench:{...s.bench,host:true}},id),/sources off/);const active=w.bleArmWiringStart(s,id);assert.throws(()=>w.bleArmWiringStart(active,id),/in order/);for(const ms of[-1,NaN,Infinity,60001])assert.throws(()=>w.bleArmWiringAdvance(active,ms),RangeError);const done=w.bleArmWiringAdvance(active,1200);assert.throws(()=>w.bleArmWiringStart(done,id),/in order/);assert.deepEqual(s.bench.logicFit['five-feed'],[12,12]);
+});
+test('camera directions face actual connector entry sides instead of looking through their housings',()=>{
+ const angles=require('../src/data/rover-arm-mechanics.ts').raArmNeutral;
+ for(const fit of w.bleArmWireFits){const t=fit.target,v=w.bleArmWireView(fit.part,angles);assert(v&&v.every(Number.isFinite));if(t.kind==='power'){const out=p.bleArmPowerLinks.find(w=>w.id===t.wire).ends[t.end].out;assert(v.reduce((n,a,i)=>n+a*out[i],0)>.5);}if(t.kind==='harness'&&t.row!=='male'){const out=h.bleArmHarnessTerminal(t.channel,t.row).out;assert(v.reduce((n,a,i)=>n+a*out[i],0)>.5);}if(t.kind==='usb')assert(v[0]*(t.end?1:-1)>0);}
+ assert.equal(w.bleArmWireView('not-a-wire',angles),null);
+});
