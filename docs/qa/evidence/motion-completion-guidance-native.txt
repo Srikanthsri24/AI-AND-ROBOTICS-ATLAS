@@ -1,0 +1,5 @@
+Completed chapter guidance matches enabled next chapter PASS 1300 frame → Build the handheld pad
+Completed chapter guidance matches enabled next chapter PASS 1300 pad-build → Build the lift and jaws
+Completed chapter guidance matches enabled next chapter PASS 390 frame → Build the handheld pad
+Completed chapter guidance matches enabled next chapter PASS 390 pad-build → Build the lift and jaws
+Motion completion guidance native browser closed
