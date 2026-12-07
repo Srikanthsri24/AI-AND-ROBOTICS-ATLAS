@@ -1,0 +1,13 @@
+Actual source-evidence experiment recorded PASS 1300 1
+Actual source-evidence experiment recorded PASS 1300 2
+Actual source-evidence experiment recorded PASS 1300 3
+Actual source-evidence experiment recorded PASS 1300 4
+Actual source-evidence experiment recorded PASS 1300 5
+All five ordered real-source comparisons / CSV / historical rows with sources off / undo clears evidence / no errors or overflow PASS 1300
+Actual source-evidence experiment recorded PASS 390 1
+Actual source-evidence experiment recorded PASS 390 2
+Actual source-evidence experiment recorded PASS 390 3
+Actual source-evidence experiment recorded PASS 390 4
+Actual source-evidence experiment recorded PASS 390 5
+All five ordered real-source comparisons / CSV / historical rows with sources off / undo clears evidence / no errors or overflow PASS 390
+Locator learning browser closed

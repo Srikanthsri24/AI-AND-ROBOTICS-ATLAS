@@ -1,0 +1,3 @@
+Actual captured CSV recovery / accurate stored-vs-captured labels / all five results without cell overlap or clipped desktop columns / sources off PASS 1300
+Actual captured CSV recovery / accurate stored-vs-captured labels / all five results without cell overlap or clipped desktop columns / sources off PASS 390
+Locator result review browser closed

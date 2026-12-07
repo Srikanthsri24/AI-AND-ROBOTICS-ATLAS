@@ -1,0 +1,6 @@
+experiment,seconds,live_latitude,live_longitude,sent_latitude,sent_longitude,fix_age_s,new_requests,new_acceptances,new_receipts,outcome
+fresh,2.546,28.12345,-15.23456,,,0.318,0,0,0,fresh
+snapshot,4.762,29.00000,-16.00000,28.12345,-15.23456,0.055,1,1,1,received
+stale,10.124,29.00000,-16.00000,,,10.524,0,0,0,blocked-stale
+invalid,1.569,29.00000,-16.00000,,,1.707,0,0,0,blocked-invalid
+network,2.303,29.00000,-16.00000,29.00000,-16.00000,0.642,1,0,0,declined

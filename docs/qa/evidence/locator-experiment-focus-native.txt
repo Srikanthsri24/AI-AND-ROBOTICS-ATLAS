@@ -1,0 +1,2 @@
+Network experiment focuses, labels and highlights actual SIM800L shield / direct visible surface click PASS 390
+Locator experiment focus browser closed

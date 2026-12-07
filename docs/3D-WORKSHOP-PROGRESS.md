@@ -3620,3 +3620,12 @@ This supplied completed-circuit development bench does not replace student assem
 The tracker now carries the learner’s actual42-action assembly into programming, with clear Arduino C++/Mega/library/serial-port instructions, preparation cards, modem-off loading and a physical source-off return guard. Versioned checkpoints restore partial fittings with no live supply, fix or SMS state. Undo clears preparation. All42 focused tests and full TypeScript pass; desktop/phone restored40→42 journeys pass actual fitting handoff, preparation/loading guards, Send-cap operation/receipt, source-off return, undo and safe recovery. Evidence and exact test scope are in `docs/qa/gps-gsm-workshop.md`.
 
 Continue observation-led experiments, matched component references, narrated demo and final public integration before registering directory67. Count stays **111/150 workshops**, with **39 Phase1** and **61 Phase2** guides pending. The full211-guide goal remains active.
+
+
+## GPS/GSM evidence-led student experiments — 7 December 2026 (private)
+
+Added five ordered experiments with actual source/session/counter evidence: fresh RMC, a frozen moving-position SMS,10s silence, invalid RMC and modem decline. Students receive clear instructions, why/real-use explanations, comparison records and CSV export. Schema2 preserves validated historical records while restoring physical supplies and live sessions off; schema1 saves migrate. Desktop comparisons fit all columns and phones receive readable cards. The actual relevant part is selected, highlighted and surface-labelled when an experiment begins.
+
+All50 focused tests and final full TypeScript pass. Complete desktop/phone learning journeys record all five actual results, export/recover CSV/history and clear evidence after undo. Separate recovered-result visual checks and a direct SIM800L surface focus/highlight/label check pass; all native browsers close cleanly. Exact coverage and evidence: `docs/qa/gps-gsm-workshop.md`.
+
+Continue matched guide component references, selected-component Assembly views, narrated full demo and public/production release verification. Directory67 stays unregistered as a workshop. Count remains **111/150 verified,39 Phase1 pending**, then **61 Phase2 pending** toward all211 guides. The full goal remains active.
