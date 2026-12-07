@@ -1,0 +1,13 @@
+Visible ordered USB / brain off before actual seating PASS 1300
+Clear search close-up / projected moving assembly footprint PASS 1300 0.4375162847493301
+In-flight cap / clock / lamp / actual shaft / fixed cable pause and surface highlight PASS 1300
+Actual cap follows sampled head / no fake movement with motor source off PASS 1300
+Hands-on source toggle / actual lamp motion / fresh Scan / cap handling / dim retention PASS 1300
+Five real sweeps / all explained results / completed freeze / actual labels / replay-reset / separate learner progress PASS 1300
+Visible ordered USB / brain off before actual seating PASS 390
+Clear search close-up / projected moving assembly footprint PASS 390 0.6225308221778538
+In-flight cap / clock / lamp / actual shaft / fixed cable pause and surface highlight PASS 390
+Actual cap follows sampled head / no fake movement with motor source off PASS 390
+Hands-on source toggle / actual lamp motion / fresh Scan / cap handling / dim retention PASS 390
+Five real sweeps / all explained results / completed freeze / actual labels / replay-reset / separate learner progress PASS 390
+Horizon demo native browser closed
