@@ -1,0 +1,60 @@
+Fitted control lead actual geometry {"index":0,"id":"ground-feed","unexpected":[],"contacts":["source:spring--1","source:spring-1","destination:rim","destination:spring--1","destination:spring-1"]}
+Fitted control lead actual geometry {"index":1,"id":"logic-feed","unexpected":[],"contacts":["source:spring--1","source:spring-1","destination:rim","destination:spring--1","destination:spring-1"]}
+Fitted control lead actual geometry {"index":2,"id":"left-pwm","unexpected":[],"contacts":["source:spring--1","source:spring-1","destination:-1","destination:1"]}
+Fitted control lead actual geometry {"index":3,"id":"left-b","unexpected":[],"contacts":["source:spring--1","source:spring-1","destination:-1","destination:1"]}
+Fitted control lead actual geometry {"index":4,"id":"left-a","unexpected":[],"contacts":["source:spring--1","source:spring-1","destination:-1","destination:1"]}
+Fitted control lead actual geometry {"index":5,"id":"standby","unexpected":[],"contacts":["source:spring--1","source:spring-1","destination:-1","destination:1"]}
+Fitted control lead actual geometry {"index":6,"id":"right-a","unexpected":[],"contacts":["source:spring--1","source:spring-1","destination:-1","destination:1"]}
+Fitted control lead actual geometry {"index":7,"id":"right-b","unexpected":[],"contacts":["source:spring--1","source:spring-1","destination:-1","destination:1"]}
+Fitted control lead actual geometry {"index":8,"id":"right-pwm","unexpected":[],"contacts":["source:spring--1","source:spring-1","destination:-1","destination:1"]}
+Fitted control lead actual geometry {"index":9,"id":"driver-reference","unexpected":[],"contacts":["source:rim","source:spring--1","source:spring-1","destination:-1","destination:1"]}
+Fitted control lead actual geometry {"index":10,"id":"driver-vcc","unexpected":[],"contacts":["source:rim","source:spring--1","source:spring-1","destination:-1","destination:1"]}
+Visible model vertex / instance floor and framing PASS {"minY":0,"outside":0,"count":1583355}
+Visible model vertex / instance floor and framing PASS {"minY":0,"outside":0,"count":1583355}
+Visible model vertex / instance floor and framing PASS {"minY":0,"outside":0,"count":1583355}
+Independent source guard / explicit resume PASS 390 Wheel
+Independent source guard / explicit resume PASS 390 Servo
+Independent source guard / explicit resume PASS 390 USB
+Actual visible part selection / material / explanation / two-end action PASS 390 0 ground-feed
+Visible model vertex / instance floor and framing PASS {"minY":0,"outside":0,"count":1591752}
+Visible model vertex / instance floor and framing PASS {"minY":0,"outside":0,"count":1591752}
+Visible model vertex / instance floor and framing PASS {"minY":0,"outside":0,"count":1591752}
+Actual visible part selection / material / explanation / two-end action PASS 390 1 logic-feed
+Visible model vertex / instance floor and framing PASS {"minY":0,"outside":0,"count":1600197}
+Visible model vertex / instance floor and framing PASS {"minY":0,"outside":0,"count":1600197}
+Visible model vertex / instance floor and framing PASS {"minY":0,"outside":0,"count":1600197}
+Actual visible part selection / material / explanation / two-end action PASS 390 2 left-pwm
+Visible model vertex / instance floor and framing PASS {"minY":0,"outside":0,"count":1608642}
+Visible model vertex / instance floor and framing PASS {"minY":0,"outside":0,"count":1608642}
+Visible model vertex / instance floor and framing PASS {"minY":0,"outside":0,"count":1608642}
+Actual visible part selection / material / explanation / two-end action PASS 390 3 left-b
+Visible model vertex / instance floor and framing PASS {"minY":0,"outside":0,"count":1617087}
+Visible model vertex / instance floor and framing PASS {"minY":0,"outside":0,"count":1617087}
+Visible model vertex / instance floor and framing PASS {"minY":0,"outside":0,"count":1617087}
+Actual visible part selection / material / explanation / two-end action PASS 390 4 left-a
+Visible model vertex / instance floor and framing PASS {"minY":0,"outside":0,"count":1625532}
+Visible model vertex / instance floor and framing PASS {"minY":0,"outside":0,"count":1625532}
+Visible model vertex / instance floor and framing PASS {"minY":0,"outside":0,"count":1625532}
+Actual visible part selection / material / explanation / two-end action PASS 390 5 standby
+Visible model vertex / instance floor and framing PASS {"minY":0,"outside":0,"count":1633977}
+Visible model vertex / instance floor and framing PASS {"minY":0,"outside":0,"count":1633977}
+Visible model vertex / instance floor and framing PASS {"minY":0,"outside":0,"count":1633977}
+Actual visible part selection / material / explanation / two-end action PASS 390 6 right-a
+Visible model vertex / instance floor and framing PASS {"minY":0,"outside":0,"count":1642422}
+Visible model vertex / instance floor and framing PASS {"minY":0,"outside":0,"count":1642422}
+Visible model vertex / instance floor and framing PASS {"minY":0,"outside":0,"count":1642422}
+Actual visible part selection / material / explanation / two-end action PASS 390 7 right-b
+Visible model vertex / instance floor and framing PASS {"minY":0,"outside":0,"count":1650867}
+Visible model vertex / instance floor and framing PASS {"minY":0,"outside":0,"count":1650867}
+Visible model vertex / instance floor and framing PASS {"minY":0,"outside":0,"count":1650867}
+Actual visible part selection / material / explanation / two-end action PASS 390 8 right-pwm
+Visible model vertex / instance floor and framing PASS {"minY":0,"outside":0,"count":1659312}
+Visible model vertex / instance floor and framing PASS {"minY":0,"outside":0,"count":1659312}
+Visible model vertex / instance floor and framing PASS {"minY":0,"outside":0,"count":1659312}
+Actual visible part selection / material / explanation / two-end action PASS 390 9 driver-reference
+Visible model vertex / instance floor and framing PASS {"minY":0,"outside":0,"count":1667757}
+Visible model vertex / instance floor and framing PASS {"minY":0,"outside":0,"count":1667757}
+Visible model vertex / instance floor and framing PASS {"minY":0,"outside":0,"count":1667757}
+Actual visible part selection / material / explanation / two-end action PASS 390 10 driver-vcc
+Visible model vertex / instance floor and framing PASS {"minY":0,"outside":0,"count":1667757}
+Motion controls native browser closed

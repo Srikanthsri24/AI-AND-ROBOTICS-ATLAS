@@ -12,7 +12,7 @@ const controlDefinitions=[
  {id:'standby',from:uno('D12'),to:driver('STBY'),color:'#498f9d',why:'The retained sketch drives D12 LOW before changing motor polarity. It raises STBY only when a wheel is requested to move. This project uses D12 for standby; D2 belongs to the handheld Enable button.'},
  {id:'left-pwm',from:uno('D5'),to:driver('PWMA'),color:'#4f83b3',why:'Carries the left-wheel PWM command. The sketch requests 90 out of 255 while that wheel is driven and zero while idle. The signal controls the bridge; motor energy comes from VM.'},
  {id:'right-pwm',from:uno('D6'),to:driver('PWMB'),color:'#4d957c',why:'Carries the independent right-wheel PWM command. Both wheels use the same requested value of 90/255, while their two direction pairs decide forward, reverse or a pivot.'},
- {id:'left-a',from:uno('D4'),to:driver('AIN1'),color:'#c28c42',why:'The first left-wheel direction input. Paired with D7 to AIN2, it selects the polarity of A01/A02. The sketch changes this pair while standby is LOW.'},
+ {id:'left-a',from:uno('D4'),to:driver('AIN1'),color:'#c28c42',why:'The first left-wheel direction input. Paired with D7 to AIN2, it selects the polarity of A01/A02. The sketch changes this pair while standby is LOW. This lead leaves toward the front before returning around the reserved analog sockets.'},
  {id:'left-b',from:uno('D7'),to:driver('AIN2'),color:'#b6a151',why:'The second left-wheel direction input. D4/D7 are driven as opposite states for motion; both are LOW when the left wheel is idle. Neither wire carries motor current.'},
  {id:'right-a',from:uno('D8'),to:driver('BIN1'),color:'#906eae',why:'The first right-wheel direction input. Together with D11 to BIN2 it controls the polarity of B01/B02 independently from the left wheel.'},
  {id:'right-b',from:uno('D11'),to:driver('BIN2'),color:'#b27294',why:'The second right-wheel direction input. This retained sketch uses D11 here, leaving D9 and D10 for direct lift/jaw Servo signals. Do not substitute the pin map from another car project.'},
@@ -34,12 +34,24 @@ class CableBow extends Curve<Vector3>{
 }
 function span(path:CurvePath<Vector3>,a:Vector3,b:Vector3){const length=a.distanceTo(b);if(length<1e-8)return;path.add(Math.abs(a.y-b.y)<1e-8&&length>12?new CableBow(a.clone(),b.clone(),Math.min(3.5,length/16)):new LineCurve3(a.clone(),b.clone()));}
 function rounded(points:Vector3[]){const p=new CurvePath<Vector3>();let last=points[0];for(let i=1;i<points.length-1;i++){const a=points[i-1],b=points[i],c=points[i+1],u=b.clone().sub(a).normalize(),v=c.clone().sub(b).normalize(),r=Math.min(3,a.distanceTo(b)*.49,b.distanceTo(c)*.49),s=b.clone().addScaledVector(u,-r),e=b.clone().addScaledVector(v,r);span(p,last,s);const arc=new CubicBezierCurve3(s,s.clone().addScaledVector(u,K*r),e.clone().addScaledVector(v,-K*r),e);arc.arcLengthDivisions=256;p.add(arc);last=e;}span(p,last,points.at(-1)!);return p;}
+/** Separate rear lanes keep each descent clear of the adjacent strip holes.
+ * These are the shorter prepared logic leads for the compact loom. */
+export const motionControlRouting:Record<string,{height:number;rear:number;escape?:{x:number;y:number;z:number}}>={
+ 'ground-feed':{height:72,rear:130},'logic-feed':{height:74,rear:112},
+ 'left-pwm':{height:76,rear:96},'left-b':{height:79,rear:130},
+ 'left-a':{height:87,rear:131,escape:{x:-5.5,y:72,z:47.87}},standby:{height:92,rear:113},
+ 'right-a':{height:95,rear:116},'right-b':{height:98,rear:119},
+ 'right-pwm':{height:101,rear:122},'driver-reference':{height:104,rear:131},
+ 'driver-vcc':{height:107,rear:125},
+};
 export function motionControlSeat(port:MotionControlPort,withdrawal=0){return port.point.clone().add(new Vector3(0,port.kind==='driver'?-2.75+withdrawal:.001+withdrawal,0));}
 /** A prepared lead starts with both ends positioned 10 mm clear. Seat the
  * source first, then the destination. Lowering its arch preserves wire length. */
 export function motionControlPose(index:number,progress:number){const l=motionControlLinks[index];if(!l||!Number.isFinite(progress)||progress<0||progress>1)throw new RangeError('Use a known control lead and 0…1 progress');
- const sourceWithdrawal=10*(1-ease(progress/.45)),destinationWithdrawal=10*(1-ease((progress-.55)/.45)),source=motionControlSeat(l.from,sourceWithdrawal),destination=motionControlSeat(l.to,destinationWithdrawal),start=source.clone().add(new Vector3(0,8.05,0)),end=destination.clone().add(new Vector3(0,8.05,0)),height=90+index*2+(sourceWithdrawal+destinationWithdrawal)/2,rear=130+index*3;
- const curve=rounded([start,new Vector3(start.x,height,start.z),new Vector3(start.x,height,rear),new Vector3(end.x,height,rear),new Vector3(end.x,height,end.z),end]);
+ const sourceWithdrawal=10*(1-ease(progress/.45)),destinationWithdrawal=10*(1-ease((progress-.55)/.45)),source=motionControlSeat(l.from,sourceWithdrawal),destination=motionControlSeat(l.to,destinationWithdrawal),start=source.clone().add(new Vector3(0,8.05,0)),end=destination.clone().add(new Vector3(0,8.05,0)),routing=motionControlRouting[l.id],height=routing.height+(sourceWithdrawal+destinationWithdrawal)/2,rear=routing.rear;
+ const escape=routing.escape,sourceX=escape?.x??start.x,sourceZ=escape?.z??start.z;
+ const approach=escape?[new Vector3(start.x,escape.y+sourceWithdrawal,start.z),new Vector3(start.x,escape.y+sourceWithdrawal,sourceZ),new Vector3(sourceX,escape.y+sourceWithdrawal,sourceZ)]:[];
+ const curve=rounded([start,...approach,new Vector3(sourceX,height,sourceZ),new Vector3(sourceX,height,rear),new Vector3(end.x,height,rear),new Vector3(end.x,height,end.z),end]);
  return{source,destination,start,end,curve,height,rear,sourceWithdrawal,destinationWithdrawal,phase:progress===1?'Connected '+l.from.name+' → '+l.to.name:progress<.45?'Seat '+l.from.name:progress<.55?'Check the first end before the second':'Seat '+l.to.name};
 }
 export const motionControlParts=[...motionControlStrips,...motionControlLinks.flatMap(l=>(['wire','source','destination'] as const).map(kind=>({id:'motion-control-'+l.id+'-'+kind,label:kind==='wire'?l.from.name+' → '+l.to.name:((kind==='source'?l.from:l.to).name+' · '+((kind==='source'?l.from:l.to).kind==='driver'?'female socket':'male plug')),description:l.why+(kind==='wire'?' Follow this actual insulated lead from its source to its destination. Its prepared length stays fixed while the arch lowers.':(kind==='source'?l.from:l.to).kind==='driver'?' The open female housing and paired spring contacts seat around this real driver pin.':' The square male contact enters the real open socket and touches the two metal springs inside.')})))];
