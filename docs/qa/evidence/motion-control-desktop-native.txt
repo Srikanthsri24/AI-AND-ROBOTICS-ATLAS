@@ -1,0 +1,159 @@
+Fitted control lead actual geometry {"index":0,"id":"ground-feed","unexpected":[],"contacts":["source:spring--1","source:spring-1","destination:rim","destination:spring--1","destination:spring-1"]}
+Fitted control lead actual geometry {"index":1,"id":"logic-feed","unexpected":[],"contacts":["source:spring--1","source:spring-1","destination:rim","destination:spring--1","destination:spring-1"]}
+Fitted control lead actual geometry {"index":2,"id":"left-pwm","unexpected":[],"contacts":["source:spring--1","source:spring-1","destination:-1","destination:1"]}
+Fitted control lead actual geometry {"index":3,"id":"left-b","unexpected":[],"contacts":["source:spring--1","source:spring-1","destination:-1","destination:1"]}
+Fitted control lead actual geometry {"index":4,"id":"left-a","unexpected":[],"contacts":["source:spring--1","source:spring-1","destination:-1","destination:1"]}
+Fitted control lead actual geometry {"index":5,"id":"standby","unexpected":[],"contacts":["source:spring--1","source:spring-1","destination:-1","destination:1"]}
+Fitted control lead actual geometry {"index":6,"id":"right-a","unexpected":[],"contacts":["source:spring--1","source:spring-1","destination:-1","destination:1"]}
+Fitted control lead actual geometry {"index":7,"id":"right-b","unexpected":[],"contacts":["source:spring--1","source:spring-1","destination:-1","destination:1"]}
+Fitted control lead actual geometry {"index":8,"id":"right-pwm","unexpected":[],"contacts":["source:spring--1","source:spring-1","destination:-1","destination:1"]}
+Fitted control lead actual geometry {"index":9,"id":"driver-reference","unexpected":[],"contacts":["source:rim","source:spring--1","source:spring-1","destination:-1","destination:1"]}
+Fitted control lead actual geometry {"index":10,"id":"driver-vcc","unexpected":[],"contacts":["source:rim","source:spring--1","source:spring-1","destination:-1","destination:1"]}
+Moving control lead actual geometry 0 {"index":0,"id":"ground-feed","unexpected":[],"contacts":[]}
+Visible model vertex / instance floor and framing PASS {"minY":0,"outside":0,"count":1569194}
+Moving control lead actual geometry 0.15 {"index":0,"id":"ground-feed","unexpected":[],"contacts":[]}
+Moving control lead actual geometry 0.3 {"index":0,"id":"ground-feed","unexpected":[],"contacts":[]}
+Moving control lead actual geometry 0.45 {"index":0,"id":"ground-feed","unexpected":[],"contacts":["source:spring--1","source:spring-1"]}
+Moving control lead actual geometry 0.5 {"index":0,"id":"ground-feed","unexpected":[],"contacts":["source:spring--1","source:spring-1"]}
+Visible model vertex / instance floor and framing PASS {"minY":0,"outside":0,"count":1569194}
+Moving control lead actual geometry 0.55 {"index":0,"id":"ground-feed","unexpected":[],"contacts":["source:spring--1","source:spring-1"]}
+Moving control lead actual geometry 0.7 {"index":0,"id":"ground-feed","unexpected":[],"contacts":["source:spring--1","source:spring-1"]}
+Moving control lead actual geometry 0.85 {"index":0,"id":"ground-feed","unexpected":[],"contacts":["source:spring--1","source:spring-1"]}
+Moving control lead actual geometry 1 {"index":0,"id":"ground-feed","unexpected":[],"contacts":["source:spring--1","source:spring-1","destination:rim","destination:spring--1","destination:spring-1"]}
+Visible model vertex / instance floor and framing PASS {"minY":0,"outside":0,"count":1569194}
+Independent source guard / explicit resume PASS 1300 Wheel
+Independent source guard / explicit resume PASS 1300 Servo
+Independent source guard / explicit resume PASS 1300 USB
+Actual visible part selection / material / explanation / two-end action PASS 1300 0 ground-feed
+Moving control lead actual geometry 0 {"index":1,"id":"logic-feed","unexpected":[],"contacts":[]}
+Visible model vertex / instance floor and framing PASS {"minY":0,"outside":0,"count":1577591}
+Moving control lead actual geometry 0.15 {"index":1,"id":"logic-feed","unexpected":[],"contacts":[]}
+Moving control lead actual geometry 0.3 {"index":1,"id":"logic-feed","unexpected":[],"contacts":[]}
+Moving control lead actual geometry 0.45 {"index":1,"id":"logic-feed","unexpected":[],"contacts":["source:spring--1","source:spring-1"]}
+Moving control lead actual geometry 0.5 {"index":1,"id":"logic-feed","unexpected":[],"contacts":["source:spring--1","source:spring-1"]}
+Visible model vertex / instance floor and framing PASS {"minY":0,"outside":0,"count":1577591}
+Moving control lead actual geometry 0.55 {"index":1,"id":"logic-feed","unexpected":[],"contacts":["source:spring--1","source:spring-1"]}
+Moving control lead actual geometry 0.7 {"index":1,"id":"logic-feed","unexpected":[],"contacts":["source:spring--1","source:spring-1"]}
+Moving control lead actual geometry 0.85 {"index":1,"id":"logic-feed","unexpected":[],"contacts":["source:spring--1","source:spring-1"]}
+Moving control lead actual geometry 1 {"index":1,"id":"logic-feed","unexpected":[],"contacts":["source:spring--1","source:spring-1","destination:rim","destination:spring--1","destination:spring-1"]}
+Visible model vertex / instance floor and framing PASS {"minY":0,"outside":0,"count":1577591}
+Actual visible part selection / material / explanation / two-end action PASS 1300 1 logic-feed
+Moving control lead actual geometry 0 {"index":2,"id":"left-pwm","unexpected":[],"contacts":[]}
+Visible model vertex / instance floor and framing PASS {"minY":0,"outside":0,"count":1586036}
+Moving control lead actual geometry 0.15 {"index":2,"id":"left-pwm","unexpected":[],"contacts":[]}
+Moving control lead actual geometry 0.3 {"index":2,"id":"left-pwm","unexpected":[],"contacts":[]}
+Moving control lead actual geometry 0.45 {"index":2,"id":"left-pwm","unexpected":[],"contacts":["source:spring--1","source:spring-1"]}
+Moving control lead actual geometry 0.5 {"index":2,"id":"left-pwm","unexpected":[],"contacts":["source:spring--1","source:spring-1"]}
+Visible model vertex / instance floor and framing PASS {"minY":0,"outside":0,"count":1586036}
+Moving control lead actual geometry 0.55 {"index":2,"id":"left-pwm","unexpected":[],"contacts":["source:spring--1","source:spring-1"]}
+Moving control lead actual geometry 0.7 {"index":2,"id":"left-pwm","unexpected":[],"contacts":["source:spring--1","source:spring-1"]}
+Moving control lead actual geometry 0.85 {"index":2,"id":"left-pwm","unexpected":[],"contacts":["source:spring--1","source:spring-1"]}
+Moving control lead actual geometry 1 {"index":2,"id":"left-pwm","unexpected":[],"contacts":["source:spring--1","source:spring-1","destination:-1","destination:1"]}
+Visible model vertex / instance floor and framing PASS {"minY":0,"outside":0,"count":1586036}
+Actual visible part selection / material / explanation / two-end action PASS 1300 2 left-pwm
+Moving control lead actual geometry 0 {"index":3,"id":"left-b","unexpected":[],"contacts":[]}
+Visible model vertex / instance floor and framing PASS {"minY":0,"outside":0,"count":1594481}
+Moving control lead actual geometry 0.15 {"index":3,"id":"left-b","unexpected":[],"contacts":[]}
+Moving control lead actual geometry 0.3 {"index":3,"id":"left-b","unexpected":[],"contacts":[]}
+Moving control lead actual geometry 0.45 {"index":3,"id":"left-b","unexpected":[],"contacts":["source:spring--1","source:spring-1"]}
+Moving control lead actual geometry 0.5 {"index":3,"id":"left-b","unexpected":[],"contacts":["source:spring--1","source:spring-1"]}
+Visible model vertex / instance floor and framing PASS {"minY":0,"outside":0,"count":1594481}
+Moving control lead actual geometry 0.55 {"index":3,"id":"left-b","unexpected":[],"contacts":["source:spring--1","source:spring-1"]}
+Moving control lead actual geometry 0.7 {"index":3,"id":"left-b","unexpected":[],"contacts":["source:spring--1","source:spring-1"]}
+Moving control lead actual geometry 0.85 {"index":3,"id":"left-b","unexpected":[],"contacts":["source:spring--1","source:spring-1"]}
+Moving control lead actual geometry 1 {"index":3,"id":"left-b","unexpected":[],"contacts":["source:spring--1","source:spring-1","destination:-1","destination:1"]}
+Visible model vertex / instance floor and framing PASS {"minY":0,"outside":0,"count":1594481}
+Actual visible part selection / material / explanation / two-end action PASS 1300 3 left-b
+Moving control lead actual geometry 0 {"index":4,"id":"left-a","unexpected":[],"contacts":[]}
+Visible model vertex / instance floor and framing PASS {"minY":0,"outside":0,"count":1602926}
+Moving control lead actual geometry 0.15 {"index":4,"id":"left-a","unexpected":[],"contacts":[]}
+Moving control lead actual geometry 0.3 {"index":4,"id":"left-a","unexpected":[],"contacts":[]}
+Moving control lead actual geometry 0.45 {"index":4,"id":"left-a","unexpected":[],"contacts":["source:spring--1","source:spring-1"]}
+Moving control lead actual geometry 0.5 {"index":4,"id":"left-a","unexpected":[],"contacts":["source:spring--1","source:spring-1"]}
+Visible model vertex / instance floor and framing PASS {"minY":0,"outside":0,"count":1602926}
+Moving control lead actual geometry 0.55 {"index":4,"id":"left-a","unexpected":[],"contacts":["source:spring--1","source:spring-1"]}
+Moving control lead actual geometry 0.7 {"index":4,"id":"left-a","unexpected":[],"contacts":["source:spring--1","source:spring-1"]}
+Moving control lead actual geometry 0.85 {"index":4,"id":"left-a","unexpected":[],"contacts":["source:spring--1","source:spring-1"]}
+Moving control lead actual geometry 1 {"index":4,"id":"left-a","unexpected":[],"contacts":["source:spring--1","source:spring-1","destination:-1","destination:1"]}
+Visible model vertex / instance floor and framing PASS {"minY":0,"outside":0,"count":1602926}
+Actual visible part selection / material / explanation / two-end action PASS 1300 4 left-a
+Moving control lead actual geometry 0 {"index":5,"id":"standby","unexpected":[],"contacts":[]}
+Visible model vertex / instance floor and framing PASS {"minY":0,"outside":0,"count":1611371}
+Moving control lead actual geometry 0.15 {"index":5,"id":"standby","unexpected":[],"contacts":[]}
+Moving control lead actual geometry 0.3 {"index":5,"id":"standby","unexpected":[],"contacts":[]}
+Moving control lead actual geometry 0.45 {"index":5,"id":"standby","unexpected":[],"contacts":["source:spring--1","source:spring-1"]}
+Moving control lead actual geometry 0.5 {"index":5,"id":"standby","unexpected":[],"contacts":["source:spring--1","source:spring-1"]}
+Visible model vertex / instance floor and framing PASS {"minY":0,"outside":0,"count":1611371}
+Moving control lead actual geometry 0.55 {"index":5,"id":"standby","unexpected":[],"contacts":["source:spring--1","source:spring-1"]}
+Moving control lead actual geometry 0.7 {"index":5,"id":"standby","unexpected":[],"contacts":["source:spring--1","source:spring-1"]}
+Moving control lead actual geometry 0.85 {"index":5,"id":"standby","unexpected":[],"contacts":["source:spring--1","source:spring-1"]}
+Moving control lead actual geometry 1 {"index":5,"id":"standby","unexpected":[],"contacts":["source:spring--1","source:spring-1","destination:-1","destination:1"]}
+Visible model vertex / instance floor and framing PASS {"minY":0,"outside":0,"count":1611371}
+Actual visible part selection / material / explanation / two-end action PASS 1300 5 standby
+Moving control lead actual geometry 0 {"index":6,"id":"right-a","unexpected":[],"contacts":[]}
+Visible model vertex / instance floor and framing PASS {"minY":0,"outside":0,"count":1619816}
+Moving control lead actual geometry 0.15 {"index":6,"id":"right-a","unexpected":[],"contacts":[]}
+Moving control lead actual geometry 0.3 {"index":6,"id":"right-a","unexpected":[],"contacts":[]}
+Moving control lead actual geometry 0.45 {"index":6,"id":"right-a","unexpected":[],"contacts":["source:spring--1","source:spring-1"]}
+Moving control lead actual geometry 0.5 {"index":6,"id":"right-a","unexpected":[],"contacts":["source:spring--1","source:spring-1"]}
+Visible model vertex / instance floor and framing PASS {"minY":0,"outside":0,"count":1619816}
+Moving control lead actual geometry 0.55 {"index":6,"id":"right-a","unexpected":[],"contacts":["source:spring--1","source:spring-1"]}
+Moving control lead actual geometry 0.7 {"index":6,"id":"right-a","unexpected":[],"contacts":["source:spring--1","source:spring-1"]}
+Moving control lead actual geometry 0.85 {"index":6,"id":"right-a","unexpected":[],"contacts":["source:spring--1","source:spring-1"]}
+Moving control lead actual geometry 1 {"index":6,"id":"right-a","unexpected":[],"contacts":["source:spring--1","source:spring-1","destination:-1","destination:1"]}
+Visible model vertex / instance floor and framing PASS {"minY":0,"outside":0,"count":1619816}
+Actual visible part selection / material / explanation / two-end action PASS 1300 6 right-a
+Moving control lead actual geometry 0 {"index":7,"id":"right-b","unexpected":[],"contacts":[]}
+Visible model vertex / instance floor and framing PASS {"minY":0,"outside":0,"count":1628261}
+Moving control lead actual geometry 0.15 {"index":7,"id":"right-b","unexpected":[],"contacts":[]}
+Moving control lead actual geometry 0.3 {"index":7,"id":"right-b","unexpected":[],"contacts":[]}
+Moving control lead actual geometry 0.45 {"index":7,"id":"right-b","unexpected":[],"contacts":["source:spring--1","source:spring-1"]}
+Moving control lead actual geometry 0.5 {"index":7,"id":"right-b","unexpected":[],"contacts":["source:spring--1","source:spring-1"]}
+Visible model vertex / instance floor and framing PASS {"minY":0,"outside":0,"count":1628261}
+Moving control lead actual geometry 0.55 {"index":7,"id":"right-b","unexpected":[],"contacts":["source:spring--1","source:spring-1"]}
+Moving control lead actual geometry 0.7 {"index":7,"id":"right-b","unexpected":[],"contacts":["source:spring--1","source:spring-1"]}
+Moving control lead actual geometry 0.85 {"index":7,"id":"right-b","unexpected":[],"contacts":["source:spring--1","source:spring-1"]}
+Moving control lead actual geometry 1 {"index":7,"id":"right-b","unexpected":[],"contacts":["source:spring--1","source:spring-1","destination:-1","destination:1"]}
+Visible model vertex / instance floor and framing PASS {"minY":0,"outside":0,"count":1628261}
+Actual visible part selection / material / explanation / two-end action PASS 1300 7 right-b
+Moving control lead actual geometry 0 {"index":8,"id":"right-pwm","unexpected":[],"contacts":[]}
+Visible model vertex / instance floor and framing PASS {"minY":0,"outside":0,"count":1636706}
+Moving control lead actual geometry 0.15 {"index":8,"id":"right-pwm","unexpected":[],"contacts":[]}
+Moving control lead actual geometry 0.3 {"index":8,"id":"right-pwm","unexpected":[],"contacts":[]}
+Moving control lead actual geometry 0.45 {"index":8,"id":"right-pwm","unexpected":[],"contacts":["source:spring--1","source:spring-1"]}
+Moving control lead actual geometry 0.5 {"index":8,"id":"right-pwm","unexpected":[],"contacts":["source:spring--1","source:spring-1"]}
+Visible model vertex / instance floor and framing PASS {"minY":0,"outside":0,"count":1636706}
+Moving control lead actual geometry 0.55 {"index":8,"id":"right-pwm","unexpected":[],"contacts":["source:spring--1","source:spring-1"]}
+Moving control lead actual geometry 0.7 {"index":8,"id":"right-pwm","unexpected":[],"contacts":["source:spring--1","source:spring-1"]}
+Moving control lead actual geometry 0.85 {"index":8,"id":"right-pwm","unexpected":[],"contacts":["source:spring--1","source:spring-1"]}
+Moving control lead actual geometry 1 {"index":8,"id":"right-pwm","unexpected":[],"contacts":["source:spring--1","source:spring-1","destination:-1","destination:1"]}
+Visible model vertex / instance floor and framing PASS {"minY":0,"outside":0,"count":1636706}
+Actual visible part selection / material / explanation / two-end action PASS 1300 8 right-pwm
+Moving control lead actual geometry 0 {"index":9,"id":"driver-reference","unexpected":[],"contacts":[]}
+Visible model vertex / instance floor and framing PASS {"minY":0,"outside":0,"count":1645151}
+Moving control lead actual geometry 0.15 {"index":9,"id":"driver-reference","unexpected":[],"contacts":[]}
+Moving control lead actual geometry 0.3 {"index":9,"id":"driver-reference","unexpected":[],"contacts":[]}
+Moving control lead actual geometry 0.45 {"index":9,"id":"driver-reference","unexpected":[],"contacts":["source:rim","source:spring--1","source:spring-1"]}
+Moving control lead actual geometry 0.5 {"index":9,"id":"driver-reference","unexpected":[],"contacts":["source:rim","source:spring--1","source:spring-1"]}
+Visible model vertex / instance floor and framing PASS {"minY":0,"outside":0,"count":1645151}
+Moving control lead actual geometry 0.55 {"index":9,"id":"driver-reference","unexpected":[],"contacts":["source:rim","source:spring--1","source:spring-1"]}
+Moving control lead actual geometry 0.7 {"index":9,"id":"driver-reference","unexpected":[],"contacts":["source:rim","source:spring--1","source:spring-1"]}
+Moving control lead actual geometry 0.85 {"index":9,"id":"driver-reference","unexpected":[],"contacts":["source:rim","source:spring--1","source:spring-1"]}
+Moving control lead actual geometry 1 {"index":9,"id":"driver-reference","unexpected":[],"contacts":["source:rim","source:spring--1","source:spring-1","destination:-1","destination:1"]}
+Visible model vertex / instance floor and framing PASS {"minY":0,"outside":0,"count":1645151}
+Actual visible part selection / material / explanation / two-end action PASS 1300 9 driver-reference
+Moving control lead actual geometry 0 {"index":10,"id":"driver-vcc","unexpected":[],"contacts":[]}
+Visible model vertex / instance floor and framing PASS {"minY":0,"outside":0,"count":1653596}
+Moving control lead actual geometry 0.15 {"index":10,"id":"driver-vcc","unexpected":[],"contacts":[]}
+Moving control lead actual geometry 0.3 {"index":10,"id":"driver-vcc","unexpected":[],"contacts":[]}
+Moving control lead actual geometry 0.45 {"index":10,"id":"driver-vcc","unexpected":[],"contacts":["source:rim","source:spring--1","source:spring-1"]}
+Moving control lead actual geometry 0.5 {"index":10,"id":"driver-vcc","unexpected":[],"contacts":["source:rim","source:spring--1","source:spring-1"]}
+Visible model vertex / instance floor and framing PASS {"minY":0,"outside":0,"count":1653596}
+Moving control lead actual geometry 0.55 {"index":10,"id":"driver-vcc","unexpected":[],"contacts":["source:rim","source:spring--1","source:spring-1"]}
+Moving control lead actual geometry 0.7 {"index":10,"id":"driver-vcc","unexpected":[],"contacts":["source:rim","source:spring--1","source:spring-1"]}
+Moving control lead actual geometry 0.85 {"index":10,"id":"driver-vcc","unexpected":[],"contacts":["source:rim","source:spring--1","source:spring-1"]}
+Moving control lead actual geometry 1 {"index":10,"id":"driver-vcc","unexpected":[],"contacts":["source:rim","source:spring--1","source:spring-1","destination:-1","destination:1"]}
+Visible model vertex / instance floor and framing PASS {"minY":0,"outside":0,"count":1653596}
+Actual visible part selection / material / explanation / two-end action PASS 1300 10 driver-vcc
+Visible model vertex / instance floor and framing PASS {"minY":0,"outside":0,"count":1653596}
+Motion controls native browser closed

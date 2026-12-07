@@ -1,0 +1,56 @@
+Actual wheel-power intersections 0 0 {"unexpected":[],"contacts":["motion-wheel-feed-return-joint-solder"]}
+Actual physical vertices / instances / floor / framing PASS {"minY":0,"outside":0,"count":1560797}
+Actual wheel-power intersections 0 0.08 {"unexpected":[],"contacts":["motion-wheel-feed-return-joint-solder"]}
+Actual wheel-power intersections 0 0.16 {"unexpected":[],"contacts":["motion-wheel-feed-return-joint-solder"]}
+Actual wheel-power intersections 0 0.24 {"unexpected":[],"contacts":["motion-wheel-feed-return-joint-solder"]}
+Actual wheel-power intersections 0 0.3 {"unexpected":[],"contacts":["motion-wheel-feed-return-joint-solder"]}
+Actual physical vertices / instances / floor / framing PASS {"minY":0,"outside":0,"count":1560797}
+Actual wheel-power intersections 0 0.36 {"unexpected":[],"contacts":["motion-wheel-feed-return-joint-solder"]}
+Actual wheel-power intersections 0 0.42 {"unexpected":[],"contacts":["motion-wheel-feed-return-joint-solder"]}
+Actual wheel-power intersections 0 0.48 {"unexpected":[],"contacts":["motion-wheel-feed-return-joint-solder"]}
+Actual wheel-power intersections 0 0.54 {"unexpected":[],"contacts":["motion-wheel-feed-return-joint-solder"]}
+Actual wheel-power intersections 0 0.6 {"unexpected":[],"contacts":["motion-wheel-feed-return-joint-solder"]}
+Actual wheel-power intersections 0 0.67 {"unexpected":[],"contacts":["motion-wheel-feed-return-joint-solder"]}
+Actual wheel-power intersections 0 0.7 {"unexpected":[],"contacts":["motion-wheel-feed-return-joint-solder"]}
+Actual physical vertices / instances / floor / framing PASS {"minY":0,"outside":0,"count":1560797}
+Actual wheel-power intersections 0 0.75 {"unexpected":[],"contacts":["motion-wheel-feed-return-joint-solder"]}
+Actual wheel-power intersections 0 0.78 {"unexpected":[],"contacts":["motion-wheel-feed-return-joint-solder"]}
+Actual wheel-power intersections 0 0.82 {"unexpected":[],"contacts":["motion-wheel-feed-return-joint-solder"]}
+Actual wheel-power intersections 0 0.85 {"unexpected":[],"contacts":["motion-wheel-feed-return-joint-solder"]}
+Actual wheel-power intersections 0 0.88 {"unexpected":[],"contacts":["motion-wheel-feed-return-joint-solder"]}
+Actual wheel-power intersections 0 0.92 {"unexpected":[],"contacts":["motion-wheel-feed-return-joint-solder"]}
+Actual wheel-power intersections 0 0.96 {"unexpected":[],"contacts":["motion-wheel-feed-return-joint-solder"]}
+Actual wheel-power intersections 0 1 {"unexpected":[],"contacts":["motion-wheel-feed-return-joint-solder","motion-wheel-feed-return-plug-contact--1","motion-wheel-feed-return-plug-contact-1"]}
+Actual physical vertices / instances / floor / framing PASS {"minY":0,"outside":0,"count":1560797}
+Independent source guard / explicit resume PASS 1300 Wheel
+Independent source guard / explicit resume PASS 1300 Servo
+Independent source guard / explicit resume PASS 1300 USB
+Actual selection, highlighted materials, guarded fitting completed 1300 1
+Actual wheel-power intersections 1 0 {"unexpected":[],"contacts":["motion-wheel-feed-positive-joint-solder"]}
+Actual physical vertices / instances / floor / framing PASS {"minY":0,"outside":0,"count":1560797}
+Actual wheel-power intersections 1 0.08 {"unexpected":[],"contacts":["motion-wheel-feed-positive-joint-solder"]}
+Actual wheel-power intersections 1 0.16 {"unexpected":[],"contacts":["motion-wheel-feed-positive-joint-solder"]}
+Actual wheel-power intersections 1 0.24 {"unexpected":[],"contacts":["motion-wheel-feed-positive-joint-solder"]}
+Actual wheel-power intersections 1 0.3 {"unexpected":[],"contacts":["motion-wheel-feed-positive-joint-solder"]}
+Actual physical vertices / instances / floor / framing PASS {"minY":0,"outside":0,"count":1560797}
+Actual wheel-power intersections 1 0.36 {"unexpected":[],"contacts":["motion-wheel-feed-positive-joint-solder"]}
+Actual wheel-power intersections 1 0.42 {"unexpected":[],"contacts":["motion-wheel-feed-positive-joint-solder"]}
+Actual wheel-power intersections 1 0.48 {"unexpected":[],"contacts":["motion-wheel-feed-positive-joint-solder"]}
+Actual wheel-power intersections 1 0.54 {"unexpected":[],"contacts":["motion-wheel-feed-positive-joint-solder"]}
+Actual wheel-power intersections 1 0.6 {"unexpected":[],"contacts":["motion-wheel-feed-positive-joint-solder"]}
+Actual wheel-power intersections 1 0.67 {"unexpected":[],"contacts":["motion-wheel-feed-positive-joint-solder"]}
+Actual wheel-power intersections 1 0.7 {"unexpected":[],"contacts":["motion-wheel-feed-positive-joint-solder"]}
+Actual physical vertices / instances / floor / framing PASS {"minY":0,"outside":0,"count":1560797}
+Actual wheel-power intersections 1 0.75 {"unexpected":[],"contacts":["motion-wheel-feed-positive-joint-solder"]}
+Actual wheel-power intersections 1 0.78 {"unexpected":[],"contacts":["motion-wheel-feed-positive-joint-solder"]}
+Actual wheel-power intersections 1 0.82 {"unexpected":[],"contacts":["motion-wheel-feed-positive-joint-solder"]}
+Actual wheel-power intersections 1 0.85 {"unexpected":[],"contacts":["motion-wheel-feed-positive-joint-solder"]}
+Actual wheel-power intersections 1 0.88 {"unexpected":[],"contacts":["motion-wheel-feed-positive-joint-solder"]}
+Actual wheel-power intersections 1 0.92 {"unexpected":[],"contacts":["motion-wheel-feed-positive-joint-solder"]}
+Actual wheel-power intersections 1 0.96 {"unexpected":[],"contacts":["motion-wheel-feed-positive-joint-solder"]}
+Actual wheel-power intersections 1 1 {"unexpected":[],"contacts":["motion-wheel-feed-positive-joint-solder","motion-wheel-feed-positive-plug-contact--1","motion-wheel-feed-positive-plug-contact-1"]}
+Actual physical vertices / instances / floor / framing PASS {"minY":0,"outside":0,"count":1560797}
+Actual selection, highlighted materials, guarded fitting completed 1300 2
+Actual physical vertices / instances / floor / framing PASS {"minY":0,"outside":0,"count":1560797}
+Retained actual geometry and position-buffer ownership PASS 1300
+Motion wheel feed native browser closed
