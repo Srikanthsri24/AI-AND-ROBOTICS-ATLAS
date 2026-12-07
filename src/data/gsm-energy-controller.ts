@@ -3,12 +3,12 @@
 import {energyReading} from './gsm-energy';
 export type GsmSmsPhase='IDLE'|'SYNC'|'TEXT_MODE'|'PROMPT'|'RESULT';
 export type GsmSnapshot={watts:number;wh:number;at:number};
-export type GsmMeter={now:number;sampledAt:number;reportedAt:number;valid:boolean;halted:boolean;volts:number;amps:number;watts:number;wh:number;previousWatts:number;sms:GsmSmsPhase;deadline:number;accepted:boolean;syncRetried:boolean;recipient:string;snapshot:GsmSnapshot|null;tx:string[];lines:string[];submitted:number;notice:string};
+export type GsmMeter={now:number;sampledAt:number;reportedAt:number;valid:boolean;halted:boolean;volts:number;amps:number;watts:number;wh:number;previousWatts:number;sms:GsmSmsPhase;deadline:number;accepted:boolean;syncRetried:boolean;recipient:string;snapshot:GsmSnapshot|null;tx:string[];lines:string[];submitted:number;lastSms:{status:'accepted'|'declined'|'timeout';at:number;requestedAt:number}|null;notice:string};
 export type GsmEnvironment={sensor:boolean;bench:boolean;load:0|220|440};
-export const gsmMeterInitial=(sensor=true):GsmMeter=>({now:0,sampledAt:0,reportedAt:0,valid:false,halted:!sensor,volts:0,amps:0,watts:0,wh:0,previousWatts:0,sms:'IDLE',deadline:0,accepted:false,syncRetried:false,recipient:'',snapshot:null,tx:[],lines:[],submitted:0,notice:sensor?'Load meter ready. M submits a snapshot.':'INA219 not found at0x40. Restart after checking the sensor.'});
+export const gsmMeterInitial=(sensor=true):GsmMeter=>({now:0,sampledAt:0,reportedAt:0,valid:false,halted:!sensor,volts:0,amps:0,watts:0,wh:0,previousWatts:0,sms:'IDLE',deadline:0,accepted:false,syncRetried:false,recipient:'',snapshot:null,tx:[],lines:[],submitted:0,lastSms:null,notice:sensor?'Load meter ready. M submits a snapshot.':'INA219 not found at0x40. Restart after checking the sensor.'});
 const line=(s:GsmMeter,text:string):GsmMeter=>({...s,notice:text,lines:[...s.lines.slice(-19),text]});
 const send=(s:GsmMeter,text:string):GsmMeter=>({...s,tx:[...s.tx,text]});
-const end=(s:GsmMeter,text:string)=>line({...s,sms:'IDLE',accepted:false},text);
+const end=(s:GsmMeter,text:string)=>line({...s,sms:'IDLE',accepted:false,lastSms:{status:text.startsWith('Modem accepted')?'accepted':text.includes('timed out')?'timeout':'declined',at:s.now,requestedAt:s.snapshot?.at??-1}},text);
 export function gsmMeterRecipient(s:GsmMeter,recipient:string):GsmMeter{return s.sms==='IDLE'?{...s,recipient}:s;}
 export function gsmMeterRequest(s:GsmMeter):GsmMeter{
  if(s.halted)return s;if(s.sms!=='IDLE')return line(s,'SMS pending.');

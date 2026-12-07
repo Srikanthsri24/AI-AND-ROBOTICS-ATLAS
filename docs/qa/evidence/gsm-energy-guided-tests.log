@@ -1,0 +1,28 @@
+✔ quarter-second source samples prime before trapezoidal watt-hour integration (22.970345ms)
+✔ open load, source off and two-series resistors have distinct measurable outcomes (3.809885ms)
+✔ missing boot sensor halts; failed samples and long gaps cannot invent energy (0.815143ms)
+✔ recipient/reading guards, single outstanding request and immutable snapshot match source (2.214972ms)
+✔ modem acceptance requires ordered replies including CMGS then OK (0.530187ms)
+✔ source retries synchronization once, escapes prompt timeout, and never auto-retries an SMS (1.23322ms)
+✔ virtual radio consumes actual AT output; network failure preserves continued measurement (1.218371ms)
+✔ return plug lifts before crossing rows, seats at its real target and rejects energized changes (3.473785ms)
+✔ full narrated demo waits for actual readings, seated return and two distinct modem outcomes (12.240632ms)
+✔ a failed delivery cannot be replaced with timer-only success or a historic receipt (3.186698ms)
+✔ eight distinct full-resolution source-matched references cover every required and assembled component (15.11778ms)
+✔ actual selectable components and wire roles have unique semantic IDs, including both keyed USB plugs (1.68933ms)
+✔ all five lessons record actual fresh measured or replied outcomes (14.632707ms)
+✔ stale samples, changed inputs, wrong network and historical replies cannot pass a lesson (3.46428ms)
+✔ partial fitting checkpoints replay guarded actions and preserve exact travel (1.391086ms)
+✔ program preparation and five recorded rows survive without storing live power or SMS state (3.035539ms)
+✔ invalid counts, future versions, impossible chapters and tampered evidence are rejected (3.036073ms)
+✔ source FONA contacts match actual twelve pin names and two real mounting holes (1.98572ms)
+✔ every fitted wire has distinct physical endpoints and separate first/second operations (1.94822ms)
+✔ assembly advances only from actual bounded fitting time, pauses, and reverses with sources off (1.033735ms)
+ℹ tests 20
+ℹ suites 0
+ℹ pass 20
+ℹ fail 0
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 854.59078

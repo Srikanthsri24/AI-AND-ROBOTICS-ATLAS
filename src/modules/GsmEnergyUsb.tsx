@@ -1,0 +1,13 @@
+import{SolarMeterSolid}from'./SolarMeterParts';
+import{CatmullRomCurve3,Vector3}from'three';import type{ReactNode}from'react';import{gsmUsbMouth,gsmLayout}from'../data/gsm-energy-workshop';
+/** Authored four-contact USB-A/B teaching cable, fitted to this bench's ports. */
+export default function GsmEnergyUsb({selected,choose}:{selected:string;choose:(id:string)=>void}){
+ const color=(id:string,c:string)=>selected===id||selected==='gsm-usb'?'#b78be8':c,box=(id:string,at:[number,number,number],size:[number,number,number],c:string,metal=0)=><mesh position={at} castShadow><boxGeometry args={size}/><meshStandardMaterial color={color(id,c)} metalness={metal} roughness={metal?.3:.58}/></mesh>,tag=(id:string,node:ReactNode)=><group name={id} userData={{partId:id}} onClick={e=>{e.stopPropagation();choose(id);}}>{node}</group>;
+ const a:[number,number,number]=[gsmLayout.computer[0]-32.5,5,gsmLayout.computer[2]],b=gsmUsbMouth;
+ const shell=(id:string,h:number,w:number,length:number)=><>{[-1,1].map(side=><group key={side}>{box(id,[-length/2,side*(h/2-.2),0],[length,.4,w],'#bbc4ce',.8)}{box(id,[-length/2,0,side*(w/2-.2)],[length,h-.8,.4],'#bbc4ce',.8)}</group>)}</>;
+ return<>
+ {tag('gsm-usb-cable',<mesh><tubeGeometry args={[new CatmullRomCurve3([new Vector3(a[0]-28,a[1],a[2]),new Vector3(-185,7,-45),new Vector3(-135,10,-4),new Vector3(b[0]-28,b[1],b[2])]),48,1.5,12,false]}/><meshStandardMaterial color={color('gsm-usb-cable','#565476')} roughness={.5}/></mesh>)}
+ {tag('gsm-usb-a',<group position={a}><SolarMeterSolid exact at={[-15,0,0]} size={[12,7,11]} color={color('gsm-usb-a','#4f5474')}/>{Array.from({length:5},(_,i)=><mesh key={i} position={[-22-i*1.2,0,0]} rotation={[0,0,Math.PI/2]}><cylinderGeometry args={[2.2,2.2,.8,24]}/><meshStandardMaterial color={color('gsm-usb-a','#4f5474')} roughness={.58}/></mesh>)}{shell('gsm-usb-a',4.4,10.6,9)}{box('gsm-usb-a',[-4.5,-.5,0],[7,.7,8.8],'#ddd7c6')}{[-3,-1,1,3].map(z=><group key={z}>{box('gsm-usb-a',[-3.4,-.08,z],[5,.15,.8],'#baa777',.85)}</group>)}</group>)}
+ {tag('gsm-usb-b',<group position={b}><SolarMeterSolid exact at={[-15,0,0]} size={[12,10,10]} color={color('gsm-usb-b','#4f5474')}/>{Array.from({length:5},(_,i)=><mesh key={i} position={[-22-i*1.2,0,0]} rotation={[0,0,Math.PI/2]}><cylinderGeometry args={[2.2,2.2,.8,24]}/><meshStandardMaterial color={color('gsm-usb-b','#4f5474')} roughness={.58}/></mesh>)}{shell('gsm-usb-b',8,8,9)}{box('gsm-usb-b',[-4.5,0,0],[7,3.1,4.4],'#ded9c9')}{[-1,1].flatMap(y=>[-1,1].map(z=><group key={y+','+z}>{box('gsm-usb-b',[-3.5,y*1.85,z*1.2],[5,.28,.65],'#bea970',.85)}</group>))}</group>)}
+ </>;
+}

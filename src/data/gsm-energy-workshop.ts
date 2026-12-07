@@ -62,3 +62,4 @@ export const gsmAssemblyStart=(s:GsmAssembly,powered=false):GsmAssembly=>!powere
 export function gsmAssemblyTick(s:GsmAssembly,ms:number,paused=false):GsmAssembly{if(!Number.isFinite(ms)||ms<0||ms>100)throw new RangeError('Bound fitting frames to0…100ms');if(!s.active||paused)return s;const progress=Math.min(1,s.progress+ms/1600);return progress>=1?{done:s.done+1,active:false,progress:0}:{...s,progress};}
 export const gsmAssemblyUndo=(s:GsmAssembly,powered=false):GsmAssembly=>!powered&&!s.active&&s.done>0?{done:s.done-1,active:false,progress:0}:s;
 export function gsmFitProgress(s:GsmAssembly,id:string){const index=gsmFits.findIndex(f=>f.id===id);return index<0?0:index<s.done?1:index===s.done&&s.active?s.progress:0;}
+export function gsmCompletedAssembly(){let s=gsmAssemblyInitial();for(const fit of gsmFits){s=gsmAssemblyStart(s);while(s.active)s=gsmAssemblyTick(s,100);}return s;}

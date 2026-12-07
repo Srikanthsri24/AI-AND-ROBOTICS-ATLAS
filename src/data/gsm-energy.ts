@@ -14,7 +14,7 @@ export const gsmEnergy:Build={
     ['Adafruit INA219 current monitor','1','Measures the load-side voltage and current through its series shunt. Default address 0x40.'],
     ['Adafruit FONA 800 GSM breakout and antenna','1 set','Use the 1946 breakout, its matching u.FL GSM antenna and an activated SMS-capable SIM with verified local 2G coverage.'],
     ['Protected 3.7 V LiPo for FONA','1','Use a pack supported by the FONA and with matching connector polarity. The modem draws from this pack during transmission.'],
-    ['Regulated 5 V supply and adapter','1 set','Powers only the isolated low-voltage test loop. Use the adapter to expose marked positive and negative terminals.'],
+    ['Regulated 5 V DC bench source','1 set','Powers only the isolated low-voltage test loop. Its marked output sockets feed only the measured loop, independently of Uno USB power.'],
     ['220 Ω axial resistors','2','Use ¼ W or higher. Test with one resistor or two in series.'],
     ['Breadboard and jumper wires','1 set','Carries the resistor circuit, common ground and data leads.'],
     ['USB-A to USB-B data cable','1','Powers and programs the Uno and carries measurement logs.'],

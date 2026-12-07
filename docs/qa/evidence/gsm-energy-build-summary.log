@@ -1,0 +1,10 @@
+vite v7.3.6 building client environment for production...
+../../../../../../tmp/atlas-gsm-production.PId4z4/assets/OrbitControls-timiTJmu.js                  896.68 kB │ gzip: 242.34 kB
+../../../../../../tmp/atlas-gsm-production.PId4z4/assets/TiltSnapshotWorkshop-u2P08pMu.js         1,595.51 kB │ gzip: 179.66 kB
+../../../../../../tmp/atlas-gsm-production.PId4z4/assets/Workspace-Dtc4x5SV.js                    1,793.74 kB │ gzip: 504.87 kB
+
+(!) Some chunks are larger than 500 kB after minification. Consider:
+- Using dynamic import() to code-split the application
+- Use build.rollupOptions.output.manualChunks to improve chunking: https://rollupjs.org/configuration-options/#output-manualchunks
+- Adjust chunk size limit for this warning via build.chunkSizeWarningLimit.
+✓ built in 33.13s

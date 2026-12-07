@@ -2,9 +2,15 @@
 
 ## Phase 1 — 150 published Guided Builds
 
-Current verified total: **108 / 150 workshops**. **42** remain in Phase 1; **61** additional guides remain in Phase 2. Earlier checkpoint notes describe historical states.
+Current verified total: **110 / 150 workshops**. **40** remain in Phase1; **61** additional guides remain in Phase2, for **101** guides/workshops still pending toward the211-guide objective. The full goal remains active.
 
-Latest release: **Animatronic hand (`directory-63`)**. Current private work: **Bluetooth-controlled six-servo arm (`directory-64`)**. New servo wiring is not a workshop release; folded-pose clearance and the remaining assembly/demo/public-route gates are still pending.
+Latest release: **GSM Smart Energy Meter (`directory-65`)**. All six stages use its matched component references, actual selectable geometry, guarded52-action assembly, student programming, five recorded experiments and narrated working demo. Current production desktop/phone verification and limitations are in [GSM workshop QA](qa/gsm-energy-workshop.md). Previous release: **Bluetooth-Controlled Robotic Arm (`directory-64`)**, verified and registered as workshop109.
+
+The original150-project cohort is unchanged. All110 workshop IDs belong to that frozen cohort; Phase2 remains unpublished. Next planned Phase1 project: **Horizon/Solar Tracker (`directory-66`)**.
+
+## Historical checkpoint notes
+
+The notes below describe their dated implementation states and earlier counts. They are retained as history; the current verified total and next project are stated above.
 
 Historical release checkpoint: **Arduino Nano Wearable Oscilloscope (`directory-59`)**. All six public stages now share the source-layout Nano/OLED, prepared carrier, wrist mount and wiring. Its 32 individually animated assembly actions include separate spacers, hollow retaining cups and actual two-ended lead seating. Programming, native-resolution OLED capture, TIME/HOLD, guarded square/DC transfer, calibration knob and computer/power-bank handoff work on the detailed hardware. Safe checkpoints retain assembly and flash while restoring USB off and empty capture RAM. The narrated finished demo uses the same controller without changing saved workshop progress. Nine component images include six unique renders of the actual kit; selected assembly components use the same 3D parts. There are 220 explained owners, with unavailable future/parked parts excluded. All 45 scope unit tests, application TypeScript and production build pass. Compiled six-stage checks, full assembly/program/demo flows, representative actual-surface click/highlight checks and frozen-cohort regression pass at desktop/phone widths. See `docs/qa/wearable-scope-workshop.md` for evidence and teaching-model limits. **Next Phase 1 guide: Dual-Axis Solar Tracker with Weather Sensor (`directory-60`).** Phase 2 remains unpublished.
 
@@ -3588,3 +3594,11 @@ Verified Phase1 workshops: **109/150**, with **41 remaining**. Phase2: **61 pend
 Started directory65’s project-specific sixth workshop. Added source-layout FONA800 geometry/provenance beside the existing source Uno/INA, distinct power paths,52 guarded actual fitting actions, individual wire ends and connector types, clamp motion, direct selection/labels and a working sample/energy/AT-reply simulation. Ten core tests and full TypeScript pass. Native desktop/phone journeys replay all52 actions, check actual wire endpoint positions and board bores, select14 modem/retaining surfaces, verify accumulated energy, one accepted virtual SMS and continued sensing through a network failure. Follow-up checks cover paused real clamp movement, socket-core reach and geometry reuse. Evidence/release gates: `docs/qa/gsm-energy-workshop.md`.
 
 Directory65 remains private pending the completed student programming flow, matched guide references/Finished demo, contextual wiring inspection, public routing/progress recovery and production validation. No public count increase:109/150 workshops verified,41 Phase1 workshops and61 Phase2 guides pending. The full211-guide goal remains active.
+
+## GSM energy meter public release — 7 December 2026
+
+Directory65 is now verified and registered as workshop110. All six stages share eight unique1920×1440 component references, actual selected-component3D views and the project-specific rig. Added the guarded student program/power chapter, five fresh-data experiments with examples and recorded comparisons, observation-driven narrated Finished demo, actual return-lead motion/energizing gate and versioned sources-off recovery. Exact paused clamp geometry now follows the assembly pose rather than an independent renderer timer.
+
+Twenty unit tests, full TypeScript and production build pass. Native public, student learning, narrated, partial clamp/wire recovery and compiled desktop/phone journeys pass. All52 actual fitting actions and the programming handoff pass through the final phone UI. Both compiled views verify real component selection and sensor-fault hiding/recovery. Cohort checks retain150 projects with110 verified workshop entries; no Phase2 guide was exposed. QA/evidence and simulation limits: `docs/qa/gsm-energy-workshop.md`.
+
+Current Phase1: **110/150 complete,40 remaining**. Phase2: **61 pending**. Next planned Phase1 guide: directory66. The211-guide objective remains active; this source publication is not an AWS deployment claim.

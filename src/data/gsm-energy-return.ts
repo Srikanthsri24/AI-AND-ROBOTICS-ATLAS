@@ -1,0 +1,7 @@
+import{gsmBreadHole}from'./gsm-energy-workshop';import type{GsmPoint}from'./fona800-board';
+export type GsmReturn={load:0|220|440;from:GsmPoint;position:GsmPoint;target:GsmPoint;elapsed:number;moving:boolean};
+export function gsmReturnTarget(load:0|220|440):GsmPoint{const p=gsmBreadHole(load===440?16:12,0);if(load===0)p[1]+=10;return p;}
+export const gsmReturnInitial=(load:0|220|440):GsmReturn=>({load,from:gsmReturnTarget(load),position:gsmReturnTarget(load),target:gsmReturnTarget(load),elapsed:1200,moving:false});
+export function gsmReturnRequest(s:GsmReturn,load:0|220|440,powered:boolean):GsmReturn{return powered||s.moving||s.load===load?s:{load,from:[...s.position],position:[...s.position],target:gsmReturnTarget(load),elapsed:0,moving:true};}
+const ease=(t:number)=>t*t*(3-2*t);
+export function gsmReturnAdvance(s:GsmReturn,ms:number,paused=false):GsmReturn{if(!Number.isFinite(ms)||ms<0||ms>100)throw new RangeError('Bound return-lead frames to0…100ms');if(paused||!s.moving)return s;const elapsed=Math.min(1200,s.elapsed+ms),height=Math.max(s.from[1],s.target[1])+9,stage=elapsed/400;let position:GsmPoint;if(stage<1){const t=ease(stage);position=[s.from[0],s.from[1]+(height-s.from[1])*t,s.from[2]];}else if(stage<2){const t=ease(stage-1);position=[s.from[0]+(s.target[0]-s.from[0])*t,height,s.from[2]+(s.target[2]-s.from[2])*t];}else{const t=ease(stage-2);position=[s.target[0],height+(s.target[1]-height)*t,s.target[2]];}return{...s,elapsed,position:elapsed===1200?[...s.target]:position,moving:elapsed<1200};}
