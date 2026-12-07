@@ -1,0 +1,113 @@
+Actual named units / metadata PASS 1300 [
+  { id: 'uno-spacers', count: 1, metadata: true },
+  { id: 'uno', count: 1, metadata: true },
+  { id: 'uno-screws', count: 4, metadata: true },
+  { id: 'uno-nuts', count: 4, metadata: true },
+  { id: 'driver-spacers', count: 1, metadata: true },
+  { id: 'driver', count: 1, metadata: true },
+  { id: 'driver-screws', count: 2, metadata: true },
+  { id: 'driver-nuts', count: 2, metadata: true },
+  { id: 'breadboard-pad', count: 1, metadata: true },
+  { id: 'breadboard', count: 1, metadata: true },
+  { id: 'wheel-source', count: 1, metadata: true },
+  { id: 'servo-source', count: 1, metadata: true },
+  { id: 'logic-source', count: 1, metadata: true },
+  { id: 'lift-module', count: 1, metadata: true },
+  { id: 'lift-screws', count: 4, metadata: true },
+  { id: 'lift-nuts', count: 4, metadata: true },
+  { id: 'sonar-module', count: 1, metadata: true },
+  { id: 'sonar-screws', count: 4, metadata: true },
+  { id: 'sonar-nuts', count: 4, metadata: true },
+  { id: 'pad-module', count: 1, metadata: true }
+]
+Pause holds pose / explicit resume PASS 1300
+Actual mounting action / seated transforms PASS 1300 0
+Actual mounting part selection PASS 1300 motion-uno-pcb
+Focused moving part stays framed PASS 1300 1
+Actual mounting action / seated transforms PASS 1300 1
+Actual mounting action / seated transforms PASS 1300 2
+Actual mounting part selection PASS 1300 motion-uno-fasteners
+Focused moving part stays framed PASS 1300 3
+Actual mounting action / seated transforms PASS 1300 3
+Actual mounting action / seated transforms PASS 1300 4
+Actual mounting action / seated transforms PASS 1300 5
+Actual mounting action / seated transforms PASS 1300 6
+Actual mounting part selection PASS 1300 motion-driver-fasteners
+Focused moving part stays framed PASS 1300 7
+Actual mounting action / seated transforms PASS 1300 7
+Actual mounting part selection PASS 1300 motion-breadboard-mount
+Focused moving part stays framed PASS 1300 8
+Actual mounting action / seated transforms PASS 1300 8
+Actual mounting action / seated transforms PASS 1300 9
+Actual mounting action / seated transforms PASS 1300 10
+Actual mounting action / seated transforms PASS 1300 11
+Actual mounting action / seated transforms PASS 1300 12
+Actual mounting action / seated transforms PASS 1300 13
+Actual mounting action / seated transforms PASS 1300 14
+Actual mounting part selection PASS 1300 motion-lift-deck-fastener-0
+Focused moving part stays framed PASS 1300 15
+Actual mounting action / seated transforms PASS 1300 15
+Actual mounting action / seated transforms PASS 1300 16
+Actual mounting action / seated transforms PASS 1300 17
+Actual mounting part selection PASS 1300 motion-sonar-foot-fasteners
+Focused moving part stays framed PASS 1300 18
+Actual mounting action / seated transforms PASS 1300 18
+Actual mounting action / seated transforms PASS 1300 19
+Reset restores raised first part, hidden future units and locked Next PASS 1300
+Actual named units / metadata PASS 390 [
+  { id: 'uno-spacers', count: 1, metadata: true },
+  { id: 'uno', count: 1, metadata: true },
+  { id: 'uno-screws', count: 4, metadata: true },
+  { id: 'uno-nuts', count: 4, metadata: true },
+  { id: 'driver-spacers', count: 1, metadata: true },
+  { id: 'driver', count: 1, metadata: true },
+  { id: 'driver-screws', count: 2, metadata: true },
+  { id: 'driver-nuts', count: 2, metadata: true },
+  { id: 'breadboard-pad', count: 1, metadata: true },
+  { id: 'breadboard', count: 1, metadata: true },
+  { id: 'wheel-source', count: 1, metadata: true },
+  { id: 'servo-source', count: 1, metadata: true },
+  { id: 'logic-source', count: 1, metadata: true },
+  { id: 'lift-module', count: 1, metadata: true },
+  { id: 'lift-screws', count: 4, metadata: true },
+  { id: 'lift-nuts', count: 4, metadata: true },
+  { id: 'sonar-module', count: 1, metadata: true },
+  { id: 'sonar-screws', count: 4, metadata: true },
+  { id: 'sonar-nuts', count: 4, metadata: true },
+  { id: 'pad-module', count: 1, metadata: true }
+]
+Pause holds pose / explicit resume PASS 390
+Actual mounting action / seated transforms PASS 390 0
+Actual mounting part selection PASS 390 motion-uno-pcb
+Focused moving part stays framed PASS 390 1
+Actual mounting action / seated transforms PASS 390 1
+Actual mounting action / seated transforms PASS 390 2
+Actual mounting part selection PASS 390 motion-uno-fasteners
+Focused moving part stays framed PASS 390 3
+Actual mounting action / seated transforms PASS 390 3
+Actual mounting action / seated transforms PASS 390 4
+Actual mounting action / seated transforms PASS 390 5
+Actual mounting action / seated transforms PASS 390 6
+Actual mounting part selection PASS 390 motion-driver-fasteners
+Focused moving part stays framed PASS 390 7
+Actual mounting action / seated transforms PASS 390 7
+Actual mounting part selection PASS 390 motion-breadboard-mount
+Focused moving part stays framed PASS 390 8
+Actual mounting action / seated transforms PASS 390 8
+Actual mounting action / seated transforms PASS 390 9
+Actual mounting action / seated transforms PASS 390 10
+Actual mounting action / seated transforms PASS 390 11
+Actual mounting action / seated transforms PASS 390 12
+Actual mounting action / seated transforms PASS 390 13
+Actual mounting action / seated transforms PASS 390 14
+Actual mounting part selection PASS 390 motion-lift-deck-fastener-0
+Focused moving part stays framed PASS 390 15
+Actual mounting action / seated transforms PASS 390 15
+Actual mounting action / seated transforms PASS 390 16
+Actual mounting action / seated transforms PASS 390 17
+Actual mounting part selection PASS 390 motion-sonar-foot-fasteners
+Focused moving part stays framed PASS 390 18
+Actual mounting action / seated transforms PASS 390 18
+Actual mounting action / seated transforms PASS 390 19
+Reset restores raised first part, hidden future units and locked Next PASS 390
+Motion mounting native browser closed
