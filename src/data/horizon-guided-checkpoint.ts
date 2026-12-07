@@ -1,6 +1,7 @@
 import type { HorizonAssembly } from './horizon-mechanics';
 import type { HorizonCircuitCheckpoint } from '../modules/HorizonCircuitStudy';
 import { horizonMechanicalFits } from './horizon-mechanics';
+import{horizonEvidenceValid,horizonExperiments}from'./horizon-learning';
 import { horizonElectricalFits, horizonJumpers } from './horizon-circuit';
 
 export const horizonCheckpointKey = 'atlas-horizon-guided-study-v1';
@@ -35,13 +36,14 @@ export function horizonCheckpointDecode(raw: string): HorizonSaved | null {
       typeof c.loaded !== 'boolean' || c.loaded && c.electrical.done !== horizonElectricalFits.length ||
       typeof c.covered !== 'boolean' || typeof c.selected !== 'string' || c.selected.length > 100 ||
       c.withdrawn !== undefined && (!removable.has(c.withdrawn) || c.electrical.done !== horizonElectricalFits.length))) return null;
+    if(c?.rows!==undefined&&(!Array.isArray(c.rows)||c.rows.length>horizonExperiments.length||c.rows.length>0&&c.electrical.done!==horizonElectricalFits.length||c.rows.some((r:any,i:number)=>!horizonEvidenceValid(r,i))))return null;
     return {
       chapter: s.chapter,
       mechanics: { checked: true, done: s.mechanics.done, active: s.mechanics.active, progress: s.mechanics.progress },
       ...(c ? { circuit: {
         electrical: { done: c.electrical.done, active: c.electrical.active, progress: c.electrical.progress },
         pose: c.pose, loaded: c.loaded, lamp: c.lamp, brightness: c.brightness,
-        covered: c.covered, selected: c.selected, ...(c.withdrawn ? { withdrawn: c.withdrawn } : {}),
+        covered: c.covered, selected: c.selected, ...(c.rows?{rows:c.rows}:{}), ...(c.withdrawn ? { withdrawn: c.withdrawn } : {}),
       } } : {}),
     };
   } catch { return null; }

@@ -2,7 +2,7 @@
 
 Project: `directory-66`, Automatic Solar Tracker Using Sensors.
 
-These are **private mechanism/optics and electrical studies**, not a released sixth stage. The completed-workshop registry remains **110/150**. Physical USB and unloaded preparation now have desktop/phone checks. The joined three-chapter development flow and its full-travel camera framing pass desktop/phone verification. Student camera/framing polish, recorded programming trials, matched component references and public six-stage integration remain pending. Do not count these previews as a completed workshop.
+These are **private mechanism/optics and electrical studies**, not a released sixth stage. The completed-workshop registry remains **110/150**. Physical USB and unloaded preparation now have desktop/phone checks. The joined three-chapter development flow and its full-travel camera framing pass desktop/phone verification. Matched component references, narrated finished demo and public six-stage integration remain pending. Do not count these previews as a completed workshop.
 
 ## Implemented
 
@@ -71,3 +71,17 @@ Camera checks sample three points during each of44 fitting actions at both width
 The checkpoint decoder rejects invalid schema, chapter/assembly combinations, out-of-range poses, unintroduced plug faults and impossible loaded-program states. It rebuilds an allowlisted object, discarding supplied source/controller fields. Thirty-one tracker tests and five existing USB regression tests pass. Full application TypeScript passes after persistence integration.
 
 Evidence: [USB connections](evidence/horizon-usb-native.txt), [unloaded preparation](evidence/horizon-neutral-native.txt), [joined flow and fitting framing](evidence/horizon-guided-native.txt), [reload recovery](evidence/horizon-checkpoint-native.txt), [31 focused tests](evidence/horizon-guided-tests.txt), [5 shared USB regressions](evidence/horizon-usb-regressions.txt), [desktop joined view](evidence/horizon-guided-desktop.png), [phone joined view](evidence/horizon-guided-phone.png).
+
+## Programming and recorded experiments
+
+The private circuit/guided entries now explain Arduino C++ preparation, Uno/port selection, the two distinct sketches, D9/A0/D2 wiring,115200-baud Serial Monitor,300ms settling, eight-read averages, tie-breaking,180-count dim fallback and25-second automatic repetition. Download links remain local.
+
+Seven ordered experiments cover right/left light movement, the covered aperture, loss of servo power, an actual lifted REF plug, repaired-path verification and a button-free automatic sweep. Each observation starts from a valid required setup and must obtain a fresh thirteen-position source-controller sweep. The evidence records actual sampled poses, counts, retained heading before/after, physical final pose, trigger origin and input configuration. Changes to the setup or controller session invalidate an unfinished observation. The automatic trial requires no manual press and an actual automatic trigger.
+
+Completed observations freeze their actual samples for review; a later automatic scan cannot overwrite the already captured result. Versioned browser checkpoints retain validated ordered observations, while power and controller RAM restart off/empty. Partial builds with no observations remain restorable. New/undone circuit builds clear their old evidence.
+
+An end-to-end reference-wire test exposed an expired virtual button timestamp surviving USB loss. A focused regression reproduces the old8250ms timestamp instead of0. The runtime now releases the simulated button when USB logic drops, preventing an unrequested manual scan on reboot. The unchanged Arduino controller still matches3,650 host-executed source snapshots.
+
+All36 tracker tests pass, including all seven source-driven observations, stale/changed/session-invalid rejection, modified sample rejection, ordered save/restore and the USB button-release regression. Full application TypeScript passes. Native desktop and phone checks pass all seven experiments, the actual lifted REF contact, thirteen samples per observation and unpowered reload of the complete evidence. No page errors or horizontal overflow were observed. The initial completed hardware in this native fixture is explicitly seeded for inspection; it does not prove a learner built the assembly or change the released registry.
+
+Evidence: [complete desktop/phone experiments](evidence/horizon-learning-native.txt), [36 focused tests](evidence/horizon-learning-tests.txt), [Arduino source parity](evidence/horizon-learning-parity.txt), [button-reset regression before fix](evidence/horizon-button-reboot-before.txt), [desktop observations](evidence/horizon-learning-desktop.png), [phone observations](evidence/horizon-learning-phone.png). The tracker remains private/unregistered pending matched public component references, the narrated finished demo and complete six-stage release verification.

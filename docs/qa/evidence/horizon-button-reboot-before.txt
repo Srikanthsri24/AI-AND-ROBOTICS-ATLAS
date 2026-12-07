@@ -1,0 +1,38 @@
+✔ observed pose drives each optical sample and pause holds every clock (3.163105ms)
+✔ a disabled servo cannot fabricate matching sample poses (0.699575ms)
+✔ covered sweep preserves retained heading and actual idle auto rescans (1.92766ms)
+✔ fixed-centre preparation requires powered settled output (0.542516ms)
+✔ a USB reboot starts a new sketch clock rather than immediately inheriting an overdue scan (2.386448ms)
+✔ a click reaches the35ms debounce even with100ms rendering frames (0.269181ms)
+✖ USB loss releases an expired virtual button press before a fresh sketch session (1.870991ms)
+ℹ tests 7
+ℹ suites 0
+ℹ pass 6
+ℹ fail 1
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 581.744504
+
+✖ failing tests:
+
+test at tests/horizon-study-runtime.test.mjs:10:1
+✖ USB loss releases an expired virtual button press before a fresh sketch session (1.870991ms)
+  AssertionError [ERR_ASSERTION]: Expected values to be strictly equal:
+
+  8250 !== 0
+
+      at TestContext.<anonymous> (file:///Users/macbookpro/Documents/ChatGPT/atlas/VisionicX_AI_Robotics_Atlas/tests/horizon-study-runtime.test.mjs:10:234)
+      at Test.runInAsyncScope (node:async_hooks:227:14)
+      at Test.run (node:internal/test_runner/test:1402:25)
+      at Test.processPendingSubtests (node:internal/test_runner/test:974:18)
+      at Test.postRun (node:internal/test_runner/test:1542:19)
+      at Test.run (node:internal/test_runner/test:1467:12)
+      at async Test.processPendingSubtests (node:internal/test_runner/test:974:7) {
+    generatedMessage: true,
+    code: 'ERR_ASSERTION',
+    actual: 8250,
+    expected: 0,
+    operator: 'strictEqual',
+    diff: 'simple'
+  }

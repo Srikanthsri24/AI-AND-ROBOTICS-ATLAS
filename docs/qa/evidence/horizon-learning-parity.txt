@@ -1,0 +1,2 @@
+Actual unchanged automatic_solar_sweep.ino parity PASS: 3650 loop snapshots, full controller fields, Servo.write and serial history; debounce, averaging, ties, threshold, automatic scans and AVR uint32 rollover.
+Reference executable/source: /var/folders/zb/8z0kjrgx1rndmsrj24twvwb00000gn/T/atlas-horizon-reference-eBTq7c

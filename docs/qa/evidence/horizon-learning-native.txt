@@ -1,0 +1,17 @@
+Fresh observed experiment PASS 1300 1
+Fresh observed experiment PASS 1300 2
+Fresh observed experiment PASS 1300 3
+Fresh observed experiment PASS 1300 4
+Fresh observed experiment PASS 1300 5
+Fresh observed experiment PASS 1300 6
+Fresh observed experiment PASS 1300 7
+Seven measured sweeps / guarded evidence / source-fault behaviour / saved rows / unpowered reload PASS 1300
+Fresh observed experiment PASS 390 1
+Fresh observed experiment PASS 390 2
+Fresh observed experiment PASS 390 3
+Fresh observed experiment PASS 390 4
+Fresh observed experiment PASS 390 5
+Fresh observed experiment PASS 390 6
+Fresh observed experiment PASS 390 7
+Seven measured sweeps / guarded evidence / source-fault behaviour / saved rows / unpowered reload PASS 390
+Horizon learning native browser closed
