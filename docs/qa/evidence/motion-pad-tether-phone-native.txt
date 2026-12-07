@@ -1,0 +1,48 @@
+Hardware owner inventory 310
+Fitted controller tether actual geometry {"index":0,"id":"ground","unexpected":[],"contacts":["source:rim","source:spring--1","source:spring-1","destination:-1","destination:1"]}
+Fitted controller tether actual geometry {"index":1,"id":"scl","unexpected":[],"contacts":["source:spring--1","source:spring-1","destination:-1","destination:1"]}
+Fitted controller tether actual geometry {"index":2,"id":"sda","unexpected":[],"contacts":["source:spring--1","source:spring-1","destination:-1","destination:1"]}
+Fitted controller tether actual geometry {"index":3,"id":"enable","unexpected":[],"contacts":["source:spring--1","source:spring-1","destination:solder"]}
+Fitted controller tether actual geometry {"index":4,"id":"grip","unexpected":[],"contacts":["source:spring--1","source:spring-1","destination:solder"]}
+Fitted controller tether actual geometry {"index":5,"id":"power","unexpected":[],"contacts":["source:rim","source:spring--1","source:spring-1","destination:-1","destination:1"]}
+Visible model vertex / instance floor and framing PASS {"minY":0,"outside":0,"count":1783399}
+Visible model vertex / instance floor and framing PASS {"minY":0,"outside":0,"count":1783399}
+Visible model vertex / instance floor and framing PASS {"minY":0,"outside":0,"count":1783399}
+Independent source guard / explicit resume PASS 390 Wheel
+Independent source guard / explicit resume PASS 390 Servo
+Independent source guard / explicit resume PASS 390 USB
+Actual visible part selection / material / explanation / two-end action PASS 390 0 ground
+Visible model vertex / instance floor and framing PASS {"minY":0,"outside":0,"count":1797044}
+Visible model vertex / instance floor and framing PASS {"minY":0,"outside":0,"count":1797044}
+Visible model vertex / instance floor and framing PASS {"minY":0,"outside":0,"count":1797044}
+Actual visible part selection / material / explanation / two-end action PASS 390 1 scl
+Visible model vertex / instance floor and framing PASS {"minY":0,"outside":0,"count":1810689}
+Visible model vertex / instance floor and framing PASS {"minY":0,"outside":0,"count":1810689}
+Visible model vertex / instance floor and framing PASS {"minY":0,"outside":0,"count":1810689}
+Actual visible part selection / material / explanation / two-end action PASS 390 2 sda
+Visible model vertex / instance floor and framing PASS {"minY":0,"outside":0,"count":1824343}
+Visible model vertex / instance floor and framing PASS {"minY":0,"outside":0,"count":1824343}
+Visible model vertex / instance floor and framing PASS {"minY":0,"outside":0,"count":1824343}
+Actual visible part selection / material / explanation / two-end action PASS 390 3 enable
+Visible model vertex / instance floor and framing PASS {"minY":0,"outside":0,"count":1837997}
+Visible model vertex / instance floor and framing PASS {"minY":0,"outside":0,"count":1837997}
+Visible model vertex / instance floor and framing PASS {"minY":0,"outside":0,"count":1837997}
+Actual visible part selection / material / explanation / two-end action PASS 390 4 grip
+Visible model vertex / instance floor and framing PASS {"minY":0,"outside":0,"count":1851642}
+Visible model vertex / instance floor and framing PASS {"minY":0,"outside":0,"count":1851642}
+Visible model vertex / instance floor and framing PASS {"minY":0,"outside":0,"count":1851642}
+Actual visible part selection / material / explanation / two-end action PASS 390 5 power
+Both actual local ground branches / card clearance / matching joints PASS [{"id":"enable","contacts":["sensor","switch"],"unexpected":[]},{"id":"grip","contacts":["sensor","switch"],"unexpected":[]}]
+Visible model vertex / instance floor and framing PASS {"minY":0,"outside":0,"count":1851642}
+Connected pad framing / retained buffers PASS 390 -55 -55
+Visible model vertex / instance floor and framing PASS {"minY":0,"outside":0,"count":1851642}
+Connected pad framing / retained buffers PASS 390 -55 55
+Visible model vertex / instance floor and framing PASS {"minY":0,"outside":0,"count":1851642}
+Connected pad framing / retained buffers PASS 390 55 -55
+Visible model vertex / instance floor and framing PASS {"minY":0,"outside":0,"count":1851642}
+Connected pad framing / retained buffers PASS 390 55 55
+Visible model vertex / instance floor and framing PASS {"minY":0,"outside":0,"count":1851642}
+Connected pad framing / retained buffers PASS 390 0 0
+Visible model vertex / instance floor and framing PASS {"minY":0,"outside":0,"count":1851642}
+Reset returns to flat pad, zero completion and locked movement / Next PASS 390
+Motion pad tether native browser closed

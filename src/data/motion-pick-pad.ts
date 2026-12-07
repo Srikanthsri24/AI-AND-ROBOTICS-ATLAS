@@ -1,9 +1,11 @@
 import {mpuBoardParts,mpuMounts} from './mpu6050-board';
+import {Quaternion,Vector3} from 'three';
 import type {MotionRaw} from './motion-pick-controller';
 
 export const motionPadBoardAt=[0,8.8,-10] as const;
 export const motionPadButtons=[{id:'motion-pad-enable',label:'ENABLE · D2',x:-24,z:18},{id:'motion-pad-grip',label:'GRIP MODE · D3',x:24,z:18}] as const;
-export const motionPadHoles=[...mpuMounts.map(m=>({x:m.x,z:m.z-10,r:1.1})),...motionPadButtons.flatMap(b=>[-3.81,3.81].flatMap(x=>[-2.54,2.54].map(z=>({x:b.x+x,z:b.z+z,r:.5}))))];
+export const motionPadWireFeeds=[{x:-4,z:10,r:1.1},{x:4,z:10,r:1.1}];
+export const motionPadHoles=[...motionPadWireFeeds,...mpuMounts.map(m=>({x:m.x,z:m.z-10,r:1.1})),...motionPadButtons.flatMap(b=>[-3.81,3.81].flatMap(x=>[-2.54,2.54].map(z=>({x:b.x+x,z:b.z+z,r:.5}))))];
 /** PCB X maps to model X, PCB Y to -Z, PCB Z to +Y. This vector is
  * rotated onto world-up by the pad component, preserving both atan2 slopes. */
 export function motionPadGravity(raw:MotionRaw):readonly[number,number,number]{return [raw[0],raw[2],-raw[1]];}
@@ -22,3 +24,5 @@ export const motionPadParts=[
   {id:b.id+'-leads',label:b.label+' · switch leads',description:'The two leads on each side of this four-leg tactile switch are internally common. Pressing bridges opposite sides. Wire one side to the named input and the opposite side to GND; choosing two already-common leads would leave the input permanently low.'},
  ]),
 ];
+
+export function motionPadRotation(raw:MotionRaw=[0,0,16384]){const g=new Vector3(...motionPadGravity(raw));return g.lengthSq()?new Quaternion().setFromUnitVectors(g.normalize(),new Vector3(0,1,0)):new Quaternion();}

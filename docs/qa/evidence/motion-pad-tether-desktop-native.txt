@@ -1,0 +1,106 @@
+Hardware owner inventory 310
+Fitted controller tether actual geometry {"index":0,"id":"ground","unexpected":[],"contacts":["source:rim","source:spring--1","source:spring-1","destination:-1","destination:1"]}
+Fitted controller tether actual geometry {"index":1,"id":"scl","unexpected":[],"contacts":["source:spring--1","source:spring-1","destination:-1","destination:1"]}
+Fitted controller tether actual geometry {"index":2,"id":"sda","unexpected":[],"contacts":["source:spring--1","source:spring-1","destination:-1","destination:1"]}
+Fitted controller tether actual geometry {"index":3,"id":"enable","unexpected":[],"contacts":["source:spring--1","source:spring-1","destination:solder"]}
+Fitted controller tether actual geometry {"index":4,"id":"grip","unexpected":[],"contacts":["source:spring--1","source:spring-1","destination:solder"]}
+Fitted controller tether actual geometry {"index":5,"id":"power","unexpected":[],"contacts":["source:rim","source:spring--1","source:spring-1","destination:-1","destination:1"]}
+Moving controller tether actual geometry 0 {"index":0,"id":"ground","unexpected":[],"contacts":[]}
+Visible model vertex / instance floor and framing PASS {"minY":0,"outside":0,"count":1783399}
+Moving controller tether actual geometry 0.15 {"index":0,"id":"ground","unexpected":[],"contacts":[]}
+Moving controller tether actual geometry 0.3 {"index":0,"id":"ground","unexpected":[],"contacts":[]}
+Moving controller tether actual geometry 0.45 {"index":0,"id":"ground","unexpected":[],"contacts":["source:rim","source:spring--1","source:spring-1"]}
+Moving controller tether actual geometry 0.5 {"index":0,"id":"ground","unexpected":[],"contacts":["source:rim","source:spring--1","source:spring-1"]}
+Visible model vertex / instance floor and framing PASS {"minY":0,"outside":0,"count":1783399}
+Moving controller tether actual geometry 0.55 {"index":0,"id":"ground","unexpected":[],"contacts":["source:rim","source:spring--1","source:spring-1"]}
+Moving controller tether actual geometry 0.7 {"index":0,"id":"ground","unexpected":[],"contacts":["source:rim","source:spring--1","source:spring-1"]}
+Moving controller tether actual geometry 0.85 {"index":0,"id":"ground","unexpected":[],"contacts":["source:rim","source:spring--1","source:spring-1"]}
+Moving controller tether actual geometry 1 {"index":0,"id":"ground","unexpected":[],"contacts":["source:rim","source:spring--1","source:spring-1","destination:-1","destination:1"]}
+Visible model vertex / instance floor and framing PASS {"minY":0,"outside":0,"count":1783399}
+Independent source guard / explicit resume PASS 1300 Wheel
+Independent source guard / explicit resume PASS 1300 Servo
+Independent source guard / explicit resume PASS 1300 USB
+Actual visible part selection / material / explanation / two-end action PASS 1300 0 ground
+Moving controller tether actual geometry 0 {"index":1,"id":"scl","unexpected":[],"contacts":[]}
+Visible model vertex / instance floor and framing PASS {"minY":0,"outside":0,"count":1797044}
+Moving controller tether actual geometry 0.15 {"index":1,"id":"scl","unexpected":[],"contacts":[]}
+Moving controller tether actual geometry 0.3 {"index":1,"id":"scl","unexpected":[],"contacts":[]}
+Moving controller tether actual geometry 0.45 {"index":1,"id":"scl","unexpected":[],"contacts":["source:spring--1","source:spring-1"]}
+Moving controller tether actual geometry 0.5 {"index":1,"id":"scl","unexpected":[],"contacts":["source:spring--1","source:spring-1"]}
+Visible model vertex / instance floor and framing PASS {"minY":0,"outside":0,"count":1797044}
+Moving controller tether actual geometry 0.55 {"index":1,"id":"scl","unexpected":[],"contacts":["source:spring--1","source:spring-1"]}
+Moving controller tether actual geometry 0.7 {"index":1,"id":"scl","unexpected":[],"contacts":["source:spring--1","source:spring-1"]}
+Moving controller tether actual geometry 0.85 {"index":1,"id":"scl","unexpected":[],"contacts":["source:spring--1","source:spring-1"]}
+Moving controller tether actual geometry 1 {"index":1,"id":"scl","unexpected":[],"contacts":["source:spring--1","source:spring-1","destination:-1","destination:1"]}
+Visible model vertex / instance floor and framing PASS {"minY":0,"outside":0,"count":1797044}
+Actual visible part selection / material / explanation / two-end action PASS 1300 1 scl
+Moving controller tether actual geometry 0 {"index":2,"id":"sda","unexpected":[],"contacts":[]}
+Visible model vertex / instance floor and framing PASS {"minY":0,"outside":0,"count":1810689}
+Moving controller tether actual geometry 0.15 {"index":2,"id":"sda","unexpected":[],"contacts":[]}
+Moving controller tether actual geometry 0.3 {"index":2,"id":"sda","unexpected":[],"contacts":[]}
+Moving controller tether actual geometry 0.45 {"index":2,"id":"sda","unexpected":[],"contacts":["source:spring--1","source:spring-1"]}
+Moving controller tether actual geometry 0.5 {"index":2,"id":"sda","unexpected":[],"contacts":["source:spring--1","source:spring-1"]}
+Visible model vertex / instance floor and framing PASS {"minY":0,"outside":0,"count":1810689}
+Moving controller tether actual geometry 0.55 {"index":2,"id":"sda","unexpected":[],"contacts":["source:spring--1","source:spring-1"]}
+Moving controller tether actual geometry 0.7 {"index":2,"id":"sda","unexpected":[],"contacts":["source:spring--1","source:spring-1"]}
+Moving controller tether actual geometry 0.85 {"index":2,"id":"sda","unexpected":[],"contacts":["source:spring--1","source:spring-1"]}
+Moving controller tether actual geometry 1 {"index":2,"id":"sda","unexpected":[],"contacts":["source:spring--1","source:spring-1","destination:-1","destination:1"]}
+Visible model vertex / instance floor and framing PASS {"minY":0,"outside":0,"count":1810689}
+Actual visible part selection / material / explanation / two-end action PASS 1300 2 sda
+Moving controller tether actual geometry 0 {"index":3,"id":"enable","unexpected":[],"contacts":[]}
+Visible model vertex / instance floor and framing PASS {"minY":0,"outside":0,"count":1824343}
+Moving controller tether actual geometry 0.15 {"index":3,"id":"enable","unexpected":[],"contacts":[]}
+Moving controller tether actual geometry 0.3 {"index":3,"id":"enable","unexpected":[],"contacts":[]}
+Moving controller tether actual geometry 0.45 {"index":3,"id":"enable","unexpected":[],"contacts":["source:spring--1","source:spring-1"]}
+Moving controller tether actual geometry 0.5 {"index":3,"id":"enable","unexpected":[],"contacts":["source:spring--1","source:spring-1"]}
+Visible model vertex / instance floor and framing PASS {"minY":0,"outside":0,"count":1824343}
+Moving controller tether actual geometry 0.55 {"index":3,"id":"enable","unexpected":[],"contacts":["source:spring--1","source:spring-1"]}
+Moving controller tether actual geometry 0.7 {"index":3,"id":"enable","unexpected":[],"contacts":["source:spring--1","source:spring-1"]}
+Moving controller tether actual geometry 0.85 {"index":3,"id":"enable","unexpected":[],"contacts":["source:spring--1","source:spring-1"]}
+Moving controller tether actual geometry 1 {"index":3,"id":"enable","unexpected":[],"contacts":["source:spring--1","source:spring-1","destination:solder"]}
+Visible model vertex / instance floor and framing PASS {"minY":0,"outside":0,"count":1824343}
+Actual visible part selection / material / explanation / two-end action PASS 1300 3 enable
+Moving controller tether actual geometry 0 {"index":4,"id":"grip","unexpected":[],"contacts":[]}
+Visible model vertex / instance floor and framing PASS {"minY":0,"outside":0,"count":1837997}
+Moving controller tether actual geometry 0.15 {"index":4,"id":"grip","unexpected":[],"contacts":[]}
+Moving controller tether actual geometry 0.3 {"index":4,"id":"grip","unexpected":[],"contacts":[]}
+Moving controller tether actual geometry 0.45 {"index":4,"id":"grip","unexpected":[],"contacts":["source:spring--1","source:spring-1"]}
+Moving controller tether actual geometry 0.5 {"index":4,"id":"grip","unexpected":[],"contacts":["source:spring--1","source:spring-1"]}
+Visible model vertex / instance floor and framing PASS {"minY":0,"outside":0,"count":1837997}
+Moving controller tether actual geometry 0.55 {"index":4,"id":"grip","unexpected":[],"contacts":["source:spring--1","source:spring-1"]}
+Moving controller tether actual geometry 0.7 {"index":4,"id":"grip","unexpected":[],"contacts":["source:spring--1","source:spring-1"]}
+Moving controller tether actual geometry 0.85 {"index":4,"id":"grip","unexpected":[],"contacts":["source:spring--1","source:spring-1"]}
+Moving controller tether actual geometry 1 {"index":4,"id":"grip","unexpected":[],"contacts":["source:spring--1","source:spring-1","destination:solder"]}
+Visible model vertex / instance floor and framing PASS {"minY":0,"outside":0,"count":1837997}
+Actual visible part selection / material / explanation / two-end action PASS 1300 4 grip
+Moving controller tether actual geometry 0 {"index":5,"id":"power","unexpected":[],"contacts":[]}
+Visible model vertex / instance floor and framing PASS {"minY":0,"outside":0,"count":1851642}
+Moving controller tether actual geometry 0.15 {"index":5,"id":"power","unexpected":[],"contacts":[]}
+Moving controller tether actual geometry 0.3 {"index":5,"id":"power","unexpected":[],"contacts":[]}
+Moving controller tether actual geometry 0.45 {"index":5,"id":"power","unexpected":[],"contacts":["source:rim","source:spring--1","source:spring-1"]}
+Moving controller tether actual geometry 0.5 {"index":5,"id":"power","unexpected":[],"contacts":["source:rim","source:spring--1","source:spring-1"]}
+Visible model vertex / instance floor and framing PASS {"minY":0,"outside":0,"count":1851642}
+Moving controller tether actual geometry 0.55 {"index":5,"id":"power","unexpected":[],"contacts":["source:rim","source:spring--1","source:spring-1"]}
+Moving controller tether actual geometry 0.7 {"index":5,"id":"power","unexpected":[],"contacts":["source:rim","source:spring--1","source:spring-1"]}
+Moving controller tether actual geometry 0.85 {"index":5,"id":"power","unexpected":[],"contacts":["source:rim","source:spring--1","source:spring-1"]}
+Moving controller tether actual geometry 1 {"index":5,"id":"power","unexpected":[],"contacts":["source:rim","source:spring--1","source:spring-1","destination:-1","destination:1"]}
+Visible model vertex / instance floor and framing PASS {"minY":0,"outside":0,"count":1851642}
+Actual visible part selection / material / explanation / two-end action PASS 1300 5 power
+Both actual local ground branches / card clearance / matching joints PASS [{"id":"enable","contacts":["sensor","switch"],"unexpected":[]},{"id":"grip","contacts":["sensor","switch"],"unexpected":[]}]
+Both actual local ground branches / card clearance / matching joints PASS [{"id":"enable","contacts":["switch","sensor"],"unexpected":[]},{"id":"grip","contacts":["switch","sensor"],"unexpected":[]}]
+Visible model vertex / instance floor and framing PASS {"minY":0,"outside":0,"count":1851642}
+Connected pad actual contacts / clearance / framing PASS 1300 -55 -55
+Both actual local ground branches / card clearance / matching joints PASS [{"id":"enable","contacts":["switch","sensor"],"unexpected":[]},{"id":"grip","contacts":["switch","sensor"],"unexpected":[]}]
+Visible model vertex / instance floor and framing PASS {"minY":0,"outside":0,"count":1851642}
+Connected pad actual contacts / clearance / framing PASS 1300 -55 55
+Both actual local ground branches / card clearance / matching joints PASS [{"id":"enable","contacts":["switch","sensor"],"unexpected":[]},{"id":"grip","contacts":["switch","sensor"],"unexpected":[]}]
+Visible model vertex / instance floor and framing PASS {"minY":0,"outside":0,"count":1851642}
+Connected pad actual contacts / clearance / framing PASS 1300 55 -55
+Both actual local ground branches / card clearance / matching joints PASS [{"id":"enable","contacts":["switch","sensor"],"unexpected":[]},{"id":"grip","contacts":["switch","sensor"],"unexpected":[]}]
+Visible model vertex / instance floor and framing PASS {"minY":0,"outside":0,"count":1851642}
+Connected pad actual contacts / clearance / framing PASS 1300 55 55
+Both actual local ground branches / card clearance / matching joints PASS [{"id":"enable","contacts":["sensor","switch"],"unexpected":[]},{"id":"grip","contacts":["sensor","switch"],"unexpected":[]}]
+Visible model vertex / instance floor and framing PASS {"minY":0,"outside":0,"count":1851642}
+Connected pad actual contacts / clearance / framing PASS 1300 0 0
+Visible model vertex / instance floor and framing PASS {"minY":0,"outside":0,"count":1851642}
+Motion pad tether native browser closed

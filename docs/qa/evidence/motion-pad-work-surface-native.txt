@@ -1,0 +1,7 @@
+Workbench preserves actual surface selection 1300 motion-pad-tether-ground-source
+Workbench preserves actual surface selection 1300 motion-pad-ground-enable-sensor-joint
+Presentation-only bench, first-stage state and no errors PASS 1300
+Workbench preserves actual surface selection 390 motion-pad-tether-ground-source
+Workbench preserves actual surface selection 390 motion-pad-ground-enable-sensor-joint
+Presentation-only bench, first-stage state and no errors PASS 390
+Motion work surface native browser closed

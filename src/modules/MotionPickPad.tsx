@@ -1,9 +1,9 @@
 import {useMemo,type ReactNode} from 'react';
 import {Text} from '@react-three/drei';
-import {Shape,Path,Quaternion,Vector3} from 'three';
+import {Shape,Path} from 'three';
 import Mpu6050Board from './Mpu6050Board';
 import {mpuMounts} from '../data/mpu6050-board';
-import {motionPadBoardAt,motionPadButtons,motionPadHoles,motionPadGravity} from '../data/motion-pick-pad';
+import {motionPadBoardAt,motionPadButtons,motionPadHoles,motionPadRotation} from '../data/motion-pick-pad';
 import type {MotionRaw} from '../data/motion-pick-controller';
 
 /** Millimetre-scale project-specific pad. Connections are supplied separately
@@ -15,7 +15,7 @@ export default function MotionPickPad({raw=[0,0,16384],selected='',choose=()=>{}
   const spacer=new Shape();spacer.absarc(0,0,2.6,0,Math.PI*2);const bore=new Path();bore.absarc(0,0,1.1,0,Math.PI*2,true);spacer.holes.push(bore);
   return {card,spacer};
  },[]);
- const orientation=useMemo(()=>{const g=new Vector3(...motionPadGravity(raw));return g.lengthSq()?new Quaternion().setFromUnitVectors(g.normalize(),new Vector3(0,1,0)):new Quaternion();},[raw]);
+ const orientation=useMemo(()=>{return motionPadRotation(raw);},[raw]);
  const color=(id:string,c:string)=>selected===id?'#bc95fa':c;
  const owner=(id:string,node:ReactNode)=><group key={id} name={id} userData={{partId:id}} onClick={e=>{e.stopPropagation();choose(id);}}>{node}</group>;
  const box=(id:string,p:[number,number,number],size:[number,number,number],c:string,metal=0)=><mesh position={p} castShadow><boxGeometry args={size}/><meshStandardMaterial color={color(id,c)} roughness={metal?.28:.62} metalness={metal}/></mesh>;
