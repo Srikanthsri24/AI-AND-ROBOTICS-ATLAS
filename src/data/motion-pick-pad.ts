@@ -1,0 +1,24 @@
+import {mpuBoardParts,mpuMounts} from './mpu6050-board';
+import type {MotionRaw} from './motion-pick-controller';
+
+export const motionPadBoardAt=[0,8.8,-10] as const;
+export const motionPadButtons=[{id:'motion-pad-enable',label:'ENABLE · D2',x:-24,z:18},{id:'motion-pad-grip',label:'GRIP MODE · D3',x:24,z:18}] as const;
+export const motionPadHoles=[...mpuMounts.map(m=>({x:m.x,z:m.z-10,r:1.1})),...motionPadButtons.flatMap(b=>[-3.81,3.81].flatMap(x=>[-2.54,2.54].map(z=>({x:b.x+x,z:b.z+z,r:.5}))))];
+/** PCB X maps to model X, PCB Y to -Z, PCB Z to +Y. This vector is
+ * rotated onto world-up by the pad component, preserving both atan2 slopes. */
+export function motionPadGravity(raw:MotionRaw):readonly[number,number,number]{return [raw[0],raw[2],-raw[1]];}
+const descriptions:Record<string,string>={
+ 'U1':'This MPU-6050 contains accelerometers and gyroscopes. This project reads only the six accelerometer bytes starting at 0x3B. Gravity direction supplies pitch and roll; no gyro-rate fusion is used.',
+ 'R2':'This fitted 10 kΩ pull-down selects address 0x68. The retained sketch directly wakes and reads that address; the AD0 pad stays unconnected.',
+ 'axis-print':'Printed X and Y identify the two handheld tilt axes; Z points out of the board. Keep it face-up. The sketch calculates atan2(X,Z) and atan2(Y,Z), then subtracts the startup offsets.',
+};
+export const motionPadParts=[
+ ...mpuBoardParts.map(p=>{const suffix=p.id.replace('balance-imu-','');return {id:p.id.replace('balance-imu','motion-pad-imu'),label:p.label,description:descriptions[suffix]??(suffix.startsWith('pad-')?'This exposed auxiliary pad is unused by the motion-control polling sketch. The six-pin header supplies the required power and I²C connections.':p.description)};}),
+ {id:'motion-pad-card',label:'Handheld controller support',description:'A stiff 100 × 70 mm support keeps the sensor and buttons together. The holes align with the sensor mounts and the four leads of each tactile switch. This is the handheld pad, not the rover chassis.'},
+ {id:'motion-pad-spacers',label:'Four bored sensor spacers',description:'Six-millimetre spacers support the underside of the sensor above the card. Their open bores align with the PCB holes and the M2 retaining screws.'},
+ {id:'motion-pad-screws',label:'M2 retaining screws',description:'Four screws pass through the source-layout mounting holes and spacer bores. Secure the pad firmly so loose board movement does not corrupt calibration.'},
+ ...motionPadButtons.flatMap(b=>[
+  {id:b.id,label:b.label,description:b.id==='motion-pad-enable'?'Hold Enable to permit a drive or gripper command. D2 uses INPUT_PULLUP; pressing connects it to common GND. Release it during calibration and before changing mode.':'Hold Gripper mode to select lift/jaw control on D3. It is a momentary input, not a software toggle. Changing its state while Enable is held stops output until Enable is released.'},
+  {id:b.id+'-leads',label:b.label+' · switch leads',description:'The two leads on each side of this four-leg tactile switch are internally common. Pressing bridges opposite sides. Wire one side to the named input and the opposite side to GND; choosing two already-common leads would leave the input permanently low.'},
+ ]),
+];
