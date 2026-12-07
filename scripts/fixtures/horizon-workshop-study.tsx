@@ -1,0 +1,1 @@
+import{createRoot}from'react-dom/client';import Study from'../../src/modules/HorizonWorkshopStudy';createRoot(document.getElementById('root')!).render(<Study prepared={new URLSearchParams(location.search).has('prepared')}/>);

@@ -1,0 +1,10 @@
+import{useLayoutEffect,useMemo,type RefObject}from'react';import{useFrame,useThree}from'@react-three/fiber';import{Vector3,type Group}from'three';
+/** A screen-space offset keeps the name clear of a small part while its leader
+ * remains tied to an actual rendered triangle on that part. */
+export default function HorizonStudyLabel({anchor,text}:{anchor:RefObject<Group|null>;text:string}){
+ const{gl}=useThree(),nodes=useMemo(()=>({label:document.createElement('div'),line:document.createElement('div')}),[]),point=useMemo(()=>new Vector3(),[]);
+ useLayoutEffect(()=>{const parent=gl.domElement.parentElement;nodes.label.className='tracker-live-label hws-floating-label';nodes.line.className='hws-label-leader';for(const node of[nodes.line,nodes.label]){Object.assign(node.style,{position:'absolute',top:'0',left:'0',pointerEvents:'none',zIndex:'2'});parent?.appendChild(node);}return()=>{nodes.label.remove();nodes.line.remove();};},[gl,nodes]);
+ useLayoutEffect(()=>{nodes.label.textContent=text;},[text,nodes]);
+ useFrame(({camera,size})=>{const target=anchor.current;let visible=!!target&&!!text;for(let p=target;p;p=p.parent as Group|null)if(!p.visible)visible=false;if(!target||!visible){nodes.label.style.display=nodes.line.style.display='none';return;}target.getWorldPosition(point).project(camera);visible=point.z>=-1&&point.z<=1&&Math.abs(point.x)<=1&&Math.abs(point.y)<=1;nodes.label.style.display=nodes.line.style.display=visible?'block':'none';if(!visible)return;const x=(point.x+1)*size.width/2,y=(1-point.y)*size.height/2;nodes.label.style.maxWidth=`${size.width-24}px`;const half=Math.min(size.width/2,nodes.label.offsetWidth/2+10),cx=Math.max(half,Math.min(size.width-half,x)),cy=Math.max(18,Math.min(size.height-18,y+(y<70?52:-52))),endY=cy+(cy<y?nodes.label.offsetHeight/2:-nodes.label.offsetHeight/2),dx=cx-x,dy=endY-y;nodes.label.style.transform=`translate(${cx}px,${cy}px) translate(-50%,-50%)`;Object.assign(nodes.line.style,{width:`${Math.hypot(dx,dy)}px`,transform:`translate(${x}px,${y}px) rotate(${Math.atan2(dy,dx)}rad)`,transformOrigin:'0 50%'});});
+ return null;
+}

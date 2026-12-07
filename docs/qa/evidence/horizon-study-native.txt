@@ -1,0 +1,57 @@
+Actual surface, material highlight and label PASS 1300 horizon-panel
+Actual surface, material highlight and label PASS 1300 horizon-hood
+Actual surface, material highlight and label PASS 1300 horizon-ldr
+Actual surface, material highlight and label PASS 1300 horizon-lamp
+13 source-driven actual pose samples and return PASS 1300
+Opposite-side tracking and dim preserved heading PASS 1300
+Servo-off actual stationary sensing and exact pause PASS 1300
+Actual ordered fit, surface click and attached label PASS 1300 2 horizon-servo-posts
+Actual ordered fit, surface click and attached label PASS 1300 3 horizon-servo-case
+Actual ordered fit, surface click and attached label PASS 1300 4 horizon-servo-mount-screws
+Actual ordered fit, surface click and attached label PASS 1300 5 horizon-horn
+Actual ordered fit, surface click and attached label PASS 1300 6 horizon-horn-screw
+Actual ordered fit, surface click and attached label PASS 1300 7 horizon-carrier-posts
+Actual ordered fit, surface click and attached label PASS 1300 8 horizon-carrier
+Actual ordered fit, surface click and attached label PASS 1300 9 horizon-carrier-screws
+Actual ordered fit, surface click and attached label PASS 1300 10 horizon-strut-left
+Actual ordered fit, surface click and attached label PASS 1300 11 horizon-strut-right
+Actual ordered fit, surface click and attached label PASS 1300 12 horizon-strut-tabs
+Actual ordered fit, surface click and attached label PASS 1300 13 horizon-panel-tape
+Actual ordered fit, surface click and attached label PASS 1300 14 horizon-panel
+Actual ordered fit, surface click and attached label PASS 1300 15 horizon-panel-pad-insulation
+Actual ordered fit, surface click and attached label PASS 1300 16 horizon-hood-pedestal
+Actual ordered fit, surface click and attached label PASS 1300 17 horizon-hood
+Actual ordered fit, surface click and attached label PASS 1300 18 horizon-ldr
+Actual ordered fit, surface click and attached label PASS 1300 19 horizon-hood-back
+Actual ordered fit, surface click and attached label PASS 1300 20 horizon-hood-bands
+Actual sensor face / optics origin and open / off-axis shading raycasts PASS 1300
+Neutral gate, all20 actual fittings, pause and optical handoff PASS 1300
+Actual surface, material highlight and label PASS 390 horizon-panel
+Actual surface, material highlight and label PASS 390 horizon-hood
+Actual surface, material highlight and label PASS 390 horizon-ldr
+Actual surface, material highlight and label PASS 390 horizon-lamp
+13 source-driven actual pose samples and return PASS 390
+Opposite-side tracking and dim preserved heading PASS 390
+Servo-off actual stationary sensing and exact pause PASS 390
+Actual ordered fit, surface click and attached label PASS 390 2 horizon-servo-posts
+Actual ordered fit, surface click and attached label PASS 390 3 horizon-servo-case
+Actual ordered fit, surface click and attached label PASS 390 4 horizon-servo-mount-screws
+Actual ordered fit, surface click and attached label PASS 390 5 horizon-horn
+Actual ordered fit, surface click and attached label PASS 390 6 horizon-horn-screw
+Actual ordered fit, surface click and attached label PASS 390 7 horizon-carrier-posts
+Actual ordered fit, surface click and attached label PASS 390 8 horizon-carrier
+Actual ordered fit, surface click and attached label PASS 390 9 horizon-carrier-screws
+Actual ordered fit, surface click and attached label PASS 390 10 horizon-strut-left
+Actual ordered fit, surface click and attached label PASS 390 11 horizon-strut-right
+Actual ordered fit, surface click and attached label PASS 390 12 horizon-strut-tabs
+Actual ordered fit, surface click and attached label PASS 390 13 horizon-panel-tape
+Actual ordered fit, surface click and attached label PASS 390 14 horizon-panel
+Actual ordered fit, surface click and attached label PASS 390 15 horizon-panel-pad-insulation
+Actual ordered fit, surface click and attached label PASS 390 16 horizon-hood-pedestal
+Actual ordered fit, surface click and attached label PASS 390 17 horizon-hood
+Actual ordered fit, surface click and attached label PASS 390 18 horizon-ldr
+Actual ordered fit, surface click and attached label PASS 390 19 horizon-hood-back
+Actual ordered fit, surface click and attached label PASS 390 20 horizon-hood-bands
+Actual sensor face / optics origin and open / off-axis shading raycasts PASS 390
+Neutral gate, all20 actual fittings, pause and optical handoff PASS 390
+Horizon study native browser closed

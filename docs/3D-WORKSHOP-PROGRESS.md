@@ -8,6 +8,8 @@ Latest release: **GSM Smart Energy Meter (`directory-65`)**. All six stages use 
 
 The original150-project cohort is unchanged. All110 workshop IDs belong to that frozen cohort; Phase2 remains unpublished. Next planned Phase1 project: **Horizon/Solar Tracker (`directory-66`)**.
 
+Current private development: **Automatic Solar Tracker Using Sensors (`directory-66`)**. Its one-sensor,13-position mechanism/optics study now has20 ordered fittings, an unloaded neutral gate, actual-surface explanations/highlights, independently observed servo motion, geometry-based hood shading, source-faithful scans and dim retention. Fifteen focused tests,3,650 host-executed sketch snapshots and complete desktop/phone fitting/selection/controller workflows pass. All28 applicable owners have surface selection coverage. Electrical wiring, full guide integration and release work remain pending; it is **not registered**, and the verified total remains110. See [tracker development QA](qa/horizon-tracker-workshop.md).
+
 ## Historical checkpoint notes
 
 The notes below describe their dated implementation states and earlier counts. They are retained as history; the current verified total and next project are stated above.
