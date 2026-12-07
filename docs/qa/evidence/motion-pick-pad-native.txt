@@ -1,0 +1,6 @@
+Actual pad surface picking/material/labels PASS 1300 36
+Interactive calibration/mode latch/drive/servo/invalid-read recovery/momentary release PASS 1300
+Actual pad surface picking/material/labels PASS 390 36
+Independent two-finger momentary button release PASS
+Interactive calibration/mode latch/drive/servo/invalid-read recovery/momentary release PASS 390
+Motion pad native browser closed

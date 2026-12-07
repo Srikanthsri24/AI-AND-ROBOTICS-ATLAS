@@ -1,0 +1,5 @@
+Actual mechanism owner/material/description clicks PASS 1300 25
+Actual endpoint poses / all mesh vertices framed / no page errors PASS 1300
+Actual mechanism owner/material/description clicks PASS 390 25
+Actual endpoint poses / all mesh vertices framed / no page errors PASS 390
+Motion mechanism native browser closed
