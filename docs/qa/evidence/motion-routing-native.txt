@@ -1,0 +1,251 @@
+Actual routing units / part metadata PASS 1300 [
+  {
+    id: 'guide-left',
+    part: 'motion-grip-guides',
+    count: 1,
+    metadata: true
+  },
+  {
+    id: 'guide-right',
+    part: 'motion-grip-guides',
+    count: 1,
+    metadata: true
+  },
+  {
+    id: 'guide-turn',
+    part: 'motion-grip-guides',
+    count: 1,
+    metadata: true
+  },
+  {
+    id: 'feed-left',
+    part: 'motion-grip-tendon-left',
+    count: 1,
+    metadata: true
+  },
+  {
+    id: 'finger-stop-left',
+    part: 'motion-grip-tendon-left',
+    count: 1,
+    metadata: true
+  },
+  {
+    id: 'reel-stop-left',
+    part: 'motion-grip-tendon-left',
+    count: 1,
+    metadata: true
+  },
+  {
+    id: 'feed-right',
+    part: 'motion-grip-tendon-right',
+    count: 1,
+    metadata: true
+  },
+  {
+    id: 'finger-stop-right',
+    part: 'motion-grip-tendon-right',
+    count: 1,
+    metadata: true
+  },
+  {
+    id: 'reel-stop-right',
+    part: 'motion-grip-tendon-right',
+    count: 1,
+    metadata: true
+  },
+  {
+    id: 'return-posts-left',
+    part: 'motion-grip-return',
+    count: 1,
+    metadata: true
+  },
+  {
+    id: 'return-band-left',
+    part: 'motion-grip-return',
+    count: 1,
+    metadata: true
+  },
+  {
+    id: 'return-posts-right',
+    part: 'motion-grip-return',
+    count: 1,
+    metadata: true
+  },
+  {
+    id: 'return-band-right',
+    part: 'motion-grip-return',
+    count: 1,
+    metadata: true
+  }
+]
+Actual routing click / material / explanation PASS 1300 0 motion-grip-guides
+Routing fitting / endpoints / retained buffers PASS 1300 0
+Actual routing click / material / explanation PASS 1300 1 motion-grip-guides
+Routing fitting / endpoints / retained buffers PASS 1300 1
+Actual routing click / material / explanation PASS 1300 2 motion-grip-guides
+Routing fitting / endpoints / retained buffers PASS 1300 2
+Actual flexible mesh check {"kind":"cord","p":0.5,"length":73.92081285892209,"cutLength":73.94878077418497,"tipError":4.057541893587313e-7,"tipVisible":true}
+Actual flexible mesh check {"kind":"cord","p":0,"length":73.94877731770126,"cutLength":73.94878077418497,"tipError":3.8146972158870085e-7,"tipVisible":true}
+Actual flexible mesh check {"kind":"cord","p":1,"length":73.83238040483342,"cutLength":73.94878077418497,"tipError":2.132480599880018e-7,"tipVisible":false}
+Actual routing click / material / explanation PASS 1300 3 motion-grip-tendon-left
+Actual flexible mesh check {"kind":"cord","p":1,"length":73.83238040483342,"cutLength":73.94878077418497,"tipError":2.132480599880018e-7,"tipVisible":false}
+Routing fitting / endpoints / retained buffers PASS 1300 3
+Actual routing click / material / explanation PASS 1300 4 motion-grip-tendon-left
+Routing fitting / endpoints / retained buffers PASS 1300 4
+Actual routing click / material / explanation PASS 1300 5 motion-grip-tendon-left
+Routing fitting / endpoints / retained buffers PASS 1300 5
+Actual flexible mesh check {"kind":"cord","p":0.5,"length":85.86747056594129,"cutLength":85.94878077418505,"tipError":4.057541538315945e-7,"tipVisible":true}
+Actual flexible mesh check {"kind":"cord","p":0,"length":85.94877691001972,"cutLength":85.94878077418505,"tipError":3.8146972158870085e-7,"tipVisible":true}
+Actual flexible mesh check {"kind":"cord","p":1,"length":85.79369489273648,"cutLength":85.94878077418505,"tipError":2.132480599880018e-7,"tipVisible":false}
+Actual routing click / material / explanation PASS 1300 6 motion-grip-tendon-right
+Actual flexible mesh check {"kind":"cord","p":1,"length":85.79369489273648,"cutLength":85.94878077418505,"tipError":2.132480599880018e-7,"tipVisible":false}
+Routing fitting / endpoints / retained buffers PASS 1300 6
+Actual routing click / material / explanation PASS 1300 7 motion-grip-tendon-right
+Routing fitting / endpoints / retained buffers PASS 1300 7
+Actual routing click / material / explanation PASS 1300 8 motion-grip-tendon-right
+Routing fitting / endpoints / retained buffers PASS 1300 8
+Actual routing click / material / explanation PASS 1300 9 motion-grip-return
+Routing fitting / endpoints / retained buffers PASS 1300 9
+Actual flexible mesh check {"kind":"band","p":0.5,"heightError":0,"radius":0.2,"minStemDistance":1.1990776345221117,"maxY":10.699999809265137}
+Actual flexible mesh check {"kind":"band","p":0,"heightError":2.8610229563241774e-7,"radius":0.2,"minStemDistance":1.1990776345221117,"maxY":16.200000762939453}
+Actual flexible mesh check {"kind":"band","p":1,"heightError":0,"radius":0.2,"minStemDistance":0.7494226461986295,"maxY":9.5}
+Actual routing click / material / explanation PASS 1300 10 motion-grip-return
+Actual flexible mesh check {"kind":"band","p":1,"heightError":0,"radius":0.2,"minStemDistance":0.7494226461986295,"maxY":9.5}
+Routing fitting / endpoints / retained buffers PASS 1300 10
+Actual routing click / material / explanation PASS 1300 11 motion-grip-return
+Routing fitting / endpoints / retained buffers PASS 1300 11
+Actual flexible mesh check {"kind":"band","p":0.5,"heightError":0,"radius":0.2,"minStemDistance":1.1990773936067605,"maxY":10.699999809265137}
+Actual flexible mesh check {"kind":"band","p":0,"heightError":2.8610229563241774e-7,"radius":0.2,"minStemDistance":1.1990773936067605,"maxY":16.200000762939453}
+Actual flexible mesh check {"kind":"band","p":1,"heightError":0,"radius":0.2,"minStemDistance":0.7494229422152637,"maxY":9.5}
+Actual routing click / material / explanation PASS 1300 12 motion-grip-return
+Actual flexible mesh check {"kind":"band","p":1,"heightError":0,"radius":0.2,"minStemDistance":0.7494229422152637,"maxY":9.5}
+Routing fitting / endpoints / retained buffers PASS 1300 12
+Actual unloaded jaw / guide clearance / retained cord ends / retained buffers PASS 1300 70
+Actual unloaded jaw / guide clearance / retained cord ends / retained buffers PASS 1300 90
+Actual unloaded jaw / guide clearance / retained cord ends / retained buffers PASS 1300 110
+Actual routing units / part metadata PASS 390 [
+  {
+    id: 'guide-left',
+    part: 'motion-grip-guides',
+    count: 1,
+    metadata: true
+  },
+  {
+    id: 'guide-right',
+    part: 'motion-grip-guides',
+    count: 1,
+    metadata: true
+  },
+  {
+    id: 'guide-turn',
+    part: 'motion-grip-guides',
+    count: 1,
+    metadata: true
+  },
+  {
+    id: 'feed-left',
+    part: 'motion-grip-tendon-left',
+    count: 1,
+    metadata: true
+  },
+  {
+    id: 'finger-stop-left',
+    part: 'motion-grip-tendon-left',
+    count: 1,
+    metadata: true
+  },
+  {
+    id: 'reel-stop-left',
+    part: 'motion-grip-tendon-left',
+    count: 1,
+    metadata: true
+  },
+  {
+    id: 'feed-right',
+    part: 'motion-grip-tendon-right',
+    count: 1,
+    metadata: true
+  },
+  {
+    id: 'finger-stop-right',
+    part: 'motion-grip-tendon-right',
+    count: 1,
+    metadata: true
+  },
+  {
+    id: 'reel-stop-right',
+    part: 'motion-grip-tendon-right',
+    count: 1,
+    metadata: true
+  },
+  {
+    id: 'return-posts-left',
+    part: 'motion-grip-return',
+    count: 1,
+    metadata: true
+  },
+  {
+    id: 'return-band-left',
+    part: 'motion-grip-return',
+    count: 1,
+    metadata: true
+  },
+  {
+    id: 'return-posts-right',
+    part: 'motion-grip-return',
+    count: 1,
+    metadata: true
+  },
+  {
+    id: 'return-band-right',
+    part: 'motion-grip-return',
+    count: 1,
+    metadata: true
+  }
+]
+Actual routing click / material / explanation PASS 390 0 motion-grip-guides
+Routing fitting / endpoints / retained buffers PASS 390 0
+Actual routing click / material / explanation PASS 390 1 motion-grip-guides
+Routing fitting / endpoints / retained buffers PASS 390 1
+Actual routing click / material / explanation PASS 390 2 motion-grip-guides
+Routing fitting / endpoints / retained buffers PASS 390 2
+Actual flexible mesh check {"kind":"cord","p":0.5,"length":73.92081285892209,"cutLength":73.94878077418497,"tipError":4.057541893587313e-7,"tipVisible":true}
+Actual flexible mesh check {"kind":"cord","p":0,"length":73.94877731770126,"cutLength":73.94878077418497,"tipError":3.8146972158870085e-7,"tipVisible":true}
+Actual flexible mesh check {"kind":"cord","p":1,"length":73.83238040483342,"cutLength":73.94878077418497,"tipError":2.132480599880018e-7,"tipVisible":false}
+Actual routing click / material / explanation PASS 390 3 motion-grip-tendon-left
+Actual flexible mesh check {"kind":"cord","p":1,"length":73.83238040483342,"cutLength":73.94878077418497,"tipError":2.132480599880018e-7,"tipVisible":false}
+Routing fitting / endpoints / retained buffers PASS 390 3
+Actual routing click / material / explanation PASS 390 4 motion-grip-tendon-left
+Routing fitting / endpoints / retained buffers PASS 390 4
+Actual routing click / material / explanation PASS 390 5 motion-grip-tendon-left
+Routing fitting / endpoints / retained buffers PASS 390 5
+Actual flexible mesh check {"kind":"cord","p":0.5,"length":85.86747056594129,"cutLength":85.94878077418505,"tipError":4.057541538315945e-7,"tipVisible":true}
+Actual flexible mesh check {"kind":"cord","p":0,"length":85.94877691001972,"cutLength":85.94878077418505,"tipError":3.8146972158870085e-7,"tipVisible":true}
+Actual flexible mesh check {"kind":"cord","p":1,"length":85.79369489273648,"cutLength":85.94878077418505,"tipError":2.132480599880018e-7,"tipVisible":false}
+Actual routing click / material / explanation PASS 390 6 motion-grip-tendon-right
+Actual flexible mesh check {"kind":"cord","p":1,"length":85.79369489273648,"cutLength":85.94878077418505,"tipError":2.132480599880018e-7,"tipVisible":false}
+Routing fitting / endpoints / retained buffers PASS 390 6
+Actual routing click / material / explanation PASS 390 7 motion-grip-tendon-right
+Routing fitting / endpoints / retained buffers PASS 390 7
+Actual routing click / material / explanation PASS 390 8 motion-grip-tendon-right
+Routing fitting / endpoints / retained buffers PASS 390 8
+Actual routing click / material / explanation PASS 390 9 motion-grip-return
+Routing fitting / endpoints / retained buffers PASS 390 9
+Actual flexible mesh check {"kind":"band","p":0.5,"heightError":0,"radius":0.2,"minStemDistance":1.1990776345221117,"maxY":10.699999809265137}
+Actual flexible mesh check {"kind":"band","p":0,"heightError":2.8610229563241774e-7,"radius":0.2,"minStemDistance":1.1990776345221117,"maxY":16.200000762939453}
+Actual flexible mesh check {"kind":"band","p":1,"heightError":0,"radius":0.2,"minStemDistance":0.7494226461986295,"maxY":9.5}
+Actual routing click / material / explanation PASS 390 10 motion-grip-return
+Actual flexible mesh check {"kind":"band","p":1,"heightError":0,"radius":0.2,"minStemDistance":0.7494226461986295,"maxY":9.5}
+Routing fitting / endpoints / retained buffers PASS 390 10
+Actual routing click / material / explanation PASS 390 11 motion-grip-return
+Routing fitting / endpoints / retained buffers PASS 390 11
+Actual flexible mesh check {"kind":"band","p":0.5,"heightError":0,"radius":0.2,"minStemDistance":1.1990773936067605,"maxY":10.699999809265137}
+Actual flexible mesh check {"kind":"band","p":0,"heightError":2.8610229563241774e-7,"radius":0.2,"minStemDistance":1.1990773936067605,"maxY":16.200000762939453}
+Actual flexible mesh check {"kind":"band","p":1,"heightError":0,"radius":0.2,"minStemDistance":0.7494229422152637,"maxY":9.5}
+Actual routing click / material / explanation PASS 390 12 motion-grip-return
+Actual flexible mesh check {"kind":"band","p":1,"heightError":0,"radius":0.2,"minStemDistance":0.7494229422152637,"maxY":9.5}
+Routing fitting / endpoints / retained buffers PASS 390 12
+Actual unloaded jaw / guide clearance / retained cord ends / retained buffers PASS 390 70
+Actual unloaded jaw / guide clearance / retained cord ends / retained buffers PASS 390 90
+Actual unloaded jaw / guide clearance / retained cord ends / retained buffers PASS 390 110
+Motion routing native browser closed

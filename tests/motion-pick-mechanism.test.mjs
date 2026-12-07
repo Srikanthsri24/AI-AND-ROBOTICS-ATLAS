@@ -13,6 +13,6 @@ test('both physical tendon spans shorten by exactly the cable wound onto their g
 });
 test('source limits are enforced; mirror geometry and part identities remain distinct',()=>{
  for(const f of[M.motionLiftPose,M.motionJawPose]){assert.throws(()=>f(69),RangeError);assert.throws(()=>f(NaN),RangeError);}assert.throws(()=>M.motionLiftPose(113),RangeError);assert.throws(()=>M.motionJawPose(111),RangeError);
- for(const a of[70,90,110]){const p=M.motionJawPose(a),left=M.motionJawEyelet(-1,p.theta),right=M.motionJawEyelet(1,p.theta);assert.equal(left[0],-right[0]);assert.equal(left[2],right[2]);assert.equal(right[1]-left[1],2);}
+ for(const a of[70,90,110]){const p=M.motionJawPose(a),left=M.motionJawEyelet(-1,p.theta),right=M.motionJawEyelet(1,p.theta);assert.equal(left[0],-right[0]);assert.equal(left[2],right[2]);assert.equal(right[1]-left[1],3.5);}
  assert.equal(new Set(M.motionMechanismParts.map(p=>p.id)).size,M.motionMechanismParts.length);
 });

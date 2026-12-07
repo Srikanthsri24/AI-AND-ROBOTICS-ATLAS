@@ -20,9 +20,9 @@ export function motionJawPose(angle:number){
  return{theta,turn,takeUp,branchLength:length(theta),contactGap:2*(m.jawPivotX-45*Math.sin(theta)-6*Math.cos(theta))};
 }
 export function motionJawEyelet(side:-1|1,theta:number):MotionPoint{
- const m=motionMechanism;return[side*(m.jawPivotX-m.tendonLever*Math.sin(theta)),side<0?8.5:10.5,m.jawPivotZ-m.tendonLever*Math.cos(theta)];
+ const m=motionMechanism;return[side*(m.jawPivotX-m.tendonLever*Math.sin(theta)),side<0?9.2:12.7,m.jawPivotZ-m.tendonLever*Math.cos(theta)];
 }
-export function motionJawGuide(side:-1|1):MotionPoint{return[side*motionMechanism.guideX,side<0?8.5:10.5,motionMechanism.guideZ];}
+export function motionJawGuide(side:-1|1):MotionPoint{return[side*motionMechanism.guideX,side<0?9.2:12.7,motionMechanism.guideZ];}
 /** Local point on the gripper carrier → fixed rover coordinates. */
 export function motionMechanismPoint(point:MotionPoint,lift:number):MotionPoint{
  const p=motionLiftPose(lift),[x,y,z]=point,c=Math.cos(p.angle),s=Math.sin(p.angle);return[x,p.tip[1]+y*c-z*s,p.tip[2]+y*s+z*c];
@@ -47,7 +47,7 @@ export const motionMechanismParts=[
  ...([-1,1] as const).map(side=>({id:'motion-grip-finger-'+(side<0?'left':'right'),label:(side<0?'Left':'Right')+' layered card finger',description:'This50mm finger pivots inward when its tendon branch is wound. The forward eyelet moves toward the fixed guide. Its opposite finger mirrors this rotation; neither is teleported toward the payload.'})),
  ...([-1,1] as const).map(side=>({id:'motion-grip-pad-'+(side<0?'left':'right'),label:(side<0?'Left':'Right')+' soft foam contact pad',description:'The soft face is attached to the inner side of the finger. The real model geometry defines its position. Picking later requires aligned opposing contact; a Close command by itself is not a capture.'})),
  {id:'motion-grip-reel',label:'Two-groove tendon reel',description:'The jaw servo winds two separate equal-radius grooves. Its wide centre-screw head bears on the reel top and the shaft engages the servo bore, without an external nut inside the gearbox. From70° to110°, each6mm-radius groove takes up4.19mm of cable. The changing eyelet-to-guide length determines the two jaw angles.'},
- {id:'motion-grip-guides',label:'Fixed tendon guide eyes',description:'The two guide eyes sit on the carrier ahead of the reel. Each branch approaches its groove tangentially. Different heights keep the two cables separate.'},
- ...([-1,1] as const).map(side=>({id:'motion-grip-tendon-'+(side<0?'left':'right'),label:(side<0?'Left':'Right')+' closing tendon',description:'This branch runs from the finger eyelet through its fixed guide to its own reel groove. Shortening the free span is balanced by cable winding onto the reel; the companion branch moves the opposite finger.'})),
- {id:'motion-grip-return',label:'Elastic jaw return',description:'An elastic return on each jaw biases the finger open when the reel pays out the tendon. The authored model illustrates the mechanism; it does not claim measured spring stiffness, servo torque or friction.'},
+ {id:'motion-grip-guides',label:'Fixed tendon guide eyes',description:'The two guide eyes sit on the carrier ahead of the reel. Each branch approaches its groove tangentially. The 9.2 mm and 12.7 mm guide heights keep the two cables and adjacent guide rings separate.'},
+ ...([-1,1] as const).map(side=>({id:'motion-grip-tendon-'+(side<0?'left':'right'),label:(side<0?'Left':'Right')+' closing tendon',description:'This branch runs from the finger eyelet through its fixed guide to its own reel groove. Its split stops bear against the finger eyelet and a keyhole pocket in the reel. Shortening the free span is balanced by cable winding onto the reel; the companion branch moves the opposite finger.'})),
+ {id:'motion-grip-return',label:'Elastic jaw return',description:'An elastic return on each jaw loops around two capped round anchor posts. The band biases the finger open when the reel pays out the tendon. The authored model illustrates the mechanism; it does not claim measured spring stiffness, servo torque or friction.'},
 ];

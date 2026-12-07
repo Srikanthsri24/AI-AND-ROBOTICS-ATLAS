@@ -1,0 +1,5 @@
+Actual eyelet/stop/card and return-anchor geometry {"jaw":70,"unexpected":[],"stems":[{"side":"left","penetration":0.0005773538013725821},{"side":"right","penetration":0.0005770577847292735}]}
+Actual eyelet/stop/card and return-anchor geometry {"jaw":90,"unexpected":[],"stems":[{"side":"left","penetration":0.0005784929445940001},{"side":"right","penetration":0.0005782169457277941}]}
+Actual eyelet/stop/card and return-anchor geometry {"jaw":110,"unexpected":[],"stems":[{"side":"left","penetration":0.0005759980400311671},{"side":"right","penetration":0.0005759060595952326}]}
+Fitted tendon ends, card clearance and actual return-anchor checks PASS
+Motion tendon fit native browser closed
