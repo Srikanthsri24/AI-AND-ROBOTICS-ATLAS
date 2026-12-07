@@ -1,0 +1,31 @@
+Actual physical vertices / instances / floor / framing PASS {"minY":0,"outside":0,"count":1560797}
+Actual physical vertices / instances / floor / framing PASS {"minY":0,"outside":0,"count":1560797}
+Actual physical vertices / instances / floor / framing PASS {"minY":0,"outside":0,"count":1560797}
+Actual physical vertices / instances / floor / framing PASS {"minY":0,"outside":0,"count":1560797}
+Independent source guard / explicit resume PASS 1300 Wheel
+Independent source guard / explicit resume PASS 1300 Servo
+Independent source guard / explicit resume PASS 1300 USB
+Actual selection, highlighted materials, guarded fitting completed 1300 1
+Actual physical vertices / instances / floor / framing PASS {"minY":0,"outside":0,"count":1560797}
+Actual physical vertices / instances / floor / framing PASS {"minY":0,"outside":0,"count":1560797}
+Actual physical vertices / instances / floor / framing PASS {"minY":0,"outside":0,"count":1560797}
+Actual physical vertices / instances / floor / framing PASS {"minY":0,"outside":0,"count":1560797}
+Actual selection, highlighted materials, guarded fitting completed 1300 2
+Actual physical vertices / instances / floor / framing PASS {"minY":0,"outside":0,"count":1560797}
+Retained actual geometry and position-buffer ownership PASS 1300
+Actual physical vertices / instances / floor / framing PASS {"minY":0,"outside":0,"count":1560797}
+Actual physical vertices / instances / floor / framing PASS {"minY":0,"outside":0,"count":1560797}
+Actual physical vertices / instances / floor / framing PASS {"minY":0,"outside":0,"count":1560797}
+Actual physical vertices / instances / floor / framing PASS {"minY":0,"outside":0,"count":1560797}
+Independent source guard / explicit resume PASS 390 Wheel
+Independent source guard / explicit resume PASS 390 Servo
+Independent source guard / explicit resume PASS 390 USB
+Actual selection, highlighted materials, guarded fitting completed 390 1
+Actual physical vertices / instances / floor / framing PASS {"minY":0,"outside":0,"count":1560797}
+Actual physical vertices / instances / floor / framing PASS {"minY":0,"outside":0,"count":1560797}
+Actual physical vertices / instances / floor / framing PASS {"minY":0,"outside":0,"count":1560797}
+Actual physical vertices / instances / floor / framing PASS {"minY":0,"outside":0,"count":1560797}
+Actual selection, highlighted materials, guarded fitting completed 390 2
+Actual physical vertices / instances / floor / framing PASS {"minY":0,"outside":0,"count":1560797}
+Retained actual geometry and position-buffer ownership PASS 390
+Motion wheel feed native browser closed

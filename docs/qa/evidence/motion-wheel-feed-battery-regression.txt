@@ -1,0 +1,20 @@
+ACTUAL LEAD / PLUG PICK, HIGHLIGHT AND LABEL PASS pick-wheel-battery-feed
+ACTUAL LEAD / PLUG PICK, HIGHLIGHT AND LABEL PASS pick-wheel-battery-switched-return
+ACTUAL LEAD / PLUG PICK, HIGHLIGHT AND LABEL PASS pick-wheel-battery-fixed-contacts
+ACTUAL LEAD / PLUG PICK, HIGHLIGHT AND LABEL PASS pick-wheel-battery-contact-bridge
+ACTUAL LEAD / PLUG PICK, HIGHLIGHT AND LABEL PASS pick-wheel-battery-mount-0
+ACTUAL LEAD / PLUG PICK, HIGHLIGHT AND LABEL PASS pick-wheel-battery-mount-1
+ACTUAL LEAD / PLUG PICK, HIGHLIGHT AND LABEL PASS pick-wheel-battery-holder
+ACTUAL LEAD / PLUG PICK, HIGHLIGHT AND LABEL PASS pick-wheel-cell-0
+ACTUAL LEAD / PLUG PICK, HIGHLIGHT AND LABEL PASS pick-wheel-cell-1
+ACTUAL LEAD / PLUG PICK, HIGHLIGHT AND LABEL PASS pick-wheel-cell-2
+ACTUAL LEAD / PLUG PICK, HIGHLIGHT AND LABEL PASS pick-wheel-cell-3
+ACTUAL LEAD / PLUG PICK, HIGHLIGHT AND LABEL PASS pick-wheel-battery-series
+ACTUAL LEAD / PLUG PICK, HIGHLIGHT AND LABEL PASS pick-wheel-battery-switch
+ACTUAL LEAD / PLUG PICK, HIGHLIGHT AND LABEL PASS pick-wheel-battery-positive
+ACTUAL LEAD / PLUG PICK, HIGHLIGHT AND LABEL PASS pick-wheel-battery-negative
+BATTERY FIT SUMMARY {"meshes":64,"unexpected":[],"contacts":[["pick-wheel-battery-series","pick-wheel-battery-negative"],["pick-wheel-battery-series","pick-wheel-battery-feed"],["pick-wheel-battery-feed","pick-wheel-battery-fixed-contacts"],["pick-wheel-battery-switched-return","pick-wheel-battery-fixed-contacts"],["pick-wheel-battery-switched-return","pick-wheel-battery-positive"],["pick-wheel-battery-fixed-contacts","pick-wheel-battery-contact-bridge"],["pick-wheel-battery-fixed-contacts","pick-wheel-battery-contact-bridge"]]}
+ACTUAL BATTERY / PLATFORM CLEARANCE AND OUTPUT CONTACTS PASS
+ACTUAL MOUNT PADS / DECK AND HOLDER CONTACT FACES PASS
+ACTUAL SWITCH ON BOTH CONTACTS / OFF TWO OPEN GAPS PASS
+Pick rover battery native browser closed
