@@ -1,0 +1,7 @@
+Actual26 connector ends +4 switch legs /92 metal-to-metal spring/contact pairs PASS 1300
+Actual cap presses0.22mm and retains clearance above its pierced retaining cover PASS 1300
+Live insertion retains the same geometry/position/normal buffers and actual fixed path length PASS 1300 63
+Actual26 connector ends +4 switch legs /92 metal-to-metal spring/contact pairs PASS 390
+Actual cap presses0.22mm and retains clearance above its pierced retaining cover PASS 390
+Live insertion retains the same geometry/position/normal buffers and actual fixed path length PASS 390 63
+Locator contact native browser closed

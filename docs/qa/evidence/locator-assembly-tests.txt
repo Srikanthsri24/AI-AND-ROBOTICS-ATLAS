@@ -1,0 +1,33 @@
+✔ only parsed RMC changes fix; exactly10seconds is stale; invalid fix revokes immediately (2.56941ms)
+✔ 35ms rising press debounces; hold, bounce and held-at-boot never repeat (0.860339ms)
+✔ fix and recipient guards precede AT output; retain sketch lone-plus behaviour (0.310187ms)
+✔ each request captures immutable float32 coordinates while live fixes continue (1.350325ms)
+✔ fragmented byte parser requires CMGS plus trailing OK; bare OK cannot accept (0.586682ms)
+✔ errors abort, bounded line buffer and unrelated text do not fake a reply (0.293913ms)
+✔ one sync retry, separate phase deadlines and prompt ESC; no automatic SMS retry (0.332322ms)
+✔ incoming modem bytes precede timeout and button; uint32 rollover preserves age and debounce (0.354948ms)
+✔ actual AT sequence captures submitted bytes and separates modem acceptance from phone receipt (3.408954ms)
+✔ missing UART, KEY or independent battery never fabricates an acceptance (1.350555ms)
+✔ missing SIM, antenna and registration decline submission rather than delivering a fake SMS (1.070041ms)
+✔ a lost return path after payload leaves uncertain source status while network can accept (3.326748ms)
+✔ Mega reset cannot retract a radio payload; a disconnected handset receives later as a separate event (0.595876ms)
+✔ battery removal before acceptance cancels radio work and does not invent delivery (0.385193ms)
+✔ 42 ordered physical fits pause exactly and reject fitting/undo with either source powered (2.189941ms)
+✔ no duplicate physical jumper holes; source UARTs and split breadboard banks remain distinct (0.973423ms)
+✔ all13 prepared cables retain length and exact endpoints throughout both25mm insertions (46.91273ms)
+✔ independent supply and each critical serial/reference path determine actual readiness (1.512404ms)
+✔ the coax preserves160mm while the antenna and actual snap plug move separately (6.61867ms)
+✔ the SIM-loaded modem turns over above its supports before lowering vertically (0.964973ms)
+✔ each fitting has its own explained actual target and all used UART labels name this Mega project (48.795082ms)
+✔ retained source hash, six actual mounting holes and119 drilled pads are preserved (4.411738ms)
+✔ source nets identify the crossed UARTs and D7; header names have no repeated owner (1.873851ms)
+✔ all fitted component owners and every socket have purpose and connection metadata (0.962281ms)
+✔ source-rotated communication pad centres preserve2.54mm pitch and separate UART contacts (0.467799ms)
+ℹ tests 25
+ℹ suites 0
+ℹ pass 25
+ℹ fail 0
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 819.160773
