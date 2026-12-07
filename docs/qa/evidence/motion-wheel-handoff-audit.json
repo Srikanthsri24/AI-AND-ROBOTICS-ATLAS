@@ -1,0 +1,29 @@
+{
+  "boundary": "prepared source / mounted kit → wheel-power fitting",
+  "sampling": "Equal arc-length material coordinates; 601 samples per lead",
+  "continuous": false,
+  "leads": [
+    {
+      "id": "return",
+      "units": "mm",
+      "sourceDisplacement": 0,
+      "connectorDisplacement": 164.05963561282462,
+      "conductorLengthDifference": 1.6484591469634324e-12,
+      "maxMaterialDisplacement": 164.05963561282462,
+      "rmsMaterialDisplacement": 68.72689449624541,
+      "largestAt": 1,
+      "continuous": false
+    },
+    {
+      "id": "positive",
+      "units": "mm",
+      "sourceDisplacement": 0,
+      "connectorDisplacement": 297.54740799792614,
+      "conductorLengthDifference": 2.6147972675971687e-12,
+      "maxMaterialDisplacement": 297.54740799792614,
+      "rmsMaterialDisplacement": 151.75968057738527,
+      "largestAt": 1,
+      "continuous": false
+    }
+  ]
+}

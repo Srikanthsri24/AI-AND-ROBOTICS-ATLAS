@@ -480,3 +480,9 @@ Evidence:
 Reviewed view: [actual selected-kit assembly UI](evidence/motion-guide-assembly-app.png). Local combined review: `http://127.0.0.1:5190/?preview=motion-workshop#/project-builder/directory-75/components`. Source/asset notes: `public/third-party/motion-guide-kit/README.md`.
 
 Still pending for the sixth workshop: continuous stored-lead unwinding/handoff, final wire dressing, production promotion and complete contiguous student-journey verification. The workshop remains unregistered; counts remain 112/150 registered in Phase 1 (38 pending), plus 61 Phase 2 projects (99 total pending). No deployment or production build is performed here.
+
+### 2026-12-08 — measured wheel-lead chapter discontinuity
+
+Added `scripts/audit-motion-wheel-handoff.cjs`. It compares the stored and initial fitting routes at 601 equal arc-length material coordinates per lead, including source and actual free-connector datums. The source remains fixed and both conductor lengths agree within numerical tolerance, but the return connector jumps 164.060 mm and the positive connector jumps 297.547 mm. The RMS material displacements are 68.727 and 151.760 mm respectively. Evidence: `evidence/motion-wheel-handoff-audit.json`.
+
+The normal audit returns a report; `--require-continuous` exits 1 on this unfinished boundary (confirmed). This is an explicit standalone publication check, not yet wired into CI or a proof of collision clearance. No fitting animation or registration was changed. A continuous physically clear storage-to-fitting transition remains required, followed by native visual verification and the contiguous assembly journey.
