@@ -1,0 +1,23 @@
+import {motionMountingInitial,motionMountingPlay,motionMountingTick,motionMountingNext,type MotionMountingState} from './motion-pick-mounting';
+import {motionRetentionParts} from './motion-tether-retention';
+const specs:[string,string,[number,number,number],[number,number,number],string,string][]=[
+ ['rover-frame','Slide in the open rover support',[-22,0,0],[-1,1,-1],'The open half channels approach the straight wire spans from the left. The foot stays level on the rear deck.','Align both foot holes with the deck bores; keep the six leads in their existing height order.'],
+ ['rover-screws','Insert both rover support screws',[0,15,0],[-1,1,-1],'Lower both M2 screws through the aligned foot and deck holes.','The heads meet the foot, with the shafts visible below the deck.'],
+ ['rover-washers','Fit the two underside washers',[0,-12,0],[-1,-1,1],'Raise the separate bored washers over the protruding shafts.','Each washer bears flat on the deck underside.'],
+ ['rover-nuts','Secure the two underside nuts',[0,-15,0],[-1,-1,1],'Raise the hollow nuts onto the screw shafts. Hold the frame level as the instructor secures the fasteners.','The nuts meet the washers; the support no longer relies on the electrical plugs.'],
+ ['rover-cap','Close the six-channel cap',[0,0,14],[-1,1,1],'Bring the lined cap forward over the six insulation spans. Its end hooks remain open during approach and close at the seated position.','All six wires occupy separate lined bores. Service slack remains outside the support.'],
+ ['pad-upper-frame','Slide in the upper pad bridge',[0,0,25],[1,1,1],'Slide the open four-channel bridge forward along the straight cable spans. Its two feet rest on the support card.','Both foot bores align; the bridge clears the button caps and sensor header.'],
+ ['pad-lower-frame','Slide in the lower pad support',[0,0,25],[1,-1,1],'Slide the two-channel support forward below the card, keeping the switch joints free.','The two feet meet the underside of the card and both lower leads lie in their channels.'],
+ ['pad-screws','Insert the four pad support screws',[0,16,0],[1,1,1],'Lower two screws through the upper feet and two through the card into the lower feet.','All four shafts emerge through their own open mounting bores.'],
+ ['pad-washers','Fit four pad support washers',[0,-14,0],[1,-1,1],'Raise the upper-frame washers to the card underside and the lower-frame washers to the foot undersides.','Every washer lies flat without touching the switch solder joints.'],
+ ['pad-nuts','Secure the four pad support nuts',[0,-18,0],[1,-1,1],'Raise the four hollow nuts onto their own shafts while holding the frames flat.','The two supports carry cable movement into the card rather than the header or switch legs.'],
+ ['pad-upper-cap','Close the upper four-channel cap',[0,14,0],[1,1,1],'Lower the lined cap over the four upper leads. Its hooks close only after the two halves meet.','Each upper lead has its own lined channel; do not trap a wire between adjacent channels.'],
+ ['pad-lower-cap','Close the lower two-channel cap',[0,14,0],[1,-1,1],'Lower the small cap onto the two lower leads behind the switch joints.','Both leads remain separate, the hooks are seated and the soldered tails stay relaxed.'],
+];
+export const motionRetentionSteps=specs.map(([suffix,title,offset,view,how,check])=>{const part=motionRetentionParts.find(p=>p.id==='motion-tether-'+suffix)!;return{id:suffix,node:part.id,part:part.id,title,offset,view,how,check,why:part.description,focusUnit:true};});
+export type MotionRetentionAssembly=MotionMountingState;
+export const motionRetentionInitial=motionMountingInitial;
+export const motionRetentionPlay=(s:MotionRetentionAssembly,powered=false)=>powered?s:motionMountingPlay(s);
+export const motionRetentionTick=(s:MotionRetentionAssembly,ms:number,powered=false)=>motionMountingTick(powered?{...s,playing:false}:s,ms);
+export const motionRetentionNext=(s:MotionRetentionAssembly,powered=false)=>powered?s:motionMountingNext(s,motionRetentionSteps);
+export function motionRetentionPose(s:MotionRetentionAssembly,index:number,preview:number|null=null){const step=motionRetentionSteps[index];if(!step)throw RangeError('Unknown retainer action');const progress=index<s.completed?1:index===s.current?preview??s.progress:0;if(!Number.isFinite(progress)||progress<0||progress>1)throw RangeError('Retainer progress must be 0–1');const cap=step.id.endsWith('-cap'),t=cap?Math.min(1,progress/.85):progress,e=t*t*(3-2*t);return{visible:index<=s.current,progress,offset:step.offset.map(v=>v*(1-e)) as [number,number,number],flex:cap?.8*(1-Math.min(1,Math.max(0,(progress-.85)/.15))):0};}

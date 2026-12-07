@@ -1,0 +1,199 @@
+Actual retainer units / part metadata PASS 1300 [
+  {
+    id: 'rover-frame',
+    part: 'motion-tether-rover-frame',
+    count: 1,
+    metadata: true
+  },
+  {
+    id: 'rover-screws',
+    part: 'motion-tether-rover-screws',
+    count: 1,
+    metadata: true
+  },
+  {
+    id: 'rover-washers',
+    part: 'motion-tether-rover-washers',
+    count: 1,
+    metadata: true
+  },
+  {
+    id: 'rover-nuts',
+    part: 'motion-tether-rover-nuts',
+    count: 1,
+    metadata: true
+  },
+  {
+    id: 'rover-cap',
+    part: 'motion-tether-rover-cap',
+    count: 1,
+    metadata: true
+  },
+  {
+    id: 'pad-upper-frame',
+    part: 'motion-tether-pad-upper-frame',
+    count: 1,
+    metadata: true
+  },
+  {
+    id: 'pad-lower-frame',
+    part: 'motion-tether-pad-lower-frame',
+    count: 1,
+    metadata: true
+  },
+  {
+    id: 'pad-screws',
+    part: 'motion-tether-pad-screws',
+    count: 1,
+    metadata: true
+  },
+  {
+    id: 'pad-washers',
+    part: 'motion-tether-pad-washers',
+    count: 1,
+    metadata: true
+  },
+  {
+    id: 'pad-nuts',
+    part: 'motion-tether-pad-nuts',
+    count: 1,
+    metadata: true
+  },
+  {
+    id: 'pad-upper-cap',
+    part: 'motion-tether-pad-upper-cap',
+    count: 1,
+    metadata: true
+  },
+  {
+    id: 'pad-lower-cap',
+    part: 'motion-tether-pad-lower-cap',
+    count: 1,
+    metadata: true
+  }
+]
+Actual retainer click / material / explanation PASS 1300 0 motion-tether-rover-frame
+Retainer fitting / endpoints / retained buffers PASS 1300 0
+Actual retainer click / material / explanation PASS 1300 1 motion-tether-rover-screws
+Actual wheel switch / powered fitting pause / explicit resume PASS 1300
+Retainer fitting / endpoints / retained buffers PASS 1300 1
+Actual retainer click / material / explanation PASS 1300 2 motion-tether-rover-washers
+Retainer fitting / endpoints / retained buffers PASS 1300 2
+Actual retainer click / material / explanation PASS 1300 3 motion-tether-rover-nuts
+Retainer fitting / endpoints / retained buffers PASS 1300 3
+Actual retainer click / material / explanation PASS 1300 4 motion-tether-rover-cap
+Retainer fitting / endpoints / retained buffers PASS 1300 4
+Actual retainer click / material / explanation PASS 1300 5 motion-tether-pad-upper-frame
+Retainer fitting / endpoints / retained buffers PASS 1300 5
+Actual retainer click / material / explanation PASS 1300 6 motion-tether-pad-lower-frame
+Retainer fitting / endpoints / retained buffers PASS 1300 6
+Actual retainer click / material / explanation PASS 1300 7 motion-tether-pad-screws
+Retainer fitting / endpoints / retained buffers PASS 1300 7
+Actual retainer click / material / explanation PASS 1300 8 motion-tether-pad-washers
+Retainer fitting / endpoints / retained buffers PASS 1300 8
+Actual retainer click / material / explanation PASS 1300 9 motion-tether-pad-nuts
+Retainer fitting / endpoints / retained buffers PASS 1300 9
+Actual retainer click / material / explanation PASS 1300 10 motion-tether-pad-upper-cap
+Retainer fitting / endpoints / retained buffers PASS 1300 10
+Actual retainer click / material / explanation PASS 1300 11 motion-tether-pad-lower-cap
+Retainer fitting / endpoints / retained buffers PASS 1300 11
+Actual retainer units / part metadata PASS 390 [
+  {
+    id: 'rover-frame',
+    part: 'motion-tether-rover-frame',
+    count: 1,
+    metadata: true
+  },
+  {
+    id: 'rover-screws',
+    part: 'motion-tether-rover-screws',
+    count: 1,
+    metadata: true
+  },
+  {
+    id: 'rover-washers',
+    part: 'motion-tether-rover-washers',
+    count: 1,
+    metadata: true
+  },
+  {
+    id: 'rover-nuts',
+    part: 'motion-tether-rover-nuts',
+    count: 1,
+    metadata: true
+  },
+  {
+    id: 'rover-cap',
+    part: 'motion-tether-rover-cap',
+    count: 1,
+    metadata: true
+  },
+  {
+    id: 'pad-upper-frame',
+    part: 'motion-tether-pad-upper-frame',
+    count: 1,
+    metadata: true
+  },
+  {
+    id: 'pad-lower-frame',
+    part: 'motion-tether-pad-lower-frame',
+    count: 1,
+    metadata: true
+  },
+  {
+    id: 'pad-screws',
+    part: 'motion-tether-pad-screws',
+    count: 1,
+    metadata: true
+  },
+  {
+    id: 'pad-washers',
+    part: 'motion-tether-pad-washers',
+    count: 1,
+    metadata: true
+  },
+  {
+    id: 'pad-nuts',
+    part: 'motion-tether-pad-nuts',
+    count: 1,
+    metadata: true
+  },
+  {
+    id: 'pad-upper-cap',
+    part: 'motion-tether-pad-upper-cap',
+    count: 1,
+    metadata: true
+  },
+  {
+    id: 'pad-lower-cap',
+    part: 'motion-tether-pad-lower-cap',
+    count: 1,
+    metadata: true
+  }
+]
+Actual retainer click / material / explanation PASS 390 0 motion-tether-rover-frame
+Retainer fitting / endpoints / retained buffers PASS 390 0
+Actual retainer click / material / explanation PASS 390 1 motion-tether-rover-screws
+Actual wheel switch / powered fitting pause / explicit resume PASS 390
+Retainer fitting / endpoints / retained buffers PASS 390 1
+Actual retainer click / material / explanation PASS 390 2 motion-tether-rover-washers
+Retainer fitting / endpoints / retained buffers PASS 390 2
+Actual retainer click / material / explanation PASS 390 3 motion-tether-rover-nuts
+Retainer fitting / endpoints / retained buffers PASS 390 3
+Actual retainer click / material / explanation PASS 390 4 motion-tether-rover-cap
+Retainer fitting / endpoints / retained buffers PASS 390 4
+Actual retainer click / material / explanation PASS 390 5 motion-tether-pad-upper-frame
+Retainer fitting / endpoints / retained buffers PASS 390 5
+Actual retainer click / material / explanation PASS 390 6 motion-tether-pad-lower-frame
+Retainer fitting / endpoints / retained buffers PASS 390 6
+Actual retainer click / material / explanation PASS 390 7 motion-tether-pad-screws
+Retainer fitting / endpoints / retained buffers PASS 390 7
+Actual retainer click / material / explanation PASS 390 8 motion-tether-pad-washers
+Retainer fitting / endpoints / retained buffers PASS 390 8
+Actual retainer click / material / explanation PASS 390 9 motion-tether-pad-nuts
+Retainer fitting / endpoints / retained buffers PASS 390 9
+Actual retainer click / material / explanation PASS 390 10 motion-tether-pad-upper-cap
+Retainer fitting / endpoints / retained buffers PASS 390 10
+Actual retainer click / material / explanation PASS 390 11 motion-tether-pad-lower-cap
+Retainer fitting / endpoints / retained buffers PASS 390 11
+Motion retention assembly native browser closed

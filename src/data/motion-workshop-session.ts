@@ -11,6 +11,7 @@ export const motionWorkshopChapters=[
  {id:'sonar',title:'Sonar wiring',count:4},
  {id:'pad',title:'Handheld pad tether',count:6},
  {id:'servos',title:'Servo power and signals',count:7},
+ {id:'retention',title:'Support the tether wires',count:12},
  {id:'demo',title:'Calibrate and run',count:0},
 ] as const;
 export type MotionChapterId=typeof motionWorkshopChapters[number]['id'];
