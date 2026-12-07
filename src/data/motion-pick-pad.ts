@@ -1,11 +1,12 @@
 import {mpuBoardParts,mpuMounts} from './mpu6050-board';
+import {motionTetherPadMounts} from './motion-tether-stations';
 import {Quaternion,Vector3} from 'three';
 import type {MotionRaw} from './motion-pick-controller';
 
 export const motionPadBoardAt=[0,8.8,-10] as const;
 export const motionPadButtons=[{id:'motion-pad-enable',label:'ENABLE · D2',x:-24,z:18},{id:'motion-pad-grip',label:'GRIP MODE · D3',x:24,z:18}] as const;
 export const motionPadWireFeeds=[{x:-4,z:10,r:1.1},{x:4,z:10,r:1.1}];
-export const motionPadHoles=[...motionPadWireFeeds,...mpuMounts.map(m=>({x:m.x,z:m.z-10,r:1.1})),...motionPadButtons.flatMap(b=>[-3.81,3.81].flatMap(x=>[-2.54,2.54].map(z=>({x:b.x+x,z:b.z+z,r:.5}))))];
+export const motionPadHoles=[...motionTetherPadMounts,...motionPadWireFeeds,...mpuMounts.map(m=>({x:m.x,z:m.z-10,r:1.1})),...motionPadButtons.flatMap(b=>[-3.81,3.81].flatMap(x=>[-2.54,2.54].map(z=>({x:b.x+x,z:b.z+z,r:.5}))))];
 /** PCB X maps to model X, PCB Y to -Z, PCB Z to +Y. This vector is
  * rotated onto world-up by the pad component, preserving both atan2 slopes. */
 export function motionPadGravity(raw:MotionRaw):readonly[number,number,number]{return [raw[0],raw[2],-raw[1]];}
@@ -16,7 +17,7 @@ const descriptions:Record<string,string>={
 };
 export const motionPadParts=[
  ...mpuBoardParts.map(p=>{const suffix=p.id.replace('balance-imu-','');return {id:p.id.replace('balance-imu','motion-pad-imu'),label:p.label,description:descriptions[suffix]??(suffix.startsWith('pad-')?'This exposed auxiliary pad is unused by the motion-control polling sketch. The six-pin header supplies the required power and I²C connections.':p.description)};}),
- {id:'motion-pad-card',label:'Handheld controller support',description:'A stiff 100 × 70 mm support keeps the sensor and buttons together. The holes align with the sensor mounts and the four leads of each tactile switch. This is the handheld pad, not the rover chassis.'},
+ {id:'motion-pad-card',label:'Handheld controller support',description:'A stiff 100 × 70 mm support keeps the sensor and buttons together. The holes align with the sensor mounts, tactile-switch leads and the two later tether-retainer frames. This is the handheld pad, not the rover chassis.'},
  {id:'motion-pad-spacers',label:'Four bored sensor spacers',description:'Six-millimetre spacers support the underside of the sensor above the card. Their open bores align with the PCB holes and the M2 retaining screws.'},
  {id:'motion-pad-screws',label:'M2 retaining screws',description:'Four nominal 14 mm screws pass through the board, six-millimetre spacers and four-millimetre support card. Their shanks extend through separate underside nuts; fine thread flanks and torque are not modeled.'},
  {id:'motion-pad-nuts',label:'Four underside M2 retaining nuts',description:'These hollow hex nuts fit from below against the card underside. They retain the sensor screws without passing their wider bodies through the small board or card holes. Keep the sensor board level while securing it.'},

@@ -1,0 +1,41 @@
+Actual rendered pickup PASS 1300 {
+  phase: 'lift',
+  grabs: 1,
+  z: -93.61009411764678,
+  lift: 86.27792,
+  jaw: 110,
+  blocked: 0
+}
+Rendered source-backed full demo PASS 1300 {
+  phase: 'done',
+  grabs: 1,
+  placements: 1,
+  held: false,
+  enabled: false,
+  left: 0,
+  right: 0,
+  foam: [ 0, 21, -96.24518088235324 ],
+  tether: [ 1, 1, 1, 1, 1, 1 ],
+  overflow: false
+}
+Actual rendered pickup PASS 390 {
+  phase: 'lift',
+  grabs: 1,
+  z: -93.61009411764678,
+  lift: 86.27792,
+  jaw: 110,
+  blocked: 0
+}
+Rendered source-backed full demo PASS 390 {
+  phase: 'done',
+  grabs: 1,
+  placements: 1,
+  held: false,
+  enabled: false,
+  left: 0,
+  right: 0,
+  foam: [ 0, 21, -96.24518088235324 ],
+  tether: [ 1, 1, 1, 1, 1, 1 ],
+  overflow: false
+}
+Motion operation native browser closed

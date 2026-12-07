@@ -1,0 +1,14 @@
+export const motionRetentionParts=[
+ ['rover-frame','Rover tether support and soft-lined base','The two-hole foot attaches to the rear-left deck. The upright supports six split channels in the existing wire-height order; soft liners meet the insulation rather than the plug bodies.'],
+ ['rover-screws','Two rover-retainer M2 screws','Nominal 8 mm shafts pass through the 3 mm foot and 3 mm deck. Their heads remain above the foot; washers and hollow retaining nuts fit from underneath.'],
+ ['rover-washers','Two rover-retainer underside washers','These bored washers meet the deck underside and spread each nut load. They do not pass through the small deck holes.'],
+ ['rover-nuts','Two rover-retainer underside nuts','Each hollow M2 nut retains its screw against a washer. Fine thread geometry, tightening torque and pull strength are not simulated.'],
+ ['rover-cap','Rover soft-lined snap cap','The second half closes the six channels. End hooks capture the base edges; the matching soft-lined bores surround the individual wire insulation. Service slack stays outside the retainer.'],
+ ['pad-upper-frame','Upper pad tether bridge and soft-lined base','Two feet attach to the support card, clear of the buttons. Raised arms support four upper signal/power leads at their rear exit. The load path reaches the card rather than the sensor header.'],
+ ['pad-lower-frame','Lower pad tether support and soft-lined base','The underslung frame supports the two switch-signal leads behind the card. It stays separate from the local ground branches and does not clamp the exposed solder joints.'],
+ ['pad-screws','Four pad-retainer M2 screws','The upper-frame screws start at the foot top; the lower-frame screws start at the card top. Nominal 10 mm shafts pass through each aligned 7 mm stack and protrude through separate washers and nuts.'],
+ ['pad-washers','Four pad-retainer underside washers','Upper-frame washers bear on the card underside. Lower-frame washers bear on the lower foot underside. Their centre bores stay clear for the screw shafts.'],
+ ['pad-nuts','Four pad-retainer hollow nuts','These separate retaining nuts support the two frames without putting force directly into the button legs or sensor header. Keep both feet flat while securing them.'],
+ ['pad-upper-cap','Upper four-channel snap cap','Closes the four upper lead channels around the insulation. Its hook ends retain the base; leave the forward tails relaxed at the sensor plugs.'],
+ ['pad-lower-cap','Lower two-channel snap cap','Closes the two lower switch-lead channels. Keep solder joints free of mechanical tug and inspect both switch legs after fitting.'],
+].map(([suffix,label,description])=>({id:'motion-tether-'+suffix,label,description:description+' This is authored kit geometry, not a rated strain-relief or fastener specification.'}));

@@ -2,7 +2,7 @@ import{test}from'node:test';import assert from'node:assert/strict';import fs fro
 const require=createRequire(import.meta.url),ts=require('typescript');require.extensions['.ts']=(m,f)=>m._compile(ts.transpileModule(fs.readFileSync(f,'utf8'),{compilerOptions:{module:ts.ModuleKind.CommonJS,esModuleInterop:true,target:ts.ScriptTarget.ES2022}}).outputText,f);
 const L=require('../src/data/motion-pick-rover-layout.ts'),S=require('../src/data/motion-pick-sources.ts'),{pickChassis}=require('../src/data/pick-rover-chassis.ts'),{pickElectronics}=require('../src/data/pick-rover-electronics.ts');
 test('twenty-three project-specific deck bores align six real board supports and do not collide',()=>{
- assert.equal(L.motionDeckHoles.length,23);assert.equal(L.motionBoardMounts.length,6);
+ assert.equal(L.motionDeckHoles.length,25);assert.equal(L.motionBoardMounts.length,6);
  for(const h of L.motionDeckHoles){assert(h.x-h.radius> -84&&h.x+h.radius<84);assert(h.z-h.radius> -45&&h.z+h.radius<195);if(h.z<33)assert(Math.abs(h.x)+h.radius<62.2);}
  for(let i=0;i<L.motionDeckHoles.length;i++)for(let j=i+1;j<L.motionDeckHoles.length;j++){const a=L.motionDeckHoles[i],b=L.motionDeckHoles[j];assert(Math.hypot(a.x-b.x,a.z-b.z)>a.radius+b.radius+.5);}
  for(const h of L.motionBoardMounts){assert(h.radius>.95);assert(h.pcbRadius>h.radius);}

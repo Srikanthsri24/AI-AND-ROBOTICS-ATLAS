@@ -11,7 +11,7 @@ test('pad orientation preserves both source atan2 slopes rather than applying in
  }
 });
 test('every PCB mounting hole and switch leg has a corresponding support bore with clearance',()=>{
- assert.equal(P.motionPadHoles.length,14);
+ assert.equal(P.motionPadHoles.length,18);
  for(const m of mpuMounts){const h=P.motionPadHoles.find(h=>h.x===m.x&&h.z===m.z-10);assert(h);assert(h.r>.9&&h.r<m.radius);}
  for(const b of P.motionPadButtons)for(const x of[-3.81,3.81])for(const z of[-2.54,2.54]){
   const h=P.motionPadHoles.find(h=>h.x===b.x+x&&h.z===b.z+z);assert(h);assert(h.r>Math.hypot(.32,.32));

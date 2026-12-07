@@ -1,3 +1,4 @@
+import {motionTetherDeckMounts} from './motion-tether-stations';
 import uno from './uno-r3-board-layout.json';
 import {bluetoothBoardLayouts,bluetoothHeaderPoints,bluetoothPadPosition} from './bluetooth-board-geometry';
 import {carMiniHole} from './bluetooth-mini-breadboard';
@@ -16,7 +17,7 @@ export const motionLiftMounts=[-32,32].flatMap(x=>[-17,17].map(z=>({x,z,radius:2
 export const motionMotorMounts=([-1,1] as const).flatMap(side=>[-7,7].map(z=>({side,x:side*54,z,radius:2.2,key:`motor-${side}-${z}`})));
 export const motionMotorFeedHoles=([-1,1] as const).flatMap(side=>[68,81].map((x,i)=>({side,x:side*x,z:38,radius:2.1,key:`motor-feed-${side}-${i}`})));
 export const motionSonarFootHoles=([-1,1] as const).flatMap(side=>[-35.5,-19.5].map(z=>({x:side*53,z,radius:1.7,key:`sonar-foot-${side}-${z}`})));
-export const motionDeckHoles=[...motionBoardMounts,...motionLiftMounts,...motionMotorMounts,...motionMotorFeedHoles,...motionSonarFootHoles,{x:0,z:165,radius:3.3,key:'caster'}];
+export const motionDeckHoles=[...motionTetherDeckMounts,...motionBoardMounts,...motionLiftMounts,...motionMotorMounts,...motionMotorFeedHoles,...motionSonarFootHoles,{x:0,z:165,radius:3.3,key:'caster'}];
 export const motionUnoProgrammingRotations=Object.fromEntries(uno.elements.filter(e=>e.name==='ICSP'||e.name==='ICSP1').map(e=>[e.name,Number(e.rot!.slice(1))*Math.PI/180]));
 export function motionUnoPin(name:string):MotionPoint{const h=uno.headers.find(h=>h.name===name);if(!h)throw new RangeError('Unknown motion-project Uno socket');return[motionBoards.uno[0]+h.x-34.29,motionBoards.uno[1]+9.3,motionBoards.uno[2]+26.67-h.y];}
 export function motionDriverPin(name:string):MotionPoint{const p=bluetoothHeaderPoints('tb6612').find(p=>p.name===name);if(!p)throw new RangeError('Unknown motion-project driver header');return[motionBoards.driver[0]+p.at[0]/.03,motionBoards.driver[1]+p.at[1]/.03,motionBoards.driver[2]+p.at[2]/.03];}

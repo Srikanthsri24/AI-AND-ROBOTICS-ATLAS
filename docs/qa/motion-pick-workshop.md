@@ -380,3 +380,18 @@ Evidence:
 Views: [prepared sources on desktop](evidence/motion-source-preparation-desktop.png), [phone](evidence/motion-source-preparation-phone.png), [actual paused cell action](evidence/motion-source-preparation-paused-cell.png). Reproduce using `inspect-motion-source-preparation.cjs`, `inspect-motion-source-reference.cjs` and `inspect-motion-workshop-forward.cjs`, with sequential native GPU jobs and explicit browser closure.
 
 Still pending for directory-75: prepared output-lead continuity, tether strain relief, final wire dressing, matching guide/component imagery, production routing/integration and final complete student-journey verification. No workshop registration, production build or deployment is added here. Phase 1 remains **112/150**, with **38** pending. Phase 2 remains **61** pending. **99 projects remain** toward the full 211-guide/workshop goal.
+
+
+## 2026-12-08 — fitted tether supports and cable channels (private checkpoint)
+
+The operation study now includes a six-channel rover support and separate four-channel upper and two-channel lower handheld-pad supports. Twelve distinct selectable part groups cover the frames, lined snap caps, screws, washers and nuts. Feet have actual matching bores: the pad now has 18 holes and the deck 25. Retainers attach to the card/chassis rather than the electrical connectors. Their authored geometry is an educational model, not vendor CAD or a mechanical load certification.
+
+The six prepared lead routes now include straight spans through their respective support channels. Rover spans follow the chassis; pad spans follow the tilted support card. Connector and solder endpoints remain unchanged. Cable reach stays bounded: unsupported combined tilt/vehicle poses are rejected rather than stretching the prepared lead length.
+
+Evidence:
+
+- [97 passing focused tests](evidence/motion-tether-retention-tests.txt), including straight-span attachment, fixed prepared lengths, bore correspondence and distinct explained parts.
+- [Native desktop and phone inspection](evidence/motion-tether-retention-native.txt): all twelve actual part selections produce the correct highlight and explanation; actual rendered wire centreline witnesses align with all twelve lined channels; insulation has zero intersections with rigid retainer meshes or the wrong liners. Only each wire's intended tangent liner contact is excluded. No page errors or horizontal overflow; browser explicitly closed.
+- [Moving demonstration regression](evidence/motion-tether-retention-operation.txt): on both widths the rendered rover picks up and places once, has zero blocked sonar-face rays, releases Enable and stops wheel commands. All six leads remain fitted. Pause/resume and Reset pass; the native browser explicitly closes. This verifies operation, not an exhaustive dynamic collision sweep of all components.
+
+The retainers are fitted in this study; their student fitting/closure chapter is still pending. Integrated assembly remains 153 fitting actions, not an increased completion count. Prepared source-output lead continuity, final wire dressing, imagery, production integration and a complete contiguous student journey remain unfinished. Directory-75 is still private and unregistered. Phase 1 remains 112/150, with 38 pending; Phase 2 has 61 pending: 99 projects remain toward the full 211 goal. No deployment or production build is included.
