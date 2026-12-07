@@ -1,0 +1,3 @@
+Saved real chapter restoration / sources OFF / reload PASS servos
+Full reset suppresses outgoing checkpoint resurrection PASS
+Motion integrated workshop native browser closed

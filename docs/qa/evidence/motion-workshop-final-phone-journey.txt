@@ -1,0 +1,5 @@
+Reference round trip / exact paused step and selection PASS 390
+Reload does not restart an assembly animation PASS 390
+Browser Back restores the same assembly checkpoint PASS 390
+Real completion / Next / new part / reference return PASS 390
+Motion integrated workshop native browser closed
