@@ -1,0 +1,57 @@
+Actual prepared leads follow moving holder / source datums / mounted hardware clearance PASS 0.25 [
+  {
+    id: 'return',
+    sourceError: 0,
+    plug: [ -17.796124410148423, 117, 277.2038755898516 ],
+    collisions: []
+  },
+  {
+    id: 'positive',
+    sourceError: 0,
+    plug: [ -15.12538755482592, 131, 359.8746124451741 ],
+    collisions: []
+  }
+]
+Actual prepared leads follow moving holder / source datums / mounted hardware clearance PASS 0.5 [
+  {
+    id: 'return',
+    sourceError: 0,
+    plug: [ -17.796124410148423, 89.5, 277.2038755898516 ],
+    collisions: []
+  },
+  {
+    id: 'positive',
+    sourceError: 0,
+    plug: [ -15.12538755482592, 103.5, 359.8746124451741 ],
+    collisions: []
+  }
+]
+Actual prepared leads follow moving holder / source datums / mounted hardware clearance PASS 0.75 [
+  {
+    id: 'return',
+    sourceError: 0,
+    plug: [ -17.796124410148423, 62, 277.2038755898516 ],
+    collisions: []
+  },
+  {
+    id: 'positive',
+    sourceError: 0,
+    plug: [ -15.12538755482592, 76, 359.8746124451741 ],
+    collisions: []
+  }
+]
+Actual prepared leads follow moving holder / source datums / mounted hardware clearance PASS 1 [
+  {
+    id: 'return',
+    sourceError: 0,
+    plug: [ -17.796124410148423, 49.5, 277.2038755898516 ],
+    collisions: []
+  },
+  {
+    id: 'positive',
+    sourceError: 0,
+    plug: [ -15.12538755482592, 63.5, 359.8746124451741 ],
+    collisions: []
+  }
+]
+Motion prepared mounting native browser closed

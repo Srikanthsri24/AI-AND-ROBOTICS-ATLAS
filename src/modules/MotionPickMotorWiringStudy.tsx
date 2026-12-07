@@ -9,11 +9,12 @@ import Lighting from './MimicStudioLighting';import Label from './HorizonStudyLa
 import {motionChassisParts,motionElectronicsParts} from '../data/motion-pick-rover-layout';import {motionMechanismParts} from '../data/motion-pick-mechanism';import {motionSonarParts} from '../data/motion-pick-sonar';import {motionSourceParts} from '../data/motion-pick-sources';
 import {motionMotorLinks,motionMotorFitOrder,motionMotorFeedPose,motionMotorFeedSamples,motionMotorFitted,motionMotorWireParts} from '../data/motion-pick-motor-wires';
 import {motionMotorAssemblyInitial,motionMotorAssemblyPlay,motionMotorAssemblyPause,motionMotorAssemblyTick,motionMotorAssemblyNext,motionMotorAssemblyReset,motionMotorAssemblyPoses,type MotionMotorAssembly} from '../data/motion-pick-motor-assembly';
+import {motionWheelFeedParts} from '../data/motion-pick-wheel-feed';
 import './horizon-workshop-study.css';import './motion-pick-pad-study.css';
 
-const parts=new Map([...motionChassisParts,...motionElectronicsParts,...motionMechanismParts,...motionSonarParts,...motionSourceParts,...motionMotorWireParts].map(p=>[p.id,p]));
+const parts=new Map([...motionWheelFeedParts,...motionChassisParts,...motionElectronicsParts,...motionMechanismParts,...motionSonarParts,...motionSourceParts,...motionMotorWireParts].map(p=>[p.id,p]));
 const initial=[0,0,0,0];
-const Hardware=memo(function Hardware({selected,choose,wheelOn,servoOn,usbOn,onWheel,onServo,onUsb}:{selected:string;choose:(id:string)=>void;wheelOn:boolean;servoOn:boolean;usbOn:boolean;onWheel:()=>void;onServo:()=>void;onUsb:()=>void}){return <><Chassis {...{selected,choose}}/><Electronics {...{selected,choose}}/><Sources {...{selected,choose,wheelOn,servoOn,usbOn}} usbWithdrawal={12} onWheelToggle={onWheel} onServoToggle={onServo} onUsbToggle={onUsb}/><Mechanism {...{selected,choose}}/><Sonar {...{selected,choose}}/></>;});
+const Hardware=memo(function Hardware({selected,choose,wheelOn,servoOn,usbOn,onWheel,onServo,onUsb}:{selected:string;choose:(id:string)=>void;wheelOn:boolean;servoOn:boolean;usbOn:boolean;onWheel:()=>void;onServo:()=>void;onUsb:()=>void}){return <><Chassis {...{selected,choose}}/><Electronics {...{selected,choose}}/><Sources {...{selected,choose,wheelOn,servoOn,usbOn}} preparedWheelLeads usbWithdrawal={12} onWheelToggle={onWheel} onServoToggle={onServo} onUsbToggle={onUsb}/><Mechanism {...{selected,choose}}/><Sonar {...{selected,choose}}/></>;});
 const StableWires=memo(Wires);
 type Input={powered:boolean;preview:number|null;frame:number};
 function Engine({runtime,api,input,selected,publish}:{runtime:{current:MotionMotorAssembly};api:{current:MotionMotorWireApi|null};input:{current:Input};selected:string;publish:(s:MotionMotorAssembly)=>void}){

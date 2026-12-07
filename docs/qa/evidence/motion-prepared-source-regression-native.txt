@@ -1,0 +1,167 @@
+Actual source units / part metadata PASS 1300 [
+  {
+    id: 'holder',
+    part: 'motion-wheel-battery-holder',
+    count: 1,
+    metadata: true
+  },
+  {
+    id: 'cell-0',
+    part: 'motion-wheel-cell-0',
+    count: 1,
+    metadata: true
+  },
+  {
+    id: 'cell-1',
+    part: 'motion-wheel-cell-1',
+    count: 1,
+    metadata: true
+  },
+  {
+    id: 'cell-2',
+    part: 'motion-wheel-cell-2',
+    count: 1,
+    metadata: true
+  },
+  {
+    id: 'cell-3',
+    part: 'motion-wheel-cell-3',
+    count: 1,
+    metadata: true
+  },
+  {
+    id: 'servo-source',
+    part: 'motion-servo-supply-case',
+    count: 1,
+    metadata: true
+  },
+  {
+    id: 'usb-source',
+    part: 'motion-usb-bank-case',
+    count: 1,
+    metadata: true
+  }
+]
+Actual source click / material / explanation PASS 1300 0 motion-wheel-battery-holder
+Source fitting / endpoints / retained buffers PASS 1300 0
+Actual cell contact planes / spring spacing / retained metal length {"cell":0,"progress":0.3,"compression":0,"positiveGap":8.94070240065048e-9,"negativeGap":0.0003913819789858053,"springLength":30.19310658631053,"idealLength":30.21295651875856,"spacing":0.8999953295602906,"wireDiameter":0.44,"contactCentres":null}
+Actual cell contact planes / spring spacing / retained metal length {"cell":0,"progress":0.5,"compression":0.4,"positiveGap":0.4000000089407081,"negativeGap":0.00023650526999574595,"springLength":30.193078762049485,"idealLength":30.21295651875856,"spacing":0.6999962363315003,"wireDiameter":0.44,"contactCentres":null}
+Actual cell contact planes / spring spacing / retained metal length {"cell":0,"progress":0.7,"compression":0.8,"positiveGap":0.8000000089406996,"negativeGap":0.00011977553367614746,"springLength":30.19305776718962,"idealLength":30.21295651875856,"spacing":0.4999971436569962,"wireDiameter":0.44,"contactCentres":null}
+Actual cell contact planes / spring spacing / retained metal length {"cell":0,"progress":0,"compression":0,"positiveGap":8.94070240065048e-9,"negativeGap":0.0003913819789858053,"springLength":30.19310658631053,"idealLength":30.21295651875856,"spacing":0.8999953295602906,"wireDiameter":0.44,"contactCentres":null}
+Actual cell contact planes / spring spacing / retained metal length {"cell":0,"progress":1,"compression":0,"positiveGap":8.94070240065048e-9,"negativeGap":0.0003913819789858053,"springLength":30.19310658631053,"idealLength":30.21295651875856,"spacing":0.8999953295602906,"wireDiameter":0.44,"contactCentres":{"button":[25.049999999999997,8.7,-23.25],"plate":[25.700000000000003,8.7,-23.25]}}
+Actual source click / material / explanation PASS 1300 1 motion-wheel-cell-0
+Actual wheel switch / powered fitting pause / explicit resume PASS 1300
+Actual cell contact planes / spring spacing / retained metal length {"cell":0,"progress":1,"compression":0,"positiveGap":8.94070240065048e-9,"negativeGap":0.0003913819789858053,"springLength":30.19310658631053,"idealLength":30.21295651875856,"spacing":0.8999953295602906,"wireDiameter":0.44,"contactCentres":{"button":[25.049999999999997,8.7,-23.25],"plate":[25.700000000000003,8.7,-23.25]}}
+Source fitting / endpoints / retained buffers PASS 1300 1
+Actual cell contact planes / spring spacing / retained metal length {"cell":1,"progress":0.3,"compression":0,"positiveGap":8.94070240065048e-9,"negativeGap":0.0003913819789858053,"springLength":30.19310659753168,"idealLength":30.21295651875856,"spacing":0.8999953295660401,"wireDiameter":0.44,"contactCentres":null}
+Actual cell contact planes / spring spacing / retained metal length {"cell":1,"progress":0.5,"compression":0.4,"positiveGap":0.4000000089407081,"negativeGap":0.00023650526999574595,"springLength":30.19307855758992,"idealLength":30.21295651875856,"spacing":0.6999962363315003,"wireDiameter":0.44,"contactCentres":null}
+Actual cell contact planes / spring spacing / retained metal length {"cell":1,"progress":0.7,"compression":0.8,"positiveGap":0.8000000089406996,"negativeGap":0.00011977553367614746,"springLength":30.193057698207376,"idealLength":30.21295651875856,"spacing":0.4999971436569962,"wireDiameter":0.44,"contactCentres":null}
+Actual cell contact planes / spring spacing / retained metal length {"cell":1,"progress":0,"compression":0,"positiveGap":8.94070240065048e-9,"negativeGap":0.0003913819789858053,"springLength":30.19310659753168,"idealLength":30.21295651875856,"spacing":0.8999953295660401,"wireDiameter":0.44,"contactCentres":null}
+Actual cell contact planes / spring spacing / retained metal length {"cell":1,"progress":1,"compression":0,"positiveGap":8.94070240065048e-9,"negativeGap":0.0003913819789858053,"springLength":30.19310659753168,"idealLength":30.21295651875856,"spacing":0.8999953295660401,"wireDiameter":0.44,"contactCentres":{"button":[-25.049999999999997,8.7,-7.75],"plate":[-25.700000000000003,8.7,-7.75]}}
+Actual source click / material / explanation PASS 1300 2 motion-wheel-cell-1
+Actual cell contact planes / spring spacing / retained metal length {"cell":1,"progress":1,"compression":0,"positiveGap":8.94070240065048e-9,"negativeGap":0.0003913819789858053,"springLength":30.19310659753168,"idealLength":30.21295651875856,"spacing":0.8999953295660401,"wireDiameter":0.44,"contactCentres":{"button":[-25.049999999999997,8.7,-7.75],"plate":[-25.700000000000003,8.7,-7.75]}}
+Source fitting / endpoints / retained buffers PASS 1300 2
+Actual cell contact planes / spring spacing / retained metal length {"cell":2,"progress":0.3,"compression":0,"positiveGap":8.94070240065048e-9,"negativeGap":0.0003913819789858053,"springLength":30.193106435242843,"idealLength":30.21295651875856,"spacing":0.8999953295679645,"wireDiameter":0.44,"contactCentres":null}
+Actual cell contact planes / spring spacing / retained metal length {"cell":2,"progress":0.5,"compression":0.4,"positiveGap":0.4000000089407081,"negativeGap":0.00023650526999574595,"springLength":30.193078585776792,"idealLength":30.21295651875856,"spacing":0.6999962363220907,"wireDiameter":0.44,"contactCentres":null}
+Actual cell contact planes / spring spacing / retained metal length {"cell":2,"progress":0.7,"compression":0.8,"positiveGap":0.8000000089406996,"negativeGap":0.00011977553367614746,"springLength":30.193057761116872,"idealLength":30.21295651875856,"spacing":0.4999971436674128,"wireDiameter":0.44,"contactCentres":null}
+Actual cell contact planes / spring spacing / retained metal length {"cell":2,"progress":0,"compression":0,"positiveGap":8.94070240065048e-9,"negativeGap":0.0003913819789858053,"springLength":30.193106435242843,"idealLength":30.21295651875856,"spacing":0.8999953295679645,"wireDiameter":0.44,"contactCentres":null}
+Actual cell contact planes / spring spacing / retained metal length {"cell":2,"progress":1,"compression":0,"positiveGap":8.94070240065048e-9,"negativeGap":0.0003913819789858053,"springLength":30.193106435242843,"idealLength":30.21295651875856,"spacing":0.8999953295679645,"wireDiameter":0.44,"contactCentres":{"button":[25.049999999999997,8.7,7.75],"plate":[25.700000000000003,8.7,7.75]}}
+Actual source click / material / explanation PASS 1300 3 motion-wheel-cell-2
+Actual cell contact planes / spring spacing / retained metal length {"cell":2,"progress":1,"compression":0,"positiveGap":8.94070240065048e-9,"negativeGap":0.0003913819789858053,"springLength":30.193106435242843,"idealLength":30.21295651875856,"spacing":0.8999953295679645,"wireDiameter":0.44,"contactCentres":{"button":[25.049999999999997,8.7,7.75],"plate":[25.700000000000003,8.7,7.75]}}
+Source fitting / endpoints / retained buffers PASS 1300 3
+Actual cell contact planes / spring spacing / retained metal length {"cell":3,"progress":0.3,"compression":0,"positiveGap":8.94070240065048e-9,"negativeGap":0.0003913819789858053,"springLength":30.19310658631053,"idealLength":30.21295651875856,"spacing":0.8999953295602906,"wireDiameter":0.44,"contactCentres":null}
+Actual cell contact planes / spring spacing / retained metal length {"cell":3,"progress":0.5,"compression":0.4,"positiveGap":0.4000000089407081,"negativeGap":0.00023650526999574595,"springLength":30.193078762049485,"idealLength":30.21295651875856,"spacing":0.6999962363315003,"wireDiameter":0.44,"contactCentres":null}
+Actual cell contact planes / spring spacing / retained metal length {"cell":3,"progress":0.7,"compression":0.8,"positiveGap":0.8000000089406996,"negativeGap":0.00011977553367614746,"springLength":30.19305776718962,"idealLength":30.21295651875856,"spacing":0.4999971436569962,"wireDiameter":0.44,"contactCentres":null}
+Actual cell contact planes / spring spacing / retained metal length {"cell":3,"progress":0,"compression":0,"positiveGap":8.94070240065048e-9,"negativeGap":0.0003913819789858053,"springLength":30.19310658631053,"idealLength":30.21295651875856,"spacing":0.8999953295602906,"wireDiameter":0.44,"contactCentres":null}
+Actual cell contact planes / spring spacing / retained metal length {"cell":3,"progress":1,"compression":0,"positiveGap":8.94070240065048e-9,"negativeGap":0.0003913819789858053,"springLength":30.19310658631053,"idealLength":30.21295651875856,"spacing":0.8999953295602906,"wireDiameter":0.44,"contactCentres":{"button":[-25.049999999999997,8.7,23.25],"plate":[-25.700000000000003,8.7,23.25]}}
+Actual source click / material / explanation PASS 1300 4 motion-wheel-cell-3
+Actual cell contact planes / spring spacing / retained metal length {"cell":3,"progress":1,"compression":0,"positiveGap":8.94070240065048e-9,"negativeGap":0.0003913819789858053,"springLength":30.19310658631053,"idealLength":30.21295651875856,"spacing":0.8999953295602906,"wireDiameter":0.44,"contactCentres":{"button":[-25.049999999999997,8.7,23.25],"plate":[-25.700000000000003,8.7,23.25]}}
+Source fitting / endpoints / retained buffers PASS 1300 4
+Actual source click / material / explanation PASS 1300 5 motion-servo-supply-case
+Source fitting / endpoints / retained buffers PASS 1300 5
+Actual source click / material / explanation PASS 1300 6 motion-usb-bank-case
+Source fitting / endpoints / retained buffers PASS 1300 6
+Actual source units / part metadata PASS 390 [
+  {
+    id: 'holder',
+    part: 'motion-wheel-battery-holder',
+    count: 1,
+    metadata: true
+  },
+  {
+    id: 'cell-0',
+    part: 'motion-wheel-cell-0',
+    count: 1,
+    metadata: true
+  },
+  {
+    id: 'cell-1',
+    part: 'motion-wheel-cell-1',
+    count: 1,
+    metadata: true
+  },
+  {
+    id: 'cell-2',
+    part: 'motion-wheel-cell-2',
+    count: 1,
+    metadata: true
+  },
+  {
+    id: 'cell-3',
+    part: 'motion-wheel-cell-3',
+    count: 1,
+    metadata: true
+  },
+  {
+    id: 'servo-source',
+    part: 'motion-servo-supply-case',
+    count: 1,
+    metadata: true
+  },
+  {
+    id: 'usb-source',
+    part: 'motion-usb-bank-case',
+    count: 1,
+    metadata: true
+  }
+]
+Actual source click / material / explanation PASS 390 0 motion-wheel-battery-holder
+Source fitting / endpoints / retained buffers PASS 390 0
+Actual cell contact planes / spring spacing / retained metal length {"cell":0,"progress":0.3,"compression":0,"positiveGap":8.94070240065048e-9,"negativeGap":0.0003913819789858053,"springLength":30.19310658631053,"idealLength":30.21295651875856,"spacing":0.8999953295602906,"wireDiameter":0.44,"contactCentres":null}
+Actual cell contact planes / spring spacing / retained metal length {"cell":0,"progress":0.5,"compression":0.4,"positiveGap":0.4000000089407081,"negativeGap":0.00023650526999574595,"springLength":30.193078762049485,"idealLength":30.21295651875856,"spacing":0.6999962363315003,"wireDiameter":0.44,"contactCentres":null}
+Actual cell contact planes / spring spacing / retained metal length {"cell":0,"progress":0.7,"compression":0.8,"positiveGap":0.8000000089406996,"negativeGap":0.00011977553367614746,"springLength":30.19305776718962,"idealLength":30.21295651875856,"spacing":0.4999971436569962,"wireDiameter":0.44,"contactCentres":null}
+Actual cell contact planes / spring spacing / retained metal length {"cell":0,"progress":0,"compression":0,"positiveGap":8.94070240065048e-9,"negativeGap":0.0003913819789858053,"springLength":30.19310658631053,"idealLength":30.21295651875856,"spacing":0.8999953295602906,"wireDiameter":0.44,"contactCentres":null}
+Actual cell contact planes / spring spacing / retained metal length {"cell":0,"progress":1,"compression":0,"positiveGap":8.94070240065048e-9,"negativeGap":0.0003913819789858053,"springLength":30.19310658631053,"idealLength":30.21295651875856,"spacing":0.8999953295602906,"wireDiameter":0.44,"contactCentres":{"button":[25.049999999999997,8.7,-23.25],"plate":[25.700000000000003,8.7,-23.25]}}
+Actual source click / material / explanation PASS 390 1 motion-wheel-cell-0
+Actual wheel switch / powered fitting pause / explicit resume PASS 390
+Actual cell contact planes / spring spacing / retained metal length {"cell":0,"progress":1,"compression":0,"positiveGap":8.94070240065048e-9,"negativeGap":0.0003913819789858053,"springLength":30.19310658631053,"idealLength":30.21295651875856,"spacing":0.8999953295602906,"wireDiameter":0.44,"contactCentres":{"button":[25.049999999999997,8.7,-23.25],"plate":[25.700000000000003,8.7,-23.25]}}
+Source fitting / endpoints / retained buffers PASS 390 1
+Actual cell contact planes / spring spacing / retained metal length {"cell":1,"progress":0.3,"compression":0,"positiveGap":8.94070240065048e-9,"negativeGap":0.0003913819789858053,"springLength":30.19310659753168,"idealLength":30.21295651875856,"spacing":0.8999953295660401,"wireDiameter":0.44,"contactCentres":null}
+Actual cell contact planes / spring spacing / retained metal length {"cell":1,"progress":0.5,"compression":0.4,"positiveGap":0.4000000089407081,"negativeGap":0.00023650526999574595,"springLength":30.19307855758992,"idealLength":30.21295651875856,"spacing":0.6999962363315003,"wireDiameter":0.44,"contactCentres":null}
+Actual cell contact planes / spring spacing / retained metal length {"cell":1,"progress":0.7,"compression":0.8,"positiveGap":0.8000000089406996,"negativeGap":0.00011977553367614746,"springLength":30.193057698207376,"idealLength":30.21295651875856,"spacing":0.4999971436569962,"wireDiameter":0.44,"contactCentres":null}
+Actual cell contact planes / spring spacing / retained metal length {"cell":1,"progress":0,"compression":0,"positiveGap":8.94070240065048e-9,"negativeGap":0.0003913819789858053,"springLength":30.19310659753168,"idealLength":30.21295651875856,"spacing":0.8999953295660401,"wireDiameter":0.44,"contactCentres":null}
+Actual cell contact planes / spring spacing / retained metal length {"cell":1,"progress":1,"compression":0,"positiveGap":8.94070240065048e-9,"negativeGap":0.0003913819789858053,"springLength":30.19310659753168,"idealLength":30.21295651875856,"spacing":0.8999953295660401,"wireDiameter":0.44,"contactCentres":{"button":[-25.049999999999997,8.7,-7.75],"plate":[-25.700000000000003,8.7,-7.75]}}
+Actual source click / material / explanation PASS 390 2 motion-wheel-cell-1
+Actual cell contact planes / spring spacing / retained metal length {"cell":1,"progress":1,"compression":0,"positiveGap":8.94070240065048e-9,"negativeGap":0.0003913819789858053,"springLength":30.19310659753168,"idealLength":30.21295651875856,"spacing":0.8999953295660401,"wireDiameter":0.44,"contactCentres":{"button":[-25.049999999999997,8.7,-7.75],"plate":[-25.700000000000003,8.7,-7.75]}}
+Source fitting / endpoints / retained buffers PASS 390 2
+Actual cell contact planes / spring spacing / retained metal length {"cell":2,"progress":0.3,"compression":0,"positiveGap":8.94070240065048e-9,"negativeGap":0.0003913819789858053,"springLength":30.193106435242843,"idealLength":30.21295651875856,"spacing":0.8999953295679645,"wireDiameter":0.44,"contactCentres":null}
+Actual cell contact planes / spring spacing / retained metal length {"cell":2,"progress":0.5,"compression":0.4,"positiveGap":0.4000000089407081,"negativeGap":0.00023650526999574595,"springLength":30.193078585776792,"idealLength":30.21295651875856,"spacing":0.6999962363220907,"wireDiameter":0.44,"contactCentres":null}
+Actual cell contact planes / spring spacing / retained metal length {"cell":2,"progress":0.7,"compression":0.8,"positiveGap":0.8000000089406996,"negativeGap":0.00011977553367614746,"springLength":30.193057761116872,"idealLength":30.21295651875856,"spacing":0.4999971436674128,"wireDiameter":0.44,"contactCentres":null}
+Actual cell contact planes / spring spacing / retained metal length {"cell":2,"progress":0,"compression":0,"positiveGap":8.94070240065048e-9,"negativeGap":0.0003913819789858053,"springLength":30.193106435242843,"idealLength":30.21295651875856,"spacing":0.8999953295679645,"wireDiameter":0.44,"contactCentres":null}
+Actual cell contact planes / spring spacing / retained metal length {"cell":2,"progress":1,"compression":0,"positiveGap":8.94070240065048e-9,"negativeGap":0.0003913819789858053,"springLength":30.193106435242843,"idealLength":30.21295651875856,"spacing":0.8999953295679645,"wireDiameter":0.44,"contactCentres":{"button":[25.049999999999997,8.7,7.75],"plate":[25.700000000000003,8.7,7.75]}}
+Actual source click / material / explanation PASS 390 3 motion-wheel-cell-2
+Actual cell contact planes / spring spacing / retained metal length {"cell":2,"progress":1,"compression":0,"positiveGap":8.94070240065048e-9,"negativeGap":0.0003913819789858053,"springLength":30.193106435242843,"idealLength":30.21295651875856,"spacing":0.8999953295679645,"wireDiameter":0.44,"contactCentres":{"button":[25.049999999999997,8.7,7.75],"plate":[25.700000000000003,8.7,7.75]}}
+Source fitting / endpoints / retained buffers PASS 390 3
+Actual cell contact planes / spring spacing / retained metal length {"cell":3,"progress":0.3,"compression":0,"positiveGap":8.94070240065048e-9,"negativeGap":0.0003913819789858053,"springLength":30.19310658631053,"idealLength":30.21295651875856,"spacing":0.8999953295602906,"wireDiameter":0.44,"contactCentres":null}
+Actual cell contact planes / spring spacing / retained metal length {"cell":3,"progress":0.5,"compression":0.4,"positiveGap":0.4000000089407081,"negativeGap":0.00023650526999574595,"springLength":30.193078762049485,"idealLength":30.21295651875856,"spacing":0.6999962363315003,"wireDiameter":0.44,"contactCentres":null}
+Actual cell contact planes / spring spacing / retained metal length {"cell":3,"progress":0.7,"compression":0.8,"positiveGap":0.8000000089406996,"negativeGap":0.00011977553367614746,"springLength":30.19305776718962,"idealLength":30.21295651875856,"spacing":0.4999971436569962,"wireDiameter":0.44,"contactCentres":null}
+Actual cell contact planes / spring spacing / retained metal length {"cell":3,"progress":0,"compression":0,"positiveGap":8.94070240065048e-9,"negativeGap":0.0003913819789858053,"springLength":30.19310658631053,"idealLength":30.21295651875856,"spacing":0.8999953295602906,"wireDiameter":0.44,"contactCentres":null}
+Actual cell contact planes / spring spacing / retained metal length {"cell":3,"progress":1,"compression":0,"positiveGap":8.94070240065048e-9,"negativeGap":0.0003913819789858053,"springLength":30.19310658631053,"idealLength":30.21295651875856,"spacing":0.8999953295602906,"wireDiameter":0.44,"contactCentres":{"button":[-25.049999999999997,8.7,23.25],"plate":[-25.700000000000003,8.7,23.25]}}
+Actual source click / material / explanation PASS 390 4 motion-wheel-cell-3
+Actual cell contact planes / spring spacing / retained metal length {"cell":3,"progress":1,"compression":0,"positiveGap":8.94070240065048e-9,"negativeGap":0.0003913819789858053,"springLength":30.19310658631053,"idealLength":30.21295651875856,"spacing":0.8999953295602906,"wireDiameter":0.44,"contactCentres":{"button":[-25.049999999999997,8.7,23.25],"plate":[-25.700000000000003,8.7,23.25]}}
+Source fitting / endpoints / retained buffers PASS 390 4
+Actual source click / material / explanation PASS 390 5 motion-servo-supply-case
+Source fitting / endpoints / retained buffers PASS 390 5
+Actual source click / material / explanation PASS 390 6 motion-usb-bank-case
+Source fitting / endpoints / retained buffers PASS 390 6
+Motion source preparation native browser closed

@@ -1,0 +1,2 @@
+Command: bundled Node node_modules/typescript/bin/tsc -b
+Result: exit 0 (PTY session 37654); no diagnostics.

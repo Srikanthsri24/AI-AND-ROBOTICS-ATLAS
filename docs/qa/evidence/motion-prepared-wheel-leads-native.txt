@@ -1,0 +1,93 @@
+Actual fixed-length prepared lead / source joint / free connector / bench clearance PASS 1300 0.5 [
+  {
+    i: 0,
+    startError: 7.629394644936838e-7,
+    endError: 3.9049410625589195e-7,
+    length: 392.9735162432623,
+    prepared: 392.9962098497024,
+    minY: 16.351363372802737,
+    contact: [ -129.5, 21.200000000000003, -23.25 ]
+  },
+  {
+    i: 1,
+    startError: 7.629394644936838e-7,
+    endError: 0.0000011217906545748643,
+    length: 465.40274968372233,
+    prepared: 465.4282638546899,
+    minY: 20.450000000000003,
+    contact: [ -129.5, 21.200000000000003, 23.25 ]
+  }
+]
+Actual fixed-length prepared lead / source joint / free connector / bench clearance PASS 1300 1 [
+  {
+    i: 0,
+    startError: 7.629394644936838e-7,
+    endError: 3.9049410625589195e-7,
+    length: 392.9735162432623,
+    prepared: 392.9962098497024,
+    minY: 3.851363372802737,
+    contact: [ -129.5, 8.700000000000003, -23.25 ]
+  },
+  {
+    i: 1,
+    startError: 7.629394644936838e-7,
+    endError: 0.0000011217906545748643,
+    length: 465.40274968372233,
+    prepared: 465.4282638546899,
+    minY: 7.950000000000003,
+    contact: [ -129.5, 8.700000000000003, 23.25 ]
+  }
+]
+Actual prepared lead click / highlight / explanation PASS 1300 motion-wheel-feed-return-wire
+Actual prepared lead click / highlight / explanation PASS 1300 motion-wheel-feed-return-joint
+Actual prepared lead click / highlight / explanation PASS 1300 motion-wheel-feed-return-plug
+Actual prepared lead click / highlight / explanation PASS 1300 motion-wheel-feed-positive-wire
+Actual prepared lead click / highlight / explanation PASS 1300 motion-wheel-feed-positive-joint
+Actual prepared lead click / highlight / explanation PASS 1300 motion-wheel-feed-positive-plug
+Actual fixed-length prepared lead / source joint / free connector / bench clearance PASS 390 0.5 [
+  {
+    i: 0,
+    startError: 7.629394644936838e-7,
+    endError: 3.9049410625589195e-7,
+    length: 392.9735162432623,
+    prepared: 392.9962098497024,
+    minY: 16.351363372802737,
+    contact: [ -129.5, 21.200000000000003, -23.25 ]
+  },
+  {
+    i: 1,
+    startError: 7.629394644936838e-7,
+    endError: 0.0000011217906545748643,
+    length: 465.40274968372233,
+    prepared: 465.4282638546899,
+    minY: 20.450000000000003,
+    contact: [ -129.5, 21.200000000000003, 23.25 ]
+  }
+]
+Actual fixed-length prepared lead / source joint / free connector / bench clearance PASS 390 1 [
+  {
+    i: 0,
+    startError: 7.629394644936838e-7,
+    endError: 3.9049410625589195e-7,
+    length: 392.9735162432623,
+    prepared: 392.9962098497024,
+    minY: 3.851363372802737,
+    contact: [ -129.5, 8.700000000000003, -23.25 ]
+  },
+  {
+    i: 1,
+    startError: 7.629394644936838e-7,
+    endError: 0.0000011217906545748643,
+    length: 465.40274968372233,
+    prepared: 465.4282638546899,
+    minY: 7.950000000000003,
+    contact: [ -129.5, 8.700000000000003, 23.25 ]
+  }
+]
+Actual prepared lead click / highlight / explanation PASS 390 motion-wheel-feed-return-wire
+Actual prepared lead click / highlight / explanation PASS 390 motion-wheel-feed-return-joint
+Actual prepared lead click / highlight / explanation PASS 390 motion-wheel-feed-return-plug
+Actual prepared lead click / highlight / explanation PASS 390 motion-wheel-feed-positive-wire
+Actual prepared lead click / highlight / explanation PASS 390 motion-wheel-feed-positive-joint
+Actual prepared lead click / highlight / explanation PASS 390 motion-wheel-feed-positive-plug
+Motion prepared wheel leads native browser closed
