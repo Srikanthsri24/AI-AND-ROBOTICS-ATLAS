@@ -1,6 +1,7 @@
 import {useMemo,useRef,useLayoutEffect,type ReactNode} from 'react';
 import {Shape,Path,type Group,type Mesh,type TubeGeometry} from 'three';
 import {motionWheelFeedPose,motionWheelFeedFitted,motionWheelFeedLinks} from '../data/motion-pick-wheel-feed';
+import {motionWheelWorkshopPose} from '../data/motion-wheel-uncoil';
 import {motionPreparedWheelLead} from '../data/motion-prepared-wheel-leads';
 import {rewriteCubeSatTube} from './cubesat-tube-motion';
 
@@ -8,11 +9,11 @@ export type MotionWheelFeedApi={apply:(index:number,progress:number)=>void;poses
 const defaults=[1,1],socketOptions={depth:4.1,bevelEnabled:false},rearOptions={depth:3.9,bevelEnabled:false};
 /** Prepared joints are fixed; only the live cable buffers and real plug pose
  * change during feeding. Selection never recreates or resets that pose. */
-export default function MotionPickWheelFeed({selected='',choose=()=>{},initial=defaults,onReady,prepared=false}:{selected?:string;choose?:(id:string)=>void;initial?:readonly number[];prepared?:boolean;onReady?:(api:MotionWheelFeedApi)=>void}){
+export default function MotionPickWheelFeed({selected='',choose=()=>{},initial=defaults,onReady,prepared=false,uncoil=false}:{selected?:string;choose?:(id:string)=>void;initial?:readonly number[];prepared?:boolean;uncoil?:boolean;onReady?:(api:MotionWheelFeedApi)=>void}){
  const root=useRef<Group>(null),tubes=useRef<(Mesh<TubeGeometry>|null)[]>([]),plugs=useRef<(Group|null)[]>([]),poses=useRef<number[]>([]);
- const routes=useMemo(()=>motionWheelFeedLinks.map((_,i)=>prepared?motionPreparedWheelLead(i):motionWheelFeedFitted(i)),[prepared]),shape=useMemo(()=>{const s=new Shape();s.moveTo(-1.225,-1.225);s.lineTo(1.225,-1.225);s.lineTo(1.225,1.225);s.lineTo(-1.225,1.225);s.closePath();const hole=(r:number)=>{const h=new Path();h.moveTo(-r,-r);h.lineTo(r,-r);h.lineTo(r,r);h.lineTo(-r,r);h.closePath();return h;};s.holes.push(hole(.5));const rear=s.clone();rear.holes=[hole(.8)];return {front:s,rear};},[]);
+ const routes=useMemo(()=>motionWheelFeedLinks.map((_,i)=>(prepared||uncoil)?motionPreparedWheelLead(i):motionWheelFeedFitted(i)),[prepared,uncoil]),shape=useMemo(()=>{const s=new Shape();s.moveTo(-1.225,-1.225);s.lineTo(1.225,-1.225);s.lineTo(1.225,1.225);s.lineTo(-1.225,1.225);s.closePath();const hole=(r:number)=>{const h=new Path();h.moveTo(-r,-r);h.lineTo(r,-r);h.lineTo(r,r);h.lineTo(-r,r);h.closePath();return h;};s.holes.push(hole(.5));const rear=s.clone();rear.holes=[hole(.8)];return {front:s,rear};},[]);
  useLayoutEffect(()=>{
-  const apply=(i:number,progress:number)=>{if(poses.current[i]===progress)return;const tube=tubes.current[i],plug=plugs.current[i];if(!tube||!plug)throw Error('Missing actual wheel-power geometry');const p=prepared?routes[i]:motionWheelFeedPose(i,progress);rewriteCubeSatTube(tube.geometry,p.curve);plug.position.copy(p.plug);plug.quaternion.copy(p.rotation);poses.current[i]=progress;};
+  const apply=(i:number,progress:number)=>{if(poses.current[i]===progress)return;const tube=tubes.current[i],plug=plugs.current[i];if(!tube||!plug)throw Error('Missing actual wheel-power geometry');const p=prepared?routes[i]:uncoil?motionWheelWorkshopPose(i,progress):motionWheelFeedPose(i,progress);rewriteCubeSatTube(tube.geometry,p.curve);plug.position.copy(p.plug);plug.quaternion.copy(p.rotation);poses.current[i]=progress;};
   for(let i=0;i<2;i++)apply(i,prepared?0:initial[i]??0);
   const api={apply,poses:()=>[...poses.current],root:root.current!};root.current!.userData.wiring=api;onReady?.(api);
   return()=>{if(root.current)delete root.current.userData.wiring;};

@@ -1,0 +1,15 @@
+✔ reload restores the exact partial action and selection but never resumes animation (1.91068ms)
+✔ later chapters and demo require every earlier chapter, and reset invalidates downstream checkpoints (1.428786ms)
+✔ malformed and incompatible checkpoints cannot invent completion (0.454934ms)
+✔ motor fitting retains its accumulated clock and storage failures do not throw (0.371699ms)
+✔ the integrated chapter counts match the authored fitting sequences (531.096015ms)
+✔ starting an incomplete parent clears stale downstream work even when the parent record was missing (0.350349ms)
+✔ old wheel fitting checkpoints migrate to the same physical pose after payout is introduced (80.425264ms)
+ℹ tests 7
+ℹ suites 0
+ℹ pass 7
+ℹ fail 0
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 1304.644741

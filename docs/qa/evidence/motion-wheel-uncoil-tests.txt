@@ -1,0 +1,12 @@
+✔ payout starts on the stored wire and joins the existing parked fitting without a visible jump (38.037066ms)
+✔ unwinding retains actual polyline conductor length, fixed source, connector entry and floor clearance (2249.866047ms)
+✔ nonlocal payout spans never fold through their own 1.5 mm insulation envelope (865.761ms)
+✔ invalid progress cannot create a corrupt cable pose (0.742012ms)
+ℹ tests 4
+ℹ suites 0
+ℹ pass 4
+ℹ fail 0
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 3945.622764

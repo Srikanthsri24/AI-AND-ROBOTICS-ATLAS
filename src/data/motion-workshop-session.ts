@@ -16,7 +16,7 @@ export const motionWorkshopChapters=[
 ] as const;
 export type MotionChapterId=typeof motionWorkshopChapters[number]['id'];
 export type MotionProgress={current:number;completed:number;progress:number;playing:boolean;clockMs?:number};
-export type MotionCheckpoint={schema:1;count:number;state:MotionProgress;selected:string;updatedAt:number};
+export type MotionCheckpoint={schema:1;revision?:number;count:number;state:MotionProgress;selected:string;updatedAt:number};
 export type MotionStorage=Pick<Storage,'getItem'|'setItem'|'removeItem'>;
 export const motionSessionPrefix='atlas:motion-pick:workshop-v1:';
 export const motionProgressEvent='atlas:motion-pick:progress';
@@ -28,11 +28,11 @@ export function motionValidProgress(value:unknown,count:number):value is MotionP
 }
 export function readMotionCheckpoint(storage:MotionStorage,id:string):MotionCheckpoint|null{
  const chapter=motionChapter(id);if(!chapter?.count)return null;
- try{const raw=storage.getItem(motionSessionPrefix+id);if(!raw)return null;const p=JSON.parse(raw);if(p.schema!==1||p.count!==chapter.count||!motionValidProgress(p.state,chapter.count)||typeof p.selected!=='string'||p.selected.length>180||!Number.isFinite(p.updatedAt))return null;return{schema:1,count:chapter.count,state:{current:p.state.current,completed:p.state.completed,progress:p.state.progress,playing:false,...(p.state.clockMs===undefined?{}:{clockMs:p.state.clockMs})},selected:p.selected,updatedAt:p.updatedAt};}catch{return null;}
+ try{const raw=storage.getItem(motionSessionPrefix+id);if(!raw)return null;const p=JSON.parse(raw);if(id==='wheel-power'&&p?.revision!==undefined&&![1,2].includes(p.revision))return null;if(p.schema!==1||p.count!==chapter.count||!motionValidProgress(p.state,chapter.count)||typeof p.selected!=='string'||p.selected.length>180||!Number.isFinite(p.updatedAt))return null;return{schema:1,revision:id==='wheel-power'?2:1,count:chapter.count,state:{current:p.state.current,completed:p.state.completed,progress:id==='wheel-power'&&p.revision!==2&&p.state.progress<1?.45+.55*p.state.progress:p.state.progress,playing:false,...(p.state.clockMs===undefined?{}:{clockMs:p.state.clockMs})},selected:p.selected,updatedAt:p.updatedAt};}catch{return null;}
 }
 export function saveMotionCheckpoint(storage:MotionStorage,id:string,state:MotionProgress,selected:string,now=Date.now()){
  const chapter=motionChapter(id);if(!chapter?.count||!motionValidProgress(state,chapter.count)||typeof selected!=='string'||selected.length>180||!Number.isFinite(now)||now<0)return false;
- try{const record:MotionCheckpoint={schema:1,count:chapter.count,state:{current:state.current,completed:state.completed,progress:state.progress,playing:false,...(state.clockMs===undefined?{}:{clockMs:state.clockMs})},selected,updatedAt:now};
+ try{const record:MotionCheckpoint={schema:1,revision:id==='wheel-power'?2:1,count:chapter.count,state:{current:state.current,completed:state.completed,progress:state.progress,playing:false,...(state.clockMs===undefined?{}:{clockMs:state.clockMs})},selected,updatedAt:now};
   storage.setItem(motionSessionPrefix+id,JSON.stringify(record));
   if(state.completed<chapter.count){const at=motionWorkshopChapters.findIndex(c=>c.id===id);for(const later of motionWorkshopChapters.slice(at+1))if(storage.getItem(motionSessionPrefix+later.id)!==null)storage.removeItem(motionSessionPrefix+later.id);}
   return true;

@@ -1,8 +1,66 @@
 {
   "boundary": "prepared source / mounted kit → wheel-power fitting",
   "sampling": "Equal arc-length material coordinates; 601 samples per lead",
-  "continuous": false,
-  "leads": [
+  "continuous": true,
+  "transitions": [
+    {
+      "id": "return",
+      "boundary": "stored → payout",
+      "maxMaterialDisplacement": 0,
+      "connectorDisplacement": 0,
+      "continuous": true
+    },
+    {
+      "id": "return",
+      "boundary": "payout → parked",
+      "maxMaterialDisplacement": 0,
+      "connectorDisplacement": 0,
+      "continuous": true
+    },
+    {
+      "id": "return",
+      "boundary": "payout midpoint",
+      "maxMaterialDisplacement": 2.2414622167191014e-11,
+      "connectorDisplacement": 2.245448155391591e-11,
+      "continuous": true
+    },
+    {
+      "id": "return",
+      "boundary": "payout → fitting",
+      "maxMaterialDisplacement": 0.0015595788784996476,
+      "connectorDisplacement": 2.68221968527696e-10,
+      "continuous": true
+    },
+    {
+      "id": "positive",
+      "boundary": "stored → payout",
+      "maxMaterialDisplacement": 0,
+      "connectorDisplacement": 0,
+      "continuous": true
+    },
+    {
+      "id": "positive",
+      "boundary": "payout → parked",
+      "maxMaterialDisplacement": 0,
+      "connectorDisplacement": 0,
+      "continuous": true
+    },
+    {
+      "id": "positive",
+      "boundary": "payout midpoint",
+      "maxMaterialDisplacement": 4.845646614301357e-11,
+      "connectorDisplacement": 4.788057060121131e-11,
+      "continuous": true
+    },
+    {
+      "id": "positive",
+      "boundary": "payout → fitting",
+      "maxMaterialDisplacement": 0.007432230261748885,
+      "connectorDisplacement": 3.231549392781521e-10,
+      "continuous": true
+    }
+  ],
+  "unanimatedJump": [
     {
       "id": "return",
       "units": "mm",
