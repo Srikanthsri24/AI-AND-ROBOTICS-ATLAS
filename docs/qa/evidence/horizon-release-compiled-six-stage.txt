@@ -1,0 +1,29 @@
+Six public stages / ten unique full-resolution component images / ready cards PASS 1300
+Public actual component click / label / matching2D / why+connection / detail view PASS 1300 uno
+Public actual component click / label / matching2D / why+connection / detail view PASS 1300 sensor
+Public actual component click / label / matching2D / why+connection / detail view PASS 1300 resistor
+Public actual component click / label / matching2D / why+connection / detail view PASS 1300 servo
+Public actual component click / label / matching2D / why+connection / detail view PASS 1300 panel
+Public actual component click / label / matching2D / why+connection / detail view PASS 1300 structure
+Public actual component click / label / matching2D / why+connection / detail view PASS 1300 supply
+Public actual component click / label / matching2D / why+connection / detail view PASS 1300 button
+Public actual component click / label / matching2D / why+connection / detail view PASS 1300 wiring
+Public actual component click / label / matching2D / why+connection / detail view PASS 1300 usb
+Public code steps / real sketch downloads / fresh recorded practice / separate learner build PASS 1300
+Public complete narrated geometry/controller sequence and separate practice/build progress PASS 1300
+Public genuine unloaded gate / exact rendered fitting / stage return / reload / resume PASS 1300
+Six public stages / ten unique full-resolution component images / ready cards PASS 390
+Public actual component click / label / matching2D / why+connection / detail view PASS 390 uno
+Public actual component click / label / matching2D / why+connection / detail view PASS 390 sensor
+Public actual component click / label / matching2D / why+connection / detail view PASS 390 resistor
+Public actual component click / label / matching2D / why+connection / detail view PASS 390 servo
+Public actual component click / label / matching2D / why+connection / detail view PASS 390 panel
+Public actual component click / label / matching2D / why+connection / detail view PASS 390 structure
+Public actual component click / label / matching2D / why+connection / detail view PASS 390 supply
+Public actual component click / label / matching2D / why+connection / detail view PASS 390 button
+Public actual component click / label / matching2D / why+connection / detail view PASS 390 wiring
+Public actual component click / label / matching2D / why+connection / detail view PASS 390 usb
+Public code steps / real sketch downloads / fresh recorded practice / separate learner build PASS 390
+Public complete narrated geometry/controller sequence and separate practice/build progress PASS 390
+Public genuine unloaded gate / exact rendered fitting / stage return / reload / resume PASS 390
+Horizon public native browser closed

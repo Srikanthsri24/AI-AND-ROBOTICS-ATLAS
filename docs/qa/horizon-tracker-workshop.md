@@ -1,8 +1,8 @@
-# Single-axis solar tracker — development checkpoint
+# Single-axis solar tracker — release QA
 
 Project: `directory-66`, Automatic Solar Tracker Using Sensors.
 
-These are **private mechanism/optics and electrical studies**, not a released sixth stage. The completed-workshop registry remains **110/150**. Physical USB and unloaded preparation now have desktop/phone checks. The joined three-chapter development flow and its full-travel camera framing pass desktop/phone verification. Matched component references and public six-stage integration remain pending. Do not count these previews as a completed workshop.
+Current status: **released as workshop111/150** in the frozen Phase1 cohort. All six public stages, matched component references, continuous assembly, source-driven programming and working demo are integrated and verified. See the final **Public six-stage release** section for current evidence. Earlier development sections below are retained as historical implementation checkpoints.
 
 ## Implemented
 
@@ -101,3 +101,26 @@ Search/return cues now frame the mechanism closely; overview cues show the full 
 All40 focused tests and application TypeScript pass. An earlier complete desktop/phone browser pass covered the five real sweeps, exact in-flight pause, actual surface labels/highlights, hands-on inputs, replay/reset and untouched learner storage; its final Node cleanup required interruption after Chrome had exited. The final verifier waits for browser-disconnect events and passes on both1300px and390px with normal exit0 and a confirmed closed browser. It verifies all13 grounded worktop ticks, the moving assembly’s projected close-up footprint (about44% desktop /62% phone), exact pause, actual cap/sensor/servo/reference selections, all five story sweeps, hands-on power/lamp/Scan/cover tests, replay/reset and untouched learner storage.
 
 Final demo evidence: [complete native workflow](evidence/horizon-demo-native.txt), [40 focused tests](evidence/horizon-demo-tests.txt), [desktop](evidence/horizon-demo-desktop.png), [phone](evidence/horizon-demo-phone.png). The new prototype is not yet used by the public Finished demo route. Before public release, finish the matched component reference views/assets and check the retained P123 revision/surface appearance against [Voltaic’s product reference](https://voltaicsystems.com/0-6-watt-6-volt-solar-panel-etfe/) and [official P123 technical drawing](https://voltaicsystems.com/content/Voltaic%20Systems%20P123%20R1G.pdf). Its existing65.5mm authored envelope is retained here; no new manufacturer dimensional claim or electrical-power simulation is introduced.
+
+
+## Public six-stage release — workshop 111
+
+The solar tracker is now registered as `directory-66`. All six public routes use the detailed mechanism and circuit. Ten unique 1920×1440 reference renders and the cover are generated from the same authored parts used by the selected-component 3D views. These are product teaching illustrations, not manufacturer photographs or certified CAD. Each actual selectable owner explains its purpose and connection. The switch reference includes both pin-pair groups, and formed resistor/LDR leads use round geometry without changing their electrical contact positions.
+
+The public assembly page shows only the selected component in 3D beside its matched 2D reference. The sixth-stage workshop joins unloaded-servo preparation, twenty mechanical fittings and twenty-four electrical fittings. Mobile fitting controls sit over the viewer so the animation stays visible. Moving-part labels update after actual fitting geometry in the same render frame. Leaving a stage or reloading retains the exact paused fitting position. Sources restore off; guarded review cannot undo mechanics after wiring has started. Reset cannot recover an obsolete child checkpoint.
+
+Program & test explicitly presents a prepared coding example, separate from the student's workshop. It explains Arduino C++, IDE steps, the centre sketch, the scanning sketch, D9, INPUT_PULLUP and115200 diagnostics. Both local sketch downloads are checked. Practice uses its own versioned storage key. The narrated Finished demo uses the actual controller and detailed workbench, including five sweeps with results40°,−40°,−40°,−40°,20°, motor-power loss, lifted reference and repaired path. Its seventeen captions and hands-on inputs leave saved learner assembly untouched.
+
+Release verification:
+
+- All42 focused tests and full application TypeScript pass. [Tests](evidence/horizon-release-tests.txt).
+- All ten reference files have distinct contents and1920×1440 dimensions; actual owner picking/highlighting and complete visible-owner metadata pass. [Reference rendering](evidence/horizon-matched-reference-render.txt).
+- Round-lead refinements retain all22 paired spring contacts, servo contact faces and open wire entries. [Contact regression](evidence/horizon-reference-contact-regression.txt).
+- Native1300px/390px continuous flow passes unloaded reference, all44 fittings,132 sampled camera bounds per width, thirteen scan positions, guarded chapter review and reset. This run includes the final same-frame moving-label correction. [Full assembly](evidence/horizon-release-full-assembly-native.txt).
+- Compiled public six-stage checks pass on both widths: ten matched component views, actual surface picking and labels, real sketch files, fresh recorded programming practice, full working demo, isolated storage and exact in-flight stage-return/reload/resume. [Compiled routes](evidence/horizon-release-compiled-six-stage.txt).
+- Production build passes; existing large-chunk advisory remains. [Build](evidence/horizon-release-production-build.txt). A fresh compiled publication audit after the label correction verifies111 workshops in the unchanged150-project cohort, both filters, the unpublished Phase2 exclusion and the next guide's five-stage-only status. [Publication audit](evidence/horizon-release-publication-native.txt).
+- All native verifiers reported browser closure and normal exit0. Existing repository `dist` was not changed; release verification used a temporary build outside the repository.
+
+Visual evidence: [desktop demo](evidence/horizon-public-demo-desktop.png), [phone demo](evidence/horizon-public-demo-phone.png), [desktop selected component](evidence/horizon-public-assembly-desktop.png), [phone selected component](evidence/horizon-public-assembly-phone.png).
+
+Teaching limits remain explicit: authored dimensions/reference revision, nominal visual motion and optical model, no upload to physical hardware and no simulated solar-panel power generation. Panel output pads remain unused and insulated. Earlier private-development statements above describe historical checkpoints and are superseded by this release section.

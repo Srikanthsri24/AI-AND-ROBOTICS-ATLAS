@@ -1,0 +1,5 @@
+Rendered22 paired spring captures, three servo metal contact faces and three open cable entries PASS 1300
+Actual first support fitting surface / label PASS 1300
+Rendered22 paired spring captures, three servo metal contact faces and three open cable entries PASS 390
+Actual first support fitting surface / label PASS 390
+Horizon contacts native browser closed

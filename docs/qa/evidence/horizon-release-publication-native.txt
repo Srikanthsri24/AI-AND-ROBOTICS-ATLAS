@@ -1,0 +1,3 @@
+Compiled frozen150 /111 workshops / filters / held Phase2 and unfinished workshop exclusion PASS 1300
+Compiled frozen150 /111 workshops / filters / held Phase2 and unfinished workshop exclusion PASS 390
+Horizon publication browser closed
