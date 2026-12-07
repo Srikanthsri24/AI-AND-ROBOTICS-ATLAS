@@ -1,0 +1,11 @@
+Actual rendered pickup PASS 1300 {
+  phase: 'lift',
+  grabs: 1,
+  z: -93.61009411764678,
+  lift: 86.27792,
+  jaw: 110,
+  blocked: 0
+}
+High-resolution matched working-rover cover captured
+Cover-only capture complete; placement regression is not run in this mode
+Motion operation native browser closed

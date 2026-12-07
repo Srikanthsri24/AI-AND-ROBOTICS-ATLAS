@@ -1,0 +1,2 @@
+Matched actual kit render PASS 16 targets 2 16534 ["motion-guide-foam","motion-guide-target"]
+Motion guide render browser closed

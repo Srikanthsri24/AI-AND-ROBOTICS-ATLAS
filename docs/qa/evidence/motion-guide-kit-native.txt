@@ -1,0 +1,41 @@
+Actual kit triangle / highlight / role description / focused inspection PASS 1300 0 motion-uno-pcb
+Actual kit triangle / highlight / role description / focused inspection PASS 1300 1 motion-pad-imu-pcb
+Actual kit triangle / highlight / role description / focused inspection PASS 1300 2 motion-pad-enable
+Actual kit triangle / highlight / role description / focused inspection PASS 1300 3 motion-sonar-mast
+Actual kit triangle / highlight / role description / focused inspection PASS 1300 4 motion-driver-pcb
+Actual kit triangle / highlight / role description / focused inspection PASS 1300 5 motion-left-wheel
+Actual kit triangle / highlight / role description / focused inspection PASS 1300 6 motion-rover-deck
+Actual kit triangle / highlight / role description / focused inspection PASS 1300 7 motion-lift-servo-case
+Actual kit triangle / highlight / role description / focused inspection PASS 1300 8 motion-lift-base
+Actual kit triangle / highlight / role description / focused inspection PASS 1300 9 motion-servo-supply-case
+Actual kit triangle / highlight / role description / focused inspection PASS 1300 10 motion-wheel-battery-holder
+Actual kit triangle / highlight / role description / focused inspection PASS 1300 11 motion-breadboard
+Actual kit triangle / highlight / role description / focused inspection PASS 1300 12 motion-usb-bank-case
+Actual kit triangle / highlight / role description / focused inspection PASS 1300 13 motion-wheel-feed-return-wire
+Actual kit triangle / highlight / role description / focused inspection PASS 1300 14 motion-pad-card
+Actual kit triangle / highlight / role description / focused inspection PASS 1300 15 motion-grip-palm
+Actual kit triangle / highlight / role description / focused inspection PASS 1300 16 motion-guide-foam
+Actual kit triangle / highlight / role description / focused inspection PASS 1300 17 motion-tether-rover-frame
+Actual kit triangle / highlight / role description / focused inspection PASS 1300 18 motion-wheel-battery-mount-0
+Actual kit triangle / highlight / role description / focused inspection PASS 390 0 motion-uno-pcb
+Actual kit triangle / highlight / role description / focused inspection PASS 390 1 motion-pad-imu-pcb
+Actual kit triangle / highlight / role description / focused inspection PASS 390 2 motion-pad-enable
+Actual kit triangle / highlight / role description / focused inspection PASS 390 3 motion-sonar-mast
+Actual kit triangle / highlight / role description / focused inspection PASS 390 4 motion-driver-pcb
+Actual kit triangle / highlight / role description / focused inspection PASS 390 5 motion-left-wheel
+Actual kit triangle / highlight / role description / focused inspection PASS 390 6 motion-rover-deck
+Actual kit triangle / highlight / role description / focused inspection PASS 390 7 motion-lift-servo-case
+Actual kit triangle / highlight / role description / focused inspection PASS 390 8 motion-lift-base
+Actual kit triangle / highlight / role description / focused inspection PASS 390 9 motion-servo-supply-case
+Actual kit triangle / highlight / role description / focused inspection PASS 390 10 motion-wheel-battery-holder
+Actual kit triangle / highlight / role description / focused inspection PASS 390 11 motion-breadboard
+Actual kit triangle / highlight / role description / focused inspection PASS 390 12 motion-usb-bank-case
+Actual kit triangle / highlight / role description / focused inspection PASS 390 13 motion-wheel-feed-return-wire
+Actual kit triangle / highlight / role description / focused inspection PASS 390 14 motion-pad-card
+Actual kit triangle / highlight / role description / focused inspection PASS 390 15 motion-grip-palm
+Actual kit triangle / highlight / role description / focused inspection PASS 390 16 motion-guide-foam
+Actual kit triangle / highlight / role description / focused inspection PASS 390 17 motion-tether-rover-frame
+Actual kit triangle / highlight / role description / focused inspection PASS 390 18 motion-wheel-battery-mount-0
+Matched overview cover / actual finished demo / sixth-stage workshop navigation PASS
+Private guided components / 19 loaded unique renders / custom ready control / ten-step actual model assembly PASS
+Motion guide kit native browser closed

@@ -1,0 +1,4 @@
+Full application: bundled Node node_modules/typescript/bin/tsc -b
+Result: exit 0, session 21048, no diagnostics.
+Focused component view: strict ES2022/bundler/react-jsx TypeScript check of src/modules/MotionGuidePartView.tsx, with vite/client types.
+Result: exit 0, session 63567, no diagnostics.
