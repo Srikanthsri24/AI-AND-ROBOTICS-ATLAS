@@ -3629,3 +3629,12 @@ Added five ordered experiments with actual source/session/counter evidence: fres
 All50 focused tests and final full TypeScript pass. Complete desktop/phone learning journeys record all five actual results, export/recover CSV/history and clear evidence after undo. Separate recovered-result visual checks and a direct SIM800L surface focus/highlight/label check pass; all native browsers close cleanly. Exact coverage and evidence: `docs/qa/gps-gsm-workshop.md`.
 
 Continue matched guide component references, selected-component Assembly views, narrated full demo and public/production release verification. Directory67 stays unregistered as a workshop. Count remains **111/150 verified,39 Phase1 pending**, then **61 Phase2 pending** toward all211 guides. The full goal remains active.
+
+
+## GPS/GSM matched public component and Assembly references — 7 December 2026
+
+The tracker’s eight BOM groups now have distinct1920×1440 references rendered from their actual detailed workshop geometry, plus a matching prepared-circuit cover. The existing public Components, Assembly and overview pages use them. Selected-component3D views isolate the actual group and provide direct material highlighting, surface labels/leaders, purpose, wiring and reset. Local source/adaptation notes preserve Arduino/Adafruit attribution and identify authored geometry.
+
+Three kit tests, full TypeScript, native render/isolation checks and complete public development/compiled-production journeys pass on desktop and phone. All eight public Assembly selections pass in both builds at both widths; images, source notes, ready toggles, return routing and111/150 inventory are verified. QA evidence and exact coverage are in `docs/qa/gps-gsm-workshop.md`. Repository `dist` remains unchanged.
+
+Next finish the actual source-driven narrated demo, then public programming/sixth-workshop integration and full release/recovery verification before registering workshop112. Directory67 remains a five-stage public guide with its sixth workshop private. Counts remain **111/150 workshops,39 Phase1 pending**, then **61 Phase2 guides pending**. The full211-guide goal remains active.

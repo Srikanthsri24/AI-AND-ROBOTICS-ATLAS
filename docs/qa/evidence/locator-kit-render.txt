@@ -1,0 +1,10 @@
+Unique1920x1440 matched reference / complete metadata / all geometry in frame / actual surface and material PASS mega 141 b9a2e41bdb3d315fd6fd96411bbc603bcbe514180385db45954b6302ee40ac7b
+Unique1920x1440 matched reference / complete metadata / all geometry in frame / actual surface and material PASS gps 27 0cdb6e6d48c450f542ad5fd4a4bfb1600dcf9c6cded38bbbab86f440f4dfc4dd
+Unique1920x1440 matched reference / complete metadata / all geometry in frame / actual surface and material PASS modem 28 422fa27056cea104598c3bf6bbd9c989876e29957c68b0e25fc8b201b31fe21e
+Unique1920x1440 matched reference / complete metadata / all geometry in frame / actual surface and material PASS battery 3 57f3db88d6b31a9cf2ca4f6dc19645f4ef758a93d1a28e7121d8c542e06afab0
+Unique1920x1440 matched reference / complete metadata / all geometry in frame / actual surface and material PASS switch 5 42fe98f363385d01301f4203caa73d7e8e9dec9739e20a32b993e4d70637363c
+Unique1920x1440 matched reference / complete metadata / all geometry in frame / actual surface and material PASS breadboard 7 5bb3dc70fa142c782e012bbf930098e8769517a4bff0a361d7cbbf958eeb6000
+Unique1920x1440 matched reference / complete metadata / all geometry in frame / actual surface and material PASS usb 7 243fc1151ac2c147b10c411c23592bf596afa19fdb7aac48ef6011274bc70967
+Unique1920x1440 matched reference / complete metadata / all geometry in frame / actual surface and material PASS bank 1 d76cdc5b21450ba1074594ec8e53bdd3485b58379a61604be955698c6f4101c0
+Unique1920x1440 matched reference / complete metadata / all geometry in frame / actual surface and material PASS cover 287 2f49b26bcf98179c075cdbb50e107ca7de076545cdf0e9829ea2fe34bdccc681
+Locator kit render browser closed

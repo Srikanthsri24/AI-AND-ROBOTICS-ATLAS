@@ -1,0 +1,23 @@
+Public eight matched component cards / ready toggle / local source notes PASS production 1300
+Public prepared cover and five-stage availability gate PASS production 1300
+Public BOM / same selected model and1920px reference / actual material + surface label / explanatory wiring / reset PASS production 1300 mega
+Public BOM / same selected model and1920px reference / actual material + surface label / explanatory wiring / reset PASS production 1300 gps
+Public BOM / same selected model and1920px reference / actual material + surface label / explanatory wiring / reset PASS production 1300 modem
+Public BOM / same selected model and1920px reference / actual material + surface label / explanatory wiring / reset PASS production 1300 battery
+Public BOM / same selected model and1920px reference / actual material + surface label / explanatory wiring / reset PASS production 1300 switch
+Public BOM / same selected model and1920px reference / actual material + surface label / explanatory wiring / reset PASS production 1300 breadboard
+Public BOM / same selected model and1920px reference / actual material + surface label / explanatory wiring / reset PASS production 1300 usb
+Public BOM / same selected model and1920px reference / actual material + surface label / explanatory wiring / reset PASS production 1300 bank
+Public ready control / local attribution / cover /5 stage gate / return /111 of150 inventory / no page errors PASS production 1300
+Public eight matched component cards / ready toggle / local source notes PASS production 390
+Public prepared cover and five-stage availability gate PASS production 390
+Public BOM / same selected model and1920px reference / actual material + surface label / explanatory wiring / reset PASS production 390 mega
+Public BOM / same selected model and1920px reference / actual material + surface label / explanatory wiring / reset PASS production 390 gps
+Public BOM / same selected model and1920px reference / actual material + surface label / explanatory wiring / reset PASS production 390 modem
+Public BOM / same selected model and1920px reference / actual material + surface label / explanatory wiring / reset PASS production 390 battery
+Public BOM / same selected model and1920px reference / actual material + surface label / explanatory wiring / reset PASS production 390 switch
+Public BOM / same selected model and1920px reference / actual material + surface label / explanatory wiring / reset PASS production 390 breadboard
+Public BOM / same selected model and1920px reference / actual material + surface label / explanatory wiring / reset PASS production 390 usb
+Public BOM / same selected model and1920px reference / actual material + surface label / explanatory wiring / reset PASS production 390 bank
+Public ready control / local attribution / cover /5 stage gate / return /111 of150 inventory / no page errors PASS production 390
+Locator public guide browser closed production

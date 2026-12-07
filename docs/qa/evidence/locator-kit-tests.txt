@@ -1,0 +1,11 @@
+✔ all eight BOM groups map to their own reference and actual selectable workshop part (2.164354ms)
+✔ component views isolate distinct actual parts and never include a tray or unrelated board (1.248844ms)
+✔ eight distinct high-resolution references and the cover are committed as usable PNG assets (8.682264ms)
+ℹ tests 3
+ℹ suites 0
+ℹ pass 3
+ℹ fail 0
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 765.283859
