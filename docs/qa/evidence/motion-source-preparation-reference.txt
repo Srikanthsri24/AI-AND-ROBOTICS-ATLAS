@@ -1,0 +1,4 @@
+Real cell playback / actual selection / paused cell and spring geometry after return PASS
+Real cell playback / actual selection / paused cell and spring geometry after reload PASS
+Remaining source actions played / completed-state views / source shadows PASS
+Motion source reference native browser closed

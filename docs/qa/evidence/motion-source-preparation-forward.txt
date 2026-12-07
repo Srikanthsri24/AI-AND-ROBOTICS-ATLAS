@@ -1,0 +1,7 @@
+Real last-action completion / inline forward link PASS frame → pad-build
+Real last-action completion / inline forward link PASS pad-build → core-build
+Real last-action completion / inline forward link PASS core-build → routing
+Real last-action completion / inline forward link PASS routing → source-prep
+Real last-action completion / inline forward link PASS source-prep → mounting
+Real last-action completion / inline forward link PASS mounting → motors
+Motion workshop forward native browser closed

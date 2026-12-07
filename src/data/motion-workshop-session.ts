@@ -3,6 +3,7 @@ export const motionWorkshopChapters=[
  {id:'pad-build',title:'Build the handheld pad',count:17},
  {id:'core-build',title:'Build the lift and jaws',count:36},
  {id:'routing',title:'Route cords and returns',count:13},
+ {id:'source-prep',title:'Prepare the power sources',count:7},
  {id:'mounting',title:'Mount the hardware',count:20},
  {id:'motors',title:'Motor output leads',count:4},
  {id:'wheel-power',title:'Wheel power',count:2},
