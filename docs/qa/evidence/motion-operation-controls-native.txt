@@ -1,0 +1,11 @@
+Actual click / highlight / description PASS 1300 motion-pad-imu-U1
+Actual click / highlight / description PASS 1300 motion-grip-pad-left
+Actual click / highlight / description PASS 1300 motion-lift-links
+Actual click / highlight / description PASS 1300 motion-sonar-wire-echo-wire
+Manual calibration / real drive / release stop / reset PASS 1300
+Actual click / highlight / description PASS 390 motion-pad-imu-U1
+Actual click / highlight / description PASS 390 motion-grip-pad-left
+Actual click / highlight / description PASS 390 motion-lift-links
+Actual click / highlight / description PASS 390 motion-sonar-wire-echo-wire
+Manual calibration / real drive / release stop / reset PASS 390
+Motion operation controls native browser closed

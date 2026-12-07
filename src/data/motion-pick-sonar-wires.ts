@@ -1,6 +1,6 @@
 import {Curve,CurvePath,CubicBezierCurve3,LineCurve3,Quaternion,Vector3} from 'three';
 import {motionUnoPin,motionBreadboardHole} from './motion-pick-rover-layout';
-import {motionSonarPin} from './motion-pick-sonar';
+import {motionSonar,motionSonarPin} from './motion-pick-sonar';
 import type {MotionControlPort} from './motion-pick-driver-controls';
 const uno=(name:string):MotionControlPort=>({kind:'uno',name:'Uno '+name,point:new Vector3(...motionUnoPin(name)),owner:'motion-uno-socket-'+name});
 const mini=(net:'ground'|'5v',row:number):MotionControlPort=>({kind:'mini',name:(net==='ground'?'Reference GND':'Logic 5V')+' · hole '+(row+1),point:new Vector3(...motionBreadboardHole(net==='ground'?16:0,net==='ground'?1:-1,row)),owner:'motion-logic-'+net+'-strip',strip:net,row});
@@ -11,7 +11,7 @@ export const motionSonarLinks=[
  {id:'echo',pin:'ECHO',from:uno('A1'),color:'#5a8eb7',lane:84,sourceHeight:82,corridor:95,why:'Carries the echo pulse to Uno A1. The retained sketch times this input with a 12000 µs timeout. A missing echo blocks forward travel rather than granting clearance.'},
  {id:'trigger',pin:'TRIG',from:uno('A0'),color:'#bd9653',lane:88,sourceHeight:89,corridor:95,why:'Carries the 10 µs trigger request from Uno A0. This analog-labeled socket is used as a digital output in the retained program. It does not measure distance by itself.'},
  {id:'vcc',pin:'VCC',from:mini('5v',2),color:'#c76b60',lane:92,sourceHeight:84,corridor:88,why:'Powers the sonar from the Uno logic 5V strip. This is separate from wheel VM and the regulated servo source. Fit it after the reference and signal leads, with all sources still off.'},
-].map((l,index)=>({...l,index,destination:new Vector3(...motionSonarPin(l.pin)),owner:'motion-sonar-'+l.id,dropX:48-index*4,bottom:70+index*2,top:128+index*4}));
+].map((l,index)=>({...l,index,destination:new Vector3(...motionSonarPin(l.pin)),owner:'motion-sonar-'+l.id,dropX:48-index*4,bottom:70+index*2,top:motionSonar.centre[1]-12+index*4}));
 export const motionSonarWireSamples=[0,.15,.30,.45,.50,.55,.70,.85,1] as const;
 const K=.5522847498307936,ease=(n:number)=>{const t=Math.max(0,Math.min(1,n));return t*t*(3-2*t);};
 class Bow extends Curve<Vector3>{constructor(readonly a:Vector3,readonly b:Vector3,readonly sag:number){super();this.arcLengthDivisions=512;}getPoint(t:number,target=new Vector3()){target.copy(this.a).lerp(this.b,t);target.y-=16*this.sag*t*t*(1-t)*(1-t);return target;}}

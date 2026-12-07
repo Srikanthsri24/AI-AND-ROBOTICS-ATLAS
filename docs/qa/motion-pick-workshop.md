@@ -183,3 +183,29 @@ Views: [fitted desktop](evidence/motion-servo-harness-desktop.png), [fitted phon
 Next integration must preserve the full project behavior, not publish this wiring study as a workshop. Add tether strain relief and complete mechanical assembly staging; connect actual USB insertion/power to the retained startup/calibration runtime; drive the modeled wheels and mechanism from its outputs; implement foam contact, carry and placement; dress the wiring and complete matching guide/component images, narration and production/back routing. The current pad tether assumes a stationary rover frame: moving the rover must keep the held pad in world space and update the tether endpoints/length. Choose the foam geometry against the actual pad reach, and verify sonar clearance above the carried payload; neither pickup reach nor self-occlusion is proven by this harness study.
 
 No workshop is registered here. Phase1 remains 112/150 complete with 38 pending; Phase2 remains 61 unpublished/pending. Total 99 remain and the full 211-guide goal stays active.
+
+
+## Integrated operation checkpoint · 2026-12-07
+
+Private preview: `http://127.0.0.1:5190/scripts/fixtures/motion-pick-operation.html`. This composes the previously checked hardware into a complete input-driven driving, pickup, lift, reverse and placement scene. It does not register directory-75 as a completed workshop.
+
+The retained program adapter now supplies an optional callback at each actual output-write timestamp. Scene dynamics integrate the prior outputs up to that timestamp, then apply the new request. Wheel direction/PWM, Enable/mode interlock, 24-sample startup, separate actuator sources, real USB mating continuity and the latched bus-fault behavior remain in charge. Authored wheel/servo rates, gravity, soft-foam compression and settling are teaching approximations, not force/current simulation.
+
+Pickup requires both actual jaw-pad OBBs to touch the foam while closing. Capturing retains the block's world pose relative to the carrier; it does not teleport into the jaws. Opening releases it to settle onto the bench. The narrated sequence operates only the same pad/power/USB inputs available manually. Final completion waits for level inputs, Enable released and zero wheel outputs.
+
+The pad remains world-held while the rover moves. Its six source plugs follow the moving sockets, their far ends remain on the pad, and each lead retains its prepared length. Warm curve solving preserves the earlier fitting phase descriptions. A geometric cable-reach/bench constraint limits virtual travel; this is explicitly not a firmware safety feature.
+
+A nine-ray sonar face approximation exposed partial payload occlusion with the previous 140 mm mast. The shared module centre is now 160 mm, with its uprights, crossbar, mounting contacts and four lead loops following that change. All nine checked face rays remain clear of the carried block through the guided sequence. The broad target behind the low foam block provides the approach echo.
+
+Validation:
+
+- [72 focused tests](evidence/motion-operation-tests.txt) pass, including timed outputs, actual USB gating, source separation, mode/fault interlocks, non-contact rejection, pickup/placement, safe final input and moving-tether continuity. Full application TypeScript check exits 0.
+- [Native desktop and phone demonstration](evidence/motion-operation-desktop-phone-native.txt) passes at 1300 and 390 pixels: rendered pickup, reverse and placement, retained fitted tether, one grasp/one placement, no payload obstruction of the checked sonar face rays, safe final outputs, reset and no horizontal overflow/page errors. This run precedes the later overview-camera/replay-caption refinement; behavior was unchanged.
+- [Final native interaction check](evidence/motion-operation-controls-native.txt) verifies actual triangle clicks on the MPU sensor, gripping surface, lift links and echo wire at both widths, their actual purple material highlights and matching explanations. It also checks manual USB connection/calibration, real wheel motion, Enable-release stop, return to the guided sequence and reset. The revised overview faces the car with the target behind it; a dedicated Rover close-up control is available.
+- [Fitted servo-harness regression](evidence/motion-raised-sonar-servo-regression.txt) retains all 354 owners, the 24 required mating contacts and no unexpected fitted harness intersections after the mast change.
+- [Raised sonar contact regression](evidence/motion-raised-sonar-contacts.txt) verifies all four fitted sonar leads against the actual scene: source springs and both destination contacts remain mated, without unexpected intersections. This is a fitted-pose regression; intermediate fitting configurations were not rerun after raising the mast.
+- Each native job ran sequentially and explicitly closed its browser. Views: [desktop rover](evidence/motion-operation-rover-desktop.png), [phone rover](evidence/motion-operation-rover-phone.png), [actual pickup detail](evidence/motion-operation-pickup-desktop.png).
+
+Reproduce with `scripts/inspect-motion-pick-operation.cjs` and `scripts/inspect-motion-pick-operation-controls.cjs`. The fitted regressions use `MOTION_SERVO_STATIC=1` with the existing servo-harness inspector and `MOTION_SONAR_STATIC=1` with the sonar-wiring inspector. Use the bundled Node runtime and run GPU jobs sequentially.
+
+Still pending for this guide: tether strain relief, full mechanical assembly staging, tidy final wire dressing, matching component/guide imagery, the production workshop route and student/back-navigation verification. The current authored geometry is an integration preview, not a claim of video-level photorealism. Phase 1 remains **112/150** registered, **38** pending; Phase 2 remains **61** unpublished/pending. **99** guides/workshops remain toward the full 211-guide goal.

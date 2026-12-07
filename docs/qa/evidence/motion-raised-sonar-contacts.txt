@@ -1,0 +1,5 @@
+Fitted sonar lead actual geometry {"index":0,"id":"ground","unexpected":[],"contacts":["source:rim","source:spring--1","source:spring-1","destination:-1","destination:1"]}
+Fitted sonar lead actual geometry {"index":1,"id":"echo","unexpected":[],"contacts":["source:spring--1","source:spring-1","destination:-1","destination:1"]}
+Fitted sonar lead actual geometry {"index":2,"id":"trigger","unexpected":[],"contacts":["source:spring--1","source:spring-1","destination:-1","destination:1"]}
+Fitted sonar lead actual geometry {"index":3,"id":"vcc","unexpected":[],"contacts":["source:rim","source:spring--1","source:spring-1","destination:-1","destination:1"]}
+Motion sonar wires native browser closed

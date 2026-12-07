@@ -18,13 +18,14 @@ export class MotionPickRuntime {
   /** Supply the scene inputs at each source-loop start, not once per frame.
    * A hidden tab should pause its scene clock instead of dropping source loops.
    * Returned events are new writes only; state retains the last applied result. */
-  advance(toUs:number,inputAt:(startUs:number,state:MotionPickController)=>MotionPickInput):MotionPickFrame[]{
+  advance(toUs:number,inputAt:(startUs:number,state:MotionPickController)=>MotionPickInput,onWrite?:(frame:MotionPickFrame)=>void):MotionPickFrame[]{
     if(!Number.isSafeInteger(toUs)||toUs<this.lastAdvanceUs)throw new RangeError('Advance the workshop clock monotonically');
     const events:MotionPickFrame[]=[];
     while(true){
       if(this.pending){
         if(this.pending.atUs>toUs)break;
         this.state=this.pending.state;
+        onWrite?.(this.pending);
         events.push(this.pending);
         this.pending=null;
       }

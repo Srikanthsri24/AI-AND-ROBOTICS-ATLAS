@@ -6,6 +6,8 @@ import type {MotionRaw} from './motion-pick-controller';
 
 export const motionPadAt=new Vector3(-300,80,110);
 export {motionPadWireFeeds,motionPadRotation};
+export type MotionTetherRover={x:number;z:number;yaw:number};
+export const motionTetherOrigin:MotionTetherRover={x:0,z:0,yaw:0};
 const Y=new Vector3(0,1,0),down=new Quaternion().setFromAxisAngle(new Vector3(1,0,0),Math.PI);
 export function motionPadWorld(local:Vector3,raw:MotionRaw=[0,0,16384]){return local.clone().applyQuaternion(motionPadRotation(raw)).add(motionPadAt);}
 const pin=(name:'VIN'|'GND'|'SDA'|'SCL')=>new Vector3(...mpuPin(name)).add(new Vector3(...motionPadBoardAt));
@@ -22,30 +24,34 @@ export const motionPadTetherLinks=[
 const ease=(x:number)=>{const t=Math.max(0,Math.min(1,x));return t*t*(3-2*t);};
 /** Smooth lead ends with explicit vertical exits. The middle service bow pays
  * out to preserve prepared length as either connector or the handheld pad moves. */
-function route(start:Vector3,end:Vector3,index:number,height:number,rear:number,bow:number,direction:Vector3,padZ:Vector3,padX:Vector3){
+function route(start:Vector3,end:Vector3,index:number,height:number,rear:number,bow:number,direction:Vector3,padZ:Vector3,padX:Vector3,rover:MotionTetherRover=motionTetherOrigin){
  const path=new CurvePath<Vector3>(),left=-135-index*3,lane=220+[2,3,4,0,5,1][index]*6,floor=3+index*1.8;
- const a=start.clone().addScaledVector(Y,3),b=new Vector3(start.x+(index===0?10:index===5?-10:0),index===0||index===5?78:height,start.z),rise=new Vector3(b.x,height,b.z),c=new Vector3(left,height,lane),d=new Vector3(left,floor+10,lane),e=new Vector3(left-16,floor,260+bow),g=new Vector3(end.x,floor,260+bow),j=end.clone().addScaledVector(direction,14).addScaledVector(padX,[-10,10,30,-50,50,-30][index]-motionPadTetherLinks[index].target.x).addScaledVector(padZ,(motionPadTetherLinks[index].kind==='female'?55:index===3?40:44)-motionPadTetherLinks[index].target.z),h=new Vector3(j.x,floor,330+index*4),f=end.clone().addScaledVector(direction,10);
- path.add(new LineCurve3(start,a));
- path.add(new CubicBezierCurve3(a,a.clone().addScaledVector(Y,2),b.clone().add(new Vector3(index===5?4:-4,0,0)),b));
- if(rise.distanceTo(b)>1e-8)path.add(new CubicBezierCurve3(b,b.clone().add(new Vector3(index===5?-1.5:1.5,0,0)),rise.clone().add(new Vector3(index===5?-1.5:1.5,-5,0)),rise));
- path.add(new CubicBezierCurve3(rise,new Vector3(rise.x,height,lane),new Vector3(left+15,height,lane),c));
- path.add(new CubicBezierCurve3(c,c.clone().add(new Vector3(-5,-5,0)),d.clone().add(new Vector3(0,10,0)),d));
- path.add(new CubicBezierCurve3(d,d.clone().add(new Vector3(0,-10,10)),e.clone().add(new Vector3(8,0,0)),e));
- path.add(new CubicBezierCurve3(e,e.clone().add(new Vector3(-8,0,0)),g.clone().add(new Vector3(0,0,12)),g));
+ const localStart=start.clone().sub(new Vector3(rover.x,0,rover.z)).applyAxisAngle(Y,-rover.yaw),a=localStart.clone().addScaledVector(Y,3),b=new Vector3(localStart.x+(index===0?10:index===5?-10:0),index===0||index===5?78:height,localStart.z),rise=new Vector3(b.x,height,b.z),c=new Vector3(left,height,lane),d=new Vector3(left,floor+10,lane),e=new Vector3(left-16,floor,260+bow),g=new Vector3(end.x,floor,260+bow),j=end.clone().addScaledVector(direction,14).addScaledVector(padX,[-10,10,30,-50,50,-30][index]-motionPadTetherLinks[index].target.x).addScaledVector(padZ,(motionPadTetherLinks[index].kind==='female'?55:index===3?40:44)-motionPadTetherLinks[index].target.z),h=new Vector3(j.x,floor,330+index*4),f=end.clone().addScaledVector(direction,10);
+ const T=(p:Vector3)=>p.clone().applyAxisAngle(Y,rover.yaw).add(new Vector3(rover.x,0,rover.z)),D=(p:Vector3)=>p.clone().applyAxisAngle(Y,rover.yaw);
+ path.add(new LineCurve3(start,T(a)));
+ path.add(new CubicBezierCurve3(T(a),T(a.clone().addScaledVector(Y,2)),T(b.clone().add(new Vector3(index===5?4:-4,0,0))),T(b)));
+ if(rise.distanceTo(b)>1e-8)path.add(new CubicBezierCurve3(T(b),T(b.clone().add(new Vector3(index===5?-1.5:1.5,0,0))),T(rise.clone().add(new Vector3(index===5?-1.5:1.5,-5,0))),T(rise)));
+ path.add(new CubicBezierCurve3(T(rise),T(new Vector3(rise.x,height,lane)),T(new Vector3(left+15,height,lane)),T(c)));
+ path.add(new CubicBezierCurve3(T(c),T(c.clone().add(new Vector3(-5,-5,0))),T(d.clone().add(new Vector3(0,10,0))),T(d)));
+ path.add(new CubicBezierCurve3(T(d),T(d.clone().add(new Vector3(0,-10,10))),T(e.clone().add(new Vector3(8,0,0))),T(e)));
+ const movingE=T(e);path.add(new CubicBezierCurve3(movingE,movingE.clone().add(D(new Vector3(-8,0,0))),g.clone().add(new Vector3(0,0,12)),g));
  path.add(new CubicBezierCurve3(g,g.clone().add(new Vector3(0,0,-12)),h.clone().add(new Vector3(0,0,12)),h));
  path.add(new CubicBezierCurve3(h,h.clone().addScaledVector(Y,6).addScaledVector(padZ,Math.max(0,-6*padZ.y)),j.clone().addScaledVector(Y,-6).addScaledVector(padZ,Math.max(0,6*padZ.y)),j));
- path.add(new CubicBezierCurve3(j,j.clone().addScaledVector(direction,4).addScaledVector(padZ,-8),f.clone().addScaledVector(direction,4),f));
- path.add(new LineCurve3(f,end));
+ path.add(new CubicBezierCurve3(j,j.clone().addScaledVector(direction,4).addScaledVector(padZ,-8),f.clone().addScaledVector(direction,4),f));path.add(new LineCurve3(f,end));
  path.curves.forEach(c=>c.arcLengthDivisions=128);return path;
 }
-function endpoints(index:number,p:number,raw:MotionRaw){const l=motionPadTetherLinks[index],sourceWithdrawal=10*(1-ease(p/.45)),destinationWithdrawal=10*(1-ease((p-.55)/.45)),rotation=motionPadRotation(raw),female=l.kind==='female';
- const source=l.from.point.clone().addScaledVector(Y,.001+sourceWithdrawal),local=l.target.clone().addScaledVector(Y,female?-2.75+destinationWithdrawal:-destinationWithdrawal),destination=motionPadWorld(local,raw),out=Y.clone().multiplyScalar(female?1:-1).applyQuaternion(rotation),start=source.clone().addScaledVector(Y,8.05),end=destination.clone().addScaledVector(out,female?8.05:3);
- return {source,destination,start,end,rotation:female?rotation:rotation.clone().multiply(down),out,sourceWithdrawal,destinationWithdrawal,padZ:new Vector3(0,0,1).applyQuaternion(rotation),padX:new Vector3(1,0,0).applyQuaternion(rotation)};}
+function endpoints(index:number,p:number,raw:MotionRaw,rover:MotionTetherRover=motionTetherOrigin){const l=motionPadTetherLinks[index],sourceWithdrawal=10*(1-ease(p/.45)),destinationWithdrawal=10*(1-ease((p-.55)/.45)),rotation=motionPadRotation(raw),female=l.kind==='female';
+ const source=l.from.point.clone().addScaledVector(Y,.001+sourceWithdrawal).applyAxisAngle(Y,rover.yaw).add(new Vector3(rover.x,0,rover.z)),local=l.target.clone().addScaledVector(Y,female?-2.75+destinationWithdrawal:-destinationWithdrawal),destination=motionPadWorld(local,raw),out=Y.clone().multiplyScalar(female?1:-1).applyQuaternion(rotation),start=source.clone().addScaledVector(Y,8.05),end=destination.clone().addScaledVector(out,female?8.05:3);
+ return {source,sourceRotation:new Quaternion().setFromAxisAngle(Y,rover.yaw),destination,start,end,rotation:female?rotation:rotation.clone().multiply(down),out,sourceWithdrawal,destinationWithdrawal,padZ:new Vector3(0,0,1).applyQuaternion(rotation),padX:new Vector3(1,0,0).applyQuaternion(rotation)};}
 const lengths=motionPadTetherLinks.map((l,i)=>{const p=endpoints(i,1,[0,0,16384]);return route(p.start,p.end,i,l.height,l.rear,30,p.out,p.padZ,p.padX).getLength()+140;});
-export function motionPadTetherPose(index:number,progress:number,raw:MotionRaw=[0,0,16384]){if(!motionPadTetherLinks[index]||!Number.isFinite(progress)||progress<0||progress>1)throw RangeError('Unknown tether lead or fitting progress');const l=motionPadTetherLinks[index],p=endpoints(index,progress,raw);let low=0,high=240;
- if(route(p.start,p.end,index,l.height,l.rear,low,p.out,p.padZ,p.padX).getLength()>lengths[index])throw RangeError('Pad moved beyond the prepared tether reach');
- for(let n=0;n<28;n++){const mid=(low+high)/2;if(route(p.start,p.end,index,l.height,l.rear,mid,p.out,p.padZ,p.padX).getLength()<lengths[index])low=mid;else high=mid;}
- return {...p,curve:route(p.start,p.end,index,l.height,l.rear,(low+high)/2,p.out,p.padZ,p.padX),preparedLength:lengths[index],phase:progress===1?'Connected '+l.from.name+' → '+l.name:progress<.45?'Seat '+l.from.name:progress<.55?'Check the first end':l.kind==='female'?'Seat '+l.name:'Attach prepared '+l.name+' joint'};}
+export function motionPadTetherPose(index:number,progress:number,raw:MotionRaw=[0,0,16384],rover:MotionTetherRover=motionTetherOrigin,bowHint?:number){if(!motionPadTetherLinks[index]||!Number.isFinite(progress)||progress<0||progress>1||![rover.x,rover.z,rover.yaw].every(Number.isFinite))throw RangeError('Unknown tether lead, progress or rover pose');const l=motionPadTetherLinks[index],p=endpoints(index,progress,raw,rover),build=(bow:number)=>route(p.start,p.end,index,l.height,l.rear,bow,p.out,p.padZ,p.padX,rover),measure=(bow:number)=>build(bow).getLength();let low=0,high=240,bow=bowHint;
+ if(measure(low)>lengths[index]+.001||measure(high)<lengths[index]-.001)throw RangeError('Pad moved beyond the prepared tether reach');
+ if(bow!==undefined&&Number.isFinite(bow)&&bow>=low&&bow<=high){for(let n=0;n<6;n++){const error=measure(bow)-lengths[index];if(Math.abs(error)<.0005)return{...p,curve:build(bow),bow,preparedLength:lengths[index],phase:progress===1?'Connected '+l.from.name+' → '+l.name:progress<.45?'Seat '+l.from.name:progress<.55?'Check the first end':l.kind==='female'?'Seat '+l.name:'Attach prepared '+l.name+' joint'};const a=Math.max(0,bow-.05),b=Math.min(240,bow+.05),slope=(measure(b)-measure(a))/(b-a);if(Math.abs(slope)<.01)break;bow=Math.max(low,Math.min(high,bow-error/slope));}}
+ for(let n=0;n<28;n++){const mid=(low+high)/2;if(measure(mid)<lengths[index])low=mid;else high=mid;}bow=(low+high)/2;
+ return {...p,curve:build(bow),bow,preparedLength:lengths[index],phase:progress===1?'Connected '+l.from.name+' → '+l.name:progress<.45?'Seat '+l.from.name:progress<.55?'Check the first end':l.kind==='female'?'Seat '+l.name:'Attach prepared '+l.name+' joint'};}
+
+export function motionPadTetherCanReach(raw:MotionRaw,rover:MotionTetherRover){if(![rover.x,rover.z,rover.yaw].every(Number.isFinite))return false;return motionPadTetherLinks.every((l,i)=>{const p=endpoints(i,1,raw,rover),length=(bow:number)=>route(p.start,p.end,i,l.height,l.rear,bow,p.out,p.padZ,p.padX,rover).getLength();return length(0)<=lengths[i]+.001&&length(240)>=lengths[i]-.001;});}
+
 /** Both local grounds use the opposite X side from their D2/D3 leads. The
  * feed bores are real card holes; soldering is an adult-prepared operation. */
 export const motionPadGroundBranches=[-1,1].map((side,i)=>{const ground=pin('GND').setY(motionPadBoardAt[1]-2.2),start=ground.clone().add(new Vector3(side*.38,0,0)),feed=motionPadWireFeeds[i],end=new Vector3(side*24-3.81,-3,18-2.54),curve=new CurvePath<Vector3>();

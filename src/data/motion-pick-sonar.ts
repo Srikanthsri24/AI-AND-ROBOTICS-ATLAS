@@ -1,8 +1,8 @@
 import {floodSonarPins,floodSonar} from './flood-workshop-layout';
 import type {MotionPoint} from './motion-pick-mechanism';
-export const motionSonar={centre:[0,140,-35] as MotionPoint,frontZ:-48.18,mastX:53,backPlateZ:-29.5,sleeveLength:3.9};
-export const motionSonarMounts=floodSonar.holes.map(([x,y],i)=>({key:i,x:-x,y:140+y,z:-35}));
-export function motionSonarPin(name:string):MotionPoint{const p=floodSonarPins.find(p=>p.name===name);if(!p)throw new RangeError('Unknown motion-project sonar pin');return[-p.x,124,-36.3];}
+export const motionSonar={centre:[0,160,-35] as MotionPoint,frontZ:-48.18,mastX:53,backPlateZ:-29.5,sleeveLength:3.9};
+export const motionSonarMounts=floodSonar.holes.map(([x,y],i)=>({key:i,x:-x,y:motionSonar.centre[1]+y,z:-35}));
+export function motionSonarPin(name:string):MotionPoint{const p=floodSonarPins.find(p=>p.name===name);if(!p)throw new RangeError('Unknown motion-project sonar pin');return[-p.x,motionSonar.centre[1]-16,-36.3];}
 export const motionSonarParts=[
  {id:'motion-sonar-pcb',label:'High-mounted HC-SR04 board',description:'The45×20mm board sits above the lift and foam block, facing forward along the rover’s negativeZ direction. Four actual0.95mm-radius mounting holes align with the hollow sleeves and support plate.'},
  {id:'motion-sonar-transmitter',label:'Ultrasonic transmitter',description:'The left can emits the burst requested by Uno A0. Its metal barrel and visible front mesh are separate surfaces. Keep the beam clear of the jaws and carried block.'},
