@@ -436,3 +436,23 @@ Evidence:
 Views: [prepared holder and stored leads on desktop](evidence/motion-prepared-wheel-leads-desktop.png), [phone](evidence/motion-prepared-wheel-leads-phone.png).
 
 The continuous unwinding/handoff into the existing driver-fitting route is still unfinished. A direct shape-blend prototype produced self-intersections and was removed; it is not included as an animation or completion. Final wire dressing, matching guide/component imagery, production integration and the complete student journey remain pending. Directory-75 stays private and unregistered; registry count remains 112, with 38 Phase 1 and 61 Phase 2 projects pending (99 total). No production build or deployment is made here.
+
+
+## 2026-12-08 — Atlas-shell routing integration (development preview)
+
+The motion workshop can now run inside the actual Atlas header/sidebar and Project Builder workspace. Local development entry: `http://127.0.0.1:5190/?preview=motion-workshop#/project-builder/directory-75/workshop`. It is gated by both `import.meta.env.DEV` and the explicit preview flag, project ID and sixth-stage path. This is not a new registered/public workshop. Normal project cards and the 112-ID workshop registry are unchanged.
+
+The route adapter keeps chapter navigation under `#/project-builder/directory-75/workshop?chapter=…`; a component reference adds `guide=…` to the same stage. Returning removes only the reference value. Inline chapter links to inspection fixtures are intercepted and mapped into this namespace. Navigation to another module/project is not captured. The empty route-base mode preserves the original standalone fixture hashes. Existing local checkpoint keys, prerequisite gates, pause-on-restore and reset protection are reused.
+
+Embedded layout inherits the Atlas font/theme and accounts for the fixed header through its header-height variable. The integration exposed legacy global document rules that forced a flex header and full-height navigation. Namespaced resets now keep the workshop title/header and chapter strip at their natural content heights. The preview also supplies its project breadcrumb title. Mobile navigation opens and closes through the existing Atlas menu button.
+
+Evidence:
+
+- [Nine route/session tests](evidence/motion-app-routing-tests.txt) pass: all fourteen chapters/references round-trip in both URL modes; another module/project/stage is not captured; encoded reference values cannot replace the owning route; existing checkpoint gates/reset tests remain green. [Full application TypeScript](evidence/motion-app-routing-typecheck.txt) exits 0.
+- [Native integrated desktop and phone checks](evidence/motion-app-routing-native.txt) use seeded earlier completions and a partial cap action. They actually resume/pause, select an exposed fitted rover cap, open the internal ultrasonic guide, return and reload. Runtime/group positions, cap-hook offsets, selected part and power-OFF paused state restore exactly. Both screens retain the owning Project Builder URL, one Atlas header and the correct sidebar module. On phone the existing navigation menu opens, shows the selected module and closes back to its inert state.
+- The same check actually completes the remaining two cap actions and follows the inline demonstration link without leaving the Atlas stage. The collection link exits the workshop normally; removing the preview flag does not show this workshop. Header/chapter-strip dimensions are bounded, no page errors or horizontal overflow occur, and the browser explicitly closes. These seeded checks do not claim contiguous playback of all 165 fitting actions or a complete production student journey.
+- [Standalone regression](evidence/motion-app-routing-standalone-native.txt) verifies the legacy servo-to-retainer link, actual partial-cap playback, exact reference-return/reload restoration and the subsequent demo link, with explicit browser closure.
+
+Reviewed views: [Atlas integration on desktop](evidence/motion-app-routing-desktop.png), [phone header/chapter layout](evidence/motion-app-routing-phone.png), [phone workbench](evidence/motion-app-workbench-phone.png).
+
+Still pending: continuous stored-lead unwinding/handoff, final wire dressing, matching guide/component imagery, production promotion and complete student-journey verification. Directory-75 remains private. Registry count remains 112; Phase 1 has 38 pending and Phase 2 has 61 pending (99 total). No deployment or production build is made in this checkpoint.

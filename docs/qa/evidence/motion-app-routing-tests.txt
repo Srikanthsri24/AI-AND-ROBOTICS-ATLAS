@@ -1,0 +1,17 @@
+✔ all chapters and component references round-trip in standalone and project-stage routes (3.537711ms)
+✔ embedded chapter navigation cannot capture another module, project or guide stage (0.706172ms)
+✔ reference values stay encoded query values and cannot replace the owning route (0.289264ms)
+✔ reload restores the exact partial action and selection but never resumes animation (1.787431ms)
+✔ later chapters and demo require every earlier chapter, and reset invalidates downstream checkpoints (1.389335ms)
+✔ malformed and incompatible checkpoints cannot invent completion (0.439807ms)
+✔ motor fitting retains its accumulated clock and storage failures do not throw (0.362297ms)
+✔ the integrated chapter counts match the authored fitting sequences (504.538225ms)
+✔ starting an incomplete parent clears stale downstream work even when the parent record was missing (0.603533ms)
+ℹ tests 9
+ℹ suites 0
+ℹ pass 9
+ℹ fail 0
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 1014.38373

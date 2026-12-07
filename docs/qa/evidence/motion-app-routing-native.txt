@@ -1,0 +1,11 @@
+Embedded title / chapter-nav layout bounds PASS 1300 { header: 169.78125, nav: 117.484375 }
+Embedded Atlas actual click / exact paused assembly / reference return PASS 1300
+Embedded Atlas actual click / exact paused assembly / reference reload PASS 1300
+Embedded inline fixture-link interception stays in Atlas project stage PASS 1300
+Private preview flag / ordinary guided-build collection navigation PASS 1300
+Embedded title / chapter-nav layout bounds PASS 390 { header: 221.59375, nav: 117.484375 }
+Embedded Atlas actual click / exact paused assembly / reference return PASS 390
+Embedded Atlas actual click / exact paused assembly / reference reload PASS 390
+Embedded inline fixture-link interception stays in Atlas project stage PASS 390
+Private preview flag / ordinary guided-build collection navigation PASS 390
+Motion app routing native browser closed

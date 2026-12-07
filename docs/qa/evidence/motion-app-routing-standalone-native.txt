@@ -1,0 +1,4 @@
+Completed servo chapter inline link to retainer assembly PASS (prerequisites seeded)
+Retainer partial cap / hook / selection / power-OFF exact return PASS
+Retainer partial cap / hook / selection / power-OFF exact reload PASS
+Motion retention reference native browser closed
