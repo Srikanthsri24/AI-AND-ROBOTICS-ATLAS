@@ -1,0 +1,6 @@
+Actual selection, highlighted materials, guarded fitting completed 390 1
+Actual selection, highlighted materials, guarded fitting completed 390 2
+Actual selection, highlighted materials, guarded fitting completed 390 3
+Actual selection, highlighted materials, guarded fitting completed 390 4
+Retained actual geometry and position-buffer ownership PASS 390
+Motion motor wiring native browser closed

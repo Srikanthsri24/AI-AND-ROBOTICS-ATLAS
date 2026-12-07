@@ -14,7 +14,7 @@ export const motionBoardMounts=[
 ];
 export const motionLiftMounts=[-32,32].flatMap(x=>[-17,17].map(z=>({x,z,radius:2.2,key:`lift-${x}-${z}`})));
 export const motionMotorMounts=([-1,1] as const).flatMap(side=>[-7,7].map(z=>({side,x:side*54,z,radius:2.2,key:`motor-${side}-${z}`})));
-export const motionMotorFeedHoles=([-1,1] as const).flatMap(side=>[70,78].map((x,i)=>({side,x:side*x,z:38,radius:2.1,key:`motor-feed-${side}-${i}`})));
+export const motionMotorFeedHoles=([-1,1] as const).flatMap(side=>[68,81].map((x,i)=>({side,x:side*x,z:38,radius:2.1,key:`motor-feed-${side}-${i}`})));
 export const motionSonarFootHoles=([-1,1] as const).flatMap(side=>[-35.5,-19.5].map(z=>({x:side*53,z,radius:1.7,key:`sonar-foot-${side}-${z}`})));
 export const motionDeckHoles=[...motionBoardMounts,...motionLiftMounts,...motionMotorMounts,...motionMotorFeedHoles,...motionSonarFootHoles,{x:0,z:165,radius:3.3,key:'caster'}];
 export const motionUnoProgrammingRotations=Object.fromEntries(uno.elements.filter(e=>e.name==='ICSP'||e.name==='ICSP1').map(e=>[e.name,Number(e.rot!.slice(1))*Math.PI/180]));
