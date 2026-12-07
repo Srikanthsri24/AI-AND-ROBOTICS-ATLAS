@@ -49,7 +49,7 @@ const mechanical=[
  {id:'locator-button',part:'locator-button-cap',title:'Seat the Send switch across the trench',why:'Four legs enter E8,F8,E10,F10. Each same-side pair is already joined; pressing connects the opposite banks.'},
  {id:'locator-antenna',part:'locator-antenna',title:'Place the GSM antenna away from the GPS patch',why:'The prepared coaxial lead remains attached to the patch. Keep both antennas clear of shielding metal.'},
  {id:'locator-antenna-plug',part:'locator-antenna-plug',title:'Seat the coaxial plug on the actual u.FL socket',why:'Align the matching connector and lower it straight onto the source-layout modem antenna socket. The battery is still disconnected.'},
- {id:'locator-battery',part:'locator-battery',title:'Park the protected modem battery with its plug free',why:'The battery supplies modem radio bursts. Its keyed plug stays unplugged until the completed circuit is checked.'},
+ {id:'locator-battery',part:'locator-battery',title:'Park the protected modem battery with its plug free',why:'Place the pack, supplied pre-assembled keyed extension and plug rest together. The separate battery supplies modem radio bursts; its plug stays free until the circuit is checked.'},
  {id:'locator-bank',part:'locator-bank',title:'Park the optional USB bank, disconnected',why:'It is a later supervised alternative to the computer supply, not a second supply connected in parallel.'},
 ];
 export const locatorFits=[...mechanical,...locatorWires.flatMap(w=>(['from','to']as const).map((end,i)=>({id:'locator-wire-'+w.id+'-'+end,part:'locator-wire-'+w.id+'-'+end,title:'Seat '+w.label+' · '+(i?'second':'first')+' end',why:w.connection+' '+w.why})))];

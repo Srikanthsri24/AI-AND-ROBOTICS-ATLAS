@@ -1,0 +1,45 @@
+✔ only parsed RMC changes fix; exactly10seconds is stale; invalid fix revokes immediately (3.719801ms)
+✔ 35ms rising press debounces; hold, bounce and held-at-boot never repeat (0.89019ms)
+✔ fix and recipient guards precede AT output; retain sketch lone-plus behaviour (0.561161ms)
+✔ each request captures immutable float32 coordinates while live fixes continue (2.115991ms)
+✔ fragmented byte parser requires CMGS plus trailing OK; bare OK cannot accept (0.95039ms)
+✔ errors abort, bounded line buffer and unrelated text do not fake a reply (0.513876ms)
+✔ one sync retry, separate phase deadlines and prompt ESC; no automatic SMS retry (0.589867ms)
+✔ incoming modem bytes precede timeout and button; uint32 rollover preserves age and debounce (0.624215ms)
+✔ actual AT sequence captures submitted bytes and separates modem acceptance from phone receipt (6.110825ms)
+✔ missing UART, KEY or independent battery never fabricates an acceptance (1.547366ms)
+✔ missing SIM, antenna and registration decline submission rather than delivering a fake SMS (3.556897ms)
+✔ a lost return path after payload leaves uncertain source status while network can accept (7.640745ms)
+✔ Mega reset cannot retract a radio payload; a disconnected handset receives later as a separate event (0.931258ms)
+✔ battery removal before acceptance cancels radio work and does not invent delivery (0.690166ms)
+✔ 42 ordered physical fits pause exactly and reject fitting/undo with either source powered (4.157173ms)
+✔ no duplicate physical jumper holes; source UARTs and split breadboard banks remain distinct (1.618418ms)
+✔ all13 prepared cables retain length and exact endpoints throughout both25mm insertions (87.624266ms)
+✔ independent supply and each critical serial/reference path determine actual readiness (1.71574ms)
+✔ the coax preserves160mm while the antenna and actual snap plug move separately (11.162784ms)
+✔ the SIM-loaded modem turns over above its supports before lowering vertically (0.744375ms)
+✔ each fitting has its own explained actual target and all used UART labels name this Mega project (77.802965ms)
+✔ retained source hash, six actual mounting holes and119 drilled pads are preserved (13.002907ms)
+✔ source nets identify the crossed UARTs and D7; header names have no repeated owner (1.185423ms)
+✔ all fitted component owners and every socket have purpose and connection metadata (2.23656ms)
+✔ source-rotated communication pad centres preserve2.54mm pitch and separate UART contacts (0.54428ms)
+✔ an incomplete assembly cannot seat either source; physical full seating precedes powered operation (12.907878ms)
+✔ live1Hz RMC, source debounce and actual AT bytes deliver one frozen snapshot only on request (9.179611ms)
+✔ silence expires the fix at10000ms, invalid RMC revokes it and malformed sentences do not refresh it (19.586738ms)
+✔ battery and USB are independent; paused runtime freezes every clock and connector (1.936452ms)
+✔ source reboot starts a new session without reviving a virtual press or inheriting the previous fix (1.497822ms)
+✔ battery plug lifts and aligns outside the modem before entering its open−X side (770.013887ms)
+✔ reloading identical sketch text restarts the source session; a held-at-boot Send does not submit (1.034311ms)
+✔ removing physical USB after the payload cannot retract an already submitted radio request (3.2449ms)
+✔ host seats first, Mega seats last; no partial or parked pose claims logic power (7.428463ms)
+✔ 500mm jacket retains length and connector axes for all staged positions (322.073535ms)
+✔ the seated grip stops outside the actual receptacle face and both parked grips touch their rests (2.844625ms)
+✔ sampled jacket clears the tray, computer platform and extended worktop floor (67.55099ms)
+ℹ tests 37
+ℹ suites 0
+ℹ pass 37
+ℹ fail 0
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 2108.526385

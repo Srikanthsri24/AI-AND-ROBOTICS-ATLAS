@@ -1,0 +1,41 @@
+Actual power surface / material / anchored label / purpose / connection PASS 1300 locator-host-platform
+Actual power surface / material / anchored label / purpose / connection PASS 1300 locator-host-body
+Actual power surface / material / anchored label / purpose / connection PASS 1300 locator-host-input
+Actual power surface / material / anchored label / purpose / connection PASS 1300 locator-host-display
+Actual power surface / material / anchored label / purpose / connection PASS 1300 locator-host-port
+Actual power surface / material / anchored label / purpose / connection PASS 1300 locator-usb-cable
+Actual power surface / material / anchored label / purpose / connection PASS 1300 locator-usb-b-shield
+Actual power surface / material / anchored label / purpose / connection PASS 1300 locator-usb-b-grip
+Actual power surface / material / anchored label / purpose / connection PASS 1300 locator-usb-b-contacts
+Actual power surface / material / anchored label / purpose / connection PASS 1300 locator-usb-a-shield
+Actual power surface / material / anchored label / purpose / connection PASS 1300 locator-usb-a-grip
+Actual power surface / material / anchored label / purpose / connection PASS 1300 locator-usb-a-contacts
+Actual power surface / material / anchored label / purpose / connection PASS 1300 locator-usb-b-rest
+Actual power surface / material / anchored label / purpose / connection PASS 1300 locator-usb-a-rest
+Actual power surface / material / anchored label / purpose / connection PASS 1300 locator-battery-plug-rest
+Actual power surface / material / anchored label / purpose / connection PASS 1300 locator-phone-body
+Actual power surface / material / anchored label / purpose / connection PASS 1300 locator-phone-display
+Actual power surface / material / anchored label / purpose / connection PASS 1300 locator-phone-camera
+Actual power surface / material / anchored label / purpose / connection PASS 1300 locator-phone-key
+All19 new USB/rest/phone actual owners pass at width 1300
+Actual power surface / material / anchored label / purpose / connection PASS 390 locator-host-platform
+Actual power surface / material / anchored label / purpose / connection PASS 390 locator-host-body
+Actual power surface / material / anchored label / purpose / connection PASS 390 locator-host-input
+Actual power surface / material / anchored label / purpose / connection PASS 390 locator-host-display
+Actual power surface / material / anchored label / purpose / connection PASS 390 locator-host-port
+Actual power surface / material / anchored label / purpose / connection PASS 390 locator-usb-cable
+Actual power surface / material / anchored label / purpose / connection PASS 390 locator-usb-b-shield
+Actual power surface / material / anchored label / purpose / connection PASS 390 locator-usb-b-grip
+Actual power surface / material / anchored label / purpose / connection PASS 390 locator-usb-b-contacts
+Actual power surface / material / anchored label / purpose / connection PASS 390 locator-usb-a-shield
+Actual power surface / material / anchored label / purpose / connection PASS 390 locator-usb-a-grip
+Actual power surface / material / anchored label / purpose / connection PASS 390 locator-usb-a-contacts
+Actual power surface / material / anchored label / purpose / connection PASS 390 locator-usb-b-rest
+Actual power surface / material / anchored label / purpose / connection PASS 390 locator-usb-a-rest
+Actual power surface / material / anchored label / purpose / connection PASS 390 locator-battery-plug-rest
+Actual power surface / material / anchored label / purpose / connection PASS 390 locator-phone-body
+Actual power surface / material / anchored label / purpose / connection PASS 390 locator-phone-display
+Actual power surface / material / anchored label / purpose / connection PASS 390 locator-phone-camera
+Actual power surface / material / anchored label / purpose / connection PASS 390 locator-phone-key
+All19 new USB/rest/phone actual owners pass at width 390
+Locator power-parts browser closed

@@ -1,0 +1,23 @@
+Actual computer case opening centres and socket shell clearance PASS 1300
+Actual seated USB-A/B eight finger pairs / keyed battery two poles-eight leaves / metadata PASS 1300
+Actual power/receiver surface and label PASS 1300 locator-usb-b-grip
+Actual power/receiver surface and label PASS 1300 locator-usb-a-grip
+Actual power/receiver surface and label PASS 1300 locator-battery-plug
+Actual power/receiver surface and label PASS 1300 locator-phone-display
+Actual power/receiver surface and label PASS 1300 gps-antenna
+Actual cap / source debounce / immutable snapshot / live GPS / AT acceptance / separate phone receipt PASS 1300
+Strict fix expiry / blocked stale send / real modem decline / exact pause PASS 1300
+Both free source plugs have zero contact overlap / rendered500mm USB and280mm factory-extension paths PASS 1300
+Independent physical supplies / reverse removal / no browser errors or overflow PASS 1300
+Actual computer case opening centres and socket shell clearance PASS 390
+Actual seated USB-A/B eight finger pairs / keyed battery two poles-eight leaves / metadata PASS 390
+Actual power/receiver surface and label PASS 390 locator-usb-b-grip
+Actual power/receiver surface and label PASS 390 locator-usb-a-grip
+Actual power/receiver surface and label PASS 390 locator-battery-plug
+Actual power/receiver surface and label PASS 390 locator-phone-display
+Actual power/receiver surface and label PASS 390 gps-antenna
+Actual cap / source debounce / immutable snapshot / live GPS / AT acceptance / separate phone receipt PASS 390
+Strict fix expiry / blocked stale send / real modem decline / exact pause PASS 390
+Both free source plugs have zero contact overlap / rendered500mm USB and280mm factory-extension paths PASS 390
+Independent physical supplies / reverse removal / no browser errors or overflow PASS 390
+Locator power native browser closed

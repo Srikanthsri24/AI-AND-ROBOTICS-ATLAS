@@ -1,0 +1,15 @@
+Actual ordered fitting / surface click / material / label PASS 1300 1 locator-support-mega-0
+Actual ordered fitting / surface click / material / label PASS 1300 11 locator-bread
+Actual ordered fitting / surface click / material / label PASS 1300 21 locator-wire-gps-vin-from
+Actual ordered fitting / surface click / material / label PASS 1300 31 locator-wire-gps-tx-from
+Actual ordered fitting / surface click / material / label PASS 1300 41 locator-wire-send-ground-from
+All42 actual animated owners in frame / complete metadata /13 fixed-length cable paths PASS 1300 126
+Exact pause / both-source fitting gates / undo / refit / reset / no overflow PASS 1300
+Actual ordered fitting / surface click / material / label PASS 390 1 locator-support-mega-0
+Actual ordered fitting / surface click / material / label PASS 390 11 locator-bread
+Actual ordered fitting / surface click / material / label PASS 390 21 locator-wire-gps-vin-from
+Actual ordered fitting / surface click / material / label PASS 390 31 locator-wire-gps-tx-from
+Actual ordered fitting / surface click / material / label PASS 390 41 locator-wire-send-ground-from
+All42 actual animated owners in frame / complete metadata /13 fixed-length cable paths PASS 390 126
+Exact pause / both-source fitting gates / undo / refit / reset / no overflow PASS 390
+Locator assembly native browser closed

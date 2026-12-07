@@ -3606,3 +3606,10 @@ Directory65 is now verified and registered as workshop110. All six stages share 
 Twenty unit tests, full TypeScript and production build pass. Native public, student learning, narrated, partial clamp/wire recovery and compiled desktop/phone journeys pass. All52 actual fitting actions and the programming handoff pass through the final phone UI. Both compiled views verify real component selection and sensor-fault hiding/recovery. Cohort checks retain150 projects with110 verified workshop entries; no Phase2 guide was exposed. QA/evidence and simulation limits: `docs/qa/gsm-energy-workshop.md`.
 
 Current Phase1: **110/150 complete,40 remaining**. Phase2: **61 pending**. Next planned Phase1 guide: directory66. The211-guide objective remains active; this source publication is not an AWS deployment claim.
+
+
+## GPS/GSM physical power and source-driven operation — 7 December 2026 (private)
+
+Directory67 now has separately connected actual USB-A/B logic power and keyed modem battery, corrected source-layout Mega USB geometry, direct part labels/highlights, source-byte GPS/AT operation and an independent receiving handset. All37 focused tests, full TypeScript, isolated production build, complete desktop/phone power journeys and38 actual new-part selections pass. The actual host socket fits the computer case opening; seated/free contacts and fixed rendered cable lengths are checked. Shared USB defaults pass their Horizon desktop/phone regression. Source-backed dimensions, simulation limits and evidence are recorded in `docs/qa/gps-gsm-workshop.md`.
+
+This supplied completed-circuit development bench does not replace student assembly or count as a released workshop. Continue the guarded learning flow, observations, saved progress, matched images, narrated demo and public release checks. Phase1 remains **111/150 verified,39 pending**; Phase2 remains **61 pending**. The full211-guide goal stays active.

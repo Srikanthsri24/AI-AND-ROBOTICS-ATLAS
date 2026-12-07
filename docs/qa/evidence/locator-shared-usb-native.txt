@@ -1,0 +1,33 @@
+Actual USB surface / highlight / label PASS 1300 horizon-host-platform
+Actual USB surface / highlight / label PASS 1300 horizon-host-body
+Actual USB surface / highlight / label PASS 1300 horizon-host-input
+Actual USB surface / highlight / label PASS 1300 horizon-host-display
+Actual USB surface / highlight / label PASS 1300 horizon-host-port
+Actual USB surface / highlight / label PASS 1300 horizon-usb-cable
+Actual USB surface / highlight / label PASS 1300 horizon-usb-b-shield
+Actual USB surface / highlight / label PASS 1300 horizon-usb-b-grip
+Actual USB surface / highlight / label PASS 1300 horizon-usb-b-contacts
+Actual USB surface / highlight / label PASS 1300 horizon-usb-a-shield
+Actual USB surface / highlight / label PASS 1300 horizon-usb-a-grip
+Actual USB surface / highlight / label PASS 1300 horizon-usb-a-contacts
+Actual USB surface / highlight / label PASS 1300 horizon-usb-b-rest
+Actual USB surface / highlight / label PASS 1300 horizon-usb-a-rest
+Eight actual USB contact pairs / fixed350mm jacket / ordered seating / pause / supported parking PASS 1300
+Physical USB gating drives actual tracker scan and immediate logic loss / reset PASS 1300
+Actual USB surface / highlight / label PASS 390 horizon-host-platform
+Actual USB surface / highlight / label PASS 390 horizon-host-body
+Actual USB surface / highlight / label PASS 390 horizon-host-input
+Actual USB surface / highlight / label PASS 390 horizon-host-display
+Actual USB surface / highlight / label PASS 390 horizon-host-port
+Actual USB surface / highlight / label PASS 390 horizon-usb-cable
+Actual USB surface / highlight / label PASS 390 horizon-usb-b-shield
+Actual USB surface / highlight / label PASS 390 horizon-usb-b-grip
+Actual USB surface / highlight / label PASS 390 horizon-usb-b-contacts
+Actual USB surface / highlight / label PASS 390 horizon-usb-a-shield
+Actual USB surface / highlight / label PASS 390 horizon-usb-a-grip
+Actual USB surface / highlight / label PASS 390 horizon-usb-a-contacts
+Actual USB surface / highlight / label PASS 390 horizon-usb-b-rest
+Actual USB surface / highlight / label PASS 390 horizon-usb-a-rest
+Eight actual USB contact pairs / fixed350mm jacket / ordered seating / pause / supported parking PASS 390
+Physical USB gating drives actual tracker scan and immediate logic loss / reset PASS 390
+Horizon USB native browser closed
