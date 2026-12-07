@@ -1,0 +1,17 @@
+Actual source-layout125 drilled openings and complete owner metadata PASS 1300 141
+Native actual surface clicks / actual material / label / explanation 1300 0 locator-mega-pcb
+Native actual surface clicks / actual material / label / explanation 1300 25 locator-mega-pin-14
+Native actual surface clicks / actual material / label / explanation 1300 50 locator-mega-pin-36
+Native actual surface clicks / actual material / label / explanation 1300 75 locator-mega-pin-12
+Native actual surface clicks / actual material / label / explanation 1300 100 locator-mega-C4
+Native actual surface clicks / actual material / label / explanation 1300 125 locator-mega-RN5
+All actual source-board owners selectable/highlighted/explained PASS 1300 141
+Actual source-layout125 drilled openings and complete owner metadata PASS 390 141
+Native actual surface clicks / actual material / label / explanation 390 0 locator-mega-pcb
+Native actual surface clicks / actual material / label / explanation 390 25 locator-mega-pin-14
+Native actual surface clicks / actual material / label / explanation 390 50 locator-mega-pin-36
+Native actual surface clicks / actual material / label / explanation 390 75 locator-mega-pin-12
+Native actual surface clicks / actual material / label / explanation 390 100 locator-mega-C4
+Native actual surface clicks / actual material / label / explanation 390 125 locator-mega-RN5
+All actual source-board owners selectable/highlighted/explained PASS 390 141
+Locator Mega native browser closed

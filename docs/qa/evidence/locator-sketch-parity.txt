@@ -1,0 +1,2 @@
+Actual retained gps_gsm_location.ino parity PASS: 5200 loop snapshots; all five SMS phases, raw/stable35ms debounce, parsed RMC freshness, captured float32 coordinates, fragmented/overflow modem parser, exact AT and serial bytes, timeout/retry, uint32 rollover.
+Reference executable/source: /var/folders/zb/8z0kjrgx1rndmsrj24twvwb00000gn/T/atlas-location-reference-AdJvZ9

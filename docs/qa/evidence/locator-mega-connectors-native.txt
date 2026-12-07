@@ -1,0 +1,7 @@
+Actual source-layout125 drilled openings and complete owner metadata PASS 1300 141
+Native actual surface clicks / actual material / label / explanation 1300 0 locator-mega-X1
+Actual source-board owners selectable/highlighted/explained PASS 1300 2
+Actual source-layout125 drilled openings and complete owner metadata PASS 390 141
+Native actual surface clicks / actual material / label / explanation 390 0 locator-mega-X1
+Actual source-board owners selectable/highlighted/explained PASS 390 2
+Locator Mega native browser closed

@@ -8,6 +8,8 @@ Latest release: **Automatic Solar Tracker Using Sensors (`directory-66`)**. All 
 
 The original 150-project cohort is unchanged. All 111 workshop IDs belong to that frozen cohort; Phase 2 remains unpublished. The catalog defaults to completed workshops, with the separate All projects option retaining 150 existing guides. **Next planned Phase 1 project: GPS and GSM Location Tracker (`directory-67`).** Its existing five stages remain available, but it has no published sixth workshop yet.
 
+Current private development: **GPS and GSM Location Tracker (`directory-67`)**. Its unchanged sketch now has a browser counterpart checked against5,200 host-compiled loop snapshots. A separate authored modem/network model consumes actual AT output and distinguishes network acceptance, lost UART responses and later simulated handset receipt. The Mega board study uses Arduino's retained Rev3e CAD for its outline,119 through-pad drill openings, six mounting holes,60 component placements and1,773 copper segments. All141 actual owners pass surface-click/highlight/label/explanation checks on desktop and phone. Eighteen focused tests pass. This is a development foundation, **not a released workshop**; the verified count remains111. Project-specific mounting/wiring, assembly, programming trials, checkpoint integration, matched references and full working demo remain pending. See [GPS/GSM development QA](qa/gps-gsm-workshop.md).
+
 Previous release: **GSM Smart Energy Meter (`directory-65`)**, workshop 110. See [GSM workshop QA](qa/gsm-energy-workshop.md).
 
 ## Historical checkpoint notes

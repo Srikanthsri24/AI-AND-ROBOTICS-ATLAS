@@ -1,0 +1,26 @@
+✔ only parsed RMC changes fix; exactly10seconds is stale; invalid fix revokes immediately (1.486348ms)
+✔ 35ms rising press debounces; hold, bounce and held-at-boot never repeat (0.360981ms)
+✔ fix and recipient guards precede AT output; retain sketch lone-plus behaviour (0.219921ms)
+✔ each request captures immutable float32 coordinates while live fixes continue (0.98598ms)
+✔ fragmented byte parser requires CMGS plus trailing OK; bare OK cannot accept (0.378753ms)
+✔ errors abort, bounded line buffer and unrelated text do not fake a reply (0.252577ms)
+✔ one sync retry, separate phase deadlines and prompt ESC; no automatic SMS retry (0.228268ms)
+✔ incoming modem bytes precede timeout and button; uint32 rollover preserves age and debounce (0.254967ms)
+✔ actual AT sequence captures submitted bytes and separates modem acceptance from phone receipt (3.108887ms)
+✔ missing UART, KEY or independent battery never fabricates an acceptance (0.687859ms)
+✔ missing SIM, antenna and registration decline submission rather than delivering a fake SMS (0.794326ms)
+✔ a lost return path after payload leaves uncertain source status while network can accept (3.593763ms)
+✔ Mega reset cannot retract a radio payload; a disconnected handset receives later as a separate event (0.574853ms)
+✔ battery removal before acceptance cancels radio work and does not invent delivery (0.403347ms)
+✔ retained source hash, six actual mounting holes and119 drilled pads are preserved (5.847654ms)
+✔ source nets identify the crossed UARTs and D7; header names have no repeated owner (0.402373ms)
+✔ all fitted component owners and every socket have purpose and connection metadata (0.92692ms)
+✔ source-rotated communication pad centres preserve2.54mm pitch and separate UART contacts (0.267721ms)
+ℹ tests 18
+ℹ suites 0
+ℹ pass 18
+ℹ fail 0
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 513.315417
