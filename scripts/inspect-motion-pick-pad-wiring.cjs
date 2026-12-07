@@ -23,6 +23,7 @@ async function select(page,id){await page.locator('.hws-canvas').scrollIntoViewI
  const inv=await page.evaluate(()=>{const s=window.__motionPadTethers,ids=new Set();s.scene.traverse(o=>{if(o.userData.partId)ids.add(o.userData.partId);});return{count:ids.size,missing:[...ids].filter(id=>!s.parts.has(id))};});assert(inv.count>290);console.log('Hardware owner inventory',inv.count);assert.deepEqual(inv.missing,[]);
  const results=await inspect(page,{all:true});for(const r of results){console.log('Fitted controller tether actual geometry',JSON.stringify(r));verifyContacts(r);}assert.equal(await page.evaluate(()=>window.__motionPadTethers.state.completed),0);assert(await page.getByRole('button',{name:'Next lead',exact:true}).isDisabled());
 
+ await groundBranches(page);
  if(!process.env.MOTION_PAD_TETHER_STATIC){
   await page.evaluate(()=>{window.__controlBuffers=[];window.__motionPadTethers.api.root.traverse(o=>{if(o.isMesh)window.__controlBuffers.push({o,g:o.geometry,p:o.geometry.attributes.position,a:o.geometry.attributes.position.array});});});
   for(const id of['motion-logic-5v-strip','motion-logic-ground-strip',...['enable','grip'].flatMap(id=>['wire','sensor-joint','switch-joint'].map(k=>'motion-pad-ground-'+id+'-'+k))])await select(page,id);

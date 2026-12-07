@@ -1,0 +1,9 @@
+Hardware owner inventory 313
+Fitted controller tether actual geometry {"index":0,"id":"ground","unexpected":[],"contacts":["source:rim","source:spring--1","source:spring-1","destination:-1","destination:1"]}
+Fitted controller tether actual geometry {"index":1,"id":"scl","unexpected":[],"contacts":["source:spring--1","source:spring-1","destination:-1","destination:1"]}
+Fitted controller tether actual geometry {"index":2,"id":"sda","unexpected":[],"contacts":["source:spring--1","source:spring-1","destination:-1","destination:1"]}
+Fitted controller tether actual geometry {"index":3,"id":"enable","unexpected":[],"contacts":["source:spring--1","source:spring-1","destination:solder"]}
+Fitted controller tether actual geometry {"index":4,"id":"grip","unexpected":[],"contacts":["source:spring--1","source:spring-1","destination:solder"]}
+Fitted controller tether actual geometry {"index":5,"id":"power","unexpected":[],"contacts":["source:rim","source:spring--1","source:spring-1","destination:-1","destination:1"]}
+Both actual local ground branches / card clearance / matching joints PASS [{"id":"enable","contacts":["sensor","switch"],"unexpected":[]},{"id":"grip","contacts":["sensor","switch"],"unexpected":[]}]
+Motion pad tether native browser closed

@@ -1,0 +1,3 @@
+Hardware inventory PASS 357
+Actual fitted harness geometry {"unexpected":[],"unexpectedCount":0,"contacts":["mate:lift:ground:-1","mate:lift:ground:1","mate:lift:power:-1","mate:lift:power:1","mate:lift:signal:-1","mate:lift:signal:1","factory-outlet","mate:jaw:ground:-1","mate:jaw:ground:1","mate:jaw:power:-1","mate:jaw:power:1","mate:jaw:signal:-1","mate:jaw:signal:1","feed:ground:spring-0","feed:ground:spring-1","feed:ground:spring-2","feed:power:spring-0","feed:power:spring-1","feed:power:spring-2","command:0:rim","command:0:spring--1","command:0:spring-1","command:1:spring--1","command:1:spring-1","command:2:spring--1","command:2:spring-1"],"pose":{"progresses":[1,1,1,1,1,1,1],"lift":90,"jaw":70}}
+Motion servo harness native browser closed

@@ -30,7 +30,7 @@ function Engine({selected,input,running,reset,onSnapshot}:{selected:string;input
   scene.scene.updateMatrixWorld(true);const box=new Box3();
   scene.scene.traverse(o=>{if(id?o.userData.partId===id:o.name==='motion-handheld-pad')box.union(new Box3().setFromObject(o));});
   if(box.isEmpty())return false;
-  const c=box.getCenter(new Vector3()),direction=(id.endsWith('-leads')?new Vector3(.3,-1,.5):id==='motion-pad-spacers'?new Vector3(-1,.45,.8):id?new Vector3(.1,1,.1):new Vector3(-.4,1,.65)).normalize(),right=new Vector3(0,1,0).cross(direction).normalize(),up=direction.clone().cross(right),camera=scene.camera as PerspectiveCamera,tan=Math.tan(camera.fov*Math.PI/360);
+  const c=box.getCenter(new Vector3()),direction=(id==='motion-pad-nuts'?new Vector3(.5,-.5,.5):id.endsWith('-leads')?new Vector3(.3,-1,.5):id==='motion-pad-spacers'?new Vector3(-1,.45,.8):id?new Vector3(.1,1,.1):new Vector3(-.4,1,.65)).normalize(),right=new Vector3(0,1,0).cross(direction).normalize(),up=direction.clone().cross(right),camera=scene.camera as PerspectiveCamera,tan=Math.tan(camera.fov*Math.PI/360);
   let distance=5;
   for(const x of[box.min.x,box.max.x])for(const y of[box.min.y,box.max.y])for(const z of[box.min.z,box.max.z]){const v=new Vector3(x,y,z).sub(c);distance=Math.max(distance,v.dot(direction)+1.25*Math.max(Math.abs(v.dot(right))/(tan*camera.aspect),Math.abs(v.dot(up))/tan));}
   camera.position.copy(c).addScaledVector(direction,distance);(scene.controls as any)?.target.copy(c);(scene.controls as any)?.update();camera.updateMatrixWorld(true);return true;
