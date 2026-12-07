@@ -1,0 +1,137 @@
+Actual FONA geometry selection/highlight PASS 1300 gsm-fona-pcb
+Actual FONA geometry selection/highlight PASS 1300 gsm-fona-U1
+Actual FONA geometry selection/highlight PASS 1300 gsm-fona-CN2
+Actual FONA geometry selection/highlight PASS 1300 gsm-fona-X1
+Actual FONA geometry selection/highlight PASS 1300 gsm-fona-X6
+Actual FONA geometry selection/highlight PASS 1300 gsm-fona-SW1
+Actual FONA geometry selection/highlight PASS 1300 gsm-fona-X2
+Actual FONA geometry selection/highlight PASS 1300 gsm-fona-X4
+Actual FONA geometry selection/highlight PASS 1300 gsm-fona-header-RX
+Actual FONA geometry selection/highlight PASS 1300 gsm-fona-header-TX
+Actual FONA geometry selection/highlight PASS 1300 gsm-fona-header-Vio
+Actual FONA geometry selection/highlight PASS 1300 gsm-fona-header-GND
+Actual FONA geometry selection/highlight PASS 1300 gsm-fona-header-KEY
+Actual FONA geometry selection/highlight PASS 1300 gsm-caps-fona
+Actual workshop readings, accumulated energy, one SMS and failed-network continued sampling PASS 1300
+Actual support fitting, pause/resume and guarded completion PASS 1300
+Full native actual fitting PASS 1300 1 gsm-supports-ina
+Full native actual fitting PASS 1300 2 gsm-supports-fona
+Full native actual fitting PASS 1300 3 gsm-uno
+Full native actual fitting PASS 1300 4 gsm-ina
+Full native actual fitting PASS 1300 5 gsm-fona
+Full native actual fitting PASS 1300 6 gsm-sim
+Full native actual fitting PASS 1300 7 gsm-caps-uno
+Full native actual fitting PASS 1300 8 gsm-caps-ina
+Full native actual fitting PASS 1300 9 gsm-caps-fona
+Full native actual fitting PASS 1300 10 gsm-breadboard
+Full native actual fitting PASS 1300 11 gsm-r1
+Full native actual fitting PASS 1300 12 gsm-r2
+Full native actual fitting PASS 1300 13 gsm-antenna
+Full native actual fitting PASS 1300 14 gsm-battery
+Full native actual fitting PASS 1300 15 gsm-open-vin-plus
+Full native actual fitting PASS 1300 16 gsm-open-vin-minus
+Full native actual fitting PASS 1300 17 logic-feed-from
+Full native actual fitting PASS 1300 18 logic-feed-to
+Full native actual fitting PASS 1300 19 logic-ground-from
+Full native actual fitting PASS 1300 20 logic-ground-to
+Full native actual fitting PASS 1300 21 ina-vcc-from
+Full native actual fitting PASS 1300 22 ina-vcc-to
+Full native actual fitting PASS 1300 23 ina-ground-from
+Full native actual fitting PASS 1300 24 ina-ground-to
+Full native actual fitting PASS 1300 25 ina-sda-from
+Full native actual fitting PASS 1300 26 ina-sda-to
+Full native actual fitting PASS 1300 27 ina-scl-from
+Full native actual fitting PASS 1300 28 ina-scl-to
+Full native actual fitting PASS 1300 29 fona-vio-from
+Full native actual fitting PASS 1300 30 fona-vio-to
+Full native actual fitting PASS 1300 31 fona-ground-from
+Full native actual fitting PASS 1300 32 fona-ground-to
+Full native actual fitting PASS 1300 33 fona-key-from
+Full native actual fitting PASS 1300 34 fona-key-to
+Full native actual fitting PASS 1300 35 uart-tx-from
+Full native actual fitting PASS 1300 36 uart-tx-to
+Full native actual fitting PASS 1300 37 uart-rx-from
+Full native actual fitting PASS 1300 38 uart-rx-to
+Full native actual fitting PASS 1300 39 measured-feed-from
+Full native actual fitting PASS 1300 40 measured-feed-to
+Full native actual fitting PASS 1300 41 measured-load-from
+Full native actual fitting PASS 1300 42 measured-load-to
+Full native actual fitting PASS 1300 43 measured-ground-from
+Full native actual fitting PASS 1300 44 measured-ground-to
+Full native actual fitting PASS 1300 45 load-return-from
+Full native actual fitting PASS 1300 46 load-return-to
+Full native actual fitting PASS 1300 47 ground-bridge-from
+Full native actual fitting PASS 1300 48 ground-bridge-to
+Full native actual fitting PASS 1300 49 gsm-close-vin-plus
+Full native actual fitting PASS 1300 50 gsm-close-vin-minus
+Full native actual fitting PASS 1300 51 gsm-usb
+All actual wire ends, source mounting bores and retained INA clamp poses PASS 1300
+Actual FONA geometry selection/highlight PASS 390 gsm-fona-pcb
+Actual FONA geometry selection/highlight PASS 390 gsm-fona-U1
+Actual FONA geometry selection/highlight PASS 390 gsm-fona-CN2
+Actual FONA geometry selection/highlight PASS 390 gsm-fona-X1
+Actual FONA geometry selection/highlight PASS 390 gsm-fona-X6
+Actual FONA geometry selection/highlight PASS 390 gsm-fona-SW1
+Actual FONA geometry selection/highlight PASS 390 gsm-fona-X2
+Actual FONA geometry selection/highlight PASS 390 gsm-fona-X4
+Actual FONA geometry selection/highlight PASS 390 gsm-fona-header-RX
+Actual FONA geometry selection/highlight PASS 390 gsm-fona-header-TX
+Actual FONA geometry selection/highlight PASS 390 gsm-fona-header-Vio
+Actual FONA geometry selection/highlight PASS 390 gsm-fona-header-GND
+Actual FONA geometry selection/highlight PASS 390 gsm-fona-header-KEY
+Actual FONA geometry selection/highlight PASS 390 gsm-caps-fona
+Actual workshop readings, accumulated energy, one SMS and failed-network continued sampling PASS 390
+Actual support fitting, pause/resume and guarded completion PASS 390
+Full native actual fitting PASS 390 1 gsm-supports-ina
+Full native actual fitting PASS 390 2 gsm-supports-fona
+Full native actual fitting PASS 390 3 gsm-uno
+Full native actual fitting PASS 390 4 gsm-ina
+Full native actual fitting PASS 390 5 gsm-fona
+Full native actual fitting PASS 390 6 gsm-sim
+Full native actual fitting PASS 390 7 gsm-caps-uno
+Full native actual fitting PASS 390 8 gsm-caps-ina
+Full native actual fitting PASS 390 9 gsm-caps-fona
+Full native actual fitting PASS 390 10 gsm-breadboard
+Full native actual fitting PASS 390 11 gsm-r1
+Full native actual fitting PASS 390 12 gsm-r2
+Full native actual fitting PASS 390 13 gsm-antenna
+Full native actual fitting PASS 390 14 gsm-battery
+Full native actual fitting PASS 390 15 gsm-open-vin-plus
+Full native actual fitting PASS 390 16 gsm-open-vin-minus
+Full native actual fitting PASS 390 17 logic-feed-from
+Full native actual fitting PASS 390 18 logic-feed-to
+Full native actual fitting PASS 390 19 logic-ground-from
+Full native actual fitting PASS 390 20 logic-ground-to
+Full native actual fitting PASS 390 21 ina-vcc-from
+Full native actual fitting PASS 390 22 ina-vcc-to
+Full native actual fitting PASS 390 23 ina-ground-from
+Full native actual fitting PASS 390 24 ina-ground-to
+Full native actual fitting PASS 390 25 ina-sda-from
+Full native actual fitting PASS 390 26 ina-sda-to
+Full native actual fitting PASS 390 27 ina-scl-from
+Full native actual fitting PASS 390 28 ina-scl-to
+Full native actual fitting PASS 390 29 fona-vio-from
+Full native actual fitting PASS 390 30 fona-vio-to
+Full native actual fitting PASS 390 31 fona-ground-from
+Full native actual fitting PASS 390 32 fona-ground-to
+Full native actual fitting PASS 390 33 fona-key-from
+Full native actual fitting PASS 390 34 fona-key-to
+Full native actual fitting PASS 390 35 uart-tx-from
+Full native actual fitting PASS 390 36 uart-tx-to
+Full native actual fitting PASS 390 37 uart-rx-from
+Full native actual fitting PASS 390 38 uart-rx-to
+Full native actual fitting PASS 390 39 measured-feed-from
+Full native actual fitting PASS 390 40 measured-feed-to
+Full native actual fitting PASS 390 41 measured-load-from
+Full native actual fitting PASS 390 42 measured-load-to
+Full native actual fitting PASS 390 43 measured-ground-from
+Full native actual fitting PASS 390 44 measured-ground-to
+Full native actual fitting PASS 390 45 load-return-from
+Full native actual fitting PASS 390 46 load-return-to
+Full native actual fitting PASS 390 47 ground-bridge-from
+Full native actual fitting PASS 390 48 ground-bridge-to
+Full native actual fitting PASS 390 49 gsm-close-vin-plus
+Full native actual fitting PASS 390 50 gsm-close-vin-minus
+Full native actual fitting PASS 390 51 gsm-usb
+All actual wire ends, source mounting bores and retained INA clamp poses PASS 390
+GSM energy native browser closed

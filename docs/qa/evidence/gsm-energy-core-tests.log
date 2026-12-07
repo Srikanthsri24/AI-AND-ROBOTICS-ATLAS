@@ -1,0 +1,18 @@
+✔ quarter-second source samples prime before trapezoidal watt-hour integration (16.823041ms)
+✔ open load, source off and two-series resistors have distinct measurable outcomes (1.44614ms)
+✔ missing boot sensor halts; failed samples and long gaps cannot invent energy (0.371852ms)
+✔ recipient/reading guards, single outstanding request and immutable snapshot match source (1.315596ms)
+✔ modem acceptance requires ordered replies including CMGS then OK (0.4717ms)
+✔ source retries synchronization once, escapes prompt timeout, and never auto-retries an SMS (0.427272ms)
+✔ virtual radio consumes actual AT output; network failure preserves continued measurement (1.022409ms)
+✔ source FONA contacts match actual twelve pin names and two real mounting holes (1.385894ms)
+✔ every fitted wire has distinct physical endpoints and separate first/second operations (1.582738ms)
+✔ assembly advances only from actual bounded fitting time, pauses, and reverses with sources off (0.897317ms)
+ℹ tests 10
+ℹ suites 0
+ℹ pass 10
+ℹ fail 0
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 606.48057

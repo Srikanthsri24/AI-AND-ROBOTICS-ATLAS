@@ -1,0 +1,26 @@
+# GSM energy meter workshop — private foundation, 7 December 2026
+
+Project: directory65, GSM Smart Energy Meter. This is not registered as a public workshop and does not increase the verified109/150 count. Preview: `/scripts/fixtures/gsm-energy-workshop.html`; `?assembled` prepares the independent inspection fixture by replaying the same guarded assembly actions. The normal fixture starts empty.
+
+## Implemented
+
+A project-specific bench separates the USB-powered Uno/INA logic, measured5V load loop and protected modem battery. It uses the existing source-layout UnoR3 and INA219 plus a new source-layout FONA800, real mounting-hole locations and insulating supports, actual underside SIM holder, u.FL antenna, perforated170-point breadboard, two colour-banded220Ω resistors, separate connector types, computer, supply and simulated destination phone. Fixed FONA/breadboard/support extrusion geometry is reused during runtime updates. Whole-bench framing fits the actual viewport; part focus supports the holder clearance above the bench instead of looking through the table. Actual surfaces highlight and identify their role/connection.
+
+There are52 ordered fitting actions: support/board/card/fastener placement, breadboard, resistors, antenna/battery lead, opening the two INA clamps, separate first/second ends for16 wires, clamp retention and USB. Sources lock assembly changes. Open/220Ω/440Ω selects the actual return endpoint; changing it requires the measured source off. Male plugs, female header sockets, stripped terminal cores and source plugs have different geometry. The two source clamp cores use the shared terminal-floor geometry. This is authored placement, not cable-force or routing-clearance certification.
+
+The browser controller models the published Arduino sketch’s250ms sample gating, initial sample priming, trapezoidal watt-hours, invalid-sample/gap rejection and boot sensor halt. Its distinct virtual modem consumes actual emitted AT commands, supplies delayed replies, preserves the requested power/energy snapshot and requires CMGS plus OK before acceptance. A failed network request does not stop sensing or automatically repeat the SMS. The source retries AT synchronization once; prompt timeout emits Escape. The fixture rehearses upload, never compiles/uploads to real hardware, and sends no real SMS. Ideal load readings and virtual radio delays are educational approximations.
+
+FONA provenance and required CC BY-SA3.0 notices are retained in `asset-sources/adafruit-fona800` and `public/third-party/adafruit-fona800`. Reproducer: `scripts/extract-fona800-board.py`. Source outline, pads and footprints are retained; heights and component interiors are authored. Existing Uno/INA attribution remains applicable.
+
+## Evidence
+
+- Ten tests pass: measurement/integration, resistor comparison, bad samples/gaps, recipient and pending-request guards, ordered AT replies, timeout/retry behaviour, virtual network failure while sensing, source header mapping, unique wire contacts and all ordered assembly transitions. `tests/gsm-energy-{controller,workshop}.test.mjs`.
+- Native Chrome1300×1000 and390×844:14 actual modem/retaining surfaces clicked and highlighted per viewport; working meter accumulates energy, delivers one virtual snapshot, rejects a subsequent unavailable-network request and continues sampling. Both run all52 assembly actions from the empty fixture, checking every seated wire end’s actual world position and selecting each completed lead. Pause/resume holds the moving support. Actual source mounting bores raycast empty with nearby solid controls; final INA clamp poses are closed. Reproducer: `scripts/inspect-gsm-energy-workshop.cjs`.
+- A follow-up native run at both sizes verifies stable FONA/breadboard/support geometry UUIDs across runtime updates, Uno jumper metal reaching the actual socket contact level, and the actual moving VIN+ plate staying fixed while paused, then finishing after resume. `scripts/inspect-gsm-energy-refinements.cjs`.
+- Neutral whole-bench captures verify that framing does not select/highlight the entire fixture. Phone and source-board renders reviewed. No page errors or horizontal overflow in the full journey. All native browsers disconnected/closed before subsequent source changes. Full project TypeScript and diff whitespace checks pass.
+
+Logs and captures: `evidence/gsm-energy-*`. The last change only clears the initial selection and preserves selection when framing the whole bench; it has its own neutral-render check after the full functional journeys.
+
+## Release gates still open
+
+Do not register directory65 yet. Finish the student-facing programming/check sequence and experimental explanations, align the existing guide’s component references/selected-component Assembly view and Finished demo with this geometry, verify connector seating and final routing in context, add guarded navigation/progress recovery, then verify all six public routes on desktop/phone and a production build. The current private fixture is implementation and verification evidence for those next steps, not a completed project release. Phase1 stays109/150,41 remaining; Phase2 stays61 pending. The full211-guide goal remains active.

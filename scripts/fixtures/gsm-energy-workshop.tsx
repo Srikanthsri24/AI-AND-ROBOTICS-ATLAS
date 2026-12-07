@@ -1,0 +1,1 @@
+import{createRoot}from'react-dom/client';import Workshop from'../../src/modules/GsmEnergyWorkshopPreview';createRoot(document.getElementById('root')!).render(<Workshop assembled={new URLSearchParams(location.search).has('assembled')}/>);
