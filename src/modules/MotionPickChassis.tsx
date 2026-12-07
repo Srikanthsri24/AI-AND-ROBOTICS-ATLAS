@@ -17,7 +17,7 @@ function ring(outer:number,inner:number,hex=false){const s=new Shape();if(hex){f
  * It shares matched TT wheel/caster component envelopes, never a generic full
  * project model. Retainers, open bores and the independent wheel poses remain
  * actual geometry. Withdrawal is an explicit unpowered inspection pose. */
-export default function MotionPickChassis({selected='',choose=()=>{},leftAngle=0,rightAngle=0,casterAngle=0,wheelWithdrawal=0}:{selected?:string;choose?:(id:string)=>void;leftAngle?:number;rightAngle?:number;casterAngle?:number;wheelWithdrawal?:number}){
+export default function MotionPickChassis({selected='',choose=()=>{},leftAngle=0,rightAngle=0,casterAngle=0,wheelWithdrawal=0,showLiftFasteners=true}:{selected?:string;choose?:(id:string)=>void;leftAngle?:number;rightAngle?:number;casterAngle?:number;wheelWithdrawal?:number;showLiftFasteners?:boolean}){
  const s=useMemo(()=>{
   const deck=new Shape();for(const[i,[x,z]]of[[-84,-45],[84,-45],[84,-40],[62.2,-40],[62.2,33],[84,33],[84,195],[-84,195],[-84,33],[-62.2,33],[-62.2,-40],[-84,-40]].entries())i?deck.lineTo(x,-z):deck.moveTo(x,-z);deck.closePath();for(const h of motionDeckHoles)bore(deck,h.x,-h.z,h.radius);
   const collar=rect(25.2,17.7);collar.holes.push(rect(22.8,15.3));
@@ -35,14 +35,14 @@ export default function MotionPickChassis({selected='',choose=()=>{},leftAngle=0
   {owner('motion-rover-deck',<mesh position={[0,C.bottom,0]} rotation={[-Math.PI/2,0,0]} castShadow receiveShadow><extrudeGeometry args={[s.deck,{depth:3,bevelEnabled:false,curveSegments:40}]}/><meshPhysicalMaterial {...mat('motion-rover-deck','#c8ae77')} transparent opacity={.83} roughness={.32} transmission={.12} thickness={3}/></mesh>)}
   {([-1,1] as const).map(side=>{const key=side<0?'left':'right',id='motion-'+key+'-wheel',motor='motion-'+key+'-motor';return <group key={side}>
    <group position={[side*(C.wheelX+wheelWithdrawal),C.wheelY,C.axleZ]}>{owner(id,<group scale={pickChassisWheelScale}><BluetoothCarWheel hubBore={s.hubBore} spin={side<0?leftAngle:rightAngle} selected={selected===id} name={id+'-rotation'}/></group>)}</group>
-   <group position={[side*C.motorX,C.motorY,C.axleZ]}>
+   <group name={`motion-${key}-motor-module`}><group position={[side*C.motorX,C.motorY,C.axleZ]}>
     {owner(motor,<>{box(motor,[0,0,0],[22.5,15,45],'#e3b62e')}{box(motor,[0,2,-15],[21.5,11,17.5],'#e7bd42')}{[-7,7].map(z=><group key={z}>{box(motor,[0,0,z],[22.7,15.2,1.3],'#cf9f24')}</group>)}<mesh position={[0,0,32]} rotation={[Math.PI/2,0,0]} castShadow><cylinderGeometry args={[7,7,24.5,32]}/><meshStandardMaterial {...mat(motor,'#acb5ba',.75)}/></mesh>{box(motor,[0,0,45.5],[14.5,12.5,2.75],'#343b43')}<mesh position={[side*(11.25+pickDriveHub.shaftRoot-C.motorX)/2,3.5,0]} rotation={[0,0,Math.PI/2]} castShadow><cylinderGeometry args={[5.1,5.1,pickDriveHub.shaftRoot-C.motorX-11.25,32]}/><meshStandardMaterial {...mat(motor,'#d8cdb1')}/></mesh>{[-16.5,16.5].map(z=><mesh key={z} position={[side*11.4,1.25,z]} rotation={[0,0,Math.PI/2]}><cylinderGeometry args={[1.4,1.4,1,16]}/><meshStandardMaterial {...mat(motor,'#8e8a7c',.65)}/></mesh>)}</>)}
     {[-3.5,3.5].map((x,i)=>owner(`motion-${key}-terminal-${i}`,box(`motion-${key}-terminal-${i}`,[x,0,48.25],[1.4,3,3.25],'#bfa56a',.75)))}
    </group>
    {owner('motion-'+key+'-supports',<>{[-7,7].map(z=><group key={z}>{extrude('motion-'+key+'-supports',s.collar,[side*75,29,z-1],[0,0,0],2,'#9ba8b5',.6)}{extrude('motion-'+key+'-supports',s.feet[side<0?0:1],[side*53.2,32.6,z],[-Math.PI/2,0,0],2.4,'#9ba8b5',.6)}</group>)}</>)}
-  </group>;})}
+  </group></group>;})}
   {motionMotorMounts.map(m=>anchor(`motion-motor-anchor-${m.side<0?'left':'right'}-${m.z}`,m.x,m.z,38,29.6))}
-  {motionLiftMounts.map((m,i)=>anchor('motion-lift-deck-fastener-'+i,m.x,m.z,41,32))}
+  {showLiftFasteners&&motionLiftMounts.map((m,i)=>anchor('motion-lift-deck-fastener-'+i,m.x,m.z,41,32))}
   <Scope from="pick-drive" to="motion-drive"><DriveRetention leftAngle={leftAngle} rightAngle={rightAngle} wheelWithdrawal={wheelWithdrawal} selected={selected.replace(/^motion-drive/,'pick-drive')} choose={id=>choose(id.replace(/^pick-drive/,'motion-drive'))}/></Scope>
   <group position={[0,0,C.casterZ]}>
    {owner('motion-caster-wheel',<mesh position={[0,10,0]} rotation={[casterAngle,0,Math.PI/2]} castShadow><latheGeometry args={[s.caster,48]}/><meshStandardMaterial {...mat('motion-caster-wheel','#313942')} roughness={.8}/></mesh>)}

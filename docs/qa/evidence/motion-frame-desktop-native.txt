@@ -1,0 +1,211 @@
+Actual frame units / part metadata PASS 1300 [
+  {
+    id: 'caster-lower-washer',
+    part: 'motion-caster-lower-washer',
+    count: 1,
+    metadata: true
+  },
+  {
+    id: 'caster-fork',
+    part: 'motion-caster-fork',
+    count: 1,
+    metadata: true
+  },
+  {
+    id: 'caster-bearing',
+    part: 'motion-caster-bearing',
+    count: 1,
+    metadata: true
+  },
+  {
+    id: 'caster-stem',
+    part: 'motion-caster-stem',
+    count: 1,
+    metadata: true
+  },
+  {
+    id: 'caster-top-washer',
+    part: 'motion-caster-top-washer',
+    count: 1,
+    metadata: true
+  },
+  {
+    id: 'caster-stem-nut',
+    part: 'motion-caster-stem-nut',
+    count: 1,
+    metadata: true
+  },
+  {
+    id: 'caster-wheel',
+    part: 'motion-caster-wheel',
+    count: 1,
+    metadata: true
+  },
+  {
+    id: 'caster-axle',
+    part: 'motion-caster-axle',
+    count: 1,
+    metadata: true
+  },
+  {
+    id: 'caster-axle-washer',
+    part: 'motion-caster-axle-washer',
+    count: 1,
+    metadata: true
+  },
+  {
+    id: 'caster-axle-nut',
+    part: 'motion-caster-axle-nut',
+    count: 1,
+    metadata: true
+  },
+  {
+    id: 'left-motor',
+    part: 'motion-left-motor',
+    count: 2,
+    metadata: true
+  },
+  {
+    id: 'left-support-screw--7',
+    part: 'motion-motor-anchor-left--7',
+    count: 1,
+    metadata: true
+  },
+  {
+    id: 'left-support-screw-7',
+    part: 'motion-motor-anchor-left-7',
+    count: 1,
+    metadata: true
+  },
+  {
+    id: 'left-support-nut--7',
+    part: 'motion-motor-anchor-left--7',
+    count: 1,
+    metadata: true
+  },
+  {
+    id: 'left-support-nut-7',
+    part: 'motion-motor-anchor-left-7',
+    count: 1,
+    metadata: true
+  },
+  {
+    id: 'left-wheel',
+    part: 'motion-left-wheel',
+    count: 1,
+    metadata: true
+  },
+  {
+    id: 'left-wheel-washer',
+    part: 'motion-drive-left-washer',
+    count: 1,
+    metadata: true
+  },
+  {
+    id: 'left-wheel-screw',
+    part: 'motion-drive-left-screw',
+    count: 1,
+    metadata: true
+  },
+  {
+    id: 'right-motor',
+    part: 'motion-right-motor',
+    count: 2,
+    metadata: true
+  },
+  {
+    id: 'right-support-screw--7',
+    part: 'motion-motor-anchor-right--7',
+    count: 1,
+    metadata: true
+  },
+  {
+    id: 'right-support-screw-7',
+    part: 'motion-motor-anchor-right-7',
+    count: 1,
+    metadata: true
+  },
+  {
+    id: 'right-support-nut--7',
+    part: 'motion-motor-anchor-right--7',
+    count: 1,
+    metadata: true
+  },
+  {
+    id: 'right-support-nut-7',
+    part: 'motion-motor-anchor-right-7',
+    count: 1,
+    metadata: true
+  },
+  {
+    id: 'right-wheel',
+    part: 'motion-right-wheel',
+    count: 1,
+    metadata: true
+  },
+  {
+    id: 'right-wheel-washer',
+    part: 'motion-drive-right-washer',
+    count: 1,
+    metadata: true
+  },
+  {
+    id: 'right-wheel-screw',
+    part: 'motion-drive-right-screw',
+    count: 1,
+    metadata: true
+  }
+]
+Actual frame click / material / explanation PASS 1300 0 motion-caster-lower-washer
+Frame fitting / endpoints / retained buffers PASS 1300 0
+Actual frame click / material / explanation PASS 1300 1 motion-caster-fork
+Frame fitting / endpoints / retained buffers PASS 1300 1
+Actual frame click / material / explanation PASS 1300 2 motion-caster-bearing
+Frame fitting / endpoints / retained buffers PASS 1300 2
+Actual frame click / material / explanation PASS 1300 3 motion-caster-stem
+Frame fitting / endpoints / retained buffers PASS 1300 3
+Actual frame click / material / explanation PASS 1300 4 motion-caster-top-washer
+Frame fitting / endpoints / retained buffers PASS 1300 4
+Actual frame click / material / explanation PASS 1300 5 motion-caster-stem-nut
+Frame fitting / endpoints / retained buffers PASS 1300 5
+Actual frame click / material / explanation PASS 1300 6 motion-caster-wheel
+Frame fitting / endpoints / retained buffers PASS 1300 6
+Actual frame click / material / explanation PASS 1300 7 motion-caster-axle
+Frame fitting / endpoints / retained buffers PASS 1300 7
+Actual frame click / material / explanation PASS 1300 8 motion-caster-axle-washer
+Frame fitting / endpoints / retained buffers PASS 1300 8
+Actual frame click / material / explanation PASS 1300 9 motion-caster-axle-nut
+Frame fitting / endpoints / retained buffers PASS 1300 9
+Actual frame click / material / explanation PASS 1300 10 motion-left-motor
+Frame fitting / endpoints / retained buffers PASS 1300 10
+Actual frame click / material / explanation PASS 1300 11 motion-motor-anchor-left--7
+Frame fitting / endpoints / retained buffers PASS 1300 11
+Actual frame click / material / explanation PASS 1300 12 motion-motor-anchor-left-7
+Frame fitting / endpoints / retained buffers PASS 1300 12
+Actual frame click / material / explanation PASS 1300 13 motion-motor-anchor-left--7
+Frame fitting / endpoints / retained buffers PASS 1300 13
+Actual frame click / material / explanation PASS 1300 14 motion-motor-anchor-left-7
+Frame fitting / endpoints / retained buffers PASS 1300 14
+Actual frame click / material / explanation PASS 1300 15 motion-left-wheel
+Frame fitting / endpoints / retained buffers PASS 1300 15
+Actual frame click / material / explanation PASS 1300 16 motion-drive-left-washer
+Frame fitting / endpoints / retained buffers PASS 1300 16
+Actual frame click / material / explanation PASS 1300 17 motion-drive-left-screw
+Frame fitting / endpoints / retained buffers PASS 1300 17
+Actual frame click / material / explanation PASS 1300 18 motion-right-motor
+Frame fitting / endpoints / retained buffers PASS 1300 18
+Actual frame click / material / explanation PASS 1300 19 motion-motor-anchor-right--7
+Frame fitting / endpoints / retained buffers PASS 1300 19
+Actual frame click / material / explanation PASS 1300 20 motion-motor-anchor-right-7
+Frame fitting / endpoints / retained buffers PASS 1300 20
+Actual frame click / material / explanation PASS 1300 21 motion-motor-anchor-right--7
+Frame fitting / endpoints / retained buffers PASS 1300 21
+Actual frame click / material / explanation PASS 1300 22 motion-motor-anchor-right-7
+Frame fitting / endpoints / retained buffers PASS 1300 22
+Actual frame click / material / explanation PASS 1300 23 motion-right-wheel
+Frame fitting / endpoints / retained buffers PASS 1300 23
+Actual frame click / material / explanation PASS 1300 24 motion-drive-right-washer
+Frame fitting / endpoints / retained buffers PASS 1300 24
+Actual frame click / material / explanation PASS 1300 25 motion-drive-right-screw
+Frame fitting / endpoints / retained buffers PASS 1300 25
+Motion frame native browser closed
