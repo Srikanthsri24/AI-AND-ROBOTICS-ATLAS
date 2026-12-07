@@ -1,0 +1,42 @@
+{
+  "origin": "http://127.0.0.1:5213",
+  "build": "/tmp/atlas-locator-release-cards.a7E7SO",
+  "results": [
+    {
+      "name": "learning",
+      "file": "inspect-locator-learning.cjs",
+      "log": "/tmp/locator-compiled-learning.txt",
+      "seconds": 89.863
+    },
+    {
+      "name": "assembly",
+      "file": "inspect-locator-assembly-public.cjs",
+      "log": "/tmp/locator-compiled-assembly.txt",
+      "seconds": 221.505
+    },
+    {
+      "name": "routes",
+      "file": "inspect-locator-release.cjs",
+      "log": "/tmp/locator-compiled-routes.txt",
+      "seconds": 16.319
+    },
+    {
+      "name": "components",
+      "file": "inspect-locator-guide-public.cjs",
+      "log": "/tmp/locator-compiled-components.txt",
+      "seconds": 44.394
+    },
+    {
+      "name": "demo",
+      "file": "inspect-locator-demo.cjs",
+      "log": "/tmp/locator-compiled-demo.txt",
+      "seconds": 83.39
+    },
+    {
+      "name": "student",
+      "file": "inspect-locator-student.cjs",
+      "log": "/tmp/locator-compiled-student.txt",
+      "seconds": 101.105
+    }
+  ]
+}

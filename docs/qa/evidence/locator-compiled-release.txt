@@ -1,0 +1,75 @@
+START compiled learning
+Actual source-evidence experiment recorded PASS 1300 1
+Actual source-evidence experiment recorded PASS 1300 2
+Actual source-evidence experiment recorded PASS 1300 3
+Actual source-evidence experiment recorded PASS 1300 4
+Actual source-evidence experiment recorded PASS 1300 5
+All five ordered real-source comparisons / CSV / historical rows with sources off / undo clears evidence / no errors or overflow PASS 1300
+Actual source-evidence experiment recorded PASS 390 1
+Actual source-evidence experiment recorded PASS 390 2
+Actual source-evidence experiment recorded PASS 390 3
+Actual source-evidence experiment recorded PASS 390 4
+Actual source-evidence experiment recorded PASS 390 5
+All five ordered real-source comparisons / CSV / historical rows with sources off / undo clears evidence / no errors or overflow PASS 390
+Locator learning browser closed
+PASS compiled learning
+START compiled assembly
+Actual ordered fitting / surface click / material / label PASS 1300 1 locator-support-mega-0
+Actual ordered fitting / surface click / material / label PASS 1300 11 locator-bread
+Actual ordered fitting / surface click / material / label PASS 1300 21 locator-wire-gps-vin-from
+Actual ordered fitting / surface click / material / label PASS 1300 31 locator-wire-gps-tx-from
+Actual ordered fitting / surface click / material / label PASS 1300 41 locator-wire-send-ground-from
+All42 actual animated owners in frame / complete metadata /13 fixed-length cable paths PASS 1300 126
+Full empty-tray42-fit object carried into programming and back with both supplies off PASS 1300
+Public exact pause / undo / refit / reset / no overflow PASS 1300
+Actual ordered fitting / surface click / material / label PASS 390 1 locator-support-mega-0
+Actual ordered fitting / surface click / material / label PASS 390 11 locator-bread
+Actual ordered fitting / surface click / material / label PASS 390 21 locator-wire-gps-vin-from
+Actual ordered fitting / surface click / material / label PASS 390 31 locator-wire-gps-tx-from
+Actual ordered fitting / surface click / material / label PASS 390 41 locator-wire-send-ground-from
+All42 actual animated owners in frame / complete metadata /13 fixed-length cable paths PASS 390 126
+Full empty-tray42-fit object carried into programming and back with both supplies off PASS 390
+Public exact pause / undo / refit / reset / no overflow PASS 390
+Locator public assembly browser closed
+PASS compiled assembly
+START compiled routes
+Six public stages / actual sketch and upload instructions / guided workshop link / empty assembly gate / demo return without completing work /112 of150 inventory / pending guide hidden PASS 1300
+Six public stages / actual sketch and upload instructions / guided workshop link / empty assembly gate / demo return without completing work /112 of150 inventory / pending guide hidden PASS 390
+Locator release browser closed
+PASS compiled routes
+START compiled components
+Public eight matched component cards / ready toggle / local source notes PASS production 1300
+Public prepared cover and reviewed-stage availability gate PASS production 1300
+Public BOM / same selected model and1920px reference / actual material + surface label / explanatory wiring / reset PASS production 1300 mega
+Public BOM / same selected model and1920px reference / actual material + surface label / explanatory wiring / reset PASS production 1300 gps
+Public BOM / same selected model and1920px reference / actual material + surface label / explanatory wiring / reset PASS production 1300 modem
+Public BOM / same selected model and1920px reference / actual material + surface label / explanatory wiring / reset PASS production 1300 battery
+Public BOM / same selected model and1920px reference / actual material + surface label / explanatory wiring / reset PASS production 1300 switch
+Public BOM / same selected model and1920px reference / actual material + surface label / explanatory wiring / reset PASS production 1300 breadboard
+Public BOM / same selected model and1920px reference / actual material + surface label / explanatory wiring / reset PASS production 1300 usb
+Public BOM / same selected model and1920px reference / actual material + surface label / explanatory wiring / reset PASS production 1300 bank
+Public ready control / local attribution / cover / reviewed stage gate / return / verified workshop inventory / no page errors PASS production 1300
+Public eight matched component cards / ready toggle / local source notes PASS production 390
+Public prepared cover and reviewed-stage availability gate PASS production 390
+Public BOM / same selected model and1920px reference / actual material + surface label / explanatory wiring / reset PASS production 390 mega
+Public BOM / same selected model and1920px reference / actual material + surface label / explanatory wiring / reset PASS production 390 gps
+Public BOM / same selected model and1920px reference / actual material + surface label / explanatory wiring / reset PASS production 390 modem
+Public BOM / same selected model and1920px reference / actual material + surface label / explanatory wiring / reset PASS production 390 battery
+Public BOM / same selected model and1920px reference / actual material + surface label / explanatory wiring / reset PASS production 390 switch
+Public BOM / same selected model and1920px reference / actual material + surface label / explanatory wiring / reset PASS production 390 breadboard
+Public BOM / same selected model and1920px reference / actual material + surface label / explanatory wiring / reset PASS production 390 usb
+Public BOM / same selected model and1920px reference / actual material + surface label / explanatory wiring / reset PASS production 390 bank
+Public ready control / local attribution / cover / reviewed stage gate / return / verified workshop inventory / no page errors PASS production 390
+Locator public guide browser closed production
+PASS compiled components
+START compiled demo
+All13 source-gated scenes / actual USB and keyed battery motion /0.22mm cap / accepted-before-phone freeze / pause / direct shield highlight-label / rendered immutable inbox / stale refusal / independent replay and learner progress PASS 1300 {"hostSamples":14,"megaSamples":15,"batterySamples":65}
+All13 source-gated scenes / actual USB and keyed battery motion /0.22mm cap / accepted-before-phone freeze / pause / direct shield highlight-label / rendered immutable inbox / stale refusal / independent replay and learner progress PASS 390 {"hostSamples":12,"megaSamples":13,"batterySamples":66}
+Locator demo browser closed production
+PASS compiled demo
+START compiled student
+Restored40→42 real fits / guarded handoff / three preparations / recipient and modem-off gates / actual Send and receipt / source-off return / undo invalidation / partial refit and safe recovery PASS 1300
+Restored40→42 real fits / guarded handoff / three preparations / recipient and modem-off gates / actual Send and receipt / source-off return / undo invalidation / partial refit and safe recovery PASS 390
+Locator student browser closed
+PASS compiled student
+All requested sequential compiled tracker journeys passed.

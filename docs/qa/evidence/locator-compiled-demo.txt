@@ -1,0 +1,3 @@
+All13 source-gated scenes / actual USB and keyed battery motion /0.22mm cap / accepted-before-phone freeze / pause / direct shield highlight-label / rendered immutable inbox / stale refusal / independent replay and learner progress PASS 1300 {"hostSamples":14,"megaSamples":15,"batterySamples":65}
+All13 source-gated scenes / actual USB and keyed battery motion /0.22mm cap / accepted-before-phone freeze / pause / direct shield highlight-label / rendered immutable inbox / stale refusal / independent replay and learner progress PASS 390 {"hostSamples":12,"megaSamples":13,"batterySamples":66}
+Locator demo browser closed production

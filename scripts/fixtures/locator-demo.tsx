@@ -1,0 +1,1 @@
+import{createRoot}from'react-dom/client';import Demo from'../../src/modules/LocatorDemo';createRoot(document.getElementById('root')!).render(<main style={{padding:16,background:'#f7f6fc'}}><Demo/></main>);

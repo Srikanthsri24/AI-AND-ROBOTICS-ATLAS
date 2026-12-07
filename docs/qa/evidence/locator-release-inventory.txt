@@ -1,0 +1,2 @@
+{"catalog":211,"publishedGuides":150,"registeredWorkshops":112,"registeredRenderBranches":112,"phase1Cohort":150,"phase1Registered":112,"phase1AwaitingWorkshop":38,"phase2Cohort":61,"phase2Published":0,"phase2Registered":0,"phase2AwaitingWorkshop":61,"phase2Unpublished":61}
+Inventory scope, uniqueness and publication/registration relationships PASS

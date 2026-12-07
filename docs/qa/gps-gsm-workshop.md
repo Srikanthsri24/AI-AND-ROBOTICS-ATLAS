@@ -1,6 +1,6 @@
-# GPS and GSM location tracker — development QA
+# GPS and GSM location tracker — QA and release evidence
 
-Project: `directory-67`. **Unpublished sixth stage.** The completed-workshop registry remains111/150; Phase2 remains unpublished. This is a project-specific foundation, not a complete workshop.
+Project: `directory-67`. **Verified public sixth stage and matched working demo.** Current Phase1 inventory:112/150 workshops,38 pending. Phase2:61 guides remain unpublished. The development checkpoints below are historical; the final release section records current evidence. The full211-guide goal remains active.
 
 ## Source behaviour
 
@@ -141,3 +141,36 @@ Verification:
 Visual evidence from the compiled build: [Mega desktop](evidence/locator-public-mega-desktop.png), [modem phone](evidence/locator-public-modem-phone.png), [Send switch phone](evidence/locator-public-switch-phone.png). Reproduce references with `scripts/render-locator-guide-kit.cjs`, isolated views with `scripts/inspect-locator-guide-parts.cjs`, and public journeys with `scripts/inspect-locator-guide-public.cjs`. `LOCATOR_ORIGIN` and `LOCATOR_TAG` select a compiled local preview.
 
 This checkpoint improves the existing published Components/Assembly/overview pages; it does not register a sixth stage. The actual student workshop stays private at `/scripts/fixtures/locator-workshop.html` pending its source-driven narrated Finished demo, final public programming/workshop integration and full six-stage recovery/release checks. Phase1 stays111/150 workshops (39 pending); Phase2 stays61 pending. The full211-guide goal remains active.
+
+
+## Verified six-stage public release — 7 December 2026
+
+Directory67 is registered as workshop112. Overview, Components, selected-component Assembly, Arduino Program & test, the new working Finished demo and the guided3D Workshop share the same project-specific source-layout Mega/GPS/FONA circuit and prepared kit. The earlier generic GPS demo is replaced on the public route. The workshop starts from an empty tray, carries the actual completed assembly into programming, records source-backed experiments and restores progress with both supplies off. Embedded headings and source notes are integrated into the existing Atlas page.
+
+The working demo has13 scenes, including ready and complete. It seats the real host/Mega plugs in order, acquires fresh RMC data through the retained source counterpart, seats the keyed modem battery, holds the actual Send cap down, changes the sample position without changing the copied payload, waits for actual AT replies, then shows the separate phone receipt. It briefly holds the real modem-accepted state before delivery for a clearly labelled comparison. Later it stops RMC reports, waits for the actual10s source cutoff and produces a genuine locally refused Send request. The final result is held for inspection. Replay creates a new operating example and never writes learner progress. The tour uses short captions, optional explanations that pause playback, actual part selection/labels and full-circuit/component camera views. Its data and radio timings remain invented classroom examples, not live GPS/carrier performance.
+
+Final verification:
+
+- All59 focused controller, radio, board, fitting, cable, checkpoint, experiment, reference-asset and demo tests pass. The six new demo tests cover the complete event-gated sequence, the real acceptance freeze, user pause, physical assembly interlock, immutable payload and independent replay. [Current tests](evidence/locator-release-tests.txt).
+- Full application `tsc --noEmit` exits0. The production build passes in an isolated temporary directory, retaining the existing large-chunk advisory. Repository `dist` is unchanged. [Build](evidence/locator-release-build.txt).
+- Six native verification jobs run sequentially against the **same final compiled build**. Every job exits0 after confirming its browser closed. Both1300px and390px journeys pass in every job. [Compiled report](evidence/locator-compiled-release-report.json), [combined log](evidence/locator-compiled-release.txt).
+- **Routes:** all six stages, actual retained .ino bytes, Mega/IDE/library/serial instructions, the Workshop link, empty-tray/programming gate, Demo→Workshop return without completing learner work,112/150 inventory and a hidden pending guide. [Routes](evidence/locator-compiled-routes.txt).
+- **Components:** all eight matching full-resolution references and actual selected Assembly models,16 direct part/material/surface-label selections, wiring explanations, reset, local source notes and return navigation. [Components](evidence/locator-compiled-components.txt).
+- **Assembly:** starts genuinely empty and fits all42 actions at each width. All84 actual fitting targets are clicked/highlighted/labelled;252 sampled moving-owner bounds stay in frame. All13 prepared wire lengths remain fixed. The resulting42-fit object is carried into programming and back with both physical supplies off, then undo, refit and reset pass. Native user pause is exact. This public learner check does not expose or claim the private development guard-flag controls; real powered return guards are covered by the student journey. [Full public assembly](evidence/locator-compiled-assembly.txt).
+- **Student programming/recovery:** restores a valid40-fit checkpoint, animates the final two fits and checks all three preparation cards, invalid-recipient and modem-off loading guards, actual Send/receipt, actual source-off return, undo invalidation and partial-refit/safe programming recovery. It verifies the published embedded flow; the separate full assembly job provides empty-tray coverage. [Student journey](evidence/locator-compiled-student.txt).
+- **Experiments:** all five actual source-backed comparisons are recorded and exported. Historical results reopen with no live fix/session/inbox, and assembly undo invalidates them. The results panel uses readable cards whenever its own width is too narrow for the table, including a desktop layout beside the Atlas sidebar. Both viewports verify visible results without cell/card or page overflow. [Experiments](evidence/locator-compiled-learning.txt).
+- **Working demo:** every source-gated scene appears in order. Actual USB body and battery plug positions match the modeled insertion trajectories; cap travel is0.22mm. A paused acceptance has one submission and zero receipts. The actual rendered phone receives the original coordinates while live GPS has changed. Stale Send creates no second request. Direct SIM800L surface picking/material highlighting, readable selected-phone text, exact pause, replay/reset and unchanged learner storage all pass. [Compiled demo](evidence/locator-compiled-demo.txt).
+- The source inventory audit preserves the frozen150-guide Phase1 cohort and the original211-guide catalog. Registration and actual sixth-stage render branches both total112;38 Phase1 workshops and61 unpublished Phase2 guides remain. This inventory proves routing/publication relationships, not visual quality by itself. [Inventory audit](evidence/locator-release-inventory.txt), [current inventory](../workshop-inventory.json).
+
+The checks caught two real integration issues before release: legacy global header flex/height rules let the phone demo introduction overlap the stage navigation, and the sidebar made the results column narrower than its browser viewport suggested. A scoped normal-flow demo header and container-responsive comparison cards fix these; the full compiled sequence passes after both corrections.
+
+Visuals from the final compiled build: [accepted before phone receipt](evidence/locator-release-acceptance-desktop.png), [readable receiving phone](evidence/locator-release-phone.png), [assembled tracker desktop](evidence/locator-release-assembly-desktop.png), [assembled tracker phone](evidence/locator-release-assembly-phone.png), [recorded phone comparisons](evidence/locator-release-results-phone.png).
+
+Local public routes:
+
+- `http://127.0.0.1:5190/#/project-builder/directory-67/workshop`
+- `http://127.0.0.1:5190/#/project-builder/directory-67/demo`
+
+Reproduce the compiled checks by serving an isolated Vite production build and running `scripts/check-locator-compiled-release.cjs` with `LOCATOR_ORIGIN` set to that preview. The coordinator keeps browser jobs sequential and retains each log. `scripts/audit-workshop-progress.cjs --write` refreshes the structural inventory.
+
+This is a verified source release, not an AWS deployment. Remaining toward the full goal:38 Phase1 workshops, then61 Phase2 guides with all six stages. Next Phase1 guide: `directory-75`, Motion-Controlled Pick-and-Place Obstacle Avoider. Do not mark the full211-guide objective complete.

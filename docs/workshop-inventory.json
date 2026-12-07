@@ -4,11 +4,11 @@
   "counts": {
     "catalog": 211,
     "publishedGuides": 150,
-    "registeredWorkshops": 108,
-    "registeredRenderBranches": 108,
+    "registeredWorkshops": 112,
+    "registeredRenderBranches": 112,
     "phase1Cohort": 150,
-    "phase1Registered": 108,
-    "phase1AwaitingWorkshop": 42,
+    "phase1Registered": 112,
+    "phase1AwaitingWorkshop": 38,
     "phase2Cohort": 61,
     "phase2Published": 0,
     "phase2Registered": 0,
@@ -16,6 +16,18 @@
     "phase2Unpublished": 61
   },
   "renderedWorkshopComponents": {
+    "directory-67": [
+      "LocatorWorkshop"
+    ],
+    "directory-66": [
+      "HorizonWorkshop"
+    ],
+    "directory-65": [
+      "GsmEnergyWorkshop"
+    ],
+    "directory-64": [
+      "BleArmWorkshop"
+    ],
     "directory-63": [
       "MimicHandWorkshop"
     ],
@@ -773,9 +785,7 @@
     {
       "id": "directory-63",
       "title": "Animatronic Hand mimicking human gestures"
-    }
-  ],
-  "phase1AwaitingWorkshop": [
+    },
     {
       "id": "directory-64",
       "title": "Robotic Arm controlled via Bluetooth"
@@ -791,7 +801,9 @@
     {
       "id": "directory-67",
       "title": "GPS and GSM based location tracker"
-    },
+    }
+  ],
+  "phase1AwaitingWorkshop": [
     {
       "id": "directory-75",
       "title": "Motion Controlled Pick & Place Obstacle Avoider Robot"

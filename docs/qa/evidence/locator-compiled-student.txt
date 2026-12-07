@@ -1,0 +1,3 @@
+Restored40→42 real fits / guarded handoff / three preparations / recipient and modem-off gates / actual Send and receipt / source-off return / undo invalidation / partial refit and safe recovery PASS 1300
+Restored40→42 real fits / guarded handoff / three preparations / recipient and modem-off gates / actual Send and receipt / source-off return / undo invalidation / partial refit and safe recovery PASS 390
+Locator student browser closed
