@@ -1,0 +1,5 @@
+Actual slow-motion unloaded output, spline selection and observed neutral gate PASS 1300
+Sources disconnected / exact plug-lift pause / free connector / checked-servo handoff PASS 1300
+Actual slow-motion unloaded output, spline selection and observed neutral gate PASS 390
+Sources disconnected / exact plug-lift pause / free connector / checked-servo handoff PASS 390
+Horizon neutral native browser closed

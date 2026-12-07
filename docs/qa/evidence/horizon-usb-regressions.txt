@@ -1,0 +1,13 @@
+✔ 650 mm tracker USB route retains source-layout Uno and host connector ends across independent withdrawal (200.624095ms)
+✔ ordered connection fits host before Uno; disconnect removes Uno before host; frame partitioning preserves travel (1.615434ms)
+✔ tap USB plugs connect host first and power only after both actual poses seat (2.67168ms)
+✔ tap USB insertion duration is independent of frame partitioning (4.291625ms)
+✔ host lifts clear, cable endpoints follow both grips, and invalid travel is rejected (0.96424ms)
+ℹ tests 5
+ℹ suites 0
+ℹ pass 5
+ℹ fail 0
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 905.233112

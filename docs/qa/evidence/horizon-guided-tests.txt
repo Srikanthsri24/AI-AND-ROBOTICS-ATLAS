@@ -1,0 +1,39 @@
+✔ 24 electrical fittings require all sources off and retain exact pause / undo (2.874165ms)
+✔ sensor, switch, command and shared-reference circuits have independent continuity (0.919061ms)
+✔ all removable jumpers retain their prepared length and actual socket offsets (21.790316ms)
+✔ sensor service loops keep length and joints across the full yaw and insertion range (43.683466ms)
+✔ three servo conductors share one intact plug and keep illustrated service length (36.698457ms)
+✔ sampled moving sensor jackets clear the actual tilted panel envelope (82.236907ms)
+✔ 35ms edge debounce, held-at-boot and25second automatic start match sketch (2.782201ms)
+✔ all13 headings use actual pose and eight integer ADC reads after300ms (6.55891ms)
+✔ ties prefer the previous heading; exact-distance ties keep the earlier sample (1.873773ms)
+✔ dim scans preserve the previous winner and180 counts passes the threshold (2.173106ms)
+✔ settle interval, averaging floor, button edge during a scan and uint32 rollover (0.525237ms)
+✔ unpowered mechanics hold their pose; controller cannot manufacture panel movement (0.860929ms)
+✔ hood aperture and divider use the actual drawn sensor and lamp positions (0.610358ms)
+✔ completed circuit retains actual pose, flash and deliberately lifted reference without retaining power or RAM (3.959196ms)
+✔ unfinished fittings retain exact bounded progress for paused restoration (0.47835ms)
+✔ reject malformed, future-version and impossible chapter or fitting state (0.542594ms)
+✔ reject invalid program, pose, optical inputs and unintroduced lifted plugs (0.457491ms)
+✔ mechanical fitting requires an observed unloaded neutral check and both sources off (8.735888ms)
+✔ all20 distinct mechanics advance through actual fit progress, pause and reverse (3.742287ms)
+✔ a historical neutral check cannot admit a horn refit after the output has moved (0.608096ms)
+✔ neutral requires physical USB seating, centre program, powered actual settling and observed output (19.913266ms)
+✔ the actual test plug lifts only with both sources off and USB completely removed (0.910761ms)
+✔ observed pose drives each optical sample and pause holds every clock (7.0152ms)
+✔ a disabled servo cannot fabricate matching sample poses (1.977543ms)
+✔ covered sweep preserves retained heading and actual idle auto rescans (4.633234ms)
+✔ fixed-centre preparation requires powered settled output (1.066282ms)
+✔ a USB reboot starts a new sketch clock rather than immediately inheriting an overdue scan (3.581228ms)
+✔ a click reaches the35ms debounce even with100ms rendering frames (0.368419ms)
+✔ host seats first, Uno seats last, and logic is unavailable until completion (2.858323ms)
+✔ all USB poses retain350mm and clear the computer platform envelope (177.072759ms)
+✔ the added computer platform leaves existing circuit leads clear (27.495087ms)
+ℹ tests 31
+ℹ suites 0
+ℹ pass 31
+ℹ fail 0
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 1150.78183

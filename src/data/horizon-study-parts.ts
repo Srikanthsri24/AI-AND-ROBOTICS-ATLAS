@@ -22,7 +22,7 @@ const connections:Record<HorizonMechanicalId,string>={
  'horizon-hood-bands':'Two bands encircle the hood above the pedestal. The hood and sensor remain aligned with the carrier’s horizontal forward direction.',
 };
 export const horizonStudyParts=[
- ...horizonMechanicalFits.map(p=>({id:p.id,label:p.title.replace(/^(Place|Fit|Retain|Seat|Secure|Mount|Insulate) (the |a |two |four )?/,'').replace(/^./,s=>s.toUpperCase()),what:p.why,connection:connections[p.id]})),
+ ...horizonMechanicalFits.map(p=>({id:p.id,label:p.id==='horizon-servo-case'?'Servo case':p.title.replace(/^(Place|Fit|Retain|Seat|Secure|Mount|Insulate) (the |a |two |four )?/,'').replace(/^./,s=>s.toUpperCase()),what:p.why,connection:connections[p.id]})),
  {id:'horizon-servo-shaft',label:'Indexed output spline',what:'The visible index turns with the servo output. Centre is a commanded 90° servo position, displayed here as heading 0°.',connection:'A detached horn allows an unloaded centre check. Refit the horn only after disconnecting both supplies.'},
  {id:'horizon-servo-ears',label:'Stationary mounting ears',what:'Two real bores admit the mounting screws. The case stays fixed while the shaft turns.',connection:'The ear undersides sit on the two insulating supports.'},
  {id:'horizon-servo-gearcase',label:'Servo gear cover',what:'The cover retains the reduction train and supports the output bearing.',connection:'It is part of the servo case, not the rotating carrier.'},

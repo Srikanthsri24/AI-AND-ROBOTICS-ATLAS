@@ -1,0 +1,5 @@
+Actual checked build / paused partial fitting / reload / resume / reset PASS 1300
+Explicit circuit checkpoint / actual40deg head / lifted REF / fresh unpowered USB session PASS 1300
+Actual checked build / paused partial fitting / reload / resume / reset PASS 390
+Explicit circuit checkpoint / actual40deg head / lifted REF / fresh unpowered USB session PASS 390
+Horizon checkpoint native browser closed

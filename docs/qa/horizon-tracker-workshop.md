@@ -2,7 +2,7 @@
 
 Project: `directory-66`, Automatic Solar Tracker Using Sensors.
 
-These are **private mechanism/optics and electrical studies**, not a released sixth stage. The completed-workshop registry remains **110/150**. A continuous combined learner flow, physical USB fitting, student camera/framing polish, guided programming/trials, saved progress, matched component references and public six-stage integration remain pending. Do not count these previews as a completed workshop.
+These are **private mechanism/optics and electrical studies**, not a released sixth stage. The completed-workshop registry remains **110/150**. Physical USB and unloaded preparation now have desktop/phone checks. The joined three-chapter development flow and its full-travel camera framing pass desktop/phone verification. Student camera/framing polish, recorded programming trials, matched component references and public six-stage integration remain pending. Do not count these previews as a completed workshop.
 
 ## Implemented
 
@@ -21,7 +21,7 @@ Add `?prepared` for an explicitly prepared inspection example. It does not compl
 
 ## Verification
 
-- Twenty-two focused controller, optics, mechanical-gate, electrical-layout and integrated-runtime tests pass, including the slow-frame Scan-press regression.
+- Thirty-one focused controller, optics, mechanical-gate, electrical-layout, USB and unloaded-preparation tests pass, including the slow-frame Scan-press regression.
 - `scripts/check-horizon-sketch-parity.cjs` checks 3,650 host-executed loop snapshots of the unchanged Arduino source, including servo commands and serial history. The host shim explicitly uses AVR-width uint32 arithmetic.
 - Initial full native Chrome workflows passed at 1300px and 390px: four actual exposed part selections/highlights/captions; thirteen observed sample poses; opposite-side tracking; covered fallback; stationary servo-off sensing; exact pause; unloaded-centre gate; all twenty rendered fitting endpoints and optical handoff; no page errors or horizontal overflow.
 - Expanded native checks pass on both widths: every newly seated fitting is selected on its actual surface; all eight additional base/servo/cradle/lamp-cover owners are selectable and visibly highlighted; the drawn sensing face matches the optical origin, the forward ray clears the open hood and an off-axis ray hits the hood wall. Together the two scripts cover all28 metadata owners across their applicable preparation/fitting/finished states. The horn-refit guard and USB clock-reset regression tests also pass. Captions now sit clear of small parts with a leader tied to the rendered surface; secondary-owner native checks pass after this refinement. Full application TypeScript and a production build to a temporary folder pass; the existing user dist folder is untouched. The development-only fixture is intentionally not a production entry.
@@ -47,4 +47,27 @@ Evidence: [desktop circuit](evidence/horizon-circuit-desktop.png), [phone circui
 
 The servo, card structure, nylon supports and retaining hardware are authored teaching geometry, not manufacturer CAD or fabrication drawings. The P123 envelope retains the earlier project's 65.5 × 65.5 × 3.1mm dimensions; its two pads are unused and separately insulated. The fixed 36° panel tilt and horizontal hood are an educational fixture. The 400°/s virtual servo response is a visible classroom approximation, not a measured servo specification or torque claim. No gravity, bending or stall-current simulation is implied.
 
-The earlier mechanism-only fixture still uses a virtual electrical harness. The new electrical fixture models the actual prepared circuit and its removable connections, while substituting a **virtual USB logic source** until physical USB integration is complete. An open A0 input is explicitly invalid; the preview substitutes0 counts without claiming to predict real floating-input voltage. Light counts use a relative divider model and actual aperture geometry, not calibrated lux or measured panel output. No hardware is powered, sketch uploaded or service contacted by the browser. Source-based software behavior and local rendered interaction checks do not establish a finished physical product or photorealistic equivalence to the reference video.
+The earlier mechanism-only fixture still uses a virtual electrical harness. The new electrical fixture models the actual prepared circuit and its removable connections, and now includes visible, ordered USB-A/B fitting with actual seated-contact power gating. The browser still simulates logic and motor response; it does not power real hardware. An open A0 input is explicitly invalid; the preview substitutes0 counts without claiming to predict real floating-input voltage. Light counts use a relative divider model and actual aperture geometry, not calibrated lux or measured panel output. No hardware is powered, sketch uploaded or service contacted by the browser. Source-based software behavior and local rendered interaction checks do not establish a finished physical product or photorealistic equivalence to the reference video.
+
+## USB and unloaded preparation integration
+
+The project-specific USB-A/B cable reuses the existing shared connector geometry unchanged. Its illustrated350mm jacket remains continuous through independent host and Uno plug travel. The computer platform clears the earlier servo and circuit leads; parked plug grips rest on separate fitted supports. Host-first insertion and Uno-first removal keep the controller off until both plugs are seated.
+
+A new unloaded fixture uses the real servo, Uno, USB and separate5V source with only the D9/common-reference leads. The horn, divider and Scan switch are absent. The fixed-centre sketch moves the visible output index from17° to0°; the student records the settled index, turns both sources off and removes both USB plugs before lifting the intact three-pole test lead. Slow motion is explicitly0.2× playback. It does not imply a measured servo speed.
+
+Native Chrome checks pass at1300px and390px for the actual eight USB contact pairs, fourteen USB/support owners, fixed rendered cable length, ordered logic gating and pause. Both widths also pass visible intermediate output motion, actual spline selection/highlight/caption, observed-neutral gating, source-off connector release and exact pause during the test-plug lift. Full application TypeScript passes.
+
+Development entries:
+
+- `http://127.0.0.1:5190/scripts/fixtures/horizon-neutral-study.html`
+- `http://127.0.0.1:5190/scripts/fixtures/horizon-guided-study.html`
+
+The joined entry retains the frame and circuit in memory while reviewing earlier chapters. A frame with introduced wiring is read-only during review; sources must be off and plugs fully clear before leaving the circuit. Reset invalidates old child callbacks so departing circuit cleanup cannot restore a cleared build. These previews remain outside the published registry.
+
+Joined-flow checks pass at1300px and390px: actual preparation and physical-disconnection handoff, all20 frame fittings, all24 electrical fittings, thirteen observed scan positions, locked departure/reset while powered, retained frame/circuit/actual pose during review, and a clean reset after child cleanup. No page errors or horizontal overflow were observed. Versioned browser checkpoints now retain physical progress, flash/UI choices and deliberately lifted plugs. USB/power requests, controller RAM and timers are not saved. Any unfinished fitting restores paused. Native desktop/phone reload checks pass for the actual checked build, paused partial fitting, resume, saved completed count and clearing progress. A separate explicitly seeded circuit inspection verifies the retained40° head, lifted actual REF plug, sources off, both USB plugs free and a fresh controller session. It does not count as learner completion.
+
+Camera checks sample three points during each of44 fitting actions at both widths:132 bounds checks per viewport keep the actual moving owner inside the view. Mechanical framing includes both the lifted and seated bounds in world coordinates, including the tilted panel frame. Restored complete wiring opens in the wider circuit view. The complete scan/review/reset workflow passes again after this refinement.
+
+The checkpoint decoder rejects invalid schema, chapter/assembly combinations, out-of-range poses, unintroduced plug faults and impossible loaded-program states. It rebuilds an allowlisted object, discarding supplied source/controller fields. Thirty-one tracker tests and five existing USB regression tests pass. Full application TypeScript passes after persistence integration.
+
+Evidence: [USB connections](evidence/horizon-usb-native.txt), [unloaded preparation](evidence/horizon-neutral-native.txt), [joined flow and fitting framing](evidence/horizon-guided-native.txt), [reload recovery](evidence/horizon-checkpoint-native.txt), [31 focused tests](evidence/horizon-guided-tests.txt), [5 shared USB regressions](evidence/horizon-usb-regressions.txt), [desktop joined view](evidence/horizon-guided-desktop.png), [phone joined view](evidence/horizon-guided-phone.png).
