@@ -1,0 +1,543 @@
+Actual mechanical core units / part metadata PASS 1300 [
+  { id: 'base', part: 'motion-lift-base', count: 1, metadata: true },
+  {
+    id: 'tower--1',
+    part: 'motion-lift-towers',
+    count: 1,
+    metadata: true
+  },
+  {
+    id: 'tower-1',
+    part: 'motion-lift-towers',
+    count: 1,
+    metadata: true
+  },
+  {
+    id: 'lift-spacers',
+    part: 'motion-lift-servo-mounts',
+    count: 2,
+    metadata: true
+  },
+  {
+    id: 'lift-servo',
+    part: 'motion-lift-servo-case',
+    count: 1,
+    metadata: true
+  },
+  {
+    id: 'motion-lift-servo-mounts-screws',
+    part: 'motion-lift-servo-mounts',
+    count: 2,
+    metadata: true
+  },
+  {
+    id: 'motion-lift-servo-mounts-washers',
+    part: 'motion-lift-servo-mounts',
+    count: 2,
+    metadata: true
+  },
+  {
+    id: 'motion-lift-servo-mounts-nuts',
+    part: 'motion-lift-servo-mounts',
+    count: 2,
+    metadata: true
+  },
+  { id: 'horn', part: 'motion-lift-horn', count: 1, metadata: true },
+  {
+    id: 'left-link',
+    part: 'motion-lift-links',
+    count: 1,
+    metadata: true
+  },
+  {
+    id: 'motion-lift-horn-screws',
+    part: 'motion-lift-horn',
+    count: 2,
+    metadata: true
+  },
+  {
+    id: 'motion-lift-horn-washers',
+    part: 'motion-lift-horn',
+    count: 2,
+    metadata: true
+  },
+  {
+    id: 'motion-lift-horn-nuts',
+    part: 'motion-lift-horn',
+    count: 2,
+    metadata: true
+  },
+  {
+    id: 'driven-module',
+    part: 'motion-lift-links',
+    count: 1,
+    metadata: true
+  },
+  {
+    id: 'horn-centre',
+    part: 'motion-lift-horn',
+    count: 1,
+    metadata: true
+  },
+  {
+    id: 'right-link',
+    part: 'motion-lift-links',
+    count: 1,
+    metadata: true
+  },
+  {
+    id: 'motion-lift-pivot-screws',
+    part: 'motion-lift-pivot',
+    count: 1,
+    metadata: true
+  },
+  {
+    id: 'motion-lift-pivot-washers',
+    part: 'motion-lift-pivot',
+    count: 1,
+    metadata: true
+  },
+  {
+    id: 'motion-lift-pivot-nuts',
+    part: 'motion-lift-pivot',
+    count: 1,
+    metadata: true
+  },
+  { id: 'carrier', part: 'motion-grip-palm', count: 1, metadata: true },
+  {
+    id: 'motion-grip-carrier-fasteners-screws',
+    part: 'motion-grip-carrier-fasteners',
+    count: 4,
+    metadata: true
+  },
+  {
+    id: 'motion-grip-carrier-fasteners-washers',
+    part: 'motion-grip-carrier-fasteners',
+    count: 4,
+    metadata: true
+  },
+  {
+    id: 'motion-grip-carrier-fasteners-nuts',
+    part: 'motion-grip-carrier-fasteners',
+    count: 4,
+    metadata: true
+  },
+  {
+    id: 'jaw-servo',
+    part: 'motion-jaw-servo-case',
+    count: 1,
+    metadata: true
+  },
+  {
+    id: 'motion-jaw-servo-mounts-screws',
+    part: 'motion-jaw-servo-mounts',
+    count: 2,
+    metadata: true
+  },
+  {
+    id: 'motion-jaw-servo-mounts-washers',
+    part: 'motion-jaw-servo-mounts',
+    count: 2,
+    metadata: true
+  },
+  {
+    id: 'motion-jaw-servo-mounts-nuts',
+    part: 'motion-jaw-servo-mounts',
+    count: 2,
+    metadata: true
+  },
+  {
+    id: 'finger-left',
+    part: 'motion-grip-finger-left',
+    count: 1,
+    metadata: true
+  },
+  {
+    id: 'pad-left',
+    part: 'motion-grip-pad-left',
+    count: 1,
+    metadata: true
+  },
+  {
+    id: 'finger-right',
+    part: 'motion-grip-finger-right',
+    count: 1,
+    metadata: true
+  },
+  {
+    id: 'pad-right',
+    part: 'motion-grip-pad-right',
+    count: 1,
+    metadata: true
+  },
+  {
+    id: 'motion-grip-pivots-screws',
+    part: 'motion-grip-pivots',
+    count: 2,
+    metadata: true
+  },
+  {
+    id: 'motion-grip-pivots-washers',
+    part: 'motion-grip-pivots',
+    count: 2,
+    metadata: true
+  },
+  {
+    id: 'motion-grip-pivots-nuts',
+    part: 'motion-grip-pivots',
+    count: 2,
+    metadata: true
+  },
+  { id: 'reel', part: 'motion-grip-reel', count: 1, metadata: true },
+  {
+    id: 'reel-centre',
+    part: 'motion-grip-reel',
+    count: 1,
+    metadata: true
+  }
+]
+Actual mechanical core click / material / explanation PASS 1300 0 motion-lift-base
+Core fitting / endpoints / retained buffers PASS 1300 0
+Actual mechanical core click / material / explanation PASS 1300 1 motion-lift-towers
+Core fitting / endpoints / retained buffers PASS 1300 1
+Actual mechanical core click / material / explanation PASS 1300 2 motion-lift-towers
+Core fitting / endpoints / retained buffers PASS 1300 2
+Actual mechanical core click / material / explanation PASS 1300 3 motion-lift-servo-mounts
+Core fitting / endpoints / retained buffers PASS 1300 3
+Actual mechanical core click / material / explanation PASS 1300 4 motion-lift-servo-case
+Core fitting / endpoints / retained buffers PASS 1300 4
+Actual mechanical core click / material / explanation PASS 1300 5 motion-lift-servo-mounts
+Core fitting / endpoints / retained buffers PASS 1300 5
+Actual mechanical core click / material / explanation PASS 1300 6 motion-lift-servo-mounts
+Core fitting / endpoints / retained buffers PASS 1300 6
+Actual mechanical core click / material / explanation PASS 1300 7 motion-lift-servo-mounts
+Core fitting / endpoints / retained buffers PASS 1300 7
+Actual mechanical core click / material / explanation PASS 1300 8 motion-lift-horn
+Core fitting / endpoints / retained buffers PASS 1300 8
+Actual mechanical core click / material / explanation PASS 1300 9 motion-lift-links
+Core fitting / endpoints / retained buffers PASS 1300 9
+Actual mechanical core click / material / explanation PASS 1300 10 motion-lift-horn
+Core fitting / endpoints / retained buffers PASS 1300 10
+Actual mechanical core click / material / explanation PASS 1300 11 motion-lift-horn
+Core fitting / endpoints / retained buffers PASS 1300 11
+Actual mechanical core click / material / explanation PASS 1300 12 motion-lift-horn
+Core fitting / endpoints / retained buffers PASS 1300 12
+Actual preassembled horn/link finite approach clearance PASS 1300
+Actual mechanical core click / material / explanation PASS 1300 13 motion-lift-links
+Core fitting / endpoints / retained buffers PASS 1300 13
+Actual mechanical core click / material / explanation PASS 1300 14 motion-lift-horn
+Core fitting / endpoints / retained buffers PASS 1300 14
+Actual mechanical core click / material / explanation PASS 1300 15 motion-lift-links
+Core fitting / endpoints / retained buffers PASS 1300 15
+Actual mechanical core click / material / explanation PASS 1300 16 motion-lift-pivot
+Core fitting / endpoints / retained buffers PASS 1300 16
+Actual mechanical core click / material / explanation PASS 1300 17 motion-lift-pivot
+Core fitting / endpoints / retained buffers PASS 1300 17
+Actual mechanical core click / material / explanation PASS 1300 18 motion-lift-pivot
+Core fitting / endpoints / retained buffers PASS 1300 18
+Actual mechanical core click / material / explanation PASS 1300 19 motion-grip-palm
+Core fitting / endpoints / retained buffers PASS 1300 19
+Actual mechanical core click / material / explanation PASS 1300 20 motion-grip-carrier-fasteners
+Core fitting / endpoints / retained buffers PASS 1300 20
+Actual mechanical core click / material / explanation PASS 1300 21 motion-grip-carrier-fasteners
+Core fitting / endpoints / retained buffers PASS 1300 21
+Actual mechanical core click / material / explanation PASS 1300 22 motion-grip-carrier-fasteners
+Core fitting / endpoints / retained buffers PASS 1300 22
+Actual mechanical core click / material / explanation PASS 1300 23 motion-jaw-servo-case
+Core fitting / endpoints / retained buffers PASS 1300 23
+Actual mechanical core click / material / explanation PASS 1300 24 motion-jaw-servo-mounts
+Core fitting / endpoints / retained buffers PASS 1300 24
+Actual mechanical core click / material / explanation PASS 1300 25 motion-jaw-servo-mounts
+Core fitting / endpoints / retained buffers PASS 1300 25
+Actual mechanical core click / material / explanation PASS 1300 26 motion-jaw-servo-mounts
+Core fitting / endpoints / retained buffers PASS 1300 26
+Actual mechanical core click / material / explanation PASS 1300 27 motion-grip-finger-left
+Core fitting / endpoints / retained buffers PASS 1300 27
+Actual mechanical core click / material / explanation PASS 1300 28 motion-grip-pad-left
+Core fitting / endpoints / retained buffers PASS 1300 28
+Actual mechanical core click / material / explanation PASS 1300 29 motion-grip-finger-right
+Core fitting / endpoints / retained buffers PASS 1300 29
+Actual mechanical core click / material / explanation PASS 1300 30 motion-grip-pad-right
+Core fitting / endpoints / retained buffers PASS 1300 30
+Actual mechanical core click / material / explanation PASS 1300 31 motion-grip-pivots
+Core fitting / endpoints / retained buffers PASS 1300 31
+Actual mechanical core click / material / explanation PASS 1300 32 motion-grip-pivots
+Core fitting / endpoints / retained buffers PASS 1300 32
+Actual mechanical core click / material / explanation PASS 1300 33 motion-grip-pivots
+Core fitting / endpoints / retained buffers PASS 1300 33
+Actual mechanical core click / material / explanation PASS 1300 34 motion-grip-reel
+Core fitting / endpoints / retained buffers PASS 1300 34
+Actual mechanical core click / material / explanation PASS 1300 35 motion-grip-reel
+Core fitting / endpoints / retained buffers PASS 1300 35
+Actual mechanical core units / part metadata PASS 390 [
+  { id: 'base', part: 'motion-lift-base', count: 1, metadata: true },
+  {
+    id: 'tower--1',
+    part: 'motion-lift-towers',
+    count: 1,
+    metadata: true
+  },
+  {
+    id: 'tower-1',
+    part: 'motion-lift-towers',
+    count: 1,
+    metadata: true
+  },
+  {
+    id: 'lift-spacers',
+    part: 'motion-lift-servo-mounts',
+    count: 2,
+    metadata: true
+  },
+  {
+    id: 'lift-servo',
+    part: 'motion-lift-servo-case',
+    count: 1,
+    metadata: true
+  },
+  {
+    id: 'motion-lift-servo-mounts-screws',
+    part: 'motion-lift-servo-mounts',
+    count: 2,
+    metadata: true
+  },
+  {
+    id: 'motion-lift-servo-mounts-washers',
+    part: 'motion-lift-servo-mounts',
+    count: 2,
+    metadata: true
+  },
+  {
+    id: 'motion-lift-servo-mounts-nuts',
+    part: 'motion-lift-servo-mounts',
+    count: 2,
+    metadata: true
+  },
+  { id: 'horn', part: 'motion-lift-horn', count: 1, metadata: true },
+  {
+    id: 'left-link',
+    part: 'motion-lift-links',
+    count: 1,
+    metadata: true
+  },
+  {
+    id: 'motion-lift-horn-screws',
+    part: 'motion-lift-horn',
+    count: 2,
+    metadata: true
+  },
+  {
+    id: 'motion-lift-horn-washers',
+    part: 'motion-lift-horn',
+    count: 2,
+    metadata: true
+  },
+  {
+    id: 'motion-lift-horn-nuts',
+    part: 'motion-lift-horn',
+    count: 2,
+    metadata: true
+  },
+  {
+    id: 'driven-module',
+    part: 'motion-lift-links',
+    count: 1,
+    metadata: true
+  },
+  {
+    id: 'horn-centre',
+    part: 'motion-lift-horn',
+    count: 1,
+    metadata: true
+  },
+  {
+    id: 'right-link',
+    part: 'motion-lift-links',
+    count: 1,
+    metadata: true
+  },
+  {
+    id: 'motion-lift-pivot-screws',
+    part: 'motion-lift-pivot',
+    count: 1,
+    metadata: true
+  },
+  {
+    id: 'motion-lift-pivot-washers',
+    part: 'motion-lift-pivot',
+    count: 1,
+    metadata: true
+  },
+  {
+    id: 'motion-lift-pivot-nuts',
+    part: 'motion-lift-pivot',
+    count: 1,
+    metadata: true
+  },
+  { id: 'carrier', part: 'motion-grip-palm', count: 1, metadata: true },
+  {
+    id: 'motion-grip-carrier-fasteners-screws',
+    part: 'motion-grip-carrier-fasteners',
+    count: 4,
+    metadata: true
+  },
+  {
+    id: 'motion-grip-carrier-fasteners-washers',
+    part: 'motion-grip-carrier-fasteners',
+    count: 4,
+    metadata: true
+  },
+  {
+    id: 'motion-grip-carrier-fasteners-nuts',
+    part: 'motion-grip-carrier-fasteners',
+    count: 4,
+    metadata: true
+  },
+  {
+    id: 'jaw-servo',
+    part: 'motion-jaw-servo-case',
+    count: 1,
+    metadata: true
+  },
+  {
+    id: 'motion-jaw-servo-mounts-screws',
+    part: 'motion-jaw-servo-mounts',
+    count: 2,
+    metadata: true
+  },
+  {
+    id: 'motion-jaw-servo-mounts-washers',
+    part: 'motion-jaw-servo-mounts',
+    count: 2,
+    metadata: true
+  },
+  {
+    id: 'motion-jaw-servo-mounts-nuts',
+    part: 'motion-jaw-servo-mounts',
+    count: 2,
+    metadata: true
+  },
+  {
+    id: 'finger-left',
+    part: 'motion-grip-finger-left',
+    count: 1,
+    metadata: true
+  },
+  {
+    id: 'pad-left',
+    part: 'motion-grip-pad-left',
+    count: 1,
+    metadata: true
+  },
+  {
+    id: 'finger-right',
+    part: 'motion-grip-finger-right',
+    count: 1,
+    metadata: true
+  },
+  {
+    id: 'pad-right',
+    part: 'motion-grip-pad-right',
+    count: 1,
+    metadata: true
+  },
+  {
+    id: 'motion-grip-pivots-screws',
+    part: 'motion-grip-pivots',
+    count: 2,
+    metadata: true
+  },
+  {
+    id: 'motion-grip-pivots-washers',
+    part: 'motion-grip-pivots',
+    count: 2,
+    metadata: true
+  },
+  {
+    id: 'motion-grip-pivots-nuts',
+    part: 'motion-grip-pivots',
+    count: 2,
+    metadata: true
+  },
+  { id: 'reel', part: 'motion-grip-reel', count: 1, metadata: true },
+  {
+    id: 'reel-centre',
+    part: 'motion-grip-reel',
+    count: 1,
+    metadata: true
+  }
+]
+Actual mechanical core click / material / explanation PASS 390 0 motion-lift-base
+Core fitting / endpoints / retained buffers PASS 390 0
+Actual mechanical core click / material / explanation PASS 390 1 motion-lift-towers
+Core fitting / endpoints / retained buffers PASS 390 1
+Actual mechanical core click / material / explanation PASS 390 2 motion-lift-towers
+Core fitting / endpoints / retained buffers PASS 390 2
+Actual mechanical core click / material / explanation PASS 390 3 motion-lift-servo-mounts
+Core fitting / endpoints / retained buffers PASS 390 3
+Actual mechanical core click / material / explanation PASS 390 4 motion-lift-servo-case
+Core fitting / endpoints / retained buffers PASS 390 4
+Actual mechanical core click / material / explanation PASS 390 5 motion-lift-servo-mounts
+Core fitting / endpoints / retained buffers PASS 390 5
+Actual mechanical core click / material / explanation PASS 390 6 motion-lift-servo-mounts
+Core fitting / endpoints / retained buffers PASS 390 6
+Actual mechanical core click / material / explanation PASS 390 7 motion-lift-servo-mounts
+Core fitting / endpoints / retained buffers PASS 390 7
+Actual mechanical core click / material / explanation PASS 390 8 motion-lift-horn
+Core fitting / endpoints / retained buffers PASS 390 8
+Actual mechanical core click / material / explanation PASS 390 9 motion-lift-links
+Core fitting / endpoints / retained buffers PASS 390 9
+Actual mechanical core click / material / explanation PASS 390 10 motion-lift-horn
+Core fitting / endpoints / retained buffers PASS 390 10
+Actual mechanical core click / material / explanation PASS 390 11 motion-lift-horn
+Core fitting / endpoints / retained buffers PASS 390 11
+Actual mechanical core click / material / explanation PASS 390 12 motion-lift-horn
+Core fitting / endpoints / retained buffers PASS 390 12
+Actual preassembled horn/link finite approach clearance PASS 390
+Actual mechanical core click / material / explanation PASS 390 13 motion-lift-links
+Core fitting / endpoints / retained buffers PASS 390 13
+Actual mechanical core click / material / explanation PASS 390 14 motion-lift-horn
+Core fitting / endpoints / retained buffers PASS 390 14
+Actual mechanical core click / material / explanation PASS 390 15 motion-lift-links
+Core fitting / endpoints / retained buffers PASS 390 15
+Actual mechanical core click / material / explanation PASS 390 16 motion-lift-pivot
+Core fitting / endpoints / retained buffers PASS 390 16
+Actual mechanical core click / material / explanation PASS 390 17 motion-lift-pivot
+Core fitting / endpoints / retained buffers PASS 390 17
+Actual mechanical core click / material / explanation PASS 390 18 motion-lift-pivot
+Core fitting / endpoints / retained buffers PASS 390 18
+Actual mechanical core click / material / explanation PASS 390 19 motion-grip-palm
+Core fitting / endpoints / retained buffers PASS 390 19
+Actual mechanical core click / material / explanation PASS 390 20 motion-grip-carrier-fasteners
+Core fitting / endpoints / retained buffers PASS 390 20
+Actual mechanical core click / material / explanation PASS 390 21 motion-grip-carrier-fasteners
+Core fitting / endpoints / retained buffers PASS 390 21
+Actual mechanical core click / material / explanation PASS 390 22 motion-grip-carrier-fasteners
+Core fitting / endpoints / retained buffers PASS 390 22
+Actual mechanical core click / material / explanation PASS 390 23 motion-jaw-servo-case
+Core fitting / endpoints / retained buffers PASS 390 23
+Actual mechanical core click / material / explanation PASS 390 24 motion-jaw-servo-mounts
+Core fitting / endpoints / retained buffers PASS 390 24
+Actual mechanical core click / material / explanation PASS 390 25 motion-jaw-servo-mounts
+Core fitting / endpoints / retained buffers PASS 390 25
+Actual mechanical core click / material / explanation PASS 390 26 motion-jaw-servo-mounts
+Core fitting / endpoints / retained buffers PASS 390 26
+Actual mechanical core click / material / explanation PASS 390 27 motion-grip-finger-left
+Core fitting / endpoints / retained buffers PASS 390 27
+Actual mechanical core click / material / explanation PASS 390 28 motion-grip-pad-left
+Core fitting / endpoints / retained buffers PASS 390 28
+Actual mechanical core click / material / explanation PASS 390 29 motion-grip-finger-right
+Core fitting / endpoints / retained buffers PASS 390 29
+Actual mechanical core click / material / explanation PASS 390 30 motion-grip-pad-right
+Core fitting / endpoints / retained buffers PASS 390 30
+Actual mechanical core click / material / explanation PASS 390 31 motion-grip-pivots
+Core fitting / endpoints / retained buffers PASS 390 31
+Actual mechanical core click / material / explanation PASS 390 32 motion-grip-pivots
+Core fitting / endpoints / retained buffers PASS 390 32
+Actual mechanical core click / material / explanation PASS 390 33 motion-grip-pivots
+Core fitting / endpoints / retained buffers PASS 390 33
+Actual mechanical core click / material / explanation PASS 390 34 motion-grip-reel
+Core fitting / endpoints / retained buffers PASS 390 34
+Actual mechanical core click / material / explanation PASS 390 35 motion-grip-reel
+Core fitting / endpoints / retained buffers PASS 390 35
+Motion core build native browser closed

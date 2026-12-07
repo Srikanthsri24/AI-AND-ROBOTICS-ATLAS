@@ -296,3 +296,31 @@ Directory-75 remains private and unregistered. Internal lift/jaw staging, source
 [Controller wiring regression](evidence/motion-pad-build-ground-regression.txt) additionally verifies all six fitted tether connections and both prepared local ground branches against the visible actual hardware, including the new nuts and retaining tabs. Both sensor/switch joints are present and there are no unexpected local-branch intersections at the tested fitted pose. Static pad inspection now includes these branch checks.
 
 The full application `tsc -b` check exits 0 after these changes. No production build or deployment was requested for this checkpoint.
+
+## Lift and gripper mechanical core · 2026-12-07
+
+Standalone private fixture: `http://127.0.0.1:5190/scripts/fixtures/motion-pick-core-assembly.html`.
+
+A **36-action** mechanical core study now builds the laminated base, fixed towers, insulating spacers, both factory servo modules, horn/link subassembly, passive lift pivot, two-point carrier attachment, fingers, foam pads and two-groove reel. The retained pins have separate screw, washer and nut targets. The grey stand supports the base during the study; the instructor supports loose parts before their retainers are fitted. Power remains disconnected. The jaw guide eyes, tendons and elastic returns are intentionally absent here: this core is not presented as an operating gripper. This standalone chapter is **not yet inserted into the integrated flow**, which remains at 97 fitting actions pending the routing chapter.
+
+The assembly checks exposed and corrected real geometric/access defects:
+
+- The old horn attachment bolts did not match the 4.2 mm horn/card stack. Their separate head, washer and low-profile nut faces now meet the actual mating faces.
+- The loose horn and left link are bolted together ahead of the tower before being moved rearward between the towers and then slid left onto the spline. This avoids trying to fit the back-side retainers through the installed servo, or sweeping the assembly through the passive tower.
+- A 12 mm horn clears the servo-side tower opening. A raised splined centre hub seats the centre retaining head, with clearance through the larger left-link bore.
+- A first clearance run found a nut touching a gearbox-cover screw at the low lift position. The final diagonal bore pattern and 0.8 mm low-profile nuts clear the actual fixed servo geometry at the checked lift positions.
+- The reel now has a wide centre-screw head seated on its top face and a shaft engaging the servo bore. It no longer places an undersized head/external nut inside the splined coupling.
+
+Evidence:
+
+- [88 focused tests](evidence/motion-core-tests.txt) pass. The new checks cover every core action, inspection isolation, guarded completion, attachment ordering and opposite insertion directions for screws and their retainers. Existing motion control, mounting, frame, pad and persistence checks remain green.
+- [Desktop and phone native assembly verification](evidence/motion-core-build-native.txt) plays all 36 actions at both 1300 and 390 pixels. Every current component can be clicked on an actual exposed triangle, changes its actual selected material and shows its matching explanation. Preview poses 0/0.5/1 cannot complete steps. Real placements reach captured fitted positions, retain buffers and keep focused bounding corners in view. Pause/resume, reset, no horizontal overflow/page errors and explicit browser closure pass. The supported horn/link transport additionally has zero unexpected actual-mesh intersections against the visible fixed hardware at 11 finite approach samples; the expected link/tower boundary contact is allowed.
+- [Actual coupling geometry](evidence/motion-core-retention-native.txt) checks head/hub seating, head-to-bore coverage, hub/link clearance, both bolt-stack faces and shaft ends, and reel-shaft engagement. At 12 lift requests spanning 70–112°, the horn bolts, washers and nuts have no unexpected intersections with the actual servo meshes. This is finite sampling, not a continuous swept-collision or force/torque simulation.
+- [Fitted mechanism regression](evidence/motion-core-mechanism-regression.txt) preserves all 25 exposed-part selections/materials/explanations on desktop and phone. Low/open, raised/closed, maximum-lift and startup views keep all mesh vertices framed and above the bench, with no page errors.
+- [Fitted servo-harness regression](evidence/motion-core-harness-regression.txt) retains 357 owners, all 24 required mating contacts and zero unexpected fitted harness intersections. This is not an exhaustive audit of every hardware pair.
+
+Views: [desktop core](evidence/motion-core-build-desktop.png), [phone core](evidence/motion-core-build-phone.png), [supported horn/link installation](evidence/motion-core-link-install.png). Reproduce with `scripts/inspect-motion-pick-core-assembly.cjs` and `scripts/inspect-motion-pick-core-retention.cjs`, using the bundled Node runtime and sequential GPU jobs. Fine thread geometry, adhesive curing, torque and load capacity are not simulated. The geometry remains authored teaching geometry, not vendor CAD.
+
+Directory-75 remains private and unregistered. Tendon/return routing and tensioning, integrating the core/routing chapters, source preparation, strain relief, wire dressing, matching guide imagery and final production verification remain pending. Phase 1 remains **112/150**, with **38** pending. Phase 2 remains **61** pending. **99 projects remain** toward the full goal.
+
+Final checks: the full application `tsc -b` and focused strict TypeScript checks exit 0. The registry still contains 112 workshop IDs and excludes directory-75. Retention inspection derives both servo-shaft envelopes and centre bores from their actual rendered geometry; the two centre-screw shafts engage those measured envelopes with radial bore clearance. No production build or deployment is included in this checkpoint.
