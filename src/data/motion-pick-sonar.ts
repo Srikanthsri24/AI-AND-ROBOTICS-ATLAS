@@ -1,0 +1,16 @@
+import {floodSonarPins,floodSonar} from './flood-workshop-layout';
+import type {MotionPoint} from './motion-pick-mechanism';
+export const motionSonar={centre:[0,140,-35] as MotionPoint,frontZ:-48.18,mastX:53,backPlateZ:-29.5,sleeveLength:3.9};
+export const motionSonarMounts=floodSonar.holes.map(([x,y],i)=>({key:i,x:-x,y:140+y,z:-35}));
+export function motionSonarPin(name:string):MotionPoint{const p=floodSonarPins.find(p=>p.name===name);if(!p)throw new RangeError('Unknown motion-project sonar pin');return[-p.x,124,-36.3];}
+export const motionSonarParts=[
+ {id:'motion-sonar-pcb',label:'High-mounted HC-SR04 board',description:'The45×20mm board sits above the lift and foam block, facing forward along the rover’s negativeZ direction. Four actual0.95mm-radius mounting holes align with the hollow sleeves and support plate.'},
+ {id:'motion-sonar-transmitter',label:'Ultrasonic transmitter',description:'The left can emits the burst requested by Uno A0. Its metal barrel and visible front mesh are separate surfaces. Keep the beam clear of the jaws and carried block.'},
+ {id:'motion-sonar-receiver',label:'Ultrasonic receiver',description:'The other can receives the echo used to time clearance. The sketch blocks forward drive below18cm or when the timed response is missing; reverse remains available.'},
+ {id:'motion-sonar-controller',label:'Sonar timing electronics',description:'The authored component packages illustrate timing and receiver conditioning. Uno A1 receives the ECHO pulse; the source sketch uses a12000µs timeout and polls every65ms outside the read delay.'},
+ ...floodSonarPins.map(p=>({id:'motion-'+p.id,label:'HC-SR04 pin · '+p.name,description:p.name==='VCC'?'Receives Uno logic5V through the low-current distribution tie. This is separate from both external actuator positives.':p.name==='GND'?'Returns to the common Uno reference. A correctly connected signal needs this shared ground.':p.name==='TRIG'?'Uno A0 drives this actual contact HIGH for10µs to request a measurement.':'Uno A1 receives the pulse on this actual contact. Missing or short clearance never becomes permission for forward travel.'})),
+ {id:'motion-sonar-mast',label:'Wide fixed sonar mast',description:'The two supports sit outside the lift links and join a high crossbar behind the sonar. Their feet have actual deck-aligned bores, and the crossbar has four sensor bores. The sensor stays fixed while the lift moves.'},
+ {id:'motion-sonar-foot-fasteners',label:'Four mast-to-deck fasteners',description:'Four M3 shafts pass through the foot and deck holes. Upper bored washers and separate hollow nuts below the acrylic retain the stack without crossing a vertical support.'},
+ {id:'motion-sonar-sleeves',label:'Four hollow sonar spacers',description:'Each3.9mm spacer bridges the board underside and the fixed support face. Its0.85mm bore clears the0.8mm screw shaft and aligns with an actual board hole.'},
+ {id:'motion-sonar-retainers',label:'Four sensor screws, washers and nuts',description:'The head and bored washer seat against the sensor’s front mounting pad. The shaft passes through the board, open spacer and crossbar, with a hollow retaining nut on the rear face. The cans and lower four contacts remain clear.'},
+];

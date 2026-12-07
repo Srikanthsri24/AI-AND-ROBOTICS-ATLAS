@@ -1,0 +1,13 @@
+import {pickWheelBatteryParts,pickWheelBattery} from './pick-rover-battery';
+import {pickServoSupply} from './pick-rover-servo-supply';
+import {pickUsbParts,pickUsbBank,pickUsbConnected} from './pick-rover-usb';
+
+/** Physically matched authored enclosures/cells, in this project's source map.
+ * Servo output is5V here, not the6V source used by the geared pick-rover build. */
+export const motionSources={wheel:{...pickWheelBattery,voltage:6},servo:{...pickServoSupply,voltage:5},usb:{...pickUsbBank,voltage:5}};
+export const motionLogicConnected=pickUsbConnected;
+export const motionSourceParts=[
+ ...pickWheelBatteryParts.map(p=>({id:p.id.replace(/^pick-/,'motion-'),label:p.label,description:p.id==='pick-wheel-battery-switch'?'Opens only the four-AA wheel positive path. The logic USB bank and regulated5V servo source have separate switches. Without the external VM/return leads, enabling this source does not power either motor.':p.description})),
+ ...[['case','Separate regulated5V servo source','This authored portable enclosure represents a regulated5V source sized for both micro-servos. It feeds the servo power harness, not Uno5V or driver VM. Its internal energy source/regulator are not exposed and its geometry is not a product rating.'],['switch','Servo-source output switch','Enables only the external servo output. No servo motion is implied until its power/return and Uno command leads are actually fitted.'],['led','Servo-source output indicator','Shows this source output state. It does not prove that either servo is wired correctly.'],['positive','Servo source · red +5V socket','Feeds the two red servo power conductors through the prepared actuator harness. Keep this positive rail separate from Uno5V and the AA wheel source.'],['negative','Servo source · black return socket','Returns both servo currents directly to this source. A separate low-current reference tie also joins Uno ground.'],['mount-0','Servo-source mounting foam1','A0.8mm adhesive strip bonds the source to the deck. Check that it cannot slide before floor operation; this authored geometry is not an adhesive-strength rating.'],['mount-1','Servo-source mounting foam2','The second mounting strip shares the case load and leaves the two output sockets and switch accessible.']].map(([id,label,description])=>({id:'motion-servo-supply-'+id,label,description})),
+ ...pickUsbParts.map(p=>({id:p.id.replace(/^pick-/,'motion-'),label:p.label,description:p.id==='pick-usb-bank-switch'?'Switches this portable USB logic source. Removing logic power resets the Uno, while the two actuator sources retain their own switch states. The power bank cannot upload the sketch.':p.description})),
+];

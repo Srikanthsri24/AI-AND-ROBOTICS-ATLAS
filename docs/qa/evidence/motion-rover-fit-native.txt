@@ -1,0 +1,21 @@
+Complete owner metadata / correct5V source / no PWM expander PASS 1300 184
+Actual rover surface/material/explanation 1300 0 motion-rover-deck
+Actual rover surface/material/explanation 1300 10 motion-uno-socket-D2
+Actual rover surface/material/explanation 1300 20 motion-driver-R1
+Actual rover surface/material/explanation 1300 30 motion-sonar-mast
+Actual rover surface/material/explanation 1300 40 motion-usb-cable
+Actual rover surface/material/explanation 1300 50 motion-caster-wheel
+Actual whole-rover vertices, instances, floor and23/36/20/171 openings PASS 1300 { lift: 70, jaw: 70 } 1489297
+Actual whole-rover vertices, instances, floor and23/36/20/171 openings PASS 1300 { lift: 112, jaw: 110 } 1489297
+Independent source switches / actual USB withdrawal and deforming cable / keyed wheel inspection PASS 1300
+Complete owner metadata / correct5V source / no PWM expander PASS 390 184
+Actual rover surface/material/explanation 390 0 motion-rover-deck
+Actual rover surface/material/explanation 390 10 motion-uno-socket-D2
+Actual rover surface/material/explanation 390 20 motion-driver-R1
+Actual rover surface/material/explanation 390 30 motion-sonar-mast
+Actual rover surface/material/explanation 390 40 motion-usb-cable
+Actual rover surface/material/explanation 390 50 motion-caster-wheel
+Actual whole-rover vertices, instances, floor and23/36/20/171 openings PASS 390 { lift: 70, jaw: 70 } 1489297
+Actual whole-rover vertices, instances, floor and23/36/20/171 openings PASS 390 { lift: 112, jaw: 110 } 1489297
+Independent source switches / actual USB withdrawal and deforming cable / keyed wheel inspection PASS 390
+Motion rover native browser closed

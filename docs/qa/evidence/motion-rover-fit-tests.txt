@@ -1,0 +1,41 @@
+✔ 24 stable level samples accumulate float32 offsets and consume the actual boot delays (4.864434ms)
+✔ held Enable, no wake acknowledgement, incomplete reads, excessive angle and shaking refuse boot (1.02095ms)
+✔ gravity and upside-down checks are inclusive at0.75g and1.25g, and malformed bus reads are rejected (0.311614ms)
+✔ a later bad pad reading permanently latches the controller invalid until reboot (1.814221ms)
+✔ forward requires18cm but reverse and pivot turns remain available without an echo (2.488905ms)
+✔ deadband, ambiguous diagonals, excessive tilt and disabled input stop drive (1.013893ms)
+✔ changing mode while enabled latches an interlock even if mode changes back; release rearms (0.435185ms)
+✔ gripper mode commands one degree per loop and writes both Servo channels even at limits (3.683279ms)
+✔ source loop time includes supplied bus and echo costs, with65ms pings and180ms prints (0.511929ms)
+✔ direction changes explicitly disable STBY before writing polarity and PWM (0.743105ms)
+✔ unsigned millis rollover preserves ping scheduling and print intervals (0.408422ms)
+✔ Arduino-style float formatting and nominal Servo requests stay distinct from actual shaft feedback (0.661806ms)
+✔ lift endpoints retain75mm radius through the full source command range (3.667473ms)
+✔ both physical tendon spans shorten by exactly the cable wound onto their grooves (4.81883ms)
+✔ source limits are enforced; mirror geometry and part identities remain distinct (2.620838ms)
+✔ pad orientation preserves both source atan2 slopes rather than applying incompatible Euler tilts (1.88766ms)
+✔ every PCB mounting hole and switch leg has a corresponding support bore with clearance (0.873239ms)
+✔ part labels are unique and explain this accelerometer-only project, not the balancing sketch (0.6917ms)
+✔ twenty-three project-specific deck bores align six real board supports and do not collide (1.740264ms)
+✔ retained TT hubs, caster and USB geometry match their real shared component dimensions (1.217148ms)
+✔ breadboard/driver/AA envelopes remain separated and all170 contacts are unique (0.717219ms)
+✔ socket/header descriptions follow the retained direct Servo sketch, not the PWM-expander build (0.770415ms)
+✔ USB logic requires the actual contact overlap independently of the actuator switches (0.292524ms)
+✔ all rover, source, sonar and mechanism owners have distinct, nonempty explanations (27.752942ms)
+✔ outputs wait for bus and sonar response, then apply before the source delay ends (4.139697ms)
+✔ fine and coarse render frames execute the same loop starts, writes and servo requests (5.176556ms)
+✔ input changes during pulseIn are sampled at the next loop, preserving previous drive meanwhile (0.625784ms)
+✔ new-write events do not replay on repeated frames and backwards time is rejected (1.103864ms)
+✔ 24 samples are requested over actual startup time, READY only after final20ms (3.772323ms)
+✔ moving or pressing Enable during calibration fails at that sampled instant (0.644987ms)
+✔ supplied bus costs move sample requests, coarse frames preserve every read (1.466146ms)
+✔ a shaky but individually level pad fails the final span check, failed wake reads no samples (0.556904ms)
+✔ retained samples are snapshots and time cannot run backwards (1.086467ms)
+ℹ tests 33
+ℹ suites 0
+ℹ pass 33
+ℹ fail 0
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 836.947898

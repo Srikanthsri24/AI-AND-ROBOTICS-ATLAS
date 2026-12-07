@@ -1,0 +1,15 @@
+Complete owner metadata / correct5V source / no PWM expander PASS 1300 184
+Direct surface target count 1300 16
+Actual rover surface/material/explanation 1300 0 motion-driver-inputs-pin-VM
+Actual rover surface/material/explanation 1300 10 motion-driver-outputs-pin-A01
+Actual whole-rover vertices, instances, floor and23/36/20/171 openings PASS 1300 { lift: 70, jaw: 70 } 1489297
+Actual whole-rover vertices, instances, floor and23/36/20/171 openings PASS 1300 { lift: 112, jaw: 110 } 1489297
+Independent source switches / actual USB withdrawal and deforming cable / keyed wheel inspection PASS 1300
+Complete owner metadata / correct5V source / no PWM expander PASS 390 184
+Direct surface target count 390 16
+Actual rover surface/material/explanation 390 0 motion-driver-inputs-pin-VM
+Actual rover surface/material/explanation 390 10 motion-driver-outputs-pin-A01
+Actual whole-rover vertices, instances, floor and23/36/20/171 openings PASS 390 { lift: 70, jaw: 70 } 1489297
+Actual whole-rover vertices, instances, floor and23/36/20/171 openings PASS 390 { lift: 112, jaw: 110 } 1489297
+Independent source switches / actual USB withdrawal and deforming cable / keyed wheel inspection PASS 390
+Motion rover native browser closed

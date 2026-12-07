@@ -1,0 +1,10 @@
+ACTUAL LEAD / PLUG PICK, HIGHLIGHT AND LABEL PASS pick-servo-supply-case
+ACTUAL LEAD / PLUG PICK, HIGHLIGHT AND LABEL PASS pick-servo-supply-switch
+ACTUAL LEAD / PLUG PICK, HIGHLIGHT AND LABEL PASS pick-servo-supply-led
+ACTUAL LEAD / PLUG PICK, HIGHLIGHT AND LABEL PASS pick-servo-supply-positive
+ACTUAL LEAD / PLUG PICK, HIGHLIGHT AND LABEL PASS pick-servo-supply-negative
+ACTUAL LEAD / PLUG PICK, HIGHLIGHT AND LABEL PASS pick-servo-supply-mount-0
+ACTUAL LEAD / PLUG PICK, HIGHLIGHT AND LABEL PASS pick-servo-supply-mount-1
+SERVO SOURCE FIT {"meshes":21,"unexpected":[]}
+ACTUAL SOURCE / MOUNT FACES / TWO OPEN SOCKET AXES / SWITCH INDICATOR PASS
+Pick rover default servo source native browser closed
