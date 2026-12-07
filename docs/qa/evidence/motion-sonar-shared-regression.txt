@@ -1,0 +1,35 @@
+Actual sonar fitting action sleeves
+Actual surface / highlight / visible callout det-sonar-sleeve-0
+Actual surface / highlight / visible callout det-sonar-sleeve-1
+Actual surface / highlight / visible callout det-sonar-sleeve-2
+Actual surface / highlight / visible callout det-sonar-sleeve-3
+Actual sonar fitting action sensor
+Actual sonar fitting action fasteners
+Actual clamp faces/bores, screw protrusion, threaded nut travel, bent leads/drills and four lower endpoints pass. Both true rim datums and fastener clearances pass.
+Actual surface / highlight / visible callout det-sonar-pcb
+Actual surface / highlight / visible callout det-sonar-transmitter
+Actual surface / highlight / visible callout det-sonar-receiver
+Actual surface / highlight / visible callout det-sonar-controller
+Actual surface / highlight / visible callout det-sonar-vcc
+Actual surface / highlight / visible callout det-sonar-trigger
+Actual surface / highlight / visible callout det-sonar-echo
+Actual surface / highlight / visible callout det-sonar-ground
+Actual surface / highlight / visible callout det-sonar-bracket
+Actual surface / highlight / visible callout det-sonar-foot--1--1
+Actual surface / highlight / visible callout det-sonar-foot--1-1
+Actual surface / highlight / visible callout det-sonar-foot-1--1
+Actual surface / highlight / visible callout det-sonar-foot-1-1
+Actual surface / highlight / visible callout det-sonar-screw-0
+Actual surface / highlight / visible callout det-sonar-washer-0
+Actual surface / highlight / visible callout det-sonar-nut-0
+Actual surface / highlight / visible callout det-sonar-screw-1
+Actual surface / highlight / visible callout det-sonar-washer-1
+Actual surface / highlight / visible callout det-sonar-nut-1
+Actual surface / highlight / visible callout det-sonar-screw-2
+Actual surface / highlight / visible callout det-sonar-washer-2
+Actual surface / highlight / visible callout det-sonar-nut-2
+Actual surface / highlight / visible callout det-sonar-screw-3
+Actual surface / highlight / visible callout det-sonar-washer-3
+Actual surface / highlight / visible callout det-sonar-nut-3
+All three real fitting actions and 29 sonar owners pass actual clicking, highlighting and visible surface labels at their exposed stage
+Detection sonar native browser closed
