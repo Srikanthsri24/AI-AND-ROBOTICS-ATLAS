@@ -3613,3 +3613,10 @@ Current Phase1: **110/150 complete,40 remaining**. Phase2: **61 pending**. Next 
 Directory67 now has separately connected actual USB-A/B logic power and keyed modem battery, corrected source-layout Mega USB geometry, direct part labels/highlights, source-byte GPS/AT operation and an independent receiving handset. All37 focused tests, full TypeScript, isolated production build, complete desktop/phone power journeys and38 actual new-part selections pass. The actual host socket fits the computer case opening; seated/free contacts and fixed rendered cable lengths are checked. Shared USB defaults pass their Horizon desktop/phone regression. Source-backed dimensions, simulation limits and evidence are recorded in `docs/qa/gps-gsm-workshop.md`.
 
 This supplied completed-circuit development bench does not replace student assembly or count as a released workshop. Continue the guarded learning flow, observations, saved progress, matched images, narrated demo and public release checks. Phase1 remains **111/150 verified,39 pending**; Phase2 remains **61 pending**. The full211-guide goal stays active.
+
+
+## GPS/GSM student assembly/programming handoff — 7 December 2026 (private)
+
+The tracker now carries the learner’s actual42-action assembly into programming, with clear Arduino C++/Mega/library/serial-port instructions, preparation cards, modem-off loading and a physical source-off return guard. Versioned checkpoints restore partial fittings with no live supply, fix or SMS state. Undo clears preparation. All42 focused tests and full TypeScript pass; desktop/phone restored40→42 journeys pass actual fitting handoff, preparation/loading guards, Send-cap operation/receipt, source-off return, undo and safe recovery. Evidence and exact test scope are in `docs/qa/gps-gsm-workshop.md`.
+
+Continue observation-led experiments, matched component references, narrated demo and final public integration before registering directory67. Count stays **111/150 workshops**, with **39 Phase1** and **61 Phase2** guides pending. The full211-guide goal remains active.

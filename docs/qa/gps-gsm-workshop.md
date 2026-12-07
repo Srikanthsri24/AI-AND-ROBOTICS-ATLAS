@@ -80,3 +80,21 @@ Verification of this checkpoint:
 Private development route: `http://127.0.0.1:5190/scripts/fixtures/locator-power.html`. [Desktop bench](evidence/locator-power-desktop.png), [phone bench](evidence/locator-power-phone.png), [phone receiving inbox](evidence/locator-power-inbox-phone.png).
 
 This remains private and unregistered. Remaining before workshop112: continuous empty-tray assembly into the operating chapter, guided fresh observations and recorded comparisons, safe sources-off saved progress, matched component images and selected-component Assembly views, all six public stages and the narrated full working demo, then public/production release checks. Verified count remains111/150, with39 Phase1 and61 Phase2 guides pending.
+
+
+## Continuous student assembly and programming — 7 December 2026 (private)
+
+Added `LocatorWorkshop` with a real empty-tray assembly chapter and a guarded handoff into the same source-driven power bench. The completed assembly object is carried forward; this path never substitutes a supplied prepared circuit. Programming explains Arduino C++, the Mega2560/ATmega2560 choice, Adafruit GPS Library, both9600-baud hardware serial links,115200-baud diagnostics, the initially empty source recipient, real Verify/Upload steps and the separate browser rehearsal. Three descriptive preparation cards replace small checkboxes. A student can load only with both USB ends seated, the modem battery fully disconnected, all three reviews complete and a well-formed fictional destination.
+
+Return to Assembly stays disabled until both physical supplies finish parking and both source intents are off. Undoing or restarting any fitting invalidates preparation. Versioned bounded checkpoints preserve ordered assembly progress, including an interrupted animated fitting. Recovery always starts both supplies physically disconnected, with no source session, GPS fix, pending SMS or phone inbox. Preparation acknowledgements are saved as reviews, not claimed proof of a real installation. Unchanged idle frames do not repeatedly write browser storage. Storage failure is visible.
+
+Verification:
+
+- All42 focused tests pass, including five new checkpoint/loading/return tests. Malformed poses, unsupported versions and premature programming milestones are rejected. Partial poses rebuild through the same guarded operations. [Tests](evidence/locator-student-tests.txt).
+- Full application TypeScript passes after the integration.
+- Native1300px and390px student journeys pass. These deliberately restore a saved40/42 assembly, animate the last two actual fittings and carry them into programming. They check the empty-tray initial state separately; they do not claim a second full42-action student replay. The previous full42-action desktop/phone renderer regression remains the evidence for all fittings.
+- Both new journeys verify the preparation cards, invalid-recipient guard, modem-off loading guard, retained sketch download, actual Send-cap click and handset receipt, physical source-off return, undo invalidation, partial fitting recovery and a final sources-off programming reload with no restored fix or message. No page errors or horizontal overflow; native browser closes normally. [Student journey](evidence/locator-student-native.txt).
+
+Private route: `http://127.0.0.1:5190/scripts/fixtures/locator-workshop.html`. [Desktop operating chapter](evidence/locator-student-desktop.png), [phone operating chapter](evidence/locator-student-phone.png).
+
+Directory67 remains unregistered as a workshop. Next: observation-led experiments with captured comparisons, matched component references/selected-component Assembly views, narrated Finished demo and public six-stage/production verification. Phase1 remains111/150 verified (39 pending); Phase2 remains61 pending. No public availability or repository `dist` change is included.
