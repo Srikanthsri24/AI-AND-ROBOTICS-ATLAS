@@ -1,0 +1,131 @@
+Actual electrical surface / highlight / label PASS 1300 horizon-uno-pcb
+Actual electrical surface / highlight / label PASS 1300 horizon-uno-mcu
+Actual electrical surface / highlight / label PASS 1300 horizon-mini-board
+Actual electrical surface / highlight / label PASS 1300 horizon-divider
+Actual electrical surface / highlight / label PASS 1300 horizon-scan-cap
+Actual electrical surface / highlight / label PASS 1300 horizon-source-cover
+Actual electrical surface / highlight / label PASS 1300 horizon-source-input-D9
+Actual electrical surface / highlight / label PASS 1300 horizon-servo-plug
+Actual electrical surface / highlight / label PASS 1300 horizon-servo-lead--1
+Actual electrical surface / highlight / label PASS 1300 horizon-sensor-positive
+Actual electrical surface / highlight / label PASS 1300 horizon-sensor-signal-pin
+Actual electrical surface / highlight / label PASS 1300 horizon-wire-servo-reference-to
+Actual electrical surface / highlight / label PASS 1300 horizon-scan-cap
+Actual Scan cap drives source controller and moving head PASS 1300
+Rendered fixed-length sensor joints and stationary servo lead PASS 1300
+Actual electrical surface / highlight / label PASS 1300 horizon-wire-servo-reference-to
+Physically lifted common-reference plug prevents motion while code and sensor run PASS 1300
+Actual electrical surface / highlight / label PASS 1300 horizon-uno-pcb
+Actual ordered electrical fitting PASS 1300 2 horizon-uno-board
+Actual electrical surface / highlight / label PASS 1300 horizon-uno-screws
+Actual ordered electrical fitting PASS 1300 3 horizon-uno-screws
+Actual electrical surface / highlight / label PASS 1300 horizon-mini-board
+Actual ordered electrical fitting PASS 1300 4 horizon-mini-board
+Actual electrical surface / highlight / label PASS 1300 horizon-divider
+Actual ordered electrical fitting PASS 1300 5 horizon-divider
+Actual electrical surface / highlight / label PASS 1300 horizon-scan-switch
+Actual ordered electrical fitting PASS 1300 6 horizon-scan-switch
+Actual electrical surface / highlight / label PASS 1300 horizon-source-cover
+Actual electrical surface / highlight / label PASS 1300 horizon-source-pole-0
+Actual ordered electrical fitting PASS 1300 7 horizon-servo-source
+Actual electrical surface / highlight / label PASS 1300 horizon-servo-plug
+Actual ordered electrical fitting PASS 1300 8 horizon-servo-plug
+Actual electrical surface / highlight / label PASS 1300 horizon-sensor-positive
+Actual ordered electrical fitting PASS 1300 9 horizon-sensor-positive
+Actual electrical surface / highlight / label PASS 1300 horizon-sensor-signal
+Actual ordered electrical fitting PASS 1300 10 horizon-sensor-signal
+Actual electrical surface / highlight / label PASS 1300 horizon-wire-sensor-5v-from
+Actual ordered electrical fitting PASS 1300 11 horizon-wire-sensor-5v-from
+Actual electrical surface / highlight / label PASS 1300 horizon-wire-sensor-5v-to
+Actual ordered electrical fitting PASS 1300 12 horizon-wire-sensor-5v-to
+Actual electrical surface / highlight / label PASS 1300 horizon-wire-sensor-a0-from
+Actual ordered electrical fitting PASS 1300 13 horizon-wire-sensor-a0-from
+Actual electrical surface / highlight / label PASS 1300 horizon-wire-sensor-a0-to
+Actual ordered electrical fitting PASS 1300 14 horizon-wire-sensor-a0-to
+Actual electrical surface / highlight / label PASS 1300 horizon-wire-divider-ground-from
+Actual ordered electrical fitting PASS 1300 15 horizon-wire-divider-ground-from
+Actual electrical surface / highlight / label PASS 1300 horizon-wire-divider-ground-to
+Actual ordered electrical fitting PASS 1300 16 horizon-wire-divider-ground-to
+Actual electrical surface / highlight / label PASS 1300 horizon-wire-scan-input-from
+Actual ordered electrical fitting PASS 1300 17 horizon-wire-scan-input-from
+Actual electrical surface / highlight / label PASS 1300 horizon-wire-scan-input-to
+Actual ordered electrical fitting PASS 1300 18 horizon-wire-scan-input-to
+Actual electrical surface / highlight / label PASS 1300 horizon-wire-scan-ground-from
+Actual ordered electrical fitting PASS 1300 19 horizon-wire-scan-ground-from
+Actual electrical surface / highlight / label PASS 1300 horizon-wire-scan-ground-to
+Actual ordered electrical fitting PASS 1300 20 horizon-wire-scan-ground-to
+Actual electrical surface / highlight / label PASS 1300 horizon-wire-servo-command-from
+Actual ordered electrical fitting PASS 1300 21 horizon-wire-servo-command-from
+Actual electrical surface / highlight / label PASS 1300 horizon-wire-servo-command-to
+Actual ordered electrical fitting PASS 1300 22 horizon-wire-servo-command-to
+Actual electrical surface / highlight / label PASS 1300 horizon-wire-servo-reference-from
+Actual ordered electrical fitting PASS 1300 23 horizon-wire-servo-reference-from
+Actual electrical surface / highlight / label PASS 1300 horizon-wire-servo-reference-to
+Actual ordered electrical fitting PASS 1300 24 horizon-wire-servo-reference-to
+Full24-action electrical build, pause and source separation PASS 1300
+Actual electrical surface / highlight / label PASS 390 horizon-uno-pcb
+Actual electrical surface / highlight / label PASS 390 horizon-uno-mcu
+Actual electrical surface / highlight / label PASS 390 horizon-mini-board
+Actual electrical surface / highlight / label PASS 390 horizon-divider
+Actual electrical surface / highlight / label PASS 390 horizon-scan-cap
+Actual electrical surface / highlight / label PASS 390 horizon-source-cover
+Actual electrical surface / highlight / label PASS 390 horizon-source-input-D9
+Actual electrical surface / highlight / label PASS 390 horizon-servo-plug
+Actual electrical surface / highlight / label PASS 390 horizon-servo-lead--1
+Actual electrical surface / highlight / label PASS 390 horizon-sensor-positive
+Actual electrical surface / highlight / label PASS 390 horizon-sensor-signal-pin
+Actual electrical surface / highlight / label PASS 390 horizon-wire-servo-reference-to
+Actual electrical surface / highlight / label PASS 390 horizon-scan-cap
+Actual Scan cap drives source controller and moving head PASS 390
+Rendered fixed-length sensor joints and stationary servo lead PASS 390
+Actual electrical surface / highlight / label PASS 390 horizon-wire-servo-reference-to
+Physically lifted common-reference plug prevents motion while code and sensor run PASS 390
+Actual electrical surface / highlight / label PASS 390 horizon-uno-pcb
+Actual ordered electrical fitting PASS 390 2 horizon-uno-board
+Actual electrical surface / highlight / label PASS 390 horizon-uno-screws
+Actual ordered electrical fitting PASS 390 3 horizon-uno-screws
+Actual electrical surface / highlight / label PASS 390 horizon-mini-board
+Actual ordered electrical fitting PASS 390 4 horizon-mini-board
+Actual electrical surface / highlight / label PASS 390 horizon-divider
+Actual ordered electrical fitting PASS 390 5 horizon-divider
+Actual electrical surface / highlight / label PASS 390 horizon-scan-switch
+Actual ordered electrical fitting PASS 390 6 horizon-scan-switch
+Actual electrical surface / highlight / label PASS 390 horizon-source-cover
+Actual electrical surface / highlight / label PASS 390 horizon-source-pole-0
+Actual ordered electrical fitting PASS 390 7 horizon-servo-source
+Actual electrical surface / highlight / label PASS 390 horizon-servo-plug
+Actual ordered electrical fitting PASS 390 8 horizon-servo-plug
+Actual electrical surface / highlight / label PASS 390 horizon-sensor-positive
+Actual ordered electrical fitting PASS 390 9 horizon-sensor-positive
+Actual electrical surface / highlight / label PASS 390 horizon-sensor-signal
+Actual ordered electrical fitting PASS 390 10 horizon-sensor-signal
+Actual electrical surface / highlight / label PASS 390 horizon-wire-sensor-5v-from
+Actual ordered electrical fitting PASS 390 11 horizon-wire-sensor-5v-from
+Actual electrical surface / highlight / label PASS 390 horizon-wire-sensor-5v-to
+Actual ordered electrical fitting PASS 390 12 horizon-wire-sensor-5v-to
+Actual electrical surface / highlight / label PASS 390 horizon-wire-sensor-a0-from
+Actual ordered electrical fitting PASS 390 13 horizon-wire-sensor-a0-from
+Actual electrical surface / highlight / label PASS 390 horizon-wire-sensor-a0-to
+Actual ordered electrical fitting PASS 390 14 horizon-wire-sensor-a0-to
+Actual electrical surface / highlight / label PASS 390 horizon-wire-divider-ground-from
+Actual ordered electrical fitting PASS 390 15 horizon-wire-divider-ground-from
+Actual electrical surface / highlight / label PASS 390 horizon-wire-divider-ground-to
+Actual ordered electrical fitting PASS 390 16 horizon-wire-divider-ground-to
+Actual electrical surface / highlight / label PASS 390 horizon-wire-scan-input-from
+Actual ordered electrical fitting PASS 390 17 horizon-wire-scan-input-from
+Actual electrical surface / highlight / label PASS 390 horizon-wire-scan-input-to
+Actual ordered electrical fitting PASS 390 18 horizon-wire-scan-input-to
+Actual electrical surface / highlight / label PASS 390 horizon-wire-scan-ground-from
+Actual ordered electrical fitting PASS 390 19 horizon-wire-scan-ground-from
+Actual electrical surface / highlight / label PASS 390 horizon-wire-scan-ground-to
+Actual ordered electrical fitting PASS 390 20 horizon-wire-scan-ground-to
+Actual electrical surface / highlight / label PASS 390 horizon-wire-servo-command-from
+Actual ordered electrical fitting PASS 390 21 horizon-wire-servo-command-from
+Actual electrical surface / highlight / label PASS 390 horizon-wire-servo-command-to
+Actual ordered electrical fitting PASS 390 22 horizon-wire-servo-command-to
+Actual electrical surface / highlight / label PASS 390 horizon-wire-servo-reference-from
+Actual ordered electrical fitting PASS 390 23 horizon-wire-servo-reference-from
+Actual electrical surface / highlight / label PASS 390 horizon-wire-servo-reference-to
+Actual ordered electrical fitting PASS 390 24 horizon-wire-servo-reference-to
+Full24-action electrical build, pause and source separation PASS 390
+Horizon circuit native browser closed

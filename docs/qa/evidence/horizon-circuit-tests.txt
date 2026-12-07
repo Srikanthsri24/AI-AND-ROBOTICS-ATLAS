@@ -1,0 +1,30 @@
+✔ 24 electrical fittings require all sources off and retain exact pause / undo (3.970525ms)
+✔ sensor, switch, command and shared-reference circuits have independent continuity (0.864245ms)
+✔ all removable jumpers retain their prepared length and actual socket offsets (28.416575ms)
+✔ sensor service loops keep length and joints across the full yaw and insertion range (46.878724ms)
+✔ three servo conductors share one intact plug and keep illustrated service length (44.778643ms)
+✔ sampled moving sensor jackets clear the actual tilted panel envelope (97.785983ms)
+✔ 35ms edge debounce, held-at-boot and25second automatic start match sketch (3.918957ms)
+✔ all13 headings use actual pose and eight integer ADC reads after300ms (13.730669ms)
+✔ ties prefer the previous heading; exact-distance ties keep the earlier sample (3.058815ms)
+✔ dim scans preserve the previous winner and180 counts passes the threshold (2.209628ms)
+✔ settle interval, averaging floor, button edge during a scan and uint32 rollover (0.586735ms)
+✔ unpowered mechanics hold their pose; controller cannot manufacture panel movement (1.174791ms)
+✔ hood aperture and divider use the actual drawn sensor and lamp positions (0.549978ms)
+✔ mechanical fitting requires an observed unloaded neutral check and both sources off (3.559544ms)
+✔ all20 distinct mechanics advance through actual fit progress, pause and reverse (6.010877ms)
+✔ a historical neutral check cannot admit a horn refit after the output has moved (0.373226ms)
+✔ observed pose drives each optical sample and pause holds every clock (6.961505ms)
+✔ a disabled servo cannot fabricate matching sample poses (1.99375ms)
+✔ covered sweep preserves retained heading and actual idle auto rescans (3.512871ms)
+✔ fixed-centre preparation requires powered settled output (0.635531ms)
+✔ a USB reboot starts a new sketch clock rather than immediately inheriting an overdue scan (2.18882ms)
+✔ a click reaches the35ms debounce even with100ms rendering frames (0.330908ms)
+ℹ tests 22
+ℹ suites 0
+ℹ pass 22
+ℹ fail 0
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 1327.67071
