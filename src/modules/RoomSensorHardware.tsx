@@ -1,0 +1,15 @@
+import{useMemo,useRef,type ReactNode}from'react';import type{ThreeEvent}from'@react-three/fiber';import{Path,Shape}from'three';
+import Sensor from './TrackerSht31Board';import{roomSensorAt,roomSensorMounts,roomSensorStack as S}from'../data/room-sensor-mount';
+export default function RoomSensorHardware({selected='',choose=()=>{},powered=false}:{selected?:string;choose?:(id:string,e?:ThreeEvent<MouseEvent>)=>void;powered?:boolean}){
+ const press=useRef<ThreeEvent<PointerEvent>|null>(null);
+ const shapes=useMemo(()=>{const ring=(r:number,h:number)=>{const s=new Shape();s.absarc(0,0,r,0,Math.PI*2,false);const hole=new Path();hole.absarc(0,0,h,0,Math.PI*2,true);s.holes.push(hole);return s;},nut=new Shape();for(let i=0;i<6;i++){const a=i*Math.PI/3;i?nut.lineTo(2*Math.cos(a),2*Math.sin(a)):nut.moveTo(2,0);}nut.closePath();const h=new Path();h.absarc(0,0,.9,0,Math.PI*2,true);nut.holes.push(h);return{spacer:ring(2.2,1.1),washer:ring(2.5,1.1),nut};},[]);
+ const mat=(id:string,color:string,metal=0)=>({color:selected===id?'#b78be8':color,roughness:metal?.3:.65,metalness:metal}),part=(id:string,node:ReactNode)=><group name={id} userData={{partId:id}} onClick={e=>{e.stopPropagation();choose(id,e);}}>{node}</group>;
+ const solid=(id:string,shape:Shape,x:number,y:number,z:number,depth:number,color:string,metal=0)=><mesh position={[x,y,z]} castShadow><extrudeGeometry args={[shape,{depth,bevelEnabled:false,curveSegments:32}]}/><meshStandardMaterial {...mat(id,color,metal)}/></mesh>;
+ return <group name="room-sensor-hardware">
+ <group name="room-sensor-board-unit" onPointerDown={e=>{e.stopPropagation();press.current={...e,point:e.point.clone()};}} position={[...roomSensorAt]} rotation={[Math.PI/2,0,0]}><Sensor selected={selected} choose={id=>choose(id,press.current??undefined)} powered={powered} headers/></group>
+ {roomSensorMounts.map((p,i)=>{const id='room-sensor-spacer-'+i;return <group key={id}>{part(id,solid(id,shapes.spacer,p.x,p.y,S.wallFront,S.spacerFront-S.wallFront,'#ddd6c8'))}</group>;})}
+ {roomSensorMounts.map((p,i)=>{const id='room-sensor-screw-'+i;return <group key={id}>{part(id,<><mesh name={id+'-shaft'} position={[p.x,p.y,(S.shaftBack+S.headBack)/2]} rotation={[Math.PI/2,0,0]} castShadow><cylinderGeometry args={[.9,.9,S.headBack-S.shaftBack,32]}/><meshStandardMaterial {...mat(id,'#b0bbc6',.8)}/></mesh><mesh name={id+'-head'} position={[p.x,p.y,(S.headFront+S.headBack)/2]} rotation={[Math.PI/2,0,0]} castShadow><cylinderGeometry args={[1.9,1.9,S.headFront-S.headBack,32]}/><meshStandardMaterial {...mat(id,'#b0bbc6',.8)}/></mesh><mesh position={[p.x,p.y,S.headFront+.01]}><boxGeometry args={[2.3,.4,.025]}/><meshStandardMaterial {...mat(id,'#455262')}/></mesh></>)}</group>;})}
+ {roomSensorMounts.map((p,i)=>{const id='room-sensor-washer-'+i;return <group key={id}>{part(id,solid(id,shapes.washer,p.x,p.y,S.washerBack,S.wallBack-S.washerBack,'#b1bac6',.8))}</group>;})}
+ {roomSensorMounts.map((p,i)=>{const id='room-sensor-nut-'+i;return <group key={id}>{part(id,solid(id,shapes.nut,p.x,p.y,S.nutBack,S.washerBack-S.nutBack,'#9ba8b5',.8))}</group>;})}
+ </group>;
+}

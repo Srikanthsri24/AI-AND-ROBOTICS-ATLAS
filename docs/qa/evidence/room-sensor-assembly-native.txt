@@ -1,0 +1,41 @@
+Checking fitting 1300 0
+Actual selection / staged pose / playback PASS 1300 0 room-sensor-spacer-0
+Checking fitting 1300 1
+Actual selection / staged pose / playback PASS 1300 1 room-sensor-spacer-1
+Checking fitting 1300 2
+Actual clicked PCB label follows completed placement PASS 1300 0
+Actual selection / staged pose / playback PASS 1300 2 tracker-sht-pcb
+Checking fitting 1300 3
+Actual selection / staged pose / playback PASS 1300 3 room-sensor-screw-0
+Checking fitting 1300 4
+Actual selection / staged pose / playback PASS 1300 4 room-sensor-screw-1
+Checking fitting 1300 5
+Actual selection / staged pose / playback PASS 1300 5 room-sensor-washer-0
+Checking fitting 1300 6
+Actual selection / staged pose / playback PASS 1300 6 room-sensor-washer-1
+Checking fitting 1300 7
+Actual selection / staged pose / playback PASS 1300 7 room-sensor-nut-0
+Checking fitting 1300 8
+Actual selection / staged pose / playback PASS 1300 8 room-sensor-nut-1
+Complete bolt axes / phone layout / reset PASS 1300
+Checking fitting 390 0
+Actual selection / staged pose / playback PASS 390 0 room-sensor-spacer-0
+Checking fitting 390 1
+Actual selection / staged pose / playback PASS 390 1 room-sensor-spacer-1
+Checking fitting 390 2
+Actual clicked PCB label follows completed placement PASS 390 0
+Actual selection / staged pose / playback PASS 390 2 tracker-sht-pcb
+Checking fitting 390 3
+Actual selection / staged pose / playback PASS 390 3 room-sensor-screw-0
+Checking fitting 390 4
+Actual selection / staged pose / playback PASS 390 4 room-sensor-screw-1
+Checking fitting 390 5
+Actual selection / staged pose / playback PASS 390 5 room-sensor-washer-0
+Checking fitting 390 6
+Actual selection / staged pose / playback PASS 390 6 room-sensor-washer-1
+Checking fitting 390 7
+Actual selection / staged pose / playback PASS 390 7 room-sensor-nut-0
+Checking fitting 390 8
+Actual selection / staged pose / playback PASS 390 8 room-sensor-nut-1
+Complete bolt axes / phone layout / reset PASS 390
+Room sensor assembly native browser closed

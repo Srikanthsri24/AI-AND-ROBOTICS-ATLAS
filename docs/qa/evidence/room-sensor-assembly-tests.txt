@@ -1,0 +1,21 @@
+✔ all nine actual sensor fittings need playback; previews and pause cannot unlock a fitting (2.628138ms)
+✔ sensor assembly uses distinct authored parts, supports before board and fixings on correct sides (0.917328ms)
+✔ every actual fitting requires playback; previews cannot complete or reveal future fittings (2.327617ms)
+✔ separate spacer, screw, washer and nut actions have distinct physical owners and correct sides (0.453606ms)
+✔ pause holds exact pose and reset remains an empty unpowered assembly (1.115205ms)
+Actual Arduino sketch parity snapshots: 4133
+✔ boot drives fan off; input changes wait for the 750 ms source sampling boundary (2.353793ms)
+✔ both threshold endpoints and the dead band preserve direction-dependent hysteresis (0.405032ms)
+✔ sensor failure latches not-ready, fan off and empty reading, then retries on next sample (0.504512ms)
+✔ library read failure differs from begin failure but both recover without a new sketch (0.256285ms)
+✔ ADC endpoints and every intermediate code use the sketch float mapping (1.531247ms)
+✔ rollover is unsigned; delayed loops sample once rather than fabricating historical readings (0.375616ms)
+✔ unchanged downloadable sketch agrees with controller over sampled edges, faults, ADC sweep and rollover (2380.974184ms)
+ℹ tests 12
+ℹ suites 0
+ℹ pass 12
+ℹ fail 0
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 2945.487713

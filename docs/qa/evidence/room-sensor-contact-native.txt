@@ -1,0 +1,131 @@
+Actual sensor / fixing click and highlight PASS 1300 tracker-sht-pcb
+Actual sensor / fixing click and highlight PASS 1300 tracker-sht-tracks
+Actual sensor / fixing click and highlight PASS 1300 tracker-sht-header-1
+Actual sensor / fixing click and highlight PASS 1300 tracker-sht-header-2
+Actual sensor / fixing click and highlight PASS 1300 tracker-sht-header-3
+Actual sensor / fixing click and highlight PASS 1300 tracker-sht-header-4
+Actual sensor / fixing click and highlight PASS 1300 tracker-sht-header-5
+Actual sensor / fixing click and highlight PASS 1300 tracker-sht-header-6
+Actual sensor / fixing click and highlight PASS 1300 tracker-sht-header-7
+Actual sensor / fixing click and highlight PASS 1300 tracker-sht-C5
+Actual sensor / fixing click and highlight PASS 1300 tracker-sht-C6
+Actual sensor / fixing click and highlight PASS 1300 tracker-sht-R5
+Actual sensor / fixing click and highlight PASS 1300 tracker-sht-R1
+Actual sensor / fixing click and highlight PASS 1300 tracker-sht-D1
+Actual sensor / fixing click and highlight PASS 1300 tracker-sht-U2
+Actual sensor / fixing click and highlight PASS 1300 tracker-sht-CONN3
+Actual sensor / fixing click and highlight PASS 1300 tracker-sht-CONN4
+Actual sensor / fixing click and highlight PASS 1300 tracker-sht-SJ1
+Actual sensor / fixing click and highlight PASS 1300 tracker-sht-filter
+Actual sensor / fixing click and highlight PASS 1300 room-sensor-spacer-0
+Actual sensor / fixing click and highlight PASS 1300 room-sensor-screw-0
+Actual sensor / fixing click and highlight PASS 1300 room-sensor-washer-0
+Actual sensor / fixing click and highlight PASS 1300 room-sensor-nut-0
+Actual sensor / fixing click and highlight PASS 1300 room-sensor-spacer-1
+Actual sensor / fixing click and highlight PASS 1300 room-sensor-screw-1
+Actual sensor / fixing click and highlight PASS 1300 room-sensor-washer-1
+Actual sensor / fixing click and highlight PASS 1300 room-sensor-nut-1
+Actual mounting bores / clamp stack / underside clearance PASS 1300 {
+  fail: [],
+  bounds: [
+    { kind: 'spacer', i: 0, min: -80, max: -76.79999995231628 },
+    { kind: 'washer', i: 0, min: -82.5, max: -82 },
+    { kind: 'nut', i: 0, min: -84.1, max: -82.49999997615814 },
+    { kind: 'spacer', i: 1, min: -80, max: -76.79999995231628 },
+    { kind: 'washer', i: 1, min: -82.5, max: -82 },
+    { kind: 'nut', i: 1, min: -84.1, max: -82.49999997615814 }
+  ],
+  bearing: [
+    {
+      i: 0,
+      wallToSpacer: 0,
+      spacerToRing: 4.768371297814156e-8,
+      headToRing: 0
+    },
+    {
+      i: 1,
+      wallToSpacer: 0,
+      spacerToRing: 4.768371297814156e-8,
+      headToRing: 0
+    }
+  ],
+  intersections: [],
+  minZ: -78.985,
+  wallFront: -80,
+  stack: {
+    wallBack: -82,
+    wallFront: -80,
+    spacerFront: -76.8,
+    headBack: -75.17,
+    headFront: -74.17,
+    shaftBack: -85.17,
+    washerBack: -82.5,
+    nutBack: -84.1
+  }
+}
+Actual sensor / fixing click and highlight PASS 390 tracker-sht-pcb
+Actual sensor / fixing click and highlight PASS 390 tracker-sht-tracks
+Actual sensor / fixing click and highlight PASS 390 tracker-sht-header-1
+Actual sensor / fixing click and highlight PASS 390 tracker-sht-header-2
+Actual sensor / fixing click and highlight PASS 390 tracker-sht-header-3
+Actual sensor / fixing click and highlight PASS 390 tracker-sht-header-4
+Actual sensor / fixing click and highlight PASS 390 tracker-sht-header-5
+Actual sensor / fixing click and highlight PASS 390 tracker-sht-header-6
+Actual sensor / fixing click and highlight PASS 390 tracker-sht-header-7
+Actual sensor / fixing click and highlight PASS 390 tracker-sht-C5
+Actual sensor / fixing click and highlight PASS 390 tracker-sht-C6
+Actual sensor / fixing click and highlight PASS 390 tracker-sht-R5
+Actual sensor / fixing click and highlight PASS 390 tracker-sht-R1
+Actual sensor / fixing click and highlight PASS 390 tracker-sht-D1
+Actual sensor / fixing click and highlight PASS 390 tracker-sht-U2
+Actual sensor / fixing click and highlight PASS 390 tracker-sht-CONN3
+Actual sensor / fixing click and highlight PASS 390 tracker-sht-CONN4
+Actual sensor / fixing click and highlight PASS 390 tracker-sht-SJ1
+Actual sensor / fixing click and highlight PASS 390 tracker-sht-filter
+Actual sensor / fixing click and highlight PASS 390 room-sensor-spacer-0
+Actual sensor / fixing click and highlight PASS 390 room-sensor-screw-0
+Actual sensor / fixing click and highlight PASS 390 room-sensor-washer-0
+Actual sensor / fixing click and highlight PASS 390 room-sensor-nut-0
+Actual sensor / fixing click and highlight PASS 390 room-sensor-spacer-1
+Actual sensor / fixing click and highlight PASS 390 room-sensor-screw-1
+Actual sensor / fixing click and highlight PASS 390 room-sensor-washer-1
+Actual sensor / fixing click and highlight PASS 390 room-sensor-nut-1
+Actual mounting bores / clamp stack / underside clearance PASS 390 {
+  fail: [],
+  bounds: [
+    { kind: 'spacer', i: 0, min: -80, max: -76.79999995231628 },
+    { kind: 'washer', i: 0, min: -82.5, max: -82 },
+    { kind: 'nut', i: 0, min: -84.1, max: -82.49999997615814 },
+    { kind: 'spacer', i: 1, min: -80, max: -76.79999995231628 },
+    { kind: 'washer', i: 1, min: -82.5, max: -82 },
+    { kind: 'nut', i: 1, min: -84.1, max: -82.49999997615814 }
+  ],
+  bearing: [
+    {
+      i: 0,
+      wallToSpacer: 0,
+      spacerToRing: 4.768371297814156e-8,
+      headToRing: 0
+    },
+    {
+      i: 1,
+      wallToSpacer: 0,
+      spacerToRing: 4.768371297814156e-8,
+      headToRing: 0
+    }
+  ],
+  intersections: [],
+  minZ: -78.985,
+  wallFront: -80,
+  stack: {
+    wallBack: -82,
+    wallFront: -80,
+    spacerFront: -76.8,
+    headBack: -75.17,
+    headFront: -74.17,
+    shaftBack: -85.17,
+    washerBack: -82.5,
+    nutBack: -84.1
+  }
+}
+Room sensor native browser closed

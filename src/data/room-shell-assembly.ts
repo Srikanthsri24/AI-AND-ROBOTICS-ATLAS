@@ -1,15 +1,16 @@
 import {Path,Shape} from 'three';
+import {roomSensorMounts} from './room-sensor-mount';
 import {roomExhaustHoles,roomExhaustParts} from './room-exhaust';
 export const roomFanCentre=[45,92,-80] as const;
 export const roomShellParts:readonly(readonly[string,string,string])[]=[
  ['room-floor','Prepared room floor','This 220 × 160 mm card floor supports the cutaway room. The open front and roof let you inspect the circuit and airflow path; they are a teaching cutaway rather than a sealed real room.'],
- ['room-rear-wall','Prepared exhaust wall','This 2 mm wall has an actual 35 mm air opening and four M3 clearance holes. The fan sits against its inside face; separate washers and nuts clamp its outside face.'],
+ ['room-rear-wall','Prepared exhaust wall','This 2 mm wall has an actual 35 mm air opening and four M3 clearance holes. The fan sits against its inside face; separate washers and nuts clamp its outside face. Two smaller prepared holes are reserved for the later sensor mount.'],
  ['room-inlet-wall','Inlet wall','The separate 28 × 45 mm inlet provides replacement air on the opposite side of the room. Blocking it in the later experiment restricts useful airflow even when the fan rotates.'],
  ['room-side-wall','Cutaway side wall','This third wall gives the model its room shape. The roof and front remain open for viewing. The prepared card joints are held square while their adhesive sets.'],
  ...roomExhaustParts,
 ];
 function outline(width:number,height:number){const s=new Shape();s.moveTo(-width/2,0);s.lineTo(width/2,0);s.lineTo(width/2,height);s.lineTo(-width/2,height);s.closePath();return s;}
-export function roomRearWallShape(){const s=outline(220,140);for(const[x,y,r]of [[45,90,17.5],...roomExhaustHoles.map(([x,y])=>[45+x,90+y,1.7])]){const h=new Path();h.absarc(x,y,r,0,Math.PI*2,true);s.holes.push(h);}return s;}
+export function roomRearWallShape(){const s=outline(220,140);for(const[x,y,r]of [[45,90,17.5],...roomExhaustHoles.map(([x,y])=>[45+x,90+y,1.7]),...roomSensorMounts.map(p=>[p.x,p.y-2,1.1])]){const h=new Path();h.absarc(x,y,r,0,Math.PI*2,true);s.holes.push(h);}return s;}
 export function roomInletWallShape(){const s=outline(160,140),h=new Path();h.moveTo(-44,32.5);h.lineTo(-16,32.5);h.lineTo(-16,77.5);h.lineTo(-44,77.5);h.closePath();s.holes.push(h);return s;}
 export type RoomShellStep={id:string;node:string;part:string;offset:readonly[number,number,number];title:string;how:string;check:string;rear?:boolean};
 const shell:RoomShellStep[]=[
