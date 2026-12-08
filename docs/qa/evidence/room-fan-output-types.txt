@@ -1,0 +1,4 @@
+Full-project command: node node_modules/typescript/bin/tsc -b
+Exit status: 0
+Diagnostics: none
+Full check precedes the private phase-prompt/pacing/static-scene refinements. Final focused strict TypeScript on the study and its transitive imports after those refinements: exit 0, no diagnostics. Final change after checks only adds spaces in four descriptive strings.

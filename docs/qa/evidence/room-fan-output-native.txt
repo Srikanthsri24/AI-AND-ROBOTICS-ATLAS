@@ -1,0 +1,33 @@
+Checking fan lead fitting 1300 0
+Actual fan / contacts / lever / spring / fitting PASS 1300 0
+Checking fan lead fitting 1300 1
+Actual fan / contacts / lever / spring / fitting PASS 1300 1
+Actual fan output owner / highlight / attached label PASS 1300 room-fan-output-positive-grommet
+Actual fan output owner / highlight / attached label PASS 1300 room-fan-output-positive-jacket
+Actual fan output owner / highlight / attached label PASS 1300 room-fan-output-positive-conductor
+Actual fan output owner / highlight / attached label PASS 1300 room-fan-output-negative-grommet
+Actual fan output owner / highlight / attached label PASS 1300 room-fan-output-negative-jacket
+Actual fan output owner / highlight / attached label PASS 1300 room-fan-output-negative-conductor
+Actual fan output owner / highlight / attached label PASS 1300 room-driver-positive
+Actual fan output owner / highlight / attached label PASS 1300 room-driver-negative
+Actual fan output owner / highlight / attached label PASS 1300 room-driver-positive-lever
+Actual fan output owner / highlight / attached label PASS 1300 room-driver-negative-lever
+Actual fan output owner / highlight / attached label PASS 1300 room-driver-positive-spring
+Actual fan output owner / highlight / attached label PASS 1300 room-driver-negative-spring
+Checking fan lead fitting 390 0
+Actual fan / contacts / lever / spring / fitting PASS 390 0
+Checking fan lead fitting 390 1
+Actual fan / contacts / lever / spring / fitting PASS 390 1
+Actual fan output owner / highlight / attached label PASS 390 room-fan-output-positive-grommet
+Actual fan output owner / highlight / attached label PASS 390 room-fan-output-positive-jacket
+Actual fan output owner / highlight / attached label PASS 390 room-fan-output-positive-conductor
+Actual fan output owner / highlight / attached label PASS 390 room-fan-output-negative-grommet
+Actual fan output owner / highlight / attached label PASS 390 room-fan-output-negative-jacket
+Actual fan output owner / highlight / attached label PASS 390 room-fan-output-negative-conductor
+Actual fan output owner / highlight / attached label PASS 390 room-driver-positive
+Actual fan output owner / highlight / attached label PASS 390 room-driver-negative
+Actual fan output owner / highlight / attached label PASS 390 room-driver-positive-lever
+Actual fan output owner / highlight / attached label PASS 390 room-driver-negative-lever
+Actual fan output owner / highlight / attached label PASS 390 room-driver-positive-spring
+Actual fan output owner / highlight / attached label PASS 390 room-driver-negative-spring
+Room fan output browser closed
