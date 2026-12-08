@@ -1,0 +1,59 @@
+Specific PCB dimensions, 11 open bores, finite geometry and 27 part owners PASS 1300
+Actual pointer hit, part highlight, attached visible label and explanation PASS 1300 lf-qtr-pcb
+Actual pointer hit, part highlight, attached visible label and explanation PASS 1300 lf-qtr-mount-left
+Actual pointer hit, part highlight, attached visible label and explanation PASS 1300 lf-qtr-mount-right
+Actual pointer hit, part highlight, attached visible label and explanation PASS 1300 lf-qtr-pad-gnd
+Actual pointer hit, part highlight, attached visible label and explanation PASS 1300 lf-qtr-pad-vcc
+Actual pointer hit, part highlight, attached visible label and explanation PASS 1300 lf-qtr-pad-ctrl-odd
+Actual pointer hit, part highlight, attached visible label and explanation PASS 1300 lf-qtr-pad-out-1
+Actual pointer hit, part highlight, attached visible label and explanation PASS 1300 lf-qtr-pad-out-3
+Actual pointer hit, part highlight, attached visible label and explanation PASS 1300 lf-qtr-pad-out-5
+Actual pointer hit, part highlight, attached visible label and explanation PASS 1300 lf-qtr-pad-ctrl-even
+Actual pointer hit, part highlight, attached visible label and explanation PASS 1300 lf-qtr-pad-out-2
+Actual pointer hit, part highlight, attached visible label and explanation PASS 1300 lf-qtr-pad-out-4
+Actual pointer hit, part highlight, attached visible label and explanation PASS 1300 lf-qtr-package-1
+Actual pointer hit, part highlight, attached visible label and explanation PASS 1300 lf-qtr-receiver-1
+Actual pointer hit, part highlight, attached visible label and explanation PASS 1300 lf-qtr-emitter-1
+Actual pointer hit, part highlight, attached visible label and explanation PASS 1300 lf-qtr-package-3
+Actual pointer hit, part highlight, attached visible label and explanation PASS 1300 lf-qtr-receiver-3
+Actual pointer hit, part highlight, attached visible label and explanation PASS 1300 lf-qtr-emitter-3
+Actual pointer hit, part highlight, attached visible label and explanation PASS 1300 lf-qtr-package-5
+Actual pointer hit, part highlight, attached visible label and explanation PASS 1300 lf-qtr-receiver-5
+Actual pointer hit, part highlight, attached visible label and explanation PASS 1300 lf-qtr-emitter-5
+Actual pointer hit, part highlight, attached visible label and explanation PASS 1300 lf-qtr-bias-1
+Actual pointer hit, part highlight, attached visible label and explanation PASS 1300 lf-qtr-bias-3
+Actual pointer hit, part highlight, attached visible label and explanation PASS 1300 lf-qtr-bias-5
+Actual pointer hit, part highlight, attached visible label and explanation PASS 1300 lf-qtr-unused-2
+Actual pointer hit, part highlight, attached visible label and explanation PASS 1300 lf-qtr-unused-4
+Actual pointer hit, part highlight, attached visible label and explanation PASS 1300 lf-qtr-driver
+Specific QTR hardware study PASS 1300
+Specific PCB dimensions, 11 open bores, finite geometry and 27 part owners PASS 390
+Actual pointer hit, part highlight, attached visible label and explanation PASS 390 lf-qtr-pcb
+Actual pointer hit, part highlight, attached visible label and explanation PASS 390 lf-qtr-mount-left
+Actual pointer hit, part highlight, attached visible label and explanation PASS 390 lf-qtr-mount-right
+Actual pointer hit, part highlight, attached visible label and explanation PASS 390 lf-qtr-pad-gnd
+Actual pointer hit, part highlight, attached visible label and explanation PASS 390 lf-qtr-pad-vcc
+Actual pointer hit, part highlight, attached visible label and explanation PASS 390 lf-qtr-pad-ctrl-odd
+Actual pointer hit, part highlight, attached visible label and explanation PASS 390 lf-qtr-pad-out-1
+Actual pointer hit, part highlight, attached visible label and explanation PASS 390 lf-qtr-pad-out-3
+Actual pointer hit, part highlight, attached visible label and explanation PASS 390 lf-qtr-pad-out-5
+Actual pointer hit, part highlight, attached visible label and explanation PASS 390 lf-qtr-pad-ctrl-even
+Actual pointer hit, part highlight, attached visible label and explanation PASS 390 lf-qtr-pad-out-2
+Actual pointer hit, part highlight, attached visible label and explanation PASS 390 lf-qtr-pad-out-4
+Actual pointer hit, part highlight, attached visible label and explanation PASS 390 lf-qtr-package-1
+Actual pointer hit, part highlight, attached visible label and explanation PASS 390 lf-qtr-receiver-1
+Actual pointer hit, part highlight, attached visible label and explanation PASS 390 lf-qtr-emitter-1
+Actual pointer hit, part highlight, attached visible label and explanation PASS 390 lf-qtr-package-3
+Actual pointer hit, part highlight, attached visible label and explanation PASS 390 lf-qtr-receiver-3
+Actual pointer hit, part highlight, attached visible label and explanation PASS 390 lf-qtr-emitter-3
+Actual pointer hit, part highlight, attached visible label and explanation PASS 390 lf-qtr-package-5
+Actual pointer hit, part highlight, attached visible label and explanation PASS 390 lf-qtr-receiver-5
+Actual pointer hit, part highlight, attached visible label and explanation PASS 390 lf-qtr-emitter-5
+Actual pointer hit, part highlight, attached visible label and explanation PASS 390 lf-qtr-bias-1
+Actual pointer hit, part highlight, attached visible label and explanation PASS 390 lf-qtr-bias-3
+Actual pointer hit, part highlight, attached visible label and explanation PASS 390 lf-qtr-bias-5
+Actual pointer hit, part highlight, attached visible label and explanation PASS 390 lf-qtr-unused-2
+Actual pointer hit, part highlight, attached visible label and explanation PASS 390 lf-qtr-unused-4
+Actual pointer hit, part highlight, attached visible label and explanation PASS 390 lf-qtr-driver
+Specific QTR hardware study PASS 390
+Line QTR hardware browser closed

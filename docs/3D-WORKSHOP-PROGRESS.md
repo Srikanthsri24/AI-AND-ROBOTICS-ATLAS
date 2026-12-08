@@ -3920,3 +3920,9 @@ Authoritative catalog UI:114 with workshops /150 projects. Remaining:36 Phase1 w
 Confirmed the next remaining guide is Autonomous Line-Following Robot(directory-77). Added a workshop controller matching the actual downloadable Arduino sketch;15006 compiled-sketch snapshots pass across calibration, EEPROM, button, steering/loss and rollover cases. Six focused tests pass. Manufacturer drawings/pinout inspected: QTR-MD-03A has optical/output channels1/3/5 and nine connector holes; corrected the existing public guide’s wiring labels and recorded the specific footprint rather than repeating the old simplified five-pad bar.
 
 The unique mechanical/electrical hardware, actual-part picking/highlighting, assembly animations, drive/optical plant and learner flow remain pending;77 is not registered. Inventory refreshed from source:114/150 Phase1,36 Phase1 +61 Phase2 pending. Full goal active; no dist/deployment. Details and source references:docs/qa/line-follower-workshop.md.
+
+## Line follower77:specific QTR sensor hardware
+
+Added the specific analog QTR-MD-03A sensor model with27 real part targets, separate infrared/receiving surfaces, nine plated connector openings and two PCB mounting bores. The private study has actual-surface picking/highlighting, attached labels, explanatory connections, front/back/angle views and accessible part focusing. Desktop/phone native checks pass54 actual focused pointer clicks and550 sampled aperture rays, plus actual board bounds, metadata, finite geometry and no overflow/errors. Visual review refined metal/package detail and removed an authored trace/opening conflict. TypeScript passes. Details and limitations are recorded in docs/qa/line-follower-workshop.md.
+
+No workshop registration:114/150 Phase1;36 Phase1 +61 Phase2 pending. Next remains the same line-follower project:prepared connectors/leads, mounting/drive hardware, assembly and the working rover. Full goal active; no dist/deployment.
