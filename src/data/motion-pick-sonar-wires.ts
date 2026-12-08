@@ -8,7 +8,7 @@ const mini=(net:'ground'|'5v',row:number):MotionControlPort=>({kind:'mini',name:
  * previously seated vertical entries. Outer-to-inner lanes avoid crossings at
  * the underside approach; power remains off and VCC fits last. */
 export const motionSonarLinks=[
- {id:'ground',pin:'GND',from:mini('ground',1),color:'#526170',lane:74,sourceHeight:78,corridor:115.35,why:'Gives the HC-SR04 the same reference as Uno A0/A1 through the blue-marked strip. The wheel return and servo currents use separate source leads.'},
+ {id:'ground',pin:'GND',from:mini('ground',1),color:'#526170',lane:80,sourceHeight:78,corridor:115.35,why:'Gives the HC-SR04 the same reference as Uno A0/A1 through the blue-marked strip. The wheel return and servo currents use separate source leads.'},
  {id:'echo',pin:'ECHO',from:uno('A1'),color:'#5a8eb7',lane:70,sourceHeight:82,corridor:95,why:'Carries the echo pulse to Uno A1. The retained sketch times this input with a 12000 µs timeout. A missing echo blocks forward travel rather than granting clearance.'},
  {id:'trigger',pin:'TRIG',from:uno('A0'),color:'#bd9653',lane:66,sourceHeight:89,corridor:95,why:'Carries the 10 µs trigger request from Uno A0. This analog-labeled socket is used as a digital output in the retained program. It does not measure distance by itself.'},
  {id:'vcc',pin:'VCC',from:mini('5v',2),color:'#c76b60',lane:62,sourceHeight:84,corridor:88,why:'Powers the sonar from the Uno logic 5V strip. This is separate from wheel VM and the regulated servo source. Fit it after the reference and signal leads, with all sources still off.'},
