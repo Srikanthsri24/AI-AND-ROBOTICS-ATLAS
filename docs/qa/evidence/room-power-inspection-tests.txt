@@ -1,0 +1,15 @@
+✔ contact exposure requires both real sources fully withdrawn and no pending connection request (5.452658ms)
+✔ only the matching actual socket is exposed and no assembly/session state is mutated (13.308607ms)
+✔ bare headers need no fictional socket withdrawal, and parts not yet present cannot be inspected (1.959575ms)
+✔ parts registry follows actual geometry and ancestor visibility, not metadata or labels alone (2.447236ms)
+✔ contact cameras follow the real component during a paused mechanical placement (3.369805ms)
+✔ dial inspection tracks both the carried potentiometer and prepared leads before they are fitted (1.961421ms)
+✔ internal power and USB contacts use the disconnected-source guard without fictional assembly motion (1.068368ms)
+ℹ tests 7
+ℹ suites 0
+ℹ pass 7
+ℹ fail 0
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 1624.358172
