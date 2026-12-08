@@ -1,0 +1,11 @@
+✔ every actual fitting requires playback; previews cannot complete or reveal future fittings (3.364948ms)
+✔ separate spacer, screw, washer and nut actions have distinct physical owners and correct sides (1.628177ms)
+✔ pause holds exact pose and reset remains an empty unpowered assembly (2.657578ms)
+ℹ tests 3
+ℹ suites 0
+ℹ pass 3
+ℹ fail 0
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 1412.923871

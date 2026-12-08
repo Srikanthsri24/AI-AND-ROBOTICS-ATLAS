@@ -1,0 +1,1 @@
+Focused strict TypeScript for src/modules/RoomGuidedBuild.tsx; ES2022 DOM bundler react-jsx strict skipLibCheck resolveJsonModule allowImportingTsExtensions. Exit 0; no diagnostics.

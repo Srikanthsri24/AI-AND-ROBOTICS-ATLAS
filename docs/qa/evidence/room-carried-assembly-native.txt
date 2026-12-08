@@ -1,0 +1,16 @@
+Controlled actual carried-fitting snapshot {"id":"shell:fan","progress":0,"expectedOffset":[0,0,50],"carriedOffset":[0,0,50],"carriedVisible":true,"moving":25,"fixed":4,"pairs":[]}
+Controlled actual carried-fitting snapshot {"id":"shell:fan","progress":0.25,"expectedOffset":[0,0,42.1875],"carriedOffset":[0,0,42.1875],"carriedVisible":true,"moving":25,"fixed":4,"pairs":[]}
+Controlled actual carried-fitting snapshot {"id":"shell:fan","progress":0.5,"expectedOffset":[0,0,25],"carriedOffset":[0,0,25],"carriedVisible":true,"moving":25,"fixed":4,"pairs":[]}
+Controlled actual carried-fitting snapshot {"id":"shell:fan","progress":0.75,"expectedOffset":[0,0,7.8125],"carriedOffset":[0,0,7.8125],"carriedVisible":true,"moving":25,"fixed":4,"pairs":[]}
+Controlled actual carried-fitting snapshot {"id":"shell:fan","progress":1,"expectedOffset":[0,0,0],"carriedOffset":[0,0,0],"carriedVisible":true,"moving":25,"fixed":4,"pairs":[]}
+Controlled actual carried-fitting snapshot {"id":"driver:board","progress":0,"expectedOffset":[0,35,0],"carriedOffset":[0,35,0],"carriedVisible":true,"moving":76,"fixed":1153,"pairs":[]}
+Controlled actual carried-fitting snapshot {"id":"driver:board","progress":0.25,"expectedOffset":[0,29.53125,0],"carriedOffset":[0,29.53125,0],"carriedVisible":true,"moving":76,"fixed":1153,"pairs":[]}
+Controlled actual carried-fitting snapshot {"id":"driver:board","progress":0.5,"expectedOffset":[0,17.5,0],"carriedOffset":[0,17.5,0],"carriedVisible":true,"moving":76,"fixed":1153,"pairs":[]}
+Controlled actual carried-fitting snapshot {"id":"driver:board","progress":0.75,"expectedOffset":[0,5.46875,0],"carriedOffset":[0,5.46875,0],"carriedVisible":true,"moving":76,"fixed":1153,"pairs":[]}
+Controlled actual carried-fitting snapshot {"id":"driver:board","progress":1,"expectedOffset":[0,0,0],"carriedOffset":[0,0,0],"carriedVisible":true,"moving":76,"fixed":1153,"pairs":[]}
+Controlled actual carried-fitting snapshot {"id":"dial:pot","progress":0,"expectedOffset":[0,0,-25],"carriedOffset":[0,0,-25],"carriedVisible":true,"moving":39,"fixed":1889,"pairs":[]}
+Controlled actual carried-fitting snapshot {"id":"dial:pot","progress":0.25,"expectedOffset":[0,0,-21.09375],"carriedOffset":[0,0,-21.09375],"carriedVisible":true,"moving":39,"fixed":1889,"pairs":[]}
+Controlled actual carried-fitting snapshot {"id":"dial:pot","progress":0.5,"expectedOffset":[0,0,-12.5],"carriedOffset":[0,0,-12.5],"carriedVisible":true,"moving":39,"fixed":1889,"pairs":[]}
+Controlled actual carried-fitting snapshot {"id":"dial:pot","progress":0.75,"expectedOffset":[0,0,-3.90625],"carriedOffset":[0,0,-3.90625],"carriedVisible":true,"moving":39,"fixed":1889,"pairs":[]}
+Controlled actual carried-fitting snapshot {"id":"dial:pot","progress":1,"expectedOffset":[0,0,0],"carriedOffset":[0,0,0],"carriedVisible":true,"moving":39,"fixed":1889,"pairs":[]}
+Room carried assembly browser closed
