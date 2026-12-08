@@ -6,3 +6,13 @@
 .mws-embedded{padding:0;min-width:0;min-height:0;max-width:100%;background:transparent;font-family:inherit}.mws-embedded .mws-current{top:69px}.mws-embedded .hws-grid{scroll-margin-top:185px}@media(max-width:760px){.mws-embedded .mws-current{top:65px}.mws-embedded .hws-grid{scroll-margin-top:245px}}
 /* Reset legacy document-element rules inherited from the lesson player. */
 .mws-header{display:block;height:auto;min-height:0}.mws-chapters{height:auto;align-items:stretch;justify-content:flex-start}.mws-footer{display:block}.mws-embedded .mws-current{top:var(--atlas-header-height,69px)}
+
+.mws-mission{margin:20px 24px 0;padding:22px;border:1px solid #d8cbec;border-radius:16px;background:linear-gradient(120deg,#fff,#f3edfc);color:#1d284c}
+.mws-mission-kicker{font-size:11px;text-transform:uppercase;letter-spacing:.1em;font-weight:750;color:#6d3ead}
+.mws-mission h2{font-size:clamp(21px,2vw,27px);line-height:1.25;margin:9px 0 12px}
+.mws-mission p{font-size:14px;line-height:1.7;margin:0;color:#535c79;max-width:1000px}
+.mws-mission-checks{display:grid;grid-template-columns:1fr 1fr;gap:12px;margin-top:18px}
+.mws-mission-checks>div{padding:16px;border:1px solid #e1d9ee;border-radius:12px;background:#fff}
+.mws-mission h3{font-size:14px;margin:0 0 8px;color:#452c77}
+.mws-mission .mws-mission-help{font-size:12px;margin-top:16px}
+@media(max-width:600px){.mws-mission{margin:14px 14px 0;padding:17px}.mws-mission-checks{grid-template-columns:1fr}.mws-mission-checks>div{padding:14px}}

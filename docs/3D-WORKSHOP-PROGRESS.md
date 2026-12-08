@@ -3698,3 +3698,10 @@ Complete loom/close-up visuals and final image/copy/framing still require improv
 Finished demo now opens with a front-side rover close-up, retains whole-workbench access, gives the scene more desktop space and uses a shorter phone canvas. Solid purple Play and active camera indicators improve control hierarchy. Hardware remains rendered. New native verification measures every visible geometry vertex/instance in both views and follows the rover at gripping, raised and placed snapshots on desktop and phone; no clipped rover vertices or horizontal overflow, and complete demo/reset pass. All 124 motion tests and final TypeScript pass. Exact scope and screenshots are recorded in `docs/qa/motion-pick-workshop.md`.
 
 The loom still needs visual refinement. Final full-project image/public copy and complete unseeded assembly/recovery/release checks remain pending. Directory75 sixth workshop remains private/unregistered. Counts remain 112/150 registered, 38 Phase1 plus 61 Phase2 pending. No dist build or deployment; full goal active.
+
+
+## Motion student chapter missions — 8 December 2026 (private)
+
+All fourteen workshop chapters now have an aim, a reason, an actual build activity and a concrete understanding check, presented in responsive Atlas-purple cards above the detailed scene. Descriptions match the retained program and assembly. Fresh desktop/phone native checks cover mission layout, fourteen populated records, the first real fitting action, pause/reload recovery, locked next chapter and no overflow. The native browser closed normally; final full TypeScript passes. This is not an all-chapter unseeded journey. Scope and screenshots are in `docs/qa/motion-pick-workshop.md`.
+
+Final image/public copy, loom appearance and complete unseeded/recovery/release checks remain pending. Directory75 sixth workshop remains private/unregistered. Counts stay 112/150 registered, 38 Phase1 and 61 Phase2 pending. No dist build or deployment; full goal active.
