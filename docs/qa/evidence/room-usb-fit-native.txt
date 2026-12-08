@@ -1,0 +1,51 @@
+Actual USB mating / cord mesh endpoints / fixed buffers PASS 16 16 []
+Actual USB mating / cord mesh endpoints / fixed buffers PASS 16 8 []
+Actual USB mating / cord mesh endpoints / fixed buffers PASS 16 0 []
+Actual USB mating / cord mesh endpoints / fixed buffers PASS 8 0 []
+Actual USB mating / cord mesh endpoints / fixed buffers PASS 0 0 [
+  {
+    end: 'a',
+    pin: 1,
+    size: [ 6.89999990463258, 0.10000000447034907, 0.800000011920929 ]
+  },
+  {
+    end: 'b',
+    pin: 1,
+    size: [ 2.799999952316284, 0.025000001490115054, 0.550000011920929 ]
+  },
+  {
+    end: 'a',
+    pin: 2,
+    size: [ 6.89999990463258, 0.10000000447034907, 0.800000011920929 ]
+  },
+  {
+    end: 'b',
+    pin: 2,
+    size: [ 2.799999952316284, 0.025000001490115054, 0.550000011920929 ]
+  },
+  {
+    end: 'a',
+    pin: 3,
+    size: [ 6.89999990463258, 0.10000000447034907, 0.800000011920929 ]
+  },
+  {
+    end: 'b',
+    pin: 3,
+    size: [ 2.799999952316284, 0.02500000149011683, 0.550000011920929 ]
+  },
+  {
+    end: 'a',
+    pin: 4,
+    size: [ 6.89999990463258, 0.10000000447034907, 0.800000011920929 ]
+  },
+  {
+    end: 'b',
+    pin: 4,
+    size: [ 2.799999952316284, 0.02500000149011683, 0.550000011920929 ]
+  }
+]
+Actual USB mating / cord mesh endpoints / fixed buffers PASS 8 8 []
+Actual USB mating / cord mesh endpoints / fixed buffers PASS 0 16 []
+Final cord pointer / ordered animation / whole layout / all Uno-plus-plug vertices framed PASS 1300 { count: 537844, out: 0 }
+Final cord pointer / ordered animation / whole layout / all Uno-plus-plug vertices framed PASS 390 { count: 537844, out: 0 }
+Room USB physical-fit browser closed

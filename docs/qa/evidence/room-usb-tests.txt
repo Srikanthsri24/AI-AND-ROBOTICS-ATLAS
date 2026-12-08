@@ -1,0 +1,16 @@
+Source drill circles / union contours 97 91
+✔ retained official board matches the exact source layout hash and complete distinct part metadata (4.914715ms)
+✔ clockwise hole paths preserve isolated, duplicate and overlapping-drill unions without enlarging slots (13.349371ms)
+✔ thermostat role and socket datums stay tied to actual CAD coordinates (1.692809ms)
+✔ USB matches the current source-layout socket and each actual contact net (2.183699ms)
+✔ both plugs preserve jacket length/endpoints over a complete disconnected/seated grid (114.204843ms)
+✔ connect host first, disconnect Uno first; frame partitioning and pauses cannot create early power (0.984806ms)
+✔ fractional frame times never create negative travel or start the second plug early (1.740347ms)
+ℹ tests 7
+ℹ suites 0
+ℹ pass 7
+ℹ fail 0
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 716.36866

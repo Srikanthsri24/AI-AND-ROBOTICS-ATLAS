@@ -1,0 +1,63 @@
+Actual factory part / socket / support selection PASS 1300 room-usb-a-shield
+Actual factory part / socket / support selection PASS 1300 room-usb-a-grip
+Actual factory part / socket / support selection PASS 1300 room-usb-a-insert
+Actual factory part / socket / support selection PASS 1300 room-usb-a-vbus
+Actual factory part / socket / support selection PASS 1300 room-usb-a-d-minus
+Actual factory part / socket / support selection PASS 1300 room-usb-a-d-plus
+Actual factory part / socket / support selection PASS 1300 room-usb-a-gnd
+Actual factory part / socket / support selection PASS 1300 room-usb-b-shield
+Actual factory part / socket / support selection PASS 1300 room-usb-b-grip
+Actual factory part / socket / support selection PASS 1300 room-usb-b-insert
+Actual factory part / socket / support selection PASS 1300 room-usb-b-vbus
+Actual factory part / socket / support selection PASS 1300 room-usb-b-d-minus
+Actual factory part / socket / support selection PASS 1300 room-usb-b-d-plus
+Actual factory part / socket / support selection PASS 1300 room-usb-b-gnd
+Actual factory part / socket / support selection PASS 1300 room-uno-usb-contact-1
+Actual factory part / socket / support selection PASS 1300 room-uno-usb-contact-2
+Actual factory part / socket / support selection PASS 1300 room-uno-usb-contact-3
+Actual factory part / socket / support selection PASS 1300 room-uno-usb-contact-4
+Actual factory part / socket / support selection PASS 1300 room-usb-cord
+Actual factory part / socket / support selection PASS 1300 room-usb-host-shield
+Actual factory part / socket / support selection PASS 1300 room-usb-host-tongue
+Actual factory part / socket / support selection PASS 1300 room-usb-host-vbus
+Actual factory part / socket / support selection PASS 1300 room-usb-host-d-minus
+Actual factory part / socket / support selection PASS 1300 room-usb-host-d-plus
+Actual factory part / socket / support selection PASS 1300 room-usb-host-gnd
+Actual factory part / socket / support selection PASS 1300 room-usb-computer
+Actual factory part / socket / support selection PASS 1300 room-usb-keyboard
+Actual factory part / socket / support selection PASS 1300 room-usb-display
+Actual factory part / socket / support selection PASS 1300 room-usb-feet
+Actual ordered USB playback / pause / power PASS 1300
+Actual ordered USB disconnect PASS 1300
+Actual factory part / socket / support selection PASS 390 room-usb-a-shield
+Actual factory part / socket / support selection PASS 390 room-usb-a-grip
+Actual factory part / socket / support selection PASS 390 room-usb-a-insert
+Actual factory part / socket / support selection PASS 390 room-usb-a-vbus
+Actual factory part / socket / support selection PASS 390 room-usb-a-d-minus
+Actual factory part / socket / support selection PASS 390 room-usb-a-d-plus
+Actual factory part / socket / support selection PASS 390 room-usb-a-gnd
+Actual factory part / socket / support selection PASS 390 room-usb-b-shield
+Actual factory part / socket / support selection PASS 390 room-usb-b-grip
+Actual factory part / socket / support selection PASS 390 room-usb-b-insert
+Actual factory part / socket / support selection PASS 390 room-usb-b-vbus
+Actual factory part / socket / support selection PASS 390 room-usb-b-d-minus
+Actual factory part / socket / support selection PASS 390 room-usb-b-d-plus
+Actual factory part / socket / support selection PASS 390 room-usb-b-gnd
+Actual factory part / socket / support selection PASS 390 room-uno-usb-contact-1
+Actual factory part / socket / support selection PASS 390 room-uno-usb-contact-2
+Actual factory part / socket / support selection PASS 390 room-uno-usb-contact-3
+Actual factory part / socket / support selection PASS 390 room-uno-usb-contact-4
+Actual factory part / socket / support selection PASS 390 room-usb-cord
+Actual factory part / socket / support selection PASS 390 room-usb-host-shield
+Actual factory part / socket / support selection PASS 390 room-usb-host-tongue
+Actual factory part / socket / support selection PASS 390 room-usb-host-vbus
+Actual factory part / socket / support selection PASS 390 room-usb-host-d-minus
+Actual factory part / socket / support selection PASS 390 room-usb-host-d-plus
+Actual factory part / socket / support selection PASS 390 room-usb-host-gnd
+Actual factory part / socket / support selection PASS 390 room-usb-computer
+Actual factory part / socket / support selection PASS 390 room-usb-keyboard
+Actual factory part / socket / support selection PASS 390 room-usb-display
+Actual factory part / socket / support selection PASS 390 room-usb-feet
+Actual ordered USB playback / pause / power PASS 390
+Actual ordered USB disconnect PASS 390
+Room USB native browser closed
