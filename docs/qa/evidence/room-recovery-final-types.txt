@@ -1,0 +1,3 @@
+Command: Focused strict tsc: RoomGuidedBuild.tsx with --allowImportingTsExtensions and transitive imports
+Exit code: 0
+No diagnostics.

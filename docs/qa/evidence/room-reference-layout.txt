@@ -1,0 +1,3 @@
+Readable in-app guide controls / section clear of return bar / return paused PASS 1300 {"barBottom":77,"headingTop":164.8125,"position":"static","buttonHeight":44,"font":12,"overflow":false}
+Readable in-app guide controls / section clear of return bar / return paused PASS 390 {"barBottom":116,"headingTop":210.546875,"position":"static","buttonHeight":44,"font":12,"overflow":false}
+Room reference layout browser closed
