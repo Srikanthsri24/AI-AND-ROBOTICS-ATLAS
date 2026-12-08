@@ -1,0 +1,12 @@
+✔ all seven fan-driver fittings require playback and keep previews / pause from unlocking a step (2.534347ms)
+✔ pads precede supports, all supports precede board, and retaining screws come last (0.87228ms)
+✔ retained fan-driver source matches actual component nets and independent thermostat explanations (6.542901ms)
+✔ driver mounting centres retain actual source coordinates and separated input/output contacts (0.370306ms)
+ℹ tests 4
+ℹ suites 0
+ℹ pass 4
+ℹ fail 0
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 575.552443

@@ -1,0 +1,105 @@
+Actual factory part / socket / support selection PASS 1300 room-driver-pcb
+Actual factory part / socket / support selection PASS 1300 room-driver-tracks
+Actual factory part / socket / support selection PASS 1300 room-driver-mosfet
+Actual factory part / socket / support selection PASS 1300 room-driver-diode
+Actual factory part / socket / support selection PASS 1300 room-driver-on
+Actual factory part / socket / support selection PASS 1300 room-driver-signal-led
+Actual factory part / socket / support selection PASS 1300 room-driver-socket
+Actual factory part / socket / support selection PASS 1300 room-driver-ground
+Actual factory part / socket / support selection PASS 1300 room-driver-vin
+Actual factory part / socket / support selection PASS 1300 room-driver-signal
+Actual factory part / socket / support selection PASS 1300 room-driver-terminal-block
+Actual factory part / socket / support selection PASS 1300 room-driver-positive
+Actual factory part / socket / support selection PASS 1300 room-driver-negative
+Actual factory part / socket / support selection PASS 1300 room-driver-positive-lever
+Actual factory part / socket / support selection PASS 1300 room-driver-negative-lever
+Actual factory part / socket / support selection PASS 1300 room-driver-breakout
+Actual factory part / socket / support selection PASS 1300 room-driver-R1
+Actual factory part / socket / support selection PASS 1300 room-driver-R2
+Actual factory part / socket / support selection PASS 1300 room-driver-R3
+Actual factory part / socket / support selection PASS 1300 room-driver-C1
+Actual factory part / socket / support selection PASS 1300 room-driver-positive-spring
+Actual factory part / socket / support selection PASS 1300 room-driver-negative-spring
+Actual factory part / socket / support selection PASS 1300 room-driver-SJ1
+Actual factory part / socket / support selection PASS 1300 room-driver-SJ2
+Actual factory part / socket / support selection PASS 1300 room-driver-pad-0
+Actual factory part / socket / support selection PASS 1300 room-driver-post-0
+Actual factory part / socket / support selection PASS 1300 room-driver-screw-0
+Actual factory part / socket / support selection PASS 1300 room-driver-pad-1
+Actual factory part / socket / support selection PASS 1300 room-driver-post-1
+Actual factory part / socket / support selection PASS 1300 room-driver-screw-1
+Actual driver drill axes / bearing stack PASS 1300 {
+  failed: [],
+  bearing: [
+    {
+      i: 0,
+      floorGap: -5.9604645663569045e-9,
+      padPostGap: -5.960465010446114e-9,
+      postBoardGap: -1.7763568394002505e-15,
+      boardHeadGap: -2.3841860468526432e-8,
+      tipGap: 1.0200000476837165
+    },
+    {
+      i: 1,
+      floorGap: -5.9604645663569045e-9,
+      padPostGap: -5.960465010446114e-9,
+      postBoardGap: -1.7763568394002505e-15,
+      boardHeadGap: -2.3841860468526432e-8,
+      tipGap: 1.0200000476837165
+    }
+  ],
+  collision: []
+}
+Actual factory part / socket / support selection PASS 390 room-driver-pcb
+Actual factory part / socket / support selection PASS 390 room-driver-tracks
+Actual factory part / socket / support selection PASS 390 room-driver-mosfet
+Actual factory part / socket / support selection PASS 390 room-driver-diode
+Actual factory part / socket / support selection PASS 390 room-driver-on
+Actual factory part / socket / support selection PASS 390 room-driver-signal-led
+Actual factory part / socket / support selection PASS 390 room-driver-socket
+Actual factory part / socket / support selection PASS 390 room-driver-ground
+Actual factory part / socket / support selection PASS 390 room-driver-vin
+Actual factory part / socket / support selection PASS 390 room-driver-signal
+Actual factory part / socket / support selection PASS 390 room-driver-terminal-block
+Actual factory part / socket / support selection PASS 390 room-driver-positive
+Actual factory part / socket / support selection PASS 390 room-driver-negative
+Actual factory part / socket / support selection PASS 390 room-driver-positive-lever
+Actual factory part / socket / support selection PASS 390 room-driver-negative-lever
+Actual factory part / socket / support selection PASS 390 room-driver-breakout
+Actual factory part / socket / support selection PASS 390 room-driver-R1
+Actual factory part / socket / support selection PASS 390 room-driver-R2
+Actual factory part / socket / support selection PASS 390 room-driver-R3
+Actual factory part / socket / support selection PASS 390 room-driver-C1
+Actual factory part / socket / support selection PASS 390 room-driver-positive-spring
+Actual factory part / socket / support selection PASS 390 room-driver-negative-spring
+Actual factory part / socket / support selection PASS 390 room-driver-SJ1
+Actual factory part / socket / support selection PASS 390 room-driver-SJ2
+Actual factory part / socket / support selection PASS 390 room-driver-pad-0
+Actual factory part / socket / support selection PASS 390 room-driver-post-0
+Actual factory part / socket / support selection PASS 390 room-driver-screw-0
+Actual factory part / socket / support selection PASS 390 room-driver-pad-1
+Actual factory part / socket / support selection PASS 390 room-driver-post-1
+Actual factory part / socket / support selection PASS 390 room-driver-screw-1
+Actual driver drill axes / bearing stack PASS 390 {
+  failed: [],
+  bearing: [
+    {
+      i: 0,
+      floorGap: -5.9604645663569045e-9,
+      padPostGap: -5.960465010446114e-9,
+      postBoardGap: -1.7763568394002505e-15,
+      boardHeadGap: -2.3841860468526432e-8,
+      tipGap: 1.0200000476837165
+    },
+    {
+      i: 1,
+      floorGap: -5.9604645663569045e-9,
+      padPostGap: -5.960465010446114e-9,
+      postBoardGap: -1.7763568394002505e-15,
+      boardHeadGap: -2.3841860468526432e-8,
+      tipGap: 1.0200000476837165
+    }
+  ],
+  collision: []
+}
+Room driver native browser closed

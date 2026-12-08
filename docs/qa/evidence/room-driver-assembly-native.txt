@@ -1,0 +1,31 @@
+Checking fitting 1300 0
+Actual selection / staged pose / playback PASS 1300 0 room-driver-pad-0
+Checking fitting 1300 1
+Actual selection / staged pose / playback PASS 1300 1 room-driver-pad-1
+Checking fitting 1300 2
+Actual selection / staged pose / playback PASS 1300 2 room-driver-post-0
+Checking fitting 1300 3
+Actual selection / staged pose / playback PASS 1300 3 room-driver-post-1
+Checking fitting 1300 4
+Actual selection / staged pose / playback PASS 1300 4 room-driver-pcb
+Checking fitting 1300 5
+Actual selection / staged pose / playback PASS 1300 5 room-driver-screw-0
+Checking fitting 1300 6
+Actual selection / staged pose / playback PASS 1300 6 room-driver-screw-1
+Complete transforms / layout / reset PASS 1300
+Checking fitting 390 0
+Actual selection / staged pose / playback PASS 390 0 room-driver-pad-0
+Checking fitting 390 1
+Actual selection / staged pose / playback PASS 390 1 room-driver-pad-1
+Checking fitting 390 2
+Actual selection / staged pose / playback PASS 390 2 room-driver-post-0
+Checking fitting 390 3
+Actual selection / staged pose / playback PASS 390 3 room-driver-post-1
+Checking fitting 390 4
+Actual selection / staged pose / playback PASS 390 4 room-driver-pcb
+Checking fitting 390 5
+Actual selection / staged pose / playback PASS 390 5 room-driver-screw-0
+Checking fitting 390 6
+Actual selection / staged pose / playback PASS 390 6 room-driver-screw-1
+Complete transforms / layout / reset PASS 390
+Room driver assembly native browser closed
