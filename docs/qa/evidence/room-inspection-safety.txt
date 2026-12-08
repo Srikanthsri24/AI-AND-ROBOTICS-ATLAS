@@ -1,0 +1,3 @@
+Actual powered guard / preserve narration state / real source withdrawal / inspect and canonical buffer restore PASS 1300 {"boots":1,"firmware":true,"calibration":{"0":{"target":18,"sample":3},"512":{"target":25.00684356689453,"sample":4},"1023":{"target":32,"sample":6}},"retained":true}
+Actual powered guard / preserve narration state / real source withdrawal / inspect and canonical buffer restore PASS 390 {"boots":1,"firmware":true,"calibration":{"0":{"target":18,"sample":3},"512":{"target":25.00684356689453,"sample":4},"1023":{"target":32,"sample":6}},"retained":true}
+Room inspection safety browser closed

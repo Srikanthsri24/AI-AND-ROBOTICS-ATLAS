@@ -1,0 +1,2 @@
+Full project TypeScript: exit 0, no diagnostics (before final focus/rear-camera refinement).
+Final focused strict TypeScript for src/modules/RoomGuidedBuild.tsx: exit 0, no diagnostics after final refinement.
