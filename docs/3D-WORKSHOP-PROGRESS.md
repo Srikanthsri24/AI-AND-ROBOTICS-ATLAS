@@ -3914,3 +3914,9 @@ Room76 remains unregistered pending public six-stage integration and final learn
 Directory-76 is now a public six-stage Guided Build with its project-specific 83-action 3D workshop, matching component references, actual part/wire inspection and working thermostat. Embedded routes preserve fitting/program/calibration state through component references, reload, Back/Forward and stage changes. Native public catalog/routing and narrated working checks pass on desktop and phone; corrected shell CSS isolation and full-model camera framing have geometry/layout evidence. See docs/qa/room-thermostat-workshop.md and room-integrated-* evidence for exact test scope, seeds and limitations.
 
 Authoritative catalog UI:114 with workshops /150 projects. Remaining:36 Phase1 workshops, then61 Phase2 projects including workshops (97 total still pending). Full goal active. No dist/deployment in this checkpoint.
+
+## Next:line-following robot77 — private controller/footprint checkpoint
+
+Confirmed the next remaining guide is Autonomous Line-Following Robot(directory-77). Added a workshop controller matching the actual downloadable Arduino sketch;15006 compiled-sketch snapshots pass across calibration, EEPROM, button, steering/loss and rollover cases. Six focused tests pass. Manufacturer drawings/pinout inspected: QTR-MD-03A has optical/output channels1/3/5 and nine connector holes; corrected the existing public guide’s wiring labels and recorded the specific footprint rather than repeating the old simplified five-pad bar.
+
+The unique mechanical/electrical hardware, actual-part picking/highlighting, assembly animations, drive/optical plant and learner flow remain pending;77 is not registered. Inventory refreshed from source:114/150 Phase1,36 Phase1 +61 Phase2 pending. Full goal active; no dist/deployment. Details and source references:docs/qa/line-follower-workshop.md.

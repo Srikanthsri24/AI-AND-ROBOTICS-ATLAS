@@ -1,0 +1,14 @@
+✔ all three contrasts are checked, reversed analog polarity is supported and EEPROM stores copies (2.336705ms)
+✔ button bounce, a held boot button and long holds do not create phantom Start edges (0.506249ms)
+✔ steering uses signed integer truncation; loss leaves PWM registers intact but disables both bridges (1.321695ms)
+✔ averaging happens before normalizing and the 220 threshold is inclusive (0.271885ms)
+✔ commands stop drive, B requires W, and failed recapture preserves the last valid EEPROM calibration (0.616439ms)
+✔ invalid ADC captures and backwards clocks cannot enter the controller (0.833042ms)
+ℹ tests 6
+ℹ suites 0
+ℹ pass 6
+ℹ fail 0
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 650.750084

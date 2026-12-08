@@ -1,0 +1,7 @@
+Downloaded sketch parity PASS empty EEPROM 2501
+Downloaded sketch parity PASS valid saved references 2501
+Downloaded sketch parity PASS reversed polarity 2501
+Downloaded sketch parity PASS held Start at boot 2501
+Downloaded sketch parity PASS invalid third contrast 2501
+Downloaded sketch parity PASS millis rollover 2501
+{"snapshots":15006,"scenarios":["empty EEPROM","valid saved references","reversed polarity","held Start at boot","invalid third contrast","millis rollover"],"sketchSha256":"1f77b29d4206abd96cd5e1492a167f671e562431b82372d69e29ed7ef0b4bd62","adapter":"Original .ino compiled with Arduino I/O/EEPROM stubs; unsigned long narrowed to uint32_t for AVR millis. ADC discard +12 conversions modeled; ADC execution time and physical optics are excluded."}

@@ -4,11 +4,11 @@
   "counts": {
     "catalog": 211,
     "publishedGuides": 150,
-    "registeredWorkshops": 113,
-    "registeredRenderBranches": 113,
+    "registeredWorkshops": 114,
+    "registeredRenderBranches": 114,
     "phase1Cohort": 150,
-    "phase1Registered": 113,
-    "phase1AwaitingWorkshop": 37,
+    "phase1Registered": 114,
+    "phase1AwaitingWorkshop": 36,
     "phase2Cohort": 61,
     "phase2Published": 0,
     "phase2Registered": 0,
@@ -16,6 +16,9 @@
     "phase2Unpublished": 61
   },
   "renderedWorkshopComponents": {
+    "directory-76": [
+      "RoomWorkshop"
+    ],
     "directory-75": [
       "MotionWorkshop"
     ],
@@ -808,13 +811,13 @@
     {
       "id": "directory-75",
       "title": "Motion Controlled Pick & Place Obstacle Avoider Robot"
-    }
-  ],
-  "phase1AwaitingWorkshop": [
+    },
     {
       "id": "directory-76",
       "title": "Smart Room Temperature Controller"
-    },
+    }
+  ],
+  "phase1AwaitingWorkshop": [
     {
       "id": "directory-77",
       "title": "Autonomous Line Following Robot"

@@ -21,13 +21,13 @@ export const lineFollower:Build={
   assembly:[
     ['Make a high-contrast test track','Lay matte black tape about 15 mm wide on flat, matte light card. Begin with a straight lead-in and gentle curves. Prepare larger white and black swatches for the whole sensor array.','The three sensors can see light–dark contrast without glare or sharp background markings.',[1,9]],
     ['Mount the three-sensor array','Fit the array just ahead of the axle. Aim its three channels down across the track and set the gap near 5 mm. Identify left and right as seen looking forward from the rover.','The sensor bar stays parallel to the floor across the full width.',[1,3,4]],
-    ['Wire the driver and calibration controls','Disconnect the batteries and USB before wiring. Use one ground reference for the motor pack, driver and Uno. Connect the array outputs to A0–A2 in physical left-to-right order.','With motor power off, the Uno can read all three channels.',[0,1,2,5,6,7,8]],
+    ['Wire the driver and calibration controls','Disconnect the batteries and USB before wiring. Use one ground reference for the motor pack, driver and Uno. Connect OUT1, OUT3 and OUT5 to A0, A1 and A2 respectively, with optical channels 1, 3 and 5 mounted left-to-right. Leave CTRL unconnected for the default enabled emitters; the auxiliary OUT2/OUT4 pads are not channels on this board.','With motor power off, the Uno can read all three channels.',[0,1,2,5,6,7,8]],
     ['Capture light and dark references','Upload the sketch with motor power off. Place every sensor over the light swatch and send W at 115200 baud. Then place every sensor over the dark swatch and send B.','The log confirms that all three contrasts passed and stores the calibration in EEPROM.',[0,1,6,9]],
     ['Check steering and line loss','With both wheels raised, place the line under each side in turn. Verify the wheel nearer the line slows. Then run on the tray, remove a short section of tape and confirm the rover stops. Reposition and press Start to resume.','Both wheels drive on a centered line. Losing the line disables drive until a fresh Start press.',[0,1,2,3,4,6,8,9]],
   ],
   wiring:[
     ['Uno 5 V / GND','QTR VCC / GND and driver VCC / GND','Logic supply and shared ground'],
-    ['QTR left / center / right OUT','Uno A0 / A1 / A2','Confirm physical order on the mounted array'],
+    ['QTR-MD-03A OUT1 / OUT3 / OUT5','Uno A0 / A1 / A2','Mount so optical channels 1 / 3 / 5 are physical left / centre / right. The auxiliary OUT2 / OUT4 pads are unpopulated on this three-sensor board.'],
     ['Uno D2','Start switch → GND','Active-low input'],
     ['Uno D3 / D5','Driver PWMA / PWMB','Left and right speed'],
     ['Uno D4 / D7 and D8 / D11','Driver AIN1 / AIN2 and BIN1 / BIN2','Wheel direction'],
