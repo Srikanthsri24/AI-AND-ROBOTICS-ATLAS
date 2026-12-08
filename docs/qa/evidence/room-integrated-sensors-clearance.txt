@@ -1,0 +1,1 @@
+{"samples": 40, "minimumFittedBridgeGap": 0.19999999850988104, "strictGreaterThan": 0.19, "passed": true}
