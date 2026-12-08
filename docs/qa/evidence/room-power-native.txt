@@ -1,0 +1,47 @@
+Actual factory part / socket / support selection PASS 1300 room-supply-case
+Actual factory part / socket / support selection PASS 1300 room-supply-cord
+Actual factory part / socket / support selection PASS 1300 room-supply-grip
+Actual factory part / socket / support selection PASS 1300 room-supply-plug-negative
+Actual factory part / socket / support selection PASS 1300 room-supply-plug-positive
+Actual factory part / socket / support selection PASS 1300 room-supply-plug-insulator
+Actual factory part / socket / support selection PASS 1300 room-supply-adapter
+Actual factory part / socket / support selection PASS 1300 room-supply-jack-positive
+Actual factory part / socket / support selection PASS 1300 room-supply-jack-negative
+Actual factory part / socket / support selection PASS 1300 room-supply-terminal-housing
+Actual factory part / socket / support selection PASS 1300 room-supply-positive
+Actual factory part / socket / support selection PASS 1300 room-supply-positive-screw
+Actual factory part / socket / support selection PASS 1300 room-supply-negative
+Actual factory part / socket / support selection PASS 1300 room-supply-negative-screw
+Actual plug / fixed cord / clearance PASS 1300 0
+Actual plug / fixed cord / clearance PASS 1300 4
+Actual plug / fixed cord / clearance PASS 1300 8
+Actual plug / fixed cord / clearance PASS 1300 12
+Actual plug / fixed cord / clearance PASS 1300 16
+Actual supply label visibility PASS 1300 [
+  { text: '5 V DC', visible: true },
+  { text: '2 A · CENTRE +', visible: true }
+]
+Actual factory part / socket / support selection PASS 390 room-supply-case
+Actual factory part / socket / support selection PASS 390 room-supply-cord
+Actual factory part / socket / support selection PASS 390 room-supply-grip
+Actual factory part / socket / support selection PASS 390 room-supply-plug-negative
+Actual factory part / socket / support selection PASS 390 room-supply-plug-positive
+Actual factory part / socket / support selection PASS 390 room-supply-plug-insulator
+Actual factory part / socket / support selection PASS 390 room-supply-adapter
+Actual factory part / socket / support selection PASS 390 room-supply-jack-positive
+Actual factory part / socket / support selection PASS 390 room-supply-jack-negative
+Actual factory part / socket / support selection PASS 390 room-supply-terminal-housing
+Actual factory part / socket / support selection PASS 390 room-supply-positive
+Actual factory part / socket / support selection PASS 390 room-supply-positive-screw
+Actual factory part / socket / support selection PASS 390 room-supply-negative
+Actual factory part / socket / support selection PASS 390 room-supply-negative-screw
+Actual plug / fixed cord / clearance PASS 390 0
+Actual plug / fixed cord / clearance PASS 390 4
+Actual plug / fixed cord / clearance PASS 390 8
+Actual plug / fixed cord / clearance PASS 390 12
+Actual plug / fixed cord / clearance PASS 390 16
+Actual supply label visibility PASS 390 [
+  { text: '5 V DC', visible: true },
+  { text: '2 A · CENTRE +', visible: true }
+]
+Room power native browser closed

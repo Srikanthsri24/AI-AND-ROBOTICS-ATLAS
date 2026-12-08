@@ -1,0 +1,11 @@
+Checking fitting 1300 0
+Actual selection / staged pose / playback PASS 1300 0 room-supply-adapter
+Checking fitting 1300 1
+Actual selection / staged pose / playback PASS 1300 1 room-supply-case
+Complete transforms / layout / reset PASS 1300
+Checking fitting 390 0
+Actual selection / staged pose / playback PASS 390 0 room-supply-adapter
+Checking fitting 390 1
+Actual selection / staged pose / playback PASS 390 1 room-supply-case
+Complete transforms / layout / reset PASS 390
+Room power assembly native browser closed

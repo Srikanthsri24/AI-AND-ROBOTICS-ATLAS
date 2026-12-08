@@ -1,0 +1,11 @@
+✔ adapter precedes the intact source/cord/plug assembly and previews never unlock placement (2.367031ms)
+✔ fan cord retains length and actual endpoints through the complete barrel stroke (107.661943ms)
+✔ fan power is absent until enabled and fully seated; metadata keeps the independent rail distinct (1.479497ms)
+ℹ tests 3
+ℹ suites 0
+ℹ pass 3
+ℹ fail 0
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 711.252456
