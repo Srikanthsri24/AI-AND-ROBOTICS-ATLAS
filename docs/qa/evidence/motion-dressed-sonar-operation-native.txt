@@ -1,0 +1,17 @@
+Full connected rover / dressed sonar geometry initial {"index":0,"id":"ground","unexpected":[],"contacts":["source:rim","source:spring--1","source:spring-1","destination:-1","destination:1"]}
+Full connected rover / dressed sonar geometry initial {"index":1,"id":"echo","unexpected":[],"contacts":["source:spring--1","source:spring-1","destination:-1","destination:1"]}
+Full connected rover / dressed sonar geometry initial {"index":2,"id":"trigger","unexpected":[],"contacts":["source:spring--1","source:spring-1","destination:-1","destination:1"]}
+Full connected rover / dressed sonar geometry initial {"index":3,"id":"vcc","unexpected":[],"contacts":["source:rim","source:spring--1","source:spring-1","destination:-1","destination:1"]}
+Full connected rover / dressed sonar geometry gripped {"index":0,"id":"ground","unexpected":[],"contacts":["source:rim","source:spring--1","source:spring-1","destination:-1","destination:1"]}
+Full connected rover / dressed sonar geometry gripped {"index":1,"id":"echo","unexpected":[],"contacts":["source:spring--1","source:spring-1","destination:-1","destination:1"]}
+Full connected rover / dressed sonar geometry gripped {"index":2,"id":"trigger","unexpected":[],"contacts":["source:spring--1","source:spring-1","destination:-1","destination:1"]}
+Full connected rover / dressed sonar geometry gripped {"index":3,"id":"vcc","unexpected":[],"contacts":["source:rim","source:spring--1","source:spring-1","destination:-1","destination:1"]}
+Full connected rover / dressed sonar geometry lifted {"index":0,"id":"ground","unexpected":[],"contacts":["source:rim","source:spring--1","source:spring-1","destination:-1","destination:1"]}
+Full connected rover / dressed sonar geometry lifted {"index":1,"id":"echo","unexpected":[],"contacts":["source:spring--1","source:spring-1","destination:-1","destination:1"]}
+Full connected rover / dressed sonar geometry lifted {"index":2,"id":"trigger","unexpected":[],"contacts":["source:spring--1","source:spring-1","destination:-1","destination:1"]}
+Full connected rover / dressed sonar geometry lifted {"index":3,"id":"vcc","unexpected":[],"contacts":["source:rim","source:spring--1","source:spring-1","destination:-1","destination:1"]}
+Full connected rover / dressed sonar geometry placed {"index":0,"id":"ground","unexpected":[],"contacts":["source:rim","source:spring--1","source:spring-1","destination:-1","destination:1"]}
+Full connected rover / dressed sonar geometry placed {"index":1,"id":"echo","unexpected":[],"contacts":["source:spring--1","source:spring-1","destination:-1","destination:1"]}
+Full connected rover / dressed sonar geometry placed {"index":2,"id":"trigger","unexpected":[],"contacts":["source:spring--1","source:spring-1","destination:-1","destination:1"]}
+Full connected rover / dressed sonar geometry placed {"index":3,"id":"vcc","unexpected":[],"contacts":["source:rim","source:spring--1","source:spring-1","destination:-1","destination:1"]}
+Motion dressed sonar native browser closed

@@ -1,0 +1,33 @@
+Fitted sonar lead actual geometry {"index":0,"id":"ground","unexpected":[],"contacts":["source:rim","source:spring--1","source:spring-1","destination:-1","destination:1"]}
+Fitted sonar lead actual geometry {"index":1,"id":"echo","unexpected":[],"contacts":["source:spring--1","source:spring-1","destination:-1","destination:1"]}
+Fitted sonar lead actual geometry {"index":2,"id":"trigger","unexpected":[],"contacts":["source:spring--1","source:spring-1","destination:-1","destination:1"]}
+Fitted sonar lead actual geometry {"index":3,"id":"vcc","unexpected":[],"contacts":["source:rim","source:spring--1","source:spring-1","destination:-1","destination:1"]}
+Visible model vertex / instance floor and framing PASS {"minY":0,"outside":0,"count":1681402}
+Visible model vertex / instance floor and framing PASS {"minY":0,"outside":0,"count":1681402}
+Visible model vertex / instance floor and framing PASS {"minY":0,"outside":0,"count":1681402}
+Independent source guard / explicit resume PASS 390 Wheel
+Independent source guard / explicit resume PASS 390 Servo
+Independent source guard / explicit resume PASS 390 USB
+Actual visible part selection / material / explanation / two-end action PASS 390 0 ground
+Visible model vertex / instance floor and framing PASS {"minY":0,"outside":0,"count":1695047}
+Visible model vertex / instance floor and framing PASS {"minY":0,"outside":0,"count":1695047}
+Visible model vertex / instance floor and framing PASS {"minY":0,"outside":0,"count":1695047}
+Actual visible part selection / material / explanation / two-end action PASS 390 1 echo
+Visible model vertex / instance floor and framing PASS {"minY":0,"outside":0,"count":1708692}
+Visible model vertex / instance floor and framing PASS {"minY":0,"outside":0,"count":1708692}
+Visible model vertex / instance floor and framing PASS {"minY":0,"outside":0,"count":1708692}
+Actual visible part selection / material / explanation / two-end action PASS 390 2 trigger
+Visible model vertex / instance floor and framing PASS {"minY":0,"outside":0,"count":1722337}
+Visible model vertex / instance floor and framing PASS {"minY":0,"outside":0,"count":1722337}
+Visible model vertex / instance floor and framing PASS {"minY":0,"outside":0,"count":1722337}
+Actual visible part selection / material / explanation / two-end action PASS 390 3 vcc
+Actual moving lift / jaw clearance PASS 390 70 70
+Visible model vertex / instance floor and framing PASS {"minY":0,"outside":0,"count":1722337}
+Actual moving lift / jaw clearance PASS 390 70 110
+Visible model vertex / instance floor and framing PASS {"minY":0,"outside":0,"count":1722337}
+Actual moving lift / jaw clearance PASS 390 112 70
+Visible model vertex / instance floor and framing PASS {"minY":0,"outside":0,"count":1722337}
+Actual moving lift / jaw clearance PASS 390 112 110
+Visible model vertex / instance floor and framing PASS {"minY":0,"outside":0,"count":1722337}
+Visible model vertex / instance floor and framing PASS {"minY":0,"outside":0,"count":1722337}
+Motion sonar wires native browser closed

@@ -1,0 +1,14 @@
+Fitted sonar lead actual geometry {"index":0,"id":"ground","unexpected":[],"contacts":["source:rim","source:spring--1","source:spring-1","destination:-1","destination:1"]}
+Fitted sonar lead actual geometry {"index":1,"id":"echo","unexpected":[],"contacts":["source:spring--1","source:spring-1","destination:-1","destination:1"]}
+Fitted sonar lead actual geometry {"index":2,"id":"trigger","unexpected":[],"contacts":["source:spring--1","source:spring-1","destination:-1","destination:1"]}
+Fitted sonar lead actual geometry {"index":3,"id":"vcc","unexpected":[],"contacts":["source:rim","source:spring--1","source:spring-1","destination:-1","destination:1"]}
+Actual moving lift / jaw clearance PASS 1300 70 70
+Visible model vertex / instance floor and framing PASS {"minY":0,"outside":0,"count":1681402}
+Actual moving lift / jaw clearance PASS 1300 70 110
+Visible model vertex / instance floor and framing PASS {"minY":0,"outside":0,"count":1681402}
+Actual moving lift / jaw clearance PASS 1300 112 70
+Visible model vertex / instance floor and framing PASS {"minY":0,"outside":0,"count":1681402}
+Actual moving lift / jaw clearance PASS 1300 112 110
+Visible model vertex / instance floor and framing PASS {"minY":0,"outside":0,"count":1681402}
+Visible model vertex / instance floor and framing PASS {"minY":0,"outside":0,"count":1681402}
+Motion sonar wires native browser closed
