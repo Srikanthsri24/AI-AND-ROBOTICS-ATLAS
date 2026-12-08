@@ -1,0 +1,3 @@
+Bare and standalone socket-study default scene compatibility PASS 1300
+Bare and standalone socket-study default scene compatibility PASS 390
+Line legacy compatibility browser closed

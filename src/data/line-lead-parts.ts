@@ -1,0 +1,11 @@
+import{lineQtrPads}from'./line-qtr-layout';
+import{lineQtrConnectorParts}from'./line-qtr-connectors';import{lineUnoParts}from'./line-uno-parts';import{lineSensorLeads}from'./line-sensor-leads';import type{LineQtrPart}from'./line-qtr-parts';
+export const lineLeadParts=new Map<string,LineQtrPart>([...lineQtrConnectorParts,...lineUnoParts]);
+for(const pad of lineQtrPads){const id='lf-qtr-pad-'+pad.id,old=lineLeadParts.get(id)!;lineLeadParts.set(id,{...old,description:pad.role+'. This plated barrel belongs to the prepared sensor board. Only GND, VCC, OUT1, OUT3 and OUT5 have external leads; leave the control and auxiliary output positions unused.'});}
+for(const w of lineSensorLeads){const link=`QTR ${w.key.toUpperCase().replace('-','')} → Uno ${w.uno}`;for(const p of[
+ {id:'lf-lead-'+w.key+'-jacket',label:w.label+' · 200 mm jacket',description:`${link}. This is one intact prepared male-to-female lead. Its modeled insulated length stays 200 mm between the two factory boots while either end moves. The service bend is a bench route; chassis cable supports come later.`},
+ {id:'lf-lead-'+w.key+'-uno-contact',label:w.label+' · Uno male contact',description:`Insert this tapered 0.64 mm square contact straight into Uno ${w.uno}. The tapered tip guides the pin between the spring leaves. Hold the insulated grip and keep the contact straight.`},
+ {id:'lf-lead-'+w.key+'-uno-grip',label:w.label+' · Uno grip and boot',description:`Hold the insulating grip to fit Uno ${w.uno}. The boot remains joined to the full jacket; pulling the cable is not a separate assembly action.`},
+ {id:'lf-lead-'+w.key+'-sensor-boot',label:w.label+' · sensor boot and factory joint',description:`This collar joins the full jacket to the QTR female contact’s crimp. It moves with the female socket and never leaves a cut wire stub behind.`},
+])lineLeadParts.set(p.id,p);
+for(const type of['grip','contact']){const id='lf-qtr-socket-'+type+'-'+w.key,old=lineLeadParts.get(id)!;lineLeadParts.set(id,{...old,description:`${link}. This ${type==='grip'?'opaque housing with a real central opening':'spring contact inside its housing'} is the sensor end of the same intact 200 mm modeled jacket. Fit it to the matching prepared header pin. USB and motor power remain disconnected.`});}}

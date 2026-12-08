@@ -1,0 +1,85 @@
+Specific sensor, source Uno and intact-lead owners PASS 1300 149
+Actual complete-lead part click and attached label PASS 1300 lf-qtr-socket-grip-gnd
+Actual complete-lead part click and attached label PASS 1300 lf-qtr-socket-contact-gnd
+Actual complete-lead part click and attached label PASS 1300 lf-qtr-socket-grip-vcc
+Actual complete-lead part click and attached label PASS 1300 lf-qtr-socket-contact-vcc
+Actual complete-lead part click and attached label PASS 1300 lf-qtr-socket-grip-out-1
+Actual complete-lead part click and attached label PASS 1300 lf-qtr-socket-contact-out-1
+Actual complete-lead part click and attached label PASS 1300 lf-qtr-socket-grip-out-3
+Actual complete-lead part click and attached label PASS 1300 lf-qtr-socket-contact-out-3
+Actual complete-lead part click and attached label PASS 1300 lf-qtr-socket-grip-out-5
+Actual complete-lead part click and attached label PASS 1300 lf-qtr-socket-contact-out-5
+Actual complete-lead part click and attached label PASS 1300 lf-lead-gnd-jacket
+Actual complete-lead part click and attached label PASS 1300 lf-lead-gnd-uno-contact
+Actual complete-lead part click and attached label PASS 1300 lf-lead-gnd-uno-grip
+Actual complete-lead part click and attached label PASS 1300 lf-lead-gnd-sensor-boot
+Actual complete-lead part click and attached label PASS 1300 lf-lead-vcc-jacket
+Actual complete-lead part click and attached label PASS 1300 lf-lead-vcc-uno-contact
+Actual complete-lead part click and attached label PASS 1300 lf-lead-vcc-uno-grip
+Actual complete-lead part click and attached label PASS 1300 lf-lead-vcc-sensor-boot
+Actual complete-lead part click and attached label PASS 1300 lf-lead-out-1-jacket
+Actual complete-lead part click and attached label PASS 1300 lf-lead-out-1-uno-contact
+Actual complete-lead part click and attached label PASS 1300 lf-lead-out-1-uno-grip
+Actual complete-lead part click and attached label PASS 1300 lf-lead-out-1-sensor-boot
+Actual complete-lead part click and attached label PASS 1300 lf-lead-out-3-jacket
+Actual complete-lead part click and attached label PASS 1300 lf-lead-out-3-uno-contact
+Actual complete-lead part click and attached label PASS 1300 lf-lead-out-3-uno-grip
+Actual complete-lead part click and attached label PASS 1300 lf-lead-out-3-sensor-boot
+Actual complete-lead part click and attached label PASS 1300 lf-lead-out-5-jacket
+Actual complete-lead part click and attached label PASS 1300 lf-lead-out-5-uno-contact
+Actual complete-lead part click and attached label PASS 1300 lf-lead-out-5-uno-grip
+Actual complete-lead part click and attached label PASS 1300 lf-lead-out-5-sensor-boot
+Ten-endpoint build: full 200mm rendered jackets, exact boot rings, retained geometry PASS 1300 1
+Ten-endpoint build: full 200mm rendered jackets, exact boot rings, retained geometry PASS 1300 2
+Ten-endpoint build: full 200mm rendered jackets, exact boot rings, retained geometry PASS 1300 3
+Ten-endpoint build: full 200mm rendered jackets, exact boot rings, retained geometry PASS 1300 4
+Ten-endpoint build: full 200mm rendered jackets, exact boot rings, retained geometry PASS 1300 5
+Ten-endpoint build: full 200mm rendered jackets, exact boot rings, retained geometry PASS 1300 6
+Ten-endpoint build: full 200mm rendered jackets, exact boot rings, retained geometry PASS 1300 7
+Ten-endpoint build: full 200mm rendered jackets, exact boot rings, retained geometry PASS 1300 8
+Ten-endpoint build: full 200mm rendered jackets, exact boot rings, retained geometry PASS 1300 9
+Ten-endpoint build: full 200mm rendered jackets, exact boot rings, retained geometry PASS 1300 10
+Full prepared sensor leads study PASS 1300
+Specific sensor, source Uno and intact-lead owners PASS 390 149
+Actual complete-lead part click and attached label PASS 390 lf-qtr-socket-grip-gnd
+Actual complete-lead part click and attached label PASS 390 lf-qtr-socket-contact-gnd
+Actual complete-lead part click and attached label PASS 390 lf-qtr-socket-grip-vcc
+Actual complete-lead part click and attached label PASS 390 lf-qtr-socket-contact-vcc
+Actual complete-lead part click and attached label PASS 390 lf-qtr-socket-grip-out-1
+Actual complete-lead part click and attached label PASS 390 lf-qtr-socket-contact-out-1
+Actual complete-lead part click and attached label PASS 390 lf-qtr-socket-grip-out-3
+Actual complete-lead part click and attached label PASS 390 lf-qtr-socket-contact-out-3
+Actual complete-lead part click and attached label PASS 390 lf-qtr-socket-grip-out-5
+Actual complete-lead part click and attached label PASS 390 lf-qtr-socket-contact-out-5
+Actual complete-lead part click and attached label PASS 390 lf-lead-gnd-jacket
+Actual complete-lead part click and attached label PASS 390 lf-lead-gnd-uno-contact
+Actual complete-lead part click and attached label PASS 390 lf-lead-gnd-uno-grip
+Actual complete-lead part click and attached label PASS 390 lf-lead-gnd-sensor-boot
+Actual complete-lead part click and attached label PASS 390 lf-lead-vcc-jacket
+Actual complete-lead part click and attached label PASS 390 lf-lead-vcc-uno-contact
+Actual complete-lead part click and attached label PASS 390 lf-lead-vcc-uno-grip
+Actual complete-lead part click and attached label PASS 390 lf-lead-vcc-sensor-boot
+Actual complete-lead part click and attached label PASS 390 lf-lead-out-1-jacket
+Actual complete-lead part click and attached label PASS 390 lf-lead-out-1-uno-contact
+Actual complete-lead part click and attached label PASS 390 lf-lead-out-1-uno-grip
+Actual complete-lead part click and attached label PASS 390 lf-lead-out-1-sensor-boot
+Actual complete-lead part click and attached label PASS 390 lf-lead-out-3-jacket
+Actual complete-lead part click and attached label PASS 390 lf-lead-out-3-uno-contact
+Actual complete-lead part click and attached label PASS 390 lf-lead-out-3-uno-grip
+Actual complete-lead part click and attached label PASS 390 lf-lead-out-3-sensor-boot
+Actual complete-lead part click and attached label PASS 390 lf-lead-out-5-jacket
+Actual complete-lead part click and attached label PASS 390 lf-lead-out-5-uno-contact
+Actual complete-lead part click and attached label PASS 390 lf-lead-out-5-uno-grip
+Actual complete-lead part click and attached label PASS 390 lf-lead-out-5-sensor-boot
+Ten-endpoint build: full 200mm rendered jackets, exact boot rings, retained geometry PASS 390 1
+Ten-endpoint build: full 200mm rendered jackets, exact boot rings, retained geometry PASS 390 2
+Ten-endpoint build: full 200mm rendered jackets, exact boot rings, retained geometry PASS 390 3
+Ten-endpoint build: full 200mm rendered jackets, exact boot rings, retained geometry PASS 390 4
+Ten-endpoint build: full 200mm rendered jackets, exact boot rings, retained geometry PASS 390 5
+Ten-endpoint build: full 200mm rendered jackets, exact boot rings, retained geometry PASS 390 6
+Ten-endpoint build: full 200mm rendered jackets, exact boot rings, retained geometry PASS 390 7
+Ten-endpoint build: full 200mm rendered jackets, exact boot rings, retained geometry PASS 390 8
+Ten-endpoint build: full 200mm rendered jackets, exact boot rings, retained geometry PASS 390 9
+Ten-endpoint build: full 200mm rendered jackets, exact boot rings, retained geometry PASS 390 10
+Full prepared sensor leads study PASS 390
+Line lead browser closed

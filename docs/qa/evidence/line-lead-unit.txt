@@ -1,0 +1,13 @@
+✔ ten endpoint fittings cannot skip, complete only one action per tick, and keep inactive ends at their actual stops (2.581501ms)
+✔ sensor rotation and independently transformed actual Uno socket coordinates agree with lead ports (2.097198ms)
+✔ the tapered male pin does not spread spring leaves before reaching them; fully seated side faces meet at0.32mm (0.351645ms)
+✔ a clicked label follows the same rendered triangle when its vertices bend and its parent moves (2.320184ms)
+✔ the full-lead catalog describes this stage and does not leak room-thermostat or bare-kit instructions (23.749876ms)
+ℹ tests 5
+ℹ suites 0
+ℹ pass 5
+ℹ fail 0
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 915.012512

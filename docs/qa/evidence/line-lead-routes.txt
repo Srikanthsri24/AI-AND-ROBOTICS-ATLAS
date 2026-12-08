@@ -1,0 +1,1 @@
+{"poses":70,"curves":350,"pairs":700,"segmentsPerCurve":180,"jacketRadiusMm":0.45,"worst":{"gap":0.5866192945524359,"step":8,"progress":1,"a":"out-3","b":"out-5"}}
