@@ -1,0 +1,4 @@
+Fully wired power connector snapshot both disconnected {"pairs":[],"moving":32,"fixed":138,"retained":true,"usb":{"unoWithdrawal":16,"hostWithdrawal":16},"barrel":16}
+Fully wired power connector snapshot USB seated, barrel disconnected {"pairs":[],"moving":32,"fixed":138,"retained":true,"usb":{"unoWithdrawal":0,"hostWithdrawal":0},"barrel":16}
+Fully wired power connector snapshot both seated {"pairs":[],"moving":32,"fixed":138,"retained":true,"usb":{"unoWithdrawal":0,"hostWithdrawal":0},"barrel":0}
+Room controller clearance browser closed

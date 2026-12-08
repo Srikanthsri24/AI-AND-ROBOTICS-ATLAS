@@ -1,16 +1,20 @@
-import {useMemo,type ReactNode} from 'react';
+import {useMemo,useRef,type ReactNode,type RefObject} from 'react';
 import {Text,RoundedBox} from '@react-three/drei';
 import {Shape,Path,Vector3,Vector2,type Curve} from 'three';
-import type{ThreeEvent}from'@react-three/fiber';
+import{useFrame,type ThreeEvent}from'@react-three/fiber';
+import{type Group,type Mesh,type TubeGeometry}from'three';
+import{rewriteCubeSatTube}from'./cubesat-tube-motion';
 import {tapPowerTerminals,tapPowerCableDiameter,tapPowerHeaderClampOffset} from '../data/tap-power'
 import{roomPowerPlacement,roomPowerCord}from'../data/room-power';
 const font=new URL('./fonts/NotoSans-Regular.ttf',document.baseURI).href;
 const fixedExtrusions=[{depth:1,bevelEnabled:false},{depth:.5,bevelEnabled:false},{depth:6,bevelEnabled:false,curveSegments:32}];
-type Props={selected:string;choose:(id:string,e?:ThreeEvent<MouseEvent>)=>void;withdrawal?:number;clampRelease?:Readonly<Record<string,number>>;partPrefix?:string;placement?:{adapter:readonly[number,number,number];source:readonly[number,number,number]};cordCurve?:Curve<Vector3>};
+type Props={motion?:RefObject<{withdrawal:number}>;selected:string;choose:(id:string,e?:ThreeEvent<MouseEvent>)=>void;withdrawal?:number;clampRelease?:Readonly<Record<string,number>>;partPrefix?:string;placement?:{adapter:readonly[number,number,number];source:readonly[number,number,number]};cordCurve?:Curve<Vector3>};
 function rect(x0:number,y0:number,x1:number,y1:number){const s=new Shape();s.moveTo(x0,y0);s.lineTo(x1,y0);s.lineTo(x1,y1);s.lineTo(x0,y1);s.closePath();return s;}
 function hole(s:Shape,x:number,y:number,r:number){const p=new Path();p.absarc(x,y,r,0,2*Math.PI,true);s.holes.push(p);}
 function ring(outer:number,inner:number){return [new Vector2(inner,0),new Vector2(outer,0),new Vector2(outer,1),new Vector2(inner,1),new Vector2(inner,0)];}
-export default function RoomPowerHardware({selected,choose,withdrawal=0,clampRelease={},partPrefix='room-',placement=roomPowerPlacement,cordCurve}:Props){
+export default function RoomPowerHardware({selected,choose,withdrawal=0,clampRelease={},partPrefix='room-',placement=roomPowerPlacement,cordCurve,motion}:Props){
+ const root=useRef<Group>(null),lastWithdrawal=useRef(withdrawal);
+ useFrame(()=>{if(!root.current||!motion||motion.current.withdrawal===lastWithdrawal.current)return;const v=motion.current.withdrawal,plug=root.current.getObjectByName(partPrefix+'power-plug-assembly'),tube=root.current.getObjectByName(partPrefix+'supply-cord-tube') as Mesh<TubeGeometry>|undefined;if(plug)plug.position.z=-v;if(tube)rewriteCubeSatTube(tube.geometry,roomPowerCord(v));lastWithdrawal.current=v;},-.3);
  const shapes=useMemo(()=>{const front=rect(-7,1.5,7,10),top=rect(-7,-16,7,-8),metal=rect(-2.4,2.5,2.4,7.5);for(const t of tapPowerTerminals){hole(front,t.x,4.5,1.1);hole(top,t.x,-12,1.35);}hole(metal,0,4.5,.65);const cap=(sign:number)=>{const s=new Shape(),a=Math.acos(.16/1.1);s.absarc(0,0,1.1,sign>0?-a:Math.PI-a,sign>0?a:Math.PI+a,false);s.closePath();return s;};return {front,top,metal,outer:ring(2.75,2.5),inner:ring(1.3,1.05),separator:ring(2.5,1.3),female:ring(3.2,2.85),jack:ring(4.5,3.2),caps:[cap(-1),cap(1)]};},[]);
  const cord=useMemo(()=>cordCurve??roomPowerCord(withdrawal),[withdrawal,cordCurve]);
  const scoped=(id:string)=>partPrefix+id.slice(4);
@@ -18,7 +22,7 @@ export default function RoomPowerHardware({selected,choose,withdrawal=0,clampRel
  const tag=(id:string,node:ReactNode)=><group name={scoped(id)} key={id} userData={{partId:scoped(id)}} onClick={(e:ThreeEvent<MouseEvent>)=>{e.stopPropagation();choose(scoped(id),e);}}>{node}</group>;
  const box=(id:string,position:[number,number,number],size:[number,number,number],color:string,metalness=0)=><mesh position={position}><boxGeometry args={size}/><meshStandardMaterial {...mat(id,color,metalness)}/></mesh>;
  const sleeve=(id:string,shape:Vector2[],z:number,depth:number,color:string,metalness=0)=><mesh position={[0,7,z]} rotation={[Math.PI/2,0,0]} scale={[1,depth,1]}><latheGeometry args={[shape,128]}/><meshStandardMaterial {...mat(id,color,metalness)}/></mesh>;
- return <group name={scoped('tap-power-system')}>
+ return <group ref={root} name={scoped('tap-power-system')}>
   <group name="room-power-source-unit">
   {tag('tap-supply-case',<group position={[...placement.source]}><RoundedBox name="room-supply-case-solid" position={[0,14,0]} args={[42,28,60]} radius={2} smoothness={3}><meshStandardMaterial {...mat('tap-supply-case','#262c3a')}/></RoundedBox>{box('tap-supply-case',[0,28.06,0],[30,.12,38],'#bec5ca')}<Text raycast={()=>{}} ref={m=>{if(m)m.gpuAccelerateSDF=false;}} font={font} position={[0,28.14,-4]} rotation={[-Math.PI/2,0,0]} fontSize={3} color="#253045">5 V DC</Text><Text raycast={()=>{}} ref={m=>{if(m)m.gpuAccelerateSDF=false;}} font={font} position={[0,28.14,5]} rotation={[-Math.PI/2,0,0]} fontSize={2} color="#253045">2 A · CENTRE +</Text></group>)}
   {tag('tap-supply-cord',<mesh name={scoped('tap-supply-cord-tube')}><tubeGeometry args={[cord,180,tapPowerCableDiameter/2,12,false]}/><meshStandardMaterial {...mat('tap-supply-cord','#262d3b')}/></mesh>)}
