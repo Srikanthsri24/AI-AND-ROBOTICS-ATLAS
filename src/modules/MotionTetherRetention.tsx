@@ -2,7 +2,7 @@ import {useMemo,type ReactNode} from 'react';
 import {Shape,Path,Matrix4,Quaternion,Vector3} from 'three';
 import {motionPadRotation} from '../data/motion-pick-pad';
 import type {MotionRaw} from '../data/motion-pick-controller';
-import {motionTetherPadStation} from '../data/motion-tether-stations';
+import {motionTetherPadStation,motionTetherRoverCentre} from '../data/motion-tether-stations';
 const options={depth:6,bevelEnabled:false,curveSegments:40},footOptions={depth:3,bevelEnabled:false,curveSegments:32},washerOptions={depth:.4,bevelEnabled:false,curveSegments:32},nutOptions={depth:1.6,bevelEnabled:false,curveSegments:32};
 const roverRotation=new Quaternion().setFromRotationMatrix(new Matrix4().makeBasis(new Vector3(0,1,0),new Vector3(0,0,1),new Vector3(1,0,0)));
 function hole(s:Shape,x:number,y:number,r:number){const p=new Path();p.absarc(x,y,r,0,Math.PI*2,true);s.holes.push(p);}
@@ -17,11 +17,11 @@ export default function MotionTetherRetention({place,raw=[0,0,16384],selected=''
  const ring=(id:string,kind:'washer'|'nut',x:number,y:number,z:number)=><mesh key={x+':'+z} position={[x,y,z]} rotation={[-Math.PI/2,0,0]} castShadow><extrudeGeometry args={[kind==='washer'?shapes.washer:shapes.nut,kind==='washer'?washerOptions:nutOptions]}/><meshStandardMaterial {...mat(id,'#aab4bd',.8)}/></mesh>;
  const roverChannels=[0,1,2,3,4,5].map(wire=>({wire,at:-10+wire*4})),upperChannels=[0,1,2,5].map(wire=>({wire,at:motionTetherPadStation(wire).x})),lowerChannels=[3,4].map(wire=>({wire,at:motionTetherPadStation(wire).x}));
  if(place==='rover')return <group name="motion-rover-tether-retainers">
- {owner('rover-frame',<><mesh position={[-80,38,185]} rotation={[-Math.PI/2,0,0]} castShadow receiveShadow><extrudeGeometry args={[shapes.roverFoot,footOptions]}/><meshStandardMaterial {...mat('motion-tether-rover-frame','#9ba4b1',.7)}/></mesh>{box('motion-tether-rover-frame',[-80,77.25,183.5],[3,72.5,3],'#8c94a6')}<group position={[-83,126,185]} quaternion={roverRotation}>{split('rover-frame',shapes.roverBase,roverChannels,false,12.5)}</group></>)}
+ {owner('rover-frame',<><mesh position={[-80,38,185]} rotation={[-Math.PI/2,0,0]} castShadow receiveShadow><extrudeGeometry args={[shapes.roverFoot,footOptions]}/><meshStandardMaterial {...mat('motion-tether-rover-frame','#9ba4b1',.7)}/></mesh>{box('motion-tether-rover-frame',[-80,(41+motionTetherRoverCentre-12.5)/2,183.5],[3,motionTetherRoverCentre-12.5-41,3],'#8c94a6')}<group position={[-83,motionTetherRoverCentre,185]} quaternion={roverRotation}>{split('rover-frame',shapes.roverBase,roverChannels,false,12.5)}</group></>)}
  {owner('rover-screws',<>{[180,190].map(z=>screw('motion-tether-rover-screws',-80,41,z,8))}</>)}
  {owner('rover-washers',<>{[180,190].map(z=>ring('motion-tether-rover-washers','washer',-80,34.6,z))}</>)}
  {owner('rover-nuts',<>{[180,190].map(z=>ring('motion-tether-rover-nuts','nut',-80,33,z))}</>)}
- {owner('rover-cap',<group position={[-83,126,185]} quaternion={roverRotation}>{split('rover-cap',shapes.roverCap,roverChannels,true,12.5)}</group>)}
+ {owner('rover-cap',<group position={[-83,motionTetherRoverCentre,185]} quaternion={roverRotation}>{split('rover-cap',shapes.roverCap,roverChannels,true,12.5)}</group>)}
  </group>;
  return <group name="motion-pad-tether-retainers" quaternion={motionPadRotation(raw)}>
  {owner('pad-upper-frame',<>{[-40,40].map(x=><group key={x}><mesh position={[x,2,28]} rotation={[-Math.PI/2,0,0]} castShadow receiveShadow><extrudeGeometry args={[shapes.upperFoot,footOptions]}/><meshStandardMaterial {...mat('motion-tether-pad-upper-frame','#9ba4b1',.7)}/></mesh>{box('motion-tether-pad-upper-frame',[x,19.45,31],[3,28.9,3])}{box('motion-tether-pad-upper-frame',[x,32.4,43],[3,3,27])}</group>)}<group position={[0,36.4,52]}>{split('pad-upper-frame',shapes.upperBase,upperChannels,false,44)}</group></>)}

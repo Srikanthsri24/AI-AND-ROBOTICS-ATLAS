@@ -1,0 +1,18 @@
+✔ moving-rover plugs follow their sockets while the held-pad plugs remain in world space (231.023307ms)
+✔ continuous driving uses the warm solve without losing length or source fitting phases (275.775915ms)
+✔ six independent pad nets and both opposite-side switch grounds match the retained sketch (3.326738ms)
+✔ both fitting phases preserve each prepared tether length and real endpoint directions (276.035951ms)
+✔ local grounds pass through distinct real feed holes and join actual lower pin/leg datums (2.095377ms)
+✔ fitting is sequential and cannot continue powered or complete from inspection (0.70986ms)
+✔ held-pad movement preserves prepared length, connector axes and bench clearance at726 joint input poses (2279.241219ms)
+✔ sampled insulation stays separated through diagonal pad poses and flat return (939.445016ms)
+✔ straight retainer spans move with their own rigid support while the prepared lead length stays fixed (222.307882ms)
+✔ retainer feet have matching open mount bores and distinct explainable parts (7.199219ms)
+ℹ tests 10
+ℹ suites 0
+ℹ pass 10
+ℹ fail 0
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 4308.043051

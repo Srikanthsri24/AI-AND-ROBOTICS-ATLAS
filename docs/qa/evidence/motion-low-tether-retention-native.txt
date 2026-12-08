@@ -1,0 +1,29 @@
+Actual retainer click / highlight / explanation PASS 1300 motion-tether-rover-frame
+Actual retainer click / highlight / explanation PASS 1300 motion-tether-rover-screws
+Actual retainer click / highlight / explanation PASS 1300 motion-tether-rover-washers
+Actual retainer click / highlight / explanation PASS 1300 motion-tether-rover-nuts
+Actual retainer click / highlight / explanation PASS 1300 motion-tether-rover-cap
+Actual retainer click / highlight / explanation PASS 1300 motion-tether-pad-upper-frame
+Actual retainer click / highlight / explanation PASS 1300 motion-tether-pad-lower-frame
+Actual retainer click / highlight / explanation PASS 1300 motion-tether-pad-screws
+Actual retainer click / highlight / explanation PASS 1300 motion-tether-pad-washers
+Actual retainer click / highlight / explanation PASS 1300 motion-tether-pad-nuts
+Actual retainer click / highlight / explanation PASS 1300 motion-tether-pad-upper-cap
+Actual retainer click / highlight / explanation PASS 1300 motion-tether-pad-lower-cap
+Actual twelve lined-channel alignments PASS 1300 [{"i":0,"suffix":"rover-frame","count":5,"error":0,"inner":0.55,"wireRadius":0.55},{"i":0,"suffix":"pad-upper-frame","count":5,"error":3.814697322468419e-7,"inner":0.55,"wireRadius":0.55},{"i":1,"suffix":"rover-frame","count":6,"error":0,"inner":0.55,"wireRadius":0.55},{"i":1,"suffix":"pad-upper-frame","count":5,"error":3.814697322468419e-7,"inner":0.55,"wireRadius":0.55},{"i":2,"suffix":"rover-frame","count":5,"error":0,"inner":0.55,"wireRadius":0.55},{"i":2,"suffix":"pad-upper-frame","count":5,"error":8.900960182245399e-7,"inner":0.55,"wireRadius":0.55},{"i":3,"suffix":"rover-frame","count":5,"error":0,"inner":0.55,"wireRadius":0.55},{"i":3,"suffix":"pad-lower-frame","count":5,"error":0,"inner":0.55,"wireRadius":0.55},{"i":4,"suffix":"rover-frame","count":6,"error":0,"inner":0.55,"wireRadius":0.55},{"i":4,"suffix":"pad-lower-frame","count":5,"error":0,"inner":0.55,"wireRadius":0.55},{"i":5,"suffix":"rover-frame","count":5,"error":0,"inner":0.55,"wireRadius":0.55},{"i":5,"suffix":"pad-upper-frame","count":5,"error":0.0000010172526145879601,"inner":0.55,"wireRadius":0.55}]
+Actual tether / retainer solid clearance PASS 1300
+Actual retainer click / highlight / explanation PASS 390 motion-tether-rover-frame
+Actual retainer click / highlight / explanation PASS 390 motion-tether-rover-screws
+Actual retainer click / highlight / explanation PASS 390 motion-tether-rover-washers
+Actual retainer click / highlight / explanation PASS 390 motion-tether-rover-nuts
+Actual retainer click / highlight / explanation PASS 390 motion-tether-rover-cap
+Actual retainer click / highlight / explanation PASS 390 motion-tether-pad-upper-frame
+Actual retainer click / highlight / explanation PASS 390 motion-tether-pad-lower-frame
+Actual retainer click / highlight / explanation PASS 390 motion-tether-pad-screws
+Actual retainer click / highlight / explanation PASS 390 motion-tether-pad-washers
+Actual retainer click / highlight / explanation PASS 390 motion-tether-pad-nuts
+Actual retainer click / highlight / explanation PASS 390 motion-tether-pad-upper-cap
+Actual retainer click / highlight / explanation PASS 390 motion-tether-pad-lower-cap
+Actual twelve lined-channel alignments PASS 390 [{"i":0,"suffix":"rover-frame","count":5,"error":0,"inner":0.55,"wireRadius":0.55},{"i":0,"suffix":"pad-upper-frame","count":5,"error":3.814697322468419e-7,"inner":0.55,"wireRadius":0.55},{"i":1,"suffix":"rover-frame","count":6,"error":0,"inner":0.55,"wireRadius":0.55},{"i":1,"suffix":"pad-upper-frame","count":5,"error":3.814697322468419e-7,"inner":0.55,"wireRadius":0.55},{"i":2,"suffix":"rover-frame","count":5,"error":0,"inner":0.55,"wireRadius":0.55},{"i":2,"suffix":"pad-upper-frame","count":5,"error":8.900960182245399e-7,"inner":0.55,"wireRadius":0.55},{"i":3,"suffix":"rover-frame","count":5,"error":0,"inner":0.55,"wireRadius":0.55},{"i":3,"suffix":"pad-lower-frame","count":5,"error":0,"inner":0.55,"wireRadius":0.55},{"i":4,"suffix":"rover-frame","count":6,"error":0,"inner":0.55,"wireRadius":0.55},{"i":4,"suffix":"pad-lower-frame","count":5,"error":0,"inner":0.55,"wireRadius":0.55},{"i":5,"suffix":"rover-frame","count":5,"error":0,"inner":0.55,"wireRadius":0.55},{"i":5,"suffix":"pad-upper-frame","count":5,"error":0.0000010172526145879601,"inner":0.55,"wireRadius":0.55}]
+Actual tether / retainer solid clearance PASS 390
+Motion tether retention native browser closed

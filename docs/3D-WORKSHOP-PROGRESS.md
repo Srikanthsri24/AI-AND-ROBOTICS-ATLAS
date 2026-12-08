@@ -3677,3 +3677,10 @@ Continue the extended moving servo cables and handheld tether before the final a
 Both three-core servo extensions now use lower, shorter side service bends with separate strand lanes and fixed prepared spans. The jaw cable follows its moving case. Wire and contact explanations identify the separate return, regulated actuator power and Uno D9/D10 command paths. Seven extreme poses, a 116-entry native sweep (including repeated endpoints), desktop and phone actual-part selections and seven-action fitting replays, full-operation key poses, all 124 motion tests and final TypeScript pass. Detailed limits and evidence are in `docs/qa/motion-pick-workshop.md`.
 
 Continue the handheld tether, then final whole-project image, overview framing/copy and complete unseeded/recovery/release verification. Directory75 remains private/unregistered as a sixth workshop. Counts remain 112/150 registered, 38 Phase-1 workshops and 61 Phase-2 guides pending. No dist build or manual deployment; the full goal remains active.
+
+
+## Motion rover lower tether support — 8 December 2026 (private checkpoint)
+
+Lowered the six rover channels and source approaches by 22 mm, shortened the upright and linked split base/cap positioning to a shared centre datum. Existing feet, mount bores, endpoints and lane spacing remain aligned. All 124 motion tests and final full TypeScript pass. Desktop fitting replay covers all six real actions, actual-part highlights/explanations, nine sampled insertion positions per lead, source interlocks and five connected-pad poses. Desktop/phone retainer checks cover all twelve selectable parts, twelve lined channels and solid clearance. Both native runs closed normally; evidence and limitations are in `docs/qa/motion-pick-workshop.md`.
+
+This is a private checkpoint, not a new published workshop. Continue final tether appearance, full working operation and phone fitting, then complete image/copy/framing and final assembly/recovery/release verification. Directory75 remains unregistered. Counts remain 112/150 registered, 38 Phase-1 workshops and 61 Phase-2 guides pending. No dist build or manual deployment; full goal active.
