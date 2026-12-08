@@ -3684,3 +3684,10 @@ Continue the handheld tether, then final whole-project image, overview framing/c
 Lowered the six rover channels and source approaches by 22 mm, shortened the upright and linked split base/cap positioning to a shared centre datum. Existing feet, mount bores, endpoints and lane spacing remain aligned. All 124 motion tests and final full TypeScript pass. Desktop fitting replay covers all six real actions, actual-part highlights/explanations, nine sampled insertion positions per lead, source interlocks and five connected-pad poses. Desktop/phone retainer checks cover all twelve selectable parts, twelve lined channels and solid clearance. Both native runs closed normally; evidence and limitations are in `docs/qa/motion-pick-workshop.md`.
 
 This is a private checkpoint, not a new published workshop. Continue final tether appearance, full working operation and phone fitting, then complete image/copy/framing and final assembly/recovery/release verification. Directory75 remains unregistered. Counts remain 112/150 registered, 38 Phase-1 workshops and 61 Phase-2 guides pending. No dist build or manual deployment; full goal active.
+
+
+## Motion lower tether operation and phone checks — 8 December 2026 (private)
+
+Complete guided pickup/lift/placement passed new actual controller-tether mesh/contact checks at four operating snapshots. All six sources follow the moving car, all destinations remain connected and all matching soft channels are measured before accepting contact. Phone replay passed six actual fitting actions, part highlights/explanations, source interlocks, five pad poses, framing and reset. Browsers closed normally; evidence and limits are recorded in `docs/qa/motion-pick-workshop.md`. No application source changed in this follow-up.
+
+Complete loom/close-up visuals and final image/copy/framing still require improvement before unseeded/recovery/release verification. Directory75 sixth workshop remains private. Counts remain 112/150 registered, 38 Phase1 and 61 Phase2 pending. No dist build or deployment; full goal active.
