@@ -3893,3 +3893,12 @@ Final native checks pass23 wiring actions ×5 positions (0,0.1,0.5,0.9,1) ×2 wi
 The initial focused TypeScript command omitted Vite ambient declarations. The configured full-project check uses tsconfig.json and a saved build cache. After the last camera changes, its final run exits0 with no diagnostics and identical before/after TypeScript source fingerprints; a fresh hash check matches the current files. Durable evidence: room-release-types-status.json. No CPU/GPU check remains live.
 
 Public workshop counts remain113/150 Phase1, with37 Phase1 plus61 Phase2 pending. Room76 is not yet registered as a completed workshop. Remaining gates include mechanical/other important-part inspection coverage, final loom/kit imagery, public six-stage integration and complete learner release review. Full goal remains active; no dist/deployment.
+
+
+## Mechanical active-fitting callout sample gate (private checkpoint)
+
+Extended inspect-room-active-fitting-labels.cjs with mechanical/viewport/position selectors. The mechanical default samples midpoint and seated positions (0.5,1). All60 mechanical actions pass120 desktop samples and120 phone samples, with the expected actual owner selected, all selected meshes highlighted, independently ray-checked visible surface attachment, anchor inside the camera frustum and real context nodes present. This covers the card shell, guarded fan, fasteners, sensor/Uno/driver mounts, supply, distribution, dial and programming station. Both runs report empty failure summaries, explicitly close their browsers and exit0. Evidence: room-mechanical-labels-desktop.txt and room-mechanical-labels-mobile.txt.
+
+Together with230 wiring label samples, all83 actions now have sampled active-fitting callout evidence (470 snapshots). These240 new samples are controlled paused-state checks, not pointer clicks, new unseeded playback or proof of visibility at every unsampled moment. Other important-part inspection and final learner-flow checks remain separate. No application source changed in this checkpoint; the previously configured TypeScript result still matches the current TypeScript source fingerprint.
+
+Next: matched room-kit component imagery/selected-component references and public six-stage workshop integration/release verification. Room76 remains unregistered as a completed workshop; public counts stay113/150 Phase1, with37 Phase1 plus61 Phase2 pending. Full goal remains active. No dist/deployment.
