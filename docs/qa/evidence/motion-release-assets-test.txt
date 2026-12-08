@@ -1,0 +1,11 @@
+✔ every listed component kit has a distinct high-resolution matched reference and real model owners (21.936539ms)
+✔ all ten assembly checks point to existing kit items and keep power-current returns separate from logic (0.358574ms)
+✔ the overview uses a high-resolution render of the working workshop scene (1.221684ms)
+ℹ tests 3
+ℹ suites 0
+ℹ pass 3
+ℹ fail 0
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 787.314703

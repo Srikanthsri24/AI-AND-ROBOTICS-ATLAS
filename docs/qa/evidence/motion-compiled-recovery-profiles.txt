@@ -1,0 +1,15 @@
+Saved real chapter restoration / sources OFF / reload PASS frame
+Saved real chapter restoration / sources OFF / reload PASS pad-build
+Saved real chapter restoration / sources OFF / reload PASS core-build
+Saved real chapter restoration / sources OFF / reload PASS routing
+Saved real chapter restoration / sources OFF / reload PASS source-prep
+Saved real chapter restoration / sources OFF / reload PASS mounting
+Saved real chapter restoration / sources OFF / reload PASS motors
+Saved real chapter restoration / sources OFF / reload PASS wheel-power
+Saved real chapter restoration / sources OFF / reload PASS driver
+Saved real chapter restoration / sources OFF / reload PASS sonar
+Saved real chapter restoration / sources OFF / reload PASS pad
+Saved real chapter restoration / sources OFF / reload PASS servos
+Saved real chapter restoration / sources OFF / reload PASS retention
+Full reset suppresses outgoing checkpoint resurrection PASS
+Motion integrated workshop native browser closed

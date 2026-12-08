@@ -29,4 +29,5 @@ export const motionGuideKit=[
  {key:'retainers',owners:motionRetentionParts.map(p=>p.id),label:'Three actual split tether supports, arranged for inspection'},
  {key:'mounting-strips',owners:ids(motionSourceParts,id=>id.includes('-mount-')),label:'Six insulating source mounting strips in their matched positions'},
 ] as const;
-export function motionGuidePhotos(name:string):{path:string;label:string;reference:boolean;source?:string;product?:number}[]{const i=motionPick.parts.findIndex(p=>p[0]===name),kit=motionGuideKit[i];return kit?[{path:`./images/project-parts/motion-${kit.key}-reference.png`,label:'Matched workshop render · '+kit.label,reference:true}]:[];}
+export const motionGuidePhotoFile=(key:string)=>`motion-${key}-reference${key==='retainers'?'-v2':''}.png`;
+export function motionGuidePhotos(name:string):{path:string;label:string;reference:boolean;source?:string;product?:number}[]{const i=motionPick.parts.findIndex(p=>p[0]===name),kit=motionGuideKit[i];return kit?[{path:`./images/project-parts/${motionGuidePhotoFile(kit.key)}`,label:'Matched workshop render · '+kit.label,reference:true}]:[];}

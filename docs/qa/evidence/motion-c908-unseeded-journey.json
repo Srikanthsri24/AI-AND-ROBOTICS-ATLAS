@@ -1,0 +1,4059 @@
+{
+  "startedAt": "2026-12-08T04:04:52.876Z",
+  "seeded": false,
+  "accelerated": false,
+  "url": "http://127.0.0.1:5190/?preview=motion-workshop#/project-builder/directory-75/workshop",
+  "actions": [
+    {
+      "chapter": "frame",
+      "action": 1,
+      "selected": {
+        "id": "motion-caster-lower-washer",
+        "label": "Caster · lower washer",
+        "description": "This separate stem component retains the caster through the fork and actual deck opening. Washers and nuts have real open bores; fine helical threads are omitted."
+      },
+      "before": {
+        "hash": 1598060339,
+        "count": 3
+      },
+      "after": {
+        "hash": 125003187,
+        "count": 3
+      },
+      "savedState": {
+        "current": 0,
+        "completed": 1,
+        "progress": 1,
+        "playing": false
+      },
+      "at": "2026-12-08T04:05:00.336Z"
+    },
+    {
+      "chapter": "frame",
+      "action": 2,
+      "selected": {
+        "id": "motion-caster-fork",
+        "label": "Open caster fork",
+        "description": "Bored cheeks clear the tyre and align with the separate axle. The upper opening receives the stem and swivel-bearing sleeve."
+      },
+      "before": {
+        "hash": 473079630,
+        "count": 6
+      },
+      "after": {
+        "hash": 933948158,
+        "count": 6
+      },
+      "savedState": {
+        "current": 1,
+        "completed": 2,
+        "progress": 1,
+        "playing": false
+      },
+      "at": "2026-12-08T04:05:03.029Z"
+    },
+    {
+      "chapter": "frame",
+      "action": 3,
+      "selected": {
+        "id": "motion-caster-bearing",
+        "label": "Caster · bearing",
+        "description": "The bored sleeve lies between fork and chassis. It supports the deck while allowing the fork to swivel about the stem."
+      },
+      "before": {
+        "hash": 3840284849,
+        "count": 7
+      },
+      "after": {
+        "hash": 3835618865,
+        "count": 7
+      },
+      "savedState": {
+        "current": 2,
+        "completed": 3,
+        "progress": 1,
+        "playing": false
+      },
+      "at": "2026-12-08T04:05:05.700Z"
+    },
+    {
+      "chapter": "frame",
+      "action": 4,
+      "selected": {
+        "id": "motion-caster-stem",
+        "label": "Caster · stem",
+        "description": "This separate stem component retains the caster through the fork and actual deck opening. Washers and nuts have real open bores; fine helical threads are omitted."
+      },
+      "before": {
+        "hash": 2765896879,
+        "count": 9
+      },
+      "after": {
+        "hash": 2280028559,
+        "count": 9
+      },
+      "savedState": {
+        "current": 3,
+        "completed": 4,
+        "progress": 1,
+        "playing": false
+      },
+      "at": "2026-12-08T04:05:08.376Z"
+    },
+    {
+      "chapter": "frame",
+      "action": 5,
+      "selected": {
+        "id": "motion-caster-top-washer",
+        "label": "Caster · top washer",
+        "description": "This separate stem component retains the caster through the fork and actual deck opening. Washers and nuts have real open bores; fine helical threads are omitted."
+      },
+      "before": {
+        "hash": 2867640186,
+        "count": 10
+      },
+      "after": {
+        "hash": 1567595402,
+        "count": 10
+      },
+      "savedState": {
+        "current": 4,
+        "completed": 5,
+        "progress": 1,
+        "playing": false
+      },
+      "at": "2026-12-08T04:05:11.044Z"
+    },
+    {
+      "chapter": "frame",
+      "action": 6,
+      "selected": {
+        "id": "motion-caster-stem-nut",
+        "label": "Caster · stem nut",
+        "description": "This separate stem component retains the caster through the fork and actual deck opening. Washers and nuts have real open bores; fine helical threads are omitted."
+      },
+      "before": {
+        "hash": 3988803805,
+        "count": 11
+      },
+      "after": {
+        "hash": 2879065485,
+        "count": 11
+      },
+      "savedState": {
+        "current": 5,
+        "completed": 6,
+        "progress": 1,
+        "playing": false
+      },
+      "at": "2026-12-08T04:05:13.710Z"
+    },
+    {
+      "chapter": "frame",
+      "action": 7,
+      "selected": {
+        "id": "motion-caster-wheel",
+        "label": "Passive caster tyre",
+        "description": "The unpowered rear tyre rolls around its own axle. It supports the deck independently of the two driven wheels."
+      },
+      "before": {
+        "hash": 1983508016,
+        "count": 12
+      },
+      "after": {
+        "hash": 1790125744,
+        "count": 12
+      },
+      "savedState": {
+        "current": 6,
+        "completed": 7,
+        "progress": 1,
+        "playing": false
+      },
+      "at": "2026-12-08T04:05:16.389Z"
+    },
+    {
+      "chapter": "frame",
+      "action": 8,
+      "selected": {
+        "id": "motion-caster-axle",
+        "label": "Caster · axle",
+        "description": "This separate axle component retains the rolling tyre between the two real fork bores. Keep the tyre free to rotate."
+      },
+      "before": {
+        "hash": 758631726,
+        "count": 14
+      },
+      "after": {
+        "hash": 3003459758,
+        "count": 14
+      },
+      "savedState": {
+        "current": 7,
+        "completed": 8,
+        "progress": 1,
+        "playing": false
+      },
+      "at": "2026-12-08T04:05:19.068Z"
+    },
+    {
+      "chapter": "frame",
+      "action": 9,
+      "selected": {
+        "id": "motion-caster-axle-washer",
+        "label": "Caster · axle washer",
+        "description": "This separate axle component retains the rolling tyre between the two real fork bores. Keep the tyre free to rotate."
+      },
+      "before": {
+        "hash": 2631084,
+        "count": 15
+      },
+      "after": {
+        "hash": 988072044,
+        "count": 15
+      },
+      "savedState": {
+        "current": 8,
+        "completed": 9,
+        "progress": 1,
+        "playing": false
+      },
+      "at": "2026-12-08T04:05:21.729Z"
+    },
+    {
+      "chapter": "frame",
+      "action": 10,
+      "selected": {
+        "id": "motion-caster-axle-nut",
+        "label": "Caster · axle nut",
+        "description": "This separate axle component retains the rolling tyre between the two real fork bores. Keep the tyre free to rotate."
+      },
+      "before": {
+        "hash": 2398422421,
+        "count": 16
+      },
+      "after": {
+        "hash": 3043477461,
+        "count": 16
+      },
+      "savedState": {
+        "current": 9,
+        "completed": 10,
+        "progress": 1,
+        "playing": false
+      },
+      "at": "2026-12-08T04:05:24.402Z"
+    },
+    {
+      "chapter": "frame",
+      "action": 11,
+      "selected": {
+        "id": "motion-left-motor",
+        "label": "Left TT geared motor",
+        "description": "The silver brushed motor drives a yellow reduction housing. Its output shoulder supports the keyed wheel shaft; the two rear terminals connect to driver channelA."
+      },
+      "before": {
+        "hash": 3790476028,
+        "count": 33
+      },
+      "after": {
+        "hash": 2896674748,
+        "count": 33
+      },
+      "savedState": {
+        "current": 10,
+        "completed": 11,
+        "progress": 1,
+        "playing": false
+      },
+      "at": "2026-12-08T04:05:27.191Z"
+    },
+    {
+      "chapter": "frame",
+      "action": 12,
+      "selected": {
+        "id": "motion-motor-anchor-left--7",
+        "label": "Left front support fastener",
+        "description": "The M4 shaft passes through the bored support foot and deck. A separate washer and head seat on top; a hollow retaining nut seats below the foot. Both sides use the same3mm deck stack."
+      },
+      "before": {
+        "hash": 2888299832,
+        "count": 36
+      },
+      "after": {
+        "hash": 162599080,
+        "count": 36
+      },
+      "savedState": {
+        "current": 11,
+        "completed": 12,
+        "progress": 1,
+        "playing": false
+      },
+      "at": "2026-12-08T04:05:29.888Z"
+    },
+    {
+      "chapter": "frame",
+      "action": 13,
+      "selected": {
+        "id": "motion-motor-anchor-left-7",
+        "label": "Left rear support fastener",
+        "description": "The M4 shaft passes through the bored support foot and deck. A separate washer and head seat on top; a hollow retaining nut seats below the foot. Both sides use the same3mm deck stack."
+      },
+      "before": {
+        "hash": 4254084724,
+        "count": 39
+      },
+      "after": {
+        "hash": 4051762724,
+        "count": 39
+      },
+      "savedState": {
+        "current": 12,
+        "completed": 13,
+        "progress": 1,
+        "playing": false
+      },
+      "at": "2026-12-08T04:05:32.563Z"
+    },
+    {
+      "chapter": "frame",
+      "action": 14,
+      "selected": {
+        "id": "motion-motor-anchor-left--7",
+        "label": "Left front support fastener",
+        "description": "The M4 shaft passes through the bored support foot and deck. A separate washer and head seat on top; a hollow retaining nut seats below the foot. Both sides use the same3mm deck stack."
+      },
+      "before": {
+        "hash": 556790324,
+        "count": 40
+      },
+      "after": {
+        "hash": 2467433812,
+        "count": 40
+      },
+      "savedState": {
+        "current": 13,
+        "completed": 14,
+        "progress": 1,
+        "playing": false
+      },
+      "at": "2026-12-08T04:05:35.253Z"
+    },
+    {
+      "chapter": "frame",
+      "action": 15,
+      "selected": {
+        "id": "motion-motor-anchor-left-7",
+        "label": "Left rear support fastener",
+        "description": "The M4 shaft passes through the bored support foot and deck. A separate washer and head seat on top; a hollow retaining nut seats below the foot. Both sides use the same3mm deck stack."
+      },
+      "before": {
+        "hash": 1133437340,
+        "count": 41
+      },
+      "after": {
+        "hash": 771740220,
+        "count": 41
+      },
+      "savedState": {
+        "current": 14,
+        "completed": 15,
+        "progress": 1,
+        "playing": false
+      },
+      "at": "2026-12-08T04:05:37.928Z"
+    },
+    {
+      "chapter": "frame",
+      "action": 16,
+      "selected": {
+        "id": "motion-left-wheel",
+        "label": "Left treaded tyre and keyed hub",
+        "description": "The rubber tread, five-spoke hub and actual D-bore turn together around the keyed gearbox output. The matched nominal wheel radius is32.5mm; the two wheel angles are independent."
+      },
+      "before": {
+        "hash": 556174109,
+        "count": 67
+      },
+      "after": {
+        "hash": 1705404733,
+        "count": 67
+      },
+      "savedState": {
+        "current": 15,
+        "completed": 16,
+        "progress": 1,
+        "playing": false
+      },
+      "at": "2026-12-08T04:05:40.757Z"
+    },
+    {
+      "chapter": "frame",
+      "action": 17,
+      "selected": {
+        "id": "motion-drive-left-washer",
+        "label": "Left wheel retaining washer",
+        "description": "This bored washer seats on the outer hub face and turns with the wheel."
+      },
+      "before": {
+        "hash": 860476561,
+        "count": 68
+      },
+      "after": {
+        "hash": 4209625809,
+        "count": 68
+      },
+      "savedState": {
+        "current": 16,
+        "completed": 17,
+        "progress": 1,
+        "playing": false
+      },
+      "at": "2026-12-08T04:05:43.430Z"
+    },
+    {
+      "chapter": "frame",
+      "action": 18,
+      "selected": {
+        "id": "motion-drive-left-screw",
+        "label": "Left wheel retaining screw",
+        "description": "The recessed screw retains the keyed hub on its shaft. Its shank enters the blind shaft bore through the washer; fine thread flanks and torque are not simulated."
+      },
+      "before": {
+        "hash": 654565194,
+        "count": 71
+      },
+      "after": {
+        "hash": 733597754,
+        "count": 71
+      },
+      "savedState": {
+        "current": 17,
+        "completed": 18,
+        "progress": 1,
+        "playing": false
+      },
+      "at": "2026-12-08T04:05:46.192Z"
+    },
+    {
+      "chapter": "frame",
+      "action": 19,
+      "selected": {
+        "id": "motion-right-motor",
+        "label": "Right TT geared motor",
+        "description": "The silver brushed motor drives a yellow reduction housing. Its output shoulder supports the keyed wheel shaft; the two rear terminals connect to driver channelB."
+      },
+      "before": {
+        "hash": 2981063195,
+        "count": 88
+      },
+      "after": {
+        "hash": 3085070811,
+        "count": 88
+      },
+      "savedState": {
+        "current": 18,
+        "completed": 19,
+        "progress": 1,
+        "playing": false
+      },
+      "at": "2026-12-08T04:05:48.880Z"
+    },
+    {
+      "chapter": "frame",
+      "action": 20,
+      "selected": {
+        "id": "motion-motor-anchor-right--7",
+        "label": "Right front support fastener",
+        "description": "The M4 shaft passes through the bored support foot and deck. A separate washer and head seat on top; a hollow retaining nut seats below the foot. Both sides use the same3mm deck stack."
+      },
+      "before": {
+        "hash": 1006594207,
+        "count": 91
+      },
+      "after": {
+        "hash": 4288707983,
+        "count": 91
+      },
+      "savedState": {
+        "current": 19,
+        "completed": 20,
+        "progress": 1,
+        "playing": false
+      },
+      "at": "2026-12-08T04:05:51.693Z"
+    },
+    {
+      "chapter": "frame",
+      "action": 21,
+      "selected": {
+        "id": "motion-motor-anchor-right-7",
+        "label": "Right rear support fastener",
+        "description": "The M4 shaft passes through the bored support foot and deck. A separate washer and head seat on top; a hollow retaining nut seats below the foot. Both sides use the same3mm deck stack."
+      },
+      "before": {
+        "hash": 1926695763,
+        "count": 94
+      },
+      "after": {
+        "hash": 383987203,
+        "count": 94
+      },
+      "savedState": {
+        "current": 20,
+        "completed": 21,
+        "progress": 1,
+        "playing": false
+      },
+      "at": "2026-12-08T04:05:54.459Z"
+    },
+    {
+      "chapter": "frame",
+      "action": 22,
+      "selected": {
+        "id": "motion-motor-anchor-right--7",
+        "label": "Right front support fastener",
+        "description": "The M4 shaft passes through the bored support foot and deck. A separate washer and head seat on top; a hollow retaining nut seats below the foot. Both sides use the same3mm deck stack."
+      },
+      "before": {
+        "hash": 4247033011,
+        "count": 95
+      },
+      "after": {
+        "hash": 990789459,
+        "count": 95
+      },
+      "savedState": {
+        "current": 21,
+        "completed": 22,
+        "progress": 1,
+        "playing": false
+      },
+      "at": "2026-12-08T04:05:57.240Z"
+    },
+    {
+      "chapter": "frame",
+      "action": 23,
+      "selected": {
+        "id": "motion-motor-anchor-right-7",
+        "label": "Right rear support fastener",
+        "description": "The M4 shaft passes through the bored support foot and deck. A separate washer and head seat on top; a hollow retaining nut seats below the foot. Both sides use the same3mm deck stack."
+      },
+      "before": {
+        "hash": 558184443,
+        "count": 96
+      },
+      "after": {
+        "hash": 85368283,
+        "count": 96
+      },
+      "savedState": {
+        "current": 22,
+        "completed": 23,
+        "progress": 1,
+        "playing": false
+      },
+      "at": "2026-12-08T04:06:00.025Z"
+    },
+    {
+      "chapter": "frame",
+      "action": 24,
+      "selected": {
+        "id": "motion-right-wheel",
+        "label": "Right treaded tyre and keyed hub",
+        "description": "The rubber tread, five-spoke hub and actual D-bore turn together around the keyed gearbox output. The matched nominal wheel radius is32.5mm; the two wheel angles are independent."
+      },
+      "before": {
+        "hash": 3115861612,
+        "count": 122
+      },
+      "after": {
+        "hash": 2042668524,
+        "count": 122
+      },
+      "savedState": {
+        "current": 23,
+        "completed": 24,
+        "progress": 1,
+        "playing": false
+      },
+      "at": "2026-12-08T04:06:02.811Z"
+    },
+    {
+      "chapter": "frame",
+      "action": 25,
+      "selected": {
+        "id": "motion-drive-right-washer",
+        "label": "Right wheel retaining washer",
+        "description": "This bored washer seats on the outer hub face and turns with the wheel."
+      },
+      "before": {
+        "hash": 1762497224,
+        "count": 123
+      },
+      "after": {
+        "hash": 709696392,
+        "count": 123
+      },
+      "savedState": {
+        "current": 24,
+        "completed": 25,
+        "progress": 1,
+        "playing": false
+      },
+      "at": "2026-12-08T04:06:05.593Z"
+    },
+    {
+      "chapter": "frame",
+      "action": 26,
+      "selected": {
+        "id": "motion-drive-right-screw",
+        "label": "Right wheel retaining screw",
+        "description": "The recessed screw retains the keyed hub on its shaft. Its shank enters the blind shaft bore through the washer; fine thread flanks and torque are not simulated."
+      },
+      "before": {
+        "hash": 1396924373,
+        "count": 126
+      },
+      "after": {
+        "hash": 476388229,
+        "count": 126
+      },
+      "savedState": {
+        "current": 25,
+        "completed": 26,
+        "progress": 1,
+        "playing": false
+      },
+      "at": "2026-12-08T04:06:08.360Z"
+    },
+    {
+      "chapter": "pad-build",
+      "action": 1,
+      "selected": {
+        "id": "motion-pad-spacers",
+        "label": "Four bored sensor spacers",
+        "description": "Six-millimetre spacers support the underside of the sensor above the card. Their open bores align with the PCB holes and the M2 retaining screws."
+      },
+      "before": {
+        "hash": 3540444559,
+        "count": 5
+      },
+      "after": {
+        "hash": 1653091695,
+        "count": 5
+      },
+      "savedState": {
+        "current": 0,
+        "completed": 1,
+        "progress": 1,
+        "playing": false
+      },
+      "at": "2026-12-08T04:06:12.551Z"
+    },
+    {
+      "chapter": "pad-build",
+      "action": 2,
+      "selected": {
+        "id": "motion-pad-spacers",
+        "label": "Four bored sensor spacers",
+        "description": "Six-millimetre spacers support the underside of the sensor above the card. Their open bores align with the PCB holes and the M2 retaining screws."
+      },
+      "before": {
+        "hash": 555227783,
+        "count": 6
+      },
+      "after": {
+        "hash": 3227573799,
+        "count": 6
+      },
+      "savedState": {
+        "current": 1,
+        "completed": 2,
+        "progress": 1,
+        "playing": false
+      },
+      "at": "2026-12-08T04:06:15.217Z"
+    },
+    {
+      "chapter": "pad-build",
+      "action": 3,
+      "selected": {
+        "id": "motion-pad-spacers",
+        "label": "Four bored sensor spacers",
+        "description": "Six-millimetre spacers support the underside of the sensor above the card. Their open bores align with the PCB holes and the M2 retaining screws."
+      },
+      "before": {
+        "hash": 1533238791,
+        "count": 7
+      },
+      "after": {
+        "hash": 2517205991,
+        "count": 7
+      },
+      "savedState": {
+        "current": 2,
+        "completed": 3,
+        "progress": 1,
+        "playing": false
+      },
+      "at": "2026-12-08T04:06:17.874Z"
+    },
+    {
+      "chapter": "pad-build",
+      "action": 4,
+      "selected": {
+        "id": "motion-pad-spacers",
+        "label": "Four bored sensor spacers",
+        "description": "Six-millimetre spacers support the underside of the sensor above the card. Their open bores align with the PCB holes and the M2 retaining screws."
+      },
+      "before": {
+        "hash": 3050242567,
+        "count": 8
+      },
+      "after": {
+        "hash": 1934714855,
+        "count": 8
+      },
+      "savedState": {
+        "current": 3,
+        "completed": 4,
+        "progress": 1,
+        "playing": false
+      },
+      "at": "2026-12-08T04:06:20.552Z"
+    },
+    {
+      "chapter": "pad-build",
+      "action": 5,
+      "selected": {
+        "id": "motion-pad-imu-pcb",
+        "label": "Adafruit MPU-6050 PCB",
+        "description": "The 25.4 × 17.78 mm board follows the pinned Adafruit STEMMA QT Eagle layout. Its four 2.5 mm mounting holes and twelve header holes are open. Package heights are illustrative; the optional six-pin header is fitted for this build."
+      },
+      "before": {
+        "hash": 1408557732,
+        "count": 177
+      },
+      "after": {
+        "hash": 2181951780,
+        "count": 177
+      },
+      "savedState": {
+        "current": 4,
+        "completed": 5,
+        "progress": 1,
+        "playing": false
+      },
+      "at": "2026-12-08T04:06:23.437Z"
+    },
+    {
+      "chapter": "pad-build",
+      "action": 6,
+      "selected": {
+        "id": "motion-pad-screws",
+        "label": "M2 retaining screws",
+        "description": "Four nominal 14 mm screws pass through the board, six-millimetre spacers and four-millimetre support card. Their shanks extend through separate underside nuts; fine thread flanks and torque are not modeled."
+      },
+      "before": {
+        "hash": 3626875093,
+        "count": 181
+      },
+      "after": {
+        "hash": 3354337365,
+        "count": 181
+      },
+      "savedState": {
+        "current": 5,
+        "completed": 6,
+        "progress": 1,
+        "playing": false
+      },
+      "at": "2026-12-08T04:06:26.138Z"
+    },
+    {
+      "chapter": "pad-build",
+      "action": 7,
+      "selected": {
+        "id": "motion-pad-screws",
+        "label": "M2 retaining screws",
+        "description": "Four nominal 14 mm screws pass through the board, six-millimetre spacers and four-millimetre support card. Their shanks extend through separate underside nuts; fine thread flanks and torque are not modeled."
+      },
+      "before": {
+        "hash": 3603864176,
+        "count": 185
+      },
+      "after": {
+        "hash": 90620272,
+        "count": 185
+      },
+      "savedState": {
+        "current": 6,
+        "completed": 7,
+        "progress": 1,
+        "playing": false
+      },
+      "at": "2026-12-08T04:06:28.796Z"
+    },
+    {
+      "chapter": "pad-build",
+      "action": 8,
+      "selected": {
+        "id": "motion-pad-screws",
+        "label": "M2 retaining screws",
+        "description": "Four nominal 14 mm screws pass through the board, six-millimetre spacers and four-millimetre support card. Their shanks extend through separate underside nuts; fine thread flanks and torque are not modeled."
+      },
+      "before": {
+        "hash": 1323755465,
+        "count": 189
+      },
+      "after": {
+        "hash": 1911706825,
+        "count": 189
+      },
+      "savedState": {
+        "current": 7,
+        "completed": 8,
+        "progress": 1,
+        "playing": false
+      },
+      "at": "2026-12-08T04:06:31.468Z"
+    },
+    {
+      "chapter": "pad-build",
+      "action": 9,
+      "selected": {
+        "id": "motion-pad-screws",
+        "label": "M2 retaining screws",
+        "description": "Four nominal 14 mm screws pass through the board, six-millimetre spacers and four-millimetre support card. Their shanks extend through separate underside nuts; fine thread flanks and torque are not modeled."
+      },
+      "before": {
+        "hash": 556012380,
+        "count": 193
+      },
+      "after": {
+        "hash": 1935300060,
+        "count": 193
+      },
+      "savedState": {
+        "current": 8,
+        "completed": 9,
+        "progress": 1,
+        "playing": false
+      },
+      "at": "2026-12-08T04:06:34.138Z"
+    },
+    {
+      "chapter": "pad-build",
+      "action": 10,
+      "selected": {
+        "id": "motion-pad-nuts",
+        "label": "Four underside M2 retaining nuts",
+        "description": "These hollow hex nuts fit from below against the card underside. They retain the sensor screws without passing their wider bodies through the small board or card holes. Keep the sensor board level while securing it."
+      },
+      "before": {
+        "hash": 1877929964,
+        "count": 194
+      },
+      "after": {
+        "hash": 2876730444,
+        "count": 194
+      },
+      "savedState": {
+        "current": 9,
+        "completed": 10,
+        "progress": 1,
+        "playing": false
+      },
+      "at": "2026-12-08T04:06:36.921Z"
+    },
+    {
+      "chapter": "pad-build",
+      "action": 11,
+      "selected": {
+        "id": "motion-pad-nuts",
+        "label": "Four underside M2 retaining nuts",
+        "description": "These hollow hex nuts fit from below against the card underside. They retain the sensor screws without passing their wider bodies through the small board or card holes. Keep the sensor board level while securing it."
+      },
+      "before": {
+        "hash": 3016672284,
+        "count": 195
+      },
+      "after": {
+        "hash": 3682771516,
+        "count": 195
+      },
+      "savedState": {
+        "current": 10,
+        "completed": 11,
+        "progress": 1,
+        "playing": false
+      },
+      "at": "2026-12-08T04:06:39.579Z"
+    },
+    {
+      "chapter": "pad-build",
+      "action": 12,
+      "selected": {
+        "id": "motion-pad-nuts",
+        "label": "Four underside M2 retaining nuts",
+        "description": "These hollow hex nuts fit from below against the card underside. They retain the sensor screws without passing their wider bodies through the small board or card holes. Keep the sensor board level while securing it."
+      },
+      "before": {
+        "hash": 3535476788,
+        "count": 196
+      },
+      "after": {
+        "hash": 2772606484,
+        "count": 196
+      },
+      "savedState": {
+        "current": 11,
+        "completed": 12,
+        "progress": 1,
+        "playing": false
+      },
+      "at": "2026-12-08T04:06:42.245Z"
+    },
+    {
+      "chapter": "pad-build",
+      "action": 13,
+      "selected": {
+        "id": "motion-pad-nuts",
+        "label": "Four underside M2 retaining nuts",
+        "description": "These hollow hex nuts fit from below against the card underside. They retain the sensor screws without passing their wider bodies through the small board or card holes. Keep the sensor board level while securing it."
+      },
+      "before": {
+        "hash": 3462216828,
+        "count": 197
+      },
+      "after": {
+        "hash": 2760615516,
+        "count": 197
+      },
+      "savedState": {
+        "current": 12,
+        "completed": 13,
+        "progress": 1,
+        "playing": false
+      },
+      "at": "2026-12-08T04:06:44.928Z"
+    },
+    {
+      "chapter": "pad-build",
+      "action": 14,
+      "selected": {
+        "id": "motion-pad-enable",
+        "label": "ENABLE · D2",
+        "description": "Hold Enable to permit a drive or gripper command. D2 uses INPUT_PULLUP; pressing connects it to common GND. Release it during calibration and before changing mode."
+      },
+      "before": {
+        "hash": 3671539548,
+        "count": 208
+      },
+      "after": {
+        "hash": 1215577596,
+        "count": 208
+      },
+      "savedState": {
+        "current": 13,
+        "completed": 14,
+        "progress": 1,
+        "playing": false
+      },
+      "at": "2026-12-08T04:06:47.669Z"
+    },
+    {
+      "chapter": "pad-build",
+      "action": 15,
+      "selected": {
+        "id": "motion-pad-enable-tabs",
+        "label": "ENABLE · D2 · insulating retaining tabs",
+        "description": "Two instructor-prepared insulating tabs bond the switch body sidewalls to the support card. They keep the button in place while its cap is pressed, and leave all four metal terminals exposed. The thin folded shapes are authored kit geometry, not an adhesive-strength rating."
+      },
+      "before": {
+        "hash": 3922517504,
+        "count": 212
+      },
+      "after": {
+        "hash": 4030666752,
+        "count": 212
+      },
+      "savedState": {
+        "current": 14,
+        "completed": 15,
+        "progress": 1,
+        "playing": false
+      },
+      "at": "2026-12-08T04:06:50.422Z"
+    },
+    {
+      "chapter": "pad-build",
+      "action": 16,
+      "selected": {
+        "id": "motion-pad-grip",
+        "label": "GRIP MODE · D3",
+        "description": "Hold Gripper mode to select lift/jaw control on D3. It is a momentary input, not a software toggle. Changing its state while Enable is held stops output until Enable is released."
+      },
+      "before": {
+        "hash": 3866976024,
+        "count": 223
+      },
+      "after": {
+        "hash": 1777063864,
+        "count": 223
+      },
+      "savedState": {
+        "current": 15,
+        "completed": 16,
+        "progress": 1,
+        "playing": false
+      },
+      "at": "2026-12-08T04:06:53.203Z"
+    },
+    {
+      "chapter": "pad-build",
+      "action": 17,
+      "selected": {
+        "id": "motion-pad-grip-tabs",
+        "label": "GRIP MODE · D3 · insulating retaining tabs",
+        "description": "Two instructor-prepared insulating tabs bond the switch body sidewalls to the support card. They keep the button in place while its cap is pressed, and leave all four metal terminals exposed. The thin folded shapes are authored kit geometry, not an adhesive-strength rating."
+      },
+      "before": {
+        "hash": 979674596,
+        "count": 227
+      },
+      "after": {
+        "hash": 762470116,
+        "count": 227
+      },
+      "savedState": {
+        "current": 16,
+        "completed": 17,
+        "progress": 1,
+        "playing": false
+      },
+      "at": "2026-12-08T04:06:55.907Z"
+    },
+    {
+      "chapter": "core-build",
+      "action": 1,
+      "selected": {
+        "id": "motion-lift-base",
+        "label": "Laminated lift base",
+        "description": "Three card layers make a wide foot. The four open mounting holes transfer the lightweight mechanism load to the rover deck. Keep all actuator power off while fitting it."
+      },
+      "before": {
+        "hash": 392856010,
+        "count": 5
+      },
+      "after": {
+        "hash": 4041130490,
+        "count": 5
+      },
+      "savedState": {
+        "current": 0,
+        "completed": 1,
+        "progress": 1,
+        "playing": false
+      },
+      "at": "2026-12-08T04:06:59.602Z"
+    },
+    {
+      "chapter": "core-build",
+      "action": 2,
+      "selected": {
+        "id": "motion-lift-towers",
+        "label": "Fixed card pivot towers",
+        "description": "The two laminated supports hold a common horizontal pivot115mm above the floor. They stay fixed while the two lift links turn. Their open bores clear the shaft and passive pivot."
+      },
+      "before": {
+        "hash": 2029038895,
+        "count": 9
+      },
+      "after": {
+        "hash": 1902740719,
+        "count": 9
+      },
+      "savedState": {
+        "current": 1,
+        "completed": 2,
+        "progress": 1,
+        "playing": false
+      },
+      "at": "2026-12-08T04:07:02.260Z"
+    },
+    {
+      "chapter": "core-build",
+      "action": 3,
+      "selected": {
+        "id": "motion-lift-towers",
+        "label": "Fixed card pivot towers",
+        "description": "The two laminated supports hold a common horizontal pivot115mm above the floor. They stay fixed while the two lift links turn. Their open bores clear the shaft and passive pivot."
+      },
+      "before": {
+        "hash": 884738248,
+        "count": 13
+      },
+      "after": {
+        "hash": 2180875048,
+        "count": 13
+      },
+      "savedState": {
+        "current": 2,
+        "completed": 3,
+        "progress": 1,
+        "playing": false
+      },
+      "at": "2026-12-08T04:07:04.935Z"
+    },
+    {
+      "chapter": "core-build",
+      "action": 4,
+      "selected": {
+        "id": "motion-lift-servo-mounts",
+        "label": "Lift case mounting hardware",
+        "description": "Two bored insulating spacers bridge the micro-servo mounting ears and left pivot tower. Separate screws align with the actual ear, spacer and tower holes."
+      },
+      "before": {
+        "hash": 276851352,
+        "count": 15
+      },
+      "after": {
+        "hash": 1190871640,
+        "count": 15
+      },
+      "savedState": {
+        "current": 3,
+        "completed": 4,
+        "progress": 1,
+        "playing": false
+      },
+      "at": "2026-12-08T04:07:07.617Z"
+    },
+    {
+      "chapter": "core-build",
+      "action": 5,
+      "selected": {
+        "id": "motion-lift-servo-case",
+        "label": "Lift micro-servo case",
+        "description": "The authored SG90-size motor/controller housing stays fixed in its mount. Its separate regulated5V supply is not Uno logic power. D9 requests position; actual shaft response is separate from the sketch request."
+      },
+      "before": {
+        "hash": 1181294808,
+        "count": 28
+      },
+      "after": {
+        "hash": 125447656,
+        "count": 28
+      },
+      "savedState": {
+        "current": 4,
+        "completed": 5,
+        "progress": 1,
+        "playing": false
+      },
+      "at": "2026-12-08T04:07:10.385Z"
+    },
+    {
+      "chapter": "core-build",
+      "action": 6,
+      "selected": {
+        "id": "motion-lift-servo-mounts",
+        "label": "Lift case mounting hardware",
+        "description": "Two bored insulating spacers bridge the micro-servo mounting ears and left pivot tower. Separate screws align with the actual ear, spacer and tower holes."
+      },
+      "before": {
+        "hash": 1187800400,
+        "count": 32
+      },
+      "after": {
+        "hash": 4173172560,
+        "count": 32
+      },
+      "savedState": {
+        "current": 5,
+        "completed": 6,
+        "progress": 1,
+        "playing": false
+      },
+      "at": "2026-12-08T04:07:13.057Z"
+    },
+    {
+      "chapter": "core-build",
+      "action": 7,
+      "selected": {
+        "id": "motion-lift-servo-mounts",
+        "label": "Lift case mounting hardware",
+        "description": "Two bored insulating spacers bridge the micro-servo mounting ears and left pivot tower. Separate screws align with the actual ear, spacer and tower holes."
+      },
+      "before": {
+        "hash": 2938998816,
+        "count": 34
+      },
+      "after": {
+        "hash": 4157217440,
+        "count": 34
+      },
+      "savedState": {
+        "current": 6,
+        "completed": 7,
+        "progress": 1,
+        "playing": false
+      },
+      "at": "2026-12-08T04:07:15.835Z"
+    },
+    {
+      "chapter": "core-build",
+      "action": 8,
+      "selected": {
+        "id": "motion-lift-servo-mounts",
+        "label": "Lift case mounting hardware",
+        "description": "Two bored insulating spacers bridge the micro-servo mounting ears and left pivot tower. Separate screws align with the actual ear, spacer and tower holes."
+      },
+      "before": {
+        "hash": 519714504,
+        "count": 36
+      },
+      "after": {
+        "hash": 3344510536,
+        "count": 36
+      },
+      "savedState": {
+        "current": 7,
+        "completed": 8,
+        "progress": 1,
+        "playing": false
+      },
+      "at": "2026-12-08T04:07:18.567Z"
+    },
+    {
+      "chapter": "core-build",
+      "action": 9,
+      "selected": {
+        "id": "motion-lift-horn",
+        "label": "Lift output horn and attachment",
+        "description": "This 12 mm diameter splined horn and raised centre hub couple the lift servo to the left card link. The centre retaining head seats on the hub and clears the larger link bore; two diagonal bolts clamp the 4.2 mm horn/link stack. Their 0.8 mm low-profile nuts and angled hole pattern clear the fixed gearbox cover screws through the retained lift range. Fit the unloaded horn at the checked70° low position; a110° request places the authored links horizontal. D9 requests position, not measured joint angle."
+      },
+      "before": {
+        "hash": 917991606,
+        "count": 38
+      },
+      "after": {
+        "hash": 2305488438,
+        "count": 38
+      },
+      "savedState": {
+        "current": 8,
+        "completed": 9,
+        "progress": 1,
+        "playing": false
+      },
+      "at": "2026-12-08T04:07:21.317Z"
+    },
+    {
+      "chapter": "core-build",
+      "action": 10,
+      "selected": {
+        "id": "motion-lift-links",
+        "label": "Paired75mm lift links",
+        "description": "The left link couples to the lift servo horn; the right follows the same axis. A rigid front carrier ties them together. Layered card and open pivot holes remain visible."
+      },
+      "before": {
+        "hash": 3576011204,
+        "count": 41
+      },
+      "after": {
+        "hash": 866467732,
+        "count": 41
+      },
+      "savedState": {
+        "current": 9,
+        "completed": 10,
+        "progress": 1,
+        "playing": false
+      },
+      "at": "2026-12-08T04:07:23.982Z"
+    },
+    {
+      "chapter": "core-build",
+      "action": 11,
+      "selected": {
+        "id": "motion-lift-horn",
+        "label": "Lift output horn and attachment",
+        "description": "This 12 mm diameter splined horn and raised centre hub couple the lift servo to the left card link. The centre retaining head seats on the hub and clears the larger link bore; two diagonal bolts clamp the 4.2 mm horn/link stack. Their 0.8 mm low-profile nuts and angled hole pattern clear the fixed gearbox cover screws through the retained lift range. Fit the unloaded horn at the checked70° low position; a110° request places the authored links horizontal. D9 requests position, not measured joint angle."
+      },
+      "before": {
+        "hash": 1440953204,
+        "count": 45
+      },
+      "after": {
+        "hash": 1015768564,
+        "count": 45
+      },
+      "savedState": {
+        "current": 10,
+        "completed": 11,
+        "progress": 1,
+        "playing": false
+      },
+      "at": "2026-12-08T04:07:26.649Z"
+    },
+    {
+      "chapter": "core-build",
+      "action": 12,
+      "selected": {
+        "id": "motion-lift-horn",
+        "label": "Lift output horn and attachment",
+        "description": "This 12 mm diameter splined horn and raised centre hub couple the lift servo to the left card link. The centre retaining head seats on the hub and clears the larger link bore; two diagonal bolts clamp the 4.2 mm horn/link stack. Their 0.8 mm low-profile nuts and angled hole pattern clear the fixed gearbox cover screws through the retained lift range. Fit the unloaded horn at the checked70° low position; a110° request places the authored links horizontal. D9 requests position, not measured joint angle."
+      },
+      "before": {
+        "hash": 1948678312,
+        "count": 47
+      },
+      "after": {
+        "hash": 1143142952,
+        "count": 47
+      },
+      "savedState": {
+        "current": 11,
+        "completed": 12,
+        "progress": 1,
+        "playing": false
+      },
+      "at": "2026-12-08T04:07:29.318Z"
+    },
+    {
+      "chapter": "core-build",
+      "action": 13,
+      "selected": {
+        "id": "motion-lift-horn",
+        "label": "Lift output horn and attachment",
+        "description": "This 12 mm diameter splined horn and raised centre hub couple the lift servo to the left card link. The centre retaining head seats on the hub and clears the larger link bore; two diagonal bolts clamp the 4.2 mm horn/link stack. Their 0.8 mm low-profile nuts and angled hole pattern clear the fixed gearbox cover screws through the retained lift range. Fit the unloaded horn at the checked70° low position; a110° request places the authored links horizontal. D9 requests position, not measured joint angle."
+      },
+      "before": {
+        "hash": 1342888264,
+        "count": 49
+      },
+      "after": {
+        "hash": 3028623688,
+        "count": 49
+      },
+      "savedState": {
+        "current": 12,
+        "completed": 13,
+        "progress": 1,
+        "playing": false
+      },
+      "at": "2026-12-08T04:07:31.983Z"
+    },
+    {
+      "chapter": "core-build",
+      "action": 14,
+      "selected": {
+        "id": "motion-lift-links",
+        "label": "Paired75mm lift links",
+        "description": "The left link couples to the lift servo horn; the right follows the same axis. A rigid front carrier ties them together. Layered card and open pivot holes remain visible."
+      },
+      "before": {
+        "hash": 3028623688,
+        "count": 49
+      },
+      "after": {
+        "hash": 534813736,
+        "count": 49
+      },
+      "savedState": {
+        "current": 13,
+        "completed": 14,
+        "progress": 1,
+        "playing": false
+      },
+      "at": "2026-12-08T04:07:34.641Z"
+    },
+    {
+      "chapter": "core-build",
+      "action": 15,
+      "selected": {
+        "id": "motion-lift-horn",
+        "label": "Lift output horn and attachment",
+        "description": "This 12 mm diameter splined horn and raised centre hub couple the lift servo to the left card link. The centre retaining head seats on the hub and clears the larger link bore; two diagonal bolts clamp the 4.2 mm horn/link stack. Their 0.8 mm low-profile nuts and angled hole pattern clear the fixed gearbox cover screws through the retained lift range. Fit the unloaded horn at the checked70° low position; a110° request places the authored links horizontal. D9 requests position, not measured joint angle."
+      },
+      "before": {
+        "hash": 2836649742,
+        "count": 51
+      },
+      "after": {
+        "hash": 3666954286,
+        "count": 51
+      },
+      "savedState": {
+        "current": 14,
+        "completed": 15,
+        "progress": 1,
+        "playing": false
+      },
+      "at": "2026-12-08T04:07:37.295Z"
+    },
+    {
+      "chapter": "core-build",
+      "action": 16,
+      "selected": {
+        "id": "motion-lift-links",
+        "label": "Paired75mm lift links",
+        "description": "The left link couples to the lift servo horn; the right follows the same axis. A rigid front carrier ties them together. Layered card and open pivot holes remain visible."
+      },
+      "before": {
+        "hash": 1870439555,
+        "count": 54
+      },
+      "after": {
+        "hash": 3283373635,
+        "count": 54
+      },
+      "savedState": {
+        "current": 15,
+        "completed": 16,
+        "progress": 1,
+        "playing": false
+      },
+      "at": "2026-12-08T04:07:39.941Z"
+    },
+    {
+      "chapter": "core-build",
+      "action": 17,
+      "selected": {
+        "id": "motion-lift-pivot",
+        "label": "Passive lift pivot and retention",
+        "description": "The right-side pin passes through the link and fixed tower. The head and retaining washer keep it in the bore while leaving the link free to turn. The opposite side is driven by the servo spline."
+      },
+      "before": {
+        "hash": 3057910404,
+        "count": 56
+      },
+      "after": {
+        "hash": 1387382276,
+        "count": 56
+      },
+      "savedState": {
+        "current": 16,
+        "completed": 17,
+        "progress": 1,
+        "playing": false
+      },
+      "at": "2026-12-08T04:07:42.617Z"
+    },
+    {
+      "chapter": "core-build",
+      "action": 18,
+      "selected": {
+        "id": "motion-lift-pivot",
+        "label": "Passive lift pivot and retention",
+        "description": "The right-side pin passes through the link and fixed tower. The head and retaining washer keep it in the bore while leaving the link free to turn. The opposite side is driven by the servo spline."
+      },
+      "before": {
+        "hash": 1035965421,
+        "count": 57
+      },
+      "after": {
+        "hash": 3287625645,
+        "count": 57
+      },
+      "savedState": {
+        "current": 17,
+        "completed": 18,
+        "progress": 1,
+        "playing": false
+      },
+      "at": "2026-12-08T04:07:45.280Z"
+    },
+    {
+      "chapter": "core-build",
+      "action": 19,
+      "selected": {
+        "id": "motion-lift-pivot",
+        "label": "Passive lift pivot and retention",
+        "description": "The right-side pin passes through the link and fixed tower. The head and retaining washer keep it in the bore while leaving the link free to turn. The opposite side is driven by the servo spline."
+      },
+      "before": {
+        "hash": 3521840723,
+        "count": 58
+      },
+      "after": {
+        "hash": 1535868819,
+        "count": 58
+      },
+      "savedState": {
+        "current": 18,
+        "completed": 19,
+        "progress": 1,
+        "playing": false
+      },
+      "at": "2026-12-08T04:07:47.950Z"
+    },
+    {
+      "chapter": "core-build",
+      "action": 20,
+      "selected": {
+        "id": "motion-grip-palm",
+        "label": "Moving gripper carrier",
+        "description": "This laminated plate joins both lift links and carries the second micro-servo. Its actual opening clears the servo gearbox, and its mounting bores align with the servo ears. It tilts with this single-pivot lift."
+      },
+      "before": {
+        "hash": 1009516827,
+        "count": 67
+      },
+      "after": {
+        "hash": 2859431435,
+        "count": 67
+      },
+      "savedState": {
+        "current": 19,
+        "completed": 20,
+        "progress": 1,
+        "playing": false
+      },
+      "at": "2026-12-08T04:07:50.700Z"
+    },
+    {
+      "chapter": "core-build",
+      "action": 21,
+      "selected": {
+        "id": "motion-grip-carrier-fasteners",
+        "label": "Four link-to-carrier retaining pins",
+        "description": "Two fasteners on each side align the actual link and carrier-tab holes10mm apart. These two-point attachments keep the carrier rigidly aligned with the lift links instead of inventing a level parallelogram."
+      },
+      "before": {
+        "hash": 935606467,
+        "count": 75
+      },
+      "after": {
+        "hash": 2020667203,
+        "count": 75
+      },
+      "savedState": {
+        "current": 20,
+        "completed": 21,
+        "progress": 1,
+        "playing": false
+      },
+      "at": "2026-12-08T04:07:53.434Z"
+    },
+    {
+      "chapter": "core-build",
+      "action": 22,
+      "selected": {
+        "id": "motion-grip-carrier-fasteners",
+        "label": "Four link-to-carrier retaining pins",
+        "description": "Two fasteners on each side align the actual link and carrier-tab holes10mm apart. These two-point attachments keep the carrier rigidly aligned with the lift links instead of inventing a level parallelogram."
+      },
+      "before": {
+        "hash": 1619628287,
+        "count": 79
+      },
+      "after": {
+        "hash": 4033061375,
+        "count": 79
+      },
+      "savedState": {
+        "current": 21,
+        "completed": 22,
+        "progress": 1,
+        "playing": false
+      },
+      "at": "2026-12-08T04:07:56.099Z"
+    },
+    {
+      "chapter": "core-build",
+      "action": 23,
+      "selected": {
+        "id": "motion-grip-carrier-fasteners",
+        "label": "Four link-to-carrier retaining pins",
+        "description": "Two fasteners on each side align the actual link and carrier-tab holes10mm apart. These two-point attachments keep the carrier rigidly aligned with the lift links instead of inventing a level parallelogram."
+      },
+      "before": {
+        "hash": 1889258771,
+        "count": 83
+      },
+      "after": {
+        "hash": 3456271891,
+        "count": 83
+      },
+      "savedState": {
+        "current": 22,
+        "completed": 23,
+        "progress": 1,
+        "playing": false
+      },
+      "at": "2026-12-08T04:07:58.769Z"
+    },
+    {
+      "chapter": "core-build",
+      "action": 24,
+      "selected": {
+        "id": "motion-jaw-servo-case",
+        "label": "Jaw micro-servo case",
+        "description": "The authored SG90-size motor/controller housing stays fixed in its mount. Its separate regulated5V supply is not Uno logic power. D10 requests position; actual shaft response is separate from the sketch request."
+      },
+      "before": {
+        "hash": 1735197539,
+        "count": 96
+      },
+      "after": {
+        "hash": 79864770,
+        "count": 96
+      },
+      "savedState": {
+        "current": 23,
+        "completed": 24,
+        "progress": 1,
+        "playing": false
+      },
+      "at": "2026-12-08T04:08:01.428Z"
+    },
+    {
+      "chapter": "core-build",
+      "action": 25,
+      "selected": {
+        "id": "motion-jaw-servo-mounts",
+        "label": "Jaw case mounting hardware",
+        "description": "Two mounting screws pass through the actual servo-ear and carrier holes. They retain the stationary case independently of the rotating reel."
+      },
+      "before": {
+        "hash": 1816238306,
+        "count": 100
+      },
+      "after": {
+        "hash": 3691394418,
+        "count": 100
+      },
+      "savedState": {
+        "current": 24,
+        "completed": 25,
+        "progress": 1,
+        "playing": false
+      },
+      "at": "2026-12-08T04:08:04.168Z"
+    },
+    {
+      "chapter": "core-build",
+      "action": 26,
+      "selected": {
+        "id": "motion-jaw-servo-mounts",
+        "label": "Jaw case mounting hardware",
+        "description": "Two mounting screws pass through the actual servo-ear and carrier holes. They retain the stationary case independently of the rotating reel."
+      },
+      "before": {
+        "hash": 4016731726,
+        "count": 102
+      },
+      "after": {
+        "hash": 311414714,
+        "count": 102
+      },
+      "savedState": {
+        "current": 25,
+        "completed": 26,
+        "progress": 1,
+        "playing": false
+      },
+      "at": "2026-12-08T04:08:06.835Z"
+    },
+    {
+      "chapter": "core-build",
+      "action": 27,
+      "selected": {
+        "id": "motion-jaw-servo-mounts",
+        "label": "Jaw case mounting hardware",
+        "description": "Two mounting screws pass through the actual servo-ear and carrier holes. They retain the stationary case independently of the rotating reel."
+      },
+      "before": {
+        "hash": 104790738,
+        "count": 104
+      },
+      "after": {
+        "hash": 1653731594,
+        "count": 104
+      },
+      "savedState": {
+        "current": 26,
+        "completed": 27,
+        "progress": 1,
+        "playing": false
+      },
+      "at": "2026-12-08T04:08:09.500Z"
+    },
+    {
+      "chapter": "core-build",
+      "action": 28,
+      "selected": {
+        "id": "motion-grip-finger-left",
+        "label": "Left layered card finger",
+        "description": "This50mm finger pivots inward when its tendon branch is wound. The forward eyelet moves toward the fixed guide. Its opposite finger mirrors this rotation; neither is teleported toward the payload."
+      },
+      "before": {
+        "hash": 4041689919,
+        "count": 109
+      },
+      "after": {
+        "hash": 1760170762,
+        "count": 109
+      },
+      "savedState": {
+        "current": 27,
+        "completed": 28,
+        "progress": 1,
+        "playing": false
+      },
+      "at": "2026-12-08T04:08:12.250Z"
+    },
+    {
+      "chapter": "core-build",
+      "action": 29,
+      "selected": {
+        "id": "motion-grip-pad-left",
+        "label": "Left soft foam contact pad",
+        "description": "The soft face is attached to the inner side of the finger. The real model geometry defines its position. Picking later requires aligned opposing contact; a Close command by itself is not a capture."
+      },
+      "before": {
+        "hash": 1399818051,
+        "count": 110
+      },
+      "after": {
+        "hash": 526512995,
+        "count": 110
+      },
+      "savedState": {
+        "current": 28,
+        "completed": 29,
+        "progress": 1,
+        "playing": false
+      },
+      "at": "2026-12-08T04:08:14.911Z"
+    },
+    {
+      "chapter": "core-build",
+      "action": 30,
+      "selected": {
+        "id": "motion-grip-finger-right",
+        "label": "Right layered card finger",
+        "description": "This50mm finger pivots inward when its tendon branch is wound. The forward eyelet moves toward the fixed guide. Its opposite finger mirrors this rotation; neither is teleported toward the payload."
+      },
+      "before": {
+        "hash": 3855394034,
+        "count": 115
+      },
+      "after": {
+        "hash": 1430935598,
+        "count": 115
+      },
+      "savedState": {
+        "current": 29,
+        "completed": 30,
+        "progress": 1,
+        "playing": false
+      },
+      "at": "2026-12-08T04:08:17.559Z"
+    },
+    {
+      "chapter": "core-build",
+      "action": 31,
+      "selected": {
+        "id": "motion-grip-pad-right",
+        "label": "Right soft foam contact pad",
+        "description": "The soft face is attached to the inner side of the finger. The real model geometry defines its position. Picking later requires aligned opposing contact; a Close command by itself is not a capture."
+      },
+      "before": {
+        "hash": 3086203839,
+        "count": 116
+      },
+      "after": {
+        "hash": 2018105183,
+        "count": 116
+      },
+      "savedState": {
+        "current": 30,
+        "completed": 31,
+        "progress": 1,
+        "playing": false
+      },
+      "at": "2026-12-08T04:08:20.302Z"
+    },
+    {
+      "chapter": "core-build",
+      "action": 32,
+      "selected": {
+        "id": "motion-grip-pivots",
+        "label": "Two jaw pivot pins",
+        "description": "Separate vertical pins retain the two moving fingers above the carrier. Each finger turns around its own bore instead of sliding through the block."
+      },
+      "before": {
+        "hash": 1672224291,
+        "count": 120
+      },
+      "after": {
+        "hash": 2131854735,
+        "count": 120
+      },
+      "savedState": {
+        "current": 31,
+        "completed": 32,
+        "progress": 1,
+        "playing": false
+      },
+      "at": "2026-12-08T04:08:23.050Z"
+    },
+    {
+      "chapter": "core-build",
+      "action": 33,
+      "selected": {
+        "id": "motion-grip-pivots",
+        "label": "Two jaw pivot pins",
+        "description": "Separate vertical pins retain the two moving fingers above the carrier. Each finger turns around its own bore instead of sliding through the block."
+      },
+      "before": {
+        "hash": 3714588467,
+        "count": 122
+      },
+      "after": {
+        "hash": 94469711,
+        "count": 122
+      },
+      "savedState": {
+        "current": 32,
+        "completed": 33,
+        "progress": 1,
+        "playing": false
+      },
+      "at": "2026-12-08T04:08:25.718Z"
+    },
+    {
+      "chapter": "core-build",
+      "action": 34,
+      "selected": {
+        "id": "motion-grip-pivots",
+        "label": "Two jaw pivot pins",
+        "description": "Separate vertical pins retain the two moving fingers above the carrier. Each finger turns around its own bore instead of sliding through the block."
+      },
+      "before": {
+        "hash": 1152017835,
+        "count": 124
+      },
+      "after": {
+        "hash": 1562109207,
+        "count": 124
+      },
+      "savedState": {
+        "current": 33,
+        "completed": 34,
+        "progress": 1,
+        "playing": false
+      },
+      "at": "2026-12-08T04:08:28.376Z"
+    },
+    {
+      "chapter": "core-build",
+      "action": 35,
+      "selected": {
+        "id": "motion-grip-reel",
+        "label": "Two-groove tendon reel",
+        "description": "The jaw servo winds two separate equal-radius grooves. Its wide centre-screw head bears on the reel top and the shaft engages the servo bore, without an external nut inside the gearbox. From70° to110°, each6mm-radius groove takes up4.19mm of cable. The changing eyelet-to-guide length determines the two jaw angles."
+      },
+      "before": {
+        "hash": 80615359,
+        "count": 128
+      },
+      "after": {
+        "hash": 709901375,
+        "count": 128
+      },
+      "savedState": {
+        "current": 34,
+        "completed": 35,
+        "progress": 1,
+        "playing": false
+      },
+      "at": "2026-12-08T04:08:31.024Z"
+    },
+    {
+      "chapter": "core-build",
+      "action": 36,
+      "selected": {
+        "id": "motion-grip-reel",
+        "label": "Two-groove tendon reel",
+        "description": "The jaw servo winds two separate equal-radius grooves. Its wide centre-screw head bears on the reel top and the shaft engages the servo bore, without an external nut inside the gearbox. From70° to110°, each6mm-radius groove takes up4.19mm of cable. The changing eyelet-to-guide length determines the two jaw angles."
+      },
+      "before": {
+        "hash": 708030887,
+        "count": 130
+      },
+      "after": {
+        "hash": 2697012611,
+        "count": 130
+      },
+      "savedState": {
+        "current": 35,
+        "completed": 36,
+        "progress": 1,
+        "playing": false
+      },
+      "at": "2026-12-08T04:08:33.703Z"
+    },
+    {
+      "chapter": "routing",
+      "action": 1,
+      "selected": {
+        "id": "motion-grip-guides",
+        "label": "Fixed tendon guide eyes",
+        "description": "The two guide eyes sit on the carrier ahead of the reel. Each branch approaches its groove tangentially. The 9.2 mm and 12.7 mm guide heights keep the two cables and adjacent guide rings separate."
+      },
+      "before": {
+        "hash": 2679974544,
+        "count": 132
+      },
+      "after": {
+        "hash": 370704816,
+        "count": 132
+      },
+      "savedState": {
+        "current": 0,
+        "completed": 1,
+        "progress": 1,
+        "playing": false
+      },
+      "at": "2026-12-08T04:08:37.358Z"
+    },
+    {
+      "chapter": "routing",
+      "action": 2,
+      "selected": {
+        "id": "motion-grip-guides",
+        "label": "Fixed tendon guide eyes",
+        "description": "The two guide eyes sit on the carrier ahead of the reel. Each branch approaches its groove tangentially. The 9.2 mm and 12.7 mm guide heights keep the two cables and adjacent guide rings separate."
+      },
+      "before": {
+        "hash": 139771759,
+        "count": 134
+      },
+      "after": {
+        "hash": 1374203142,
+        "count": 134
+      },
+      "savedState": {
+        "current": 1,
+        "completed": 2,
+        "progress": 1,
+        "playing": false
+      },
+      "at": "2026-12-08T04:08:40.036Z"
+    },
+    {
+      "chapter": "routing",
+      "action": 3,
+      "selected": {
+        "id": "motion-grip-guides",
+        "label": "Fixed tendon guide eyes",
+        "description": "The two guide eyes sit on the carrier ahead of the reel. Each branch approaches its groove tangentially. The 9.2 mm and 12.7 mm guide heights keep the two cables and adjacent guide rings separate."
+      },
+      "before": {
+        "hash": 3809927886,
+        "count": 137
+      },
+      "after": {
+        "hash": 1834043213,
+        "count": 137
+      },
+      "savedState": {
+        "current": 2,
+        "completed": 3,
+        "progress": 1,
+        "playing": false
+      },
+      "at": "2026-12-08T04:08:42.784Z"
+    },
+    {
+      "chapter": "routing",
+      "action": 4,
+      "selected": {
+        "id": "motion-grip-tendon-left",
+        "label": "Left closing tendon",
+        "description": "This branch runs from the finger eyelet through its fixed guide to its own reel groove. Its split stops bear against the finger eyelet and a keyhole pocket in the reel. Shortening the free span is balanced by cable winding onto the reel; the companion branch moves the opposite finger."
+      },
+      "before": {
+        "hash": 3262895459,
+        "count": 139
+      },
+      "after": {
+        "hash": 845856953,
+        "count": 138
+      },
+      "savedState": {
+        "current": 3,
+        "completed": 4,
+        "progress": 1,
+        "playing": false
+      },
+      "at": "2026-12-08T04:08:45.468Z"
+    },
+    {
+      "chapter": "routing",
+      "action": 5,
+      "selected": {
+        "id": "motion-grip-tendon-left",
+        "label": "Left closing tendon",
+        "description": "This branch runs from the finger eyelet through its fixed guide to its own reel groove. Its split stops bear against the finger eyelet and a keyhole pocket in the reel. Shortening the free span is balanced by cable winding onto the reel; the companion branch moves the opposite finger."
+      },
+      "before": {
+        "hash": 3805144585,
+        "count": 139
+      },
+      "after": {
+        "hash": 2700001641,
+        "count": 139
+      },
+      "savedState": {
+        "current": 4,
+        "completed": 5,
+        "progress": 1,
+        "playing": false
+      },
+      "at": "2026-12-08T04:08:48.136Z"
+    },
+    {
+      "chapter": "routing",
+      "action": 6,
+      "selected": {
+        "id": "motion-grip-tendon-left",
+        "label": "Left closing tendon",
+        "description": "This branch runs from the finger eyelet through its fixed guide to its own reel groove. Its split stops bear against the finger eyelet and a keyhole pocket in the reel. Shortening the free span is balanced by cable winding onto the reel; the companion branch moves the opposite finger."
+      },
+      "before": {
+        "hash": 2719015816,
+        "count": 140
+      },
+      "after": {
+        "hash": 2842929479,
+        "count": 140
+      },
+      "savedState": {
+        "current": 5,
+        "completed": 6,
+        "progress": 1,
+        "playing": false
+      },
+      "at": "2026-12-08T04:08:50.793Z"
+    },
+    {
+      "chapter": "routing",
+      "action": 7,
+      "selected": {
+        "id": "motion-grip-tendon-right",
+        "label": "Right closing tendon",
+        "description": "This branch runs from the finger eyelet through its fixed guide to its own reel groove. Its split stops bear against the finger eyelet and a keyhole pocket in the reel. Shortening the free span is balanced by cable winding onto the reel; the companion branch moves the opposite finger."
+      },
+      "before": {
+        "hash": 1960791959,
+        "count": 142
+      },
+      "after": {
+        "hash": 2130952572,
+        "count": 141
+      },
+      "savedState": {
+        "current": 6,
+        "completed": 7,
+        "progress": 1,
+        "playing": false
+      },
+      "at": "2026-12-08T04:08:53.464Z"
+    },
+    {
+      "chapter": "routing",
+      "action": 8,
+      "selected": {
+        "id": "motion-grip-tendon-right",
+        "label": "Right closing tendon",
+        "description": "This branch runs from the finger eyelet through its fixed guide to its own reel groove. Its split stops bear against the finger eyelet and a keyhole pocket in the reel. Shortening the free span is balanced by cable winding onto the reel; the companion branch moves the opposite finger."
+      },
+      "before": {
+        "hash": 1176270230,
+        "count": 142
+      },
+      "after": {
+        "hash": 1037404918,
+        "count": 142
+      },
+      "savedState": {
+        "current": 7,
+        "completed": 8,
+        "progress": 1,
+        "playing": false
+      },
+      "at": "2026-12-08T04:08:56.125Z"
+    },
+    {
+      "chapter": "routing",
+      "action": 9,
+      "selected": {
+        "id": "motion-grip-tendon-right",
+        "label": "Right closing tendon",
+        "description": "This branch runs from the finger eyelet through its fixed guide to its own reel groove. Its split stops bear against the finger eyelet and a keyhole pocket in the reel. Shortening the free span is balanced by cable winding onto the reel; the companion branch moves the opposite finger."
+      },
+      "before": {
+        "hash": 3669144719,
+        "count": 143
+      },
+      "after": {
+        "hash": 1649209723,
+        "count": 143
+      },
+      "savedState": {
+        "current": 8,
+        "completed": 9,
+        "progress": 1,
+        "playing": false
+      },
+      "at": "2026-12-08T04:08:58.804Z"
+    },
+    {
+      "chapter": "routing",
+      "action": 10,
+      "selected": {
+        "id": "motion-grip-return",
+        "label": "Elastic jaw return",
+        "description": "An elastic return on each jaw loops around two capped round anchor posts. The band biases the finger open when the reel pays out the tendon. The authored model illustrates the mechanism; it does not claim measured spring stiffness, servo torque or friction."
+      },
+      "before": {
+        "hash": 3662188525,
+        "count": 149
+      },
+      "after": {
+        "hash": 2999931938,
+        "count": 149
+      },
+      "savedState": {
+        "current": 9,
+        "completed": 10,
+        "progress": 1,
+        "playing": false
+      },
+      "at": "2026-12-08T04:09:01.484Z"
+    },
+    {
+      "chapter": "routing",
+      "action": 11,
+      "selected": {
+        "id": "motion-grip-return",
+        "label": "Elastic jaw return",
+        "description": "An elastic return on each jaw loops around two capped round anchor posts. The band biases the finger open when the reel pays out the tendon. The authored model illustrates the mechanism; it does not claim measured spring stiffness, servo torque or friction."
+      },
+      "before": {
+        "hash": 3965914272,
+        "count": 150
+      },
+      "after": {
+        "hash": 3114117130,
+        "count": 150
+      },
+      "savedState": {
+        "current": 10,
+        "completed": 11,
+        "progress": 1,
+        "playing": false
+      },
+      "at": "2026-12-08T04:09:04.152Z"
+    },
+    {
+      "chapter": "routing",
+      "action": 12,
+      "selected": {
+        "id": "motion-grip-return",
+        "label": "Elastic jaw return",
+        "description": "An elastic return on each jaw loops around two capped round anchor posts. The band biases the finger open when the reel pays out the tendon. The authored model illustrates the mechanism; it does not claim measured spring stiffness, servo torque or friction."
+      },
+      "before": {
+        "hash": 2739650188,
+        "count": 156
+      },
+      "after": {
+        "hash": 168144071,
+        "count": 156
+      },
+      "savedState": {
+        "current": 11,
+        "completed": 12,
+        "progress": 1,
+        "playing": false
+      },
+      "at": "2026-12-08T04:09:06.813Z"
+    },
+    {
+      "chapter": "routing",
+      "action": 13,
+      "selected": {
+        "id": "motion-grip-return",
+        "label": "Elastic jaw return",
+        "description": "An elastic return on each jaw loops around two capped round anchor posts. The band biases the finger open when the reel pays out the tendon. The authored model illustrates the mechanism; it does not claim measured spring stiffness, servo torque or friction."
+      },
+      "before": {
+        "hash": 3612717161,
+        "count": 157
+      },
+      "after": {
+        "hash": 729649217,
+        "count": 157
+      },
+      "savedState": {
+        "current": 12,
+        "completed": 13,
+        "progress": 1,
+        "playing": false
+      },
+      "at": "2026-12-08T04:09:09.486Z"
+    },
+    {
+      "chapter": "source-prep",
+      "action": 1,
+      "selected": {
+        "id": "motion-wheel-battery-holder",
+        "label": "Four-AA wheel battery holder",
+        "description": "Four separate cell bays hold the alkaline cells in alternating directions. Series contacts add their nominal voltages to about 6 V. This source feeds motor-driver VM, never Uno 5V or servo V+."
+      },
+      "before": {
+        "hash": 1914419141,
+        "count": 65
+      },
+      "after": {
+        "hash": 2961243141,
+        "count": 65
+      },
+      "savedState": {
+        "current": 0,
+        "completed": 1,
+        "progress": 1,
+        "playing": false
+      },
+      "at": "2026-12-08T04:09:13.270Z"
+    },
+    {
+      "chapter": "source-prep",
+      "action": 2,
+      "selected": {
+        "id": "motion-wheel-cell-0",
+        "label": "AA alkaline cell 1",
+        "description": "A nominal 1.5 V alkaline AA cell. Its raised button is positive; its flat end is negative. Follow the alternating bay polarity. Four cells in series provide nominal 6 V; actual voltage falls under load and as cells discharge."
+      },
+      "before": {
+        "hash": 4216087947,
+        "count": 69
+      },
+      "after": {
+        "hash": 1943994763,
+        "count": 69
+      },
+      "savedState": {
+        "current": 1,
+        "completed": 2,
+        "progress": 1,
+        "playing": false
+      },
+      "at": "2026-12-08T04:09:15.944Z"
+    },
+    {
+      "chapter": "source-prep",
+      "action": 3,
+      "selected": {
+        "id": "motion-wheel-cell-1",
+        "label": "AA alkaline cell 2",
+        "description": "A nominal 1.5 V alkaline AA cell. Its raised button is positive; its flat end is negative. Follow the alternating bay polarity. Four cells in series provide nominal 6 V; actual voltage falls under load and as cells discharge."
+      },
+      "before": {
+        "hash": 3468659441,
+        "count": 73
+      },
+      "after": {
+        "hash": 3096045297,
+        "count": 73
+      },
+      "savedState": {
+        "current": 2,
+        "completed": 3,
+        "progress": 1,
+        "playing": false
+      },
+      "at": "2026-12-08T04:09:18.594Z"
+    },
+    {
+      "chapter": "source-prep",
+      "action": 4,
+      "selected": {
+        "id": "motion-wheel-cell-2",
+        "label": "AA alkaline cell 3",
+        "description": "A nominal 1.5 V alkaline AA cell. Its raised button is positive; its flat end is negative. Follow the alternating bay polarity. Four cells in series provide nominal 6 V; actual voltage falls under load and as cells discharge."
+      },
+      "before": {
+        "hash": 2372234463,
+        "count": 77
+      },
+      "after": {
+        "hash": 1981878495,
+        "count": 77
+      },
+      "savedState": {
+        "current": 3,
+        "completed": 4,
+        "progress": 1,
+        "playing": false
+      },
+      "at": "2026-12-08T04:09:21.260Z"
+    },
+    {
+      "chapter": "source-prep",
+      "action": 5,
+      "selected": {
+        "id": "motion-wheel-cell-3",
+        "label": "AA alkaline cell 4",
+        "description": "A nominal 1.5 V alkaline AA cell. Its raised button is positive; its flat end is negative. Follow the alternating bay polarity. Four cells in series provide nominal 6 V; actual voltage falls under load and as cells discharge."
+      },
+      "before": {
+        "hash": 3862381597,
+        "count": 81
+      },
+      "after": {
+        "hash": 2319996957,
+        "count": 81
+      },
+      "savedState": {
+        "current": 4,
+        "completed": 5,
+        "progress": 1,
+        "playing": false
+      },
+      "at": "2026-12-08T04:09:23.915Z"
+    },
+    {
+      "chapter": "source-prep",
+      "action": 6,
+      "selected": {
+        "id": "motion-servo-supply-case",
+        "label": "Separate regulated5V servo source",
+        "description": "This authored portable enclosure represents a regulated5V source sized for both micro-servos. It feeds the servo power harness, not Uno5V or driver VM. Its internal energy source/regulator are not exposed and its geometry is not a product rating."
+      },
+      "before": {
+        "hash": 4127856392,
+        "count": 100
+      },
+      "after": {
+        "hash": 702661528,
+        "count": 100
+      },
+      "savedState": {
+        "current": 5,
+        "completed": 6,
+        "progress": 1,
+        "playing": false
+      },
+      "at": "2026-12-08T04:09:26.559Z"
+    },
+    {
+      "chapter": "source-prep",
+      "action": 7,
+      "selected": {
+        "id": "motion-usb-bank-case",
+        "label": "5 V USB logic power bank",
+        "description": "This separate portable source powers the Uno through its USB-B socket. It does not feed wheel VM or servo V+. The protected energy source stays inside this teaching enclosure."
+      },
+      "before": {
+        "hash": 32127541,
+        "count": 133
+      },
+      "after": {
+        "hash": 39207941,
+        "count": 133
+      },
+      "savedState": {
+        "current": 6,
+        "completed": 7,
+        "progress": 1,
+        "playing": false
+      },
+      "at": "2026-12-08T04:09:29.236Z"
+    },
+    {
+      "chapter": "mounting",
+      "action": 1,
+      "selected": {
+        "id": "motion-uno-standoffs",
+        "label": "Uno bored insulating supports",
+        "description": "Each5.2mm spacer seats on the deck and meets the actual PCB underside. Its through-bore aligns with a real board mounting hole."
+      },
+      "before": {
+        "hash": 1426497425,
+        "count": 130
+      },
+      "after": {
+        "hash": 3527376113,
+        "count": 130
+      },
+      "savedState": {
+        "current": 0,
+        "completed": 1,
+        "progress": 1,
+        "playing": false
+      },
+      "at": "2026-12-08T04:09:38.176Z"
+    },
+    {
+      "chapter": "mounting",
+      "action": 2,
+      "selected": {
+        "id": "motion-uno-pcb",
+        "label": "Uno R3 board",
+        "description": "Runs the retained motion_pick_place.ino. Source-layout copper, holes and headers match the retained Arduino drawing."
+      },
+      "before": {
+        "hash": 3949052126,
+        "count": 554
+      },
+      "after": {
+        "hash": 1189915038,
+        "count": 554
+      },
+      "savedState": {
+        "current": 1,
+        "completed": 2,
+        "progress": 1,
+        "playing": false
+      },
+      "at": "2026-12-08T04:09:42.228Z"
+    },
+    {
+      "chapter": "mounting",
+      "action": 3,
+      "selected": {
+        "id": "motion-uno-fasteners",
+        "label": "Uno mounting screws, washers and nuts",
+        "description": "Separate M2 shafts pass through the actual PCB, spacer and deck bores. Open washers and hollow nuts seat against the stack; they do not plug the PCB holes with a solid support."
+      },
+      "before": {
+        "hash": 4264853762,
+        "count": 566
+      },
+      "after": {
+        "hash": 4123470210,
+        "count": 566
+      },
+      "savedState": {
+        "current": 2,
+        "completed": 3,
+        "progress": 1,
+        "playing": false
+      },
+      "at": "2026-12-08T04:09:46.595Z"
+    },
+    {
+      "chapter": "mounting",
+      "action": 4,
+      "selected": {
+        "id": "motion-uno-fasteners",
+        "label": "Uno mounting screws, washers and nuts",
+        "description": "Separate M2 shafts pass through the actual PCB, spacer and deck bores. Open washers and hollow nuts seat against the stack; they do not plug the PCB holes with a solid support."
+      },
+      "before": {
+        "hash": 3085473766,
+        "count": 570
+      },
+      "after": {
+        "hash": 3410248998,
+        "count": 570
+      },
+      "savedState": {
+        "current": 3,
+        "completed": 4,
+        "progress": 1,
+        "playing": false
+      },
+      "at": "2026-12-08T04:09:50.625Z"
+    },
+    {
+      "chapter": "mounting",
+      "action": 5,
+      "selected": {
+        "id": "motion-driver-standoffs",
+        "label": "Driver bored insulating supports",
+        "description": "Each5.2mm spacer seats on the deck and meets the actual PCB underside. Its through-bore aligns with a real board mounting hole."
+      },
+      "before": {
+        "hash": 625229354,
+        "count": 572
+      },
+      "after": {
+        "hash": 1865639722,
+        "count": 572
+      },
+      "savedState": {
+        "current": 4,
+        "completed": 5,
+        "progress": 1,
+        "playing": false
+      },
+      "at": "2026-12-08T04:09:54.946Z"
+    },
+    {
+      "chapter": "mounting",
+      "action": 6,
+      "selected": {
+        "id": "motion-driver-pcb",
+        "label": "TB6612FNG driver PCB",
+        "description": "Separate logic VCC and wheel VM rails share a ground net. This guide uses the retained Adafruit board layout. Two extra unpopulated J1 power-terminal holes remain unused; the lesson uses VM/GND header contacts."
+      },
+      "before": {
+        "hash": 737262781,
+        "count": 686
+      },
+      "after": {
+        "hash": 2040881661,
+        "count": 686
+      },
+      "savedState": {
+        "current": 5,
+        "completed": 6,
+        "progress": 1,
+        "playing": false
+      },
+      "at": "2026-12-08T04:09:59.392Z"
+    },
+    {
+      "chapter": "mounting",
+      "action": 7,
+      "selected": {
+        "id": "motion-driver-fasteners",
+        "label": "Driver mounting screws, washers and nuts",
+        "description": "Separate M2 shafts pass through the actual PCB, spacer and deck bores. Open washers and hollow nuts seat against the stack; they do not plug the PCB holes with a solid support."
+      },
+      "before": {
+        "hash": 2096369073,
+        "count": 692
+      },
+      "after": {
+        "hash": 3167592721,
+        "count": 692
+      },
+      "savedState": {
+        "current": 6,
+        "completed": 7,
+        "progress": 1,
+        "playing": false
+      },
+      "at": "2026-12-08T04:10:03.926Z"
+    },
+    {
+      "chapter": "mounting",
+      "action": 8,
+      "selected": {
+        "id": "motion-driver-fasteners",
+        "label": "Driver mounting screws, washers and nuts",
+        "description": "Separate M2 shafts pass through the actual PCB, spacer and deck bores. Open washers and hollow nuts seat against the stack; they do not plug the PCB holes with a solid support."
+      },
+      "before": {
+        "hash": 732109601,
+        "count": 694
+      },
+      "after": {
+        "hash": 2178823105,
+        "count": 694
+      },
+      "savedState": {
+        "current": 7,
+        "completed": 8,
+        "progress": 1,
+        "playing": false
+      },
+      "at": "2026-12-08T04:10:08.179Z"
+    },
+    {
+      "chapter": "mounting",
+      "action": 9,
+      "selected": {
+        "id": "motion-breadboard-mount",
+        "label": "Mini-board mounting foam",
+        "description": "A0.8mm adhesive pad bonds the mini board to the clean deck. The board stays clear of the driver and four-AA pack; no contact tie crosses the centre gap."
+      },
+      "before": {
+        "hash": 2308308353,
+        "count": 695
+      },
+      "after": {
+        "hash": 735938193,
+        "count": 695
+      },
+      "savedState": {
+        "current": 8,
+        "completed": 9,
+        "progress": 1,
+        "playing": false
+      },
+      "at": "2026-12-08T04:10:12.674Z"
+    },
+    {
+      "chapter": "mounting",
+      "action": 10,
+      "selected": {
+        "id": "motion-breadboard",
+        "label": "170-contact mini breadboard",
+        "description": "This47×35mm mini board has34 separate five-contact ties, not full-length power rails. The low-current logic5V tie and common-reference tie are distinct. Neither wheel nor servo power is carried through this board."
+      },
+      "before": {
+        "hash": 2911284913,
+        "count": 703
+      },
+      "after": {
+        "hash": 1131973329,
+        "count": 703
+      },
+      "savedState": {
+        "current": 9,
+        "completed": 10,
+        "progress": 1,
+        "playing": false
+      },
+      "at": "2026-12-08T04:10:17.281Z"
+    },
+    {
+      "chapter": "mounting",
+      "action": 11,
+      "selected": {
+        "id": "motion-wheel-battery-holder",
+        "label": "Four-AA wheel battery holder",
+        "description": "Four separate cell bays hold the alkaline cells in alternating directions. Series contacts add their nominal voltages to about 6 V. This source feeds motor-driver VM, never Uno 5V or servo V+."
+      },
+      "before": {
+        "hash": 1785971841,
+        "count": 785
+      },
+      "after": {
+        "hash": 2392999041,
+        "count": 785
+      },
+      "savedState": {
+        "current": 10,
+        "completed": 11,
+        "progress": 1,
+        "playing": false
+      },
+      "at": "2026-12-08T04:10:21.956Z"
+    },
+    {
+      "chapter": "mounting",
+      "action": 12,
+      "selected": {
+        "id": "motion-servo-supply-case",
+        "label": "Separate regulated5V servo source",
+        "description": "This authored portable enclosure represents a regulated5V source sized for both micro-servos. It feeds the servo power harness, not Uno5V or driver VM. Its internal energy source/regulator are not exposed and its geometry is not a product rating."
+      },
+      "before": {
+        "hash": 241417940,
+        "count": 806
+      },
+      "after": {
+        "hash": 1478577620,
+        "count": 806
+      },
+      "savedState": {
+        "current": 11,
+        "completed": 12,
+        "progress": 1,
+        "playing": false
+      },
+      "at": "2026-12-08T04:10:26.668Z"
+    },
+    {
+      "chapter": "mounting",
+      "action": 13,
+      "selected": {
+        "id": "motion-usb-bank-case",
+        "label": "5 V USB logic power bank",
+        "description": "This separate portable source powers the Uno through its USB-B socket. It does not feed wheel VM or servo V+. The protected energy source stays inside this teaching enclosure."
+      },
+      "before": {
+        "hash": 530758361,
+        "count": 841
+      },
+      "after": {
+        "hash": 293423225,
+        "count": 841
+      },
+      "savedState": {
+        "current": 12,
+        "completed": 13,
+        "progress": 1,
+        "playing": false
+      },
+      "at": "2026-12-08T04:10:31.458Z"
+    },
+    {
+      "chapter": "mounting",
+      "action": 14,
+      "selected": {
+        "id": "motion-lift-base",
+        "label": "Laminated lift base",
+        "description": "Three card layers make a wide foot. The four open mounting holes transfer the lightweight mechanism load to the rover deck. Keep all actuator power off while fitting it."
+      },
+      "before": {
+        "hash": 3963475901,
+        "count": 996
+      },
+      "after": {
+        "hash": 925586685,
+        "count": 996
+      },
+      "savedState": {
+        "current": 13,
+        "completed": 14,
+        "progress": 1,
+        "playing": false
+      },
+      "at": "2026-12-08T04:10:36.543Z"
+    },
+    {
+      "chapter": "mounting",
+      "action": 15,
+      "selected": {
+        "id": "motion-lift-deck-fastener-0",
+        "label": "Lift base through-bolt 1",
+        "description": "This M4 through-bolt aligns the card base and deck bores. The washer spreads the head load above the three card layers; the hollow retaining nut seats under the acrylic."
+      },
+      "before": {
+        "hash": 1155478269,
+        "count": 1008
+      },
+      "after": {
+        "hash": 3600096509,
+        "count": 1008
+      },
+      "savedState": {
+        "current": 14,
+        "completed": 15,
+        "progress": 1,
+        "playing": false
+      },
+      "at": "2026-12-08T04:10:41.634Z"
+    },
+    {
+      "chapter": "mounting",
+      "action": 16,
+      "selected": {
+        "id": "motion-lift-deck-fastener-0",
+        "label": "Lift base through-bolt 1",
+        "description": "This M4 through-bolt aligns the card base and deck bores. The washer spreads the head load above the three card layers; the hollow retaining nut seats under the acrylic."
+      },
+      "before": {
+        "hash": 1500083581,
+        "count": 1012
+      },
+      "after": {
+        "hash": 1112329661,
+        "count": 1012
+      },
+      "savedState": {
+        "current": 15,
+        "completed": 16,
+        "progress": 1,
+        "playing": false
+      },
+      "at": "2026-12-08T04:10:46.448Z"
+    },
+    {
+      "chapter": "mounting",
+      "action": 17,
+      "selected": {
+        "id": "motion-sonar-mast",
+        "label": "Wide fixed sonar mast",
+        "description": "The two supports sit outside the lift links and join a high crossbar behind the sonar. Their feet have actual deck-aligned bores, and the crossbar has four sensor bores. The sensor stays fixed while the lift moves."
+      },
+      "before": {
+        "hash": 3233089983,
+        "count": 1190
+      },
+      "after": {
+        "hash": 1581162175,
+        "count": 1190
+      },
+      "savedState": {
+        "current": 16,
+        "completed": 17,
+        "progress": 1,
+        "playing": false
+      },
+      "at": "2026-12-08T04:10:51.883Z"
+    },
+    {
+      "chapter": "mounting",
+      "action": 18,
+      "selected": {
+        "id": "motion-sonar-foot-fasteners",
+        "label": "Four mast-to-deck fasteners",
+        "description": "Four M3 shafts pass through the foot and deck holes. Upper bored washers and separate hollow nuts below the acrylic retain the stack without crossing a vertical support."
+      },
+      "before": {
+        "hash": 2011656703,
+        "count": 1202
+      },
+      "after": {
+        "hash": 1645741823,
+        "count": 1202
+      },
+      "savedState": {
+        "current": 17,
+        "completed": 18,
+        "progress": 1,
+        "playing": false
+      },
+      "at": "2026-12-08T04:10:57.353Z"
+    },
+    {
+      "chapter": "mounting",
+      "action": 19,
+      "selected": {
+        "id": "motion-sonar-foot-fasteners",
+        "label": "Four mast-to-deck fasteners",
+        "description": "Four M3 shafts pass through the foot and deck holes. Upper bored washers and separate hollow nuts below the acrylic retain the stack without crossing a vertical support."
+      },
+      "before": {
+        "hash": 3556803383,
+        "count": 1206
+      },
+      "after": {
+        "hash": 3519729815,
+        "count": 1206
+      },
+      "savedState": {
+        "current": 18,
+        "completed": 19,
+        "progress": 1,
+        "playing": false
+      },
+      "at": "2026-12-08T04:11:02.505Z"
+    },
+    {
+      "chapter": "mounting",
+      "action": 20,
+      "selected": {
+        "id": "motion-pad-card",
+        "label": "Handheld controller support",
+        "description": "A stiff 100 × 70 mm support keeps the sensor and buttons together. The holes align with the sensor mounts, tactile-switch leads and the two later tether-retainer frames. This is the handheld pad, not the rover chassis."
+      },
+      "before": {
+        "hash": 2792334446,
+        "count": 1430
+      },
+      "after": {
+        "hash": 3728139502,
+        "count": 1430
+      },
+      "savedState": {
+        "current": 19,
+        "completed": 20,
+        "progress": 1,
+        "playing": false
+      },
+      "at": "2026-12-08T04:11:08.569Z"
+    },
+    {
+      "chapter": "motors",
+      "action": 1,
+      "selected": {
+        "id": "motion-motor-wire-right-0-plug",
+        "label": "TB6612 B01 · female connector",
+        "description": "The open 2.45 mm housing feeds through its own 4.2 mm chassis bore. Its two spring contacts seat around the actual B01 output pin. The housing turns above the boards before descending; the wire pays out from below without changing its prepared length."
+      },
+      "before": {
+        "hash": 1695372507,
+        "count": 1241
+      },
+      "after": {
+        "hash": 1303246799,
+        "count": 1241
+      },
+      "savedState": {
+        "current": 0,
+        "completed": 1,
+        "progress": 1,
+        "playing": false,
+        "clockMs": 12006.80000013113
+      },
+      "at": "2026-12-08T04:11:32.027Z"
+    },
+    {
+      "chapter": "motors",
+      "action": 2,
+      "selected": {
+        "id": "motion-motor-wire-right-1-plug",
+        "label": "TB6612 B02 · female connector",
+        "description": "The open 2.45 mm housing feeds through its own 4.2 mm chassis bore. Its two spring contacts seat around the actual B02 output pin. The housing turns above the boards before descending; the wire pays out from below without changing its prepared length."
+      },
+      "before": {
+        "hash": 1303246799,
+        "count": 1241
+      },
+      "after": {
+        "hash": 722060381,
+        "count": 1241
+      },
+      "savedState": {
+        "current": 1,
+        "completed": 2,
+        "progress": 1,
+        "playing": false,
+        "clockMs": 24090.900000154972
+      },
+      "at": "2026-12-08T04:11:47.785Z"
+    },
+    {
+      "chapter": "motors",
+      "action": 3,
+      "selected": {
+        "id": "motion-motor-wire-left-1-plug",
+        "label": "TB6612 A02 · female connector",
+        "description": "The open 2.45 mm housing feeds through its own 4.2 mm chassis bore. Its two spring contacts seat around the actual A02 output pin. The housing turns above the boards before descending; the wire pays out from below without changing its prepared length."
+      },
+      "before": {
+        "hash": 722060381,
+        "count": 1241
+      },
+      "after": {
+        "hash": 1948909995,
+        "count": 1241
+      },
+      "savedState": {
+        "current": 2,
+        "completed": 3,
+        "progress": 1,
+        "playing": false,
+        "clockMs": 36124.80000025034
+      },
+      "at": "2026-12-08T04:12:02.702Z"
+    },
+    {
+      "chapter": "motors",
+      "action": 4,
+      "selected": {
+        "id": "motion-motor-wire-left-0-plug",
+        "label": "TB6612 A01 · female connector",
+        "description": "The open 2.45 mm housing feeds through its own 4.2 mm chassis bore. Its two spring contacts seat around the actual A01 output pin. The housing turns above the boards before descending; the wire pays out from below without changing its prepared length."
+      },
+      "before": {
+        "hash": 1948909995,
+        "count": 1241
+      },
+      "after": {
+        "hash": 2623989058,
+        "count": 1241
+      },
+      "savedState": {
+        "current": 3,
+        "completed": 4,
+        "progress": 1,
+        "playing": false,
+        "clockMs": 48165.000000178814
+      },
+      "at": "2026-12-08T04:12:17.675Z"
+    },
+    {
+      "chapter": "wheel-power",
+      "action": 1,
+      "selected": {
+        "id": "motion-wheel-feed-return-plug",
+        "label": "TB6612 GND1 · wheel-power connector",
+        "description": "The open female connector seats around the actual GND1 output-side header. Fit this return before the positive lead. This is not A01, A02 or a permanent motor-output polarity; both motor outputs remain separate."
+      },
+      "before": {
+        "hash": 2990859284,
+        "count": 1241
+      },
+      "after": {
+        "hash": 4126861442,
+        "count": 1241
+      },
+      "savedState": {
+        "current": 0,
+        "completed": 1,
+        "progress": 1,
+        "playing": false
+      },
+      "at": "2026-12-08T04:12:52.421Z"
+    },
+    {
+      "chapter": "wheel-power",
+      "action": 2,
+      "selected": {
+        "id": "motion-wheel-feed-positive-plug",
+        "label": "TB6612 VM · wheel-power connector",
+        "description": "The open female connector seats around VM on the input-side header. Its neighbor VCC is a different rail: keep the two separate. This source harness alone cannot drive the car; logic VCC, reference and control wiring are still required."
+      },
+      "before": {
+        "hash": 4126861442,
+        "count": 1241
+      },
+      "after": {
+        "hash": 4178841936,
+        "count": 1241
+      },
+      "savedState": {
+        "current": 1,
+        "completed": 2,
+        "progress": 1,
+        "playing": false
+      },
+      "at": "2026-12-08T04:13:19.433Z"
+    },
+    {
+      "chapter": "driver",
+      "action": 1,
+      "selected": {
+        "id": "motion-control-ground-feed-source",
+        "label": "Uno GND-P1 · male plug",
+        "description": "Connects Uno ground (printed G1 beside 5V on the power header) to the blue-marked five-hole reference strip. The five holes in this strip share one copper contact. They do not connect across the centre gap or to a neighboring column. The square male contact enters the real open socket and touches the two metal springs inside."
+      },
+      "before": {
+        "hash": 393101395,
+        "count": 1282
+      },
+      "after": {
+        "hash": 209873939,
+        "count": 1282
+      },
+      "savedState": {
+        "current": 0,
+        "completed": 1,
+        "progress": 1,
+        "playing": false
+      },
+      "at": "2026-12-08T04:13:41.519Z"
+    },
+    {
+      "chapter": "driver",
+      "action": 2,
+      "selected": {
+        "id": "motion-control-logic-feed-source",
+        "label": "Uno 5V · male plug",
+        "description": "Feeds the red-marked five-hole strip from the USB-powered Uno 5V rail. This low-current logic feed is separate from the AA wheel source and the external servo positive rail. The square male contact enters the real open socket and touches the two metal springs inside."
+      },
+      "before": {
+        "hash": 1244523264,
+        "count": 1291
+      },
+      "after": {
+        "hash": 2951755776,
+        "count": 1291
+      },
+      "savedState": {
+        "current": 1,
+        "completed": 2,
+        "progress": 1,
+        "playing": false
+      },
+      "at": "2026-12-08T04:13:56.157Z"
+    },
+    {
+      "chapter": "driver",
+      "action": 3,
+      "selected": {
+        "id": "motion-control-left-pwm-source",
+        "label": "Uno D5 · male plug",
+        "description": "Carries the left-wheel PWM command. The sketch requests 90 out of 255 while that wheel is driven and zero while idle. The signal controls the bridge; motor energy comes from VM. The square male contact enters the real open socket and touches the two metal springs inside."
+      },
+      "before": {
+        "hash": 401455631,
+        "count": 1302
+      },
+      "after": {
+        "hash": 2644753871,
+        "count": 1302
+      },
+      "savedState": {
+        "current": 2,
+        "completed": 3,
+        "progress": 1,
+        "playing": false
+      },
+      "at": "2026-12-08T04:14:10.971Z"
+    },
+    {
+      "chapter": "driver",
+      "action": 4,
+      "selected": {
+        "id": "motion-control-left-b-source",
+        "label": "Uno D7 · male plug",
+        "description": "The second left-wheel direction input. D4/D7 are driven as opposite states for motion; both are LOW when the left wheel is idle. Neither wire carries motor current. The square male contact enters the real open socket and touches the two metal springs inside."
+      },
+      "before": {
+        "hash": 1478838693,
+        "count": 1313
+      },
+      "after": {
+        "hash": 794695397,
+        "count": 1313
+      },
+      "savedState": {
+        "current": 3,
+        "completed": 4,
+        "progress": 1,
+        "playing": false
+      },
+      "at": "2026-12-08T04:14:26.201Z"
+    },
+    {
+      "chapter": "driver",
+      "action": 5,
+      "selected": {
+        "id": "motion-control-left-a-source",
+        "label": "Uno D4 · male plug",
+        "description": "The first left-wheel direction input. Paired with D7 to AIN2, it selects the polarity of A01/A02. The sketch changes this pair while standby is LOW. This lead leaves toward the front before returning around the reserved analog sockets. The square male contact enters the real open socket and touches the two metal springs inside."
+      },
+      "before": {
+        "hash": 1738435936,
+        "count": 1324
+      },
+      "after": {
+        "hash": 1156605216,
+        "count": 1324
+      },
+      "savedState": {
+        "current": 4,
+        "completed": 5,
+        "progress": 1,
+        "playing": false
+      },
+      "at": "2026-12-08T04:14:41.304Z"
+    },
+    {
+      "chapter": "driver",
+      "action": 6,
+      "selected": {
+        "id": "motion-control-standby-source",
+        "label": "Uno D12 · male plug",
+        "description": "The retained sketch drives D12 LOW before changing motor polarity. It raises STBY only when a wheel is requested to move. This project uses D12 for standby; D2 belongs to the handheld Enable button. The square male contact enters the real open socket and touches the two metal springs inside."
+      },
+      "before": {
+        "hash": 2884210071,
+        "count": 1335
+      },
+      "after": {
+        "hash": 2521997783,
+        "count": 1335
+      },
+      "savedState": {
+        "current": 5,
+        "completed": 6,
+        "progress": 1,
+        "playing": false
+      },
+      "at": "2026-12-08T04:14:56.532Z"
+    },
+    {
+      "chapter": "driver",
+      "action": 7,
+      "selected": {
+        "id": "motion-control-right-a-source",
+        "label": "Uno D8 · male plug",
+        "description": "The first right-wheel direction input. Together with D11 to BIN2 it controls the polarity of B01/B02 independently from the left wheel. The square male contact enters the real open socket and touches the two metal springs inside."
+      },
+      "before": {
+        "hash": 1158833834,
+        "count": 1346
+      },
+      "after": {
+        "hash": 1373482794,
+        "count": 1346
+      },
+      "savedState": {
+        "current": 6,
+        "completed": 7,
+        "progress": 1,
+        "playing": false
+      },
+      "at": "2026-12-08T04:15:11.731Z"
+    },
+    {
+      "chapter": "driver",
+      "action": 8,
+      "selected": {
+        "id": "motion-control-right-b-source",
+        "label": "Uno D11 · male plug",
+        "description": "The second right-wheel direction input. This retained sketch uses D11 here, leaving D9 and D10 for direct lift/jaw Servo signals. Do not substitute the pin map from another car project. The square male contact enters the real open socket and touches the two metal springs inside."
+      },
+      "before": {
+        "hash": 2222143647,
+        "count": 1357
+      },
+      "after": {
+        "hash": 1014858719,
+        "count": 1357
+      },
+      "savedState": {
+        "current": 7,
+        "completed": 8,
+        "progress": 1,
+        "playing": false
+      },
+      "at": "2026-12-08T04:15:26.740Z"
+    },
+    {
+      "chapter": "driver",
+      "action": 9,
+      "selected": {
+        "id": "motion-control-right-pwm-source",
+        "label": "Uno D6 · male plug",
+        "description": "Carries the independent right-wheel PWM command. Both wheels use the same requested value of 90/255, while their two direction pairs decide forward, reverse or a pivot. The square male contact enters the real open socket and touches the two metal springs inside."
+      },
+      "before": {
+        "hash": 1972276307,
+        "count": 1368
+      },
+      "after": {
+        "hash": 32392211,
+        "count": 1368
+      },
+      "savedState": {
+        "current": 8,
+        "completed": 9,
+        "progress": 1,
+        "playing": false
+      },
+      "at": "2026-12-08T04:15:42.207Z"
+    },
+    {
+      "chapter": "driver",
+      "action": 10,
+      "selected": {
+        "id": "motion-control-driver-reference-source",
+        "label": "Reference GND · hole 4 · male plug",
+        "description": "Gives the driver the same signal reference as the Uno. Wheel current already has a separate direct return through GND1 to the AA pack; this breadboard lead is not that motor-current return. The square male contact enters the real open socket and touches the two metal springs inside."
+      },
+      "before": {
+        "hash": 197440152,
+        "count": 1379
+      },
+      "after": {
+        "hash": 3570264088,
+        "count": 1379
+      },
+      "savedState": {
+        "current": 9,
+        "completed": 10,
+        "progress": 1,
+        "playing": false
+      },
+      "at": "2026-12-08T04:15:57.757Z"
+    },
+    {
+      "chapter": "driver",
+      "action": 11,
+      "selected": {
+        "id": "motion-control-driver-vcc-source",
+        "label": "Logic 5V · hole 4 · male plug",
+        "description": "Supplies driver logic VCC from the Uno 5V strip. VM, immediately beside it, receives separate AA wheel power. The later sonar and pad VIN leads use two other holes in this same 5V strip. The square male contact enters the real open socket and touches the two metal springs inside."
+      },
+      "before": {
+        "hash": 3119203671,
+        "count": 1390
+      },
+      "after": {
+        "hash": 1408978327,
+        "count": 1390
+      },
+      "savedState": {
+        "current": 10,
+        "completed": 11,
+        "progress": 1,
+        "playing": false
+      },
+      "at": "2026-12-08T04:16:13.321Z"
+    },
+    {
+      "chapter": "sonar",
+      "action": 1,
+      "selected": {
+        "id": "motion-sonar-wire-ground-source",
+        "label": "Reference GND · hole 2 · male plug",
+        "description": "Gives the HC-SR04 the same reference as Uno A0/A1 through the blue-marked strip. The wheel return and servo currents use separate source leads. The square pin enters the actual open source socket. The two copper spring contacts inside establish the connection."
+      },
+      "before": {
+        "hash": 446889911,
+        "count": 1401
+      },
+      "after": {
+        "hash": 1180178479,
+        "count": 1401
+      },
+      "savedState": {
+        "current": 0,
+        "completed": 1,
+        "progress": 1,
+        "playing": false
+      },
+      "at": "2026-12-08T04:16:37.042Z"
+    },
+    {
+      "chapter": "sonar",
+      "action": 2,
+      "selected": {
+        "id": "motion-sonar-wire-echo-source",
+        "label": "Uno A1 · male plug",
+        "description": "Carries the echo pulse to Uno A1. The retained sketch times this input with a 12000 µs timeout. A missing echo blocks forward travel rather than granting clearance. The square pin enters the actual open source socket. The two copper spring contacts inside establish the connection."
+      },
+      "before": {
+        "hash": 3636744804,
+        "count": 1412
+      },
+      "after": {
+        "hash": 2874230680,
+        "count": 1412
+      },
+      "savedState": {
+        "current": 1,
+        "completed": 2,
+        "progress": 1,
+        "playing": false
+      },
+      "at": "2026-12-08T04:16:52.189Z"
+    },
+    {
+      "chapter": "sonar",
+      "action": 3,
+      "selected": {
+        "id": "motion-sonar-wire-trigger-source",
+        "label": "Uno A0 · male plug",
+        "description": "Carries the 10 µs trigger request from Uno A0. This analog-labeled socket is used as a digital output in the retained program. It does not measure distance by itself. The square pin enters the actual open source socket. The two copper spring contacts inside establish the connection."
+      },
+      "before": {
+        "hash": 1998688675,
+        "count": 1423
+      },
+      "after": {
+        "hash": 2723240301,
+        "count": 1423
+      },
+      "savedState": {
+        "current": 2,
+        "completed": 3,
+        "progress": 1,
+        "playing": false
+      },
+      "at": "2026-12-08T04:17:07.954Z"
+    },
+    {
+      "chapter": "sonar",
+      "action": 4,
+      "selected": {
+        "id": "motion-sonar-wire-vcc-source",
+        "label": "Logic 5V · hole 3 · male plug",
+        "description": "Powers the sonar from the Uno logic 5V strip. This is separate from wheel VM and the regulated servo source. Fit it after the reference and signal leads, with all sources still off. The square pin enters the actual open source socket. The two copper spring contacts inside establish the connection."
+      },
+      "before": {
+        "hash": 1939437616,
+        "count": 1434
+      },
+      "after": {
+        "hash": 1387536862,
+        "count": 1434
+      },
+      "savedState": {
+        "current": 3,
+        "completed": 4,
+        "progress": 1,
+        "playing": false
+      },
+      "at": "2026-12-08T04:17:24.356Z"
+    },
+    {
+      "chapter": "pad",
+      "action": 1,
+      "selected": {
+        "id": "motion-pad-tether-ground-source",
+        "label": "Common GND · hole 1 · male plug",
+        "description": "Common logic reference reaches MPU GND. Two separately soldered local branches connect the opposite sides of Enable and Gripper switches to this same net. Wheel and servo currents do not use the tether."
+      },
+      "before": {
+        "hash": 4082829128,
+        "count": 1678
+      },
+      "after": {
+        "hash": 2790267091,
+        "count": 1678
+      },
+      "savedState": {
+        "current": 0,
+        "completed": 1,
+        "progress": 1,
+        "playing": false
+      },
+      "at": "2026-12-08T04:17:53.920Z"
+    },
+    {
+      "chapter": "pad",
+      "action": 2,
+      "selected": {
+        "id": "motion-pad-tether-scl-source",
+        "label": "Uno A5 · male plug",
+        "description": "Uno A5 supplies I²C clock to SCL on the matched level-shifting Adafruit MPU-6050 board. The retained program polls address 0x68; this is a signal wire, not an actuator feed."
+      },
+      "before": {
+        "hash": 525308029,
+        "count": 1689
+      },
+      "after": {
+        "hash": 3388635869,
+        "count": 1689
+      },
+      "savedState": {
+        "current": 1,
+        "completed": 2,
+        "progress": 1,
+        "playing": false
+      },
+      "at": "2026-12-08T04:18:14.534Z"
+    },
+    {
+      "chapter": "pad",
+      "action": 3,
+      "selected": {
+        "id": "motion-pad-tether-sda-source",
+        "label": "Uno A4 · male plug",
+        "description": "Uno A4 exchanges I²C data with SDA. The sketch reads six accelerometer bytes to estimate tilt. Swapping SCL and SDA prevents a valid read and requires a reset after the read fault."
+      },
+      "before": {
+        "hash": 632900393,
+        "count": 1700
+      },
+      "after": {
+        "hash": 1859831236,
+        "count": 1700
+      },
+      "savedState": {
+        "current": 2,
+        "completed": 3,
+        "progress": 1,
+        "playing": false
+      },
+      "at": "2026-12-08T04:18:35.020Z"
+    },
+    {
+      "chapter": "pad",
+      "action": 4,
+      "selected": {
+        "id": "motion-pad-tether-enable-source",
+        "label": "Uno D2 · male plug",
+        "description": "D2 uses INPUT_PULLUP. This prepared signal lead is soldered to the right-hand switch leg. Pressing Enable bridges it to the grounded left side; two legs on the same side would be permanently common."
+      },
+      "before": {
+        "hash": 2854240406,
+        "count": 1707
+      },
+      "after": {
+        "hash": 1540695901,
+        "count": 1707
+      },
+      "savedState": {
+        "current": 3,
+        "completed": 4,
+        "progress": 1,
+        "playing": false
+      },
+      "at": "2026-12-08T04:18:55.402Z"
+    },
+    {
+      "chapter": "pad",
+      "action": 5,
+      "selected": {
+        "id": "motion-pad-tether-grip-source",
+        "label": "Uno D3 · male plug",
+        "description": "D3 is the momentary Gripper mode input. A press bridges the right-hand signal leg to the grounded left side. Release Enable before changing modes; this is not a toggle switch."
+      },
+      "before": {
+        "hash": 3655343098,
+        "count": 1714
+      },
+      "after": {
+        "hash": 4171930214,
+        "count": 1714
+      },
+      "savedState": {
+        "current": 4,
+        "completed": 5,
+        "progress": 1,
+        "playing": false
+      },
+      "at": "2026-12-08T04:19:15.426Z"
+    },
+    {
+      "chapter": "pad",
+      "action": 6,
+      "selected": {
+        "id": "motion-pad-tether-power-source",
+        "label": "Logic 5V · hole 2 · male plug",
+        "description": "Uno logic 5V powers breakout VIN through its onboard regulator and level shifting. Fit this lead last with all sources off. Leave 3Vo and INT unused; never join regulated 3Vo to Uno 5V."
+      },
+      "before": {
+        "hash": 3833633598,
+        "count": 1725
+      },
+      "after": {
+        "hash": 861812372,
+        "count": 1725
+      },
+      "savedState": {
+        "current": 5,
+        "completed": 6,
+        "progress": 1,
+        "playing": false
+      },
+      "at": "2026-12-08T04:19:36.384Z"
+    },
+    {
+      "chapter": "servos",
+      "action": 1,
+      "selected": {
+        "id": "motion-servo-command-reference-plug",
+        "label": "Common servo reference · strip-side plug",
+        "description": "Joins Uno ground to the servo-source return. The two servo currents return through their own brown branches, not through this low-current breadboard reference. Seat its square pin into the actual named socket with all sources off."
+      },
+      "before": {
+        "hash": 3381461276,
+        "count": 1841
+      },
+      "after": {
+        "hash": 53723457,
+        "count": 1841
+      },
+      "savedState": {
+        "current": 0,
+        "completed": 1,
+        "progress": 1,
+        "playing": false
+      },
+      "at": "2026-12-08T04:20:00.113Z"
+    },
+    {
+      "chapter": "servos",
+      "action": 2,
+      "selected": {
+        "id": "motion-servo-command-lift-command-plug",
+        "label": "Lift command · Uno-side plug",
+        "description": "D9 carries the direct lift Servo command. The red conductor receives the separate regulated 5V source; this Uno pin does not power the motor. Seat its square pin into the actual named socket with all sources off."
+      },
+      "before": {
+        "hash": 53723457,
+        "count": 1841
+      },
+      "after": {
+        "hash": 2791575989,
+        "count": 1841
+      },
+      "savedState": {
+        "current": 1,
+        "completed": 2,
+        "progress": 1,
+        "playing": false
+      },
+      "at": "2026-12-08T04:20:13.443Z"
+    },
+    {
+      "chapter": "servos",
+      "action": 3,
+      "selected": {
+        "id": "motion-servo-command-jaw-command-plug",
+        "label": "Jaw command · Uno-side plug",
+        "description": "D10 carries the direct jaw Servo command. No PCA9685 or other PWM expansion board is used in this project. Seat its square pin into the actual named socket with all sources off."
+      },
+      "before": {
+        "hash": 2791575989,
+        "count": 1841
+      },
+      "after": {
+        "hash": 2557536396,
+        "count": 1841
+      },
+      "savedState": {
+        "current": 2,
+        "completed": 3,
+        "progress": 1,
+        "playing": false
+      },
+      "at": "2026-12-08T04:20:26.713Z"
+    },
+    {
+      "chapter": "servos",
+      "action": 4,
+      "selected": {
+        "id": "motion-servo-lift-plug",
+        "label": "lift three-way female housing",
+        "description": "The real hollow cavities move together onto the three male pins. Keep the wire order matched; the contacts are separate selectable parts."
+      },
+      "before": {
+        "hash": 2557536396,
+        "count": 1841
+      },
+      "after": {
+        "hash": 1681893556,
+        "count": 1841
+      },
+      "savedState": {
+        "current": 3,
+        "completed": 4,
+        "progress": 1,
+        "playing": false
+      },
+      "at": "2026-12-08T04:20:39.840Z"
+    },
+    {
+      "chapter": "servos",
+      "action": 5,
+      "selected": {
+        "id": "motion-servo-jaw-plug",
+        "label": "jaw three-way female housing",
+        "description": "The real hollow cavities move together onto the three male pins. Keep the wire order matched; the contacts are separate selectable parts."
+      },
+      "before": {
+        "hash": 1681893556,
+        "count": 1841
+      },
+      "after": {
+        "hash": 1428693166,
+        "count": 1841
+      },
+      "savedState": {
+        "current": 4,
+        "completed": 5,
+        "progress": 1,
+        "playing": false
+      },
+      "at": "2026-12-08T04:20:52.909Z"
+    },
+    {
+      "chapter": "servos",
+      "action": 6,
+      "selected": {
+        "id": "motion-servo-feed-ground-plug",
+        "label": "Servo source ground round plug",
+        "description": "The metal pin enters the actual matching source socket and meets its three spring leaves. The insulated housing stays outside the colored collar."
+      },
+      "before": {
+        "hash": 1428693166,
+        "count": 1841
+      },
+      "after": {
+        "hash": 294543539,
+        "count": 1841
+      },
+      "savedState": {
+        "current": 5,
+        "completed": 6,
+        "progress": 1,
+        "playing": false
+      },
+      "at": "2026-12-08T04:21:06.148Z"
+    },
+    {
+      "chapter": "servos",
+      "action": 7,
+      "selected": {
+        "id": "motion-servo-feed-power-plug",
+        "label": "Servo source power round plug",
+        "description": "The metal pin enters the actual matching source socket and meets its three spring leaves. The insulated housing stays outside the colored collar."
+      },
+      "before": {
+        "hash": 294543539,
+        "count": 1841
+      },
+      "after": {
+        "hash": 216392807,
+        "count": 1841
+      },
+      "savedState": {
+        "current": 6,
+        "completed": 7,
+        "progress": 1,
+        "playing": false
+      },
+      "at": "2026-12-08T04:21:19.227Z"
+    },
+    {
+      "chapter": "retention",
+      "action": 1,
+      "selected": {
+        "id": "motion-tether-rover-frame",
+        "label": "Rover tether support and soft-lined base",
+        "description": "The two-hole foot attaches to the rear-left deck. The upright supports six split channels in the existing wire-height order; soft liners meet the insulation rather than the plug bodies. This is authored kit geometry, not a rated strain-relief or fastener specification."
+      },
+      "before": {
+        "hash": 1349046503,
+        "count": 1850
+      },
+      "after": {
+        "hash": 4058387719,
+        "count": 1850
+      },
+      "savedState": {
+        "current": 0,
+        "completed": 1,
+        "progress": 1,
+        "playing": false
+      },
+      "at": "2026-12-08T04:21:33.618Z"
+    },
+    {
+      "chapter": "retention",
+      "action": 2,
+      "selected": {
+        "id": "motion-tether-rover-screws",
+        "label": "Two rover-retainer M2 screws",
+        "description": "Nominal 8 mm shafts pass through the 3 mm foot and 3 mm deck. Their heads remain above the foot; washers and hollow retaining nuts fit from underneath. This is authored kit geometry, not a rated strain-relief or fastener specification."
+      },
+      "before": {
+        "hash": 3282619191,
+        "count": 1858
+      },
+      "after": {
+        "hash": 866389015,
+        "count": 1858
+      },
+      "savedState": {
+        "current": 1,
+        "completed": 2,
+        "progress": 1,
+        "playing": false
+      },
+      "at": "2026-12-08T04:21:40.688Z"
+    },
+    {
+      "chapter": "retention",
+      "action": 3,
+      "selected": {
+        "id": "motion-tether-rover-washers",
+        "label": "Two rover-retainer underside washers",
+        "description": "These bored washers meet the deck underside and spread each nut load. They do not pass through the small deck holes. This is authored kit geometry, not a rated strain-relief or fastener specification."
+      },
+      "before": {
+        "hash": 3853479399,
+        "count": 1860
+      },
+      "after": {
+        "hash": 3540951783,
+        "count": 1860
+      },
+      "savedState": {
+        "current": 2,
+        "completed": 3,
+        "progress": 1,
+        "playing": false
+      },
+      "at": "2026-12-08T04:21:48.472Z"
+    },
+    {
+      "chapter": "retention",
+      "action": 4,
+      "selected": {
+        "id": "motion-tether-rover-nuts",
+        "label": "Two rover-retainer underside nuts",
+        "description": "Each hollow M2 nut retains its screw against a washer. Fine thread geometry, tightening torque and pull strength are not simulated. This is authored kit geometry, not a rated strain-relief or fastener specification."
+      },
+      "before": {
+        "hash": 2348597099,
+        "count": 1862
+      },
+      "after": {
+        "hash": 432073259,
+        "count": 1862
+      },
+      "savedState": {
+        "current": 3,
+        "completed": 4,
+        "progress": 1,
+        "playing": false
+      },
+      "at": "2026-12-08T04:21:56.153Z"
+    },
+    {
+      "chapter": "retention",
+      "action": 5,
+      "selected": {
+        "id": "motion-tether-rover-cap",
+        "label": "Rover soft-lined snap cap",
+        "description": "The second half closes the six channels. End hooks capture the base edges; the matching soft-lined bores surround the individual wire insulation. Service slack stays outside the retainer. This is authored kit geometry, not a rated strain-relief or fastener specification."
+      },
+      "before": {
+        "hash": 1451750420,
+        "count": 1873
+      },
+      "after": {
+        "hash": 108159156,
+        "count": 1873
+      },
+      "savedState": {
+        "current": 4,
+        "completed": 5,
+        "progress": 1,
+        "playing": false
+      },
+      "at": "2026-12-08T04:22:03.419Z"
+    },
+    {
+      "chapter": "retention",
+      "action": 6,
+      "selected": {
+        "id": "motion-tether-pad-upper-frame",
+        "label": "Upper pad tether bridge and soft-lined base",
+        "description": "Two feet attach to the support card, clear of the buttons. Raised arms support four upper signal/power leads at their rear exit. The load path reaches the card rather than the sensor header. This is authored kit geometry, not a rated strain-relief or fastener specification."
+      },
+      "before": {
+        "hash": 2788822872,
+        "count": 1884
+      },
+      "after": {
+        "hash": 1423546824,
+        "count": 1884
+      },
+      "savedState": {
+        "current": 5,
+        "completed": 6,
+        "progress": 1,
+        "playing": false
+      },
+      "at": "2026-12-08T04:22:10.949Z"
+    },
+    {
+      "chapter": "retention",
+      "action": 7,
+      "selected": {
+        "id": "motion-tether-pad-lower-frame",
+        "label": "Lower pad tether support and soft-lined base",
+        "description": "The underslung frame supports the two switch-signal leads behind the card. It stays separate from the local ground branches and does not clamp the exposed solder joints. This is authored kit geometry, not a rated strain-relief or fastener specification."
+      },
+      "before": {
+        "hash": 4036352540,
+        "count": 1896
+      },
+      "after": {
+        "hash": 3727700316,
+        "count": 1896
+      },
+      "savedState": {
+        "current": 6,
+        "completed": 7,
+        "progress": 1,
+        "playing": false
+      },
+      "at": "2026-12-08T04:22:18.812Z"
+    },
+    {
+      "chapter": "retention",
+      "action": 8,
+      "selected": {
+        "id": "motion-tether-pad-screws",
+        "label": "Four pad-retainer M2 screws",
+        "description": "The upper-frame screws start at the foot top; the lower-frame screws start at the card top. Nominal 10 mm shafts pass through each aligned 7 mm stack and protrude through separate washers and nuts. This is authored kit geometry, not a rated strain-relief or fastener specification."
+      },
+      "before": {
+        "hash": 96787260,
+        "count": 1912
+      },
+      "after": {
+        "hash": 1049073980,
+        "count": 1912
+      },
+      "savedState": {
+        "current": 7,
+        "completed": 8,
+        "progress": 1,
+        "playing": false
+      },
+      "at": "2026-12-08T04:22:26.632Z"
+    },
+    {
+      "chapter": "retention",
+      "action": 9,
+      "selected": {
+        "id": "motion-tether-pad-washers",
+        "label": "Four pad-retainer underside washers",
+        "description": "Upper-frame washers bear on the card underside. Lower-frame washers bear on the lower foot underside. Their centre bores stay clear for the screw shafts. This is authored kit geometry, not a rated strain-relief or fastener specification."
+      },
+      "before": {
+        "hash": 3308508924,
+        "count": 1916
+      },
+      "after": {
+        "hash": 2942748860,
+        "count": 1916
+      },
+      "savedState": {
+        "current": 8,
+        "completed": 9,
+        "progress": 1,
+        "playing": false
+      },
+      "at": "2026-12-08T04:22:34.229Z"
+    },
+    {
+      "chapter": "retention",
+      "action": 10,
+      "selected": {
+        "id": "motion-tether-pad-nuts",
+        "label": "Four pad-retainer hollow nuts",
+        "description": "These separate retaining nuts support the two frames without putting force directly into the button legs or sensor header. Keep both feet flat while securing them. This is authored kit geometry, not a rated strain-relief or fastener specification."
+      },
+      "before": {
+        "hash": 3070279620,
+        "count": 1920
+      },
+      "after": {
+        "hash": 4163655876,
+        "count": 1920
+      },
+      "savedState": {
+        "current": 9,
+        "completed": 10,
+        "progress": 1,
+        "playing": false
+      },
+      "at": "2026-12-08T04:22:41.552Z"
+    },
+    {
+      "chapter": "retention",
+      "action": 11,
+      "selected": {
+        "id": "motion-tether-pad-upper-cap",
+        "label": "Upper four-channel snap cap",
+        "description": "Closes the four upper lead channels around the insulation. Its hook ends retain the base; leave the forward tails relaxed at the sensor plugs. This is authored kit geometry, not a rated strain-relief or fastener specification."
+      },
+      "before": {
+        "hash": 3630253095,
+        "count": 1929
+      },
+      "after": {
+        "hash": 545220423,
+        "count": 1929
+      },
+      "savedState": {
+        "current": 10,
+        "completed": 11,
+        "progress": 1,
+        "playing": false
+      },
+      "at": "2026-12-08T04:22:49.287Z"
+    },
+    {
+      "chapter": "retention",
+      "action": 12,
+      "selected": {
+        "id": "motion-tether-pad-lower-cap",
+        "label": "Lower two-channel snap cap",
+        "description": "Closes the two lower switch-lead channels. Keep solder joints free of mechanical tug and inspect both switch legs after fitting. This is authored kit geometry, not a rated strain-relief or fastener specification."
+      },
+      "before": {
+        "hash": 1825439213,
+        "count": 1936
+      },
+      "after": {
+        "hash": 3351343245,
+        "count": 1936
+      },
+      "savedState": {
+        "current": 11,
+        "completed": 12,
+        "progress": 1,
+        "playing": false
+      },
+      "at": "2026-12-08T04:22:57.296Z"
+    }
+  ],
+  "chapters": [
+    {
+      "id": "frame",
+      "completed": 26,
+      "at": "2026-12-08T04:06:08.728Z"
+    },
+    {
+      "id": "pad-build",
+      "completed": 17,
+      "at": "2026-12-08T04:06:56.207Z"
+    },
+    {
+      "id": "core-build",
+      "completed": 36,
+      "at": "2026-12-08T04:08:33.984Z"
+    },
+    {
+      "id": "routing",
+      "completed": 13,
+      "at": "2026-12-08T04:09:09.792Z"
+    },
+    {
+      "id": "source-prep",
+      "completed": 7,
+      "at": "2026-12-08T04:09:29.505Z"
+    },
+    {
+      "id": "mounting",
+      "completed": 20,
+      "at": "2026-12-08T04:11:10.147Z"
+    },
+    {
+      "id": "motors",
+      "completed": 4,
+      "at": "2026-12-08T04:12:18.799Z"
+    },
+    {
+      "id": "wheel-power",
+      "completed": 2,
+      "at": "2026-12-08T04:13:20.427Z"
+    },
+    {
+      "id": "driver",
+      "completed": 11,
+      "at": "2026-12-08T04:16:15.183Z"
+    },
+    {
+      "id": "sonar",
+      "completed": 4,
+      "at": "2026-12-08T04:17:26.478Z"
+    },
+    {
+      "id": "pad",
+      "completed": 6,
+      "at": "2026-12-08T04:19:38.803Z"
+    },
+    {
+      "id": "servos",
+      "completed": 7,
+      "at": "2026-12-08T04:21:19.931Z"
+    },
+    {
+      "id": "retention",
+      "completed": 12,
+      "at": "2026-12-08T04:22:59.730Z"
+    }
+  ],
+  "complete": true,
+  "demo": {
+    "phase": "done",
+    "grabs": 1,
+    "placements": 1,
+    "held": false,
+    "enabled": false,
+    "left": 0,
+    "right": 0,
+    "tether": [
+      1,
+      1,
+      1,
+      1,
+      1,
+      1
+    ],
+    "overflow": false
+  },
+  "finishedAt": "2026-12-08T04:23:46.598Z"
+}

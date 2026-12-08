@@ -1,5 +1,5 @@
 export const motionRetentionParts=[
- ['rover-frame','Rover tether support and soft-lined base','The two-hole foot attaches to the rear-left deck. The upright supports six split channels in the existing wire-height order; soft liners meet the insulation rather than the plug bodies.'],
+ ['rover-frame','Rover tether support and soft-lined base','The two-hole foot attaches to the rear-left deck. The upright supports six split channels in the existing wire-height order; soft liners meet the insulation rather than the plug bodies. A recessed crown leaves room for the cap’s lower snap hook.'],
  ['rover-screws','Two rover-retainer M2 screws','Nominal 8 mm shafts pass through the 3 mm foot and 3 mm deck. Their heads remain above the foot; washers and hollow retaining nuts fit from underneath.'],
  ['rover-washers','Two rover-retainer underside washers','These bored washers meet the deck underside and spread each nut load. They do not pass through the small deck holes.'],
  ['rover-nuts','Two rover-retainer underside nuts','Each hollow M2 nut retains its screw against a washer. Fine thread geometry, tightening torque and pull strength are not simulated.'],

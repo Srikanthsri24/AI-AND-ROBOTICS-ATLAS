@@ -1,0 +1,2 @@
+Matched actual kit render PASS 17 retainers 98 49646 ["motion-tether-rover-frame","motion-tether-rover-screws","motion-tether-rover-washers","motion-tether-rover-nuts","motion-tether-rover-cap","motion-tether-pad-upper-frame","motion-tether-pad-lower-frame","motion-tether-pad-screws","motion-tether-pad-washers","motion-tether-pad-nuts","motion-tether-pad-upper-cap","motion-tether-pad-lower-cap"]
+Motion guide render browser closed

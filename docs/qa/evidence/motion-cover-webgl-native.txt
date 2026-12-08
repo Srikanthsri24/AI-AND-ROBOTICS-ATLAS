@@ -1,0 +1,3 @@
+Matched complete-project WebGL cover captured {"count":2075730,"outside":0,"fitPoints":2075730,"held":true,"phase":"lift","width":2400,"height":1500,"view":"front","output":"/tmp/motion-workshop-cover-candidate-front.png","physicalPartsHidden":false,"placementRegressionRun":false}
+Matched complete-project WebGL cover captured {"count":2075730,"outside":0,"fitPoints":2075730,"held":true,"phase":"lift","width":2400,"height":1500,"view":"rear","output":"/tmp/motion-workshop-cover-candidate-rear.png","physicalPartsHidden":false,"placementRegressionRun":false}
+Motion matched cover native browser closed

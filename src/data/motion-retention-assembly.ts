@@ -1,7 +1,7 @@
 import {motionMountingInitial,motionMountingPlay,motionMountingTick,motionMountingNext,type MotionMountingState} from './motion-pick-mounting';
 import {motionRetentionParts} from './motion-tether-retention';
 const specs:[string,string,[number,number,number],[number,number,number],string,string][]=[
- ['rover-frame','Slide in the open rover support',[-22,0,0],[-1,1,-1],'The open half channels approach the straight wire spans from the left. The foot stays level on the rear deck.','Align both foot holes with the deck bores; keep the six leads in their existing height order.'],
+ ['rover-frame','Slide in the open rover support',[0,0,-25],[-1,1,-1],'Slide the open support rearward along the deck, with its open channels facing the six wire spans. Keep the foot flat; this approach leaves the existing actuator leads beside the upright.','Align both foot holes with the deck bores; keep the six leads in their existing height order.'],
  ['rover-screws','Insert both rover support screws',[0,15,0],[-1,1,-1],'Lower both M2 screws through the aligned foot and deck holes.','The heads meet the foot, with the shafts visible below the deck.'],
  ['rover-washers','Fit the two underside washers',[0,-12,0],[-1,-1,1],'Raise the separate bored washers over the protruding shafts.','Each washer bears flat on the deck underside.'],
  ['rover-nuts','Secure the two underside nuts',[0,-15,0],[-1,-1,1],'Raise the hollow nuts onto the screw shafts. Hold the frame level as the instructor secures the fasteners.','The nuts meet the washers; the support no longer relies on the electrical plugs.'],
