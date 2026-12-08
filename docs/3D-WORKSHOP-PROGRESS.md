@@ -3670,3 +3670,10 @@ The three tall command/reference loops now follow shorter rear/side service bend
 Final desktop/phone replay verifies all seven fitting actions, the six changed part selections/highlights/explanations, framing, source guards, control-label behaviour and reset. Desktop staged mesh/contact inspections, five lift/jaw poses, the complete working demonstration at four key poses, all 123 motion tests and full TypeScript pass. Exact coverage and evidence are in `docs/qa/motion-pick-workshop.md`.
 
 Continue the extended moving servo cables and handheld tether before the final assembled image, public framing/copy and complete unseeded/recovery/release journey. Directory75’s sixth workshop stays private/unregistered. Counts remain 112/150, with 38 Phase-1 workshops and 61 Phase-2 guides pending. No dist build or manual deployment; the full goal remains active.
+
+
+## Motion rover moving-servo extensions — 8 December 2026 (private)
+
+Both three-core servo extensions now use lower, shorter side service bends with separate strand lanes and fixed prepared spans. The jaw cable follows its moving case. Wire and contact explanations identify the separate return, regulated actuator power and Uno D9/D10 command paths. Seven extreme poses, a 116-entry native sweep (including repeated endpoints), desktop and phone actual-part selections and seven-action fitting replays, full-operation key poses, all 124 motion tests and final TypeScript pass. Detailed limits and evidence are in `docs/qa/motion-pick-workshop.md`.
+
+Continue the handheld tether, then final whole-project image, overview framing/copy and complete unseeded/recovery/release verification. Directory75 remains private/unregistered as a sixth workshop. Counts remain 112/150 registered, 38 Phase-1 workshops and 61 Phase-2 guides pending. No dist build or manual deployment; the full goal remains active.
