@@ -1,0 +1,15 @@
+✔ feed endpoints use the actual Uno sockets and two isolated assigned clips (2.907634ms)
+✔ both 150 mm feed jackets keep correct strain-relief endpoints over the complete travel grid (38.303696ms)
+✔ only real playback completes each of four ordered ends, and paused/preview poses cannot unlock Next (0.773907ms)
+Source drill circles / union contours 97 91
+✔ retained official board matches the exact source layout hash and complete distinct part metadata (5.239083ms)
+✔ clockwise hole paths preserve isolated, duplicate and overlapping-drill unions without enlarging slots (13.408967ms)
+✔ thermostat role and socket datums stay tied to actual CAD coordinates (1.959301ms)
+ℹ tests 6
+ℹ suites 0
+ℹ pass 6
+ℹ fail 0
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 689.244721
