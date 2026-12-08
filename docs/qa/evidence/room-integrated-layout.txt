@@ -1,0 +1,5 @@
+Whole actual hardware geometry uncropped PASS 1300 826319
+Integrated bounded reference bar, stacked heading, toolbar and actual rotor transform PASS 1300 {"header":141.171875,"nav":123,"headingsSeparate":true,"toolsSeparate":true,"overflow":false}
+Whole actual hardware geometry uncropped PASS 390 826319
+Integrated bounded reference bar, stacked heading, toolbar and actual rotor transform PASS 390 {"header":258.328125,"nav":193.5,"headingsSeparate":true,"toolsSeparate":true,"overflow":false}
+Integrated room layout browser closed

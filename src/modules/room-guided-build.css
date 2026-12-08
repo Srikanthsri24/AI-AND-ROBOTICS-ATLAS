@@ -4,3 +4,8 @@
 .room-reference-context{display:inline-block;background:#ece5f7;border:1px solid #d6c4eb;color:#67458b;padding:9px 14px;border-radius:9px;font-size:12px;margin:0 0 20px}
 .room-reference .ha-guide-nav{position:static}.room-reference section[id]{scroll-margin-top:100px}.room-reference.atlas .ha-guide-nav button,.room-reference.atlas .ha-guide-topline button{font-size:12px;min-height:44px}.room-reference.atlas .ha-guide-topline button{padding:10px 14px}@media(max-width:600px){.room-reference section[id]{scroll-margin-top:160px}}
 .rgb-inspection-note{padding:16px 22px;background:#f4edfc;border-top:1px solid #ddcbee;border-bottom:1px solid #ddcbee;color:#63428c;font-size:13px}.rgb-inspection-note p{margin:6px 0 12px}
+/* Keep legacy application semantic-tag sizing out of the embedded workshop. */
+:where(.rgb,.rcb) header{display:block;height:auto;min-height:0;position:static;inset:auto;align-items:normal;justify-content:normal;gap:0;padding:0;border:0}
+.rgb-reference-links{height:auto;min-height:0;position:static}
+.gp-room-controller-guide>.gp-panel .rgb,.gp-room-controller-guide>.gp-panel .rcb{min-height:0;padding:clamp(12px,2vw,24px);border-radius:16px}
+.gp-room-controller-guide .rgb-reference-bar{top:var(--atlas-header-height,68px)}

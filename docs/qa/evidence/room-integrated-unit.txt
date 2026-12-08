@@ -1,0 +1,17 @@
+✔ all four room references resolve to actual hardware families and exact in-app hashes (9.403253ms)
+✔ related guides stay in allowed hardware ranges; malformed and external destinations are rejected (1.424411ms)
+✔ embedded room routes keep assembly, workbench and hardware references inside the project (0.769487ms)
+✔ partial assembly never restores an old powered or flashed session (6.360207ms)
+✔ every active story phase restores real clocks, connector travel and sampled calibration, always paused (302.648708ms)
+✔ resuming a recovered story continues from the same phase with no extra boot or calibration bypass (3.3361ms)
+✔ completed story can be edited, reuploaded and disconnected without losing valid manual state on recovery (5.727986ms)
+✔ invalid saved clocks, plug ordering, calibration, sensor readings and story cursors cannot resume a broken program (5.269216ms)
+✔ legacy valid assembly migrates without inventing firmware, and malformed workshop uses valid assembly backup (0.497395ms)
+ℹ tests 9
+ℹ suites 0
+ℹ pass 9
+ℹ fail 0
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 2732.813906

@@ -1,0 +1,5 @@
+Integrated narrated upload/calibration/power/real rotor animation PASS 1300
+Integrated cooling/fault/reference/paused calibration preservation PASS 1300
+Integrated narrated upload/calibration/power/real rotor animation PASS 390
+Integrated cooling/fault/reference/paused calibration preservation PASS 390
+Integrated room story browser closed

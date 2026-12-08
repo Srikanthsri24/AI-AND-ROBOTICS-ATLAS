@@ -3908,3 +3908,9 @@ Next: matched room-kit component imagery/selected-component references and publi
 Replaced directory-76 component fallbacks with twelve unique renders of the actual authored workshop geometry, plus a matching full-room cover. All ten BOM groups now have matching selected-component 3D identification views; mounting hardware and prepared leads are explicit. Native desktop/phone checks cover actual selected-part clicks, purple material highlights and matching explanations. Separate harness and seven-lead views have their own connector checks and camera controls. Configured TypeScript passes. See docs/qa/room-thermostat-workshop.md and room-guide-kit evidence for the precise sampled coverage and limitations.
 
 Room76 remains unregistered pending public six-stage integration and final learner review. Public counts remain 113/150 Phase1, with37 Phase1 plus61 Phase2 pending. Full goal remains active; no dist/deployment.
+
+## Room controller registered:114/150 Phase1
+
+Directory-76 is now a public six-stage Guided Build with its project-specific 83-action 3D workshop, matching component references, actual part/wire inspection and working thermostat. Embedded routes preserve fitting/program/calibration state through component references, reload, Back/Forward and stage changes. Native public catalog/routing and narrated working checks pass on desktop and phone; corrected shell CSS isolation and full-model camera framing have geometry/layout evidence. See docs/qa/room-thermostat-workshop.md and room-integrated-* evidence for exact test scope, seeds and limitations.
+
+Authoritative catalog UI:114 with workshops /150 projects. Remaining:36 Phase1 workshops, then61 Phase2 projects including workshops (97 total still pending). Full goal active. No dist/deployment in this checkpoint.
