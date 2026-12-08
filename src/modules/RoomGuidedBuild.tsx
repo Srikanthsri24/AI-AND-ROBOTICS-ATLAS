@@ -41,7 +41,10 @@ function Motion({runtime,preview,refs,publish,activate,session,usbMotion,powerMo
   const active=roomBuildSteps[next.current],fanPhase=active.phase==='fan-wires'?roomFanOutputPhase(roomBuildLocal(next,'fan-wires'),preview.current):null,key=next.current+':'+(fanPhase?.key??'');
   if(phaseKey.current!==key){phaseKey.current=key;activate(fanPhase?.part??active.part);}
   timer.current+=dt;if(timer.current>.1||next.completed!==previous.completed){timer.current=0;publish({...next});}
- },-.4);return null;
+ },-.4);
+ // The wire renderers update their own geometry at -.3. Apply staged
+ // visibility afterwards so a future complete lead cannot reappear.
+ useFrame(()=>{const root=three.scene.getObjectByName('room-guided-build-hardware');if(!root)return;for(const[phase,keys,prefix]of[['feeds',['5v','gnd'],'room-feed-'],['sensor-wires',['VIN','GND','SDA','SCL'],'room-sensor-wire-']]as const){const local=roomBuildLocal(runtime.current,phase),count=Math.min(keys.length,Math.floor(local.current/2)+1);keys.forEach((key,index)=>{const wire=root.getObjectByName(prefix+key+'-assembly');if(wire)wire.visible=index<count;});}},-.2);return null;
 }
 function View({runtime,preview,selected,hit,focus,refs,inspection,onParts}:{refs:MotionRefs;inspection:{current:RoomInspectionPlan|null};onParts:(ids:string[])=>void;runtime:{current:RoomBuildState};preview:{current:number|null};selected:string;hit:{current:Hit};focus:{current:{mode:string;revision:number}}}){
  const s=useThree(),anchor=useRef<Group>(null),lastCamera=useRef(''),lastSelection=useRef(''),originals=useRef(new Map<Mesh,Material|Material[]>()),automatic=useRef<FloodAnchor|null>(null),ray=useRef(new Raycaster()),registry=useRef({ids:[]as string[],unowned:0}),registryStep=useRef(-1);
