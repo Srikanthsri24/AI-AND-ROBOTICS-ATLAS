@@ -1,0 +1,28 @@
+import {memo,useEffect,useMemo,useRef,type ReactNode} from 'react';
+import {useFrame,type ThreeEvent} from '@react-three/fiber';
+import {Group,Path,Shape,TubeGeometry,Vector3} from 'three';
+import {rewriteCubeSatTube} from './cubesat-tube-motion';
+import {roomHarnessSpecs,roomHarnessPorts,roomHarnessCurve,roomHarnessPlugPose,type RoomHarnessMotion} from '../data/room-driver-harness';
+type Props={selected:string;choose:(id:string,e?:ThreeEvent<MouseEvent>)=>void;motion:{current:RoomHarnessMotion}};
+const shellSettings={depth:11.2,bevelEnabled:false},gripSettings={depth:6,bevelEnabled:false},bootSettings={depth:1,bevelEnabled:false,curveSegments:24};
+const Lead=memo(function Lead({wire,selected,choose,motion}:{wire:typeof roomHarnessSpecs[number]}&Props){
+ const mover=useRef<Group>(null),last=useRef(''),geometry=useMemo(()=>new TubeGeometry(roomHarnessCurve(wire.key,motion.current),220,.45,10,false),[wire.key]);useEffect(()=>()=>geometry.dispose(),[geometry]);
+ const shapes=useMemo(()=>{const grip=new Shape();grip.moveTo(-1.05,-1.05);grip.lineTo(1.05,-1.05);grip.lineTo(1.05,1.05);grip.lineTo(-1.05,1.05);grip.closePath();const h=new Path();h.moveTo(-.45,-.45);h.lineTo(-.45,.45);h.lineTo(.45,.45);h.lineTo(.45,-.45);h.closePath();grip.holes.push(h);const boot=new Shape();boot.absarc(0,0,.65,0,Math.PI*2,false);const b=new Path();b.absarc(0,0,.3,0,Math.PI*2,true);boot.holes.push(b);return{grip,boot};},[]);
+ useFrame(()=>{const m=motion.current,key=m.plug+'/'+m.ends[wire.key];if(last.current!==key){mover.current?.position.copy(roomHarnessPorts(wire.key,m).tip);rewriteCubeSatTube(geometry,roomHarnessCurve(wire.key,m));last.current=key;}},-.3);
+ const id='room-harness-'+wire.key,c=(owner:string,color:string)=>selected===owner?'#b78be8':color,tag=(owner:string,node:ReactNode)=><group name={owner} userData={{partId:owner}} onClick={e=>{e.stopPropagation();choose(owner,e);}}>{node}</group>;
+ return <group name={id+'-lead'}>{tag(id+'-jacket',<mesh name={id+'-jacket-tube'} geometry={geometry} castShadow><meshStandardMaterial color={c(id+'-jacket',wire.color)} roughness={.55}/></mesh>)}<group name={id+'-mover'} ref={mover} position={roomHarnessPorts(wire.key,motion.current).tip} rotation={[0,0,wire.key==='signal'?0:-Math.PI/2]}>
+ {tag(id+'-contact',<><mesh name={id+'-shaft'} position={[0,3,0]}><boxGeometry args={[.64,6,.64]}/><meshStandardMaterial color={c(id+'-contact','#b9ac83')} metalness={.75} roughness={.3}/></mesh><mesh name={id+'-crimp'} position={[0,9.5,0]}><cylinderGeometry args={[.24,.24,7,24]}/><meshStandardMaterial color={c(id+'-contact','#b9ac83')} metalness={.75} roughness={.3}/></mesh></>)}
+ {tag(id+'-grip',<><mesh name={id+'-housing'} position={[0,6,0]} rotation={[-Math.PI/2,0,0]} castShadow><extrudeGeometry args={[shapes.grip,gripSettings]}/><meshStandardMaterial color={c(id+'-grip','#293748')} roughness={.6}/></mesh><mesh name={id+'-boot'} position={[0,12,0]} rotation={[-Math.PI/2,0,0]}><extrudeGeometry args={[shapes.boot,bootSettings]}/><meshStandardMaterial color={c(id+'-grip',wire.color)} roughness={.6}/></mesh></>)}
+ </group></group>;
+});
+export default function RoomDriverHarness({selected,choose,motion}:Props){
+ const plug=useRef<Group>(null);useFrame(()=>{plug.current?.position.copy(roomHarnessPlugPose(motion.current.plug)).add(new Vector3(207,231,-66));},-.3);
+ const shell=useMemo(()=>{const s=new Shape();s.moveTo(-3.35,1.3);s.lineTo(3.35,1.3);s.lineTo(3.35,4.9);s.lineTo(-3.35,4.9);s.closePath();for(const w of roomHarnessSpecs){const h=new Path(),x=-w.z;h.moveTo(x-.47,2.4-.47);h.lineTo(x-.47,2.4+.47);h.lineTo(x+.47,2.4+.47);h.lineTo(x+.47,2.4-.47);h.closePath();s.holes.push(h);}return s;},[]);
+ const c=(id:string,color:string)=>selected===id?'#b78be8':color,tag=(id:string,node:ReactNode)=><group key={id} name={id} userData={{partId:id}} onClick={e=>{e.stopPropagation();choose(id,e);}}>{node}</group>;
+ return <group name="room-driver-input-harness"><group name="room-harness-plug-mover" ref={plug} position={roomHarnessPlugPose(motion.current.plug).add(new Vector3(207,231,-66))}>
+ {tag('room-harness-plug',<mesh name="room-harness-shell" position={[-17,0,0]} rotation={[0,Math.PI/2,0]} castShadow><extrudeGeometry args={[shell,shellSettings]}/><meshStandardMaterial color={c('room-harness-plug','#e9e1cc')} roughness={.55}/></mesh>)}
+ {tag('room-harness-key',<mesh name="room-harness-rib" position={[-11,5.25,0]} castShadow><boxGeometry args={[3,.7,1.6]}/><meshStandardMaterial color={c('room-harness-key','#e9e1cc')} roughness={.55}/></mesh>)}
+ {roomHarnessSpecs.map(w=>{const id='room-harness-'+w.key+'-socket';return tag(id,<>{[-1,1].map(side=><mesh key={side} name={id+'-leaf-'+side} position={[-8.7,2.4+side*.22,w.z]}><boxGeometry args={[5,.08,.5]}/><meshStandardMaterial color={c(id,'#bca76e')} metalness={.8} roughness={.3}/></mesh>)}<mesh name={id+'-bridge'} position={[-11.6,2.4,w.z]}><boxGeometry args={[1,.54,.5]}/><meshStandardMaterial color={c(id,'#bca76e')} metalness={.8} roughness={.3}/></mesh><mesh name={id+'-crimp'} position={[-14.9,2.4,w.z]} rotation={[0,0,Math.PI/2]}><cylinderGeometry args={[.22,.22,6.2,24]}/><meshStandardMaterial color={c(id,'#bca76e')} metalness={.8} roughness={.3}/></mesh></>);})}
+ {roomHarnessSpecs.map(w=><mesh key={w.key} name={'room-harness-'+w.key+'-factory-boot'} userData={{partId:'room-harness-'+w.key+'-jacket'}} position={[-16.9,2.4,w.z]} rotation={[0,0,Math.PI/2]} onClick={e=>{e.stopPropagation();choose('room-harness-'+w.key+'-jacket',e);}}><cylinderGeometry args={[.45,.45,2.2,24]}/><meshStandardMaterial color={c('room-harness-'+w.key+'-jacket',w.color)} roughness={.55}/></mesh>)}
+ </group>{roomHarnessSpecs.map(wire=><Lead key={wire.key} {...{wire,selected,choose,motion}}/>)}</group>;
+}

@@ -1,0 +1,4 @@
+Full-project command: node node_modules/typescript/bin/tsc -b
+Exit status: 0
+Diagnostics: none
+Final focused strict TypeScript after all camera-only refinements: exit 0, no diagnostics.

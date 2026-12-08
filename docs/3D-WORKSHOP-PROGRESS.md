@@ -3736,3 +3736,14 @@ Final desktop/phone replay passes three real-time fitting actions, all12 actual 
 This is private development, not a public sixth workshop. Earlier mechanical placement still needs to carry the complete prewired module, and final kit imagery must show it. Driver/reference/fan harness, full controller/calibration integration, persistence/reference returns and narrated working demo remain. Directory76 stays unregistered:113/150 Phase1 published,37 Phase1 plus61 Phase2 pending (98 total). Full goal stays active. No dist build/deployment.
 
 Final full-project TypeScript also passes with no diagnostics. Reviewed the actual rear joint close-up and retained its native surface-click capture. The prewired target-dial checkpoint remains private and does not change published totals.
+
+
+## Room driver input — keyed harness checkpoint (private)
+
+Added the complete three-wire keyed input harness: real hollow housing/guide rib, paired female contacts/crimps,200 mm factory leads, intact free male pins and hollow grips (14 selectable owners). Four actions seat the whole plug, fit Uno D6 and open/insert/tighten the independent VIN/GND adapter clamps. The actual screw subunit now has a named pivot; its animation keeps the screw centred on the terminal. A later camera correction exposes the actual negative pin from its own side.
+
+Final desktop/phone replay passes all four actions,14 actual pointer selections/highlights/attached labels,24 desktop physical snapshots, correct driver/Uno spring engagement, actual brass/pin and screw/pin contact, paused playback, preview locks and Reset. Moving-jacket labels follow their actual triangle buffers, and all three tube geometry/position/normal/index references remain retained. Browser closes and exits0. All50 room tests, full-project TypeScript and final focused strict TypeScript pass. Precise evidence/limits: `docs/qa/room-thermostat-workshop.md`.
+
+Directory76 remains private/unregistered. It still needs the separate Uno-to-driver ground reference, fan output leads, integrated mechanical/prewired-module flow, complete controller/calibration integration, persistence/reference returns, matching kit images and narrated working demo. Public inventory stays113/150 Phase1;37 Phase1 and61 Phase2 remain (98 total). Full goal remains active. No dist build/deployment.
+
+Final normal clamp-view refinement: each side now shows the actual entry face without the room wall obscuring the grip. A focused native replay passes both widths,24 open/insert/tighten snapshots, all4,572 relevant physical vertices in frame, real screw pivot/travel/rotation, preview locks and eight normal-view grip clicks/attached labels. Browser closes and exits0. Exact current/superseded camera evidence and captures are recorded in the room QA document. Whole-scene/owner inspection views and physical geometry are unchanged.

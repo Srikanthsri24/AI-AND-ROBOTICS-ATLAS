@@ -1,0 +1,45 @@
+Checking driver input harness 1300 0
+Actual fitting / contacts / staged clearance / playback PASS 1300 0
+Checking driver input harness 1300 1
+Actual fitting / contacts / staged clearance / playback PASS 1300 1
+Checking driver input harness 1300 2
+Actual fitting / contacts / staged clearance / playback PASS 1300 2
+Checking driver input harness 1300 3
+Actual fitting / contacts / staged clearance / playback PASS 1300 3
+Actual harness owner / highlight / attached label PASS 1300 room-harness-plug
+Actual harness owner / highlight / attached label PASS 1300 room-harness-key
+Actual harness owner / highlight / attached label PASS 1300 room-harness-signal-socket
+Actual harness owner / highlight / attached label PASS 1300 room-harness-signal-jacket
+Actual harness owner / highlight / attached label PASS 1300 room-harness-signal-contact
+Actual harness owner / highlight / attached label PASS 1300 room-harness-signal-grip
+Actual harness owner / highlight / attached label PASS 1300 room-harness-vin-socket
+Actual harness owner / highlight / attached label PASS 1300 room-harness-vin-jacket
+Actual harness owner / highlight / attached label PASS 1300 room-harness-vin-contact
+Actual harness owner / highlight / attached label PASS 1300 room-harness-vin-grip
+Actual harness owner / highlight / attached label PASS 1300 room-harness-ground-socket
+Actual harness owner / highlight / attached label PASS 1300 room-harness-ground-jacket
+Actual harness owner / highlight / attached label PASS 1300 room-harness-ground-contact
+Actual harness owner / highlight / attached label PASS 1300 room-harness-ground-grip
+Checking driver input harness 390 0
+Actual fitting / contacts / staged clearance / playback PASS 390 0
+Checking driver input harness 390 1
+Actual fitting / contacts / staged clearance / playback PASS 390 1
+Checking driver input harness 390 2
+Actual fitting / contacts / staged clearance / playback PASS 390 2
+Checking driver input harness 390 3
+Actual fitting / contacts / staged clearance / playback PASS 390 3
+Actual harness owner / highlight / attached label PASS 390 room-harness-plug
+Actual harness owner / highlight / attached label PASS 390 room-harness-key
+Actual harness owner / highlight / attached label PASS 390 room-harness-signal-socket
+Actual harness owner / highlight / attached label PASS 390 room-harness-signal-jacket
+Actual harness owner / highlight / attached label PASS 390 room-harness-signal-contact
+Actual harness owner / highlight / attached label PASS 390 room-harness-signal-grip
+Actual harness owner / highlight / attached label PASS 390 room-harness-vin-socket
+Actual harness owner / highlight / attached label PASS 390 room-harness-vin-jacket
+Actual harness owner / highlight / attached label PASS 390 room-harness-vin-contact
+Actual harness owner / highlight / attached label PASS 390 room-harness-vin-grip
+Actual harness owner / highlight / attached label PASS 390 room-harness-ground-socket
+Actual harness owner / highlight / attached label PASS 390 room-harness-ground-jacket
+Actual harness owner / highlight / attached label PASS 390 room-harness-ground-contact
+Actual harness owner / highlight / attached label PASS 390 room-harness-ground-grip
+Room driver harness browser closed
