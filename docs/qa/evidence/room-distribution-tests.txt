@@ -1,0 +1,11 @@
+✔ complete breadboard with its factory clips moves as one fitting; preview and pause cannot complete it (1.859899ms)
+✔ 170 distinct sockets retain the 2.54 mm grid in 34 isolated five-contact clips (3.967689ms)
+✔ only two separate clips receive logic feeds, sensor and dial returns; fan positive is excluded (1.498058ms)
+ℹ tests 3
+ℹ suites 0
+ℹ pass 3
+ℹ fail 0
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 496.889673

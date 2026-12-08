@@ -1,0 +1,85 @@
+Actual factory part / socket / support selection PASS 1300 room-distribution-housing
+Actual factory part / socket / support selection PASS 1300 room-distribution-adhesive
+Actual factory part / socket / support selection PASS 1300 room-distribution-strip-0-upper
+Actual factory part / socket / support selection PASS 1300 room-distribution-strip-0-lower
+Actual factory part / socket / support selection PASS 1300 room-distribution-strip-1-upper
+Actual factory part / socket / support selection PASS 1300 room-distribution-strip-1-lower
+Actual factory part / socket / support selection PASS 1300 room-distribution-strip-2-upper
+Actual factory part / socket / support selection PASS 1300 room-distribution-strip-2-lower
+Actual factory part / socket / support selection PASS 1300 room-distribution-strip-3-upper
+Actual factory part / socket / support selection PASS 1300 room-distribution-strip-3-lower
+Actual factory part / socket / support selection PASS 1300 room-distribution-strip-4-upper
+Actual factory part / socket / support selection PASS 1300 room-distribution-strip-4-lower
+Actual factory part / socket / support selection PASS 1300 room-distribution-strip-5-upper
+Actual factory part / socket / support selection PASS 1300 room-distribution-strip-5-lower
+Actual factory part / socket / support selection PASS 1300 room-distribution-strip-6-upper
+Actual factory part / socket / support selection PASS 1300 room-distribution-strip-6-lower
+Actual factory part / socket / support selection PASS 1300 room-distribution-strip-7-upper
+Actual factory part / socket / support selection PASS 1300 room-distribution-strip-7-lower
+Actual factory part / socket / support selection PASS 1300 room-distribution-strip-8-upper
+Actual factory part / socket / support selection PASS 1300 room-distribution-strip-8-lower
+Actual factory part / socket / support selection PASS 1300 room-distribution-strip-9-upper
+Actual factory part / socket / support selection PASS 1300 room-distribution-strip-9-lower
+Actual factory part / socket / support selection PASS 1300 room-distribution-strip-10-upper
+Actual factory part / socket / support selection PASS 1300 room-distribution-strip-10-lower
+Actual factory part / socket / support selection PASS 1300 room-distribution-strip-11-upper
+Actual factory part / socket / support selection PASS 1300 room-distribution-strip-11-lower
+Actual factory part / socket / support selection PASS 1300 room-distribution-strip-12-upper
+Actual factory part / socket / support selection PASS 1300 room-distribution-strip-12-lower
+Actual factory part / socket / support selection PASS 1300 room-distribution-strip-13-upper
+Actual factory part / socket / support selection PASS 1300 room-distribution-strip-13-lower
+Actual factory part / socket / support selection PASS 1300 room-distribution-strip-14-upper
+Actual factory part / socket / support selection PASS 1300 room-distribution-strip-14-lower
+Actual factory part / socket / support selection PASS 1300 room-distribution-strip-15-upper
+Actual factory part / socket / support selection PASS 1300 room-distribution-strip-15-lower
+Actual factory part / socket / support selection PASS 1300 room-distribution-strip-16-upper
+Actual factory part / socket / support selection PASS 1300 room-distribution-strip-16-lower
+170 actual openings / internal clip clearance / bearing stack PASS 1300 {
+  failed: [],
+  collision: [],
+  floorGap: -1.1920928688624599e-8,
+  baseGap: -1.1920929132713809e-8
+}
+Actual factory part / socket / support selection PASS 390 room-distribution-housing
+Actual factory part / socket / support selection PASS 390 room-distribution-adhesive
+Actual factory part / socket / support selection PASS 390 room-distribution-strip-0-upper
+Actual factory part / socket / support selection PASS 390 room-distribution-strip-0-lower
+Actual factory part / socket / support selection PASS 390 room-distribution-strip-1-upper
+Actual factory part / socket / support selection PASS 390 room-distribution-strip-1-lower
+Actual factory part / socket / support selection PASS 390 room-distribution-strip-2-upper
+Actual factory part / socket / support selection PASS 390 room-distribution-strip-2-lower
+Actual factory part / socket / support selection PASS 390 room-distribution-strip-3-upper
+Actual factory part / socket / support selection PASS 390 room-distribution-strip-3-lower
+Actual factory part / socket / support selection PASS 390 room-distribution-strip-4-upper
+Actual factory part / socket / support selection PASS 390 room-distribution-strip-4-lower
+Actual factory part / socket / support selection PASS 390 room-distribution-strip-5-upper
+Actual factory part / socket / support selection PASS 390 room-distribution-strip-5-lower
+Actual factory part / socket / support selection PASS 390 room-distribution-strip-6-upper
+Actual factory part / socket / support selection PASS 390 room-distribution-strip-6-lower
+Actual factory part / socket / support selection PASS 390 room-distribution-strip-7-upper
+Actual factory part / socket / support selection PASS 390 room-distribution-strip-7-lower
+Actual factory part / socket / support selection PASS 390 room-distribution-strip-8-upper
+Actual factory part / socket / support selection PASS 390 room-distribution-strip-8-lower
+Actual factory part / socket / support selection PASS 390 room-distribution-strip-9-upper
+Actual factory part / socket / support selection PASS 390 room-distribution-strip-9-lower
+Actual factory part / socket / support selection PASS 390 room-distribution-strip-10-upper
+Actual factory part / socket / support selection PASS 390 room-distribution-strip-10-lower
+Actual factory part / socket / support selection PASS 390 room-distribution-strip-11-upper
+Actual factory part / socket / support selection PASS 390 room-distribution-strip-11-lower
+Actual factory part / socket / support selection PASS 390 room-distribution-strip-12-upper
+Actual factory part / socket / support selection PASS 390 room-distribution-strip-12-lower
+Actual factory part / socket / support selection PASS 390 room-distribution-strip-13-upper
+Actual factory part / socket / support selection PASS 390 room-distribution-strip-13-lower
+Actual factory part / socket / support selection PASS 390 room-distribution-strip-14-upper
+Actual factory part / socket / support selection PASS 390 room-distribution-strip-14-lower
+Actual factory part / socket / support selection PASS 390 room-distribution-strip-15-upper
+Actual factory part / socket / support selection PASS 390 room-distribution-strip-15-lower
+Actual factory part / socket / support selection PASS 390 room-distribution-strip-16-upper
+Actual factory part / socket / support selection PASS 390 room-distribution-strip-16-lower
+170 actual openings / internal clip clearance / bearing stack PASS 390 {
+  failed: [],
+  collision: [],
+  floorGap: -1.1920928688624599e-8,
+  baseGap: -1.1920929132713809e-8
+}
+Room distribution native browser closed
