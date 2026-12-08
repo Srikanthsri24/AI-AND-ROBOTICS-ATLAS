@@ -1,0 +1,11 @@
+Actual operation camera frame 1300 Whole workbench {"count":2075610,"outside":0,"left":-0.8928571428140375,"right":0.8928571428571429,"bottom":-0.43953746203511224,"top":0.4395375585532973,"focus":"","overflow":false}
+Actual operation camera frame 1300 Rover close-up {"count":1874104,"outside":0,"left":-0.8928570229743792,"right":0.8928571428571435,"bottom":-0.5173067713187824,"top":0.5173068780011912,"focus":"@car","overflow":false}
+Following rover camera 1300 gripped {"count":1874104,"outside":0,"left":-0.8928570229743793,"right":0.8399041048959756,"bottom":-0.5173106771565014,"top":0.5173068780011911,"focus":"@car","overflow":false}
+Following rover camera 1300 lifted {"count":1874104,"outside":0,"left":-0.8928570229743792,"right":0.933797243726709,"bottom":-0.5173592914650784,"top":0.5173068780011911,"focus":"@car","overflow":false}
+Following rover camera 1300 placed {"count":1874104,"outside":0,"left":-0.8928570229743793,"right":0.7593977830654487,"bottom":-0.5173316140607251,"top":0.5173068780011911,"focus":"@car","overflow":false}
+Actual operation camera frame 390 Whole workbench {"count":2075610,"outside":0,"left":-0.8928571428221634,"right":0.8928571428571422,"bottom":-0.387848065373903,"top":0.3878481072967217,"focus":"","overflow":false}
+Actual operation camera frame 390 Rover close-up {"count":1874104,"outside":0,"left":-0.8928570795832896,"right":0.8928571428571437,"bottom":-0.4564496029276138,"top":0.45644964502041246,"focus":"@car","overflow":false}
+Following rover camera 390 gripped {"count":1874104,"outside":0,"left":-0.8928570795832901,"right":0.8393586836659487,"bottom":-0.45644699149387546,"top":0.4564496450204125,"focus":"@car","overflow":false}
+Following rover camera 390 lifted {"count":1874104,"outside":0,"left":-0.8928570795832899,"right":0.9249220777771473,"bottom":-0.4564852900489058,"top":0.45644964502041246,"focus":"@car","overflow":false}
+Following rover camera 390 placed {"count":1874104,"outside":0,"left":-0.8928570795832899,"right":0.7649753447340688,"bottom":-0.4564320755320453,"top":0.45644964502041246,"focus":"@car","overflow":false}
+Motion operation framing native browser closed

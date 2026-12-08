@@ -3691,3 +3691,10 @@ This is a private checkpoint, not a new published workshop. Continue final tethe
 Complete guided pickup/lift/placement passed new actual controller-tether mesh/contact checks at four operating snapshots. All six sources follow the moving car, all destinations remain connected and all matching soft channels are measured before accepting contact. Phone replay passed six actual fitting actions, part highlights/explanations, source interlocks, five pad poses, framing and reset. Browsers closed normally; evidence and limits are recorded in `docs/qa/motion-pick-workshop.md`. No application source changed in this follow-up.
 
 Complete loom/close-up visuals and final image/copy/framing still require improvement before unseeded/recovery/release verification. Directory75 sixth workshop remains private. Counts remain 112/150 registered, 38 Phase1 and 61 Phase2 pending. No dist build or deployment; full goal active.
+
+
+## Motion finished-demo camera and controls — 8 December 2026 (private)
+
+Finished demo now opens with a front-side rover close-up, retains whole-workbench access, gives the scene more desktop space and uses a shorter phone canvas. Solid purple Play and active camera indicators improve control hierarchy. Hardware remains rendered. New native verification measures every visible geometry vertex/instance in both views and follows the rover at gripping, raised and placed snapshots on desktop and phone; no clipped rover vertices or horizontal overflow, and complete demo/reset pass. All 124 motion tests and final TypeScript pass. Exact scope and screenshots are recorded in `docs/qa/motion-pick-workshop.md`.
+
+The loom still needs visual refinement. Final full-project image/public copy and complete unseeded assembly/recovery/release checks remain pending. Directory75 sixth workshop remains private/unregistered. Counts remain 112/150 registered, 38 Phase1 plus 61 Phase2 pending. No dist build or deployment; full goal active.
