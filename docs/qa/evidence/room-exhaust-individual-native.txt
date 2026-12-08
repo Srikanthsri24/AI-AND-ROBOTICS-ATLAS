@@ -1,0 +1,63 @@
+Actual part click / highlight / explanation PASS 1300 room-fan-case
+Actual part click / highlight / explanation PASS 1300 room-fan-motor
+Actual part click / highlight / explanation PASS 1300 room-fan-rotor
+Actual part click / highlight / explanation PASS 1300 room-fan-guard
+Actual part click / highlight / explanation PASS 1300 room-fan-spacer-0
+Actual part click / highlight / explanation PASS 1300 room-fan-screw-0
+Actual part click / highlight / explanation PASS 1300 room-fan-washer-0
+Actual part click / highlight / explanation PASS 1300 room-fan-nut-0
+Actual part click / highlight / explanation PASS 1300 room-fan-spacer-1
+Actual part click / highlight / explanation PASS 1300 room-fan-screw-1
+Actual part click / highlight / explanation PASS 1300 room-fan-washer-1
+Actual part click / highlight / explanation PASS 1300 room-fan-nut-1
+Actual part click / highlight / explanation PASS 1300 room-fan-spacer-2
+Actual part click / highlight / explanation PASS 1300 room-fan-screw-2
+Actual part click / highlight / explanation PASS 1300 room-fan-washer-2
+Actual part click / highlight / explanation PASS 1300 room-fan-nut-2
+Actual part click / highlight / explanation PASS 1300 room-fan-spacer-3
+Actual part click / highlight / explanation PASS 1300 room-fan-screw-3
+Actual part click / highlight / explanation PASS 1300 room-fan-washer-3
+Actual part click / highlight / explanation PASS 1300 room-fan-nut-3
+Actual part click / highlight / explanation PASS 1300 room-fan-red
+Actual part click / highlight / explanation PASS 1300 room-fan-black
+Actual geometry fits 1300 false { count: 45278, outside: 0 }
+Actual geometry fits 1300 true { count: 45278, outside: 0 }
+Actual bores / rotor envelope / guard clearance PASS 1300 {
+  failed: [],
+  radius: 16.529196714214766,
+  aperture: 17.5,
+  guardGap: 4.099999999254941
+}
+Actual rotor motion / pause / no overflow PASS 1300
+Actual part click / highlight / explanation PASS 390 room-fan-case
+Actual part click / highlight / explanation PASS 390 room-fan-motor
+Actual part click / highlight / explanation PASS 390 room-fan-rotor
+Actual part click / highlight / explanation PASS 390 room-fan-guard
+Actual part click / highlight / explanation PASS 390 room-fan-spacer-0
+Actual part click / highlight / explanation PASS 390 room-fan-screw-0
+Actual part click / highlight / explanation PASS 390 room-fan-washer-0
+Actual part click / highlight / explanation PASS 390 room-fan-nut-0
+Actual part click / highlight / explanation PASS 390 room-fan-spacer-1
+Actual part click / highlight / explanation PASS 390 room-fan-screw-1
+Actual part click / highlight / explanation PASS 390 room-fan-washer-1
+Actual part click / highlight / explanation PASS 390 room-fan-nut-1
+Actual part click / highlight / explanation PASS 390 room-fan-spacer-2
+Actual part click / highlight / explanation PASS 390 room-fan-screw-2
+Actual part click / highlight / explanation PASS 390 room-fan-washer-2
+Actual part click / highlight / explanation PASS 390 room-fan-nut-2
+Actual part click / highlight / explanation PASS 390 room-fan-spacer-3
+Actual part click / highlight / explanation PASS 390 room-fan-screw-3
+Actual part click / highlight / explanation PASS 390 room-fan-washer-3
+Actual part click / highlight / explanation PASS 390 room-fan-nut-3
+Actual part click / highlight / explanation PASS 390 room-fan-red
+Actual part click / highlight / explanation PASS 390 room-fan-black
+Actual geometry fits 390 false { count: 45278, outside: 0 }
+Actual geometry fits 390 true { count: 45278, outside: 0 }
+Actual bores / rotor envelope / guard clearance PASS 390 {
+  failed: [],
+  radius: 16.529196714214766,
+  aperture: 17.5,
+  guardGap: 4.099999999254941
+}
+Actual rotor motion / pause / no overflow PASS 390
+Room exhaust native browser closed

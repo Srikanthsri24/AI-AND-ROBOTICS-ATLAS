@@ -1,0 +1,91 @@
+Checking fitting 1300 0
+Actual selection / staged pose / playback PASS 1300 0 room-floor
+Checking fitting 1300 1
+Actual selection / staged pose / playback PASS 1300 1 room-rear-wall
+Checking fitting 1300 2
+Actual selection / staged pose / playback PASS 1300 2 room-inlet-wall
+Checking fitting 1300 3
+Actual selection / staged pose / playback PASS 1300 3 room-side-wall
+Checking fitting 1300 4
+Actual selection / staged pose / playback PASS 1300 4 room-fan-case
+Checking fitting 1300 5
+Actual selection / staged pose / playback PASS 1300 5 room-fan-spacer-0
+Checking fitting 1300 6
+Actual selection / staged pose / playback PASS 1300 6 room-fan-spacer-1
+Checking fitting 1300 7
+Actual selection / staged pose / playback PASS 1300 7 room-fan-spacer-2
+Checking fitting 1300 8
+Actual selection / staged pose / playback PASS 1300 8 room-fan-spacer-3
+Checking fitting 1300 9
+Actual selection / staged pose / playback PASS 1300 9 room-fan-guard
+Checking fitting 1300 10
+Actual selection / staged pose / playback PASS 1300 10 room-fan-screw-0
+Checking fitting 1300 11
+Actual selection / staged pose / playback PASS 1300 11 room-fan-screw-1
+Checking fitting 1300 12
+Actual selection / staged pose / playback PASS 1300 12 room-fan-screw-2
+Checking fitting 1300 13
+Actual selection / staged pose / playback PASS 1300 13 room-fan-screw-3
+Checking fitting 1300 14
+Actual selection / staged pose / playback PASS 1300 14 room-fan-washer-0
+Checking fitting 1300 15
+Actual selection / staged pose / playback PASS 1300 15 room-fan-washer-1
+Checking fitting 1300 16
+Actual selection / staged pose / playback PASS 1300 16 room-fan-washer-2
+Checking fitting 1300 17
+Actual selection / staged pose / playback PASS 1300 17 room-fan-washer-3
+Checking fitting 1300 18
+Actual selection / staged pose / playback PASS 1300 18 room-fan-nut-0
+Checking fitting 1300 19
+Actual selection / staged pose / playback PASS 1300 19 room-fan-nut-1
+Checking fitting 1300 20
+Actual selection / staged pose / playback PASS 1300 20 room-fan-nut-2
+Checking fitting 1300 21
+Actual selection / staged pose / playback PASS 1300 21 room-fan-nut-3
+Complete bolt axes / phone layout / reset PASS 1300
+Checking fitting 390 0
+Actual selection / staged pose / playback PASS 390 0 room-floor
+Checking fitting 390 1
+Actual selection / staged pose / playback PASS 390 1 room-rear-wall
+Checking fitting 390 2
+Actual selection / staged pose / playback PASS 390 2 room-inlet-wall
+Checking fitting 390 3
+Actual selection / staged pose / playback PASS 390 3 room-side-wall
+Checking fitting 390 4
+Actual selection / staged pose / playback PASS 390 4 room-fan-case
+Checking fitting 390 5
+Actual selection / staged pose / playback PASS 390 5 room-fan-spacer-0
+Checking fitting 390 6
+Actual selection / staged pose / playback PASS 390 6 room-fan-spacer-1
+Checking fitting 390 7
+Actual selection / staged pose / playback PASS 390 7 room-fan-spacer-2
+Checking fitting 390 8
+Actual selection / staged pose / playback PASS 390 8 room-fan-spacer-3
+Checking fitting 390 9
+Actual selection / staged pose / playback PASS 390 9 room-fan-guard
+Checking fitting 390 10
+Actual selection / staged pose / playback PASS 390 10 room-fan-screw-0
+Checking fitting 390 11
+Actual selection / staged pose / playback PASS 390 11 room-fan-screw-1
+Checking fitting 390 12
+Actual selection / staged pose / playback PASS 390 12 room-fan-screw-2
+Checking fitting 390 13
+Actual selection / staged pose / playback PASS 390 13 room-fan-screw-3
+Checking fitting 390 14
+Actual selection / staged pose / playback PASS 390 14 room-fan-washer-0
+Checking fitting 390 15
+Actual selection / staged pose / playback PASS 390 15 room-fan-washer-1
+Checking fitting 390 16
+Actual selection / staged pose / playback PASS 390 16 room-fan-washer-2
+Checking fitting 390 17
+Actual selection / staged pose / playback PASS 390 17 room-fan-washer-3
+Checking fitting 390 18
+Actual selection / staged pose / playback PASS 390 18 room-fan-nut-0
+Checking fitting 390 19
+Actual selection / staged pose / playback PASS 390 19 room-fan-nut-1
+Checking fitting 390 20
+Actual selection / staged pose / playback PASS 390 20 room-fan-nut-2
+Checking fitting 390 21
+Actual selection / staged pose / playback PASS 390 21 room-fan-nut-3
+Complete bolt axes / phone layout / reset PASS 390
+Room shell native browser closed

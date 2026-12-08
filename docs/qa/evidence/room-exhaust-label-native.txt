@@ -1,0 +1,13 @@
+Clicked actual rotor triangle retains moving label anchor PASS 1300 {
+  error: 4.440892098500626e-16,
+  travel: 5.850735051219061,
+  label: 'Seven-blade rotor',
+  style: 'position: absolute; top: 0px; left: 0px; pointer-events: none; z-index: 2; display: block; max-width: 1210px; transform: translate(485.879px, 161.204px) translate(-50%, -50%);'
+}
+Clicked actual rotor triangle retains moving label anchor PASS 390 {
+  error: 6.280369834735101e-16,
+  travel: 5.655107877064742,
+  label: 'Seven-blade rotor',
+  style: 'position: absolute; top: 0px; left: 0px; pointer-events: none; z-index: 2; display: block; max-width: 340px; transform: translate(102.318px, 183.272px) translate(-50%, -50%);'
+}
+Room exhaust moving-label native browser closed

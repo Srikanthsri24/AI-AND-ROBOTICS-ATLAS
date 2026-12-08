@@ -8,6 +8,8 @@ Latest addition: **Motion-Controlled Pick-and-Place Obstacle Avoider (`directory
 
 The original 150-project cohort is unchanged. All 113 registered workshops belong to it. Phase 2 remains unpublished. The catalog defaults to workshops, with All projects retaining 150 existing guides. **Next Phase 1 project: Smart Room Temperature Controller (`directory-76`).** It is not registered as a sixth workshop.
 
+Current private development: **Smart Room Temperature Controller (`directory-76`)**. Its source controller matches4,133 compiled-sketch snapshots. The cutaway room and nominal40 mm fan now have26 explained owners and22 actual mechanical fitting actions, including individually selectable spacers, screws, washers and nuts. Full desktop/phone mechanical replays pass; desktop covers88 sampled actual-geometry poses, and separate checks verify bolt axes and labels hiding behind the wall. Current strict targeted TypeScript and ten focused tests pass; the updated22-owner fan inspection passes at both widths; the final full-project compiler check is running. It stays unregistered. Circuit hardware/wiring, programming and experiments, persistence, finished demo, matched images and public release remain pending. See [room thermostat development QA](qa/room-thermostat-workshop.md).
+
 Previous addition: **GPS and GSM Location Tracker (`directory-67`)**, workshop112. See [GPS/GSM QA](qa/gps-gsm-workshop.md). Earlier notes below retain their dated counts and development status; they do not override this current inventory.
 
 ## Historical checkpoint notes
