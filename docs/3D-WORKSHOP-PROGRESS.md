@@ -3902,3 +3902,9 @@ Extended inspect-room-active-fitting-labels.cjs with mechanical/viewport/positio
 Together with230 wiring label samples, all83 actions now have sampled active-fitting callout evidence (470 snapshots). These240 new samples are controlled paused-state checks, not pointer clicks, new unseeded playback or proof of visibility at every unsampled moment. Other important-part inspection and final learner-flow checks remain separate. No application source changed in this checkpoint; the previously configured TypeScript result still matches the current TypeScript source fingerprint.
 
 Next: matched room-kit component imagery/selected-component references and public six-stage workshop integration/release verification. Room76 remains unregistered as a completed workshop; public counts stay113/150 Phase1, with37 Phase1 plus61 Phase2 pending. Full goal remains active. No dist/deployment.
+
+## Room component imagery and selected 3D references
+
+Replaced directory-76 component fallbacks with twelve unique renders of the actual authored workshop geometry, plus a matching full-room cover. All ten BOM groups now have matching selected-component 3D identification views; mounting hardware and prepared leads are explicit. Native desktop/phone checks cover actual selected-part clicks, purple material highlights and matching explanations. Separate harness and seven-lead views have their own connector checks and camera controls. Configured TypeScript passes. See docs/qa/room-thermostat-workshop.md and room-guide-kit evidence for the precise sampled coverage and limitations.
+
+Room76 remains unregistered pending public six-stage integration and final learner review. Public counts remain 113/150 Phase1, with37 Phase1 plus61 Phase2 pending. Full goal remains active; no dist/deployment.

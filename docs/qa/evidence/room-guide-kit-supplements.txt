@@ -1,0 +1,13 @@
+Pointer target 1300 harness { x: 237.83664062500014, y: 441, id: 'room-harness-vin-grip' }
+Clicked { selected: 'room-harness-vin-grip' }
+Supplement actual click/highlight/details/focus/whole PASS 1300 harness
+Pointer target 1300 wires { x: 188.8168750000001, y: 372.4, id: 'room-reference-driver-grip' }
+Clicked { selected: 'room-reference-driver-grip' }
+Supplement actual click/highlight/details/focus/whole PASS 1300 wires
+Pointer target 390 harness { x: 214.5000000000001, y: 387, id: 'room-harness-vin-grip' }
+Clicked { selected: 'room-harness-vin-grip' }
+Supplement actual click/highlight/details/focus/whole PASS 390 harness
+Pointer target 390 wires { x: 168.30000000000007, y: 324.65, id: 'room-reference-driver-grip' }
+Clicked { selected: 'room-reference-driver-grip' }
+Supplement actual click/highlight/details/focus/whole PASS 390 wires
+Room supplement browser closed

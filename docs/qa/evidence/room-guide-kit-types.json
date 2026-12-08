@@ -1,0 +1,7 @@
+{
+  "exitCode": 0,
+  "time": 1796763302.469169,
+  "command": "node node_modules/typescript/bin/tsc -p tsconfig.json --incremental --tsBuildInfoFile /tmp/atlas-release-types.tsbuildinfo",
+  "sourceFileCount": 2259,
+  "sourceSha256": "80387e3a143dda2481d3698ea48c297283e2d30fa229c6092016aae31d74aeec"
+}
