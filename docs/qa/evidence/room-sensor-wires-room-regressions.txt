@@ -1,0 +1,52 @@
+✔ all five actual dial fittings require playback and preserve inspection / pause locks (5.700173ms)
+✔ factory body enters from rear; separate washer, nut and keyed knob enter from front (5.227335ms)
+✔ complete breadboard with its factory clips moves as one fitting; preview and pause cannot complete it (3.473268ms)
+✔ 170 distinct sockets retain the 2.54 mm grid in 34 isolated five-contact clips (17.73631ms)
+✔ only two separate clips receive logic feeds, sensor and dial returns; fan positive is excluded (2.835916ms)
+✔ all seven fan-driver fittings require playback and keep previews / pause from unlocking a step (5.218339ms)
+✔ pads precede supports, all supports precede board, and retaining screws come last (1.916008ms)
+✔ retained fan-driver source matches actual component nets and independent thermostat explanations (16.84722ms)
+✔ driver mounting centres retain actual source coordinates and separated input/output contacts (0.957968ms)
+✔ feed endpoints use the actual Uno sockets and two isolated assigned clips (8.852091ms)
+✔ both 150 mm feed jackets keep correct strain-relief endpoints over the complete travel grid (101.445082ms)
+✔ only real playback completes each of four ordered ends, and paused/preview poses cannot unlock Next (1.633441ms)
+✔ feed service bends leave a straight insertion corridor above both adjacent sockets (2.621835ms)
+✔ adapter precedes the intact source/cord/plug assembly and previews never unlock placement (6.14723ms)
+✔ fan cord retains length and actual endpoints through the complete barrel stroke (236.926681ms)
+✔ fan power is absent until enabled and fully seated; metadata keeps the independent rail distinct (2.985888ms)
+✔ all nine actual sensor fittings need playback; previews and pause cannot unlock a fitting (5.077958ms)
+✔ sensor assembly uses distinct authored parts, supports before board and fixings on correct sides (2.099508ms)
+✔ the four leads follow actual mounted header nets and independent source assignments (7.012395ms)
+✔ all four jackets preserve nominal length and correct perpendicular strain-relief endpoints (140.798908ms)
+✔ eight real fitting actions gate progression and contact inspection does not change completed assembly (0.964698ms)
+✔ every actual fitting requires playback; previews cannot complete or reveal future fittings (5.640103ms)
+✔ separate spacer, screw, washer and nut actions have distinct physical owners and correct sides (1.053498ms)
+✔ pause holds exact pose and reset remains an empty unpowered assembly (2.257273ms)
+✔ clockwise pointer and printed scale agree at endpoints and all ADC targets use the actual sketch mapping (8.796619ms)
+✔ actual fitting profiles have a D flat, clearance and a blind cap beyond the shaft tip (3.797742ms)
+Actual Arduino sketch parity snapshots: 4133
+✔ boot drives fan off; input changes wait for the 750 ms source sampling boundary (9.635646ms)
+✔ both threshold endpoints and the dead band preserve direction-dependent hysteresis (0.681524ms)
+✔ sensor failure latches not-ready, fan off and empty reading, then retries on next sample (7.308656ms)
+✔ library read failure differs from begin failure but both recover without a new sketch (0.589937ms)
+✔ ADC endpoints and every intermediate code use the sketch float mapping (3.482391ms)
+✔ rollover is unsigned; delayed loops sample once rather than fabricating historical readings (0.652537ms)
+✔ unchanged downloadable sketch agrees with controller over sampled edges, faults, ADC sweep and rollover (4470.615426ms)
+✔ all thirteen controller fittings require playback and keep previews / pause from unlocking a step (9.826009ms)
+✔ pads precede supports, all supports precede board, and retaining screws come last (2.764983ms)
+Source drill circles / union contours 97 91
+✔ retained official board matches the exact source layout hash and complete distinct part metadata (10.450829ms)
+✔ clockwise hole paths preserve isolated, duplicate and overlapping-drill unions without enlarging slots (27.815027ms)
+✔ thermostat role and socket datums stay tied to actual CAD coordinates (3.674251ms)
+✔ USB matches the current source-layout socket and each actual contact net (2.765306ms)
+✔ both plugs preserve jacket length/endpoints over a complete disconnected/seated grid (167.69168ms)
+✔ connect host first, disconnect Uno first; frame partitioning and pauses cannot create early power (3.601323ms)
+✔ fractional frame times never create negative travel or start the second plug early (3.168023ms)
+ℹ tests 42
+ℹ suites 0
+ℹ pass 42
+ℹ fail 0
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 6894.222766

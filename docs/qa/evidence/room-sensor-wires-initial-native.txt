@@ -1,0 +1,73 @@
+Checking sensor wire fitting 1300 0
+Actual sensor contact / staged clearance / playback PASS 1300 0
+Checking sensor wire fitting 1300 1
+Actual sensor contact / staged clearance / playback PASS 1300 1
+Checking sensor wire fitting 1300 2
+Actual sensor contact / staged clearance / playback PASS 1300 2
+Checking sensor wire fitting 1300 3
+Actual sensor contact / staged clearance / playback PASS 1300 3
+Checking sensor wire fitting 1300 4
+Actual sensor contact / staged clearance / playback PASS 1300 4
+Checking sensor wire fitting 1300 5
+Actual sensor contact / staged clearance / playback PASS 1300 5
+Checking sensor wire fitting 1300 6
+Actual sensor contact / staged clearance / playback PASS 1300 6
+Checking sensor wire fitting 1300 7
+Actual sensor contact / staged clearance / playback PASS 1300 7
+Actual sensor wire owner / material / label PASS 1300 room-sensor-wire-VIN
+Actual sensor wire owner / material / label PASS 1300 room-sensor-wire-VIN-source-contact
+Actual sensor wire owner / material / label PASS 1300 room-sensor-wire-VIN-source-grip
+Actual sensor wire owner / material / label PASS 1300 room-sensor-wire-VIN-sensor-contact
+Actual sensor wire owner / material / label PASS 1300 room-sensor-wire-VIN-sensor-grip
+Actual sensor wire owner / material / label PASS 1300 room-sensor-wire-GND
+Actual sensor wire owner / material / label PASS 1300 room-sensor-wire-GND-source-contact
+Actual sensor wire owner / material / label PASS 1300 room-sensor-wire-GND-source-grip
+Actual sensor wire owner / material / label PASS 1300 room-sensor-wire-GND-sensor-contact
+Actual sensor wire owner / material / label PASS 1300 room-sensor-wire-GND-sensor-grip
+Actual sensor wire owner / material / label PASS 1300 room-sensor-wire-SDA
+Actual sensor wire owner / material / label PASS 1300 room-sensor-wire-SDA-source-contact
+Actual sensor wire owner / material / label PASS 1300 room-sensor-wire-SDA-source-grip
+Actual sensor wire owner / material / label PASS 1300 room-sensor-wire-SDA-sensor-contact
+Actual sensor wire owner / material / label PASS 1300 room-sensor-wire-SDA-sensor-grip
+Actual sensor wire owner / material / label PASS 1300 room-sensor-wire-SCL
+Actual sensor wire owner / material / label PASS 1300 room-sensor-wire-SCL-source-contact
+Actual sensor wire owner / material / label PASS 1300 room-sensor-wire-SCL-source-grip
+Actual sensor wire owner / material / label PASS 1300 room-sensor-wire-SCL-sensor-contact
+Actual sensor wire owner / material / label PASS 1300 room-sensor-wire-SCL-sensor-grip
+Checking sensor wire fitting 390 0
+Actual sensor contact / staged clearance / playback PASS 390 0
+Checking sensor wire fitting 390 1
+Actual sensor contact / staged clearance / playback PASS 390 1
+Checking sensor wire fitting 390 2
+Actual sensor contact / staged clearance / playback PASS 390 2
+Checking sensor wire fitting 390 3
+Actual sensor contact / staged clearance / playback PASS 390 3
+Checking sensor wire fitting 390 4
+Actual sensor contact / staged clearance / playback PASS 390 4
+Checking sensor wire fitting 390 5
+Actual sensor contact / staged clearance / playback PASS 390 5
+Checking sensor wire fitting 390 6
+Actual sensor contact / staged clearance / playback PASS 390 6
+Checking sensor wire fitting 390 7
+Actual sensor contact / staged clearance / playback PASS 390 7
+Actual sensor wire owner / material / label PASS 390 room-sensor-wire-VIN
+Actual sensor wire owner / material / label PASS 390 room-sensor-wire-VIN-source-contact
+Actual sensor wire owner / material / label PASS 390 room-sensor-wire-VIN-source-grip
+Actual sensor wire owner / material / label PASS 390 room-sensor-wire-VIN-sensor-contact
+Actual sensor wire owner / material / label PASS 390 room-sensor-wire-VIN-sensor-grip
+Actual sensor wire owner / material / label PASS 390 room-sensor-wire-GND
+Actual sensor wire owner / material / label PASS 390 room-sensor-wire-GND-source-contact
+Actual sensor wire owner / material / label PASS 390 room-sensor-wire-GND-source-grip
+Actual sensor wire owner / material / label PASS 390 room-sensor-wire-GND-sensor-contact
+Actual sensor wire owner / material / label PASS 390 room-sensor-wire-GND-sensor-grip
+Actual sensor wire owner / material / label PASS 390 room-sensor-wire-SDA
+Actual sensor wire owner / material / label PASS 390 room-sensor-wire-SDA-source-contact
+Actual sensor wire owner / material / label PASS 390 room-sensor-wire-SDA-source-grip
+Actual sensor wire owner / material / label PASS 390 room-sensor-wire-SDA-sensor-contact
+Actual sensor wire owner / material / label PASS 390 room-sensor-wire-SDA-sensor-grip
+Actual sensor wire owner / material / label PASS 390 room-sensor-wire-SCL
+Actual sensor wire owner / material / label PASS 390 room-sensor-wire-SCL-source-contact
+Actual sensor wire owner / material / label PASS 390 room-sensor-wire-SCL-source-grip
+Actual sensor wire owner / material / label PASS 390 room-sensor-wire-SCL-sensor-contact
+Actual sensor wire owner / material / label PASS 390 room-sensor-wire-SCL-sensor-grip
+Room sensor wire browser closed

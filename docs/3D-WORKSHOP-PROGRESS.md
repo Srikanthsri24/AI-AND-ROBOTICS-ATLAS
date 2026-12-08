@@ -3714,3 +3714,14 @@ The return and separate 5V junctions now sit on individually selectable adhesive
 Current complete working demo passes four full-harness mesh/contact snapshots through placement. Phone replay passes six actual part selections, seven real actions, 21 enabled staged mesh checks, guards, framing, retained buffers and reset; browsers closed normally. Exact current/superseded evidence boundaries are in `docs/qa/motion-pick-workshop.md`. This is a private support/routing checkpoint, not full workshop visual approval.
 
 Final full-project image/public copy, remaining loom presentation, complete unseeded assembly and recovery/release checks remain pending. Directory75 sixth workshop stays unregistered. Counts remain 112/150 Phase1 registered, 38 Phase1 plus 61 Phase2 pending. No dist build or deployment; full goal active.
+
+
+## Room temperature controller — sensor wiring checkpoint (private)
+
+Added four individual SHT31 leads with eight ordered male/female fitting actions and 20 selectable physical owners. Actual Uno A4/A5 sockets and isolated logic distribution clips connect to the retained sensor header. Hollow female sockets have paired springs, bridge/crimp and clearance beyond the pin tip. Internal inspection withdraws the actual plug without changing completed assembly. Exact endpoint tangents and separated routes preserve jacket length and clear neighbouring fitting space. Existing supply feeds now use 20 mm straight escapes above both plugs.
+
+Seven focused feed/sensor tests pass. Initial desktop/phone native sensor replay passes eight actions, 20 actual selections/highlights/labels, 32 sampled physical fitting snapshots, contact engagement, progression locks and reset. Browser closes normally. Final moving-jacket label and changed-feed regression checks are recorded in the room QA document when complete. These are private studies, not another published workshop.
+
+Directory76 still requires dial, driver/reference/fan harnesses, integration, calibration, persistence/reference returns, matched images and narrated demo before public six-stage verification. Published inventory remains113/150 Phase1, with37 Phase1 and61 Phase2 pending (98 total). Full goal remains active; no dist build/deployment.
+
+Final room wiring verification passes: changed supply-feed desktop/phone replay, final eight-action sensor replay with deforming-jacket surface-label attachment, all42 room regression tests and full-project TypeScript. Both native browsers closed and exited0. Evidence and precise sampled-geometry limits are in `docs/qa/room-thermostat-workshop.md`. Public counts remain113/150 plus61 Phase2 pending; directory76 remains private.

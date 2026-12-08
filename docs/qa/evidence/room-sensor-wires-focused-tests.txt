@@ -1,0 +1,15 @@
+✔ feed endpoints use the actual Uno sockets and two isolated assigned clips (2.789486ms)
+✔ both 150 mm feed jackets keep correct strain-relief endpoints over the complete travel grid (48.005698ms)
+✔ only real playback completes each of four ordered ends, and paused/preview poses cannot unlock Next (1.373004ms)
+✔ feed service bends leave a straight insertion corridor above both adjacent sockets (3.550634ms)
+✔ the four leads follow actual mounted header nets and independent source assignments (2.934253ms)
+✔ all four jackets preserve nominal length and correct perpendicular strain-relief endpoints (76.472428ms)
+✔ eight real fitting actions gate progression and contact inspection does not change completed assembly (1.003802ms)
+ℹ tests 7
+ℹ suites 0
+ℹ pass 7
+ℹ fail 0
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 721.397305

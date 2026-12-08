@@ -1,0 +1,37 @@
+Checking logic feed fitting 1300 0
+Actual feed pin / leaf contact / staged geometry / playback PASS 1300 0
+Checking logic feed fitting 1300 1
+Actual feed pin / leaf contact / staged geometry / playback PASS 1300 1
+Checking logic feed fitting 1300 2
+Actual feed pin / leaf contact / staged geometry / playback PASS 1300 2
+Checking logic feed fitting 1300 3
+Actual feed pin / leaf contact / staged geometry / playback PASS 1300 3
+Actual fitted feed owner / material / label PASS 1300 room-feed-5v
+Actual fitted feed owner / material / label PASS 1300 room-feed-5v-uno-pin
+Actual fitted feed owner / material / label PASS 1300 room-feed-5v-uno-grip
+Actual fitted feed owner / material / label PASS 1300 room-feed-5v-board-pin
+Actual fitted feed owner / material / label PASS 1300 room-feed-5v-board-grip
+Actual fitted feed owner / material / label PASS 1300 room-feed-gnd
+Actual fitted feed owner / material / label PASS 1300 room-feed-gnd-uno-pin
+Actual fitted feed owner / material / label PASS 1300 room-feed-gnd-uno-grip
+Actual fitted feed owner / material / label PASS 1300 room-feed-gnd-board-pin
+Actual fitted feed owner / material / label PASS 1300 room-feed-gnd-board-grip
+Checking logic feed fitting 390 0
+Actual feed pin / leaf contact / staged geometry / playback PASS 390 0
+Checking logic feed fitting 390 1
+Actual feed pin / leaf contact / staged geometry / playback PASS 390 1
+Checking logic feed fitting 390 2
+Actual feed pin / leaf contact / staged geometry / playback PASS 390 2
+Checking logic feed fitting 390 3
+Actual feed pin / leaf contact / staged geometry / playback PASS 390 3
+Actual fitted feed owner / material / label PASS 390 room-feed-5v
+Actual fitted feed owner / material / label PASS 390 room-feed-5v-uno-pin
+Actual fitted feed owner / material / label PASS 390 room-feed-5v-uno-grip
+Actual fitted feed owner / material / label PASS 390 room-feed-5v-board-pin
+Actual fitted feed owner / material / label PASS 390 room-feed-5v-board-grip
+Actual fitted feed owner / material / label PASS 390 room-feed-gnd
+Actual fitted feed owner / material / label PASS 390 room-feed-gnd-uno-pin
+Actual fitted feed owner / material / label PASS 390 room-feed-gnd-uno-grip
+Actual fitted feed owner / material / label PASS 390 room-feed-gnd-board-pin
+Actual fitted feed owner / material / label PASS 390 room-feed-gnd-board-grip
+Room logic feed browser closed
