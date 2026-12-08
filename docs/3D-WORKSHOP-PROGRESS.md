@@ -3747,3 +3747,14 @@ Final desktop/phone replay passes all four actions,14 actual pointer selections/
 Directory76 remains private/unregistered. It still needs the separate Uno-to-driver ground reference, fan output leads, integrated mechanical/prewired-module flow, complete controller/calibration integration, persistence/reference returns, matching kit images and narrated working demo. Public inventory stays113/150 Phase1;37 Phase1 and61 Phase2 remain (98 total). Full goal remains active. No dist build/deployment.
 
 Final normal clamp-view refinement: each side now shows the actual entry face without the room wall obscuring the grip. A focused native replay passes both widths,24 open/insert/tighten snapshots, all4,572 relevant physical vertices in frame, real screw pivot/travel/rotation, preview locks and eight normal-view grip clicks/attached labels. Browser closes and exits0. Exact current/superseded camera evidence and captures are recorded in the room QA document. Whole-scene/owner inspection views and physical geometry are unchanged.
+
+
+## Room driver ground reference — prepared header and lead (private)
+
+Added a source-matched single GND header at JP3 pad1, with its moulded collar, underside plated pad and curved solder fillet. The supplied kit must include it already prepared. A separate150 mm male-to-female lead joins Uno GND-P2 to that header, keeping the fan-current return direct to the independent supply. VIN/SIG/OUT breakout pads remain empty. Two real fitting actions and8 selectable labelled owners include real pin, underside-joint and withdrawn-socket inspection views. A separate service lane avoids the existing SHT31 clock lead.
+
+Final desktop/phone replay after solder-shape refinement passes both actions, all8 actual clicks/highlights/attached labels,8 desktop physical snapshots, intended spring/fillet contacts, rear clearances, moving-jacket surface attachment, preview/Next locks, pause/resume and Reset. Browser closes and exits0. All53 room tests, full-project TypeScript before the shape-only refinement and final focused strict TypeScript pass. Exact evidence and limitations: `docs/qa/room-thermostat-workshop.md`.
+
+Directory76 remains unregistered. Fan output leads, complete integrated assembly/controller/calibration flow, persistence/reference returns, final kit images and narrated demo remain. Public counts stay113/150 Phase1 plus37 Phase1 and61 Phase2 pending (98 total). Full goal remains active. No dist build/deployment.
+
+Final detail replay passes six actual pin/joint/socket selections across desktop/phone with preserved completed state and real withdrawal views; browser closes and exits0. Reviewed final solder and female-contact captures. This is still a private checkpoint rather than a newly published workshop.

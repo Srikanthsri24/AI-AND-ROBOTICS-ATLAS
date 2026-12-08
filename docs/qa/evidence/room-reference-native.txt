@@ -1,0 +1,25 @@
+Checking reference fitting 1300 0
+Actual reference contact / header / staged clearance / playback PASS 1300 0
+Checking reference fitting 1300 1
+Actual reference contact / header / staged clearance / playback PASS 1300 1
+Actual reference owner / material / label PASS 1300 room-reference-header-pin
+Actual reference owner / material / label PASS 1300 room-reference-header-collar
+Actual reference owner / material / label PASS 1300 room-reference-header-joint
+Actual reference owner / material / label PASS 1300 room-reference-jacket
+Actual reference owner / material / label PASS 1300 room-reference-uno-contact
+Actual reference owner / material / label PASS 1300 room-reference-uno-grip
+Actual reference owner / material / label PASS 1300 room-reference-driver-contact
+Actual reference owner / material / label PASS 1300 room-reference-driver-grip
+Checking reference fitting 390 0
+Actual reference contact / header / staged clearance / playback PASS 390 0
+Checking reference fitting 390 1
+Actual reference contact / header / staged clearance / playback PASS 390 1
+Actual reference owner / material / label PASS 390 room-reference-header-pin
+Actual reference owner / material / label PASS 390 room-reference-header-collar
+Actual reference owner / material / label PASS 390 room-reference-header-joint
+Actual reference owner / material / label PASS 390 room-reference-jacket
+Actual reference owner / material / label PASS 390 room-reference-uno-contact
+Actual reference owner / material / label PASS 390 room-reference-uno-grip
+Actual reference owner / material / label PASS 390 room-reference-driver-contact
+Actual reference owner / material / label PASS 390 room-reference-driver-grip
+Room reference browser closed

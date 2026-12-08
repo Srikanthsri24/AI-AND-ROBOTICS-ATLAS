@@ -1,0 +1,7 @@
+Actual reference detail / inspection progress PASS 1300 room-reference-header-pin
+Actual reference detail / inspection progress PASS 1300 room-reference-header-joint
+Actual reference detail / inspection progress PASS 1300 room-reference-driver-contact
+Actual reference detail / inspection progress PASS 390 room-reference-header-pin
+Actual reference detail / inspection progress PASS 390 room-reference-header-joint
+Actual reference detail / inspection progress PASS 390 room-reference-driver-contact
+Room reference detail browser closed

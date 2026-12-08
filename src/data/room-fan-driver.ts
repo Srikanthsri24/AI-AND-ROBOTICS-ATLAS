@@ -15,7 +15,7 @@ const descriptions:Record<string,string>={
  'room-driver-terminal-block':'The two separate spring channels accept the fan red and black wires. Red goes to OUT+ and black to the switched OUT− return. Disconnect both supplies before operating either release lever or moving a lead.',
  'room-driver-positive':'Connect the fan red lead to this OUT+ contact. It is connected to the independent VIN supply; the switch is on the negative side. A positive terminal alone does not complete the fan circuit.',
  'room-driver-negative':'Connect the fan black lead to this OUT− contact. The MOSFET completes its return to common ground only while SIG is HIGH. This contact is not an always-connected ground terminal.',
- 'room-driver-breakout':'These unused plated breakout holes expose GND, VIN, SIG and OUT. This room kit uses the keyed input cable and output clamps instead. Leave the extra holes empty; they are not mounting holes.',
+ 'room-driver-breakout':'These plated breakout holes expose GND, VIN, SIG and OUT. The prepared room kit adds one factory-fitted GND header here for the separate Uno signal reference. VIN, SIG and OUT breakout holes stay empty; none is a mounting hole.',
 };
 export const roomDriverParts:readonly{id:string;label:string;description:string}[]=[
  ...tapDriverParts.filter(p=>p[0]!=='tap-driver-passives').map(([id,label,description])=>{const next=id.replace('tap-','room-');return{id:next,label:label.replace('Motor driver','Fan driver'),description:descriptions[next]??description.replaceAll('pump','fan').replaceAll('D9','D6')};}),
