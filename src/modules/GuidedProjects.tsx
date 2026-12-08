@@ -3183,7 +3183,7 @@ export function Build({project, stage, art, expansion,previewWorkshop=false}: {p
   const python = program?.filename.endsWith('.py');
   const readyCount = checked.length;
   const demoMarkers = project.parts.map(([name],index)=>({name,index}));
-  return <div className={'gp-page gp-build'+(isSelfParking?' gp-parking-guide':'')+(project.id==='directory-35'?' gp-rover-arm-guide'+(stage===5?' gp-workshop-active':''):project.id==='directory-36'?' gp-pick-balance-guide'+(stage===5?' gp-workshop-active':''):'')}>
+  return <div className={'gp-page gp-build'+(isRoomController?' gp-room-controller-guide':'')+(isSelfParking?' gp-parking-guide':'')+(project.id==='directory-35'?' gp-rover-arm-guide'+(stage===5?' gp-workshop-active':''):project.id==='directory-36'?' gp-pick-balance-guide'+(stage===5?' gp-workshop-active':''):'')}>
     <a className="gp-back" href={root}><ArrowLeft size={16}/> All projects</a>
     <header className="gp-title"><h1>{project.title}</h1><p>{project.outcome}</p></header>
     <nav className="gp-stages" aria-label="Project stages">{buildStages.map((name,i)=>
@@ -3431,7 +3431,7 @@ export function Build({project, stage, art, expansion,previewWorkshop=false}: {p
             </div>
           </section>
         </div>
-        {project.wiring.length>0&&<div className="gp-table"><table><caption>{(isRocketLab || isMineSafety || isCubeSat) ? 'Simulation input and output map' : isEnclosure ? 'Case fit and USB connection map' : isGearReducer ? 'Mechanical connection map' : isBottleVacuum ? 'Airflow connection map' : 'Connection map · disconnect power before wiring'}</caption><thead><tr><th>From</th><th>To</th><th>Purpose</th></tr></thead><tbody>{project.wiring.map(([from,to,purpose])=><tr key={from}><td>{from}</td><td>{to}</td><td>{purpose}</td></tr>)}</tbody></table></div>}
+        {project.wiring.length>0&&<div className={'gp-table'+(isRoomController?' gp-room-wiring-map':'')}><table><caption>{(isRocketLab || isMineSafety || isCubeSat) ? 'Simulation input and output map' : isEnclosure ? 'Case fit and USB connection map' : isGearReducer ? 'Mechanical connection map' : isBottleVacuum ? 'Airflow connection map' : 'Connection map · disconnect power before wiring'}</caption><thead><tr><th>From</th><th>To</th><th>Purpose</th></tr></thead><tbody>{project.wiring.map(([from,to,purpose])=><tr key={from}><td data-label="From">{from}</td><td data-label="To">{to}</td><td data-label="Purpose">{purpose}</td></tr>)}</tbody></table></div>}
       </>}
       {stage===3 && isRecyclingVending && <RecyclingVendingTest/>}
       {stage===3 && isVendingMachine && <VendingMachineTest/>}

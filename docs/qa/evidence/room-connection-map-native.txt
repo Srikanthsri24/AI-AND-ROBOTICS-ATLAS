@@ -1,0 +1,3 @@
+Actual project assembly connection map PASS 1300 {"rows":11,"overflow":false,"pageErrors":[]}
+Actual project assembly connection map PASS 390 {"rows":11,"overflow":false,"pageErrors":[]}
+Room connection map browser closed

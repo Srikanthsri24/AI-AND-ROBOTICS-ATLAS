@@ -547,3 +547,15 @@
 .gp-workshop-badge { display:table; margin:8px 0 0; padding:4px 8px; border:1px solid #dce1ed; border-radius:6px; background:#f5f6fa; color:#586178; font-size:.72rem; font-weight:700; }
 .gp-workshop-badge.is-ready { border-color:#ddd0f5; background:#f2ecff; color:#5936a3; }
 @media(max-width:480px) { .atlas .gp-availability { width:100%; } .atlas .gp-availability button { flex:1; gap:6px; padding:10px 8px; } }
+
+/* Long room-controller socket names remain readable on a phone. */
+@media(max-width:640px){
+ .gp-room-controller-guide .gp-room-wiring-map{overflow:visible}
+ .gp-room-wiring-map table,.gp-room-wiring-map tbody{display:block;min-width:0}
+ .gp-room-wiring-map caption{display:block}
+ .gp-room-wiring-map thead{position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%);white-space:nowrap}
+ .gp-room-wiring-map tr{display:block;margin:0 0 12px;padding:8px;border:1px solid #dce3ee;border-radius:12px;background:#fff}
+ .gp-room-wiring-map td{display:grid;grid-template-columns:76px minmax(0,1fr);gap:8px;border:0;padding:8px;overflow-wrap:anywhere}
+ .gp-room-wiring-map td::before{content:attr(data-label);font-weight:800;color:#59417b;white-space:nowrap;overflow-wrap:normal}
+ .gp-room-wiring-map td+td{border-top:1px solid #eef0f7}
+}

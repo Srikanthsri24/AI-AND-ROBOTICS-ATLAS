@@ -1,0 +1,15 @@
+{
+  "command": [
+    "/Users/macbookpro/.cache/codex-runtimes/codex-primary-runtime/dependencies/node/bin/node",
+    "node_modules/typescript/bin/tsc",
+    "-p",
+    "tsconfig.json",
+    "--incremental",
+    "--tsBuildInfoFile",
+    "/tmp/atlas-release-types.tsbuildinfo"
+  ],
+  "exitCode": 0,
+  "sourceBefore": "0f337f132464b2a677dfe2613ac1e16cbdcf7ed919e06cbf28a9ee33a840f662",
+  "sourceAfter": "0f337f132464b2a677dfe2613ac1e16cbdcf7ed919e06cbf28a9ee33a840f662",
+  "elapsedSeconds": 22.68
+}
