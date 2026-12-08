@@ -3725,3 +3725,14 @@ Seven focused feed/sensor tests pass. Initial desktop/phone native sensor replay
 Directory76 still requires dial, driver/reference/fan harnesses, integration, calibration, persistence/reference returns, matched images and narrated demo before public six-stage verification. Published inventory remains113/150 Phase1, with37 Phase1 and61 Phase2 pending (98 total). Full goal remains active; no dist build/deployment.
 
 Final room wiring verification passes: changed supply-feed desktop/phone replay, final eight-action sensor replay with deforming-jacket surface-label attachment, all42 room regression tests and full-project TypeScript. Both native browsers closed and exited0. Evidence and precise sampled-geometry limits are in `docs/qa/room-thermostat-workshop.md`. Public counts remain113/150 plus61 Phase2 pending; directory76 remains private.
+
+
+## Room target dial — prewired harness checkpoint (private)
+
+Added three distinct prewired target-dial pigtails with copper hooks through actual rear eyelets and visible factory solder fillets. The kit requires no learner soldering. Free male plugs fit column1 E (USB-fed5 V), column17 J (logic GND) and Uno A0. This supersedes the earlier provisional dial C/H assignment; feed/sensor sockets and their verified physical routes stay unchanged. Hollow plug grips, contacts, jackets and three factory joints give12 selectable owners. The high lead approaches from the side in air and aligns before insertion; a short smooth service bend clears the existing sensor lead. Prepared jacket lengths stay250/250/150 mm through fitting.
+
+Final desktop/phone replay passes three real-time fitting actions, all12 actual pointer selections/highlights/attached labels, deforming-jacket label attachment, progression/preview locks, pause/resume and Reset. Desktop checks12 sampled physical poses, correct actual spring engagement and A0 bridge clearance. Separate native joint checks pass actual hook/lug/fillet engagement and unrelated-hardware clearance. Both browsers closed and exited0. All46 room tests pass. Details, precise scope/limits and captures: `docs/qa/room-thermostat-workshop.md`.
+
+This is private development, not a public sixth workshop. Earlier mechanical placement still needs to carry the complete prewired module, and final kit imagery must show it. Driver/reference/fan harness, full controller/calibration integration, persistence/reference returns and narrated working demo remain. Directory76 stays unregistered:113/150 Phase1 published,37 Phase1 plus61 Phase2 pending (98 total). Full goal stays active. No dist build/deployment.
+
+Final full-project TypeScript also passes with no diagnostics. Reviewed the actual rear joint close-up and retained its native surface-click capture. The prewired target-dial checkpoint remains private and does not change published totals.

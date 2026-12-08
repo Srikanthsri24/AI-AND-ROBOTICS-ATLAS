@@ -1,0 +1,2 @@
+Actual copper hooks / eyelets / solder fillets / unrelated clearance PASS {"pairs":[],"joints":[{"key":"high","hookLug":true,"filletLug":true,"filletHook":true,"hookStart":0,"hookEnd":0,"holeRadius":0.7,"copperRadius":0.22},{"key":"low","hookLug":true,"filletLug":true,"filletHook":true,"hookStart":0,"hookEnd":0,"holeRadius":0.7,"copperRadius":0.22},{"key":"wiper","hookLug":true,"filletLug":true,"filletHook":true,"hookStart":0,"hookEnd":0,"holeRadius":0.7,"copperRadius":0.22}]}
+Room dial joint browser closed

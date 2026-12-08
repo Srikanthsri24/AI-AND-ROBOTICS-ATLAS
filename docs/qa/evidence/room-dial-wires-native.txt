@@ -1,0 +1,37 @@
+Checking target dial fitting 1300 0
+Actual dial pin / leaf contact / staged geometry / playback PASS 1300 0
+Checking target dial fitting 1300 1
+Actual dial pin / leaf contact / staged geometry / playback PASS 1300 1
+Checking target dial fitting 1300 2
+Actual dial pin / leaf contact / staged geometry / playback PASS 1300 2
+Actual dial lead owner / material / label PASS 1300 room-dial-wire-high
+Actual dial lead owner / material / label PASS 1300 room-dial-wire-high-source-contact
+Actual dial lead owner / material / label PASS 1300 room-dial-wire-high-source-grip
+Actual dial lead owner / material / label PASS 1300 room-dial-wire-high-joint
+Actual dial lead owner / material / label PASS 1300 room-dial-wire-low
+Actual dial lead owner / material / label PASS 1300 room-dial-wire-low-source-contact
+Actual dial lead owner / material / label PASS 1300 room-dial-wire-low-source-grip
+Actual dial lead owner / material / label PASS 1300 room-dial-wire-low-joint
+Actual dial lead owner / material / label PASS 1300 room-dial-wire-wiper
+Actual dial lead owner / material / label PASS 1300 room-dial-wire-wiper-source-contact
+Actual dial lead owner / material / label PASS 1300 room-dial-wire-wiper-source-grip
+Actual dial lead owner / material / label PASS 1300 room-dial-wire-wiper-joint
+Checking target dial fitting 390 0
+Actual dial pin / leaf contact / staged geometry / playback PASS 390 0
+Checking target dial fitting 390 1
+Actual dial pin / leaf contact / staged geometry / playback PASS 390 1
+Checking target dial fitting 390 2
+Actual dial pin / leaf contact / staged geometry / playback PASS 390 2
+Actual dial lead owner / material / label PASS 390 room-dial-wire-high
+Actual dial lead owner / material / label PASS 390 room-dial-wire-high-source-contact
+Actual dial lead owner / material / label PASS 390 room-dial-wire-high-source-grip
+Actual dial lead owner / material / label PASS 390 room-dial-wire-high-joint
+Actual dial lead owner / material / label PASS 390 room-dial-wire-low
+Actual dial lead owner / material / label PASS 390 room-dial-wire-low-source-contact
+Actual dial lead owner / material / label PASS 390 room-dial-wire-low-source-grip
+Actual dial lead owner / material / label PASS 390 room-dial-wire-low-joint
+Actual dial lead owner / material / label PASS 390 room-dial-wire-wiper
+Actual dial lead owner / material / label PASS 390 room-dial-wire-wiper-source-contact
+Actual dial lead owner / material / label PASS 390 room-dial-wire-wiper-source-grip
+Actual dial lead owner / material / label PASS 390 room-dial-wire-wiper-joint
+Room dial wire browser closed
