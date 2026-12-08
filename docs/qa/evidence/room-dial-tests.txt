@@ -1,0 +1,12 @@
+✔ all five actual dial fittings require playback and preserve inspection / pause locks (1.97988ms)
+✔ factory body enters from rear; separate washer, nut and keyed knob enter from front (1.371211ms)
+✔ clockwise pointer and printed scale agree at endpoints and all ADC targets use the actual sketch mapping (3.505536ms)
+✔ actual fitting profiles have a D flat, clearance and a blind cap beyond the shaft tip (1.550589ms)
+ℹ tests 4
+ℹ suites 0
+ℹ pass 4
+ℹ fail 0
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 584.719014

@@ -1,0 +1,23 @@
+Checking fitting 1300 0
+Actual selection / staged pose / playback PASS 1300 0 room-dial-bracket
+Checking fitting 1300 1
+Actual selection / staged pose / playback PASS 1300 1 room-dial-can
+Checking fitting 1300 2
+Actual selection / staged pose / playback PASS 1300 2 room-dial-washer
+Checking fitting 1300 3
+Actual selection / staged pose / playback PASS 1300 3 room-dial-nut
+Checking fitting 1300 4
+Actual selection / staged pose / playback PASS 1300 4 room-dial-knob
+Complete bolt axes / phone layout / reset PASS 1300
+Checking fitting 390 0
+Actual selection / staged pose / playback PASS 390 0 room-dial-bracket
+Checking fitting 390 1
+Actual selection / staged pose / playback PASS 390 1 room-dial-can
+Checking fitting 390 2
+Actual selection / staged pose / playback PASS 390 2 room-dial-washer
+Checking fitting 390 3
+Actual selection / staged pose / playback PASS 390 3 room-dial-nut
+Checking fitting 390 4
+Actual selection / staged pose / playback PASS 390 4 room-dial-knob
+Complete bolt axes / phone layout / reset PASS 390
+Room dial assembly native browser closed

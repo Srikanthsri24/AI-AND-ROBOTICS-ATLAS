@@ -1,0 +1,179 @@
+Actual dial part / highlight / label PASS 1300 room-dial-bracket
+Actual dial part / highlight / label PASS 1300 room-dial-can
+Actual dial part / highlight / label PASS 1300 room-dial-insulator
+Actual dial part / highlight / label PASS 1300 room-dial-bushing
+Actual dial part / highlight / label PASS 1300 room-dial-shaft
+Actual dial part / highlight / label PASS 1300 room-dial-washer
+Actual dial part / highlight / label PASS 1300 room-dial-nut
+Actual dial part / highlight / label PASS 1300 room-dial-knob
+Actual dial part / highlight / label PASS 1300 room-dial-pointer
+Actual dial part / highlight / label PASS 1300 room-dial-scale
+Actual dial part / highlight / label PASS 1300 room-dial-low
+Actual dial part / highlight / label PASS 1300 room-dial-wiper
+Actual dial part / highlight / label PASS 1300 room-dial-high
+Actual pointer / shaft / socket / sketch target PASS 1300 0 {
+  pointerError: 0,
+  shaftAngle: 3.9269908169872414,
+  knobAngle: 3.9269908169872414,
+  theta: 3.9269908169872414,
+  target: 18,
+  bad: [],
+  endGap: 1
+}
+Actual pointer / shaft / socket / sketch target PASS 1300 128 {
+  pointerError: 0,
+  shaftAngle: 3.3373663893340253,
+  knobAngle: 3.3373663893340253,
+  theta: 3.3373663893340253,
+  target: 19.751710891723633,
+  bad: [],
+  endGap: 1
+}
+Actual pointer / shaft / socket / sketch target PASS 1300 256 {
+  pointerError: 0,
+  shaftAngle: 2.7477419616808088,
+  knobAngle: 2.7477419616808088,
+  theta: 2.7477419616808088,
+  target: 21.503421783447266,
+  bad: [],
+  endGap: 1
+}
+Actual pointer / shaft / socket / sketch target PASS 1300 512 {
+  pointerError: 0,
+  shaftAngle: 1.5684931063743763,
+  knobAngle: 1.5684931063743763,
+  theta: 1.5684931063743763,
+  target: 25.00684356689453,
+  bad: [],
+  endGap: 1
+}
+Actual pointer / shaft / socket / sketch target PASS 1300 768 {
+  pointerError: 0,
+  shaftAngle: 0.38924425106794375,
+  knobAngle: 0.38924425106794375,
+  theta: 0.38924425106794375,
+  target: 28.510265350341797,
+  bad: [],
+  endGap: 1
+}
+Actual pointer / shaft / socket / sketch target PASS 1300 896 {
+  pointerError: 0,
+  shaftAngle: -0.20038017658527252,
+  knobAngle: -0.20038017658527252,
+  theta: -0.20038017658527252,
+  target: 30.261974334716797,
+  bad: [],
+  endGap: 1
+}
+Actual pointer / shaft / socket / sketch target PASS 1300 1023 {
+  pointerError: 0,
+  shaftAngle: -0.7853981633974483,
+  knobAngle: -0.7853981633974483,
+  theta: -0.7853981633974483,
+  target: 32,
+  bad: [],
+  endGap: 1
+}
+Actual eyelets / isolated terminals / panel bearing stack PASS 1300 { bad: [], can: [], washerGap: 0, nutGap: -2.3841863594498136e-8 }
+All printed target numbers and degree unit visible PASS 1300 [
+  { text: '°C', visible: true, inside: true },
+  { text: '18', visible: true, inside: true },
+  { text: '20', visible: true, inside: true },
+  { text: '22', visible: true, inside: true },
+  { text: '24', visible: true, inside: true },
+  { text: '26', visible: true, inside: true },
+  { text: '28', visible: true, inside: true },
+  { text: '30', visible: true, inside: true },
+  { text: '32', visible: true, inside: true }
+]
+Actual whole-dial geometry fits PASS 1300 { count: 27200, outside: 0 }
+Actual dial part / highlight / label PASS 390 room-dial-bracket
+Actual dial part / highlight / label PASS 390 room-dial-can
+Actual dial part / highlight / label PASS 390 room-dial-insulator
+Actual dial part / highlight / label PASS 390 room-dial-bushing
+Actual dial part / highlight / label PASS 390 room-dial-shaft
+Actual dial part / highlight / label PASS 390 room-dial-washer
+Actual dial part / highlight / label PASS 390 room-dial-nut
+Actual dial part / highlight / label PASS 390 room-dial-knob
+Actual dial part / highlight / label PASS 390 room-dial-pointer
+Actual dial part / highlight / label PASS 390 room-dial-scale
+Actual dial part / highlight / label PASS 390 room-dial-low
+Actual dial part / highlight / label PASS 390 room-dial-wiper
+Actual dial part / highlight / label PASS 390 room-dial-high
+Actual pointer / shaft / socket / sketch target PASS 390 0 {
+  pointerError: 0,
+  shaftAngle: 3.9269908169872414,
+  knobAngle: 3.9269908169872414,
+  theta: 3.9269908169872414,
+  target: 18,
+  bad: [],
+  endGap: 1
+}
+Actual pointer / shaft / socket / sketch target PASS 390 128 {
+  pointerError: 0,
+  shaftAngle: 3.3373663893340253,
+  knobAngle: 3.3373663893340253,
+  theta: 3.3373663893340253,
+  target: 19.751710891723633,
+  bad: [],
+  endGap: 1
+}
+Actual pointer / shaft / socket / sketch target PASS 390 256 {
+  pointerError: 0,
+  shaftAngle: 2.7477419616808088,
+  knobAngle: 2.7477419616808088,
+  theta: 2.7477419616808088,
+  target: 21.503421783447266,
+  bad: [],
+  endGap: 1
+}
+Actual pointer / shaft / socket / sketch target PASS 390 512 {
+  pointerError: 0,
+  shaftAngle: 1.5684931063743763,
+  knobAngle: 1.5684931063743763,
+  theta: 1.5684931063743763,
+  target: 25.00684356689453,
+  bad: [],
+  endGap: 1
+}
+Actual pointer / shaft / socket / sketch target PASS 390 768 {
+  pointerError: 0,
+  shaftAngle: 0.38924425106794375,
+  knobAngle: 0.38924425106794375,
+  theta: 0.38924425106794375,
+  target: 28.510265350341797,
+  bad: [],
+  endGap: 1
+}
+Actual pointer / shaft / socket / sketch target PASS 390 896 {
+  pointerError: 0,
+  shaftAngle: -0.20038017658527252,
+  knobAngle: -0.20038017658527252,
+  theta: -0.20038017658527252,
+  target: 30.261974334716797,
+  bad: [],
+  endGap: 1
+}
+Actual pointer / shaft / socket / sketch target PASS 390 1023 {
+  pointerError: 0,
+  shaftAngle: -0.7853981633974483,
+  knobAngle: -0.7853981633974483,
+  theta: -0.7853981633974483,
+  target: 32,
+  bad: [],
+  endGap: 1
+}
+Actual eyelets / isolated terminals / panel bearing stack PASS 390 { bad: [], can: [], washerGap: 0, nutGap: -2.3841863594498136e-8 }
+All printed target numbers and degree unit visible PASS 390 [
+  { text: '°C', visible: true, inside: true },
+  { text: '18', visible: true, inside: true },
+  { text: '20', visible: true, inside: true },
+  { text: '22', visible: true, inside: true },
+  { text: '24', visible: true, inside: true },
+  { text: '26', visible: true, inside: true },
+  { text: '28', visible: true, inside: true },
+  { text: '30', visible: true, inside: true },
+  { text: '32', visible: true, inside: true }
+]
+Actual whole-dial geometry fits PASS 390 { count: 27200, outside: 0 }
+Room target dial native browser closed
