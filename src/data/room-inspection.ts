@@ -5,6 +5,8 @@ import type{RoomSession}from'./room-thermostat-session';
 import{roomSensorWirePorts,type RoomSensorWireKey,roomSensorWireMotions}from'./room-sensor-wires';
 import{roomReferencePorts,roomReferenceAt,roomReferenceMotions}from'./room-reference';
 import{roomHarnessPlugPose,roomHarnessSpecs,roomHarnessMotions}from'./room-driver-harness';
+import{roomDialOrigin}from'./room-target-dial';
+import{roomDialWirePorts,type RoomDialWireKey}from'./room-dial-wires';
 import{roomFeedMotions}from'./room-feeds';import{roomDialWireMotions}from'./room-dial-wires';import{roomFanOutputMotions}from'./room-fan-output';
 export type RoomInspectionMotions={feeds:ReturnType<typeof roomFeedMotions>;sensor:ReturnType<typeof roomSensorWireMotions>;dial:ReturnType<typeof roomDialWireMotions>;harness:ReturnType<typeof roomHarnessMotions>;reference:ReturnType<typeof roomReferenceMotions>;fan:ReturnType<typeof roomFanOutputMotions>};
 export type RoomInspectionPlan={part:string;kind:'surface'|'sensor'|'reference'|'harness';sensor?:RoomSensorWireKey;message:string};
@@ -27,12 +29,14 @@ export function roomRenderedParts(root:Object3D){const ids=new Set<string>();let
 export function roomInspectionGroup(id:string){if(/^room-(feed-|sensor-wire-|dial-wire-|harness-|reference-(?!header)|fan-output-)/.test(id))return'Wires & connectors';if(id.startsWith('room-usb-')||id.startsWith('room-uno-usb-'))return'USB & computer';if(id.startsWith('room-uno-'))return'Arduino Uno';if(id.startsWith('tracker-sht-')||id.startsWith('room-sensor-'))return'Temperature sensor';if(id.startsWith('room-dial-'))return'Target dial';if(id.startsWith('room-driver-')||id.startsWith('room-reference-header'))return'Fan driver';if(id.startsWith('room-supply-'))return'Fan power supply';if(id.startsWith('room-distribution-'))return'Logic breadboard';return'Room & fan';}
 /** Component translations are read from the real scene, including a paused placement. */
 export function roomInspectionOffset(part:string,root:Object3D){
- const source=part.startsWith('room-reference-header')?{name:'room-reference-header',at:roomReferenceAt}:part.startsWith('tracker-sht-header-')?{name:'room-sensor-board-unit',at:roomSensorAt}:/^room-driver-(signal|vin|ground)$/.test(part)?{name:'room-driver-board-unit',at:roomDriverAt}:null;
+ const source=/^room-dial-(bushing|shaft)$/.test(part)?{name:'room-dial-potentiometer-unit',at:roomDialOrigin}:/^room-dial-wire-(high|low|wiper)-joint$/.test(part)?{name:'room-prepared-dial-leads',at:[0,0,0]as const}:part.startsWith('room-reference-header')?{name:'room-reference-header',at:roomReferenceAt}:part.startsWith('tracker-sht-header-')?{name:'room-sensor-board-unit',at:roomSensorAt}:/^room-driver-(signal|vin|ground)$/.test(part)?{name:'room-driver-board-unit',at:roomDriverAt}:null;
  const object=source?root.getObjectByName(source.name):null;return object&&source?object.getWorldPosition(new Vector3()).sub(new Vector3(...source.at)):new Vector3();
 }
 /** Views look into the real open mating cavities. No housing is made transparent. */
 export function roomInspectionCamera(part:string,motion:RoomInspectionMotions,offset=new Vector3()){
  const camera=(target:Vector3,position:Vector3)=>({target:target.add(offset),position:position.add(offset)});
+ if(part==='room-dial-bushing'||part==='room-dial-shaft'){const target=new Vector3(...roomDialOrigin).add(new Vector3(0,0,part==='room-dial-bushing'?6.5:10));return camera(target,target.clone().add(new Vector3(20,0,0)));}
+ const joint=part.match(/^room-dial-wire-(high|low|wiper)-joint$/);if(joint){const key=joint[1]as RoomDialWireKey,target=roomDialWirePorts(key,motion.dial[key]).eyelet.add(new Vector3(0,0,.65));return camera(target,target.clone().add(new Vector3(0,-7,7)));}
  const header=part.match(/^tracker-sht-header-([1-4])$/);
  if(header){const key=({1:'VIN',2:'GND',3:'SCL',4:'SDA'}as Record<string,RoomSensorWireKey>)[header[1]],base=roomSensorWirePorts(key,{...motion.sensor[key],sensor:0}),p=roomSensorWirePorts(key,motion.sensor[key]);return camera(base.sensorMouth.clone().add(new Vector3(0,0,2.5)),p.sensorMouth.clone().add(new Vector3(0,0,-3)));}
  const receiver=part.match(/^room-driver-(signal|vin|ground)$/);
