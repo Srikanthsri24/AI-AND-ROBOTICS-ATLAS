@@ -1,0 +1,12 @@
+✔ large elapsed time completes only the active socket, and next cannot skip unfinished fitting (2.205612ms)
+✔ pausing preserves the actual pose and later sockets remain fully withdrawn (0.428836ms)
+✔ contact overlap excludes the narrow tapered guide tip and does not imply a fully seated socket (1.125899ms)
+✔ invalid time cannot complete a fitting and no CTRL socket is supplied (0.386674ms)
+ℹ tests 4
+ℹ suites 0
+ℹ pass 4
+ℹ fail 0
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 1232.599077

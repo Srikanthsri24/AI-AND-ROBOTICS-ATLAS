@@ -1,7 +1,7 @@
 import{useMemo,type ReactNode}from'react';import type{ThreeEvent}from'@react-three/fiber';import{Text,RoundedBox}from'@react-three/drei';import{Path,Shape,CatmullRomCurve3,Vector3}from'three';
 import{lineQtrLayout as L,lineQtrMounts,lineQtrOptics,lineQtrPads}from'../data/line-qtr-layout';
 type Pick=(id:string,e:ThreeEvent<MouseEvent>)=>void;type P=[number,number,number];const font=new URL('./fonts/NotoSans-Regular.ttf',document.baseURI).href;
-const extrude=(depth:number)=>({depth,bevelEnabled:false,curveSegments:48});
+const options=new Map<number,{depth:number;bevelEnabled:boolean;curveSegments:number}>();function extrude(depth:number){let value=options.get(depth);if(!value){value={depth,bevelEnabled:false,curveSegments:48};options.set(depth,value);}return value;}
 function rectangle(x:number,y:number,w:number,h:number){const s=new Shape();s.moveTo(x-w/2,y-h/2);s.lineTo(x+w/2,y-h/2);s.lineTo(x+w/2,y+h/2);s.lineTo(x-w/2,y+h/2);s.closePath();return s;}
 function hole(s:Shape,x:number,y:number,r:number){const h=new Path();h.absarc(x,y,r,0,Math.PI*2,true);s.holes.push(h);}
 function annulus(x:number,y:number,outer:number,inner:number){const s=new Shape();s.absarc(x,y,outer,0,Math.PI*2,false);hole(s,x,y,inner);return s;}

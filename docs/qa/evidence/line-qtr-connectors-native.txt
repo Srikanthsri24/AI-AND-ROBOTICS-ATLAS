@@ -1,0 +1,51 @@
+Actual header/socket click, material highlight, visible attachment and unchanged fitting PASS 1300 lf-qtr-header-body
+Actual header/socket click, material highlight, visible attachment and unchanged fitting PASS 1300 lf-qtr-header-pin-gnd
+Actual header/socket click, material highlight, visible attachment and unchanged fitting PASS 1300 lf-qtr-header-solder-gnd
+Actual header/socket click, material highlight, visible attachment and unchanged fitting PASS 1300 lf-qtr-header-pin-vcc
+Actual header/socket click, material highlight, visible attachment and unchanged fitting PASS 1300 lf-qtr-header-solder-vcc
+Actual header/socket click, material highlight, visible attachment and unchanged fitting PASS 1300 lf-qtr-header-pin-ctrl-odd
+Actual header/socket click, material highlight, visible attachment and unchanged fitting PASS 1300 lf-qtr-header-solder-ctrl-odd
+Actual header/socket click, material highlight, visible attachment and unchanged fitting PASS 1300 lf-qtr-header-pin-out-1
+Actual header/socket click, material highlight, visible attachment and unchanged fitting PASS 1300 lf-qtr-header-solder-out-1
+Actual header/socket click, material highlight, visible attachment and unchanged fitting PASS 1300 lf-qtr-header-pin-out-3
+Actual header/socket click, material highlight, visible attachment and unchanged fitting PASS 1300 lf-qtr-header-solder-out-3
+Actual header/socket click, material highlight, visible attachment and unchanged fitting PASS 1300 lf-qtr-header-pin-out-5
+Actual header/socket click, material highlight, visible attachment and unchanged fitting PASS 1300 lf-qtr-header-solder-out-5
+Actual header/socket click, material highlight, visible attachment and unchanged fitting PASS 1300 lf-qtr-socket-grip-gnd
+Actual header/socket click, material highlight, visible attachment and unchanged fitting PASS 1300 lf-qtr-socket-contact-gnd
+Actual header/socket click, material highlight, visible attachment and unchanged fitting PASS 1300 lf-qtr-socket-grip-vcc
+Actual header/socket click, material highlight, visible attachment and unchanged fitting PASS 1300 lf-qtr-socket-contact-vcc
+Actual header/socket click, material highlight, visible attachment and unchanged fitting PASS 1300 lf-qtr-socket-grip-out-1
+Actual header/socket click, material highlight, visible attachment and unchanged fitting PASS 1300 lf-qtr-socket-contact-out-1
+Actual header/socket click, material highlight, visible attachment and unchanged fitting PASS 1300 lf-qtr-socket-grip-out-3
+Actual header/socket click, material highlight, visible attachment and unchanged fitting PASS 1300 lf-qtr-socket-contact-out-3
+Actual header/socket click, material highlight, visible attachment and unchanged fitting PASS 1300 lf-qtr-socket-grip-out-5
+Actual header/socket click, material highlight, visible attachment and unchanged fitting PASS 1300 lf-qtr-socket-contact-out-5
+Five actual socket animations, housing clearance, matched leaf/pin faces and tip gap PASS 1300 146
+Line socket fitting study PASS 1300
+Actual header/socket click, material highlight, visible attachment and unchanged fitting PASS 390 lf-qtr-header-body
+Actual header/socket click, material highlight, visible attachment and unchanged fitting PASS 390 lf-qtr-header-pin-gnd
+Actual header/socket click, material highlight, visible attachment and unchanged fitting PASS 390 lf-qtr-header-solder-gnd
+Actual header/socket click, material highlight, visible attachment and unchanged fitting PASS 390 lf-qtr-header-pin-vcc
+Actual header/socket click, material highlight, visible attachment and unchanged fitting PASS 390 lf-qtr-header-solder-vcc
+Actual header/socket click, material highlight, visible attachment and unchanged fitting PASS 390 lf-qtr-header-pin-ctrl-odd
+Actual header/socket click, material highlight, visible attachment and unchanged fitting PASS 390 lf-qtr-header-solder-ctrl-odd
+Actual header/socket click, material highlight, visible attachment and unchanged fitting PASS 390 lf-qtr-header-pin-out-1
+Actual header/socket click, material highlight, visible attachment and unchanged fitting PASS 390 lf-qtr-header-solder-out-1
+Actual header/socket click, material highlight, visible attachment and unchanged fitting PASS 390 lf-qtr-header-pin-out-3
+Actual header/socket click, material highlight, visible attachment and unchanged fitting PASS 390 lf-qtr-header-solder-out-3
+Actual header/socket click, material highlight, visible attachment and unchanged fitting PASS 390 lf-qtr-header-pin-out-5
+Actual header/socket click, material highlight, visible attachment and unchanged fitting PASS 390 lf-qtr-header-solder-out-5
+Actual header/socket click, material highlight, visible attachment and unchanged fitting PASS 390 lf-qtr-socket-grip-gnd
+Actual header/socket click, material highlight, visible attachment and unchanged fitting PASS 390 lf-qtr-socket-contact-gnd
+Actual header/socket click, material highlight, visible attachment and unchanged fitting PASS 390 lf-qtr-socket-grip-vcc
+Actual header/socket click, material highlight, visible attachment and unchanged fitting PASS 390 lf-qtr-socket-contact-vcc
+Actual header/socket click, material highlight, visible attachment and unchanged fitting PASS 390 lf-qtr-socket-grip-out-1
+Actual header/socket click, material highlight, visible attachment and unchanged fitting PASS 390 lf-qtr-socket-contact-out-1
+Actual header/socket click, material highlight, visible attachment and unchanged fitting PASS 390 lf-qtr-socket-grip-out-3
+Actual header/socket click, material highlight, visible attachment and unchanged fitting PASS 390 lf-qtr-socket-contact-out-3
+Actual header/socket click, material highlight, visible attachment and unchanged fitting PASS 390 lf-qtr-socket-grip-out-5
+Actual header/socket click, material highlight, visible attachment and unchanged fitting PASS 390 lf-qtr-socket-contact-out-5
+Five actual socket animations, housing clearance, matched leaf/pin faces and tip gap PASS 390 163
+Line socket fitting study PASS 390
+Line QTR connector browser closed
