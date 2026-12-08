@@ -1,0 +1,87 @@
+{
+  "boundary": "prepared source / mounted kit → wheel-power fitting",
+  "sampling": "Equal arc-length material coordinates; 601 samples per lead",
+  "continuous": true,
+  "transitions": [
+    {
+      "id": "return",
+      "boundary": "stored → payout",
+      "maxMaterialDisplacement": 0,
+      "connectorDisplacement": 0,
+      "continuous": true
+    },
+    {
+      "id": "return",
+      "boundary": "payout → parked",
+      "maxMaterialDisplacement": 0,
+      "connectorDisplacement": 0,
+      "continuous": true
+    },
+    {
+      "id": "return",
+      "boundary": "payout midpoint",
+      "maxMaterialDisplacement": 3.69303778621072e-11,
+      "connectorDisplacement": 3.6961569853469526e-11,
+      "continuous": true
+    },
+    {
+      "id": "return",
+      "boundary": "payout → fitting",
+      "maxMaterialDisplacement": 0.009993567843859952,
+      "connectorDisplacement": 2.5911852787550266e-10,
+      "continuous": true
+    },
+    {
+      "id": "positive",
+      "boundary": "stored → payout",
+      "maxMaterialDisplacement": 0,
+      "connectorDisplacement": 0,
+      "continuous": true
+    },
+    {
+      "id": "positive",
+      "boundary": "payout → parked",
+      "maxMaterialDisplacement": 0,
+      "connectorDisplacement": 0,
+      "continuous": true
+    },
+    {
+      "id": "positive",
+      "boundary": "payout midpoint",
+      "maxMaterialDisplacement": 4.943317458811663e-11,
+      "connectorDisplacement": 4.9465421446314636e-11,
+      "continuous": true
+    },
+    {
+      "id": "positive",
+      "boundary": "payout → fitting",
+      "maxMaterialDisplacement": 0.0023174704850547467,
+      "connectorDisplacement": 3.3898420781335094e-10,
+      "continuous": true
+    }
+  ],
+  "unanimatedJump": [
+    {
+      "id": "return",
+      "units": "mm",
+      "sourceDisplacement": 0,
+      "connectorDisplacement": 162.26472047166655,
+      "conductorLengthDifference": 2.2168933355715126e-12,
+      "maxMaterialDisplacement": 162.26472047166655,
+      "rmsMaterialDisplacement": 68.90455917253111,
+      "largestAt": 1,
+      "continuous": false
+    },
+    {
+      "id": "positive",
+      "units": "mm",
+      "sourceDisplacement": 0,
+      "connectorDisplacement": 305.5715155781016,
+      "conductorLengthDifference": 3.524291969370097e-12,
+      "maxMaterialDisplacement": 305.5715155781016,
+      "rmsMaterialDisplacement": 177.18013214702216,
+      "largestAt": 1,
+      "continuous": false
+    }
+  ]
+}

@@ -1,0 +1,9 @@
+Full connected rover / dressed wheel geometry initial {"unexpected":[],"contacts":["motion-wheel-feed-return-joint-solder","motion-wheel-feed-return-plug-contact--1","motion-wheel-feed-return-plug-contact-1"]}
+Full connected rover / dressed wheel geometry initial {"unexpected":[],"contacts":["motion-wheel-feed-positive-joint-solder","motion-wheel-feed-positive-plug-contact--1","motion-wheel-feed-positive-plug-contact-1"]}
+Full connected rover / dressed wheel geometry gripped {"unexpected":[],"contacts":["motion-wheel-feed-return-joint-solder","motion-wheel-feed-return-plug-contact--1","motion-wheel-feed-return-plug-contact-1"]}
+Full connected rover / dressed wheel geometry gripped {"unexpected":[],"contacts":["motion-wheel-feed-positive-joint-solder","motion-wheel-feed-positive-plug-contact--1","motion-wheel-feed-positive-plug-contact-1"]}
+Full connected rover / dressed wheel geometry lifted {"unexpected":[],"contacts":["motion-wheel-feed-return-joint-solder","motion-wheel-feed-return-plug-contact--1","motion-wheel-feed-return-plug-contact-1"]}
+Full connected rover / dressed wheel geometry lifted {"unexpected":[],"contacts":["motion-wheel-feed-positive-joint-solder","motion-wheel-feed-positive-plug-contact--1","motion-wheel-feed-positive-plug-contact-1"]}
+Full connected rover / dressed wheel geometry placed {"unexpected":[],"contacts":["motion-wheel-feed-return-joint-solder","motion-wheel-feed-return-plug-contact--1","motion-wheel-feed-return-plug-contact-1"]}
+Full connected rover / dressed wheel geometry placed {"unexpected":[],"contacts":["motion-wheel-feed-positive-joint-solder","motion-wheel-feed-positive-plug-contact--1","motion-wheel-feed-positive-plug-contact-1"]}
+Motion dressed wheel native browser closed
