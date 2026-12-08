@@ -1,0 +1,14 @@
+✔ all thirteen controller fittings require playback and keep previews / pause from unlocking a step (2.17697ms)
+✔ pads precede supports, all supports precede board, and retaining screws come last (0.710741ms)
+Source drill circles / union contours 97 91
+✔ retained official board matches the exact source layout hash and complete distinct part metadata (5.917967ms)
+✔ clockwise hole paths preserve isolated, duplicate and overlapping-drill unions without enlarging slots (12.992726ms)
+✔ thermostat role and socket datums stay tied to actual CAD coordinates (1.713059ms)
+ℹ tests 5
+ℹ suites 0
+ℹ pass 5
+ℹ fail 0
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 610.182762

@@ -1,0 +1,259 @@
+Actual factory part / socket / support selection PASS 1300 room-uno-pcb
+Actual factory part / socket / support selection PASS 1300 room-uno-tracks
+Actual factory part / socket / support selection PASS 1300 room-uno-unpopulated-JP2
+Actual factory part / socket / support selection PASS 1300 room-uno-element-ZU4
+Actual factory part / socket / support selection PASS 1300 room-uno-element-ICSP
+Actual factory part / socket / support selection PASS 1300 room-uno-element-C2
+Actual factory part / socket / support selection PASS 1300 room-uno-element-PC1
+Actual factory part / socket / support selection PASS 1300 room-uno-element-PC2
+Actual factory part / socket / support selection PASS 1300 room-uno-element-ON
+Actual factory part / socket / support selection PASS 1300 room-uno-element-RX
+Actual factory part / socket / support selection PASS 1300 room-uno-element-TX
+Actual factory part / socket / support selection PASS 1300 room-uno-element-D1
+Actual factory part / socket / support selection PASS 1300 room-uno-element-X1
+Actual factory part / socket / support selection PASS 1300 room-uno-element-X2
+Actual factory part / socket / support selection PASS 1300 room-uno-element-U1
+Actual factory part / socket / support selection PASS 1300 room-uno-element-C4
+Actual factory part / socket / support selection PASS 1300 room-uno-element-F1
+Actual factory part / socket / support selection PASS 1300 room-uno-element-C7
+Actual factory part / socket / support selection PASS 1300 room-uno-element-L
+Actual factory part / socket / support selection PASS 1300 room-uno-element-T1
+Actual factory part / socket / support selection PASS 1300 room-uno-element-C1
+Actual factory part / socket / support selection PASS 1300 room-uno-element-U3
+Actual factory part / socket / support selection PASS 1300 room-uno-element-C5
+Actual factory part / socket / support selection PASS 1300 room-uno-element-ICSP1
+Actual factory part / socket / support selection PASS 1300 room-uno-element-Z1
+Actual factory part / socket / support selection PASS 1300 room-uno-element-Z2
+Actual factory part / socket / support selection PASS 1300 room-uno-element-L1
+Actual factory part / socket / support selection PASS 1300 room-uno-element-R2
+Actual factory part / socket / support selection PASS 1300 room-uno-element-RN2
+Actual factory part / socket / support selection PASS 1300 room-uno-element-RN1
+Actual factory part / socket / support selection PASS 1300 room-uno-element-C6
+Actual factory part / socket / support selection PASS 1300 room-uno-element-C8
+Actual factory part / socket / support selection PASS 1300 room-uno-element-RN4
+Actual factory part / socket / support selection PASS 1300 room-uno-element-RN3
+Actual factory part / socket / support selection PASS 1300 room-uno-element-C3
+Actual factory part / socket / support selection PASS 1300 room-uno-element-R1
+Actual factory part / socket / support selection PASS 1300 room-uno-element-C9
+Actual factory part / socket / support selection PASS 1300 room-uno-element-C11
+Actual factory part / socket / support selection PASS 1300 room-uno-element-U5
+Actual factory part / socket / support selection PASS 1300 room-uno-element-RESET
+Actual factory part / socket / support selection PASS 1300 room-uno-element-Y2
+Actual factory part / socket / support selection PASS 1300 room-uno-element-U2
+Actual factory part / socket / support selection PASS 1300 room-uno-element-D2
+Actual factory part / socket / support selection PASS 1300 room-uno-element-D3
+Actual factory part / socket / support selection PASS 1300 room-uno-element-Y1
+Actual factory part / socket / support selection PASS 1300 room-uno-element-L2
+Actual factory part / socket / support selection PASS 1300 room-uno-element-C10
+Actual factory part / socket / support selection PASS 1300 room-uno-socket-D0
+Actual factory part / socket / support selection PASS 1300 room-uno-socket-D1
+Actual factory part / socket / support selection PASS 1300 room-uno-socket-D2
+Actual factory part / socket / support selection PASS 1300 room-uno-socket-D3
+Actual factory part / socket / support selection PASS 1300 room-uno-socket-D4
+Actual factory part / socket / support selection PASS 1300 room-uno-socket-D5
+Actual factory part / socket / support selection PASS 1300 room-uno-socket-D6
+Actual factory part / socket / support selection PASS 1300 room-uno-socket-D7
+Actual factory part / socket / support selection PASS 1300 room-uno-socket-D8
+Actual factory part / socket / support selection PASS 1300 room-uno-socket-D9
+Actual factory part / socket / support selection PASS 1300 room-uno-socket-D10
+Actual factory part / socket / support selection PASS 1300 room-uno-socket-D11
+Actual factory part / socket / support selection PASS 1300 room-uno-socket-D12
+Actual factory part / socket / support selection PASS 1300 room-uno-socket-D13
+Actual factory part / socket / support selection PASS 1300 room-uno-socket-GND-D
+Actual factory part / socket / support selection PASS 1300 room-uno-socket-AREF
+Actual factory part / socket / support selection PASS 1300 room-uno-socket-SDA
+Actual factory part / socket / support selection PASS 1300 room-uno-socket-SCL
+Actual factory part / socket / support selection PASS 1300 room-uno-socket-A0
+Actual factory part / socket / support selection PASS 1300 room-uno-socket-A1
+Actual factory part / socket / support selection PASS 1300 room-uno-socket-A2
+Actual factory part / socket / support selection PASS 1300 room-uno-socket-A3
+Actual factory part / socket / support selection PASS 1300 room-uno-socket-A4
+Actual factory part / socket / support selection PASS 1300 room-uno-socket-A5
+Actual factory part / socket / support selection PASS 1300 room-uno-socket-NC
+Actual factory part / socket / support selection PASS 1300 room-uno-socket-IOREF
+Actual factory part / socket / support selection PASS 1300 room-uno-socket-RESET
+Actual factory part / socket / support selection PASS 1300 room-uno-socket-3V3
+Actual factory part / socket / support selection PASS 1300 room-uno-socket-5V
+Actual factory part / socket / support selection PASS 1300 room-uno-socket-GND-P1
+Actual factory part / socket / support selection PASS 1300 room-uno-socket-GND-P2
+Actual factory part / socket / support selection PASS 1300 room-uno-socket-VIN
+Actual factory part / socket / support selection PASS 1300 room-uno-pad-0
+Actual factory part / socket / support selection PASS 1300 room-uno-post-0
+Actual factory part / socket / support selection PASS 1300 room-uno-screw-0
+Actual factory part / socket / support selection PASS 1300 room-uno-pad-1
+Actual factory part / socket / support selection PASS 1300 room-uno-post-1
+Actual factory part / socket / support selection PASS 1300 room-uno-screw-1
+Actual factory part / socket / support selection PASS 1300 room-uno-pad-2
+Actual factory part / socket / support selection PASS 1300 room-uno-post-2
+Actual factory part / socket / support selection PASS 1300 room-uno-screw-2
+Actual factory part / socket / support selection PASS 1300 room-uno-pad-3
+Actual factory part / socket / support selection PASS 1300 room-uno-post-3
+Actual factory part / socket / support selection PASS 1300 room-uno-screw-3
+Actual source drill axes / mounting bearing stack PASS 1300 {
+  failed: [],
+  bearing: [
+    {
+      i: 0,
+      floorGap: -5.9604645663569045e-9,
+      padPostGap: -5.960465010446114e-9,
+      postBoardGap: -1.7763568394002505e-15,
+      boardHeadGap: -2.3841868923568654e-8,
+      tipGap: 0.999999809265137
+    },
+    {
+      i: 1,
+      floorGap: -5.9604645663569045e-9,
+      padPostGap: -5.960465010446114e-9,
+      postBoardGap: -1.7763568394002505e-15,
+      boardHeadGap: -2.3841868923568654e-8,
+      tipGap: 0.999999809265137
+    },
+    {
+      i: 2,
+      floorGap: -5.9604645663569045e-9,
+      padPostGap: -5.960465010446114e-9,
+      postBoardGap: -1.7763568394002505e-15,
+      boardHeadGap: -2.3841868923568654e-8,
+      tipGap: 0.999999809265137
+    },
+    {
+      i: 3,
+      floorGap: -5.9604645663569045e-9,
+      padPostGap: -5.960465010446114e-9,
+      postBoardGap: -1.7763568394002505e-15,
+      boardHeadGap: -2.3841868923568654e-8,
+      tipGap: 0.999999809265137
+    }
+  ],
+  collision: []
+}
+Actual factory part / socket / support selection PASS 390 room-uno-pcb
+Actual factory part / socket / support selection PASS 390 room-uno-tracks
+Actual factory part / socket / support selection PASS 390 room-uno-unpopulated-JP2
+Actual factory part / socket / support selection PASS 390 room-uno-element-ZU4
+Actual factory part / socket / support selection PASS 390 room-uno-element-ICSP
+Actual factory part / socket / support selection PASS 390 room-uno-element-C2
+Actual factory part / socket / support selection PASS 390 room-uno-element-PC1
+Actual factory part / socket / support selection PASS 390 room-uno-element-PC2
+Actual factory part / socket / support selection PASS 390 room-uno-element-ON
+Actual factory part / socket / support selection PASS 390 room-uno-element-RX
+Actual factory part / socket / support selection PASS 390 room-uno-element-TX
+Actual factory part / socket / support selection PASS 390 room-uno-element-D1
+Actual factory part / socket / support selection PASS 390 room-uno-element-X1
+Actual factory part / socket / support selection PASS 390 room-uno-element-X2
+Actual factory part / socket / support selection PASS 390 room-uno-element-U1
+Actual factory part / socket / support selection PASS 390 room-uno-element-C4
+Actual factory part / socket / support selection PASS 390 room-uno-element-F1
+Actual factory part / socket / support selection PASS 390 room-uno-element-C7
+Actual factory part / socket / support selection PASS 390 room-uno-element-L
+Actual factory part / socket / support selection PASS 390 room-uno-element-T1
+Actual factory part / socket / support selection PASS 390 room-uno-element-C1
+Actual factory part / socket / support selection PASS 390 room-uno-element-U3
+Actual factory part / socket / support selection PASS 390 room-uno-element-C5
+Actual factory part / socket / support selection PASS 390 room-uno-element-ICSP1
+Actual factory part / socket / support selection PASS 390 room-uno-element-Z1
+Actual factory part / socket / support selection PASS 390 room-uno-element-Z2
+Actual factory part / socket / support selection PASS 390 room-uno-element-L1
+Actual factory part / socket / support selection PASS 390 room-uno-element-R2
+Actual factory part / socket / support selection PASS 390 room-uno-element-RN2
+Actual factory part / socket / support selection PASS 390 room-uno-element-RN1
+Actual factory part / socket / support selection PASS 390 room-uno-element-C6
+Actual factory part / socket / support selection PASS 390 room-uno-element-C8
+Actual factory part / socket / support selection PASS 390 room-uno-element-RN4
+Actual factory part / socket / support selection PASS 390 room-uno-element-RN3
+Actual factory part / socket / support selection PASS 390 room-uno-element-C3
+Actual factory part / socket / support selection PASS 390 room-uno-element-R1
+Actual factory part / socket / support selection PASS 390 room-uno-element-C9
+Actual factory part / socket / support selection PASS 390 room-uno-element-C11
+Actual factory part / socket / support selection PASS 390 room-uno-element-U5
+Actual factory part / socket / support selection PASS 390 room-uno-element-RESET
+Actual factory part / socket / support selection PASS 390 room-uno-element-Y2
+Actual factory part / socket / support selection PASS 390 room-uno-element-U2
+Actual factory part / socket / support selection PASS 390 room-uno-element-D2
+Actual factory part / socket / support selection PASS 390 room-uno-element-D3
+Actual factory part / socket / support selection PASS 390 room-uno-element-Y1
+Actual factory part / socket / support selection PASS 390 room-uno-element-L2
+Actual factory part / socket / support selection PASS 390 room-uno-element-C10
+Actual factory part / socket / support selection PASS 390 room-uno-socket-D0
+Actual factory part / socket / support selection PASS 390 room-uno-socket-D1
+Actual factory part / socket / support selection PASS 390 room-uno-socket-D2
+Actual factory part / socket / support selection PASS 390 room-uno-socket-D3
+Actual factory part / socket / support selection PASS 390 room-uno-socket-D4
+Actual factory part / socket / support selection PASS 390 room-uno-socket-D5
+Actual factory part / socket / support selection PASS 390 room-uno-socket-D6
+Actual factory part / socket / support selection PASS 390 room-uno-socket-D7
+Actual factory part / socket / support selection PASS 390 room-uno-socket-D8
+Actual factory part / socket / support selection PASS 390 room-uno-socket-D9
+Actual factory part / socket / support selection PASS 390 room-uno-socket-D10
+Actual factory part / socket / support selection PASS 390 room-uno-socket-D11
+Actual factory part / socket / support selection PASS 390 room-uno-socket-D12
+Actual factory part / socket / support selection PASS 390 room-uno-socket-D13
+Actual factory part / socket / support selection PASS 390 room-uno-socket-GND-D
+Actual factory part / socket / support selection PASS 390 room-uno-socket-AREF
+Actual factory part / socket / support selection PASS 390 room-uno-socket-SDA
+Actual factory part / socket / support selection PASS 390 room-uno-socket-SCL
+Actual factory part / socket / support selection PASS 390 room-uno-socket-A0
+Actual factory part / socket / support selection PASS 390 room-uno-socket-A1
+Actual factory part / socket / support selection PASS 390 room-uno-socket-A2
+Actual factory part / socket / support selection PASS 390 room-uno-socket-A3
+Actual factory part / socket / support selection PASS 390 room-uno-socket-A4
+Actual factory part / socket / support selection PASS 390 room-uno-socket-A5
+Actual factory part / socket / support selection PASS 390 room-uno-socket-NC
+Actual factory part / socket / support selection PASS 390 room-uno-socket-IOREF
+Actual factory part / socket / support selection PASS 390 room-uno-socket-RESET
+Actual factory part / socket / support selection PASS 390 room-uno-socket-3V3
+Actual factory part / socket / support selection PASS 390 room-uno-socket-5V
+Actual factory part / socket / support selection PASS 390 room-uno-socket-GND-P1
+Actual factory part / socket / support selection PASS 390 room-uno-socket-GND-P2
+Actual factory part / socket / support selection PASS 390 room-uno-socket-VIN
+Actual factory part / socket / support selection PASS 390 room-uno-pad-0
+Actual factory part / socket / support selection PASS 390 room-uno-post-0
+Actual factory part / socket / support selection PASS 390 room-uno-screw-0
+Actual factory part / socket / support selection PASS 390 room-uno-pad-1
+Actual factory part / socket / support selection PASS 390 room-uno-post-1
+Actual factory part / socket / support selection PASS 390 room-uno-screw-1
+Actual factory part / socket / support selection PASS 390 room-uno-pad-2
+Actual factory part / socket / support selection PASS 390 room-uno-post-2
+Actual factory part / socket / support selection PASS 390 room-uno-screw-2
+Actual factory part / socket / support selection PASS 390 room-uno-pad-3
+Actual factory part / socket / support selection PASS 390 room-uno-post-3
+Actual factory part / socket / support selection PASS 390 room-uno-screw-3
+Actual source drill axes / mounting bearing stack PASS 390 {
+  failed: [],
+  bearing: [
+    {
+      i: 0,
+      floorGap: -5.9604645663569045e-9,
+      padPostGap: -5.960465010446114e-9,
+      postBoardGap: -1.7763568394002505e-15,
+      boardHeadGap: -2.3841868923568654e-8,
+      tipGap: 0.999999809265137
+    },
+    {
+      i: 1,
+      floorGap: -5.9604645663569045e-9,
+      padPostGap: -5.960465010446114e-9,
+      postBoardGap: -1.7763568394002505e-15,
+      boardHeadGap: -2.3841868923568654e-8,
+      tipGap: 0.999999809265137
+    },
+    {
+      i: 2,
+      floorGap: -5.9604645663569045e-9,
+      padPostGap: -5.960465010446114e-9,
+      postBoardGap: -1.7763568394002505e-15,
+      boardHeadGap: -2.3841868923568654e-8,
+      tipGap: 0.999999809265137
+    },
+    {
+      i: 3,
+      floorGap: -5.9604645663569045e-9,
+      padPostGap: -5.960465010446114e-9,
+      postBoardGap: -1.7763568394002505e-15,
+      boardHeadGap: -2.3841868923568654e-8,
+      tipGap: 0.999999809265137
+    }
+  ],
+  collision: []
+}
+Room Uno native browser closed
