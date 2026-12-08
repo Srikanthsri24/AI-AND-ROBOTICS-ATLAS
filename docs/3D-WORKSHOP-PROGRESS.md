@@ -3705,3 +3705,12 @@ The loom still needs visual refinement. Final full-project image/public copy and
 All fourteen workshop chapters now have an aim, a reason, an actual build activity and a concrete understanding check, presented in responsive Atlas-purple cards above the detailed scene. Descriptions match the retained program and assembly. Fresh desktop/phone native checks cover mission layout, fourteen populated records, the first real fitting action, pause/reload recovery, locked next chapter and no overflow. The native browser closed normally; final full TypeScript passes. This is not an all-chapter unseeded journey. Scope and screenshots are in `docs/qa/motion-pick-workshop.md`.
 
 Final image/public copy, loom appearance and complete unseeded/recovery/release checks remain pending. Directory75 sixth workshop remains private/unregistered. Counts stay 112/150 registered, 38 Phase1 and 61 Phase2 pending. No dist build or deployment; full goal active.
+
+
+## Motion supported servo junctions — 8 December 2026 (private)
+
+The return and separate 5V junctions now sit on individually selectable adhesive pads inside the actual deck outline, ahead of the servo source. Actual cover/pad contact and five deck-surface rays per pad verify support. Source and branch routing avoids the enclosure and retained tether upright. The materials kit includes junction and passive-connector pads. New low-angle pad detail views expose their thin edges on phone. All 125 motion tests and final full TypeScript pass.
+
+Current complete working demo passes four full-harness mesh/contact snapshots through placement. Phone replay passes six actual part selections, seven real actions, 21 enabled staged mesh checks, guards, framing, retained buffers and reset; browsers closed normally. Exact current/superseded evidence boundaries are in `docs/qa/motion-pick-workshop.md`. This is a private support/routing checkpoint, not full workshop visual approval.
+
+Final full-project image/public copy, remaining loom presentation, complete unseeded assembly and recovery/release checks remain pending. Directory75 sixth workshop stays unregistered. Counts remain 112/150 Phase1 registered, 38 Phase1 plus 61 Phase2 pending. No dist build or deployment; full goal active.
