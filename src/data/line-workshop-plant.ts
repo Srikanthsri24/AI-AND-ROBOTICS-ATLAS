@@ -18,8 +18,9 @@ export function lineTrackCentre(z:number,track:LineTrack){
  const a=Math.max(0,z-track.leadIn),ramp=Math.min(1,a/180),smooth=ramp*ramp*(3-2*ramp);
  return track.amplitude*Math.sin(2*Math.PI*a/track.wavelength)*smooth;
 }
-/** The renderer and sensor sampler consume these very same ribbon polygons.
- * Gap boundaries are actual stations, so a missing band is not just a UI flag. */
+/** Exports ribbon polygons for the future rendered course. The sensor sampler
+ * already uses these exact polygons; a renderer must reuse them. Gap boundaries
+ * are actual stations, so the absent band has real geometric extent. */
 export function lineTapeBands(track:LineTrack):LineTapeBand[]{
  finite(track.length,track.width,track.amplitude,track.wavelength,track.leadIn);
  if(track.length<=0||track.width<=0||track.wavelength<=0||track.leadIn<0)throw new RangeError('Invalid track dimensions.');
@@ -47,7 +48,7 @@ export function lineOpticalAdc(pose:LineRobotPose,field:LineOpticalField):LineCh
 export type LineDriveState={pose:LineRobotPose;velocity:[number,number];wheelAngles:[number,number];distance:[number,number]};
 export const lineDriveInitial=(pose=lineRobotStart()):LineDriveState=>({pose:{...pose},velocity:[0,0],wheelAngles:[0,0],distance:[0,0]});
 /** Differential-drive motion in the model's +Z-forward, +X-right frame.
- * Integrated wheel travel drives both the body arc and each actual tyre angle.
+ * Returns the body arc and tyre angles from the same integrated wheel travel.
  * STBY/VM off removes drive torque; it does not instantly erase momentum. */
 export function lineDriveAdvance(s:LineDriveState,pwm:[number,number],enabled:boolean,seconds:number,voltage=6,polarity:[number,number]=[1,1]):LineDriveState{
  finite(seconds,voltage,...pwm,...polarity,...s.velocity,...s.wheelAngles,...s.distance,s.pose.x,s.pose.z,s.pose.heading);

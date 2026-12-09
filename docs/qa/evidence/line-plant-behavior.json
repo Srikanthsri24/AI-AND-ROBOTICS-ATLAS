@@ -1,7 +1,7 @@
 {
   "scope": "Software/plant foundation; not yet a connected or rendered workshop",
   "sources": {
-    "src/data/line-workshop-plant.ts": "d3d30284f099cf0585e2b028f8d86451d03a132d5d5b6e60be5290e51ba4416e",
+    "src/data/line-workshop-plant.ts": "da794d93b83fe9d873da61657608342d8907b1c24573343d9fbb9456d72e87d8",
     "src/data/line-workshop-controller.ts": "d399ab17530cb19069fc77cc1ad49046a4d697e8e86d56a63207aee0aa86b597",
     "public/project-files/autonomous_line_following.ino": "1f77b29d4206abd96cd5e1492a167f671e562431b82372d69e29ed7ef0b4bd62"
   },

@@ -1,0 +1,24 @@
+[
+  {
+    "width": 1300,
+    "actualPartClicks": 68,
+    "owners": 187,
+    "naturalActions": 55,
+    "framed": {
+      "vertices": 1040554,
+      "out": 0
+    },
+    "errors": []
+  },
+  {
+    "width": 390,
+    "actualPartClicks": 68,
+    "owners": 187,
+    "naturalActions": 55,
+    "framed": {
+      "vertices": 1040554,
+      "out": 0
+    },
+    "errors": []
+  }
+]
