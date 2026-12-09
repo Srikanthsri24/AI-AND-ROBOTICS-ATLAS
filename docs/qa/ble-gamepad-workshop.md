@@ -30,6 +30,10 @@ Final seated actual-triangle clearance checks cover both removed and restored fa
 
 Final TypeScript and42 focused BLE, ESP32-car and line-harness regression tests pass. Moving connector/cap clearance and assembly order remain open; fitting should be established before extended caps and the cover in the guided sequence.
 
+## Runtime admission foundation
+
+`ble-pad-runtime.ts` connects observed circuit edges to the sketch loop and a clearly simulated host output. Four tests verify qualification, immediate release/reset on power or program loss, neutral/release guard after reconnection, host-loss release and missing-tie rejection. Supply/program/link observations are caller inputs: they are not yet backed by a visible USB assembly or upload interface. This module is not mounted in the private preview yet.
+
 ## Remaining work
 
 Add the Micro-B supply/upload path, observed powered input admission, mechanical and wiring assembly animations, appropriate connection callouts, a clearly identified simulated host/game and reset/reconnect behavior. Align the published five-stage guide, kit/BOM, component imagery and selected3Dviews with this exact kit before sixth-stage release.
