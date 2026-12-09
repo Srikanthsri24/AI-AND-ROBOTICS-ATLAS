@@ -1,0 +1,202 @@
+{
+  "scope": "Four endpoint poses for actual Micro-B/USB-A plug and cord triangles against visible assembly and one another. Matching contact pairs and the first Micro-B relief rib/grip factory mould join are explicitly recorded. Same-owner solids are one manufactured part. Not a continuous insertion, cord self-intersection, hidden conductors, internal fixed-case or physical compliance certificate.",
+  "rows": [
+    {
+      "micro": 0,
+      "host": 0,
+      "candidates": 45,
+      "hits": [],
+      "matings": [
+        {
+          "a": "bp-micro-finger-0",
+          "aOwner": "bp-micro-contact-0",
+          "b": "ExtrudeGeometry",
+          "bOwner": "esp-usb"
+        },
+        {
+          "a": "bp-micro-finger-1",
+          "aOwner": "bp-micro-contact-1",
+          "b": "ExtrudeGeometry",
+          "bOwner": "esp-usb"
+        },
+        {
+          "a": "bp-micro-finger-2",
+          "aOwner": "bp-micro-contact-2",
+          "b": "ExtrudeGeometry",
+          "bOwner": "esp-usb"
+        },
+        {
+          "a": "bp-micro-finger-3",
+          "aOwner": "bp-micro-contact-3",
+          "b": "ExtrudeGeometry",
+          "bOwner": "esp-usb"
+        },
+        {
+          "a": "bp-micro-finger-4",
+          "aOwner": "bp-micro-contact-4",
+          "b": "ExtrudeGeometry",
+          "bOwner": "esp-usb"
+        },
+        {
+          "a": "bp-usb-a-finger-0",
+          "aOwner": "bp-usb-a-contact-0",
+          "b": "bp-usb-host-finger-0",
+          "bOwner": "bp-usb-host-contact-0"
+        },
+        {
+          "a": "bp-usb-a-finger-1",
+          "aOwner": "bp-usb-a-contact-1",
+          "b": "bp-usb-host-finger-1",
+          "bOwner": "bp-usb-host-contact-1"
+        },
+        {
+          "a": "bp-usb-a-finger-2",
+          "aOwner": "bp-usb-a-contact-2",
+          "b": "bp-usb-host-finger-2",
+          "bOwner": "bp-usb-host-contact-2"
+        },
+        {
+          "a": "bp-usb-a-finger-3",
+          "aOwner": "bp-usb-a-contact-3",
+          "b": "bp-usb-host-finger-3",
+          "bOwner": "bp-usb-host-contact-3"
+        }
+      ],
+      "mouldJoins": [
+        {
+          "a": "bp-micro-grip-solid",
+          "aOwner": "bp-micro-grip",
+          "b": "bp-micro-relief-0",
+          "bOwner": "bp-micro-relief"
+        }
+      ]
+    },
+    {
+      "micro": 12,
+      "host": 0,
+      "candidates": 32,
+      "hits": [
+        {
+          "a": "bp-micro-relief-core",
+          "aOwner": "bp-micro-relief",
+          "b": "bp-usb-cord-solid",
+          "bOwner": "bp-usb-cord"
+        },
+        {
+          "a": "bp-micro-relief-3",
+          "aOwner": "bp-micro-relief",
+          "b": "bp-usb-cord-solid",
+          "bOwner": "bp-usb-cord"
+        }
+      ],
+      "matings": [
+        {
+          "a": "bp-usb-a-finger-0",
+          "aOwner": "bp-usb-a-contact-0",
+          "b": "bp-usb-host-finger-0",
+          "bOwner": "bp-usb-host-contact-0"
+        },
+        {
+          "a": "bp-usb-a-finger-1",
+          "aOwner": "bp-usb-a-contact-1",
+          "b": "bp-usb-host-finger-1",
+          "bOwner": "bp-usb-host-contact-1"
+        },
+        {
+          "a": "bp-usb-a-finger-2",
+          "aOwner": "bp-usb-a-contact-2",
+          "b": "bp-usb-host-finger-2",
+          "bOwner": "bp-usb-host-contact-2"
+        },
+        {
+          "a": "bp-usb-a-finger-3",
+          "aOwner": "bp-usb-a-contact-3",
+          "b": "bp-usb-host-finger-3",
+          "bOwner": "bp-usb-host-contact-3"
+        }
+      ],
+      "mouldJoins": [
+        {
+          "a": "bp-micro-grip-solid",
+          "aOwner": "bp-micro-grip",
+          "b": "bp-micro-relief-0",
+          "bOwner": "bp-micro-relief"
+        }
+      ]
+    },
+    {
+      "micro": 0,
+      "host": 12,
+      "candidates": 32,
+      "hits": [],
+      "matings": [
+        {
+          "a": "bp-micro-finger-0",
+          "aOwner": "bp-micro-contact-0",
+          "b": "ExtrudeGeometry",
+          "bOwner": "esp-usb"
+        },
+        {
+          "a": "bp-micro-finger-1",
+          "aOwner": "bp-micro-contact-1",
+          "b": "ExtrudeGeometry",
+          "bOwner": "esp-usb"
+        },
+        {
+          "a": "bp-micro-finger-2",
+          "aOwner": "bp-micro-contact-2",
+          "b": "ExtrudeGeometry",
+          "bOwner": "esp-usb"
+        },
+        {
+          "a": "bp-micro-finger-3",
+          "aOwner": "bp-micro-contact-3",
+          "b": "ExtrudeGeometry",
+          "bOwner": "esp-usb"
+        },
+        {
+          "a": "bp-micro-finger-4",
+          "aOwner": "bp-micro-contact-4",
+          "b": "ExtrudeGeometry",
+          "bOwner": "esp-usb"
+        }
+      ],
+      "mouldJoins": [
+        {
+          "a": "bp-micro-grip-solid",
+          "aOwner": "bp-micro-grip",
+          "b": "bp-micro-relief-0",
+          "bOwner": "bp-micro-relief"
+        }
+      ]
+    },
+    {
+      "micro": 12,
+      "host": 12,
+      "candidates": 19,
+      "hits": [
+        {
+          "a": "bp-micro-relief-core",
+          "aOwner": "bp-micro-relief",
+          "b": "bp-usb-cord-solid",
+          "bOwner": "bp-usb-cord"
+        },
+        {
+          "a": "bp-micro-relief-3",
+          "aOwner": "bp-micro-relief",
+          "b": "bp-usb-cord-solid",
+          "bOwner": "bp-usb-cord"
+        }
+      ],
+      "matings": [],
+      "mouldJoins": [
+        {
+          "a": "bp-micro-grip-solid",
+          "aOwner": "bp-micro-grip",
+          "b": "bp-micro-relief-0",
+          "bOwner": "bp-micro-relief"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,39 @@
+Gamepad part focus actual surface PASS 1300 bp-usb-host-case
+Gamepad part focus actual surface PASS 1300 bp-usb-host-screen
+Gamepad part focus actual surface PASS 1300 bp-usb-host-keys
+Gamepad part focus actual surface PASS 1300 bp-usb-host-shield
+Gamepad part focus actual surface PASS 1300 bp-usb-host-tongue
+Gamepad part focus actual surface PASS 1300 bp-usb-a-shield
+Gamepad part focus actual surface PASS 1300 bp-usb-a-carrier
+Gamepad part focus actual surface PASS 1300 bp-usb-a-grip
+Gamepad part focus actual surface PASS 1300 bp-usb-a-relief
+Gamepad part focus actual surface PASS 1300 bp-usb-cord
+Gamepad part focus actual surface PASS 1300 bp-usb-host-contact-0
+Gamepad part focus actual surface PASS 1300 bp-usb-host-contact-1
+Gamepad part focus actual surface PASS 1300 bp-usb-host-contact-2
+Gamepad part focus actual surface PASS 1300 bp-usb-host-contact-3
+Gamepad part focus actual surface PASS 1300 bp-usb-a-contact-0
+Gamepad part focus actual surface PASS 1300 bp-usb-a-contact-1
+Gamepad part focus actual surface PASS 1300 bp-usb-a-contact-2
+Gamepad part focus actual surface PASS 1300 bp-usb-a-contact-3
+Gamepad unique hardware inventory PASS 1300 394
+Gamepad part focus actual surface PASS 390 bp-usb-host-case
+Gamepad part focus actual surface PASS 390 bp-usb-host-screen
+Gamepad part focus actual surface PASS 390 bp-usb-host-keys
+Gamepad part focus actual surface PASS 390 bp-usb-host-shield
+Gamepad part focus actual surface PASS 390 bp-usb-host-tongue
+Gamepad part focus actual surface PASS 390 bp-usb-a-shield
+Gamepad part focus actual surface PASS 390 bp-usb-a-carrier
+Gamepad part focus actual surface PASS 390 bp-usb-a-grip
+Gamepad part focus actual surface PASS 390 bp-usb-a-relief
+Gamepad part focus actual surface PASS 390 bp-usb-cord
+Gamepad part focus actual surface PASS 390 bp-usb-host-contact-0
+Gamepad part focus actual surface PASS 390 bp-usb-host-contact-1
+Gamepad part focus actual surface PASS 390 bp-usb-host-contact-2
+Gamepad part focus actual surface PASS 390 bp-usb-host-contact-3
+Gamepad part focus actual surface PASS 390 bp-usb-a-contact-0
+Gamepad part focus actual surface PASS 390 bp-usb-a-contact-1
+Gamepad part focus actual surface PASS 390 bp-usb-a-contact-2
+Gamepad part focus actual surface PASS 390 bp-usb-a-contact-3
+Gamepad unique hardware inventory PASS 390 394
+BLE pad USB part selection browser closed

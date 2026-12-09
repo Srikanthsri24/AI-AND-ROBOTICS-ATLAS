@@ -1,0 +1,5 @@
+Gamepad part focus actual surface PASS 1300 bp-usb-cord
+Gamepad unique hardware inventory PASS 1300 394
+Gamepad part focus actual surface PASS 390 bp-usb-cord
+Gamepad unique hardware inventory PASS 390 394
+BLE pad final cord selection browser closed

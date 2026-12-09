@@ -1,0 +1,59 @@
+{
+  "scope": "Live physical computer-screen meshes agree with one observed-input host session atdesktop/phone; actual switch/cap motion from keyboard holds, A score, separated display depths, retained nontext display geometry, power-off status/control. Not all parts pointer or complete assembly/clearance evidence.",
+  "rows": [
+    {
+      "width": 1300,
+      "point": {
+        "game": {
+          "x": 75,
+          "y": 50,
+          "score": 0,
+          "target": 0,
+          "buttons": 0,
+          "flash": 0
+        },
+        "position": [
+          25.5,
+          -1,
+          0.18
+        ],
+        "target": [
+          25.5,
+          -1,
+          0.1
+        ]
+      },
+      "observedACollectsOn3DDisplay": true,
+      "retainedNonTextGeometry": true,
+      "powerOffStatusAndDisconnectedControl": true,
+      "errors": []
+    },
+    {
+      "width": 390,
+      "point": {
+        "game": {
+          "x": 75,
+          "y": 50,
+          "score": 0,
+          "target": 0,
+          "buttons": 0,
+          "flash": 0
+        },
+        "position": [
+          25.5,
+          -1,
+          0.18
+        ],
+        "target": [
+          25.5,
+          -1,
+          0.1
+        ]
+      },
+      "observedACollectsOn3DDisplay": true,
+      "retainedNonTextGeometry": true,
+      "powerOffStatusAndDisconnectedControl": true,
+      "errors": []
+    }
+  ]
+}
