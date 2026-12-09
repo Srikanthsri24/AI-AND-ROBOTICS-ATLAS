@@ -13,19 +13,19 @@ export function headlightStep(previous:BeamState,ambient:number,front:number,man
 }
 export const smartHeadlights:Build={
   id:'directory-79',title:'Smart Vehicle Headlight Auto Switching',
-  outcome:'Build a low-voltage model car that selects headlights using two light sensors. Watch it turn the beams off in daylight, dip for an oncoming light and return to high beam after the road clears.',
+  outcome:'Build a low-voltage model car that selects headlights using two light sensors. Use a stationary four-wheel teaching car: shade the roof, illuminate the forward hood and observe four individually wired LEDs. The wheels are unpowered; this is a tabletop lighting controller.',
   parts:[
     ['Arduino Uno R3','1','Reads ambient and forward brightness and switches the four model LEDs.'],
     ['Pair of CdS photoresistors','2','Use one over the roof for ambient light and one in a forward-facing opaque hood.'],
     ['10 kΩ divider resistors','2','Make one voltage divider per photoresistor.'],
     ['Diffused white LEDs and 220 Ω resistors','4 of each','Use two labeled pairs for low and high beams, each LED with its own resistor and output.'],
-    ['Momentary tactile start button','1','Hold to force the low-beam pair in any lighting condition.'],
-    ['Cardboard model car and sensor hood','1 set','Make a light tabletop car body and an opaque hood. Keep the forward sensor out of the model LEDs’ direct light.'],
-    ['Breadboard and jumper wires','1 set','Connects the two dividers, override button and LED circuits.'],
-    ['USB-A to USB-B data cable','1','Powers the Uno and carries readings to Serial Monitor.'],
+    ['Momentary low-beam override button','1','Hold to force the low-beam pair in any lighting condition.'],
+    ['Prepared model car and mounting kit','1 set','270 × 150 mm deck, two axles, four bearings, four tyres and hubs, four Uno posts and screws, cutaway card shell and opaque sensor hood. An instructor prepares bores and twelve soldered sensor/LED tails; a temporary cradle supports the deck during fitting.'],
+    ['Mini breadboard and prepared harness','1 set','170-contact mini breadboard, thirteen removable jumper leads and twelve instructor-prepared solder-tail leads. Each LED has a separate 220 Ω limiter; each CdS divider has a separate 10 kΩ return.'],
+    ['USB-A to USB-B data cable','1','500 mm USB-A/B data cable. Fit both plugs after the unpowered wiring check, enable the computer output and upload before running.'],
   ],
   assembly:[
-    ['Make the model road and car','Build a stationary model from card. Mark two LED positions per beam and fit one upward sensor and one forward sensor in an opaque hood.','You can illuminate either sensor with a desk lamp without directly shining into the other.',[1,3,5]],
+    ['Prepare and mount the stationary car','Fit four wheel units to the two unpowered axles, mount the Uno on four posts, add the mini breadboard and switch, then lower the prepared shell with two CdS sensors and four individually wired LEDs. An instructor prepares the twelve soldered tails before assembly.','You can illuminate either sensor with a desk lamp without directly shining into the other.',[5,0,1,3,6]],
     ['Wire both sensor dividers','With USB unplugged, connect each CdS element to 5 V and its own input. Add a 10 kΩ resistor from each input to ground.','Stronger illumination makes that input’s count rise.',[0,1,2,6]],
     ['Connect low and high beams','Connect each white LED to its own output through its own 220 Ω resistor. Put the low pair at D5/D6, high pair at D9/D10 and the override switch at D2.','All cathodes return to ground and every LED has a series resistor.',[0,3,4,6]],
     ['Check independent light readings','Upload and open Serial Monitor. Shade the roof sensor and then shine a lamp toward the hood. Log dark and light counts for both inputs before altering thresholds.','The two channels respond independently. The headlamps do not trigger their own forward sensor.',[0,1,3,7]],

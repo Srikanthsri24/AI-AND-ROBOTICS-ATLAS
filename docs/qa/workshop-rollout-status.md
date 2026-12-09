@@ -1,16 +1,15 @@
-# Workshop rollout — 9 December 2026
+# Workshop rollout — 10 December 2026
 
-The frozen Phase1 cohort contains150 published guided projects.116 have registered sixth workshops;34 remain. Phase2 contains61 unpublished guides and starts after Phase1. The overall211-guide goal remains active. Counts describe registration, not blanket quality certification.
+The frozen Phase1 cohort contains150 published guided projects.117 have registered sixth workshops;33 remain. Phase2 contains61 unpublished guides and starts after Phase1. The overall211-guide goal remains active. Counts describe registration, not blanket quality certification.
 
-The latest released workshop is directory-78, Bluetooth Gamepad for Android Gaming. Its exact-kit alignment,54fitting natural journey, guide-return/restoration, local programming and public desktop/phone demo/release checks are recorded in [the gamepad QA record](ble-gamepad-workshop.md).
+The latest registered workshop is directory-79, Smart Vehicle Headlight Auto Switching. Its43-stage assembly, actual USB/contact-gated upload, eight observed lighting checks, matched kit references and public desktop/phone journey are recorded in [the headlight QA record](smart-headlights-workshop.md).
 
-Next: directory-79, Smart Vehicle Headlight Auto Switching.
+Next: directory-80, Contactless Gesture-Controlled Study Lamp.
 
 ## Remaining Phase1 registrations
 
 | ID | Project |
 | --- | --- |
-| directory-79 | Smart Vehicle Headlight Auto Switching |
 | directory-80 | Contactless Gesture-Controlled Study Lamp |
 | directory-81 | Four-Slot Coin-Operated Cola Vending Machine |
 | directory-82 | Waste and Garbage Recycling Vending Machine |
@@ -45,4 +44,4 @@ Next: directory-79, Smart Vehicle Headlight Auto Switching.
 | directory-112 | Machine learning prediction app for customer attrition |
 | directory-113 | AI early prediction of forest fires using satellite imagery |
 
-The current directory-79 candidate has an unpowered319-owner car/harness foundation, sampled native surface/highlight and bore/contact checks,50 observed connected ends,25 individually routed leads, and passing settled jacket/jacket and jacket/fixed-surface diagnostics. A separate connected lighting fixture now passes the8-state lesson,calibration,stepped recovery,actual plunger interaction,individual lamp/ADC fault checks and calibrated Arduino C++ download/host traces. The taller Uno now has a matched modeled USB-A/B cable,grounded computer and actual-contact-gated upload/lighting path;native checks cover interruption,data-only faults,power cycling and390pxsource selection. A retained43-stage assembly/wiring sequence now passes desktop and phone checks through actual USB/upload/lighting,including paused joints,saved return and powered rewind. The complete public guide/image journey remains pending. It remains unregistered. See [headlight development evidence](smart-headlights-workshop.md).
+Directory-79 is now registered after passing its normal public route at1440px and390px, including actual component surface selection/material highlighting, all five guide stages, download equality and the sixth assembly workshop. The earlier private contact/geometry/assembly/lighting evidence remains scoped as documented in [the headlight QA record](smart-headlights-workshop.md). Registration does not claim full physical CAD/manufacturing certification.

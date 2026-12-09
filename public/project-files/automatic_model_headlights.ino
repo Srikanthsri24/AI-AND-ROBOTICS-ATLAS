@@ -1,40 +1,49 @@
-constexpr byte LOW_LEFT=5,LOW_RIGHT=6,HIGH_LEFT=9,HIGH_RIGHT=10,OVERRIDE=2;
-constexpr int NIGHT=320,DAY=420,GLARE=650,CLEAR=530;
-constexpr unsigned long RECOVER_MS=900;
-bool dark=false,glare=false,waiting=false;
-unsigned long clearAt=0,reportedAt=0;
+// Smart vehicle headlights · Arduino Uno R3 · Arduino C++
+// Each white LED uses its OWN 220 ohm series resistor.
+// CdS: 5V -> CdS -> input junction -> 10k -> GND.
+// A0 roof, A1 forward. D2 switch to GND; INPUT_PULLUP.
+const uint8_t LOW_PINS[] = {5, 6};
+const uint8_t HIGH_PINS[] = {9, 10};
+const uint16_t DARK_COUNT = 320, DAY_COUNT = 420;
+const uint16_t CLEAR_COUNT = 530, GLARE_COUNT = 650;
+const uint32_t REARM_MS = 900;
+bool darkRoad = false, forwardGlare = false, recovering = false;
+uint32_t clearAt = 0, lastReport = 0;
 
-int sample(byte pin){
-  analogRead(pin);
-  int total=0;
-  for(byte i=0;i<4;i++)total+=analogRead(pin);
-  return total/4;
-}
-void setup(){
+void setup() {
+  pinMode(2, INPUT_PULLUP);
+  for (uint8_t pin : LOW_PINS) { pinMode(pin, OUTPUT); digitalWrite(pin, LOW); }
+  for (uint8_t pin : HIGH_PINS) { pinMode(pin, OUTPUT); digitalWrite(pin, LOW); }
   Serial.begin(115200);
-  pinMode(OVERRIDE,INPUT_PULLUP);
-  const byte pins[]={LOW_LEFT,LOW_RIGHT,HIGH_LEFT,HIGH_RIGHT};
-  for(byte pin:pins){pinMode(pin,OUTPUT);digitalWrite(pin,LOW);}
 }
-void loop(){
-  const unsigned long now=millis();
-  const int ambient=sample(A0),front=sample(A1);
-  if(ambient<=NIGHT)dark=true;
-  else if(ambient>=DAY)dark=false;
-  if(front>=GLARE)glare=true;
-  else if(front<=CLEAR)glare=false;
-  const bool manual=digitalRead(OVERRIDE)==LOW;
-  if(!dark||glare||manual)waiting=false;
-  else if(!waiting){waiting=true;clearAt=now;}
-  const bool hi=waiting&&now-clearAt>=RECOVER_MS;
-  const bool lo=manual||(dark&&!hi);
-  digitalWrite(LOW_LEFT,lo);digitalWrite(LOW_RIGHT,lo);
-  digitalWrite(HIGH_LEFT,hi);digitalWrite(HIGH_RIGHT,hi);
-  if(now-reportedAt>=220){
-    reportedAt=now;
-    Serial.print(ambient);Serial.print(',');
-    Serial.print(front);Serial.print(',');
-    Serial.println(hi?F("HIGH"):lo?F("LOW"):F("OFF"));
+
+void loop() {
+  const uint32_t now = millis();
+  const int roof = analogRead(A0), front = analogRead(A1);
+  const bool manualDip = digitalRead(2) == LOW;
+  if (roof <= DARK_COUNT) darkRoad = true;
+  else if (roof >= DAY_COUNT) darkRoad = false;
+  if (front >= GLARE_COUNT) forwardGlare = true;
+  else if (front <= CLEAR_COUNT) forwardGlare = false;
+
+  bool lowBeam = false, highBeam = false;
+  if (darkRoad && !forwardGlare && !manualDip) {
+    if (!recovering) { clearAt = now; recovering = true; }
+    highBeam = uint32_t(now - clearAt) >= REARM_MS;
+    lowBeam = !highBeam;
+  } else {
+    recovering = false;
+    lowBeam = manualDip || (darkRoad && forwardGlare);
   }
-  delay(12);
+  // Break before make: never intentionally energize both pairs together.
+  for (uint8_t pin : LOW_PINS) digitalWrite(pin, LOW);
+  for (uint8_t pin : HIGH_PINS) digitalWrite(pin, LOW);
+  if (lowBeam) for (uint8_t pin : LOW_PINS) digitalWrite(pin, HIGH);
+  if (highBeam) for (uint8_t pin : HIGH_PINS) digitalWrite(pin, HIGH);
+
+  if (uint32_t(now - lastReport) >= 100) {
+    lastReport = now;
+    Serial.print(roof); Serial.print(','); Serial.print(front); Serial.print(',');
+    Serial.println(highBeam ? "HIGH" : lowBeam ? "LOW" : "OFF");
+  }
 }

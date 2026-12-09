@@ -1,0 +1,3 @@
+import{createRoot}from'react-dom/client';import{Canvas}from'@react-three/fiber';import{OrbitControls}from'@react-three/drei';import Scene from'../../src/modules/HeadlightGuideScene';import type{HeadlightGuideMode}from'../../src/data/headlight-guide-kit';
+const mode=(new URLSearchParams(location.search).get('mode')??'cover')as HeadlightGuideMode;
+createRoot(document.getElementById('root')!).render(<div style={{height:'100vh'}}><Canvas camera={{fov:40,near:.1,far:4000}} dpr={1.5}><Scene mode={mode} onReady={api=>{(window as any).__headlightReference={ready:true,ids:api.visibleIDs};}}/><OrbitControls makeDefault enableDamping={false}/></Canvas></div>);
