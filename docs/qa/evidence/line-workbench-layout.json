@@ -1,0 +1,49 @@
+{
+  "scope": "Model remains visible and actual trace controls remain actionable after scrolling through long workshop instructions.",
+  "rows": [
+    {
+      "viewport": {
+        "width": 1300,
+        "height": 900
+      },
+      "view": {
+        "canvas": {
+          "top": 89,
+          "bottom": 739,
+          "width": 878,
+          "right": 918
+        },
+        "button": {
+          "top": 582.6875,
+          "bottom": 626.6875,
+          "left": 981
+        },
+        "scrollY": 3762,
+        "overflow": false
+      },
+      "errors": []
+    },
+    {
+      "viewport": {
+        "width": 390,
+        "height": 844
+      },
+      "view": {
+        "canvas": {
+          "top": 70.5,
+          "bottom": 340.578125,
+          "width": 356,
+          "right": 373
+        },
+        "button": {
+          "top": 579.71875,
+          "bottom": 623.71875,
+          "left": 50
+        },
+        "scrollY": 3880,
+        "overflow": false
+      },
+      "errors": []
+    }
+  ]
+}
