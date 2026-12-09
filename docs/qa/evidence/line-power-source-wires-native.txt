@@ -1,0 +1,7 @@
+Actual power click, highlight, surface label and explanation PASS 1300 lf-wheel-battery-feed
+Actual power click, highlight, surface label and explanation PASS 1300 lf-wheel-battery-switched-return
+Power workbench PASS 1300
+Actual power click, highlight, surface label and explanation PASS 390 lf-wheel-battery-feed
+Actual power click, highlight, surface label and explanation PASS 390 lf-wheel-battery-switched-return
+Power workbench PASS 390
+Line power source wires browser closed
