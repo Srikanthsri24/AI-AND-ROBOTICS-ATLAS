@@ -44,8 +44,16 @@ The plug now has9described owners, including an actual upper insulating carrier 
 
 Seated actual-triangle checks against the socket shield, tongue and metals find zero unintended penetrations, with exactly the five corresponding metal pairs admitted as intentional mating overlaps. No continuous insertion or whole-assembly certificate is claimed. Selecting a contact withdraws the same plug and lifts its same shield/carrier aside, retaining all solids. The UI explains the inspection and how to restore it. Final desktop1300px and phone390px each pass all9 actual-surface pointer/highlight/first-surface-label/explanation targets, including all five exposed contact fingers. The376-owner covered inventory is complete without duplicate or unexplained owners; no page errors or overflow. Browser explicitly closed, exit0. Evidence: `evidence/ble-pad-micro-selection.json` and covered/open screenshots. TypeScript and15 focused circuit/controller/runtime tests pass.
 
+## Complete prepared cable foundation
+
+The private wired preview now adds a project-specific programming computer with a hollow USB-A socket, upper socket tongue and four separate contacts, plus a matching lower-carrier plug, grip, relief and cord (18new described owners). The Micro-B relief has a continuous inner core connecting its ribs. Both end controls move retained solids; the nominal220mm cord preserves its authored length while following the actual exits. Independent4000-segment integration checks nine endpoint combinations within0.1mm of220mm, plus exact endpoints and invalid-pose rejection. This is nominal geometry, not manufactured cable or gravity certification.
+
+Native desktop1300px and phone390px runs verify independent fitting at both ends, all9metal contacts seated, complete-jacket endpoint continuity, missing-data-metal rejection without losing the valid power path, broken-jacket rejection of both paths, and retained USB mesh geometry. No errors or overflow; browser explicitly closes, exit0. Evidence: `evidence/ble-pad-usb-cable.json` and both screenshots, visually reviewed. Enclosed factory conductors are assumed intact. The UI displays observed power/data path status, while computer output remains disabled. TypeScript and17focused tests pass.
+
+Computer/USB-A contact inspection, actual pointer/label coverage for the18new owners, complete cable/chassis clearance, enabled source/upload and the host demo remain open. Earlier Micro-B and harness proofs retain only their recorded scopes; they do not certify this newly added computer/cable.
+
 ## Remaining work
 
-Add the Micro-B supply/upload path, observed powered input admission, mechanical and wiring assembly animations, appropriate connection callouts, a clearly identified simulated host/game and reset/reconnect behavior. Align the published five-stage guide, kit/BOM, component imagery and selected3Dviews with this exact kit before sixth-stage release.
+Finish the USB supply/upload path and observed powered input admission, mechanical and wiring assembly animations, appropriate connection callouts, a clearly identified simulated host/game and reset/reconnect behavior. Align the published five-stage guide, kit/BOM, component imagery and selected3Dviews with this exact kit before sixth-stage release.
 
 No USB source, physical pairing, guided assembly or working host game is claimed by this checkpoint. Fine threads, tightening force, radio physics and manufacturer dynamics are not simulated. The original150+61 goal remains active; registry stays115/150 (35Phase1 +61Phase2 pending).

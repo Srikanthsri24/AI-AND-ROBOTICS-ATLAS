@@ -1,0 +1,201 @@
+{
+  "scope": "Unpowered private cable: both actual connector ends, drawn jacket endpoints, independent fitting, missing-data-metal/broken-jacket rejection, geometry retention atdesktop/phone. Enclosed factory conductors assumed intact. Not protocol, upload, host runtime or collision clearance evidence.",
+  "rows": [
+    {
+      "width": 1300,
+      "seated": {
+        "micro": [
+          {
+            "key": "vbus",
+            "engaged": true,
+            "overlap": [
+              0.24999999441206455,
+              0.10025000115856741,
+              3.999999910593033
+            ]
+          },
+          {
+            "key": "d-minus",
+            "engaged": true,
+            "overlap": [
+              0.24999999441206455,
+              0.10025000115856741,
+              3.999999910593033
+            ]
+          },
+          {
+            "key": "d-plus",
+            "engaged": true,
+            "overlap": [
+              0.24999999441206455,
+              0.10025000115856741,
+              3.999999910593033
+            ]
+          },
+          {
+            "key": "id",
+            "engaged": true,
+            "overlap": [
+              0.24999999441206455,
+              0.10025000115856741,
+              3.999999910593033
+            ]
+          },
+          {
+            "key": "gnd",
+            "engaged": true,
+            "overlap": [
+              0.24999999441206455,
+              0.10025000115856741,
+              3.999999910593033
+            ]
+          }
+        ],
+        "host": [
+          {
+            "key": "vbus",
+            "engaged": true,
+            "overlap": [
+              0.800000011920929,
+              0.025000005960464478,
+              6.5
+            ]
+          },
+          {
+            "key": "d-minus",
+            "engaged": true,
+            "overlap": [
+              0.800000011920929,
+              0.025000005960464478,
+              6.5
+            ]
+          },
+          {
+            "key": "d-plus",
+            "engaged": true,
+            "overlap": [
+              0.800000011920929,
+              0.025000005960464478,
+              6.5
+            ]
+          },
+          {
+            "key": "gnd",
+            "engaged": true,
+            "overlap": [
+              0.800000011920929,
+              0.025000005960464478,
+              6.5
+            ]
+          }
+        ],
+        "cableIntact": true,
+        "powerPath": true,
+        "dataPath": true
+      },
+      "retained": true,
+      "dataContactLossRejected": true,
+      "brokenJacketRejected": true,
+      "bothEndsIndependent": true,
+      "errors": []
+    },
+    {
+      "width": 390,
+      "seated": {
+        "micro": [
+          {
+            "key": "vbus",
+            "engaged": true,
+            "overlap": [
+              0.24999999441206455,
+              0.10025000115856741,
+              3.999999910593033
+            ]
+          },
+          {
+            "key": "d-minus",
+            "engaged": true,
+            "overlap": [
+              0.24999999441206455,
+              0.10025000115856741,
+              3.999999910593033
+            ]
+          },
+          {
+            "key": "d-plus",
+            "engaged": true,
+            "overlap": [
+              0.24999999441206455,
+              0.10025000115856741,
+              3.999999910593033
+            ]
+          },
+          {
+            "key": "id",
+            "engaged": true,
+            "overlap": [
+              0.24999999441206455,
+              0.10025000115856741,
+              3.999999910593033
+            ]
+          },
+          {
+            "key": "gnd",
+            "engaged": true,
+            "overlap": [
+              0.24999999441206455,
+              0.10025000115856741,
+              3.999999910593033
+            ]
+          }
+        ],
+        "host": [
+          {
+            "key": "vbus",
+            "engaged": true,
+            "overlap": [
+              0.800000011920929,
+              0.025000005960464478,
+              6.5
+            ]
+          },
+          {
+            "key": "d-minus",
+            "engaged": true,
+            "overlap": [
+              0.800000011920929,
+              0.025000005960464478,
+              6.5
+            ]
+          },
+          {
+            "key": "d-plus",
+            "engaged": true,
+            "overlap": [
+              0.800000011920929,
+              0.025000005960464478,
+              6.5
+            ]
+          },
+          {
+            "key": "gnd",
+            "engaged": true,
+            "overlap": [
+              0.800000011920929,
+              0.025000005960464478,
+              6.5
+            ]
+          }
+        ],
+        "cableIntact": true,
+        "powerPath": true,
+        "dataPath": true
+      },
+      "retained": true,
+      "dataContactLossRejected": true,
+      "brokenJacketRejected": true,
+      "bothEndsIndependent": true,
+      "errors": []
+    }
+  ]
+}
