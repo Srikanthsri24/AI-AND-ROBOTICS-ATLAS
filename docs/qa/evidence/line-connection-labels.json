@@ -1,0 +1,21 @@
+{
+  "scope": "Intended wiring descriptions, actual-part selection through endpoint/wire controls, readable prepared-source names, responsive layout; not a new electrical continuity proof.",
+  "rows": [
+    {
+      "width": 1300,
+      "state": {
+        "selected": "lf-driver-pin-VM",
+        "overflow": false
+      },
+      "errors": []
+    },
+    {
+      "width": 390,
+      "state": {
+        "selected": "lf-driver-pin-VM",
+        "overflow": false
+      },
+      "errors": []
+    }
+  ]
+}
