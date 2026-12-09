@@ -1,0 +1,19 @@
+✔ prepared leads use distinct holes beside the fixed resistor/switch legs (4.227727ms)
+✔ both dividers have separate ADC junctions and grounded return resistors (2.642222ms)
+✔ each LED has its own220ohm series path and a separate cathode return (2.913845ms)
+✔ held override groundsD2 only through the momentary terminal bridge (2.070354ms)
+✔ actual shaft/fork/crimp/tube geometry admits the prepared lead under a common transform (42.316962ms)
+✔ displaced or incomplete shaft cannot borrow a seated grip as contact evidence (17.164496ms)
+✔ broken crimp/core and missing copper tube stop continuity while the pin stays engaged (13.123619ms)
+✔ housing inspection is distinct from electrical engagement and a broken tie rejects conduction (16.448296ms)
+✔ segment clearance handles skew crossings, parallel separation and degenerate segments (0.794332ms)
+✔ all baked headlight routes match current ports and stay distinct (49.065631ms)
+✔ prepared tails require the actual complete solder joint and both metal ends (54.235999ms)
+ℹ tests 11
+ℹ suites 0
+ℹ pass 11
+ℹ fail 0
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 1404.483384

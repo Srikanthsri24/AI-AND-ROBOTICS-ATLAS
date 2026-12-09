@@ -1,0 +1,17 @@
+Begin headlight harness surfaces 1300
+Headlight harness ready 1300
+Inspect headlight harness 1300 hl-wire-low-left-anode
+Headlight native harness surface PASS 1300 hl-wire-low-left-anode
+Inspect headlight harness 1300 hl-end-supply-0-grip
+Headlight native harness surface PASS 1300 hl-end-supply-0-grip
+Inspect headlight harness 1300 hl-end-supply-0-metal
+Headlight native harness surface PASS 1300 hl-end-supply-0-metal
+Inspect headlight harness 1300 hl-end-front-signal-0-solder
+Headlight native harness surface PASS 1300 hl-end-front-signal-0-solder
+Begin headlight harness surfaces 390
+Headlight harness ready 390
+Inspect headlight harness 390 hl-wire-low-left-anode
+Headlight native harness surface PASS 390 hl-wire-low-left-anode
+Inspect headlight harness 390 hl-end-supply-0-grip
+Headlight native harness surface PASS 390 hl-end-supply-0-grip
+Headlight harness surfaces browser closed

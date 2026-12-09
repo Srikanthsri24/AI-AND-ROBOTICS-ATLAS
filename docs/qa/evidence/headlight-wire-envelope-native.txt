@@ -1,0 +1,2 @@
+{"scope":"Settled actual tube-ring envelopes, with same-lead neighbours within one jacket circumference of arclength excluded. Negative envelope clearance is a proximity finding, not a triangle penetration certificate. No fixed-hardware or dynamic-motion result.","segments":8245,"candidates":7,"faults":[],"pairs":[]}
+Headlight wire envelope browser closed

@@ -1,0 +1,10 @@
+✔ matching fractional pointer-up survives rounded Chrome click coordinates (3.037937ms)
+✔ keyboard, stale, different-target and distinct-position clicks keep their own ray (0.970945ms)
+ℹ tests 2
+ℹ suites 0
+ℹ pass 2
+ℹ fail 0
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 1123.669161

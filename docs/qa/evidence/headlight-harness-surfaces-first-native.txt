@@ -1,0 +1,10 @@
+Headlight native harness surface PASS 1300 hl-wire-low-left-anode
+Headlight native harness surface PASS 1300 hl-end-supply-0-grip
+Headlight native harness surface PASS 1300 hl-end-supply-0-metal
+Headlight native harness surface PASS 1300 hl-end-front-signal-0-solder
+Headlight harness surfaces browser closed
+page.waitForFunction: Timeout 180000ms exceeded.
+    at /Users/macbookpro/Documents/ChatGPT/atlas/VisionicX_AI_Robotics_Atlas/scripts/inspect-headlight-harness-surfaces.cjs:1:2415 {
+  log: [],
+  name: 'TimeoutError'
+}

@@ -1,0 +1,577 @@
+{
+  "results": [
+    {
+      "node": "supply:0",
+      "removed": {
+        "node": "supply:0",
+        "fixed": false,
+        "engaged": false,
+        "tie": true,
+        "housingSeated": false,
+        "seated": false,
+        "overlap": 0,
+        "alignment": 0,
+        "sideGap": 0.044999994337558746
+      },
+      "reseated": true
+    },
+    {
+      "node": "supply:1",
+      "removed": {
+        "node": "supply:1",
+        "fixed": false,
+        "engaged": false,
+        "tie": true,
+        "housingSeated": false,
+        "seated": false,
+        "overlap": 0,
+        "alignment": 3.051757815342171e-7,
+        "sideGap": 0.09999984100461035
+      },
+      "reseated": true
+    },
+    {
+      "node": "ground-feed:0",
+      "removed": {
+        "node": "ground-feed:0",
+        "fixed": false,
+        "engaged": false,
+        "tie": true,
+        "housingSeated": false,
+        "seated": false,
+        "overlap": 0,
+        "alignment": 0,
+        "sideGap": 0.044999994337558746
+      },
+      "reseated": true
+    },
+    {
+      "node": "ground-feed:1",
+      "removed": {
+        "node": "ground-feed:1",
+        "fixed": false,
+        "engaged": false,
+        "tie": true,
+        "housingSeated": false,
+        "seated": false,
+        "overlap": 0,
+        "alignment": 3.0517577442878974e-7,
+        "sideGap": 0.09999984100460324
+      },
+      "reseated": true
+    },
+    {
+      "node": "ground-bridge:0",
+      "removed": {
+        "node": "ground-bridge:0",
+        "fixed": false,
+        "engaged": false,
+        "tie": true,
+        "housingSeated": false,
+        "seated": false,
+        "overlap": 0,
+        "alignment": 3.0517577442878974e-7,
+        "sideGap": 0.09999984100460324
+      },
+      "reseated": true
+    },
+    {
+      "node": "ground-bridge:1",
+      "removed": {
+        "node": "ground-bridge:1",
+        "fixed": false,
+        "engaged": false,
+        "tie": true,
+        "housingSeated": false,
+        "seated": false,
+        "overlap": 0,
+        "alignment": 3.0517577442878974e-7,
+        "sideGap": 0.09999984100460324
+      },
+      "reseated": true
+    },
+    {
+      "node": "roof-return:0",
+      "removed": {
+        "node": "roof-return:0",
+        "fixed": false,
+        "engaged": false,
+        "tie": true,
+        "housingSeated": false,
+        "seated": false,
+        "overlap": 0,
+        "alignment": 3.2424927098873013e-7,
+        "sideGap": 0.100000336915258
+      },
+      "reseated": true
+    },
+    {
+      "node": "roof-return:1",
+      "removed": {
+        "node": "roof-return:1",
+        "fixed": false,
+        "engaged": false,
+        "tie": true,
+        "housingSeated": false,
+        "seated": false,
+        "overlap": 0,
+        "alignment": 3.0517577442878974e-7,
+        "sideGap": 0.09999984100460324
+      },
+      "reseated": true
+    },
+    {
+      "node": "front-return:0",
+      "removed": {
+        "node": "front-return:0",
+        "fixed": false,
+        "engaged": false,
+        "tie": true,
+        "housingSeated": false,
+        "seated": false,
+        "overlap": 0,
+        "alignment": 3.051757815342171e-7,
+        "sideGap": 0.09999998286366463
+      },
+      "reseated": true
+    },
+    {
+      "node": "front-return:1",
+      "removed": {
+        "node": "front-return:1",
+        "fixed": false,
+        "engaged": false,
+        "tie": true,
+        "housingSeated": false,
+        "seated": false,
+        "overlap": 0,
+        "alignment": 3.433227533378158e-7,
+        "sideGap": 0.09999984100460324
+      },
+      "reseated": true
+    },
+    {
+      "node": "override-return:0",
+      "removed": {
+        "node": "override-return:0",
+        "fixed": false,
+        "engaged": false,
+        "tie": true,
+        "housingSeated": false,
+        "seated": false,
+        "overlap": 0,
+        "alignment": 3.433227533378158e-7,
+        "sideGap": 0.10000008895993062
+      },
+      "reseated": true
+    },
+    {
+      "node": "override-return:1",
+      "removed": {
+        "node": "override-return:1",
+        "fixed": false,
+        "engaged": false,
+        "tie": true,
+        "housingSeated": false,
+        "seated": false,
+        "overlap": 0,
+        "alignment": 3.051757815342171e-7,
+        "sideGap": 0.09999984100460324
+      },
+      "reseated": true
+    },
+    {
+      "node": "override-input:0",
+      "removed": {
+        "node": "override-input:0",
+        "fixed": false,
+        "engaged": false,
+        "tie": true,
+        "housingSeated": false,
+        "seated": false,
+        "overlap": 0,
+        "alignment": 0,
+        "sideGap": 0.044999994337558746
+      },
+      "reseated": true
+    },
+    {
+      "node": "override-input:1",
+      "removed": {
+        "node": "override-input:1",
+        "fixed": false,
+        "engaged": false,
+        "tie": true,
+        "housingSeated": false,
+        "seated": false,
+        "overlap": 0,
+        "alignment": 3.433227533378158e-7,
+        "sideGap": 0.10000008895993062
+      },
+      "reseated": true
+    },
+    {
+      "node": "roof-supply:0",
+      "removed": {
+        "node": "roof-supply:0",
+        "fixed": false,
+        "engaged": false,
+        "tie": true,
+        "housingSeated": false,
+        "seated": false,
+        "overlap": 0,
+        "alignment": 3.051757815342171e-7,
+        "sideGap": 0.09999984100461035
+      },
+      "reseated": true
+    },
+    {
+      "node": "roof-signal:1",
+      "removed": {
+        "node": "roof-signal:1",
+        "fixed": false,
+        "engaged": false,
+        "tie": true,
+        "housingSeated": false,
+        "seated": false,
+        "overlap": 0,
+        "alignment": 3.051757815342171e-7,
+        "sideGap": 0.10000075653195495
+      },
+      "reseated": true
+    },
+    {
+      "node": "roof-adc:0",
+      "removed": {
+        "node": "roof-adc:0",
+        "fixed": false,
+        "engaged": false,
+        "tie": true,
+        "housingSeated": false,
+        "seated": false,
+        "overlap": 0,
+        "alignment": 0,
+        "sideGap": 0.044999994337558746
+      },
+      "reseated": true
+    },
+    {
+      "node": "roof-adc:1",
+      "removed": {
+        "node": "roof-adc:1",
+        "fixed": false,
+        "engaged": false,
+        "tie": true,
+        "housingSeated": false,
+        "seated": false,
+        "overlap": 0,
+        "alignment": 3.433227533378158e-7,
+        "sideGap": 0.10000075653195495
+      },
+      "reseated": true
+    },
+    {
+      "node": "front-supply:0",
+      "removed": {
+        "node": "front-supply:0",
+        "fixed": false,
+        "engaged": false,
+        "tie": true,
+        "housingSeated": false,
+        "seated": false,
+        "overlap": 0,
+        "alignment": 3.433227533378158e-7,
+        "sideGap": 0.09999984100461035
+      },
+      "reseated": true
+    },
+    {
+      "node": "front-signal:1",
+      "removed": {
+        "node": "front-signal:1",
+        "fixed": false,
+        "engaged": false,
+        "tie": true,
+        "housingSeated": false,
+        "seated": false,
+        "overlap": 0,
+        "alignment": 3.051757815342171e-7,
+        "sideGap": 0.10000012710690953
+      },
+      "reseated": true
+    },
+    {
+      "node": "front-adc:0",
+      "removed": {
+        "node": "front-adc:0",
+        "fixed": false,
+        "engaged": false,
+        "tie": true,
+        "housingSeated": false,
+        "seated": false,
+        "overlap": 0,
+        "alignment": 0,
+        "sideGap": 0.044999994337558746
+      },
+      "reseated": true
+    },
+    {
+      "node": "front-adc:1",
+      "removed": {
+        "node": "front-adc:1",
+        "fixed": false,
+        "engaged": false,
+        "tie": true,
+        "housingSeated": false,
+        "seated": false,
+        "overlap": 0,
+        "alignment": 3.433227533378158e-7,
+        "sideGap": 0.10000012710690953
+      },
+      "reseated": true
+    },
+    {
+      "node": "low-left-drive:0",
+      "removed": {
+        "node": "low-left-drive:0",
+        "fixed": false,
+        "engaged": false,
+        "tie": true,
+        "housingSeated": false,
+        "seated": false,
+        "overlap": 0,
+        "alignment": 0,
+        "sideGap": 0.044999994337558746
+      },
+      "reseated": true
+    },
+    {
+      "node": "low-left-drive:1",
+      "removed": {
+        "node": "low-left-drive:1",
+        "fixed": false,
+        "engaged": false,
+        "tie": true,
+        "housingSeated": false,
+        "seated": false,
+        "overlap": 0,
+        "alignment": 2.670288097306184e-7,
+        "sideGap": 0.10000075653195495
+      },
+      "reseated": true
+    },
+    {
+      "node": "low-left-anode:0",
+      "removed": {
+        "node": "low-left-anode:0",
+        "fixed": false,
+        "engaged": false,
+        "tie": true,
+        "housingSeated": false,
+        "seated": false,
+        "overlap": 0,
+        "alignment": 3.433227533378158e-7,
+        "sideGap": 0.100000336915258
+      },
+      "reseated": true
+    },
+    {
+      "node": "low-left-return:1",
+      "removed": {
+        "node": "low-left-return:1",
+        "fixed": false,
+        "engaged": false,
+        "tie": true,
+        "housingSeated": false,
+        "seated": false,
+        "overlap": 0,
+        "alignment": 3.0517577442878974e-7,
+        "sideGap": 0.09999984100460324
+      },
+      "reseated": true
+    },
+    {
+      "node": "low-right-drive:0",
+      "removed": {
+        "node": "low-right-drive:0",
+        "fixed": false,
+        "engaged": false,
+        "tie": true,
+        "housingSeated": false,
+        "seated": false,
+        "overlap": 0,
+        "alignment": 0,
+        "sideGap": 0.044999994337558746
+      },
+      "reseated": true
+    },
+    {
+      "node": "low-right-drive:1",
+      "removed": {
+        "node": "low-right-drive:1",
+        "fixed": false,
+        "engaged": false,
+        "tie": true,
+        "housingSeated": false,
+        "seated": false,
+        "overlap": 0,
+        "alignment": 2.479553273815327e-7,
+        "sideGap": 0.1000002606213144
+      },
+      "reseated": true
+    },
+    {
+      "node": "low-right-anode:0",
+      "removed": {
+        "node": "low-right-anode:0",
+        "fixed": false,
+        "engaged": false,
+        "tie": true,
+        "housingSeated": false,
+        "seated": false,
+        "overlap": 0,
+        "alignment": 3.051757815342171e-7,
+        "sideGap": 0.10000012710690953
+      },
+      "reseated": true
+    },
+    {
+      "node": "low-right-return:1",
+      "removed": {
+        "node": "low-right-return:1",
+        "fixed": false,
+        "engaged": false,
+        "tie": true,
+        "housingSeated": false,
+        "seated": false,
+        "overlap": 0,
+        "alignment": 3.051757815342171e-7,
+        "sideGap": 0.09999984100460324
+      },
+      "reseated": true
+    },
+    {
+      "node": "high-left-drive:0",
+      "removed": {
+        "node": "high-left-drive:0",
+        "fixed": false,
+        "engaged": false,
+        "tie": true,
+        "housingSeated": false,
+        "seated": false,
+        "overlap": 0,
+        "alignment": 0,
+        "sideGap": 0.044999994337558746
+      },
+      "reseated": true
+    },
+    {
+      "node": "high-left-drive:1",
+      "removed": {
+        "node": "high-left-drive:1",
+        "fixed": false,
+        "engaged": false,
+        "tie": true,
+        "housingSeated": false,
+        "seated": false,
+        "overlap": 0,
+        "alignment": 2.8610229207970406e-7,
+        "sideGap": 0.1000002987682791
+      },
+      "reseated": true
+    },
+    {
+      "node": "high-left-anode:0",
+      "removed": {
+        "node": "high-left-anode:0",
+        "fixed": false,
+        "engaged": false,
+        "tie": true,
+        "housingSeated": false,
+        "seated": false,
+        "overlap": 0,
+        "alignment": 2.670288097306184e-7,
+        "sideGap": 0.10000008895993062
+      },
+      "reseated": true
+    },
+    {
+      "node": "high-left-return:1",
+      "removed": {
+        "node": "high-left-return:1",
+        "fixed": false,
+        "engaged": false,
+        "tie": true,
+        "housingSeated": false,
+        "seated": false,
+        "overlap": 0,
+        "alignment": 3.433227533378158e-7,
+        "sideGap": 0.09999984100460324
+      },
+      "reseated": true
+    },
+    {
+      "node": "high-right-drive:0",
+      "removed": {
+        "node": "high-right-drive:0",
+        "fixed": false,
+        "engaged": false,
+        "tie": true,
+        "housingSeated": false,
+        "seated": false,
+        "overlap": 0,
+        "alignment": 0,
+        "sideGap": 0.044999994337558746
+      },
+      "reseated": true
+    },
+    {
+      "node": "high-right-drive:1",
+      "removed": {
+        "node": "high-right-drive:1",
+        "fixed": false,
+        "engaged": false,
+        "tie": true,
+        "housingSeated": false,
+        "seated": false,
+        "overlap": 0,
+        "alignment": 2.8610229207970406e-7,
+        "sideGap": 0.1000002987682791
+      },
+      "reseated": true
+    },
+    {
+      "node": "high-right-anode:0",
+      "removed": {
+        "node": "high-right-anode:0",
+        "fixed": false,
+        "engaged": false,
+        "tie": true,
+        "housingSeated": false,
+        "seated": false,
+        "overlap": 0,
+        "alignment": 3.433227533378158e-7,
+        "sideGap": 0.09999984100461035
+      },
+      "reseated": true
+    },
+    {
+      "node": "high-right-return:1",
+      "removed": {
+        "node": "high-right-return:1",
+        "fixed": false,
+        "engaged": false,
+        "tie": true,
+        "housingSeated": false,
+        "seated": false,
+        "overlap": 0,
+        "alignment": 3.0517577442878974e-7,
+        "sideGap": 0.09999984100460324
+      },
+      "reseated": true
+    }
+  ],
+  "retainedGeometries": 1702,
+  "errors": [],
+  "scope": "Native selector/keyboard withdrawal and reseating; retained buffers and observed contact. Does not certify moving-wire clearance or flexible mechanics."
+}

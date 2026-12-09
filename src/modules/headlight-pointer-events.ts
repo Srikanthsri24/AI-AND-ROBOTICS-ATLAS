@@ -1,0 +1,6 @@
+import type{RootStore}from'@react-three/fiber';import{trackerPointerEvents}from'./tracker-pointer-events';
+/** Chrome MouseEvent click coordinates can lose the fraction retained by the
+ * matching PointerEvent. Keep that same physical point for the click ray; do
+ * not enlarge the hit area or pick the nearest part. Keyboard clicks and
+ * unrelated/stale pointers continue through the normal event computation. */
+export function headlightPointerEvents(store:RootStore){const manager=trackerPointerEvents(store),compute=manager.compute!;let last:{x:number;y:number;at:number;target:EventTarget|null;type:string}|null=null;manager.compute=(event,state,previous)=>{if(event.type.startsWith('pointer'))last={x:event.clientX,y:event.clientY,at:event.timeStamp,target:event.target,type:event.type};const precise=event.type==='click'&&event.detail>0&&last?.type==='pointerup'&&last.target===event.target&&event.timeStamp>=last.at&&event.timeStamp-last.at<500&&Math.abs(event.clientX-last.x)<1&&Math.abs(event.clientY-last.y)<1;if(precise&&last){const rect=state.gl.domElement.getBoundingClientRect();if(!rect.width||!rect.height)return;state.pointer.set((last.x-rect.left)/rect.width*2-1,1-(last.y-rect.top)/rect.height*2);state.raycaster.setFromCamera(state.pointer,state.camera);}else compute(event,state,previous);};return manager;}

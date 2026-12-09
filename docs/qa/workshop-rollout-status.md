@@ -45,4 +45,4 @@ Next: directory-79, Smart Vehicle Headlight Auto Switching.
 | directory-112 | Machine learning prediction app for customer attrition |
 | directory-113 | AI early prediction of forest fires using satellite imagery |
 
-The current directory-79 candidate has an unpowered 182-owner component foundation, sampled native surface/highlight and bore/contact checks, and a tested connection plan. It remains unregistered. See [headlight development evidence](smart-headlights-workshop.md).
+The current directory-79 candidate has an unpowered319-owner car/harness foundation, sampled native surface/highlight and bore/contact checks,50 observed connected ends,25 individually routed leads, and passing settled jacket/jacket and jacket/fixed-surface diagnostics. Powered behavior and the complete assembly/guide journey remain pending. It remains unregistered. See [headlight development evidence](smart-headlights-workshop.md).

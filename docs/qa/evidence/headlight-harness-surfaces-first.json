@@ -1,0 +1,32 @@
+{
+  "results": [
+    {
+      "width": 1300,
+      "samples": [
+        {
+          "id": "hl-wire-low-left-anode",
+          "firstSurface": "hl-wire-low-left-anode",
+          "tint": "bd95f4"
+        },
+        {
+          "id": "hl-end-supply-0-grip",
+          "firstSurface": "hl-end-supply-0-grip",
+          "tint": "bd95f4"
+        },
+        {
+          "id": "hl-end-supply-0-metal",
+          "firstSurface": "hl-end-supply-0-metal",
+          "tint": "bd95f4"
+        },
+        {
+          "id": "hl-end-front-signal-0-solder",
+          "firstSurface": "hl-end-front-signal-0-solder",
+          "tint": "bd95f4"
+        }
+      ],
+      "retained": true,
+      "errors": []
+    }
+  ],
+  "scope": "Sampled actual first-surface labels, native pointer picks/material tint, retained geometry and responsive overflow; not every319owner nor a released workshop."
+}
