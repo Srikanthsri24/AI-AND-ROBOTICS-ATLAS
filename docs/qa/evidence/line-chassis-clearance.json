@@ -1,0 +1,2481 @@
+{
+  "controlled": true,
+  "samples": [
+    {
+      "step": 0,
+      "progress": 0,
+      "action": "lf-cradle-left-rear",
+      "moving": 6,
+      "fixed": 1,
+      "candidates": 0,
+      "collisions": []
+    },
+    {
+      "step": 0,
+      "progress": 0.25,
+      "action": "lf-cradle-left-rear",
+      "moving": 6,
+      "fixed": 1,
+      "candidates": 0,
+      "collisions": []
+    },
+    {
+      "step": 0,
+      "progress": 0.5,
+      "action": "lf-cradle-left-rear",
+      "moving": 6,
+      "fixed": 1,
+      "candidates": 2,
+      "collisions": []
+    },
+    {
+      "step": 0,
+      "progress": 0.75,
+      "action": "lf-cradle-left-rear",
+      "moving": 6,
+      "fixed": 1,
+      "candidates": 2,
+      "collisions": []
+    },
+    {
+      "step": 0,
+      "progress": 1,
+      "action": "lf-cradle-left-rear",
+      "moving": 6,
+      "fixed": 1,
+      "candidates": 3,
+      "collisions": []
+    },
+    {
+      "step": 1,
+      "progress": 0,
+      "action": "lf-cradle-left-front",
+      "moving": 6,
+      "fixed": 7,
+      "candidates": 0,
+      "collisions": []
+    },
+    {
+      "step": 1,
+      "progress": 0.25,
+      "action": "lf-cradle-left-front",
+      "moving": 6,
+      "fixed": 7,
+      "candidates": 0,
+      "collisions": []
+    },
+    {
+      "step": 1,
+      "progress": 0.5,
+      "action": "lf-cradle-left-front",
+      "moving": 6,
+      "fixed": 7,
+      "candidates": 2,
+      "collisions": []
+    },
+    {
+      "step": 1,
+      "progress": 0.75,
+      "action": "lf-cradle-left-front",
+      "moving": 6,
+      "fixed": 7,
+      "candidates": 2,
+      "collisions": []
+    },
+    {
+      "step": 1,
+      "progress": 1,
+      "action": "lf-cradle-left-front",
+      "moving": 6,
+      "fixed": 7,
+      "candidates": 3,
+      "collisions": []
+    },
+    {
+      "step": 2,
+      "progress": 0,
+      "action": "lf-cradle-right-rear",
+      "moving": 6,
+      "fixed": 13,
+      "candidates": 0,
+      "collisions": []
+    },
+    {
+      "step": 2,
+      "progress": 0.25,
+      "action": "lf-cradle-right-rear",
+      "moving": 6,
+      "fixed": 13,
+      "candidates": 0,
+      "collisions": []
+    },
+    {
+      "step": 2,
+      "progress": 0.5,
+      "action": "lf-cradle-right-rear",
+      "moving": 6,
+      "fixed": 13,
+      "candidates": 2,
+      "collisions": []
+    },
+    {
+      "step": 2,
+      "progress": 0.75,
+      "action": "lf-cradle-right-rear",
+      "moving": 6,
+      "fixed": 13,
+      "candidates": 2,
+      "collisions": []
+    },
+    {
+      "step": 2,
+      "progress": 1,
+      "action": "lf-cradle-right-rear",
+      "moving": 6,
+      "fixed": 13,
+      "candidates": 3,
+      "collisions": []
+    },
+    {
+      "step": 3,
+      "progress": 0,
+      "action": "lf-cradle-right-front",
+      "moving": 6,
+      "fixed": 19,
+      "candidates": 0,
+      "collisions": []
+    },
+    {
+      "step": 3,
+      "progress": 0.25,
+      "action": "lf-cradle-right-front",
+      "moving": 6,
+      "fixed": 19,
+      "candidates": 0,
+      "collisions": []
+    },
+    {
+      "step": 3,
+      "progress": 0.5,
+      "action": "lf-cradle-right-front",
+      "moving": 6,
+      "fixed": 19,
+      "candidates": 2,
+      "collisions": []
+    },
+    {
+      "step": 3,
+      "progress": 0.75,
+      "action": "lf-cradle-right-front",
+      "moving": 6,
+      "fixed": 19,
+      "candidates": 2,
+      "collisions": []
+    },
+    {
+      "step": 3,
+      "progress": 1,
+      "action": "lf-cradle-right-front",
+      "moving": 6,
+      "fixed": 19,
+      "candidates": 3,
+      "collisions": []
+    },
+    {
+      "step": 4,
+      "progress": 0,
+      "action": "lf-cradle-left-rear-deck-bolt",
+      "moving": 3,
+      "fixed": 25,
+      "candidates": 0,
+      "collisions": []
+    },
+    {
+      "step": 4,
+      "progress": 0.25,
+      "action": "lf-cradle-left-rear-deck-bolt",
+      "moving": 3,
+      "fixed": 25,
+      "candidates": 0,
+      "collisions": []
+    },
+    {
+      "step": 4,
+      "progress": 0.5,
+      "action": "lf-cradle-left-rear-deck-bolt",
+      "moving": 3,
+      "fixed": 25,
+      "candidates": 1,
+      "collisions": []
+    },
+    {
+      "step": 4,
+      "progress": 0.75,
+      "action": "lf-cradle-left-rear-deck-bolt",
+      "moving": 3,
+      "fixed": 25,
+      "candidates": 2,
+      "collisions": []
+    },
+    {
+      "step": 4,
+      "progress": 1,
+      "action": "lf-cradle-left-rear-deck-bolt",
+      "moving": 3,
+      "fixed": 25,
+      "candidates": 3,
+      "collisions": []
+    },
+    {
+      "step": 5,
+      "progress": 0,
+      "action": "lf-cradle-left-front-deck-bolt",
+      "moving": 3,
+      "fixed": 28,
+      "candidates": 0,
+      "collisions": []
+    },
+    {
+      "step": 5,
+      "progress": 0.25,
+      "action": "lf-cradle-left-front-deck-bolt",
+      "moving": 3,
+      "fixed": 28,
+      "candidates": 0,
+      "collisions": []
+    },
+    {
+      "step": 5,
+      "progress": 0.5,
+      "action": "lf-cradle-left-front-deck-bolt",
+      "moving": 3,
+      "fixed": 28,
+      "candidates": 1,
+      "collisions": []
+    },
+    {
+      "step": 5,
+      "progress": 0.75,
+      "action": "lf-cradle-left-front-deck-bolt",
+      "moving": 3,
+      "fixed": 28,
+      "candidates": 2,
+      "collisions": []
+    },
+    {
+      "step": 5,
+      "progress": 1,
+      "action": "lf-cradle-left-front-deck-bolt",
+      "moving": 3,
+      "fixed": 28,
+      "candidates": 3,
+      "collisions": []
+    },
+    {
+      "step": 6,
+      "progress": 0,
+      "action": "lf-cradle-right-rear-deck-bolt",
+      "moving": 3,
+      "fixed": 31,
+      "candidates": 0,
+      "collisions": []
+    },
+    {
+      "step": 6,
+      "progress": 0.25,
+      "action": "lf-cradle-right-rear-deck-bolt",
+      "moving": 3,
+      "fixed": 31,
+      "candidates": 0,
+      "collisions": []
+    },
+    {
+      "step": 6,
+      "progress": 0.5,
+      "action": "lf-cradle-right-rear-deck-bolt",
+      "moving": 3,
+      "fixed": 31,
+      "candidates": 1,
+      "collisions": []
+    },
+    {
+      "step": 6,
+      "progress": 0.75,
+      "action": "lf-cradle-right-rear-deck-bolt",
+      "moving": 3,
+      "fixed": 31,
+      "candidates": 2,
+      "collisions": []
+    },
+    {
+      "step": 6,
+      "progress": 1,
+      "action": "lf-cradle-right-rear-deck-bolt",
+      "moving": 3,
+      "fixed": 31,
+      "candidates": 3,
+      "collisions": []
+    },
+    {
+      "step": 7,
+      "progress": 0,
+      "action": "lf-cradle-right-front-deck-bolt",
+      "moving": 3,
+      "fixed": 34,
+      "candidates": 0,
+      "collisions": []
+    },
+    {
+      "step": 7,
+      "progress": 0.25,
+      "action": "lf-cradle-right-front-deck-bolt",
+      "moving": 3,
+      "fixed": 34,
+      "candidates": 0,
+      "collisions": []
+    },
+    {
+      "step": 7,
+      "progress": 0.5,
+      "action": "lf-cradle-right-front-deck-bolt",
+      "moving": 3,
+      "fixed": 34,
+      "candidates": 1,
+      "collisions": []
+    },
+    {
+      "step": 7,
+      "progress": 0.75,
+      "action": "lf-cradle-right-front-deck-bolt",
+      "moving": 3,
+      "fixed": 34,
+      "candidates": 2,
+      "collisions": []
+    },
+    {
+      "step": 7,
+      "progress": 1,
+      "action": "lf-cradle-right-front-deck-bolt",
+      "moving": 3,
+      "fixed": 34,
+      "candidates": 3,
+      "collisions": []
+    },
+    {
+      "step": 8,
+      "progress": 0,
+      "action": "lf-cradle-left-rear-deck-nut",
+      "moving": 1,
+      "fixed": 37,
+      "candidates": 0,
+      "collisions": []
+    },
+    {
+      "step": 8,
+      "progress": 0.25,
+      "action": "lf-cradle-left-rear-deck-nut",
+      "moving": 1,
+      "fixed": 37,
+      "candidates": 0,
+      "collisions": []
+    },
+    {
+      "step": 8,
+      "progress": 0.5,
+      "action": "lf-cradle-left-rear-deck-nut",
+      "moving": 1,
+      "fixed": 37,
+      "candidates": 1,
+      "collisions": []
+    },
+    {
+      "step": 8,
+      "progress": 0.75,
+      "action": "lf-cradle-left-rear-deck-nut",
+      "moving": 1,
+      "fixed": 37,
+      "candidates": 1,
+      "collisions": []
+    },
+    {
+      "step": 8,
+      "progress": 1,
+      "action": "lf-cradle-left-rear-deck-nut",
+      "moving": 1,
+      "fixed": 37,
+      "candidates": 2,
+      "collisions": []
+    },
+    {
+      "step": 9,
+      "progress": 0,
+      "action": "lf-cradle-left-front-deck-nut",
+      "moving": 1,
+      "fixed": 38,
+      "candidates": 0,
+      "collisions": []
+    },
+    {
+      "step": 9,
+      "progress": 0.25,
+      "action": "lf-cradle-left-front-deck-nut",
+      "moving": 1,
+      "fixed": 38,
+      "candidates": 0,
+      "collisions": []
+    },
+    {
+      "step": 9,
+      "progress": 0.5,
+      "action": "lf-cradle-left-front-deck-nut",
+      "moving": 1,
+      "fixed": 38,
+      "candidates": 1,
+      "collisions": []
+    },
+    {
+      "step": 9,
+      "progress": 0.75,
+      "action": "lf-cradle-left-front-deck-nut",
+      "moving": 1,
+      "fixed": 38,
+      "candidates": 1,
+      "collisions": []
+    },
+    {
+      "step": 9,
+      "progress": 1,
+      "action": "lf-cradle-left-front-deck-nut",
+      "moving": 1,
+      "fixed": 38,
+      "candidates": 2,
+      "collisions": []
+    },
+    {
+      "step": 10,
+      "progress": 0,
+      "action": "lf-cradle-right-rear-deck-nut",
+      "moving": 1,
+      "fixed": 39,
+      "candidates": 0,
+      "collisions": []
+    },
+    {
+      "step": 10,
+      "progress": 0.25,
+      "action": "lf-cradle-right-rear-deck-nut",
+      "moving": 1,
+      "fixed": 39,
+      "candidates": 0,
+      "collisions": []
+    },
+    {
+      "step": 10,
+      "progress": 0.5,
+      "action": "lf-cradle-right-rear-deck-nut",
+      "moving": 1,
+      "fixed": 39,
+      "candidates": 1,
+      "collisions": []
+    },
+    {
+      "step": 10,
+      "progress": 0.75,
+      "action": "lf-cradle-right-rear-deck-nut",
+      "moving": 1,
+      "fixed": 39,
+      "candidates": 1,
+      "collisions": []
+    },
+    {
+      "step": 10,
+      "progress": 1,
+      "action": "lf-cradle-right-rear-deck-nut",
+      "moving": 1,
+      "fixed": 39,
+      "candidates": 2,
+      "collisions": []
+    },
+    {
+      "step": 11,
+      "progress": 0,
+      "action": "lf-cradle-right-front-deck-nut",
+      "moving": 1,
+      "fixed": 40,
+      "candidates": 0,
+      "collisions": []
+    },
+    {
+      "step": 11,
+      "progress": 0.25,
+      "action": "lf-cradle-right-front-deck-nut",
+      "moving": 1,
+      "fixed": 40,
+      "candidates": 0,
+      "collisions": []
+    },
+    {
+      "step": 11,
+      "progress": 0.5,
+      "action": "lf-cradle-right-front-deck-nut",
+      "moving": 1,
+      "fixed": 40,
+      "candidates": 1,
+      "collisions": []
+    },
+    {
+      "step": 11,
+      "progress": 0.75,
+      "action": "lf-cradle-right-front-deck-nut",
+      "moving": 1,
+      "fixed": 40,
+      "candidates": 1,
+      "collisions": []
+    },
+    {
+      "step": 11,
+      "progress": 1,
+      "action": "lf-cradle-right-front-deck-nut",
+      "moving": 1,
+      "fixed": 40,
+      "candidates": 2,
+      "collisions": []
+    },
+    {
+      "step": 12,
+      "progress": 0,
+      "action": "lf-left-motor-kit",
+      "moving": 14,
+      "fixed": 41,
+      "candidates": 0,
+      "collisions": []
+    },
+    {
+      "step": 12,
+      "progress": 0.25,
+      "action": "lf-left-motor-kit",
+      "moving": 14,
+      "fixed": 41,
+      "candidates": 0,
+      "collisions": []
+    },
+    {
+      "step": 12,
+      "progress": 0.5,
+      "action": "lf-left-motor-kit",
+      "moving": 14,
+      "fixed": 41,
+      "candidates": 0,
+      "collisions": []
+    },
+    {
+      "step": 12,
+      "progress": 0.75,
+      "action": "lf-left-motor-kit",
+      "moving": 14,
+      "fixed": 41,
+      "candidates": 7,
+      "collisions": []
+    },
+    {
+      "step": 12,
+      "progress": 1,
+      "action": "lf-left-motor-kit",
+      "moving": 14,
+      "fixed": 41,
+      "candidates": 18,
+      "collisions": []
+    },
+    {
+      "step": 13,
+      "progress": 0,
+      "action": "lf-right-motor-kit",
+      "moving": 14,
+      "fixed": 55,
+      "candidates": 0,
+      "collisions": []
+    },
+    {
+      "step": 13,
+      "progress": 0.25,
+      "action": "lf-right-motor-kit",
+      "moving": 14,
+      "fixed": 55,
+      "candidates": 0,
+      "collisions": []
+    },
+    {
+      "step": 13,
+      "progress": 0.5,
+      "action": "lf-right-motor-kit",
+      "moving": 14,
+      "fixed": 55,
+      "candidates": 0,
+      "collisions": []
+    },
+    {
+      "step": 13,
+      "progress": 0.75,
+      "action": "lf-right-motor-kit",
+      "moving": 14,
+      "fixed": 55,
+      "candidates": 7,
+      "collisions": []
+    },
+    {
+      "step": 13,
+      "progress": 1,
+      "action": "lf-right-motor-kit",
+      "moving": 14,
+      "fixed": 55,
+      "candidates": 18,
+      "collisions": []
+    },
+    {
+      "step": 14,
+      "progress": 0,
+      "action": "lf-clamp-left-rear",
+      "moving": 1,
+      "fixed": 69,
+      "candidates": 0,
+      "collisions": []
+    },
+    {
+      "step": 14,
+      "progress": 0.25,
+      "action": "lf-clamp-left-rear",
+      "moving": 1,
+      "fixed": 69,
+      "candidates": 0,
+      "collisions": []
+    },
+    {
+      "step": 14,
+      "progress": 0.5,
+      "action": "lf-clamp-left-rear",
+      "moving": 1,
+      "fixed": 69,
+      "candidates": 0,
+      "collisions": []
+    },
+    {
+      "step": 14,
+      "progress": 0.75,
+      "action": "lf-clamp-left-rear",
+      "moving": 1,
+      "fixed": 69,
+      "candidates": 0,
+      "collisions": []
+    },
+    {
+      "step": 14,
+      "progress": 1,
+      "action": "lf-clamp-left-rear",
+      "moving": 1,
+      "fixed": 69,
+      "candidates": 4,
+      "collisions": []
+    },
+    {
+      "step": 15,
+      "progress": 0,
+      "action": "lf-clamp-left-front",
+      "moving": 1,
+      "fixed": 70,
+      "candidates": 0,
+      "collisions": []
+    },
+    {
+      "step": 15,
+      "progress": 0.25,
+      "action": "lf-clamp-left-front",
+      "moving": 1,
+      "fixed": 70,
+      "candidates": 0,
+      "collisions": []
+    },
+    {
+      "step": 15,
+      "progress": 0.5,
+      "action": "lf-clamp-left-front",
+      "moving": 1,
+      "fixed": 70,
+      "candidates": 0,
+      "collisions": []
+    },
+    {
+      "step": 15,
+      "progress": 0.75,
+      "action": "lf-clamp-left-front",
+      "moving": 1,
+      "fixed": 70,
+      "candidates": 0,
+      "collisions": []
+    },
+    {
+      "step": 15,
+      "progress": 1,
+      "action": "lf-clamp-left-front",
+      "moving": 1,
+      "fixed": 70,
+      "candidates": 3,
+      "collisions": []
+    },
+    {
+      "step": 16,
+      "progress": 0,
+      "action": "lf-clamp-right-rear",
+      "moving": 1,
+      "fixed": 71,
+      "candidates": 0,
+      "collisions": []
+    },
+    {
+      "step": 16,
+      "progress": 0.25,
+      "action": "lf-clamp-right-rear",
+      "moving": 1,
+      "fixed": 71,
+      "candidates": 0,
+      "collisions": []
+    },
+    {
+      "step": 16,
+      "progress": 0.5,
+      "action": "lf-clamp-right-rear",
+      "moving": 1,
+      "fixed": 71,
+      "candidates": 0,
+      "collisions": []
+    },
+    {
+      "step": 16,
+      "progress": 0.75,
+      "action": "lf-clamp-right-rear",
+      "moving": 1,
+      "fixed": 71,
+      "candidates": 0,
+      "collisions": []
+    },
+    {
+      "step": 16,
+      "progress": 1,
+      "action": "lf-clamp-right-rear",
+      "moving": 1,
+      "fixed": 71,
+      "candidates": 4,
+      "collisions": []
+    },
+    {
+      "step": 17,
+      "progress": 0,
+      "action": "lf-clamp-right-front",
+      "moving": 1,
+      "fixed": 72,
+      "candidates": 0,
+      "collisions": []
+    },
+    {
+      "step": 17,
+      "progress": 0.25,
+      "action": "lf-clamp-right-front",
+      "moving": 1,
+      "fixed": 72,
+      "candidates": 0,
+      "collisions": []
+    },
+    {
+      "step": 17,
+      "progress": 0.5,
+      "action": "lf-clamp-right-front",
+      "moving": 1,
+      "fixed": 72,
+      "candidates": 0,
+      "collisions": []
+    },
+    {
+      "step": 17,
+      "progress": 0.75,
+      "action": "lf-clamp-right-front",
+      "moving": 1,
+      "fixed": 72,
+      "candidates": 0,
+      "collisions": []
+    },
+    {
+      "step": 17,
+      "progress": 1,
+      "action": "lf-clamp-right-front",
+      "moving": 1,
+      "fixed": 72,
+      "candidates": 3,
+      "collisions": []
+    },
+    {
+      "step": 18,
+      "progress": 0,
+      "action": "lf-clamp-left-rear-inner-screw",
+      "moving": 3,
+      "fixed": 73,
+      "candidates": 0,
+      "collisions": []
+    },
+    {
+      "step": 18,
+      "progress": 0.25,
+      "action": "lf-clamp-left-rear-inner-screw",
+      "moving": 3,
+      "fixed": 73,
+      "candidates": 0,
+      "collisions": []
+    },
+    {
+      "step": 18,
+      "progress": 0.5,
+      "action": "lf-clamp-left-rear-inner-screw",
+      "moving": 3,
+      "fixed": 73,
+      "candidates": 1,
+      "collisions": []
+    },
+    {
+      "step": 18,
+      "progress": 0.75,
+      "action": "lf-clamp-left-rear-inner-screw",
+      "moving": 3,
+      "fixed": 73,
+      "candidates": 3,
+      "collisions": []
+    },
+    {
+      "step": 18,
+      "progress": 1,
+      "action": "lf-clamp-left-rear-inner-screw",
+      "moving": 3,
+      "fixed": 73,
+      "candidates": 5,
+      "collisions": []
+    },
+    {
+      "step": 19,
+      "progress": 0,
+      "action": "lf-clamp-left-rear-outer-screw",
+      "moving": 3,
+      "fixed": 76,
+      "candidates": 0,
+      "collisions": []
+    },
+    {
+      "step": 19,
+      "progress": 0.25,
+      "action": "lf-clamp-left-rear-outer-screw",
+      "moving": 3,
+      "fixed": 76,
+      "candidates": 0,
+      "collisions": []
+    },
+    {
+      "step": 19,
+      "progress": 0.5,
+      "action": "lf-clamp-left-rear-outer-screw",
+      "moving": 3,
+      "fixed": 76,
+      "candidates": 1,
+      "collisions": []
+    },
+    {
+      "step": 19,
+      "progress": 0.75,
+      "action": "lf-clamp-left-rear-outer-screw",
+      "moving": 3,
+      "fixed": 76,
+      "candidates": 2,
+      "collisions": []
+    },
+    {
+      "step": 19,
+      "progress": 1,
+      "action": "lf-clamp-left-rear-outer-screw",
+      "moving": 3,
+      "fixed": 76,
+      "candidates": 3,
+      "collisions": []
+    },
+    {
+      "step": 20,
+      "progress": 0,
+      "action": "lf-clamp-left-front-inner-screw",
+      "moving": 3,
+      "fixed": 79,
+      "candidates": 0,
+      "collisions": []
+    },
+    {
+      "step": 20,
+      "progress": 0.25,
+      "action": "lf-clamp-left-front-inner-screw",
+      "moving": 3,
+      "fixed": 79,
+      "candidates": 0,
+      "collisions": []
+    },
+    {
+      "step": 20,
+      "progress": 0.5,
+      "action": "lf-clamp-left-front-inner-screw",
+      "moving": 3,
+      "fixed": 79,
+      "candidates": 1,
+      "collisions": []
+    },
+    {
+      "step": 20,
+      "progress": 0.75,
+      "action": "lf-clamp-left-front-inner-screw",
+      "moving": 3,
+      "fixed": 79,
+      "candidates": 3,
+      "collisions": []
+    },
+    {
+      "step": 20,
+      "progress": 1,
+      "action": "lf-clamp-left-front-inner-screw",
+      "moving": 3,
+      "fixed": 79,
+      "candidates": 5,
+      "collisions": []
+    },
+    {
+      "step": 21,
+      "progress": 0,
+      "action": "lf-clamp-left-front-outer-screw",
+      "moving": 3,
+      "fixed": 82,
+      "candidates": 0,
+      "collisions": []
+    },
+    {
+      "step": 21,
+      "progress": 0.25,
+      "action": "lf-clamp-left-front-outer-screw",
+      "moving": 3,
+      "fixed": 82,
+      "candidates": 0,
+      "collisions": []
+    },
+    {
+      "step": 21,
+      "progress": 0.5,
+      "action": "lf-clamp-left-front-outer-screw",
+      "moving": 3,
+      "fixed": 82,
+      "candidates": 1,
+      "collisions": []
+    },
+    {
+      "step": 21,
+      "progress": 0.75,
+      "action": "lf-clamp-left-front-outer-screw",
+      "moving": 3,
+      "fixed": 82,
+      "candidates": 2,
+      "collisions": []
+    },
+    {
+      "step": 21,
+      "progress": 1,
+      "action": "lf-clamp-left-front-outer-screw",
+      "moving": 3,
+      "fixed": 82,
+      "candidates": 3,
+      "collisions": []
+    },
+    {
+      "step": 22,
+      "progress": 0,
+      "action": "lf-clamp-right-rear-inner-screw",
+      "moving": 3,
+      "fixed": 85,
+      "candidates": 0,
+      "collisions": []
+    },
+    {
+      "step": 22,
+      "progress": 0.25,
+      "action": "lf-clamp-right-rear-inner-screw",
+      "moving": 3,
+      "fixed": 85,
+      "candidates": 0,
+      "collisions": []
+    },
+    {
+      "step": 22,
+      "progress": 0.5,
+      "action": "lf-clamp-right-rear-inner-screw",
+      "moving": 3,
+      "fixed": 85,
+      "candidates": 1,
+      "collisions": []
+    },
+    {
+      "step": 22,
+      "progress": 0.75,
+      "action": "lf-clamp-right-rear-inner-screw",
+      "moving": 3,
+      "fixed": 85,
+      "candidates": 3,
+      "collisions": []
+    },
+    {
+      "step": 22,
+      "progress": 1,
+      "action": "lf-clamp-right-rear-inner-screw",
+      "moving": 3,
+      "fixed": 85,
+      "candidates": 5,
+      "collisions": []
+    },
+    {
+      "step": 23,
+      "progress": 0,
+      "action": "lf-clamp-right-rear-outer-screw",
+      "moving": 3,
+      "fixed": 88,
+      "candidates": 0,
+      "collisions": []
+    },
+    {
+      "step": 23,
+      "progress": 0.25,
+      "action": "lf-clamp-right-rear-outer-screw",
+      "moving": 3,
+      "fixed": 88,
+      "candidates": 0,
+      "collisions": []
+    },
+    {
+      "step": 23,
+      "progress": 0.5,
+      "action": "lf-clamp-right-rear-outer-screw",
+      "moving": 3,
+      "fixed": 88,
+      "candidates": 1,
+      "collisions": []
+    },
+    {
+      "step": 23,
+      "progress": 0.75,
+      "action": "lf-clamp-right-rear-outer-screw",
+      "moving": 3,
+      "fixed": 88,
+      "candidates": 2,
+      "collisions": []
+    },
+    {
+      "step": 23,
+      "progress": 1,
+      "action": "lf-clamp-right-rear-outer-screw",
+      "moving": 3,
+      "fixed": 88,
+      "candidates": 3,
+      "collisions": []
+    },
+    {
+      "step": 24,
+      "progress": 0,
+      "action": "lf-clamp-right-front-inner-screw",
+      "moving": 3,
+      "fixed": 91,
+      "candidates": 0,
+      "collisions": []
+    },
+    {
+      "step": 24,
+      "progress": 0.25,
+      "action": "lf-clamp-right-front-inner-screw",
+      "moving": 3,
+      "fixed": 91,
+      "candidates": 0,
+      "collisions": []
+    },
+    {
+      "step": 24,
+      "progress": 0.5,
+      "action": "lf-clamp-right-front-inner-screw",
+      "moving": 3,
+      "fixed": 91,
+      "candidates": 1,
+      "collisions": []
+    },
+    {
+      "step": 24,
+      "progress": 0.75,
+      "action": "lf-clamp-right-front-inner-screw",
+      "moving": 3,
+      "fixed": 91,
+      "candidates": 3,
+      "collisions": []
+    },
+    {
+      "step": 24,
+      "progress": 1,
+      "action": "lf-clamp-right-front-inner-screw",
+      "moving": 3,
+      "fixed": 91,
+      "candidates": 5,
+      "collisions": []
+    },
+    {
+      "step": 25,
+      "progress": 0,
+      "action": "lf-clamp-right-front-outer-screw",
+      "moving": 3,
+      "fixed": 94,
+      "candidates": 0,
+      "collisions": []
+    },
+    {
+      "step": 25,
+      "progress": 0.25,
+      "action": "lf-clamp-right-front-outer-screw",
+      "moving": 3,
+      "fixed": 94,
+      "candidates": 0,
+      "collisions": []
+    },
+    {
+      "step": 25,
+      "progress": 0.5,
+      "action": "lf-clamp-right-front-outer-screw",
+      "moving": 3,
+      "fixed": 94,
+      "candidates": 1,
+      "collisions": []
+    },
+    {
+      "step": 25,
+      "progress": 0.75,
+      "action": "lf-clamp-right-front-outer-screw",
+      "moving": 3,
+      "fixed": 94,
+      "candidates": 2,
+      "collisions": []
+    },
+    {
+      "step": 25,
+      "progress": 1,
+      "action": "lf-clamp-right-front-outer-screw",
+      "moving": 3,
+      "fixed": 94,
+      "candidates": 3,
+      "collisions": []
+    },
+    {
+      "step": 26,
+      "progress": 0,
+      "action": "lf-drive-left-wheel",
+      "moving": 26,
+      "fixed": 97,
+      "candidates": 0,
+      "collisions": []
+    },
+    {
+      "step": 26,
+      "progress": 0.25,
+      "action": "lf-drive-left-wheel",
+      "moving": 26,
+      "fixed": 97,
+      "candidates": 4,
+      "collisions": []
+    },
+    {
+      "step": 26,
+      "progress": 0.5,
+      "action": "lf-drive-left-wheel",
+      "moving": 26,
+      "fixed": 97,
+      "candidates": 9,
+      "collisions": []
+    },
+    {
+      "step": 26,
+      "progress": 0.75,
+      "action": "lf-drive-left-wheel",
+      "moving": 26,
+      "fixed": 97,
+      "candidates": 9,
+      "collisions": []
+    },
+    {
+      "step": 26,
+      "progress": 1,
+      "action": "lf-drive-left-wheel",
+      "moving": 26,
+      "fixed": 97,
+      "candidates": 13,
+      "collisions": []
+    },
+    {
+      "step": 27,
+      "progress": 0,
+      "action": "lf-drive-left-washer",
+      "moving": 1,
+      "fixed": 123,
+      "candidates": 0,
+      "collisions": []
+    },
+    {
+      "step": 27,
+      "progress": 0.25,
+      "action": "lf-drive-left-washer",
+      "moving": 1,
+      "fixed": 123,
+      "candidates": 0,
+      "collisions": []
+    },
+    {
+      "step": 27,
+      "progress": 0.5,
+      "action": "lf-drive-left-washer",
+      "moving": 1,
+      "fixed": 123,
+      "candidates": 0,
+      "collisions": []
+    },
+    {
+      "step": 27,
+      "progress": 0.75,
+      "action": "lf-drive-left-washer",
+      "moving": 1,
+      "fixed": 123,
+      "candidates": 0,
+      "collisions": []
+    },
+    {
+      "step": 27,
+      "progress": 1,
+      "action": "lf-drive-left-washer",
+      "moving": 1,
+      "fixed": 123,
+      "candidates": 3,
+      "collisions": []
+    },
+    {
+      "step": 28,
+      "progress": 0,
+      "action": "lf-drive-left-screw",
+      "moving": 3,
+      "fixed": 124,
+      "candidates": 0,
+      "collisions": []
+    },
+    {
+      "step": 28,
+      "progress": 0.25,
+      "action": "lf-drive-left-screw",
+      "moving": 3,
+      "fixed": 124,
+      "candidates": 0,
+      "collisions": []
+    },
+    {
+      "step": 28,
+      "progress": 0.5,
+      "action": "lf-drive-left-screw",
+      "moving": 3,
+      "fixed": 124,
+      "candidates": 0,
+      "collisions": []
+    },
+    {
+      "step": 28,
+      "progress": 0.75,
+      "action": "lf-drive-left-screw",
+      "moving": 3,
+      "fixed": 124,
+      "candidates": 6,
+      "collisions": []
+    },
+    {
+      "step": 28,
+      "progress": 1,
+      "action": "lf-drive-left-screw",
+      "moving": 3,
+      "fixed": 124,
+      "candidates": 7,
+      "collisions": []
+    },
+    {
+      "step": 29,
+      "progress": 0,
+      "action": "lf-drive-right-wheel",
+      "moving": 26,
+      "fixed": 127,
+      "candidates": 0,
+      "collisions": []
+    },
+    {
+      "step": 29,
+      "progress": 0.25,
+      "action": "lf-drive-right-wheel",
+      "moving": 26,
+      "fixed": 127,
+      "candidates": 4,
+      "collisions": []
+    },
+    {
+      "step": 29,
+      "progress": 0.5,
+      "action": "lf-drive-right-wheel",
+      "moving": 26,
+      "fixed": 127,
+      "candidates": 9,
+      "collisions": []
+    },
+    {
+      "step": 29,
+      "progress": 0.75,
+      "action": "lf-drive-right-wheel",
+      "moving": 26,
+      "fixed": 127,
+      "candidates": 9,
+      "collisions": []
+    },
+    {
+      "step": 29,
+      "progress": 1,
+      "action": "lf-drive-right-wheel",
+      "moving": 26,
+      "fixed": 127,
+      "candidates": 13,
+      "collisions": []
+    },
+    {
+      "step": 30,
+      "progress": 0,
+      "action": "lf-drive-right-washer",
+      "moving": 1,
+      "fixed": 153,
+      "candidates": 0,
+      "collisions": []
+    },
+    {
+      "step": 30,
+      "progress": 0.25,
+      "action": "lf-drive-right-washer",
+      "moving": 1,
+      "fixed": 153,
+      "candidates": 0,
+      "collisions": []
+    },
+    {
+      "step": 30,
+      "progress": 0.5,
+      "action": "lf-drive-right-washer",
+      "moving": 1,
+      "fixed": 153,
+      "candidates": 0,
+      "collisions": []
+    },
+    {
+      "step": 30,
+      "progress": 0.75,
+      "action": "lf-drive-right-washer",
+      "moving": 1,
+      "fixed": 153,
+      "candidates": 0,
+      "collisions": []
+    },
+    {
+      "step": 30,
+      "progress": 1,
+      "action": "lf-drive-right-washer",
+      "moving": 1,
+      "fixed": 153,
+      "candidates": 3,
+      "collisions": []
+    },
+    {
+      "step": 31,
+      "progress": 0,
+      "action": "lf-drive-right-screw",
+      "moving": 3,
+      "fixed": 154,
+      "candidates": 0,
+      "collisions": []
+    },
+    {
+      "step": 31,
+      "progress": 0.25,
+      "action": "lf-drive-right-screw",
+      "moving": 3,
+      "fixed": 154,
+      "candidates": 0,
+      "collisions": []
+    },
+    {
+      "step": 31,
+      "progress": 0.5,
+      "action": "lf-drive-right-screw",
+      "moving": 3,
+      "fixed": 154,
+      "candidates": 0,
+      "collisions": []
+    },
+    {
+      "step": 31,
+      "progress": 0.75,
+      "action": "lf-drive-right-screw",
+      "moving": 3,
+      "fixed": 154,
+      "candidates": 6,
+      "collisions": []
+    },
+    {
+      "step": 31,
+      "progress": 1,
+      "action": "lf-drive-right-screw",
+      "moving": 3,
+      "fixed": 154,
+      "candidates": 7,
+      "collisions": []
+    },
+    {
+      "step": 32,
+      "progress": 0,
+      "action": "lf-caster-kit",
+      "moving": 11,
+      "fixed": 157,
+      "candidates": 0,
+      "collisions": []
+    },
+    {
+      "step": 32,
+      "progress": 0.25,
+      "action": "lf-caster-kit",
+      "moving": 11,
+      "fixed": 157,
+      "candidates": 0,
+      "collisions": []
+    },
+    {
+      "step": 32,
+      "progress": 0.5,
+      "action": "lf-caster-kit",
+      "moving": 11,
+      "fixed": 157,
+      "candidates": 1,
+      "collisions": []
+    },
+    {
+      "step": 32,
+      "progress": 0.75,
+      "action": "lf-caster-kit",
+      "moving": 11,
+      "fixed": 157,
+      "candidates": 1,
+      "collisions": []
+    },
+    {
+      "step": 32,
+      "progress": 1,
+      "action": "lf-caster-kit",
+      "moving": 11,
+      "fixed": 157,
+      "candidates": 2,
+      "collisions": []
+    },
+    {
+      "step": 33,
+      "progress": 0,
+      "action": "lf-caster-top-washer",
+      "moving": 1,
+      "fixed": 168,
+      "candidates": 0,
+      "collisions": []
+    },
+    {
+      "step": 33,
+      "progress": 0.25,
+      "action": "lf-caster-top-washer",
+      "moving": 1,
+      "fixed": 168,
+      "candidates": 0,
+      "collisions": []
+    },
+    {
+      "step": 33,
+      "progress": 0.5,
+      "action": "lf-caster-top-washer",
+      "moving": 1,
+      "fixed": 168,
+      "candidates": 0,
+      "collisions": []
+    },
+    {
+      "step": 33,
+      "progress": 0.75,
+      "action": "lf-caster-top-washer",
+      "moving": 1,
+      "fixed": 168,
+      "candidates": 1,
+      "collisions": []
+    },
+    {
+      "step": 33,
+      "progress": 1,
+      "action": "lf-caster-top-washer",
+      "moving": 1,
+      "fixed": 168,
+      "candidates": 2,
+      "collisions": []
+    },
+    {
+      "step": 34,
+      "progress": 0,
+      "action": "lf-caster-stem-nut",
+      "moving": 1,
+      "fixed": 169,
+      "candidates": 0,
+      "collisions": []
+    },
+    {
+      "step": 34,
+      "progress": 0.25,
+      "action": "lf-caster-stem-nut",
+      "moving": 1,
+      "fixed": 169,
+      "candidates": 0,
+      "collisions": []
+    },
+    {
+      "step": 34,
+      "progress": 0.5,
+      "action": "lf-caster-stem-nut",
+      "moving": 1,
+      "fixed": 169,
+      "candidates": 0,
+      "collisions": []
+    },
+    {
+      "step": 34,
+      "progress": 0.75,
+      "action": "lf-caster-stem-nut",
+      "moving": 1,
+      "fixed": 169,
+      "candidates": 1,
+      "collisions": []
+    },
+    {
+      "step": 34,
+      "progress": 1,
+      "action": "lf-caster-stem-nut",
+      "moving": 1,
+      "fixed": 169,
+      "candidates": 1,
+      "collisions": []
+    },
+    {
+      "step": 35,
+      "progress": 0,
+      "action": "lf-uno-mount-1-post",
+      "moving": 1,
+      "fixed": 170,
+      "candidates": 0,
+      "collisions": []
+    },
+    {
+      "step": 35,
+      "progress": 0.25,
+      "action": "lf-uno-mount-1-post",
+      "moving": 1,
+      "fixed": 170,
+      "candidates": 0,
+      "collisions": []
+    },
+    {
+      "step": 35,
+      "progress": 0.5,
+      "action": "lf-uno-mount-1-post",
+      "moving": 1,
+      "fixed": 170,
+      "candidates": 0,
+      "collisions": []
+    },
+    {
+      "step": 35,
+      "progress": 0.75,
+      "action": "lf-uno-mount-1-post",
+      "moving": 1,
+      "fixed": 170,
+      "candidates": 0,
+      "collisions": []
+    },
+    {
+      "step": 35,
+      "progress": 1,
+      "action": "lf-uno-mount-1-post",
+      "moving": 1,
+      "fixed": 170,
+      "candidates": 1,
+      "collisions": []
+    },
+    {
+      "step": 36,
+      "progress": 0,
+      "action": "lf-uno-mount-2-post",
+      "moving": 1,
+      "fixed": 171,
+      "candidates": 0,
+      "collisions": []
+    },
+    {
+      "step": 36,
+      "progress": 0.25,
+      "action": "lf-uno-mount-2-post",
+      "moving": 1,
+      "fixed": 171,
+      "candidates": 0,
+      "collisions": []
+    },
+    {
+      "step": 36,
+      "progress": 0.5,
+      "action": "lf-uno-mount-2-post",
+      "moving": 1,
+      "fixed": 171,
+      "candidates": 0,
+      "collisions": []
+    },
+    {
+      "step": 36,
+      "progress": 0.75,
+      "action": "lf-uno-mount-2-post",
+      "moving": 1,
+      "fixed": 171,
+      "candidates": 0,
+      "collisions": []
+    },
+    {
+      "step": 36,
+      "progress": 1,
+      "action": "lf-uno-mount-2-post",
+      "moving": 1,
+      "fixed": 171,
+      "candidates": 1,
+      "collisions": []
+    },
+    {
+      "step": 37,
+      "progress": 0,
+      "action": "lf-uno-mount-3-post",
+      "moving": 1,
+      "fixed": 172,
+      "candidates": 0,
+      "collisions": []
+    },
+    {
+      "step": 37,
+      "progress": 0.25,
+      "action": "lf-uno-mount-3-post",
+      "moving": 1,
+      "fixed": 172,
+      "candidates": 0,
+      "collisions": []
+    },
+    {
+      "step": 37,
+      "progress": 0.5,
+      "action": "lf-uno-mount-3-post",
+      "moving": 1,
+      "fixed": 172,
+      "candidates": 0,
+      "collisions": []
+    },
+    {
+      "step": 37,
+      "progress": 0.75,
+      "action": "lf-uno-mount-3-post",
+      "moving": 1,
+      "fixed": 172,
+      "candidates": 0,
+      "collisions": []
+    },
+    {
+      "step": 37,
+      "progress": 1,
+      "action": "lf-uno-mount-3-post",
+      "moving": 1,
+      "fixed": 172,
+      "candidates": 1,
+      "collisions": []
+    },
+    {
+      "step": 38,
+      "progress": 0,
+      "action": "lf-uno-mount-4-post",
+      "moving": 1,
+      "fixed": 173,
+      "candidates": 0,
+      "collisions": []
+    },
+    {
+      "step": 38,
+      "progress": 0.25,
+      "action": "lf-uno-mount-4-post",
+      "moving": 1,
+      "fixed": 173,
+      "candidates": 0,
+      "collisions": []
+    },
+    {
+      "step": 38,
+      "progress": 0.5,
+      "action": "lf-uno-mount-4-post",
+      "moving": 1,
+      "fixed": 173,
+      "candidates": 0,
+      "collisions": []
+    },
+    {
+      "step": 38,
+      "progress": 0.75,
+      "action": "lf-uno-mount-4-post",
+      "moving": 1,
+      "fixed": 173,
+      "candidates": 0,
+      "collisions": []
+    },
+    {
+      "step": 38,
+      "progress": 1,
+      "action": "lf-uno-mount-4-post",
+      "moving": 1,
+      "fixed": 173,
+      "candidates": 1,
+      "collisions": []
+    },
+    {
+      "step": 39,
+      "progress": 0,
+      "action": "lf-uno-mount-1-base-screw",
+      "moving": 3,
+      "fixed": 174,
+      "candidates": 0,
+      "collisions": []
+    },
+    {
+      "step": 39,
+      "progress": 0.25,
+      "action": "lf-uno-mount-1-base-screw",
+      "moving": 3,
+      "fixed": 174,
+      "candidates": 0,
+      "collisions": []
+    },
+    {
+      "step": 39,
+      "progress": 0.5,
+      "action": "lf-uno-mount-1-base-screw",
+      "moving": 3,
+      "fixed": 174,
+      "candidates": 1,
+      "collisions": []
+    },
+    {
+      "step": 39,
+      "progress": 0.75,
+      "action": "lf-uno-mount-1-base-screw",
+      "moving": 3,
+      "fixed": 174,
+      "candidates": 2,
+      "collisions": []
+    },
+    {
+      "step": 39,
+      "progress": 1,
+      "action": "lf-uno-mount-1-base-screw",
+      "moving": 3,
+      "fixed": 174,
+      "candidates": 3,
+      "collisions": []
+    },
+    {
+      "step": 40,
+      "progress": 0,
+      "action": "lf-uno-mount-2-base-screw",
+      "moving": 3,
+      "fixed": 177,
+      "candidates": 0,
+      "collisions": []
+    },
+    {
+      "step": 40,
+      "progress": 0.25,
+      "action": "lf-uno-mount-2-base-screw",
+      "moving": 3,
+      "fixed": 177,
+      "candidates": 0,
+      "collisions": []
+    },
+    {
+      "step": 40,
+      "progress": 0.5,
+      "action": "lf-uno-mount-2-base-screw",
+      "moving": 3,
+      "fixed": 177,
+      "candidates": 2,
+      "collisions": []
+    },
+    {
+      "step": 40,
+      "progress": 0.75,
+      "action": "lf-uno-mount-2-base-screw",
+      "moving": 3,
+      "fixed": 177,
+      "candidates": 3,
+      "collisions": []
+    },
+    {
+      "step": 40,
+      "progress": 1,
+      "action": "lf-uno-mount-2-base-screw",
+      "moving": 3,
+      "fixed": 177,
+      "candidates": 6,
+      "collisions": []
+    },
+    {
+      "step": 41,
+      "progress": 0,
+      "action": "lf-uno-mount-3-base-screw",
+      "moving": 3,
+      "fixed": 180,
+      "candidates": 0,
+      "collisions": []
+    },
+    {
+      "step": 41,
+      "progress": 0.25,
+      "action": "lf-uno-mount-3-base-screw",
+      "moving": 3,
+      "fixed": 180,
+      "candidates": 0,
+      "collisions": []
+    },
+    {
+      "step": 41,
+      "progress": 0.5,
+      "action": "lf-uno-mount-3-base-screw",
+      "moving": 3,
+      "fixed": 180,
+      "candidates": 1,
+      "collisions": []
+    },
+    {
+      "step": 41,
+      "progress": 0.75,
+      "action": "lf-uno-mount-3-base-screw",
+      "moving": 3,
+      "fixed": 180,
+      "candidates": 2,
+      "collisions": []
+    },
+    {
+      "step": 41,
+      "progress": 1,
+      "action": "lf-uno-mount-3-base-screw",
+      "moving": 3,
+      "fixed": 180,
+      "candidates": 3,
+      "collisions": []
+    },
+    {
+      "step": 42,
+      "progress": 0,
+      "action": "lf-uno-mount-4-base-screw",
+      "moving": 3,
+      "fixed": 183,
+      "candidates": 0,
+      "collisions": []
+    },
+    {
+      "step": 42,
+      "progress": 0.25,
+      "action": "lf-uno-mount-4-base-screw",
+      "moving": 3,
+      "fixed": 183,
+      "candidates": 0,
+      "collisions": []
+    },
+    {
+      "step": 42,
+      "progress": 0.5,
+      "action": "lf-uno-mount-4-base-screw",
+      "moving": 3,
+      "fixed": 183,
+      "candidates": 1,
+      "collisions": []
+    },
+    {
+      "step": 42,
+      "progress": 0.75,
+      "action": "lf-uno-mount-4-base-screw",
+      "moving": 3,
+      "fixed": 183,
+      "candidates": 2,
+      "collisions": []
+    },
+    {
+      "step": 42,
+      "progress": 1,
+      "action": "lf-uno-mount-4-base-screw",
+      "moving": 3,
+      "fixed": 183,
+      "candidates": 3,
+      "collisions": []
+    },
+    {
+      "step": 43,
+      "progress": 0,
+      "action": "lf-uno-kit",
+      "moving": 902,
+      "fixed": 186,
+      "candidates": 0,
+      "collisions": []
+    },
+    {
+      "step": 43,
+      "progress": 0.25,
+      "action": "lf-uno-kit",
+      "moving": 902,
+      "fixed": 186,
+      "candidates": 0,
+      "collisions": []
+    },
+    {
+      "step": 43,
+      "progress": 0.5,
+      "action": "lf-uno-kit",
+      "moving": 902,
+      "fixed": 186,
+      "candidates": 0,
+      "collisions": []
+    },
+    {
+      "step": 43,
+      "progress": 0.75,
+      "action": "lf-uno-kit",
+      "moving": 902,
+      "fixed": 186,
+      "candidates": 0,
+      "collisions": []
+    },
+    {
+      "step": 43,
+      "progress": 1,
+      "action": "lf-uno-kit",
+      "moving": 902,
+      "fixed": 186,
+      "candidates": 4,
+      "collisions": []
+    },
+    {
+      "step": 44,
+      "progress": 0,
+      "action": "lf-uno-mount-1-screw",
+      "moving": 3,
+      "fixed": 1088,
+      "candidates": 0,
+      "collisions": []
+    },
+    {
+      "step": 44,
+      "progress": 0.25,
+      "action": "lf-uno-mount-1-screw",
+      "moving": 3,
+      "fixed": 1088,
+      "candidates": 0,
+      "collisions": []
+    },
+    {
+      "step": 44,
+      "progress": 0.5,
+      "action": "lf-uno-mount-1-screw",
+      "moving": 3,
+      "fixed": 1088,
+      "candidates": 0,
+      "collisions": []
+    },
+    {
+      "step": 44,
+      "progress": 0.75,
+      "action": "lf-uno-mount-1-screw",
+      "moving": 3,
+      "fixed": 1088,
+      "candidates": 3,
+      "collisions": []
+    },
+    {
+      "step": 44,
+      "progress": 1,
+      "action": "lf-uno-mount-1-screw",
+      "moving": 3,
+      "fixed": 1088,
+      "candidates": 4,
+      "collisions": []
+    },
+    {
+      "step": 45,
+      "progress": 0,
+      "action": "lf-uno-mount-2-screw",
+      "moving": 3,
+      "fixed": 1091,
+      "candidates": 0,
+      "collisions": []
+    },
+    {
+      "step": 45,
+      "progress": 0.25,
+      "action": "lf-uno-mount-2-screw",
+      "moving": 3,
+      "fixed": 1091,
+      "candidates": 0,
+      "collisions": []
+    },
+    {
+      "step": 45,
+      "progress": 0.5,
+      "action": "lf-uno-mount-2-screw",
+      "moving": 3,
+      "fixed": 1091,
+      "candidates": 0,
+      "collisions": []
+    },
+    {
+      "step": 45,
+      "progress": 0.75,
+      "action": "lf-uno-mount-2-screw",
+      "moving": 3,
+      "fixed": 1091,
+      "candidates": 3,
+      "collisions": []
+    },
+    {
+      "step": 45,
+      "progress": 1,
+      "action": "lf-uno-mount-2-screw",
+      "moving": 3,
+      "fixed": 1091,
+      "candidates": 4,
+      "collisions": []
+    },
+    {
+      "step": 46,
+      "progress": 0,
+      "action": "lf-uno-mount-3-screw",
+      "moving": 3,
+      "fixed": 1094,
+      "candidates": 0,
+      "collisions": []
+    },
+    {
+      "step": 46,
+      "progress": 0.25,
+      "action": "lf-uno-mount-3-screw",
+      "moving": 3,
+      "fixed": 1094,
+      "candidates": 0,
+      "collisions": []
+    },
+    {
+      "step": 46,
+      "progress": 0.5,
+      "action": "lf-uno-mount-3-screw",
+      "moving": 3,
+      "fixed": 1094,
+      "candidates": 0,
+      "collisions": []
+    },
+    {
+      "step": 46,
+      "progress": 0.75,
+      "action": "lf-uno-mount-3-screw",
+      "moving": 3,
+      "fixed": 1094,
+      "candidates": 3,
+      "collisions": []
+    },
+    {
+      "step": 46,
+      "progress": 1,
+      "action": "lf-uno-mount-3-screw",
+      "moving": 3,
+      "fixed": 1094,
+      "candidates": 4,
+      "collisions": []
+    },
+    {
+      "step": 47,
+      "progress": 0,
+      "action": "lf-uno-mount-4-screw",
+      "moving": 3,
+      "fixed": 1097,
+      "candidates": 0,
+      "collisions": []
+    },
+    {
+      "step": 47,
+      "progress": 0.25,
+      "action": "lf-uno-mount-4-screw",
+      "moving": 3,
+      "fixed": 1097,
+      "candidates": 0,
+      "collisions": []
+    },
+    {
+      "step": 47,
+      "progress": 0.5,
+      "action": "lf-uno-mount-4-screw",
+      "moving": 3,
+      "fixed": 1097,
+      "candidates": 0,
+      "collisions": []
+    },
+    {
+      "step": 47,
+      "progress": 0.75,
+      "action": "lf-uno-mount-4-screw",
+      "moving": 3,
+      "fixed": 1097,
+      "candidates": 3,
+      "collisions": []
+    },
+    {
+      "step": 47,
+      "progress": 1,
+      "action": "lf-uno-mount-4-screw",
+      "moving": 3,
+      "fixed": 1097,
+      "candidates": 4,
+      "collisions": []
+    },
+    {
+      "step": 48,
+      "progress": 0,
+      "action": "lf-sensor-mount-1-post",
+      "moving": 1,
+      "fixed": 1100,
+      "candidates": 0,
+      "collisions": []
+    },
+    {
+      "step": 48,
+      "progress": 0.25,
+      "action": "lf-sensor-mount-1-post",
+      "moving": 1,
+      "fixed": 1100,
+      "candidates": 0,
+      "collisions": []
+    },
+    {
+      "step": 48,
+      "progress": 0.5,
+      "action": "lf-sensor-mount-1-post",
+      "moving": 1,
+      "fixed": 1100,
+      "candidates": 0,
+      "collisions": []
+    },
+    {
+      "step": 48,
+      "progress": 0.75,
+      "action": "lf-sensor-mount-1-post",
+      "moving": 1,
+      "fixed": 1100,
+      "candidates": 0,
+      "collisions": []
+    },
+    {
+      "step": 48,
+      "progress": 1,
+      "action": "lf-sensor-mount-1-post",
+      "moving": 1,
+      "fixed": 1100,
+      "candidates": 0,
+      "collisions": []
+    },
+    {
+      "step": 49,
+      "progress": 0,
+      "action": "lf-sensor-mount-2-post",
+      "moving": 1,
+      "fixed": 1101,
+      "candidates": 0,
+      "collisions": []
+    },
+    {
+      "step": 49,
+      "progress": 0.25,
+      "action": "lf-sensor-mount-2-post",
+      "moving": 1,
+      "fixed": 1101,
+      "candidates": 0,
+      "collisions": []
+    },
+    {
+      "step": 49,
+      "progress": 0.5,
+      "action": "lf-sensor-mount-2-post",
+      "moving": 1,
+      "fixed": 1101,
+      "candidates": 0,
+      "collisions": []
+    },
+    {
+      "step": 49,
+      "progress": 0.75,
+      "action": "lf-sensor-mount-2-post",
+      "moving": 1,
+      "fixed": 1101,
+      "candidates": 0,
+      "collisions": []
+    },
+    {
+      "step": 49,
+      "progress": 1,
+      "action": "lf-sensor-mount-2-post",
+      "moving": 1,
+      "fixed": 1101,
+      "candidates": 0,
+      "collisions": []
+    },
+    {
+      "step": 50,
+      "progress": 0,
+      "action": "lf-sensor-mount-1-top-screw",
+      "moving": 3,
+      "fixed": 1102,
+      "candidates": 0,
+      "collisions": []
+    },
+    {
+      "step": 50,
+      "progress": 0.25,
+      "action": "lf-sensor-mount-1-top-screw",
+      "moving": 3,
+      "fixed": 1102,
+      "candidates": 0,
+      "collisions": []
+    },
+    {
+      "step": 50,
+      "progress": 0.5,
+      "action": "lf-sensor-mount-1-top-screw",
+      "moving": 3,
+      "fixed": 1102,
+      "candidates": 1,
+      "collisions": []
+    },
+    {
+      "step": 50,
+      "progress": 0.75,
+      "action": "lf-sensor-mount-1-top-screw",
+      "moving": 3,
+      "fixed": 1102,
+      "candidates": 2,
+      "collisions": []
+    },
+    {
+      "step": 50,
+      "progress": 1,
+      "action": "lf-sensor-mount-1-top-screw",
+      "moving": 3,
+      "fixed": 1102,
+      "candidates": 3,
+      "collisions": []
+    },
+    {
+      "step": 51,
+      "progress": 0,
+      "action": "lf-sensor-mount-2-top-screw",
+      "moving": 3,
+      "fixed": 1105,
+      "candidates": 0,
+      "collisions": []
+    },
+    {
+      "step": 51,
+      "progress": 0.25,
+      "action": "lf-sensor-mount-2-top-screw",
+      "moving": 3,
+      "fixed": 1105,
+      "candidates": 0,
+      "collisions": []
+    },
+    {
+      "step": 51,
+      "progress": 0.5,
+      "action": "lf-sensor-mount-2-top-screw",
+      "moving": 3,
+      "fixed": 1105,
+      "candidates": 1,
+      "collisions": []
+    },
+    {
+      "step": 51,
+      "progress": 0.75,
+      "action": "lf-sensor-mount-2-top-screw",
+      "moving": 3,
+      "fixed": 1105,
+      "candidates": 2,
+      "collisions": []
+    },
+    {
+      "step": 51,
+      "progress": 1,
+      "action": "lf-sensor-mount-2-top-screw",
+      "moving": 3,
+      "fixed": 1105,
+      "candidates": 3,
+      "collisions": []
+    },
+    {
+      "step": 52,
+      "progress": 0,
+      "action": "lf-sensor-kit",
+      "moving": 132,
+      "fixed": 1108,
+      "candidates": 0,
+      "collisions": []
+    },
+    {
+      "step": 52,
+      "progress": 0.25,
+      "action": "lf-sensor-kit",
+      "moving": 132,
+      "fixed": 1108,
+      "candidates": 0,
+      "collisions": []
+    },
+    {
+      "step": 52,
+      "progress": 0.5,
+      "action": "lf-sensor-kit",
+      "moving": 132,
+      "fixed": 1108,
+      "candidates": 0,
+      "collisions": []
+    },
+    {
+      "step": 52,
+      "progress": 0.75,
+      "action": "lf-sensor-kit",
+      "moving": 132,
+      "fixed": 1108,
+      "candidates": 0,
+      "collisions": []
+    },
+    {
+      "step": 52,
+      "progress": 1,
+      "action": "lf-sensor-kit",
+      "moving": 132,
+      "fixed": 1108,
+      "candidates": 4,
+      "collisions": []
+    },
+    {
+      "step": 53,
+      "progress": 0,
+      "action": "lf-sensor-mount-1-bottom-screw",
+      "moving": 3,
+      "fixed": 1240,
+      "candidates": 0,
+      "collisions": []
+    },
+    {
+      "step": 53,
+      "progress": 0.25,
+      "action": "lf-sensor-mount-1-bottom-screw",
+      "moving": 3,
+      "fixed": 1240,
+      "candidates": 3,
+      "collisions": []
+    },
+    {
+      "step": 53,
+      "progress": 0.5,
+      "action": "lf-sensor-mount-1-bottom-screw",
+      "moving": 3,
+      "fixed": 1240,
+      "candidates": 3,
+      "collisions": []
+    },
+    {
+      "step": 53,
+      "progress": 0.75,
+      "action": "lf-sensor-mount-1-bottom-screw",
+      "moving": 3,
+      "fixed": 1240,
+      "candidates": 3,
+      "collisions": []
+    },
+    {
+      "step": 53,
+      "progress": 1,
+      "action": "lf-sensor-mount-1-bottom-screw",
+      "moving": 3,
+      "fixed": 1240,
+      "candidates": 3,
+      "collisions": []
+    },
+    {
+      "step": 54,
+      "progress": 0,
+      "action": "lf-sensor-mount-2-bottom-screw",
+      "moving": 3,
+      "fixed": 1243,
+      "candidates": 0,
+      "collisions": []
+    },
+    {
+      "step": 54,
+      "progress": 0.25,
+      "action": "lf-sensor-mount-2-bottom-screw",
+      "moving": 3,
+      "fixed": 1243,
+      "candidates": 3,
+      "collisions": []
+    },
+    {
+      "step": 54,
+      "progress": 0.5,
+      "action": "lf-sensor-mount-2-bottom-screw",
+      "moving": 3,
+      "fixed": 1243,
+      "candidates": 3,
+      "collisions": []
+    },
+    {
+      "step": 54,
+      "progress": 0.75,
+      "action": "lf-sensor-mount-2-bottom-screw",
+      "moving": 3,
+      "fixed": 1243,
+      "candidates": 3,
+      "collisions": []
+    },
+    {
+      "step": 54,
+      "progress": 1,
+      "action": "lf-sensor-mount-2-bottom-screw",
+      "moving": 3,
+      "fixed": 1243,
+      "candidates": 3,
+      "collisions": []
+    }
+  ],
+  "errors": []
+}

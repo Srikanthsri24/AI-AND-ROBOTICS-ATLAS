@@ -1,0 +1,7 @@
+Default hardware API and first inspection/fitting PASS 1300 line-qtr 27
+Default hardware API and first inspection/fitting PASS 1300 line-qtr-connectors 50
+Default hardware API and first inspection/fitting PASS 1300 line-leads 149
+Default hardware API and first inspection/fitting PASS 390 line-qtr 27
+Default hardware API and first inspection/fitting PASS 390 line-qtr-connectors 50
+Default hardware API and first inspection/fitting PASS 390 line-leads 149
+Line study defaults browser closed

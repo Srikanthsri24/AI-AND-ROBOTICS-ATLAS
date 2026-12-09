@@ -1,0 +1,496 @@
+{
+  "controlled": true,
+  "samples": [
+    {
+      "step": 0,
+      "progress": 0,
+      "pairs": 5495,
+      "candidates": 62,
+      "collisions": []
+    },
+    {
+      "step": 0,
+      "progress": 0.1,
+      "pairs": 5495,
+      "candidates": 71,
+      "collisions": []
+    },
+    {
+      "step": 0,
+      "progress": 0.25,
+      "pairs": 5495,
+      "candidates": 79,
+      "collisions": []
+    },
+    {
+      "step": 0,
+      "progress": 0.5,
+      "pairs": 5495,
+      "candidates": 91,
+      "collisions": []
+    },
+    {
+      "step": 0,
+      "progress": 0.75,
+      "pairs": 5495,
+      "candidates": 122,
+      "collisions": []
+    },
+    {
+      "step": 0,
+      "progress": 0.9,
+      "pairs": 5495,
+      "candidates": 134,
+      "collisions": []
+    },
+    {
+      "step": 0,
+      "progress": 1,
+      "pairs": 5495,
+      "candidates": 134,
+      "collisions": []
+    },
+    {
+      "step": 1,
+      "progress": 0,
+      "pairs": 5495,
+      "candidates": 134,
+      "collisions": []
+    },
+    {
+      "step": 1,
+      "progress": 0.1,
+      "pairs": 5495,
+      "candidates": 142,
+      "collisions": []
+    },
+    {
+      "step": 1,
+      "progress": 0.25,
+      "pairs": 5495,
+      "candidates": 148,
+      "collisions": []
+    },
+    {
+      "step": 1,
+      "progress": 0.5,
+      "pairs": 5495,
+      "candidates": 157,
+      "collisions": []
+    },
+    {
+      "step": 1,
+      "progress": 0.75,
+      "pairs": 5495,
+      "candidates": 179,
+      "collisions": []
+    },
+    {
+      "step": 1,
+      "progress": 0.9,
+      "pairs": 5495,
+      "candidates": 194,
+      "collisions": []
+    },
+    {
+      "step": 1,
+      "progress": 1,
+      "pairs": 5495,
+      "candidates": 192,
+      "collisions": []
+    },
+    {
+      "step": 2,
+      "progress": 0,
+      "pairs": 5495,
+      "candidates": 192,
+      "collisions": []
+    },
+    {
+      "step": 2,
+      "progress": 0.1,
+      "pairs": 5495,
+      "candidates": 198,
+      "collisions": []
+    },
+    {
+      "step": 2,
+      "progress": 0.25,
+      "pairs": 5495,
+      "candidates": 202,
+      "collisions": []
+    },
+    {
+      "step": 2,
+      "progress": 0.5,
+      "pairs": 5495,
+      "candidates": 208,
+      "collisions": []
+    },
+    {
+      "step": 2,
+      "progress": 0.75,
+      "pairs": 5495,
+      "candidates": 224,
+      "collisions": []
+    },
+    {
+      "step": 2,
+      "progress": 0.9,
+      "pairs": 5495,
+      "candidates": 232,
+      "collisions": []
+    },
+    {
+      "step": 2,
+      "progress": 1,
+      "pairs": 5495,
+      "candidates": 228,
+      "collisions": []
+    },
+    {
+      "step": 3,
+      "progress": 0,
+      "pairs": 5495,
+      "candidates": 228,
+      "collisions": []
+    },
+    {
+      "step": 3,
+      "progress": 0.1,
+      "pairs": 5495,
+      "candidates": 234,
+      "collisions": []
+    },
+    {
+      "step": 3,
+      "progress": 0.25,
+      "pairs": 5495,
+      "candidates": 236,
+      "collisions": []
+    },
+    {
+      "step": 3,
+      "progress": 0.5,
+      "pairs": 5495,
+      "candidates": 239,
+      "collisions": []
+    },
+    {
+      "step": 3,
+      "progress": 0.75,
+      "pairs": 5495,
+      "candidates": 269,
+      "collisions": []
+    },
+    {
+      "step": 3,
+      "progress": 0.9,
+      "pairs": 5495,
+      "candidates": 283,
+      "collisions": []
+    },
+    {
+      "step": 3,
+      "progress": 1,
+      "pairs": 5495,
+      "candidates": 277,
+      "collisions": []
+    },
+    {
+      "step": 4,
+      "progress": 0,
+      "pairs": 5495,
+      "candidates": 277,
+      "collisions": []
+    },
+    {
+      "step": 4,
+      "progress": 0.1,
+      "pairs": 5495,
+      "candidates": 280,
+      "collisions": []
+    },
+    {
+      "step": 4,
+      "progress": 0.25,
+      "pairs": 5495,
+      "candidates": 280,
+      "collisions": []
+    },
+    {
+      "step": 4,
+      "progress": 0.5,
+      "pairs": 5495,
+      "candidates": 280,
+      "collisions": []
+    },
+    {
+      "step": 4,
+      "progress": 0.75,
+      "pairs": 5495,
+      "candidates": 294,
+      "collisions": []
+    },
+    {
+      "step": 4,
+      "progress": 0.9,
+      "pairs": 5495,
+      "candidates": 304,
+      "collisions": []
+    },
+    {
+      "step": 4,
+      "progress": 1,
+      "pairs": 5495,
+      "candidates": 296,
+      "collisions": []
+    },
+    {
+      "step": 5,
+      "progress": 0,
+      "pairs": 5495,
+      "candidates": 296,
+      "collisions": []
+    },
+    {
+      "step": 5,
+      "progress": 0.1,
+      "pairs": 5495,
+      "candidates": 296,
+      "collisions": []
+    },
+    {
+      "step": 5,
+      "progress": 0.25,
+      "pairs": 5495,
+      "candidates": 296,
+      "collisions": []
+    },
+    {
+      "step": 5,
+      "progress": 0.5,
+      "pairs": 5495,
+      "candidates": 296,
+      "collisions": []
+    },
+    {
+      "step": 5,
+      "progress": 0.75,
+      "pairs": 5495,
+      "candidates": 296,
+      "collisions": []
+    },
+    {
+      "step": 5,
+      "progress": 0.9,
+      "pairs": 5495,
+      "candidates": 296,
+      "collisions": []
+    },
+    {
+      "step": 5,
+      "progress": 1,
+      "pairs": 5495,
+      "candidates": 292,
+      "collisions": []
+    },
+    {
+      "step": 6,
+      "progress": 0,
+      "pairs": 5495,
+      "candidates": 292,
+      "collisions": []
+    },
+    {
+      "step": 6,
+      "progress": 0.1,
+      "pairs": 5495,
+      "candidates": 292,
+      "collisions": []
+    },
+    {
+      "step": 6,
+      "progress": 0.25,
+      "pairs": 5495,
+      "candidates": 292,
+      "collisions": []
+    },
+    {
+      "step": 6,
+      "progress": 0.5,
+      "pairs": 5495,
+      "candidates": 292,
+      "collisions": []
+    },
+    {
+      "step": 6,
+      "progress": 0.75,
+      "pairs": 5495,
+      "candidates": 292,
+      "collisions": []
+    },
+    {
+      "step": 6,
+      "progress": 0.9,
+      "pairs": 5495,
+      "candidates": 292,
+      "collisions": []
+    },
+    {
+      "step": 6,
+      "progress": 1,
+      "pairs": 5495,
+      "candidates": 289,
+      "collisions": []
+    },
+    {
+      "step": 7,
+      "progress": 0,
+      "pairs": 5495,
+      "candidates": 289,
+      "collisions": []
+    },
+    {
+      "step": 7,
+      "progress": 0.1,
+      "pairs": 5495,
+      "candidates": 289,
+      "collisions": []
+    },
+    {
+      "step": 7,
+      "progress": 0.25,
+      "pairs": 5495,
+      "candidates": 289,
+      "collisions": []
+    },
+    {
+      "step": 7,
+      "progress": 0.5,
+      "pairs": 5495,
+      "candidates": 289,
+      "collisions": []
+    },
+    {
+      "step": 7,
+      "progress": 0.75,
+      "pairs": 5495,
+      "candidates": 289,
+      "collisions": []
+    },
+    {
+      "step": 7,
+      "progress": 0.9,
+      "pairs": 5495,
+      "candidates": 289,
+      "collisions": []
+    },
+    {
+      "step": 7,
+      "progress": 1,
+      "pairs": 5495,
+      "candidates": 286,
+      "collisions": []
+    },
+    {
+      "step": 8,
+      "progress": 0,
+      "pairs": 5495,
+      "candidates": 286,
+      "collisions": []
+    },
+    {
+      "step": 8,
+      "progress": 0.1,
+      "pairs": 5495,
+      "candidates": 286,
+      "collisions": []
+    },
+    {
+      "step": 8,
+      "progress": 0.25,
+      "pairs": 5495,
+      "candidates": 286,
+      "collisions": []
+    },
+    {
+      "step": 8,
+      "progress": 0.5,
+      "pairs": 5495,
+      "candidates": 286,
+      "collisions": []
+    },
+    {
+      "step": 8,
+      "progress": 0.75,
+      "pairs": 5495,
+      "candidates": 286,
+      "collisions": []
+    },
+    {
+      "step": 8,
+      "progress": 0.9,
+      "pairs": 5495,
+      "candidates": 286,
+      "collisions": []
+    },
+    {
+      "step": 8,
+      "progress": 1,
+      "pairs": 5495,
+      "candidates": 285,
+      "collisions": []
+    },
+    {
+      "step": 9,
+      "progress": 0,
+      "pairs": 5495,
+      "candidates": 285,
+      "collisions": []
+    },
+    {
+      "step": 9,
+      "progress": 0.1,
+      "pairs": 5495,
+      "candidates": 285,
+      "collisions": []
+    },
+    {
+      "step": 9,
+      "progress": 0.25,
+      "pairs": 5495,
+      "candidates": 285,
+      "collisions": []
+    },
+    {
+      "step": 9,
+      "progress": 0.5,
+      "pairs": 5495,
+      "candidates": 285,
+      "collisions": []
+    },
+    {
+      "step": 9,
+      "progress": 0.75,
+      "pairs": 5495,
+      "candidates": 285,
+      "collisions": []
+    },
+    {
+      "step": 9,
+      "progress": 0.9,
+      "pairs": 5495,
+      "candidates": 285,
+      "collisions": []
+    },
+    {
+      "step": 9,
+      "progress": 1,
+      "pairs": 5495,
+      "candidates": 284,
+      "collisions": []
+    }
+  ],
+  "errors": []
+}

@@ -1,0 +1,3 @@
+Exact sketch controller + optical/drive teaching plant PASS straight {"finalPose":{"x":0,"z":1967.375814595524,"heading":0},"lostAt":{"clock":7566,"pose":{"x":0,"z":1924.1432361539846,"heading":0}},"maximumHeading":0}
+Exact sketch controller + optical/drive teaching plant PASS curve {"finalPose":{"x":-42.03884267126608,"z":1969.7735887065685,"heading":0.15632222708059162},"lostAt":{"clock":7758,"pose":{"x":-47.27471623816478,"z":1926.8680741204942,"heading":0.08654224330825076}},"maximumHeading":0.33211693881209636}
+Exact sketch controller + optical/drive teaching plant PASS gap {"finalPose":{"x":0,"z":767.9724113232027,"heading":0},"lostAt":{"clock":2682,"pose":{"x":0,"z":724.7398328809552,"heading":0}},"maximumHeading":0}

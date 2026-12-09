@@ -1,0 +1,29 @@
+✔ the complete mechanical sequence cannot skip or consume several fittings in one large frame (3.493699ms)
+✔ paused assembly retains its exact pose, while the current retainer actually turns during fitting (2.151244ms)
+✔ mount coordinates independently preserve source Uno holes and actual rotated QTR bores (0.70471ms)
+✔ manufactured kits and every fitting have explicit project-specific descriptions and no duplicate actions (1.905865ms)
+✔ large elapsed time completes only the active socket, and next cannot skip unfinished fitting (5.32311ms)
+✔ pausing preserves the actual pose and later sockets remain fully withdrawn (0.532044ms)
+✔ contact overlap excludes the narrow tapered guide tip and does not imply a fully seated socket (1.055012ms)
+✔ invalid time cannot complete a fitting and no CTRL socket is supplied (0.434078ms)
+✔ ten endpoint fittings cannot skip, complete only one action per tick, and keep inactive ends at their actual stops (2.356225ms)
+✔ sensor rotation and independently transformed actual Uno socket coordinates agree with lead ports (1.96096ms)
+✔ the tapered male pin does not spread spring leaves before reaching them; fully seated side faces meet at0.32mm (0.326941ms)
+✔ a clicked label follows the same rendered triangle when its vertices bend and its parent moves (2.331099ms)
+✔ the full-lead catalog describes this stage and does not leak room-thermostat or bare-kit instructions (35.150995ms)
+✔ a real instanced tread click follows its own triangle and current instance transform (1.467803ms)
+✔ optical sites follow actual three-channel spacing and a rotated forward sensor mount (3.445186ms)
+✔ one actual tape polygon field serves both optical sampling and a real absent band (23.069992ms)
+✔ modeled calibration surfaces drive actual firmware capture validation, including insufficient optical contrast (2.040567ms)
+✔ constant differential wheel speeds trace an independently computed circular arc with no tyre slip (0.731395ms)
+✔ power removal coasts instead of erasing velocity, and symmetric drive remains independent of frame partition (1.14748ms)
+✔ sensor position steers the actual firmware toward the line in the correct world direction (20.609461ms)
+✔ closed-loop straight and curved runs reach tape end; removing a section stops and latches off until a new button edge (3939.997978ms)
+ℹ tests 21
+ℹ suites 0
+ℹ pass 21
+ℹ fail 0
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 5119.272331

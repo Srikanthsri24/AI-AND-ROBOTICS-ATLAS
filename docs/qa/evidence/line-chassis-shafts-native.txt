@@ -1,0 +1,5 @@
+Actual withdrawn-wheel shaft inspection PASS 1300 left
+Actual withdrawn-wheel shaft inspection PASS 1300 right
+Actual withdrawn-wheel shaft inspection PASS 390 left
+Actual withdrawn-wheel shaft inspection PASS 390 right
+Line shaft inspection browser closed
