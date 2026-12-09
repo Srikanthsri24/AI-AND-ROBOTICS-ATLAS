@@ -1,0 +1,5 @@
+Actual contact apertures and separated factory metal/plastic PASS 1300
+Actual plunger hold, retained selection, drag lock and release PASS 1300
+Actual contact apertures and separated factory metal/plastic PASS 390
+Actual plunger hold, retained selection, drag lock and release PASS 390
+Line electronics contacts browser closed

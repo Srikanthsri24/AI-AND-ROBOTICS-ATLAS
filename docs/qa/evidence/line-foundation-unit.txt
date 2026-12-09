@@ -1,0 +1,46 @@
+✔ the complete mechanical sequence cannot skip or consume several fittings in one large frame (7.044641ms)
+✔ paused assembly retains its exact pose, while the current retainer actually turns during fitting (2.168319ms)
+✔ mount coordinates independently preserve source Uno holes and actual rotated QTR bores (1.763096ms)
+✔ manufactured kits and every fitting have explicit project-specific descriptions and no duplicate actions (2.714578ms)
+✔ driver contact locations independently follow source pad rotation and the mounted board transform (4.591541ms)
+✔ each breadboard bank has exactly five contacts and the fitted switch straddles distinct ties (3.912874ms)
+✔ ten fitting actions gate Next, pause at exact poses and never skip on a large elapsed frame (1.112165ms)
+✔ the driver source has a standby pull-up and all project-specific contacts have explicit roles (0.588579ms)
+✔ large elapsed time completes only the active socket, and next cannot skip unfinished fitting (3.670787ms)
+✔ pausing preserves the actual pose and later sockets remain fully withdrawn (0.801852ms)
+✔ contact overlap excludes the narrow tapered guide tip and does not imply a fully seated socket (7.609086ms)
+✔ invalid time cannot complete a fitting and no CTRL socket is supplied (0.739231ms)
+✔ ten endpoint fittings cannot skip, complete only one action per tick, and keep inactive ends at their actual stops (2.625597ms)
+✔ sensor rotation and independently transformed actual Uno socket coordinates agree with lead ports (3.257479ms)
+✔ the tapered male pin does not spread spring leaves before reaching them; fully seated side faces meet at0.32mm (0.398423ms)
+✔ a clicked label follows the same rendered triangle when its vertices bend and its parent moves (3.107038ms)
+✔ the full-lead catalog describes this stage and does not leak room-thermostat or bare-kit instructions (26.516643ms)
+✔ a real instanced tread click follows its own triangle and current instance transform (2.572829ms)
+✔ reference wiring separates power rails, distributes logic through three distinct real holes and maps optical channels (10.130677ms)
+✔ the four-leg switch closes through actual same-side pairs and only a complete D2 return reads pressed (5.977659ms)
+✔ stop relies on the actual STBY wire; its missing connection leaves the source-board pull-up enabled (1.364353ms)
+✔ swapped optical and motor leads change the actual resolved readings and wheel direction (1.033315ms)
+✔ missing power, sensor and reference wires do not invent ADC or motor values (3.925177ms)
+✔ shorted rails, duplicate plugs and unsupported PWM-to-STBY wiring are rejected (4.607153ms)
+✔ unknown ports, invalid saved flags, duplicate IDs and invalid hole coordinates fail explicitly (3.685598ms)
+✔ all three contrasts are checked, reversed analog polarity is supported and EEPROM stores copies (6.180901ms)
+✔ button bounce, a held boot button and long holds do not create phantom Start edges (4.04316ms)
+✔ steering uses signed integer truncation; loss leaves PWM registers intact but disables both bridges (3.060638ms)
+✔ averaging happens before normalizing and the 220 threshold is inclusive (0.623291ms)
+✔ commands stop drive, B requires W, and failed recapture preserves the last valid EEPROM calibration (1.194426ms)
+✔ invalid ADC captures and backwards clocks cannot enter the controller (1.550889ms)
+✔ optical sites follow actual three-channel spacing and a rotated forward sensor mount (6.466643ms)
+✔ one actual tape polygon field serves both optical sampling and a real absent band (18.642451ms)
+✔ modeled calibration surfaces drive actual firmware capture validation, including insufficient optical contrast (2.935037ms)
+✔ constant differential wheel speeds trace an independently computed circular arc with no tyre slip (0.954109ms)
+✔ power removal coasts instead of erasing velocity, and symmetric drive remains independent of frame partition (2.137398ms)
+✔ sensor position steers the actual firmware toward the line in the correct world direction (23.813237ms)
+✔ closed-loop straight and curved runs reach tape end; removing a section stops and latches off until a new button edge (3095.538907ms)
+ℹ tests 38
+ℹ suites 0
+ℹ pass 38
+ℹ fail 0
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 4569.794641

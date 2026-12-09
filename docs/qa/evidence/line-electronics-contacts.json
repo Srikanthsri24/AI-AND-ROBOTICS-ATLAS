@@ -1,0 +1,70 @@
+[
+  {
+    "width": 1300,
+    "breadboardRays": 2890,
+    "driverRays": 180,
+    "blocked": [],
+    "penetrations": [],
+    "held": {
+      "y": -0.39999996240108837,
+      "selected": "lf-start-cap",
+      "visible": true,
+      "camera": [
+        10.324616121844855,
+        49.28507622188179,
+        48.218903529014156
+      ],
+      "pressed": "true"
+    },
+    "released": {
+      "y": -1.4030882864165903e-8,
+      "selected": "lf-start-cap",
+      "visible": true,
+      "camera": [
+        10.324616121844855,
+        49.28507622188179,
+        48.218903529014156
+      ],
+      "pressed": "false"
+    },
+    "capClearance": {
+      "samples": 5,
+      "failures": []
+    },
+    "errors": []
+  },
+  {
+    "width": 390,
+    "breadboardRays": 2890,
+    "driverRays": 180,
+    "blocked": [],
+    "penetrations": [],
+    "held": {
+      "y": -0.3999999699980968,
+      "selected": "lf-start-cap",
+      "visible": true,
+      "camera": [
+        10.618463249683517,
+        49.59138576893329,
+        48.622980041088226
+      ],
+      "pressed": "true"
+    },
+    "released": {
+      "y": -2.5131397509055485e-8,
+      "selected": "lf-start-cap",
+      "visible": true,
+      "camera": [
+        10.618463249683517,
+        49.59138576893329,
+        48.622980041088226
+      ],
+      "pressed": "false"
+    },
+    "capClearance": {
+      "samples": 5,
+      "failures": []
+    },
+    "errors": []
+  }
+]
