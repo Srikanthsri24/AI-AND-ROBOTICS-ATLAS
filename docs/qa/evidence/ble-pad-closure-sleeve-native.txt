@@ -1,0 +1,25 @@
+Closure fitting/labels PASS 1300 hat-up
+Closure fitting/labels PASS 1300 hat-down
+Closure fitting/labels PASS 1300 hat-left
+Closure fitting/labels PASS 1300 hat-right
+Closure fitting/labels PASS 1300 hat-a
+Closure fitting/labels PASS 1300 hat-b
+Closure fitting/labels PASS 1300 faceplate
+Closure fitting/labels PASS 1300 screw-0
+Closure fitting/labels PASS 1300 screw-1
+Closure fitting/labels PASS 1300 screw-2
+Closure fitting/labels PASS 1300 screw-3
+Prepared-base closure PASS 1300
+Closure fitting/labels PASS 390 hat-up
+Closure fitting/labels PASS 390 hat-down
+Closure fitting/labels PASS 390 hat-left
+Closure fitting/labels PASS 390 hat-right
+Closure fitting/labels PASS 390 hat-a
+Closure fitting/labels PASS 390 hat-b
+Closure fitting/labels PASS 390 faceplate
+Closure fitting/labels PASS 390 screw-0
+Closure fitting/labels PASS 390 screw-1
+Closure fitting/labels PASS 390 screw-2
+Closure fitting/labels PASS 390 screw-3
+Prepared-base closure PASS 390
+BLE pad sleeve closure browser closed

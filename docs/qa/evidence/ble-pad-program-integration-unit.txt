@@ -1,0 +1,25 @@
+✔ rendered seating remains valid in a transformed construction frame (7.393416ms)
+✔ a misplaced rendered owner fails even when the requested unit is seated (1.86624ms)
+✔ hidden, incomplete or detached source solids cannot satisfy fitting (1.713236ms)
+✔ closure stays separate from the prepared base stage (0.511361ms)
+✔ extension seating follows the actual aligned plunger through its permitted stroke (6.125007ms)
+✔ missing, detached, displaced or excessive-travel plunger rejects extension seating (7.583864ms)
+✔ prepared sleeve surrounds the nominal tactile plunger; stem bears on its top (184.703665ms)
+✔ upload requires complete power/data and aborts instead of resuming on path loss (2.696529ms)
+✔ host movement uses hat directions, stays bounded and neutral stops (1.156225ms)
+✔ A collects only near a target on a fresh edge; B returns home (0.402325ms)
+✔ observed switch path drives the sketch only after qualification (6.632455ms)
+✔ power and program loss release immediately and reboot behind neutral guard (1.604125ms)
+✔ host loss releases even while powered; held reconnect cannot replay movement (0.570609ms)
+✔ missing return tie cannot synthesize a grounded input (1.002056ms)
+✔ the return chain precedes six input leads and each physical end appears once (3.091901ms)
+✔ both connector families require a physically seated housing in the construction frame (4.738827ms)
+✔ hidden, clipped and shifted grip solids fail housing admission (0.834243ms)
+ℹ tests 17
+ℹ suites 0
+ℹ pass 17
+ℹ fail 0
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 1407.700319

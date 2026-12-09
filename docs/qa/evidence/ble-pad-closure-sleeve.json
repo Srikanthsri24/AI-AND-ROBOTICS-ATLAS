@@ -1,0 +1,29 @@
+{
+  "scope": "Seeded nineteen-part base and24seatedwireends;11naturalclosureplacementsperwidth after hollowextensionrefinement. Moving/seatedlabels,wirefaultblockingandretention. Not clearance or powered runtime proof.",
+  "rows": [
+    {
+      "width": 1300,
+      "seededMechanicalBase": true,
+      "seededWireEnds": 24,
+      "movingAndSeatedLabels": true,
+      "retainedGeometry": true,
+      "completeLeads": 12,
+      "closurePlacements": 11,
+      "closureMovingAndSeatedLabels": true,
+      "wireFaultBlocksClosure": true,
+      "errors": []
+    },
+    {
+      "width": 390,
+      "seededMechanicalBase": true,
+      "seededWireEnds": 24,
+      "movingAndSeatedLabels": true,
+      "retainedGeometry": true,
+      "completeLeads": 12,
+      "closurePlacements": 11,
+      "closureMovingAndSeatedLabels": true,
+      "wireFaultBlocksClosure": true,
+      "errors": []
+    }
+  ]
+}

@@ -1,0 +1,47 @@
+{
+  "scope": "Seeded complete mechanical/wire assembly, then actual USB fitting, upload and six-switch host exercise in the retained assembly scene. Not natural mechanical-to-program transition, all-parts pointer, clearance, radio or physical flashing proof.",
+  "rows": [
+    {
+      "width": 1300,
+      "seededAssembledKit": true,
+      "naturalUsbFittings": 2,
+      "interruptedUploadRejected": true,
+      "successfulUpload": true,
+      "actualSwitchDirections": [
+        "Up",
+        "Down",
+        "Left",
+        "Right"
+      ],
+      "pressPreservesObservedClosure": true,
+      "aCollects": true,
+      "bReturns": true,
+      "powerLossNeutralizes": true,
+      "flashPersists": true,
+      "localSketchReadableAndDownloadable": true,
+      "retainedGeometry": true,
+      "errors": []
+    },
+    {
+      "width": 390,
+      "seededAssembledKit": true,
+      "naturalUsbFittings": 2,
+      "interruptedUploadRejected": true,
+      "successfulUpload": true,
+      "actualSwitchDirections": [
+        "Up",
+        "Down",
+        "Left",
+        "Right"
+      ],
+      "pressPreservesObservedClosure": true,
+      "aCollects": true,
+      "bReturns": true,
+      "powerLossNeutralizes": true,
+      "flashPersists": true,
+      "localSketchReadableAndDownloadable": true,
+      "retainedGeometry": true,
+      "errors": []
+    }
+  ]
+}
