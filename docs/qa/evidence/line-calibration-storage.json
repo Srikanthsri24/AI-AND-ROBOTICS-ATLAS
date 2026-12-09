@@ -1,0 +1,27 @@
+{
+  "scope": "Actual optical W/B capture persists across reload; no automatic drive/power; explicit clearing removes saved calibration.",
+  "rows": [
+    {
+      "width": 390,
+      "restored": {
+        "eeprom": {
+          "signature": 20812,
+          "white": [
+            180,
+            170,
+            190
+          ],
+          "black": [
+            860,
+            850,
+            870
+          ]
+        },
+        "running": false,
+        "hasWhite": false
+      },
+      "cleared": true,
+      "errors": []
+    }
+  ]
+}

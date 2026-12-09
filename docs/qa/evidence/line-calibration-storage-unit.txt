@@ -1,0 +1,11 @@
+✔ completed references survive a new controller boot without resuming driving or unsaved W (4.188588ms)
+✔ malformed, stale, incomplete and low-contrast values do not admit saved calibration (0.632316ms)
+✔ denied or unavailable storage leaves the in-memory workflow usable (0.497058ms)
+ℹ tests 3
+ℹ suites 0
+ℹ pass 3
+ℹ fail 0
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 850.693195

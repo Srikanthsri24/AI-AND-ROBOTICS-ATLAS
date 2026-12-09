@@ -1,0 +1,2 @@
+Actual W/B saved, reload stopped with power off, clear/reload PASS 390
+Line calibration storage browser closed
