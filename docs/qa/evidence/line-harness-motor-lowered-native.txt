@@ -1,0 +1,7 @@
+Lowered wire clearance 0 0 {"scope":"Six lowered motor/AA jackets against all retained hardware/ends and all other jackets, at the sampled fitting state; not a continuous clearance proof.","wires":23,"hardwareMeshes":2029,"candidatePairs":1169,"hits":[]}
+Lowered wire clearance 0 6 {"scope":"Six lowered motor/AA jackets against all retained hardware/ends and all other jackets, at the sampled fitting state; not a continuous clearance proof.","wires":23,"hardwareMeshes":2029,"candidatePairs":1165,"hits":[]}
+Lowered wire clearance 0 12 {"scope":"Six lowered motor/AA jackets against all retained hardware/ends and all other jackets, at the sampled fitting state; not a continuous clearance proof.","wires":23,"hardwareMeshes":2029,"candidatePairs":1155,"hits":[]}
+Lowered wire clearance 16 0 {"scope":"Six lowered motor/AA jackets against all retained hardware/ends and all other jackets, at the sampled fitting state; not a continuous clearance proof.","wires":23,"hardwareMeshes":2029,"candidatePairs":1169,"hits":[]}
+Lowered wire clearance 16 6 {"scope":"Six lowered motor/AA jackets against all retained hardware/ends and all other jackets, at the sampled fitting state; not a continuous clearance proof.","wires":23,"hardwareMeshes":2029,"candidatePairs":1165,"hits":[]}
+Lowered wire clearance 16 12 {"scope":"Six lowered motor/AA jackets against all retained hardware/ends and all other jackets, at the sampled fitting state; not a continuous clearance proof.","wires":23,"hardwareMeshes":2029,"candidatePairs":1155,"hits":[]}
+Line lowered harness browser closed

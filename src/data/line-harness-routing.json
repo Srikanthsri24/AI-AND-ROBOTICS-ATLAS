@@ -1,5 +1,5 @@
 {
-  "description": "Authored jacket routes. Seventeen lower logic/sensor routes have sampled grouped fitting checks; full independent/continuous fitting and driving clearance remain release gates. See scoped QA reports.",
+  "description": "Authored lower logic/sensor and motor/AA routes with separate sampled grouped fitting checks. Combined independent/continuous fitting, final visual refinement and driving clearance remain release gates. See scoped QA reports.",
   "profiles": [
     {
       "level": 65,
@@ -87,32 +87,32 @@
       "side": 11
     },
     {
-      "level": 85,
+      "level": 75,
       "height": 41.75,
       "side": -14
     },
     {
-      "level": 85,
+      "level": 75,
       "height": 30,
       "side": -25
     },
     {
-      "level": 85,
+      "level": 75,
       "height": 65,
       "side": -35
     },
     {
-      "level": 85,
+      "level": 75,
       "height": 8,
       "side": 25
     },
     {
-      "level": 85,
+      "level": 75,
       "height": 48.75,
       "side": -11
     },
     {
-      "level": 85,
+      "level": 75,
       "height": 50.5,
       "side": 14
     }

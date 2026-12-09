@@ -1,0 +1,60 @@
+{
+  "scope": "Six motor/AA jackets at grouped0/6/12mm fitting states against all hardware and other jackets with USB0/16mm; sampled proof, independent/intermediate fitting remains open.",
+  "rows": [
+    {
+      "usb": 0,
+      "withdrawal": 0,
+      "scope": "Six lowered motor/AA jackets against all retained hardware/ends and all other jackets, at the sampled fitting state; not a continuous clearance proof.",
+      "wires": 23,
+      "hardwareMeshes": 2029,
+      "candidatePairs": 1169,
+      "hits": []
+    },
+    {
+      "usb": 0,
+      "withdrawal": 6,
+      "scope": "Six lowered motor/AA jackets against all retained hardware/ends and all other jackets, at the sampled fitting state; not a continuous clearance proof.",
+      "wires": 23,
+      "hardwareMeshes": 2029,
+      "candidatePairs": 1165,
+      "hits": []
+    },
+    {
+      "usb": 0,
+      "withdrawal": 12,
+      "scope": "Six lowered motor/AA jackets against all retained hardware/ends and all other jackets, at the sampled fitting state; not a continuous clearance proof.",
+      "wires": 23,
+      "hardwareMeshes": 2029,
+      "candidatePairs": 1155,
+      "hits": []
+    },
+    {
+      "usb": 16,
+      "withdrawal": 0,
+      "scope": "Six lowered motor/AA jackets against all retained hardware/ends and all other jackets, at the sampled fitting state; not a continuous clearance proof.",
+      "wires": 23,
+      "hardwareMeshes": 2029,
+      "candidatePairs": 1169,
+      "hits": []
+    },
+    {
+      "usb": 16,
+      "withdrawal": 6,
+      "scope": "Six lowered motor/AA jackets against all retained hardware/ends and all other jackets, at the sampled fitting state; not a continuous clearance proof.",
+      "wires": 23,
+      "hardwareMeshes": 2029,
+      "candidatePairs": 1165,
+      "hits": []
+    },
+    {
+      "usb": 16,
+      "withdrawal": 12,
+      "scope": "Six lowered motor/AA jackets against all retained hardware/ends and all other jackets, at the sampled fitting state; not a continuous clearance proof.",
+      "wires": 23,
+      "hardwareMeshes": 2029,
+      "candidatePairs": 1155,
+      "hits": []
+    }
+  ],
+  "errors": []
+}
