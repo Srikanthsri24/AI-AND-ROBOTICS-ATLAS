@@ -66,6 +66,9 @@ export function lineOpticalSurfaceAdc(sites:readonly{x:number;z:number;faceY:num
  if(sites.length!==3)throw new RangeError('Three actual optical sites required');
  finite(heading,...sites.flatMap(p=>[p.x,p.z,p.faceY]),...surfaces.map(p=>p.height));
  const top=(x:number,z:number)=>surfaces.filter(s=>linePointOnTape(x,z,[s.band])).sort((a,b)=>b.height-a.height)[0];
+ return lineSampleSurfaceAdc(sites,top,heading,emitters);
+}
+function lineSampleSurfaceAdc(sites:readonly{x:number;z:number;faceY:number}[],top:(x:number,z:number)=>LineOpticalSurface|undefined,heading:number,emitters:boolean):LineChannels|null{
  const sin=Math.sin(heading),cos=Math.cos(heading),out:number[]=[];
  for(const[i,site]of sites.entries()){
   const centre=top(site.x,site.z);if(!centre||centre.height>site.faceY)return null;
@@ -80,3 +83,7 @@ export function lineOpticalSurfaceAdc(sites:readonly{x:number;z:number;faceY:num
  }
  return out as LineChannels;
 }
+
+/** Static field index derived from observed polygons, rebuilt after a real
+ * course edit. Sampling never walks every segment at every ADC conversion. */
+export function lineIndexedOpticalField(surfaces:readonly LineOpticalSurface[]){const buckets=new Map<number,LineOpticalSurface[]>();for(const s of surfaces){const low=Math.floor(Math.min(...s.band.corners.map(p=>p[1]))/40),high=Math.floor(Math.max(...s.band.corners.map(p=>p[1]))/40);if(!Number.isFinite(low)||!Number.isFinite(high)||high-low>10000)throw new RangeError('Invalid optical field span');for(let k=low;k<=high;k++){if(!buckets.has(k))buckets.set(k,[]);buckets.get(k)!.push(s);}}return(sites:readonly{x:number;z:number;faceY:number}[],heading=0)=>{if(sites.length!==3||sites.some(s=>![s.x,s.z,s.faceY].every(Number.isFinite))||!Number.isFinite(heading))return null;const top=(x:number,z:number)=>{let best:LineOpticalSurface|undefined;for(const s of buckets.get(Math.floor(z/40))??[])if((!best||s.height>best.height)&&linePointOnTape(x,z,[s.band]))best=s;return best;};return lineSampleSurfaceAdc(sites,top,heading,true);};}

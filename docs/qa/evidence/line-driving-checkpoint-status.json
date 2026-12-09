@@ -1,0 +1,10 @@
+{
+  "sourceSha256": "d1cc5e33f391e0723517b36b98a37bb5bdb67a0d7263fb21063fe4a9a4c41cc4",
+  "focusedTests": {
+    "passed": 98,
+    "failed": 0
+  },
+  "typescript": "passed",
+  "nativeBrowserClosure": "explicit in all four driving run logs",
+  "status": "private/unregistered; final release gates remain open"
+}

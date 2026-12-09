@@ -1,0 +1,8 @@
+Actual calibration EEPROM boots drive model
+Actual drive reached curve {
+  x: 37.714189221112996,
+  z: 454.7801029741978,
+  heading: 0.2271824762920598
+}
+Actual STBY unplug retains drive; restore disables it
+Line driving browser closed

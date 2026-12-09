@@ -1,0 +1,55 @@
+{
+  "scope": "Final composite-body framing fix, real calibrated moving body with an actual MCU-part label, both viewport widths. Core curve/Stop/gap proofs precede this camera/default-selection-only change.",
+  "rows": [
+    {
+      "width": 1300,
+      "view": {
+        "selected": "room-uno-element-ZU4",
+        "focus": "lf-line-rover-body",
+        "offset": [
+          168.8473281293605,
+          126.63549609702038,
+          -211.0591601617007
+        ],
+        "anchor": true,
+        "anchorNdc": [
+          -0.40804510702156993,
+          -0.08814217068564247,
+          0.9994512603941915
+        ],
+        "pose": {
+          "x": 4.272449981843307,
+          "z": 336.7740216530639,
+          "heading": 0.16075300578805565
+        },
+        "sourcePowered": true
+      },
+      "errors": []
+    },
+    {
+      "width": 390,
+      "view": {
+        "selected": "room-uno-element-ZU4",
+        "focus": "lf-line-rover-body",
+        "offset": [
+          264.47991338632806,
+          198.35993503974618,
+          -330.5998917329102
+        ],
+        "anchor": true,
+        "anchorNdc": [
+          -0.3990226915085586,
+          -0.09350883366619808,
+          0.9996810711438628
+        ],
+        "pose": {
+          "x": 4.272449981843307,
+          "z": 336.7740216530639,
+          "heading": 0.16075300578805565
+        },
+        "sourcePowered": true
+      },
+      "errors": []
+    }
+  ]
+}
