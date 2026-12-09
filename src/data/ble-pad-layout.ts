@@ -11,7 +11,7 @@ export const blePadControls=[
 export const blePadBoardAt:BlePadPoint=[55,18,-82];
 export const blePadPosts=[[-142,-112],[142,-112],[-142,112],[142,112]]as const;
 export const blePadBoardParts=[
- ['esp-pcb','ESP32-DevKitC V4 carrier','The source-layout 38-contact carrier holds the WROOM module, USB bridge and regulator. This board has no mounting holes; insulating side supports retain it without drilling the PCB.'],
+ ['esp-pcb','ESP32-DevKitC V4 carrier','The source-layout 38-contact carrier holds the WROOM module, USB bridge and regulator. This board has no mounting holes; insulating ledges and outside fences locate it without drilling the PCB. Keep the teaching fixture flat.'],
  ['esp-module','ESP32-WROOM-32E radio module','The original ESP32 runs the six-button BLE HID sketch. It reads six pulled-up GPIO inputs and sends a hat direction plus two action bits to the connected host.'],
  ['esp-antenna','Printed Bluetooth antenna','Keep this end of the module clear of metal and covering materials. The faceplate opening leaves the antenna area exposed. The browser preview does not transmit radio packets.'],
  ['esp-j2','J2 · input and power header','The six control wires use GPIO25,26,27,32,33 and14 on this nineteen-contact row. Each wire has its own pin; the supply pins are left unused.'],
@@ -32,7 +32,7 @@ export const blePadParts=new Map([
  p('bp-base','Tabletop controller base','An authored 300 × 240 mm insulating base holds the oversized teaching layout. The D-pad is on the left and action switches are on the right; it is a tabletop prototype, not a compact commercial controller.'),
  p('bp-faceplate','Labelled controller faceplate','The bored insulating faceplate rests on four corner posts. Six clearance holes let the extended caps travel; a separate opening leaves the ESP32, antenna and USB area accessible.'),
  ...blePadPosts.flatMap((_,i)=>[p('bp-post-'+i,'Faceplate support '+(i+1),'The insulating corner support keeps the faceplate clear of the switches, board contacts and low-level wiring.'),p('bp-screw-'+i,'Faceplate retainer '+(i+1),'The nominal retainer passes through the real faceplate bore into its support. Fine threads and tightening torque are not simulated.')]),
- ...[0,1].map(i=>p('bp-board-support-'+i,'ESP32 insulating edge support '+(i+1),'Supports the PCB edge while leaving the downward header pins clear of the base. The source PCB has no screw holes.')),
+ ...[0,1].map(i=>p('bp-board-support-'+i,'ESP32 insulating edge support '+(i+1),'A lower ledge supports the PCB edge; its outside fence locates the edge with nominal clearance for the header housing. It has no overhanging clip. Keep the teaching fixture flat; no adhesive strength or handling retention is certified.')),
  ...blePadControls.flatMap(control=>{const prefix='bp-'+control.id+'/';return[
  p('bp-hat-'+control.id,control.key+' extended cap',`This nominal printed cap and stem meet the tactile plunger. A press travels 0.4 mm through the faceplate clearance hole, without electrically joining the cap to a GPIO.`),
  p(prefix+'lf-bb-base',control.key+' mini-board base','The bottom insulator supports 34 separate five-hole contact ties. It has no long power rail.'),

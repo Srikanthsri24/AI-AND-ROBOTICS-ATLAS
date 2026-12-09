@@ -1,0 +1,55 @@
+{
+  "scope": "Ten sampled vertical board-insertion poses against actual carrier solids, headers and metals. Shared-face ledge support is not penetration. Not a continuous insertion/force or whole-chassis certificate.",
+  "samples": [
+    {
+      "lift": 0,
+      "candidates": 2,
+      "hits": []
+    },
+    {
+      "lift": 0.2,
+      "candidates": 0,
+      "hits": []
+    },
+    {
+      "lift": 0.8,
+      "candidates": 0,
+      "hits": []
+    },
+    {
+      "lift": 1.6,
+      "candidates": 0,
+      "hits": []
+    },
+    {
+      "lift": 2.4,
+      "candidates": 0,
+      "hits": []
+    },
+    {
+      "lift": 5,
+      "candidates": 0,
+      "hits": []
+    },
+    {
+      "lift": 10,
+      "candidates": 0,
+      "hits": []
+    },
+    {
+      "lift": 20,
+      "candidates": 0,
+      "hits": []
+    },
+    {
+      "lift": 40,
+      "candidates": 0,
+      "hits": []
+    },
+    {
+      "lift": 80,
+      "candidates": 0,
+      "hits": []
+    }
+  ]
+}

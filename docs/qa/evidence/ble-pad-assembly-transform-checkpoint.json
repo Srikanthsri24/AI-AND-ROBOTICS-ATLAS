@@ -1,0 +1,307 @@
+{
+  "scope": "First19mechanical placements atdesktop/phone: retained source hardware, paused fitting, observed actual transforms/visible owner gating, seated first-surface labels and raised closure. Not wiring, final closure, all parts pointer, force/torque or continuous collision evidence.",
+  "rows": [
+    {
+      "width": 1300,
+      "steps": [
+        "support-0",
+        "support-1",
+        "board",
+        "mini-up",
+        "mini-down",
+        "mini-left",
+        "mini-right",
+        "mini-a",
+        "mini-b",
+        "switch-up",
+        "switch-down",
+        "switch-left",
+        "switch-right",
+        "switch-a",
+        "switch-b",
+        "post-0",
+        "post-1",
+        "post-2",
+        "post-3"
+      ],
+      "pauseResume": true,
+      "hiddenPartRejected": true,
+      "retainedNonTextGeometry": true,
+      "closureStillRaised": [
+        {
+          "id": "hat-up",
+          "present": true,
+          "actual": [
+            -65,
+            95,
+            -42
+          ],
+          "error": 95,
+          "seated": false
+        },
+        {
+          "id": "hat-down",
+          "present": true,
+          "actual": [
+            -65,
+            95,
+            42
+          ],
+          "error": 95,
+          "seated": false
+        },
+        {
+          "id": "hat-left",
+          "present": true,
+          "actual": [
+            -117,
+            95,
+            0
+          ],
+          "error": 95,
+          "seated": false
+        },
+        {
+          "id": "hat-right",
+          "present": true,
+          "actual": [
+            -13,
+            95,
+            0
+          ],
+          "error": 95,
+          "seated": false
+        },
+        {
+          "id": "hat-a",
+          "present": true,
+          "actual": [
+            65,
+            95,
+            -21
+          ],
+          "error": 95,
+          "seated": false
+        },
+        {
+          "id": "hat-b",
+          "present": true,
+          "actual": [
+            117,
+            95,
+            21
+          ],
+          "error": 95,
+          "seated": false
+        },
+        {
+          "id": "faceplate",
+          "present": true,
+          "actual": [
+            0,
+            150,
+            0
+          ],
+          "error": 150,
+          "seated": false
+        },
+        {
+          "id": "screw-0",
+          "present": true,
+          "actual": [
+            0,
+            190,
+            0
+          ],
+          "error": 190,
+          "seated": false
+        },
+        {
+          "id": "screw-1",
+          "present": true,
+          "actual": [
+            0,
+            190,
+            0
+          ],
+          "error": 190,
+          "seated": false
+        },
+        {
+          "id": "screw-2",
+          "present": true,
+          "actual": [
+            0,
+            190,
+            0
+          ],
+          "error": 190,
+          "seated": false
+        },
+        {
+          "id": "screw-3",
+          "present": true,
+          "actual": [
+            0,
+            190,
+            0
+          ],
+          "error": 190,
+          "seated": false
+        }
+      ],
+      "errors": []
+    },
+    {
+      "width": 390,
+      "steps": [
+        "support-0",
+        "support-1",
+        "board",
+        "mini-up",
+        "mini-down",
+        "mini-left",
+        "mini-right",
+        "mini-a",
+        "mini-b",
+        "switch-up",
+        "switch-down",
+        "switch-left",
+        "switch-right",
+        "switch-a",
+        "switch-b",
+        "post-0",
+        "post-1",
+        "post-2",
+        "post-3"
+      ],
+      "pauseResume": true,
+      "hiddenPartRejected": true,
+      "retainedNonTextGeometry": true,
+      "closureStillRaised": [
+        {
+          "id": "hat-up",
+          "present": true,
+          "actual": [
+            -65,
+            95,
+            -42
+          ],
+          "error": 95,
+          "seated": false
+        },
+        {
+          "id": "hat-down",
+          "present": true,
+          "actual": [
+            -65,
+            95,
+            42
+          ],
+          "error": 95,
+          "seated": false
+        },
+        {
+          "id": "hat-left",
+          "present": true,
+          "actual": [
+            -117,
+            95,
+            0
+          ],
+          "error": 95,
+          "seated": false
+        },
+        {
+          "id": "hat-right",
+          "present": true,
+          "actual": [
+            -13,
+            95,
+            0
+          ],
+          "error": 95,
+          "seated": false
+        },
+        {
+          "id": "hat-a",
+          "present": true,
+          "actual": [
+            65,
+            95,
+            -21
+          ],
+          "error": 95,
+          "seated": false
+        },
+        {
+          "id": "hat-b",
+          "present": true,
+          "actual": [
+            117,
+            95,
+            21
+          ],
+          "error": 95,
+          "seated": false
+        },
+        {
+          "id": "faceplate",
+          "present": true,
+          "actual": [
+            0,
+            150,
+            0
+          ],
+          "error": 150,
+          "seated": false
+        },
+        {
+          "id": "screw-0",
+          "present": true,
+          "actual": [
+            0,
+            190,
+            0
+          ],
+          "error": 190,
+          "seated": false
+        },
+        {
+          "id": "screw-1",
+          "present": true,
+          "actual": [
+            0,
+            190,
+            0
+          ],
+          "error": 190,
+          "seated": false
+        },
+        {
+          "id": "screw-2",
+          "present": true,
+          "actual": [
+            0,
+            190,
+            0
+          ],
+          "error": 190,
+          "seated": false
+        },
+        {
+          "id": "screw-3",
+          "present": true,
+          "actual": [
+            0,
+            190,
+            0
+          ],
+          "error": 190,
+          "seated": false
+        }
+      ],
+      "errors": []
+    }
+  ]
+}

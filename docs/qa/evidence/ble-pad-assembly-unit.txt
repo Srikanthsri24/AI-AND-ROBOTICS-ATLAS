@@ -1,0 +1,12 @@
+✔ rendered seating remains valid in a transformed construction frame (9.600691ms)
+✔ a misplaced rendered owner fails even when the requested unit is seated (3.442316ms)
+✔ hidden, incomplete or detached source solids cannot satisfy fitting (2.908983ms)
+✔ closure stays separate from the prepared base stage (0.565834ms)
+ℹ tests 4
+ℹ suites 0
+ℹ pass 4
+ℹ fail 0
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 1139.542487

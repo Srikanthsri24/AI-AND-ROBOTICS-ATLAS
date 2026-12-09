@@ -1,0 +1,47 @@
+{
+  "scope": "Default assembled-mode regression after retained assembly wrappers/carrier changes: all24ends seated,4representative female/male signal/ground withdrawal cycles and6actual switch paths per width, missing-tie/broken-tube rejection and retained geometry. Other20end cycles retain earlier full harness proof. Not powered host or continuous clearance evidence.",
+  "rows": [
+    {
+      "width": 1300,
+      "endFittings": [
+        "gpio:25",
+        "up:C11",
+        "ground",
+        "up:H11"
+      ],
+      "actualSwitches": [
+        "Up",
+        "Down",
+        "Left",
+        "Right",
+        "A",
+        "B"
+      ],
+      "missingReturnTieRejected": true,
+      "brokenTubeRejected": true,
+      "retainedGeometry": true,
+      "errors": []
+    },
+    {
+      "width": 390,
+      "endFittings": [
+        "gpio:25",
+        "up:C11",
+        "ground",
+        "up:H11"
+      ],
+      "actualSwitches": [
+        "Up",
+        "Down",
+        "Left",
+        "Right",
+        "A",
+        "B"
+      ],
+      "missingReturnTieRejected": true,
+      "brokenTubeRejected": true,
+      "retainedGeometry": true,
+      "errors": []
+    }
+  ]
+}

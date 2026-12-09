@@ -1,0 +1,23 @@
+Actual wire end opens and restores continuity PASS 1300 gpio:25
+Actual wire end opens and restores continuity PASS 1300 up:C11
+Actual wire end opens and restores continuity PASS 1300 ground
+Actual wire end opens and restores continuity PASS 1300 up:H11
+Actual switch grounds only its input PASS 1300 Up
+Actual switch grounds only its input PASS 1300 Down
+Actual switch grounds only its input PASS 1300 Left
+Actual switch grounds only its input PASS 1300 Right
+Actual switch grounds only its input PASS 1300 A
+Actual switch grounds only its input PASS 1300 B
+Gamepad observed harness and switches PASS 1300
+Actual wire end opens and restores continuity PASS 390 gpio:25
+Actual wire end opens and restores continuity PASS 390 up:C11
+Actual wire end opens and restores continuity PASS 390 ground
+Actual wire end opens and restores continuity PASS 390 up:H11
+Actual switch grounds only its input PASS 390 Up
+Actual switch grounds only its input PASS 390 Down
+Actual switch grounds only its input PASS 390 Left
+Actual switch grounds only its input PASS 390 Right
+Actual switch grounds only its input PASS 390 A
+Actual switch grounds only its input PASS 390 B
+Gamepad observed harness and switches PASS 390
+BLE pad assembly default regression browser closed

@@ -1,0 +1,27 @@
+✔ rendered seating remains valid in a transformed construction frame (10.404209ms)
+✔ a misplaced rendered owner fails even when the requested unit is seated (1.646205ms)
+✔ hidden, incomplete or detached source solids cannot satisfy fitting (1.694844ms)
+✔ closure stays separate from the prepared base stage (0.469435ms)
+✔ all64 actual switch combinations produce independent ground paths (10.778296ms)
+✔ opening each daisy-chain link isolates only its downstream controls (1.511337ms)
+✔ a broken GPIO lead or an unfitted switch leg does not fabricate a press (5.9958ms)
+✔ a missing prepared return tie cannot bridge incoming and outgoing plugs (0.643871ms)
+✔ powered pull-ups are modeled only after supply and firmware are both valid (1.121358ms)
+✔ pin order and debounce are anchored to the supplied six-button sketch (17.332874ms)
+✔ initial connection sends neutral once; input changes qualify at20ms (2.45922ms)
+✔ held controls at connection block stale presses until every raw and stable key is released (1.217546ms)
+✔ all64 switch combinations map opposing axes, diagonals and two action bits independently (4.526775ms)
+✔ bounce restarts qualification and uint32 rollover preserves20ms timing (0.944927ms)
+✔ disconnect scans inputs without notifications; reconnect neutralizes before accepting new commands (1.827918ms)
+✔ observed switch path drives the sketch only after qualification (5.832911ms)
+✔ power and program loss release immediately and reboot behind neutral guard (3.628925ms)
+✔ host loss releases even while powered; held reconnect cannot replay movement (1.141618ms)
+✔ missing return tie cannot synthesize a grounded input (1.22022ms)
+ℹ tests 19
+ℹ suites 0
+ℹ pass 19
+ℹ fail 0
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 1671.27853

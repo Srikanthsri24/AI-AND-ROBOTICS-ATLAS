@@ -1,0 +1,9 @@
+Actual mechanical fitting PASS 1300 support-0
+Actual mechanical fitting PASS 1300 support-1
+Actual mechanical fitting PASS 1300 board
+Gamepad mechanical stage PASS 1300
+Actual mechanical fitting PASS 390 support-0
+Actual mechanical fitting PASS 390 support-1
+Actual mechanical fitting PASS 390 board
+Gamepad mechanical stage PASS 390
+BLE pad carrier fitting browser closed

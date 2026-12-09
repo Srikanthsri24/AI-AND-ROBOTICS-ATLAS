@@ -1,0 +1,2 @@
+{"scope":"Seated source ESP32 board, header bodies/metals and both actual carriers; shared-face support is not penetration. No continuous board insertion or whole-chassis certificate.","candidates":2,"hits":[]}
+BLE pad carrier browser closed

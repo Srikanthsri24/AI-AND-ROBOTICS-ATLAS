@@ -1,0 +1,3 @@
+import{useRef,type ReactNode}from'react';import{useFrame}from'@react-three/fiber';import type{Group}from'three';import type{BlePadAssemblyPoses}from'../data/ble-pad-assembly';
+/** One retained assembly unit: the existing source meshes remain its children. */
+export default function BlePadFit({id,poses,children}:{id:string;poses?:BlePadAssemblyPoses;children:ReactNode}){const root=useRef<Group>(null);useFrame(()=>{if(root.current)root.current.position.y=poses?.get(id)?.current??0;},-.35);return<group ref={root} name={'bp-fit-'+id} position={[0,poses?.get(id)?.current??0,0]}>{children}</group>;}

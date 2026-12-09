@@ -1,0 +1,198 @@
+{
+  "scope": "Seated source ESP32 board, header bodies/metals and both actual carriers; shared-face support is not penetration. No continuous board insertion or whole-chassis certificate.",
+  "candidates": 36,
+  "hits": [
+    {
+      "support": "bp-board-support-0",
+      "supportSolid": "BoxGeometry",
+      "boardPart": "esp-pin-J3-6",
+      "boardSolid": "ExtrudeGeometry"
+    },
+    {
+      "support": "bp-board-support-0",
+      "supportSolid": "BoxGeometry",
+      "boardPart": "esp-pin-J3-7",
+      "boardSolid": "RingGeometry"
+    },
+    {
+      "support": "bp-board-support-0",
+      "supportSolid": "BoxGeometry",
+      "boardPart": "esp-pin-J3-7",
+      "boardSolid": "ExtrudeGeometry"
+    },
+    {
+      "support": "bp-board-support-0",
+      "supportSolid": "BoxGeometry",
+      "boardPart": "esp-pin-J3-8",
+      "boardSolid": "RingGeometry"
+    },
+    {
+      "support": "bp-board-support-0",
+      "supportSolid": "BoxGeometry",
+      "boardPart": "esp-pin-J3-8",
+      "boardSolid": "ExtrudeGeometry"
+    },
+    {
+      "support": "bp-board-support-0",
+      "supportSolid": "BoxGeometry",
+      "boardPart": "esp-pin-J3-9",
+      "boardSolid": "RingGeometry"
+    },
+    {
+      "support": "bp-board-support-0",
+      "supportSolid": "BoxGeometry",
+      "boardPart": "esp-pin-J3-9",
+      "boardSolid": "ExtrudeGeometry"
+    },
+    {
+      "support": "bp-board-support-0",
+      "supportSolid": "BoxGeometry",
+      "boardPart": "esp-pin-J3-10",
+      "boardSolid": "RingGeometry"
+    },
+    {
+      "support": "bp-board-support-0",
+      "supportSolid": "BoxGeometry",
+      "boardPart": "esp-pin-J3-10",
+      "boardSolid": "ExtrudeGeometry"
+    },
+    {
+      "support": "bp-board-support-0",
+      "supportSolid": "BoxGeometry",
+      "boardPart": "esp-pin-J3-11",
+      "boardSolid": "RingGeometry"
+    },
+    {
+      "support": "bp-board-support-0",
+      "supportSolid": "BoxGeometry",
+      "boardPart": "esp-pin-J3-11",
+      "boardSolid": "ExtrudeGeometry"
+    },
+    {
+      "support": "bp-board-support-0",
+      "supportSolid": "BoxGeometry",
+      "boardPart": "esp-pin-J3-12",
+      "boardSolid": "RingGeometry"
+    },
+    {
+      "support": "bp-board-support-0",
+      "supportSolid": "BoxGeometry",
+      "boardPart": "esp-pin-J3-12",
+      "boardSolid": "ExtrudeGeometry"
+    },
+    {
+      "support": "bp-board-support-0",
+      "supportSolid": "BoxGeometry",
+      "boardPart": "esp-pin-J3-13",
+      "boardSolid": "RingGeometry"
+    },
+    {
+      "support": "bp-board-support-0",
+      "supportSolid": "BoxGeometry",
+      "boardPart": "esp-pin-J3-13",
+      "boardSolid": "ExtrudeGeometry"
+    },
+    {
+      "support": "bp-board-support-0",
+      "supportSolid": "BoxGeometry",
+      "boardPart": "esp-pin-J3-14",
+      "boardSolid": "ExtrudeGeometry"
+    },
+    {
+      "support": "bp-board-support-1",
+      "supportSolid": "BoxGeometry",
+      "boardPart": "esp-pin-J2-6",
+      "boardSolid": "ExtrudeGeometry"
+    },
+    {
+      "support": "bp-board-support-1",
+      "supportSolid": "BoxGeometry",
+      "boardPart": "esp-pin-J2-7",
+      "boardSolid": "RingGeometry"
+    },
+    {
+      "support": "bp-board-support-1",
+      "supportSolid": "BoxGeometry",
+      "boardPart": "esp-pin-J2-7",
+      "boardSolid": "ExtrudeGeometry"
+    },
+    {
+      "support": "bp-board-support-1",
+      "supportSolid": "BoxGeometry",
+      "boardPart": "esp-pin-J2-8",
+      "boardSolid": "RingGeometry"
+    },
+    {
+      "support": "bp-board-support-1",
+      "supportSolid": "BoxGeometry",
+      "boardPart": "esp-pin-J2-8",
+      "boardSolid": "ExtrudeGeometry"
+    },
+    {
+      "support": "bp-board-support-1",
+      "supportSolid": "BoxGeometry",
+      "boardPart": "esp-pin-J2-9",
+      "boardSolid": "RingGeometry"
+    },
+    {
+      "support": "bp-board-support-1",
+      "supportSolid": "BoxGeometry",
+      "boardPart": "esp-pin-J2-9",
+      "boardSolid": "ExtrudeGeometry"
+    },
+    {
+      "support": "bp-board-support-1",
+      "supportSolid": "BoxGeometry",
+      "boardPart": "esp-pin-J2-10",
+      "boardSolid": "RingGeometry"
+    },
+    {
+      "support": "bp-board-support-1",
+      "supportSolid": "BoxGeometry",
+      "boardPart": "esp-pin-J2-10",
+      "boardSolid": "ExtrudeGeometry"
+    },
+    {
+      "support": "bp-board-support-1",
+      "supportSolid": "BoxGeometry",
+      "boardPart": "esp-pin-J2-11",
+      "boardSolid": "RingGeometry"
+    },
+    {
+      "support": "bp-board-support-1",
+      "supportSolid": "BoxGeometry",
+      "boardPart": "esp-pin-J2-11",
+      "boardSolid": "ExtrudeGeometry"
+    },
+    {
+      "support": "bp-board-support-1",
+      "supportSolid": "BoxGeometry",
+      "boardPart": "esp-pin-J2-12",
+      "boardSolid": "RingGeometry"
+    },
+    {
+      "support": "bp-board-support-1",
+      "supportSolid": "BoxGeometry",
+      "boardPart": "esp-pin-J2-12",
+      "boardSolid": "ExtrudeGeometry"
+    },
+    {
+      "support": "bp-board-support-1",
+      "supportSolid": "BoxGeometry",
+      "boardPart": "esp-pin-J2-13",
+      "boardSolid": "RingGeometry"
+    },
+    {
+      "support": "bp-board-support-1",
+      "supportSolid": "BoxGeometry",
+      "boardPart": "esp-pin-J2-13",
+      "boardSolid": "ExtrudeGeometry"
+    },
+    {
+      "support": "bp-board-support-1",
+      "supportSolid": "BoxGeometry",
+      "boardPart": "esp-pin-J2-14",
+      "boardSolid": "ExtrudeGeometry"
+    }
+  ]
+}
