@@ -1,0 +1,21 @@
+{
+  "scope": "Seated actual jacket clearance with cover removed and restored. No moving-fit clearance claim.",
+  "rows": [
+    {
+      "scope": "Seated actual jacket triangles against visible hardware, connector ends and other jackets, cover status reported per row. No mating exemptions; shared-face contact is not penetration. This is one static pose, not a continuous fitting sweep.",
+      "wires": 12,
+      "hardwareMeshes": 1148,
+      "candidates": 1259,
+      "hits": [],
+      "cover": false
+    },
+    {
+      "scope": "Seated actual jacket triangles against visible hardware, connector ends and other jackets, cover status reported per row. No mating exemptions; shared-face contact is not penetration. This is one static pose, not a continuous fitting sweep.",
+      "wires": 12,
+      "hardwareMeshes": 1162,
+      "candidates": 1271,
+      "hits": [],
+      "cover": true
+    }
+  ]
+}

@@ -1,0 +1,9 @@
+import{useEffect,useMemo,useRef}from'react';
+import{useFrame,type ThreeEvent}from'@react-three/fiber';
+import{TubeGeometry}from'three';
+import Connector from'./LineHarnessConnector';
+import{rewriteCubeSatTube}from'./cubesat-tube-motion';
+import{blePadNodes,blePadEndId,blePadPort,blePadWireCurve,blePadWireLengths,blePadWires}from'../data/ble-pad-harness';
+type Props={selected:string;choose:(id:string,e?:ThreeEvent<MouseEvent>)=>void;motions:Map<string,{current:number}>;inspectMetal?:string};
+function Jacket({wire,selected,choose,motions}:Props&{wire:typeof blePadWires[number]}){const fit=()=>wire.nodes.map(n=>motions.get(n)!.current)as[number,number],geometry=useMemo(()=>new TubeGeometry(blePadWireCurve(wire.index,fit()),Math.max(240,Math.ceil(blePadWireLengths[wire.index]/.5)),wire.radius,10,false),[wire.id]),last=useRef(fit().join(':')),id='bp-wire-'+wire.id;useEffect(()=>()=>geometry.dispose(),[geometry]);useFrame(()=>{const f=fit(),key=f.join(':');if(key!==last.current){rewriteCubeSatTube(geometry,blePadWireCurve(wire.index,f));last.current=key;}},-.3);return<group name={id} userData={{partId:id,wireId:wire.id}} onClick={e=>{e.stopPropagation();choose(id,e);}}><mesh name={id+'-solid'} geometry={geometry} castShadow><meshStandardMaterial color={selected===id?'#bd95f4':wire.color} roughness={.55}/></mesh></group>;}
+export default function BlePadHarness(props:Props){return<group name="bp-twelve-lead-harness">{blePadNodes.map(node=><Connector key={node} id={blePadEndId(node)} {...{node}} selected={props.selected} choose={props.choose} color={blePadWires.find(w=>w.nodes.includes(node))!.color} motion={props.motions.get(node)} inspectContact={props.inspectMetal===blePadEndId(node)+'-metal'} resolvePort={blePadPort} femaleHalfGap={.3}/>)}{blePadWires.map(wire=><Jacket key={wire.id} {...props} {...{wire}}/>)}</group>;}

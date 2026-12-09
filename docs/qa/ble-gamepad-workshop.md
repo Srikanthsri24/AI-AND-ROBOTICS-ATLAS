@@ -20,8 +20,18 @@ A cap press and its underlying plunger travel together by nominal0.4mm and retur
 - All38 exported wiring coordinates agree within0.001mm with actual rendered header-metal tips, including50× scale and180-degree rotation. Evidence: `evidence/ble-pad-pin-geometry.json`. This is coordinate alignment, not continuity.
 - Screenshot review found a coplanar D-pad printing artifact. A depth-offset print surface resolves it; the final render is reviewed and the complete native check rerun. The physical switch/cap and board geometry are unchanged by this rendering correction.
 
+## Observed harness checkpoint
+
+The additional private preview is `/scripts/fixtures/ble-pad-wiring.html`. It adds12 distinct prepared leads and24 separate removable ends, with60 described hardware owners (367 total). Six GPIO leads use separate C11 holes; a ground daisy chain uses separate H11/I11 holes on the actual return ties. Male pins meet actual fork instances and female leaves meet actual source-board pins. Continuity also requires the drawn jacket, crimp chain, prepared tie and switch legs; requested fitting values alone do not admit a connection.
+
+Desktop1300px and phone390px each pass all24 independent withdrawal/reseat cycles and six actual switch hold/release paths:48 fitting cycles and12 switch checks overall. Removing a return spine or breaking a rendered tube rejects the path. Mesh geometries retain their identity throughout; stable extrusion settings corrected seven previously recreated geometries. No browser errors or horizontal overflow; browser explicitly closed, exit0. Evidence: `evidence/ble-pad-wiring.json` and opened/covered screenshots. This is unpowered continuity, not running GPIO firmware.
+
+Final seated actual-triangle clearance checks cover both removed and restored faceplate:12 jackets against1148/1162 visible hardware meshes,1259/1271 candidate pairs and zero penetrating pairs. These are two static states, not a continuous or asymmetric fitting-clearance certificate. Cable routes use assigned lanes and prepared service loops. Independent integration verifies nominal authored curve lengths across endpoint fitting combinations; it does not certify manufactured cables or bend forces. The earlier rejected-route report is preserved as historical evidence.
+
+Final TypeScript and42 focused BLE, ESP32-car and line-harness regression tests pass. Moving connector/cap clearance and assembly order remain open; fitting should be established before extended caps and the cover in the guided sequence.
+
 ## Remaining work
 
-Add the project-specific harness with separate plugs in tied holes, six GPIO leads and a real common-ground daisy chain. Fit actual connector ends and admit observed switch/wire contacts to the controller. Add the Micro-B supply/upload path, mechanical and wiring assembly animations, appropriate part/connection callouts, a clearly identified simulated host/game and reset/reconnect behavior. Align the published five-stage guide, component imagery and selected3Dviews with this exact kit before sixth-stage release.
+Add the Micro-B supply/upload path, observed powered input admission, mechanical and wiring assembly animations, appropriate connection callouts, a clearly identified simulated host/game and reset/reconnect behavior. Align the published five-stage guide, kit/BOM, component imagery and selected3Dviews with this exact kit before sixth-stage release.
 
-No wire harness, admitted electrical readings, USB source, physical pairing, guided assembly or working host game is claimed by this checkpoint. Fine threads, tightening force, radio physics and manufacturer dynamics are not simulated. The original150+61 goal remains active; registry stays115/150.
+No USB source, physical pairing, guided assembly or working host game is claimed by this checkpoint. Fine threads, tightening force, radio physics and manufacturer dynamics are not simulated. The original150+61 goal remains active; registry stays115/150 (35Phase1 +61Phase2 pending).

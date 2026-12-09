@@ -1,0 +1,87 @@
+{
+  "scope": "Unpowered private gamepad harness:24independent end withdrawal/reseat cycles,6individual actual switch paths, missing-return-tie and broken-tube rejection, geometry retention, both widths. Not a powered controller, collision-clearance or assembly-animation certificate.",
+  "rows": [
+    {
+      "width": 1300,
+      "endFittings": [
+        "gpio:25",
+        "up:C11",
+        "gpio:26",
+        "down:C11",
+        "gpio:27",
+        "left:C11",
+        "gpio:32",
+        "right:C11",
+        "gpio:33",
+        "a:C11",
+        "gpio:14",
+        "b:C11",
+        "ground",
+        "up:H11",
+        "up:I11",
+        "left:H11",
+        "left:I11",
+        "down:H11",
+        "down:I11",
+        "right:H11",
+        "right:I11",
+        "a:H11",
+        "a:I11",
+        "b:H11"
+      ],
+      "actualSwitches": [
+        "Up",
+        "Down",
+        "Left",
+        "Right",
+        "A",
+        "B"
+      ],
+      "missingReturnTieRejected": true,
+      "brokenTubeRejected": true,
+      "retainedGeometry": true,
+      "errors": []
+    },
+    {
+      "width": 390,
+      "endFittings": [
+        "gpio:25",
+        "up:C11",
+        "gpio:26",
+        "down:C11",
+        "gpio:27",
+        "left:C11",
+        "gpio:32",
+        "right:C11",
+        "gpio:33",
+        "a:C11",
+        "gpio:14",
+        "b:C11",
+        "ground",
+        "up:H11",
+        "up:I11",
+        "left:H11",
+        "left:I11",
+        "down:H11",
+        "down:I11",
+        "right:H11",
+        "right:I11",
+        "a:H11",
+        "a:I11",
+        "b:H11"
+      ],
+      "actualSwitches": [
+        "Up",
+        "Down",
+        "Left",
+        "Right",
+        "A",
+        "B"
+      ],
+      "missingReturnTieRejected": true,
+      "brokenTubeRejected": true,
+      "retainedGeometry": true,
+      "errors": []
+    }
+  ]
+}

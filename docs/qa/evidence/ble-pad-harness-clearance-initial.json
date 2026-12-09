@@ -1,0 +1,148 @@
+{
+  "scope": "Seated actual jacket triangles against visible hardware, connector ends and other jackets, cover removed. No mating exemptions; shared-face contact is not penetration. This is one pose, not moving-fit/cover clearance.",
+  "wires": 12,
+  "hardwareMeshes": 1148,
+  "candidates": 959,
+  "hits": [
+    {
+      "wire": "bp-wire-signal-up",
+      "target": "bp-end-1-grip",
+      "targetSolid": "bp-end-1-grip-boot"
+    },
+    {
+      "wire": "bp-wire-signal-up",
+      "target": "bp-wire-signal-right",
+      "targetSolid": "bp-wire-signal-right-solid"
+    },
+    {
+      "wire": "bp-wire-signal-up",
+      "target": "bp-wire-signal-a",
+      "targetSolid": "bp-wire-signal-a-solid"
+    },
+    {
+      "wire": "bp-wire-signal-down",
+      "target": "bp-end-3-grip",
+      "targetSolid": "bp-end-3-grip-boot"
+    },
+    {
+      "wire": "bp-wire-signal-down",
+      "target": "bp-wire-signal-left",
+      "targetSolid": "bp-wire-signal-left-solid"
+    },
+    {
+      "wire": "bp-wire-signal-down",
+      "target": "bp-wire-signal-a",
+      "targetSolid": "bp-wire-signal-a-solid"
+    },
+    {
+      "wire": "bp-wire-signal-down",
+      "target": "bp-wire-ground-a",
+      "targetSolid": "bp-wire-ground-a-solid"
+    },
+    {
+      "wire": "bp-wire-signal-left",
+      "target": "bp-end-5-grip",
+      "targetSolid": "bp-end-5-grip-boot"
+    },
+    {
+      "wire": "bp-wire-signal-left",
+      "target": "bp-wire-signal-right",
+      "targetSolid": "bp-wire-signal-right-solid"
+    },
+    {
+      "wire": "bp-wire-signal-left",
+      "target": "bp-wire-signal-a",
+      "targetSolid": "bp-wire-signal-a-solid"
+    },
+    {
+      "wire": "bp-wire-signal-right",
+      "target": "bp-end-7-grip",
+      "targetSolid": "bp-end-7-grip-boot"
+    },
+    {
+      "wire": "bp-wire-signal-a",
+      "target": "bp-end-9-grip",
+      "targetSolid": "bp-end-9-grip-boot"
+    },
+    {
+      "wire": "bp-wire-signal-b",
+      "target": "bp-end-11-grip",
+      "targetSolid": "bp-end-11-grip-boot"
+    },
+    {
+      "wire": "bp-wire-ground-up",
+      "target": "bp-end-13-grip",
+      "targetSolid": "bp-end-13-grip-boot"
+    },
+    {
+      "wire": "bp-wire-ground-left",
+      "target": "bp-end-14-grip",
+      "targetSolid": "bp-end-14-grip-boot"
+    },
+    {
+      "wire": "bp-wire-ground-left",
+      "target": "bp-end-15-grip",
+      "targetSolid": "bp-end-15-grip-boot"
+    },
+    {
+      "wire": "bp-wire-ground-down",
+      "target": "bp-end-16-grip",
+      "targetSolid": "bp-end-16-grip-boot"
+    },
+    {
+      "wire": "bp-wire-ground-down",
+      "target": "bp-end-17-grip",
+      "targetSolid": "bp-end-17-grip-boot"
+    },
+    {
+      "wire": "bp-wire-ground-down",
+      "target": "bp-wire-ground-right",
+      "targetSolid": "bp-wire-ground-right-solid"
+    },
+    {
+      "wire": "bp-wire-ground-right",
+      "target": "bp-hat-down",
+      "targetSolid": ""
+    },
+    {
+      "wire": "bp-wire-ground-right",
+      "target": "bp-end-17-metal",
+      "targetSolid": ""
+    },
+    {
+      "wire": "bp-wire-ground-right",
+      "target": "bp-end-17-grip",
+      "targetSolid": "bp-end-17-grip-boot"
+    },
+    {
+      "wire": "bp-wire-ground-right",
+      "target": "bp-end-18-grip",
+      "targetSolid": "bp-end-18-grip-boot"
+    },
+    {
+      "wire": "bp-wire-ground-right",
+      "target": "bp-end-19-grip",
+      "targetSolid": "bp-end-19-grip-boot"
+    },
+    {
+      "wire": "bp-wire-ground-a",
+      "target": "bp-end-20-grip",
+      "targetSolid": "bp-end-20-grip-boot"
+    },
+    {
+      "wire": "bp-wire-ground-a",
+      "target": "bp-end-21-grip",
+      "targetSolid": "bp-end-21-grip-boot"
+    },
+    {
+      "wire": "bp-wire-ground-b",
+      "target": "bp-end-22-grip",
+      "targetSolid": "bp-end-22-grip-boot"
+    },
+    {
+      "wire": "bp-wire-ground-b",
+      "target": "bp-end-23-grip",
+      "targetSolid": "bp-end-23-grip-boot"
+    }
+  ]
+}
