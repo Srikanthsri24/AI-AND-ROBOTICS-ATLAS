@@ -1,0 +1,1296 @@
+[
+  {
+    "width": 1300,
+    "owners": 444,
+    "actions": [
+      {
+        "step": 1,
+        "node": "uno:5V",
+        "progress": 0.423076923076923,
+        "selected": "lf-contact-end-0-grip",
+        "visible": true,
+        "owner": "lf-contact-end-0-grip",
+        "expected": "lf-contact-end-0-grip",
+        "inFrame": true,
+        "withdrawal": 7.373691397360037,
+        "finish": {
+          "withdrawal": 0,
+          "visible": true,
+          "selected": "lf-contact-end-0-grip"
+        }
+      },
+      {
+        "step": 2,
+        "node": "bb:1:A",
+        "progress": 0.34615384615384615,
+        "selected": "lf-contact-end-1-grip",
+        "visible": true,
+        "owner": "lf-contact-end-1-grip",
+        "expected": "lf-contact-end-1-grip",
+        "inFrame": true,
+        "withdrawal": 8.681838871187985,
+        "finish": {
+          "withdrawal": 0,
+          "visible": true,
+          "selected": "lf-contact-end-1-grip"
+        }
+      },
+      {
+        "step": 3,
+        "node": "bb:1:B",
+        "progress": 0.34615384615384615,
+        "selected": "lf-contact-end-2-grip",
+        "visible": true,
+        "owner": "lf-contact-end-2-grip",
+        "expected": "lf-contact-end-2-grip",
+        "inFrame": true,
+        "withdrawal": 8.681838871187985,
+        "finish": {
+          "withdrawal": 0,
+          "visible": true,
+          "selected": "lf-contact-end-2-grip"
+        }
+      },
+      {
+        "step": 4,
+        "node": "sensor:VCC",
+        "progress": 0.34615384615384615,
+        "selected": "lf-contact-end-3-grip",
+        "visible": true,
+        "owner": "lf-contact-end-3-grip",
+        "expected": "lf-contact-end-3-grip",
+        "inFrame": true,
+        "withdrawal": 8.681838871187985,
+        "finish": {
+          "withdrawal": 0,
+          "visible": true,
+          "selected": "lf-contact-end-3-grip"
+        }
+      },
+      {
+        "step": 5,
+        "node": "bb:1:C",
+        "progress": 0.34615384615384615,
+        "selected": "lf-contact-end-4-grip",
+        "visible": true,
+        "owner": "lf-contact-end-4-grip",
+        "expected": "lf-contact-end-4-grip",
+        "inFrame": true,
+        "withdrawal": 8.681838871187985,
+        "finish": {
+          "withdrawal": 0,
+          "visible": true,
+          "selected": "lf-contact-end-4-grip"
+        }
+      },
+      {
+        "step": 6,
+        "node": "driver:VCC",
+        "progress": 0.34615384615384615,
+        "selected": "lf-contact-end-5-grip",
+        "visible": true,
+        "owner": "lf-contact-end-5-grip",
+        "expected": "lf-contact-end-5-grip",
+        "inFrame": true,
+        "withdrawal": 8.681838871187985,
+        "finish": {
+          "withdrawal": 0,
+          "visible": true,
+          "selected": "lf-contact-end-5-grip"
+        }
+      },
+      {
+        "step": 7,
+        "node": "uno:GND-P1",
+        "progress": 0.3846153846153846,
+        "selected": "lf-contact-end-6-grip",
+        "visible": true,
+        "owner": "lf-contact-end-6-grip",
+        "expected": "lf-contact-end-6-grip",
+        "inFrame": true,
+        "withdrawal": 8.040054619936278,
+        "finish": {
+          "withdrawal": 0,
+          "visible": true,
+          "selected": "lf-contact-end-6-grip"
+        }
+      },
+      {
+        "step": 8,
+        "node": "sensor:GND",
+        "progress": 0.2790384615384615,
+        "selected": "lf-contact-end-7-grip",
+        "visible": true,
+        "owner": "lf-contact-end-7-grip",
+        "expected": "lf-contact-end-7-grip",
+        "inFrame": true,
+        "withdrawal": 9.718390256770597,
+        "finish": {
+          "withdrawal": 0,
+          "visible": true,
+          "selected": "lf-contact-end-7-grip"
+        }
+      },
+      {
+        "step": 9,
+        "node": "sensor:OUT1",
+        "progress": 0.34615384615384615,
+        "selected": "lf-contact-end-8-grip",
+        "visible": true,
+        "owner": "lf-contact-end-8-grip",
+        "expected": "lf-contact-end-8-grip",
+        "inFrame": true,
+        "withdrawal": 8.681838871187985,
+        "finish": {
+          "withdrawal": 0,
+          "visible": true,
+          "selected": "lf-contact-end-8-grip"
+        }
+      },
+      {
+        "step": 10,
+        "node": "uno:A0",
+        "progress": 0.34615384615384615,
+        "selected": "lf-contact-end-9-grip",
+        "visible": true,
+        "owner": "lf-contact-end-9-grip",
+        "expected": "lf-contact-end-9-grip",
+        "inFrame": true,
+        "withdrawal": 8.681838871187985,
+        "finish": {
+          "withdrawal": 0,
+          "visible": true,
+          "selected": "lf-contact-end-9-grip"
+        }
+      },
+      {
+        "step": 11,
+        "node": "sensor:OUT3",
+        "progress": 0.34615384615384615,
+        "selected": "lf-contact-end-10-grip",
+        "visible": true,
+        "owner": "lf-contact-end-10-grip",
+        "expected": "lf-contact-end-10-grip",
+        "inFrame": true,
+        "withdrawal": 8.681838871187985,
+        "finish": {
+          "withdrawal": 0,
+          "visible": true,
+          "selected": "lf-contact-end-10-grip"
+        }
+      },
+      {
+        "step": 12,
+        "node": "uno:A1",
+        "progress": 0.34615384615384615,
+        "selected": "lf-contact-end-11-grip",
+        "visible": true,
+        "owner": "lf-contact-end-11-grip",
+        "expected": "lf-contact-end-11-grip",
+        "inFrame": true,
+        "withdrawal": 8.681838871187985,
+        "finish": {
+          "withdrawal": 0,
+          "visible": true,
+          "selected": "lf-contact-end-11-grip"
+        }
+      },
+      {
+        "step": 13,
+        "node": "sensor:OUT5",
+        "progress": 0.2993076923031073,
+        "selected": "lf-contact-end-12-grip",
+        "visible": true,
+        "owner": "lf-contact-end-12-grip",
+        "expected": "lf-contact-end-12-grip",
+        "inFrame": true,
+        "withdrawal": 9.418460782638192,
+        "finish": {
+          "withdrawal": 0,
+          "visible": true,
+          "selected": "lf-contact-end-12-grip"
+        }
+      },
+      {
+        "step": 14,
+        "node": "uno:A2",
+        "progress": 0.34615384615384615,
+        "selected": "lf-contact-end-13-grip",
+        "visible": true,
+        "owner": "lf-contact-end-13-grip",
+        "expected": "lf-contact-end-13-grip",
+        "inFrame": true,
+        "withdrawal": 8.681838871187985,
+        "finish": {
+          "withdrawal": 0,
+          "visible": true,
+          "selected": "lf-contact-end-13-grip"
+        }
+      },
+      {
+        "step": 15,
+        "node": "uno:GND-P2",
+        "progress": 0.34615384615384615,
+        "selected": "lf-contact-end-14-grip",
+        "visible": true,
+        "owner": "lf-contact-end-14-grip",
+        "expected": "lf-contact-end-14-grip",
+        "inFrame": true,
+        "withdrawal": 8.681838871187985,
+        "finish": {
+          "withdrawal": 0,
+          "visible": true,
+          "selected": "lf-contact-end-14-grip"
+        }
+      },
+      {
+        "step": 16,
+        "node": "driver:GND2",
+        "progress": 0.34615384615384615,
+        "selected": "lf-contact-end-15-grip",
+        "visible": true,
+        "owner": "lf-contact-end-15-grip",
+        "expected": "lf-contact-end-15-grip",
+        "inFrame": true,
+        "withdrawal": 8.681838871187985,
+        "finish": {
+          "withdrawal": 0,
+          "visible": true,
+          "selected": "lf-contact-end-15-grip"
+        }
+      },
+      {
+        "step": 17,
+        "node": "uno:D3",
+        "progress": 0.34615384615384615,
+        "selected": "lf-contact-end-16-grip",
+        "visible": true,
+        "owner": "lf-contact-end-16-grip",
+        "expected": "lf-contact-end-16-grip",
+        "inFrame": true,
+        "withdrawal": 8.681838871187985,
+        "finish": {
+          "withdrawal": 0,
+          "visible": true,
+          "selected": "lf-contact-end-16-grip"
+        }
+      },
+      {
+        "step": 18,
+        "node": "driver:PWMA",
+        "progress": 0.34615384615384615,
+        "selected": "lf-contact-end-17-grip",
+        "visible": true,
+        "owner": "lf-contact-end-17-grip",
+        "expected": "lf-contact-end-17-grip",
+        "inFrame": true,
+        "withdrawal": 8.681838871187985,
+        "finish": {
+          "withdrawal": 0,
+          "visible": true,
+          "selected": "lf-contact-end-17-grip"
+        }
+      },
+      {
+        "step": 19,
+        "node": "uno:D5",
+        "progress": 0.34615384615384615,
+        "selected": "lf-contact-end-18-grip",
+        "visible": true,
+        "owner": "lf-contact-end-18-grip",
+        "expected": "lf-contact-end-18-grip",
+        "inFrame": true,
+        "withdrawal": 8.681838871187985,
+        "finish": {
+          "withdrawal": 0,
+          "visible": true,
+          "selected": "lf-contact-end-18-grip"
+        }
+      },
+      {
+        "step": 20,
+        "node": "driver:PWMB",
+        "progress": 0.34615384615384615,
+        "selected": "lf-contact-end-19-grip",
+        "visible": true,
+        "owner": "lf-contact-end-19-grip",
+        "expected": "lf-contact-end-19-grip",
+        "inFrame": true,
+        "withdrawal": 8.681838871187985,
+        "finish": {
+          "withdrawal": 0,
+          "visible": true,
+          "selected": "lf-contact-end-19-grip"
+        }
+      },
+      {
+        "step": 21,
+        "node": "uno:D4",
+        "progress": 0.34615384615384615,
+        "selected": "lf-contact-end-20-grip",
+        "visible": true,
+        "owner": "lf-contact-end-20-grip",
+        "expected": "lf-contact-end-20-grip",
+        "inFrame": true,
+        "withdrawal": 8.681838871187985,
+        "finish": {
+          "withdrawal": 0,
+          "visible": true,
+          "selected": "lf-contact-end-20-grip"
+        }
+      },
+      {
+        "step": 22,
+        "node": "driver:AIN1",
+        "progress": 0.34615384615384615,
+        "selected": "lf-contact-end-21-grip",
+        "visible": true,
+        "owner": "lf-contact-end-21-grip",
+        "expected": "lf-contact-end-21-grip",
+        "inFrame": true,
+        "withdrawal": 8.681838871187985,
+        "finish": {
+          "withdrawal": 0,
+          "visible": true,
+          "selected": "lf-contact-end-21-grip"
+        }
+      },
+      {
+        "step": 23,
+        "node": "uno:D7",
+        "progress": 0.34615384615384615,
+        "selected": "lf-contact-end-22-grip",
+        "visible": true,
+        "owner": "lf-contact-end-22-grip",
+        "expected": "lf-contact-end-22-grip",
+        "inFrame": true,
+        "withdrawal": 8.681838871187985,
+        "finish": {
+          "withdrawal": 0,
+          "visible": true,
+          "selected": "lf-contact-end-22-grip"
+        }
+      },
+      {
+        "step": 24,
+        "node": "driver:AIN2",
+        "progress": 0.34615384615384615,
+        "selected": "lf-contact-end-23-grip",
+        "visible": true,
+        "owner": "lf-contact-end-23-grip",
+        "expected": "lf-contact-end-23-grip",
+        "inFrame": true,
+        "withdrawal": 8.681838871187985,
+        "finish": {
+          "withdrawal": 0,
+          "visible": true,
+          "selected": "lf-contact-end-23-grip"
+        }
+      },
+      {
+        "step": 25,
+        "node": "uno:D8",
+        "progress": 0.34615384615384615,
+        "selected": "lf-contact-end-24-grip",
+        "visible": true,
+        "owner": "lf-contact-end-24-grip",
+        "expected": "lf-contact-end-24-grip",
+        "inFrame": true,
+        "withdrawal": 8.681838871187985,
+        "finish": {
+          "withdrawal": 0,
+          "visible": true,
+          "selected": "lf-contact-end-24-grip"
+        }
+      },
+      {
+        "step": 26,
+        "node": "driver:BIN1",
+        "progress": 0.34615384615384615,
+        "selected": "lf-contact-end-25-grip",
+        "visible": true,
+        "owner": "lf-contact-end-25-grip",
+        "expected": "lf-contact-end-25-grip",
+        "inFrame": true,
+        "withdrawal": 8.681838871187985,
+        "finish": {
+          "withdrawal": 0,
+          "visible": true,
+          "selected": "lf-contact-end-25-grip"
+        }
+      },
+      {
+        "step": 27,
+        "node": "uno:D11",
+        "progress": 0.34615384615384615,
+        "selected": "lf-contact-end-26-grip",
+        "visible": true,
+        "owner": "lf-contact-end-26-grip",
+        "expected": "lf-contact-end-26-grip",
+        "inFrame": true,
+        "withdrawal": 8.681838871187985,
+        "finish": {
+          "withdrawal": 0,
+          "visible": true,
+          "selected": "lf-contact-end-26-grip"
+        }
+      },
+      {
+        "step": 28,
+        "node": "driver:BIN2",
+        "progress": 0.34615384615384615,
+        "selected": "lf-contact-end-27-grip",
+        "visible": true,
+        "owner": "lf-contact-end-27-grip",
+        "expected": "lf-contact-end-27-grip",
+        "inFrame": true,
+        "withdrawal": 8.681838871187985,
+        "finish": {
+          "withdrawal": 0,
+          "visible": true,
+          "selected": "lf-contact-end-27-grip"
+        }
+      },
+      {
+        "step": 29,
+        "node": "uno:D12",
+        "progress": 0.34615384615384615,
+        "selected": "lf-contact-end-28-grip",
+        "visible": true,
+        "owner": "lf-contact-end-28-grip",
+        "expected": "lf-contact-end-28-grip",
+        "inFrame": true,
+        "withdrawal": 8.681838871187985,
+        "finish": {
+          "withdrawal": 0,
+          "visible": true,
+          "selected": "lf-contact-end-28-grip"
+        }
+      },
+      {
+        "step": 30,
+        "node": "driver:STBY",
+        "progress": 0.34615384615384615,
+        "selected": "lf-contact-end-29-grip",
+        "visible": true,
+        "owner": "lf-contact-end-29-grip",
+        "expected": "lf-contact-end-29-grip",
+        "inFrame": true,
+        "withdrawal": 8.681838871187985,
+        "finish": {
+          "withdrawal": 0,
+          "visible": true,
+          "selected": "lf-contact-end-29-grip"
+        }
+      },
+      {
+        "step": 31,
+        "node": "uno:D2",
+        "progress": 0.34615384615384615,
+        "selected": "lf-contact-end-30-grip",
+        "visible": true,
+        "owner": "lf-contact-end-30-grip",
+        "expected": "lf-contact-end-30-grip",
+        "inFrame": true,
+        "withdrawal": 8.681838871187985,
+        "finish": {
+          "withdrawal": 0,
+          "visible": true,
+          "selected": "lf-contact-end-30-grip"
+        }
+      },
+      {
+        "step": 32,
+        "node": "bb:11:C",
+        "progress": 0.34615384615384615,
+        "selected": "lf-contact-end-31-grip",
+        "visible": true,
+        "owner": "lf-contact-end-31-grip",
+        "expected": "lf-contact-end-31-grip",
+        "inFrame": true,
+        "withdrawal": 8.681838871187985,
+        "finish": {
+          "withdrawal": 0,
+          "visible": true,
+          "selected": "lf-contact-end-31-grip"
+        }
+      },
+      {
+        "step": 33,
+        "node": "uno:GND-D",
+        "progress": 0.34615384615384615,
+        "selected": "lf-contact-end-32-grip",
+        "visible": true,
+        "owner": "lf-contact-end-32-grip",
+        "expected": "lf-contact-end-32-grip",
+        "inFrame": true,
+        "withdrawal": 8.681838871187985,
+        "finish": {
+          "withdrawal": 0,
+          "visible": true,
+          "selected": "lf-contact-end-32-grip"
+        }
+      },
+      {
+        "step": 34,
+        "node": "bb:11:H",
+        "progress": 0.28373076922618423,
+        "selected": "lf-contact-end-33-grip",
+        "visible": true,
+        "owner": "lf-contact-end-33-grip",
+        "expected": "lf-contact-end-33-grip",
+        "inFrame": true,
+        "withdrawal": 9.650075913539553,
+        "finish": {
+          "withdrawal": 0,
+          "visible": true,
+          "selected": "lf-contact-end-33-grip"
+        }
+      },
+      {
+        "step": 35,
+        "node": "driver:A01",
+        "progress": 0.3055384615522165,
+        "selected": "lf-contact-end-34-grip",
+        "visible": true,
+        "owner": "lf-contact-end-34-grip",
+        "expected": "lf-contact-end-34-grip",
+        "inFrame": true,
+        "withdrawal": 9.323820825075252,
+        "finish": {
+          "withdrawal": 0,
+          "visible": true,
+          "selected": "lf-contact-end-34-grip"
+        }
+      },
+      {
+        "step": 36,
+        "node": "driver:A02",
+        "progress": 0.36011538461996956,
+        "selected": "lf-contact-end-36-grip",
+        "visible": true,
+        "owner": "lf-contact-end-36-grip",
+        "expected": "lf-contact-end-36-grip",
+        "inFrame": true,
+        "withdrawal": 8.452229773451922,
+        "finish": {
+          "withdrawal": 0,
+          "visible": true,
+          "selected": "lf-contact-end-36-grip"
+        }
+      },
+      {
+        "step": 37,
+        "node": "driver:B01",
+        "progress": 0.34615384615384615,
+        "selected": "lf-contact-end-38-grip",
+        "visible": true,
+        "owner": "lf-contact-end-38-grip",
+        "expected": "lf-contact-end-38-grip",
+        "inFrame": true,
+        "withdrawal": 8.681838871187985,
+        "finish": {
+          "withdrawal": 0,
+          "visible": true,
+          "selected": "lf-contact-end-38-grip"
+        }
+      },
+      {
+        "step": 38,
+        "node": "driver:B02",
+        "progress": 0.34615384615384615,
+        "selected": "lf-contact-end-40-grip",
+        "visible": true,
+        "owner": "lf-contact-end-40-grip",
+        "expected": "lf-contact-end-40-grip",
+        "inFrame": true,
+        "withdrawal": 8.681838871187985,
+        "finish": {
+          "withdrawal": 0,
+          "visible": true,
+          "selected": "lf-contact-end-40-grip"
+        }
+      },
+      {
+        "step": 39,
+        "node": "driver:GND1",
+        "progress": 0.3045769230677532,
+        "selected": "lf-contact-end-45-grip",
+        "visible": true,
+        "owner": "lf-contact-end-45-grip",
+        "expected": "lf-contact-end-45-grip",
+        "inFrame": true,
+        "withdrawal": 9.338497569860827,
+        "finish": {
+          "withdrawal": 0,
+          "visible": true,
+          "selected": "lf-contact-end-45-grip"
+        }
+      },
+      {
+        "step": 40,
+        "node": "driver:VM",
+        "progress": 0.34615384615384615,
+        "selected": "lf-contact-end-43-grip",
+        "visible": true,
+        "owner": "lf-contact-end-43-grip",
+        "expected": "lf-contact-end-43-grip",
+        "inFrame": true,
+        "withdrawal": 8.681838871187985,
+        "finish": {
+          "withdrawal": 0,
+          "visible": true,
+          "selected": "lf-contact-end-43-grip"
+        }
+      }
+    ],
+    "errors": []
+  },
+  {
+    "width": 390,
+    "owners": 444,
+    "actions": [
+      {
+        "step": 1,
+        "node": "uno:5V",
+        "progress": 0.423076923076923,
+        "selected": "lf-contact-end-0-grip",
+        "visible": true,
+        "owner": "lf-contact-end-0-grip",
+        "expected": "lf-contact-end-0-grip",
+        "inFrame": true,
+        "withdrawal": 7.373691397360037,
+        "finish": {
+          "withdrawal": 0,
+          "visible": true,
+          "selected": "lf-contact-end-0-grip"
+        }
+      },
+      {
+        "step": 2,
+        "node": "bb:1:A",
+        "progress": 0.29973076921242936,
+        "selected": "lf-contact-end-1-grip",
+        "visible": true,
+        "owner": "lf-contact-end-1-grip",
+        "expected": "lf-contact-end-1-grip",
+        "inFrame": true,
+        "withdrawal": 9.412069725252577,
+        "finish": {
+          "withdrawal": 0,
+          "visible": true,
+          "selected": "lf-contact-end-1-grip"
+        }
+      },
+      {
+        "step": 3,
+        "node": "bb:1:B",
+        "progress": 0.31015384616760105,
+        "selected": "lf-contact-end-2-grip",
+        "visible": true,
+        "owner": "lf-contact-end-2-grip",
+        "expected": "lf-contact-end-2-grip",
+        "inFrame": true,
+        "withdrawal": 9.253014322242361,
+        "finish": {
+          "withdrawal": 0,
+          "visible": true,
+          "selected": "lf-contact-end-2-grip"
+        }
+      },
+      {
+        "step": 4,
+        "node": "sensor:VCC",
+        "progress": 0.34615384615384615,
+        "selected": "lf-contact-end-3-grip",
+        "visible": true,
+        "owner": "lf-contact-end-3-grip",
+        "expected": "lf-contact-end-3-grip",
+        "inFrame": true,
+        "withdrawal": 8.681838871187985,
+        "finish": {
+          "withdrawal": 0,
+          "visible": true,
+          "selected": "lf-contact-end-3-grip"
+        }
+      },
+      {
+        "step": 5,
+        "node": "bb:1:C",
+        "progress": 0.3248461538553238,
+        "selected": "lf-contact-end-4-grip",
+        "visible": true,
+        "owner": "lf-contact-end-4-grip",
+        "expected": "lf-contact-end-4-grip",
+        "inFrame": true,
+        "withdrawal": 9.023804701542952,
+        "finish": {
+          "withdrawal": 0,
+          "visible": true,
+          "selected": "lf-contact-end-4-grip"
+        }
+      },
+      {
+        "step": 6,
+        "node": "driver:VCC",
+        "progress": 0.34615384615384615,
+        "selected": "lf-contact-end-5-grip",
+        "visible": true,
+        "owner": "lf-contact-end-5-grip",
+        "expected": "lf-contact-end-5-grip",
+        "inFrame": true,
+        "withdrawal": 8.681838871187985,
+        "finish": {
+          "withdrawal": 0,
+          "visible": true,
+          "selected": "lf-contact-end-5-grip"
+        }
+      },
+      {
+        "step": 7,
+        "node": "uno:GND-P1",
+        "progress": 0.3846153846153846,
+        "selected": "lf-contact-end-6-grip",
+        "visible": true,
+        "owner": "lf-contact-end-6-grip",
+        "expected": "lf-contact-end-6-grip",
+        "inFrame": true,
+        "withdrawal": 8.040054619936278,
+        "finish": {
+          "withdrawal": 0,
+          "visible": true,
+          "selected": "lf-contact-end-6-grip"
+        }
+      },
+      {
+        "step": 8,
+        "node": "sensor:GND",
+        "progress": 0.27184615385073885,
+        "selected": "lf-contact-end-7-grip",
+        "visible": true,
+        "owner": "lf-contact-end-7-grip",
+        "expected": "lf-contact-end-7-grip",
+        "inFrame": true,
+        "withdrawal": 9.821736571302884,
+        "finish": {
+          "withdrawal": 0,
+          "visible": true,
+          "selected": "lf-contact-end-7-grip"
+        }
+      },
+      {
+        "step": 9,
+        "node": "sensor:OUT1",
+        "progress": 0.34615384615384615,
+        "selected": "lf-contact-end-8-grip",
+        "visible": true,
+        "owner": "lf-contact-end-8-grip",
+        "expected": "lf-contact-end-8-grip",
+        "inFrame": true,
+        "withdrawal": 8.681838871187985,
+        "finish": {
+          "withdrawal": 0,
+          "visible": true,
+          "selected": "lf-contact-end-8-grip"
+        }
+      },
+      {
+        "step": 10,
+        "node": "uno:A0",
+        "progress": 0.34615384615384615,
+        "selected": "lf-contact-end-9-grip",
+        "visible": true,
+        "owner": "lf-contact-end-9-grip",
+        "expected": "lf-contact-end-9-grip",
+        "inFrame": true,
+        "withdrawal": 8.681838871187985,
+        "finish": {
+          "withdrawal": 0,
+          "visible": true,
+          "selected": "lf-contact-end-9-grip"
+        }
+      },
+      {
+        "step": 11,
+        "node": "sensor:OUT3",
+        "progress": 0.34615384615384615,
+        "selected": "lf-contact-end-10-grip",
+        "visible": true,
+        "owner": "lf-contact-end-10-grip",
+        "expected": "lf-contact-end-10-grip",
+        "inFrame": true,
+        "withdrawal": 8.681838871187985,
+        "finish": {
+          "withdrawal": 0,
+          "visible": true,
+          "selected": "lf-contact-end-10-grip"
+        }
+      },
+      {
+        "step": 12,
+        "node": "uno:A1",
+        "progress": 0.34615384615384615,
+        "selected": "lf-contact-end-11-grip",
+        "visible": true,
+        "owner": "lf-contact-end-11-grip",
+        "expected": "lf-contact-end-11-grip",
+        "inFrame": true,
+        "withdrawal": 8.681838871187985,
+        "finish": {
+          "withdrawal": 0,
+          "visible": true,
+          "selected": "lf-contact-end-11-grip"
+        }
+      },
+      {
+        "step": 13,
+        "node": "sensor:OUT5",
+        "progress": 0.2961538461538462,
+        "selected": "lf-contact-end-12-grip",
+        "visible": true,
+        "owner": "lf-contact-end-12-grip",
+        "expected": "lf-contact-end-12-grip",
+        "inFrame": true,
+        "withdrawal": 9.46593946290396,
+        "finish": {
+          "withdrawal": 0,
+          "visible": true,
+          "selected": "lf-contact-end-12-grip"
+        }
+      },
+      {
+        "step": 14,
+        "node": "uno:A2",
+        "progress": 0.34615384615384615,
+        "selected": "lf-contact-end-13-grip",
+        "visible": true,
+        "owner": "lf-contact-end-13-grip",
+        "expected": "lf-contact-end-13-grip",
+        "inFrame": true,
+        "withdrawal": 8.681838871187985,
+        "finish": {
+          "withdrawal": 0,
+          "visible": true,
+          "selected": "lf-contact-end-13-grip"
+        }
+      },
+      {
+        "step": 15,
+        "node": "uno:GND-P2",
+        "progress": 0.34615384615384615,
+        "selected": "lf-contact-end-14-grip",
+        "visible": true,
+        "owner": "lf-contact-end-14-grip",
+        "expected": "lf-contact-end-14-grip",
+        "inFrame": true,
+        "withdrawal": 8.681838871187985,
+        "finish": {
+          "withdrawal": 0,
+          "visible": true,
+          "selected": "lf-contact-end-14-grip"
+        }
+      },
+      {
+        "step": 16,
+        "node": "driver:GND2",
+        "progress": 0.34615384615384615,
+        "selected": "lf-contact-end-15-grip",
+        "visible": true,
+        "owner": "lf-contact-end-15-grip",
+        "expected": "lf-contact-end-15-grip",
+        "inFrame": true,
+        "withdrawal": 8.681838871187985,
+        "finish": {
+          "withdrawal": 0,
+          "visible": true,
+          "selected": "lf-contact-end-15-grip"
+        }
+      },
+      {
+        "step": 17,
+        "node": "uno:D3",
+        "progress": 0.34615384615384615,
+        "selected": "lf-contact-end-16-grip",
+        "visible": true,
+        "owner": "lf-contact-end-16-grip",
+        "expected": "lf-contact-end-16-grip",
+        "inFrame": true,
+        "withdrawal": 8.681838871187985,
+        "finish": {
+          "withdrawal": 0,
+          "visible": true,
+          "selected": "lf-contact-end-16-grip"
+        }
+      },
+      {
+        "step": 18,
+        "node": "driver:PWMA",
+        "progress": 0.34615384615384615,
+        "selected": "lf-contact-end-17-grip",
+        "visible": true,
+        "owner": "lf-contact-end-17-grip",
+        "expected": "lf-contact-end-17-grip",
+        "inFrame": true,
+        "withdrawal": 8.681838871187985,
+        "finish": {
+          "withdrawal": 0,
+          "visible": true,
+          "selected": "lf-contact-end-17-grip"
+        }
+      },
+      {
+        "step": 19,
+        "node": "uno:D5",
+        "progress": 0.34615384615384615,
+        "selected": "lf-contact-end-18-grip",
+        "visible": true,
+        "owner": "lf-contact-end-18-grip",
+        "expected": "lf-contact-end-18-grip",
+        "inFrame": true,
+        "withdrawal": 8.681838871187985,
+        "finish": {
+          "withdrawal": 0,
+          "visible": true,
+          "selected": "lf-contact-end-18-grip"
+        }
+      },
+      {
+        "step": 20,
+        "node": "driver:PWMB",
+        "progress": 0.34615384615384615,
+        "selected": "lf-contact-end-19-grip",
+        "visible": true,
+        "owner": "lf-contact-end-19-grip",
+        "expected": "lf-contact-end-19-grip",
+        "inFrame": true,
+        "withdrawal": 8.681838871187985,
+        "finish": {
+          "withdrawal": 0,
+          "visible": true,
+          "selected": "lf-contact-end-19-grip"
+        }
+      },
+      {
+        "step": 21,
+        "node": "uno:D4",
+        "progress": 0.34615384615384615,
+        "selected": "lf-contact-end-20-grip",
+        "visible": true,
+        "owner": "lf-contact-end-20-grip",
+        "expected": "lf-contact-end-20-grip",
+        "inFrame": true,
+        "withdrawal": 8.681838871187985,
+        "finish": {
+          "withdrawal": 0,
+          "visible": true,
+          "selected": "lf-contact-end-20-grip"
+        }
+      },
+      {
+        "step": 22,
+        "node": "driver:AIN1",
+        "progress": 0.3443076923031073,
+        "selected": "lf-contact-end-21-grip",
+        "visible": true,
+        "owner": "lf-contact-end-21-grip",
+        "expected": "lf-contact-end-21-grip",
+        "inFrame": true,
+        "withdrawal": 8.711885627850588,
+        "finish": {
+          "withdrawal": 0,
+          "visible": true,
+          "selected": "lf-contact-end-21-grip"
+        }
+      },
+      {
+        "step": 23,
+        "node": "uno:D7",
+        "progress": 0.34615384615384615,
+        "selected": "lf-contact-end-22-grip",
+        "visible": true,
+        "owner": "lf-contact-end-22-grip",
+        "expected": "lf-contact-end-22-grip",
+        "inFrame": true,
+        "withdrawal": 8.681838871187985,
+        "finish": {
+          "withdrawal": 0,
+          "visible": true,
+          "selected": "lf-contact-end-22-grip"
+        }
+      },
+      {
+        "step": 24,
+        "node": "driver:AIN2",
+        "progress": 0.334423076923077,
+        "selected": "lf-contact-end-23-grip",
+        "visible": true,
+        "owner": "lf-contact-end-23-grip",
+        "expected": "lf-contact-end-23-grip",
+        "inFrame": true,
+        "withdrawal": 8.87143877201866,
+        "finish": {
+          "withdrawal": 0,
+          "visible": true,
+          "selected": "lf-contact-end-23-grip"
+        }
+      },
+      {
+        "step": 25,
+        "node": "uno:D8",
+        "progress": 0.34615384615384615,
+        "selected": "lf-contact-end-24-grip",
+        "visible": true,
+        "owner": "lf-contact-end-24-grip",
+        "expected": "lf-contact-end-24-grip",
+        "inFrame": true,
+        "withdrawal": 8.681838871187985,
+        "finish": {
+          "withdrawal": 0,
+          "visible": true,
+          "selected": "lf-contact-end-24-grip"
+        }
+      },
+      {
+        "step": 26,
+        "node": "driver:BIN1",
+        "progress": 0.32873076922618427,
+        "selected": "lf-contact-end-25-grip",
+        "visible": true,
+        "owner": "lf-contact-end-25-grip",
+        "expected": "lf-contact-end-25-grip",
+        "inFrame": true,
+        "withdrawal": 8.962273371474302,
+        "finish": {
+          "withdrawal": 0,
+          "visible": true,
+          "selected": "lf-contact-end-25-grip"
+        }
+      },
+      {
+        "step": 27,
+        "node": "uno:D11",
+        "progress": 0.34615384615384615,
+        "selected": "lf-contact-end-26-grip",
+        "visible": true,
+        "owner": "lf-contact-end-26-grip",
+        "expected": "lf-contact-end-26-grip",
+        "inFrame": true,
+        "withdrawal": 8.681838871187985,
+        "finish": {
+          "withdrawal": 0,
+          "visible": true,
+          "selected": "lf-contact-end-26-grip"
+        }
+      },
+      {
+        "step": 28,
+        "node": "driver:BIN2",
+        "progress": 0.33961538461538465,
+        "selected": "lf-contact-end-27-grip",
+        "visible": true,
+        "owner": "lf-contact-end-27-grip",
+        "expected": "lf-contact-end-27-grip",
+        "inFrame": true,
+        "withdrawal": 8.787908448338644,
+        "finish": {
+          "withdrawal": 0,
+          "visible": true,
+          "selected": "lf-contact-end-27-grip"
+        }
+      },
+      {
+        "step": 29,
+        "node": "uno:D12",
+        "progress": 0.34615384615384615,
+        "selected": "lf-contact-end-28-grip",
+        "visible": true,
+        "owner": "lf-contact-end-28-grip",
+        "expected": "lf-contact-end-28-grip",
+        "inFrame": true,
+        "withdrawal": 8.681838871187985,
+        "finish": {
+          "withdrawal": 0,
+          "visible": true,
+          "selected": "lf-contact-end-28-grip"
+        }
+      },
+      {
+        "step": 30,
+        "node": "driver:STBY",
+        "progress": 0.34615384615384615,
+        "selected": "lf-contact-end-29-grip",
+        "visible": true,
+        "owner": "lf-contact-end-29-grip",
+        "expected": "lf-contact-end-29-grip",
+        "inFrame": true,
+        "withdrawal": 8.681838871187985,
+        "finish": {
+          "withdrawal": 0,
+          "visible": true,
+          "selected": "lf-contact-end-29-grip"
+        }
+      },
+      {
+        "step": 31,
+        "node": "uno:D2",
+        "progress": 0.34615384615384615,
+        "selected": "lf-contact-end-30-grip",
+        "visible": true,
+        "owner": "lf-contact-end-30-grip",
+        "expected": "lf-contact-end-30-grip",
+        "inFrame": true,
+        "withdrawal": 8.681838871187985,
+        "finish": {
+          "withdrawal": 0,
+          "visible": true,
+          "selected": "lf-contact-end-30-grip"
+        }
+      },
+      {
+        "step": 32,
+        "node": "bb:11:C",
+        "progress": 0.3185769230585832,
+        "selected": "lf-contact-end-31-grip",
+        "visible": true,
+        "owner": "lf-contact-end-31-grip",
+        "expected": "lf-contact-end-31-grip",
+        "inFrame": true,
+        "withdrawal": 9.122301315972136,
+        "finish": {
+          "withdrawal": 0,
+          "visible": true,
+          "selected": "lf-contact-end-31-grip"
+        }
+      },
+      {
+        "step": 33,
+        "node": "uno:GND-D",
+        "progress": 0.34615384615384615,
+        "selected": "lf-contact-end-32-grip",
+        "visible": true,
+        "owner": "lf-contact-end-32-grip",
+        "expected": "lf-contact-end-32-grip",
+        "inFrame": true,
+        "withdrawal": 8.681838871187985,
+        "finish": {
+          "withdrawal": 0,
+          "visible": true,
+          "selected": "lf-contact-end-32-grip"
+        }
+      },
+      {
+        "step": 34,
+        "node": "bb:11:H",
+        "progress": 0.28207692309067806,
+        "selected": "lf-contact-end-33-grip",
+        "visible": true,
+        "owner": "lf-contact-end-33-grip",
+        "expected": "lf-contact-end-33-grip",
+        "inFrame": true,
+        "withdrawal": 9.674232933396166,
+        "finish": {
+          "withdrawal": 0,
+          "visible": true,
+          "selected": "lf-contact-end-33-grip"
+        }
+      },
+      {
+        "step": 35,
+        "node": "driver:A01",
+        "progress": 0.31157692306316814,
+        "selected": "lf-contact-end-34-grip",
+        "visible": true,
+        "owner": "lf-contact-end-34-grip",
+        "expected": "lf-contact-end-34-grip",
+        "inFrame": true,
+        "withdrawal": 9.231064199531044,
+        "finish": {
+          "withdrawal": 0,
+          "visible": true,
+          "selected": "lf-contact-end-34-grip"
+        }
+      },
+      {
+        "step": 36,
+        "node": "driver:A02",
+        "progress": 0.2999615384523685,
+        "selected": "lf-contact-end-36-grip",
+        "visible": true,
+        "owner": "lf-contact-end-36-grip",
+        "expected": "lf-contact-end-36-grip",
+        "inFrame": true,
+        "withdrawal": 9.408581517297037,
+        "finish": {
+          "withdrawal": 0,
+          "visible": true,
+          "selected": "lf-contact-end-36-grip"
+        }
+      },
+      {
+        "step": 37,
+        "node": "driver:B01",
+        "progress": 0.3486538461309213,
+        "selected": "lf-contact-end-38-grip",
+        "visible": true,
+        "owner": "lf-contact-end-38-grip",
+        "expected": "lf-contact-end-38-grip",
+        "inFrame": true,
+        "withdrawal": 8.641030370823177,
+        "finish": {
+          "withdrawal": 0,
+          "visible": true,
+          "selected": "lf-contact-end-38-grip"
+        }
+      },
+      {
+        "step": 38,
+        "node": "driver:B02",
+        "progress": 0.3494615384707084,
+        "selected": "lf-contact-end-40-grip",
+        "visible": true,
+        "owner": "lf-contact-end-40-grip",
+        "expected": "lf-contact-end-40-grip",
+        "inFrame": true,
+        "withdrawal": 8.62781686474203,
+        "finish": {
+          "withdrawal": 0,
+          "visible": true,
+          "selected": "lf-contact-end-40-grip"
+        }
+      },
+      {
+        "step": 39,
+        "node": "driver:GND1",
+        "progress": 0.3135769230815081,
+        "selected": "lf-contact-end-45-grip",
+        "visible": true,
+        "owner": "lf-contact-end-45-grip",
+        "expected": "lf-contact-end-45-grip",
+        "inFrame": true,
+        "withdrawal": 9.200122594253475,
+        "finish": {
+          "withdrawal": 0,
+          "visible": true,
+          "selected": "lf-contact-end-45-grip"
+        }
+      },
+      {
+        "step": 40,
+        "node": "driver:VM",
+        "progress": 0.34615384615384615,
+        "selected": "lf-contact-end-43-grip",
+        "visible": true,
+        "owner": "lf-contact-end-43-grip",
+        "expected": "lf-contact-end-43-grip",
+        "inFrame": true,
+        "withdrawal": 8.681838871187985,
+        "finish": {
+          "withdrawal": 0,
+          "visible": true,
+          "selected": "lf-contact-end-43-grip"
+        }
+      }
+    ],
+    "errors": []
+  }
+]

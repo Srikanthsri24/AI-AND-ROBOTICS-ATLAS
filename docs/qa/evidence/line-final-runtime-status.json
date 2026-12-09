@@ -1,0 +1,23 @@
+{
+  "sourceCommit": "f8cd6f6b",
+  "focusedRuntimeSourceSha256": "e8456875a8b4e5dd5be497288e9112fdf7a92017b4b169dfdac4ca8a5345fb28",
+  "fullFitting": {
+    "widths": [
+      1300,
+      390
+    ],
+    "actionsPerWidth": 40,
+    "geometryOwners": 444,
+    "observedWiresPerWidth": 23,
+    "result": "passed"
+  },
+  "calibrationPlacementDriveStopCoast": {
+    "widths": [
+      1300,
+      390
+    ],
+    "result": "passed"
+  },
+  "browserJobs": "Both terminal0 with explicit closure",
+  "status": "Private/unregistered; student-stage integration and remaining release gates open"
+}
