@@ -1,0 +1,1 @@
+import{createRoot}from'react-dom/client';import View from'../../src/modules/BlePadGuidePartView';const params=new URLSearchParams(location.search);createRoot(document.getElementById('root')!).render(<View index={Number(params.get('index')??0)} photo={params.get('photo')==='1'}/>);

@@ -1,0 +1,19 @@
+Public components PASS 1440
+Public assembly kit PASS 1440 0
+Public assembly kit PASS 1440 1
+Public assembly kit PASS 1440 2
+Public assembly kit PASS 1440 3
+Public assembly kit PASS 1440 4
+Public assembly kit PASS 1440 5
+Public assembly kit PASS 1440 6
+Public assembly kit PASS 1440 7
+Public assembly kit PASS 1440 8
+Public assembly kit PASS 1440 9
+Public assembly kit PASS 1440 10
+Public gamepad guide PASS 1440
+Public components PASS 390
+Public assembly kit PASS 390 0
+Public assembly kit PASS 390 3
+Public assembly kit PASS 390 10
+Public gamepad guide PASS 390
+BLE pad public guide browser closed

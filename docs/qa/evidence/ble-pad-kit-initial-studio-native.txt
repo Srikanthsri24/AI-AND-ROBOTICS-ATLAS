@@ -1,0 +1,13 @@
+Default full source kit preserved:394owners/30seated/24ends/unloaded
+Source component asset/inspection PASS 0 board 49 106016
+Source component asset/inspection PASS 1 switches 24 60338
+Source component asset/inspection PASS 2 minis 216 49806
+Source component asset/inspection PASS 3 harness 60 90348
+Source component asset/inspection PASS 4 base 1 20360
+Source component asset/inspection PASS 5 carriers 2 21872
+Source component asset/inspection PASS 6 extensions 6 42072
+Source component asset/inspection PASS 7 cover 1 22098
+Source component asset/inspection PASS 8 supports 8 21538
+Source component asset/inspection PASS 9 cable 18 30236
+Source component asset/inspection PASS 10 computer 9 68986
+BLE pad kit studio browser closed

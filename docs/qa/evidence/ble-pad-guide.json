@@ -1,0 +1,39 @@
+{
+  "scope": "Public Atlas guide:11distinct source kit images; selected component3D/2D correspondence; programming instructions; finished-demo observed right movement and pause/neutral. Desktop eleven families/mobile three. Not full workshop release or all-owner pointer proof.",
+  "rows": [
+    {
+      "width": 1440,
+      "componentImages": 11,
+      "distinctImages": 11,
+      "assemblyFamilies": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10
+      ],
+      "finishedDemo": "Actual Right input moved local game; pause returned neutral",
+      "errors": [],
+      "overflow": false
+    },
+    {
+      "width": 390,
+      "componentImages": 11,
+      "distinctImages": 11,
+      "assemblyFamilies": [
+        0,
+        3,
+        10
+      ],
+      "finishedDemo": "Actual Right input moved local game; pause returned neutral",
+      "errors": [],
+      "overflow": false
+    }
+  ]
+}
