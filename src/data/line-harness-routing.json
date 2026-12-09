@@ -1,5 +1,5 @@
 {
-  "description": "Authored lower logic/sensor and motor/AA routes with separate sampled grouped fitting checks. Combined independent/continuous fitting, final visual refinement and driving clearance remain release gates. See scoped QA reports.",
+  "description": "Authored routes with grouped and specific ordered fitting checks. Full individual/asymmetric/continuous fitting, final visual refinement and driving clearance remain release gates. See scoped QA reports.",
   "profiles": [
     {
       "level": 65,
@@ -48,8 +48,8 @@
     },
     {
       "level": 65,
-      "height": 15,
-      "side": 45
+      "height": 25,
+      "side": 25
     },
     {
       "level": 65,
@@ -73,8 +73,8 @@
     },
     {
       "level": 65,
-      "height": 30,
-      "side": -25
+      "height": 8,
+      "side": 0
     },
     {
       "level": 65,
@@ -113,8 +113,8 @@
     },
     {
       "level": 75,
-      "height": 15,
-      "side": 0
+      "height": 8,
+      "side": -25
     }
   ]
 }

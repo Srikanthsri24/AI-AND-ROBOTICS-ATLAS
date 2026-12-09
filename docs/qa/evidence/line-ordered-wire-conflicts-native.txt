@@ -1,0 +1,4 @@
+{"step":17,"withdrawal":6,"other":"right-pwm","wire":"left-pwm","intersects":true}
+{"step":26,"withdrawal":3,"other":"standby","wire":"right-direction-1","intersects":true}
+{"step":39,"withdrawal":6,"other":"wheel-positive","wire":"wheel-return","intersects":true}
+Line ordered wire conflict browser closed

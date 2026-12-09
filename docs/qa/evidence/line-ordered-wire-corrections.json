@@ -1,0 +1,52 @@
+{
+  "scope": "Three rerouted jackets versus all retained hardware, connector ends, USB and other jackets at five specific ordered/initial/seated states; not full continuous clearance.",
+  "rows": [
+    {
+      "state": {
+        "kind": "initial"
+      },
+      "candidates": 65,
+      "hits": [],
+      "hardwareMeshes": 2029
+    },
+    {
+      "state": {
+        "kind": "seated"
+      },
+      "candidates": 104,
+      "hits": [],
+      "hardwareMeshes": 2029
+    },
+    {
+      "state": {
+        "kind": "ordered",
+        "step": 17,
+        "withdrawal": 6
+      },
+      "candidates": 65,
+      "hits": [],
+      "hardwareMeshes": 2029
+    },
+    {
+      "state": {
+        "kind": "ordered",
+        "step": 26,
+        "withdrawal": 3
+      },
+      "candidates": 96,
+      "hits": [],
+      "hardwareMeshes": 2029
+    },
+    {
+      "state": {
+        "kind": "ordered",
+        "step": 39,
+        "withdrawal": 6
+      },
+      "candidates": 92,
+      "hits": [],
+      "hardwareMeshes": 2029
+    }
+  ],
+  "errors": []
+}
