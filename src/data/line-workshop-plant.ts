@@ -58,3 +58,25 @@ export function lineDriveAdvance(s:LineDriveState,pwm:[number,number],enabled:bo
  const target=pwm.map((p,i)=>enabled?maxSpeed*p/255*voltage/6*polarity[i]:0),velocity=target.map((v,i)=>v+(s.velocity[i]-v)*decay)as[number,number],travel=target.map((v,i)=>v*seconds+(s.velocity[i]-v)*tau*(1-decay)),angle=(travel[0]-travel[1])/d.track,heading=s.pose.heading+angle,mid=s.pose.heading+angle/2,body=(travel[0]+travel[1])/2,sinc=Math.abs(angle)<1e-8?1:Math.sin(angle/2)/(angle/2);
  return{pose:{x:s.pose.x+body*sinc*Math.sin(mid),z:s.pose.z+body*sinc*Math.cos(mid),heading},velocity,wheelAngles:s.wheelAngles.map((a,i)=>a+travel[i]/d.radius)as[number,number],distance:s.distance.map((v,i)=>v+travel[i])as[number,number]};
 }
+
+export type LineOpticalSurface={band:LineTapeBand;height:number;dark:boolean};
+/** Flat-surface reflectance from the highest actual visible sheet at each
+ * optical spot sample. Unknown/uncovered/intersecting geometry stays unknown. */
+export function lineOpticalSurfaceAdc(sites:readonly{x:number;z:number;faceY:number}[],surfaces:readonly LineOpticalSurface[],heading=0,emitters=true):LineChannels|null{
+ if(sites.length!==3)throw new RangeError('Three actual optical sites required');
+ finite(heading,...sites.flatMap(p=>[p.x,p.z,p.faceY]),...surfaces.map(p=>p.height));
+ const top=(x:number,z:number)=>surfaces.filter(s=>linePointOnTape(x,z,[s.band])).sort((a,b)=>b.height-a.height)[0];
+ const sin=Math.sin(heading),cos=Math.cos(heading),out:number[]=[];
+ for(const[i,site]of sites.entries()){
+  const centre=top(site.x,site.z);if(!centre||centre.height>site.faceY)return null;
+  const gap=site.faceY-centre.height,spot=1.6+.16*Math.abs(gap-5);let total=0;
+  for(let u=0;u<7;u++)for(let v=0;v<7;v++){
+   const dx=(u/6-.5)*spot*2,dz=(v/6-.5)*spot*2,surface=top(site.x+dx*cos+dz*sin,site.z-dx*sin+dz*cos);
+   if(!surface||surface.height>site.faceY)return null;
+   const contrast=emitters?Math.exp(-Math.max(0,site.faceY-surface.height-5)/6):0;
+   total+=lineNominalDark[i]-(surface.dark?0:(lineNominalDark[i]-lineNominalLight[i])*contrast);
+  }
+  out.push(Math.max(0,Math.min(1023,Math.round(total/49))));
+ }
+ return out as LineChannels;
+}

@@ -1,0 +1,21 @@
+Calibration state PASS 1300 powered white floor only
+Calibration state PASS 1300 physical light sheet in motion
+Calibration state PASS 1300 W captured
+Calibration state PASS 1300 unsaved W lost on power loss
+Calibration state PASS 1300 actual dark patch fitted
+Calibration state PASS 1300 W/B references saved
+Calibration state PASS 1300 actual patch displaced despite dark target
+Calibration state PASS 1300 motor switch blocks capture
+Calibration state PASS 1300 saved EEPROM survives power cycle
+Physical calibration console PASS 1300
+Calibration state PASS 390 powered white floor only
+Calibration state PASS 390 physical light sheet in motion
+Calibration state PASS 390 W captured
+Calibration state PASS 390 unsaved W lost on power loss
+Calibration state PASS 390 actual dark patch fitted
+Calibration state PASS 390 W/B references saved
+Calibration state PASS 390 actual patch displaced despite dark target
+Calibration state PASS 390 motor switch blocks capture
+Calibration state PASS 390 saved EEPROM survives power cycle
+Physical calibration console PASS 390
+Line calibration browser closed
