@@ -1,0 +1,9 @@
+Phone four-capture calibration PASS {"dark":20,"day":821,"clear":93,"glare":821} {"dark":340,"day":501,"clear":530,"glare":675,"rearmMs":900}
+Phone explicit900ms recovery clock PASS
+Phone actual plunger pointer hold/release PASS
+Headlight lighting phone browser closed
+page.waitForFunction: Timeout 180000ms exceeded.
+    at /Users/macbookpro/Documents/ChatGPT/atlas/VisionicX_AI_Robotics_Atlas/scripts/inspect-headlight-lighting-phone.cjs:1:4314 {
+  log: [],
+  name: 'TimeoutError'
+}

@@ -1,0 +1,5 @@
+Phone four-capture calibration PASS {"dark":20,"day":821,"clear":93,"glare":821} {"dark":340,"day":501,"clear":530,"glare":675,"rearmMs":900}
+Phone calibrated Arduino C++ download PASS
+Phone explicit900ms recovery clock PASS
+Phone actual plunger pointer hold/release PASS
+Headlight lighting phone browser closed

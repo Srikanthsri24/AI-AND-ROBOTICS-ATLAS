@@ -1,0 +1,27 @@
+✔ prepared leads use distinct holes beside the fixed resistor/switch legs (6.889941ms)
+✔ both dividers have separate ADC junctions and grounded return resistors (2.886851ms)
+✔ each LED has its own220ohm series path and a separate cathode return (2.631943ms)
+✔ held override groundsD2 only through the momentary terminal bridge (1.993345ms)
+✔ actual shaft/fork/crimp/tube geometry admits the prepared lead under a common transform (52.585674ms)
+✔ displaced or incomplete shaft cannot borrow a seated grip as contact evidence (21.197691ms)
+✔ broken crimp/core and missing copper tube stop continuity while the pin stays engaged (18.166315ms)
+✔ housing inspection is distinct from electrical engagement and a broken tie rejects conduction (17.198338ms)
+✔ segment clearance handles skew crossings, parallel separation and degenerate segments (0.757758ms)
+✔ all baked headlight routes match current ports and stay distinct (51.205796ms)
+✔ prepared tails require the actual complete solder joint and both metal ends (53.955103ms)
+✔ matching fractional pointer-up survives rounded Chrome click coordinates (7.902171ms)
+✔ keyboard, stale, different-target and distinct-position clicks keep their own ray (3.372278ms)
+✔ two dividers are independent and CdS count rises with illumination (27.538576ms)
+✔ all25 lead openings affect their intended circuit rather than preserving a fake complete path (28.355556ms)
+✔ one lamp return opens only that branch; held override needs both actual wired sides (3.690693ms)
+✔ hysteresis, immediate dipping and the complete recovery interval use exclusive pairs (2.410196ms)
+✔ override works in daylight, sensor faults and power loss do not fabricate output (1.201004ms)
+✔ calibration rejects reversed/narrow captures and computes ordered separate thresholds (0.837004ms)
+ℹ tests 19
+ℹ suites 0
+ℹ pass 19
+ℹ fail 0
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 1595.916505

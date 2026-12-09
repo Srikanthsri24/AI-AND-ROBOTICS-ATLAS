@@ -1,0 +1,1168 @@
+{
+  "baseline": {
+    "running": false,
+    "roofLux": 600,
+    "frontLux": 10,
+    "program": {
+      "dark": false,
+      "glare": false,
+      "clearMs": 0,
+      "mode": "Off",
+      "reason": "Teaching sketch is not running."
+    },
+    "roof": null,
+    "front": null,
+    "currents": [
+      0,
+      0,
+      0,
+      0
+    ],
+    "circuit": {
+      "roof": true,
+      "front": true,
+      "override": false,
+      "lamps": [
+        true,
+        true,
+        true,
+        true
+      ]
+    },
+    "observed": {
+      "leads": [
+        {
+          "id": "supply",
+          "continuous": true,
+          "conducting": true
+        },
+        {
+          "id": "ground-feed",
+          "continuous": true,
+          "conducting": true
+        },
+        {
+          "id": "ground-bridge",
+          "continuous": true,
+          "conducting": true
+        },
+        {
+          "id": "roof-return",
+          "continuous": true,
+          "conducting": true
+        },
+        {
+          "id": "front-return",
+          "continuous": true,
+          "conducting": true
+        },
+        {
+          "id": "override-return",
+          "continuous": true,
+          "conducting": true
+        },
+        {
+          "id": "override-input",
+          "continuous": true,
+          "conducting": true
+        },
+        {
+          "id": "roof-supply",
+          "continuous": true,
+          "conducting": true
+        },
+        {
+          "id": "roof-signal",
+          "continuous": true,
+          "conducting": true
+        },
+        {
+          "id": "roof-adc",
+          "continuous": true,
+          "conducting": true
+        },
+        {
+          "id": "front-supply",
+          "continuous": true,
+          "conducting": true
+        },
+        {
+          "id": "front-signal",
+          "continuous": true,
+          "conducting": true
+        },
+        {
+          "id": "front-adc",
+          "continuous": true,
+          "conducting": true
+        },
+        {
+          "id": "low-left-drive",
+          "continuous": true,
+          "conducting": true
+        },
+        {
+          "id": "low-left-anode",
+          "continuous": true,
+          "conducting": true
+        },
+        {
+          "id": "low-left-return",
+          "continuous": true,
+          "conducting": true
+        },
+        {
+          "id": "low-right-drive",
+          "continuous": true,
+          "conducting": true
+        },
+        {
+          "id": "low-right-anode",
+          "continuous": true,
+          "conducting": true
+        },
+        {
+          "id": "low-right-return",
+          "continuous": true,
+          "conducting": true
+        },
+        {
+          "id": "high-left-drive",
+          "continuous": true,
+          "conducting": true
+        },
+        {
+          "id": "high-left-anode",
+          "continuous": true,
+          "conducting": true
+        },
+        {
+          "id": "high-left-return",
+          "continuous": true,
+          "conducting": true
+        },
+        {
+          "id": "high-right-drive",
+          "continuous": true,
+          "conducting": true
+        },
+        {
+          "id": "high-right-anode",
+          "continuous": true,
+          "conducting": true
+        },
+        {
+          "id": "high-right-return",
+          "continuous": true,
+          "conducting": true
+        }
+      ],
+      "resistors": [
+        {
+          "id": "roof",
+          "connected": true
+        },
+        {
+          "id": "front",
+          "connected": true
+        },
+        {
+          "id": "low-left",
+          "connected": true
+        },
+        {
+          "id": "low-right",
+          "connected": true
+        },
+        {
+          "id": "high-left",
+          "connected": true
+        },
+        {
+          "id": "high-right",
+          "connected": true
+        }
+      ],
+      "sensors": {
+        "roof": true,
+        "front": true
+      },
+      "overrideClosed": false
+    }
+  },
+  "snapshots": [
+    {
+      "stage": "lesson-complete",
+      "state": {
+        "running": true,
+        "roofLux": 2000,
+        "frontLux": 10,
+        "program": {
+          "dark": false,
+          "glare": false,
+          "clearMs": 0,
+          "mode": "Off",
+          "reason": "Daylight: both beam pairs are off."
+        },
+        "roof": 821,
+        "front": 93,
+        "currents": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "circuit": {
+          "roof": true,
+          "front": true,
+          "override": false,
+          "lamps": [
+            true,
+            true,
+            true,
+            true
+          ]
+        },
+        "observed": {
+          "leads": [
+            {
+              "id": "supply",
+              "continuous": true,
+              "conducting": true
+            },
+            {
+              "id": "ground-feed",
+              "continuous": true,
+              "conducting": true
+            },
+            {
+              "id": "ground-bridge",
+              "continuous": true,
+              "conducting": true
+            },
+            {
+              "id": "roof-return",
+              "continuous": true,
+              "conducting": true
+            },
+            {
+              "id": "front-return",
+              "continuous": true,
+              "conducting": true
+            },
+            {
+              "id": "override-return",
+              "continuous": true,
+              "conducting": true
+            },
+            {
+              "id": "override-input",
+              "continuous": true,
+              "conducting": true
+            },
+            {
+              "id": "roof-supply",
+              "continuous": true,
+              "conducting": true
+            },
+            {
+              "id": "roof-signal",
+              "continuous": true,
+              "conducting": true
+            },
+            {
+              "id": "roof-adc",
+              "continuous": true,
+              "conducting": true
+            },
+            {
+              "id": "front-supply",
+              "continuous": true,
+              "conducting": true
+            },
+            {
+              "id": "front-signal",
+              "continuous": true,
+              "conducting": true
+            },
+            {
+              "id": "front-adc",
+              "continuous": true,
+              "conducting": true
+            },
+            {
+              "id": "low-left-drive",
+              "continuous": true,
+              "conducting": true
+            },
+            {
+              "id": "low-left-anode",
+              "continuous": true,
+              "conducting": true
+            },
+            {
+              "id": "low-left-return",
+              "continuous": true,
+              "conducting": true
+            },
+            {
+              "id": "low-right-drive",
+              "continuous": true,
+              "conducting": true
+            },
+            {
+              "id": "low-right-anode",
+              "continuous": true,
+              "conducting": true
+            },
+            {
+              "id": "low-right-return",
+              "continuous": true,
+              "conducting": true
+            },
+            {
+              "id": "high-left-drive",
+              "continuous": true,
+              "conducting": true
+            },
+            {
+              "id": "high-left-anode",
+              "continuous": true,
+              "conducting": true
+            },
+            {
+              "id": "high-left-return",
+              "continuous": true,
+              "conducting": true
+            },
+            {
+              "id": "high-right-drive",
+              "continuous": true,
+              "conducting": true
+            },
+            {
+              "id": "high-right-anode",
+              "continuous": true,
+              "conducting": true
+            },
+            {
+              "id": "high-right-return",
+              "continuous": true,
+              "conducting": true
+            }
+          ],
+          "resistors": [
+            {
+              "id": "roof",
+              "connected": true
+            },
+            {
+              "id": "front",
+              "connected": true
+            },
+            {
+              "id": "low-left",
+              "connected": true
+            },
+            {
+              "id": "low-right",
+              "connected": true
+            },
+            {
+              "id": "high-left",
+              "connected": true
+            },
+            {
+              "id": "high-right",
+              "connected": true
+            }
+          ],
+          "sensors": {
+            "roof": true,
+            "front": true
+          },
+          "overrideClosed": false
+        }
+      }
+    },
+    {
+      "stage": "one-low-return-open",
+      "state": {
+        "running": true,
+        "roofLux": 1,
+        "frontLux": 2000,
+        "program": {
+          "dark": true,
+          "glare": true,
+          "clearMs": 0,
+          "mode": "Low",
+          "reason": "Forward glare: high beam dips immediately."
+        },
+        "roof": 20,
+        "front": 821,
+        "currents": [
+          9.09090909090909,
+          0,
+          0,
+          0
+        ],
+        "circuit": {
+          "roof": true,
+          "front": true,
+          "override": false,
+          "lamps": [
+            true,
+            false,
+            true,
+            true
+          ]
+        },
+        "observed": {
+          "leads": [
+            {
+              "id": "supply",
+              "continuous": true,
+              "conducting": true
+            },
+            {
+              "id": "ground-feed",
+              "continuous": true,
+              "conducting": true
+            },
+            {
+              "id": "ground-bridge",
+              "continuous": true,
+              "conducting": true
+            },
+            {
+              "id": "roof-return",
+              "continuous": true,
+              "conducting": true
+            },
+            {
+              "id": "front-return",
+              "continuous": true,
+              "conducting": true
+            },
+            {
+              "id": "override-return",
+              "continuous": true,
+              "conducting": true
+            },
+            {
+              "id": "override-input",
+              "continuous": true,
+              "conducting": true
+            },
+            {
+              "id": "roof-supply",
+              "continuous": true,
+              "conducting": true
+            },
+            {
+              "id": "roof-signal",
+              "continuous": true,
+              "conducting": true
+            },
+            {
+              "id": "roof-adc",
+              "continuous": true,
+              "conducting": true
+            },
+            {
+              "id": "front-supply",
+              "continuous": true,
+              "conducting": true
+            },
+            {
+              "id": "front-signal",
+              "continuous": true,
+              "conducting": true
+            },
+            {
+              "id": "front-adc",
+              "continuous": true,
+              "conducting": true
+            },
+            {
+              "id": "low-left-drive",
+              "continuous": true,
+              "conducting": true
+            },
+            {
+              "id": "low-left-anode",
+              "continuous": true,
+              "conducting": true
+            },
+            {
+              "id": "low-left-return",
+              "continuous": true,
+              "conducting": true
+            },
+            {
+              "id": "low-right-drive",
+              "continuous": true,
+              "conducting": true
+            },
+            {
+              "id": "low-right-anode",
+              "continuous": true,
+              "conducting": true
+            },
+            {
+              "id": "low-right-return",
+              "continuous": true,
+              "conducting": false
+            },
+            {
+              "id": "high-left-drive",
+              "continuous": true,
+              "conducting": true
+            },
+            {
+              "id": "high-left-anode",
+              "continuous": true,
+              "conducting": true
+            },
+            {
+              "id": "high-left-return",
+              "continuous": true,
+              "conducting": true
+            },
+            {
+              "id": "high-right-drive",
+              "continuous": true,
+              "conducting": true
+            },
+            {
+              "id": "high-right-anode",
+              "continuous": true,
+              "conducting": true
+            },
+            {
+              "id": "high-right-return",
+              "continuous": true,
+              "conducting": true
+            }
+          ],
+          "resistors": [
+            {
+              "id": "roof",
+              "connected": true
+            },
+            {
+              "id": "front",
+              "connected": true
+            },
+            {
+              "id": "low-left",
+              "connected": true
+            },
+            {
+              "id": "low-right",
+              "connected": true
+            },
+            {
+              "id": "high-left",
+              "connected": true
+            },
+            {
+              "id": "high-right",
+              "connected": true
+            }
+          ],
+          "sensors": {
+            "roof": true,
+            "front": true
+          },
+          "overrideClosed": false
+        }
+      }
+    },
+    {
+      "stage": "roof-adc-open",
+      "state": {
+        "running": true,
+        "roofLux": 1,
+        "frontLux": 2000,
+        "program": {
+          "dark": false,
+          "glare": false,
+          "clearMs": 0,
+          "mode": "Off",
+          "reason": "Sensor circuit open: restore both dividers before continuing."
+        },
+        "roof": null,
+        "front": 821,
+        "currents": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "circuit": {
+          "roof": false,
+          "front": true,
+          "override": false,
+          "lamps": [
+            true,
+            true,
+            true,
+            true
+          ]
+        },
+        "observed": {
+          "leads": [
+            {
+              "id": "supply",
+              "continuous": true,
+              "conducting": true
+            },
+            {
+              "id": "ground-feed",
+              "continuous": true,
+              "conducting": true
+            },
+            {
+              "id": "ground-bridge",
+              "continuous": true,
+              "conducting": true
+            },
+            {
+              "id": "roof-return",
+              "continuous": true,
+              "conducting": true
+            },
+            {
+              "id": "front-return",
+              "continuous": true,
+              "conducting": true
+            },
+            {
+              "id": "override-return",
+              "continuous": true,
+              "conducting": true
+            },
+            {
+              "id": "override-input",
+              "continuous": true,
+              "conducting": true
+            },
+            {
+              "id": "roof-supply",
+              "continuous": true,
+              "conducting": true
+            },
+            {
+              "id": "roof-signal",
+              "continuous": true,
+              "conducting": true
+            },
+            {
+              "id": "roof-adc",
+              "continuous": true,
+              "conducting": false
+            },
+            {
+              "id": "front-supply",
+              "continuous": true,
+              "conducting": true
+            },
+            {
+              "id": "front-signal",
+              "continuous": true,
+              "conducting": true
+            },
+            {
+              "id": "front-adc",
+              "continuous": true,
+              "conducting": true
+            },
+            {
+              "id": "low-left-drive",
+              "continuous": true,
+              "conducting": true
+            },
+            {
+              "id": "low-left-anode",
+              "continuous": true,
+              "conducting": true
+            },
+            {
+              "id": "low-left-return",
+              "continuous": true,
+              "conducting": true
+            },
+            {
+              "id": "low-right-drive",
+              "continuous": true,
+              "conducting": true
+            },
+            {
+              "id": "low-right-anode",
+              "continuous": true,
+              "conducting": true
+            },
+            {
+              "id": "low-right-return",
+              "continuous": true,
+              "conducting": true
+            },
+            {
+              "id": "high-left-drive",
+              "continuous": true,
+              "conducting": true
+            },
+            {
+              "id": "high-left-anode",
+              "continuous": true,
+              "conducting": true
+            },
+            {
+              "id": "high-left-return",
+              "continuous": true,
+              "conducting": true
+            },
+            {
+              "id": "high-right-drive",
+              "continuous": true,
+              "conducting": true
+            },
+            {
+              "id": "high-right-anode",
+              "continuous": true,
+              "conducting": true
+            },
+            {
+              "id": "high-right-return",
+              "continuous": true,
+              "conducting": true
+            }
+          ],
+          "resistors": [
+            {
+              "id": "roof",
+              "connected": true
+            },
+            {
+              "id": "front",
+              "connected": true
+            },
+            {
+              "id": "low-left",
+              "connected": true
+            },
+            {
+              "id": "low-right",
+              "connected": true
+            },
+            {
+              "id": "high-left",
+              "connected": true
+            },
+            {
+              "id": "high-right",
+              "connected": true
+            }
+          ],
+          "sensors": {
+            "roof": true,
+            "front": true
+          },
+          "overrideClosed": false
+        }
+      }
+    },
+    {
+      "stage": "low-pair-actual-lens-emission",
+      "state": {
+        "running": true,
+        "roofLux": 1,
+        "frontLux": 2000,
+        "program": {
+          "dark": true,
+          "glare": true,
+          "clearMs": 0,
+          "mode": "Low",
+          "reason": "Forward glare: high beam dips immediately."
+        },
+        "roof": 20,
+        "front": 821,
+        "currents": [
+          9.09090909090909,
+          9.09090909090909,
+          0,
+          0
+        ],
+        "circuit": {
+          "roof": true,
+          "front": true,
+          "override": false,
+          "lamps": [
+            true,
+            true,
+            true,
+            true
+          ]
+        },
+        "observed": {
+          "leads": [
+            {
+              "id": "supply",
+              "continuous": true,
+              "conducting": true
+            },
+            {
+              "id": "ground-feed",
+              "continuous": true,
+              "conducting": true
+            },
+            {
+              "id": "ground-bridge",
+              "continuous": true,
+              "conducting": true
+            },
+            {
+              "id": "roof-return",
+              "continuous": true,
+              "conducting": true
+            },
+            {
+              "id": "front-return",
+              "continuous": true,
+              "conducting": true
+            },
+            {
+              "id": "override-return",
+              "continuous": true,
+              "conducting": true
+            },
+            {
+              "id": "override-input",
+              "continuous": true,
+              "conducting": true
+            },
+            {
+              "id": "roof-supply",
+              "continuous": true,
+              "conducting": true
+            },
+            {
+              "id": "roof-signal",
+              "continuous": true,
+              "conducting": true
+            },
+            {
+              "id": "roof-adc",
+              "continuous": true,
+              "conducting": true
+            },
+            {
+              "id": "front-supply",
+              "continuous": true,
+              "conducting": true
+            },
+            {
+              "id": "front-signal",
+              "continuous": true,
+              "conducting": true
+            },
+            {
+              "id": "front-adc",
+              "continuous": true,
+              "conducting": true
+            },
+            {
+              "id": "low-left-drive",
+              "continuous": true,
+              "conducting": true
+            },
+            {
+              "id": "low-left-anode",
+              "continuous": true,
+              "conducting": true
+            },
+            {
+              "id": "low-left-return",
+              "continuous": true,
+              "conducting": true
+            },
+            {
+              "id": "low-right-drive",
+              "continuous": true,
+              "conducting": true
+            },
+            {
+              "id": "low-right-anode",
+              "continuous": true,
+              "conducting": true
+            },
+            {
+              "id": "low-right-return",
+              "continuous": true,
+              "conducting": true
+            },
+            {
+              "id": "high-left-drive",
+              "continuous": true,
+              "conducting": true
+            },
+            {
+              "id": "high-left-anode",
+              "continuous": true,
+              "conducting": true
+            },
+            {
+              "id": "high-left-return",
+              "continuous": true,
+              "conducting": true
+            },
+            {
+              "id": "high-right-drive",
+              "continuous": true,
+              "conducting": true
+            },
+            {
+              "id": "high-right-anode",
+              "continuous": true,
+              "conducting": true
+            },
+            {
+              "id": "high-right-return",
+              "continuous": true,
+              "conducting": true
+            }
+          ],
+          "resistors": [
+            {
+              "id": "roof",
+              "connected": true
+            },
+            {
+              "id": "front",
+              "connected": true
+            },
+            {
+              "id": "low-left",
+              "connected": true
+            },
+            {
+              "id": "low-right",
+              "connected": true
+            },
+            {
+              "id": "high-left",
+              "connected": true
+            },
+            {
+              "id": "high-right",
+              "connected": true
+            }
+          ],
+          "sensors": {
+            "roof": true,
+            "front": true
+          },
+          "overrideClosed": false
+        }
+      }
+    },
+    {
+      "stage": "high-pair-actual-lens-emission",
+      "state": {
+        "running": true,
+        "roofLux": 1,
+        "frontLux": 10,
+        "program": {
+          "dark": true,
+          "glare": false,
+          "clearMs": 900,
+          "mode": "High",
+          "reason": "Dark, road clear: high beam is enabled."
+        },
+        "roof": 20,
+        "front": 93,
+        "currents": [
+          0,
+          0,
+          9.09090909090909,
+          9.09090909090909
+        ],
+        "circuit": {
+          "roof": true,
+          "front": true,
+          "override": false,
+          "lamps": [
+            true,
+            true,
+            true,
+            true
+          ]
+        },
+        "observed": {
+          "leads": [
+            {
+              "id": "supply",
+              "continuous": true,
+              "conducting": true
+            },
+            {
+              "id": "ground-feed",
+              "continuous": true,
+              "conducting": true
+            },
+            {
+              "id": "ground-bridge",
+              "continuous": true,
+              "conducting": true
+            },
+            {
+              "id": "roof-return",
+              "continuous": true,
+              "conducting": true
+            },
+            {
+              "id": "front-return",
+              "continuous": true,
+              "conducting": true
+            },
+            {
+              "id": "override-return",
+              "continuous": true,
+              "conducting": true
+            },
+            {
+              "id": "override-input",
+              "continuous": true,
+              "conducting": true
+            },
+            {
+              "id": "roof-supply",
+              "continuous": true,
+              "conducting": true
+            },
+            {
+              "id": "roof-signal",
+              "continuous": true,
+              "conducting": true
+            },
+            {
+              "id": "roof-adc",
+              "continuous": true,
+              "conducting": true
+            },
+            {
+              "id": "front-supply",
+              "continuous": true,
+              "conducting": true
+            },
+            {
+              "id": "front-signal",
+              "continuous": true,
+              "conducting": true
+            },
+            {
+              "id": "front-adc",
+              "continuous": true,
+              "conducting": true
+            },
+            {
+              "id": "low-left-drive",
+              "continuous": true,
+              "conducting": true
+            },
+            {
+              "id": "low-left-anode",
+              "continuous": true,
+              "conducting": true
+            },
+            {
+              "id": "low-left-return",
+              "continuous": true,
+              "conducting": true
+            },
+            {
+              "id": "low-right-drive",
+              "continuous": true,
+              "conducting": true
+            },
+            {
+              "id": "low-right-anode",
+              "continuous": true,
+              "conducting": true
+            },
+            {
+              "id": "low-right-return",
+              "continuous": true,
+              "conducting": true
+            },
+            {
+              "id": "high-left-drive",
+              "continuous": true,
+              "conducting": true
+            },
+            {
+              "id": "high-left-anode",
+              "continuous": true,
+              "conducting": true
+            },
+            {
+              "id": "high-left-return",
+              "continuous": true,
+              "conducting": true
+            },
+            {
+              "id": "high-right-drive",
+              "continuous": true,
+              "conducting": true
+            },
+            {
+              "id": "high-right-anode",
+              "continuous": true,
+              "conducting": true
+            },
+            {
+              "id": "high-right-return",
+              "continuous": true,
+              "conducting": true
+            }
+          ],
+          "resistors": [
+            {
+              "id": "roof",
+              "connected": true
+            },
+            {
+              "id": "front",
+              "connected": true
+            },
+            {
+              "id": "low-left",
+              "connected": true
+            },
+            {
+              "id": "low-right",
+              "connected": true
+            },
+            {
+              "id": "high-left",
+              "connected": true
+            },
+            {
+              "id": "high-right",
+              "connected": true
+            }
+          ],
+          "sensors": {
+            "roof": true,
+            "front": true
+          },
+          "overrideClosed": false
+        }
+      }
+    }
+  ],
+  "retained": true,
+  "errors": [],
+  "scope": "Private lighting controller: observed fixed resistor tips/harness topology,8natural lesson stages,one lamp fault and one ADC fault,actual lens emissive response,retained geometry. Not mechanical assembly,USB fitting,full optical/electrical physics or published completion."
+}

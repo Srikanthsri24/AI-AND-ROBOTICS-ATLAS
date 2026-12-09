@@ -1,0 +1,15 @@
+✔ two dividers are independent and CdS count rises with illumination (13.248439ms)
+✔ all25 lead openings affect their intended circuit rather than preserving a fake complete path (23.871187ms)
+✔ one lamp return opens only that branch; held override needs both actual wired sides (3.094004ms)
+✔ hysteresis, immediate dipping and the complete recovery interval use exclusive pairs (1.223215ms)
+✔ override works in daylight, sensor faults and power loss do not fabricate output (0.639562ms)
+✔ calibration rejects reversed/narrow captures and computes ordered separate thresholds (0.434013ms)
+✔ downloaded Arduino C++ compiles and preserves hysteresis,exclusive pairs,recovery and millis wrap (7107.259506ms)
+ℹ tests 7
+ℹ suites 0
+ℹ pass 7
+ℹ fail 0
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 8060.654994

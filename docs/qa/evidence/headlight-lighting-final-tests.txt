@@ -1,0 +1,28 @@
+✔ prepared leads use distinct holes beside the fixed resistor/switch legs (4.828213ms)
+✔ both dividers have separate ADC junctions and grounded return resistors (2.446911ms)
+✔ each LED has its own220ohm series path and a separate cathode return (1.941367ms)
+✔ held override groundsD2 only through the momentary terminal bridge (4.942012ms)
+✔ actual shaft/fork/crimp/tube geometry admits the prepared lead under a common transform (47.090747ms)
+✔ displaced or incomplete shaft cannot borrow a seated grip as contact evidence (13.642957ms)
+✔ broken crimp/core and missing copper tube stop continuity while the pin stays engaged (18.359232ms)
+✔ housing inspection is distinct from electrical engagement and a broken tie rejects conduction (12.209771ms)
+✔ segment clearance handles skew crossings, parallel separation and degenerate segments (1.1481ms)
+✔ all baked headlight routes match current ports and stay distinct (65.864886ms)
+✔ prepared tails require the actual complete solder joint and both metal ends (63.746765ms)
+✔ matching fractional pointer-up survives rounded Chrome click coordinates (5.881709ms)
+✔ keyboard, stale, different-target and distinct-position clicks keep their own ray (1.403918ms)
+✔ two dividers are independent and CdS count rises with illumination (14.84007ms)
+✔ all25 lead openings affect their intended circuit rather than preserving a fake complete path (16.970169ms)
+✔ one lamp return opens only that branch; held override needs both actual wired sides (1.209381ms)
+✔ hysteresis, immediate dipping and the complete recovery interval use exclusive pairs (0.727964ms)
+✔ override works in daylight, sensor faults and power loss do not fabricate output (0.559316ms)
+✔ calibration rejects reversed/narrow captures and computes ordered separate thresholds (0.659854ms)
+✔ downloaded Arduino C++ compiles and preserves hysteresis,exclusive pairs,recovery and millis wrap (4657.950815ms)
+ℹ tests 20
+ℹ suites 0
+ℹ pass 20
+ℹ fail 0
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 5821.194248
