@@ -330,4 +330,13 @@ const photos: Record<string, Photo[]> = {
   'USB webcam': [catalog('camera','USB webcam example',5733)],
   ...scopeGuideKitPhotos,
 };
-export const projectPartPhotos = (name: string) => photos[name] ?? [];
+const lineKitPhotoAliases:Record<string,string>={
+ 'Adafruit TB6612FNG motor-driver carrier':'TB6612FNG breakout',
+ 'Matched 6 V gearmotors with 65 mm wheels':'6 V geared DC motors and wheels',
+ 'Switched 4×AA holder with four cells':'Switched 4×AA holder',
+};
+export const projectPartPhotos = (name:string):Photo[] => {
+ if(name==='170-contact mini breadboard and 23 prepared leads')return[{reference:true,path:'./images/project-parts/pick-mini-reference.png',label:'170-contact mini breadboard example · use one board'},...photos['Breadboard and jumper wires'].slice(1).map(p=>({...p,label:'Wire material reference · use the specified prepared connector kit'}))];
+ if(name==='5 V USB bank and USB-A to USB-B data cable')return[...photos['5 V USB power bank'],...photos['USB-A to USB-B data cable'].map(p=>({...p,label:'USB-A to USB-B data cable reference · workshop kit uses an upward-exit B plug'}))];
+ return photos[name]??photos[lineKitPhotoAliases[name]]??[];
+};

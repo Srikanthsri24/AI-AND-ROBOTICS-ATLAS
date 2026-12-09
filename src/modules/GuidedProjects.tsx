@@ -306,6 +306,7 @@ const BluetoothCarDemo = lazy(() => import('./ProjectDemo').then(module => ({def
 const RoverArmGuidePartView=lazy(()=>import('./RoverArmGuidePartView'));
 const BalanceGuidePartView=lazy(()=>import('./BalanceGuidePartView'));
 const PickRoverGuidePartView=lazy(()=>import('./PickRoverGuidePartView'));
+const LineGuidePartView = lazy(() => import('./LineGuidePartView'));
 const ProjectPartView = lazy(() => import('./ProjectDemo').then(module => ({ default: module.ProjectPartView })));
 const RoverWorkshop = lazy(() => import('./RoverWorkshop'));
 const TendonHandWorkshop = lazy(() => import('./TendonHandWorkshop'));
@@ -3426,7 +3427,7 @@ export function Build({project, stage, art, expansion,previewWorkshop=false}: {p
             <figure className="gp-assembly-model">
               <figcaption><strong>3D part view</strong><span>Drag to rotate · Scroll to zoom</span></figcaption>
               <Suspense fallback={<p role="status">Loading the 3D part…</p>}>
-                <>{isRoomController?<RoomGuidePartView index={currentPart}/>:isMotionPick?<MotionGuidePartView index={currentPart}/>:isGpsGsm?<LocatorGuidePartView index={currentPart}/>:isHorizonTracker?<HorizonGuidePartView index={currentPart}/>:isGsmEnergy?<GsmEnergyGuidePartView index={currentPart}/>:isBleArm?<BleArmGuidePartView index={currentPart}/>:isMimicHand?<MimicGuidePartView index={currentPart}/>:isSelfParking?<ParkingGuidePartView index={currentPart}/>:isWearableScope?<ScopeGuidePartView index={currentPart}/>:isAutomaticTap?<TapGuidePartView index={currentPart}/>:project.id==='directory-35'?<RoverArmGuidePartView index={currentPart}/>:isPickBalance&&balanceGuidePartModes[currentPart]?<BalanceGuidePartView index={currentPart} name={partName}/>:isPickBalance&&pickGuidePartModes[currentPart]?<PickRoverGuidePartView index={currentPart} name={partName}/>:<ProjectPartView name={partName}/>}</>
+                <>{isLineFollower?<LineGuidePartView index={currentPart}/>:isRoomController?<RoomGuidePartView index={currentPart}/>:isMotionPick?<MotionGuidePartView index={currentPart}/>:isGpsGsm?<LocatorGuidePartView index={currentPart}/>:isHorizonTracker?<HorizonGuidePartView index={currentPart}/>:isGsmEnergy?<GsmEnergyGuidePartView index={currentPart}/>:isBleArm?<BleArmGuidePartView index={currentPart}/>:isMimicHand?<MimicGuidePartView index={currentPart}/>:isSelfParking?<ParkingGuidePartView index={currentPart}/>:isWearableScope?<ScopeGuidePartView index={currentPart}/>:isAutomaticTap?<TapGuidePartView index={currentPart}/>:project.id==='directory-35'?<RoverArmGuidePartView index={currentPart}/>:isPickBalance&&balanceGuidePartModes[currentPart]?<BalanceGuidePartView index={currentPart} name={partName}/>:isPickBalance&&pickGuidePartModes[currentPart]?<PickRoverGuidePartView index={currentPart} name={partName}/>:<ProjectPartView name={partName}/>}</>
               </Suspense>
             </figure>
             <div className="gp-part-preview">
