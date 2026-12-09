@@ -1,0 +1,31 @@
+{
+  "scope": "Private browser upload sequence and local host driven by observed USB/circuit metals, actual switch/plunger movement from keyboard-held controls. Not real flashing/Bluetooth, complete guide/assembly, full native pointer or clearance evidence.",
+  "rows": [
+    {
+      "width": 1300,
+      "interruptedUploadRejected": true,
+      "successfulUpload": true,
+      "observedRightMovement": 53.75,
+      "observedBReturn": true,
+      "observedACollection": true,
+      "localSketchReadable": true,
+      "brokenSignalStopsUp": true,
+      "powerLossNeutralizes": true,
+      "flashPersists": true,
+      "errors": []
+    },
+    {
+      "width": 390,
+      "interruptedUploadRejected": true,
+      "successfulUpload": true,
+      "observedRightMovement": 55,
+      "observedBReturn": true,
+      "observedACollection": true,
+      "localSketchReadable": true,
+      "brokenSignalStopsUp": true,
+      "powerLossNeutralizes": true,
+      "flashPersists": true,
+      "errors": []
+    }
+  ]
+}

@@ -52,6 +52,14 @@ Native desktop1300px and phone390px runs verify independent fitting at both ends
 
 Computer/USB-A contact inspection, actual pointer/label coverage for the18new owners, complete cable/chassis clearance, enabled source/upload and the host demo remain open. Earlier Micro-B and harness proofs retain only their recorded scopes; they do not certify this newly added computer/cable.
 
+## Observed programming and local-host integration
+
+The private preview now mounts the runtime against actual observed USB and six-switch paths. Computer output is an explicit source control; board power additionally requires observed VBUS/ground and a complete cord. A local3000ms upload demonstration requires the full data path throughout and aborts on interruption instead of silently resuming. A completed sketch persists in simulated flash across power loss, while the MCU/controller resets and host outputs neutralize. This demonstration does not compile or flash a physical board.
+
+The simulated BLE host moves a bounded purple player from the debounced hat report. Fresh A collects a nearby star; B returns home. Its reference loop uses5ms steps and20ms sketch qualification, with observed switch samples held between rendered frames; foreground elapsed time is capped at50ms per frame, so background stalls cannot produce large catch-up movements. This is a browser host, not a real radio link. Three new unit tests cover upload gating/interruption/flash persistence and bounded movement/action edges;18focused tests and initial TypeScript pass. Final desktop1300px and phone390px runs pass interrupted upload rejection, successful upload, actual-switch Right movement, fresh A collection, B return, broken Up-lead stopping, immediate power-loss neutralization and persistent loaded flash. The complete local sketch renders and its download returns successfully on both widths. No browser errors or overflow; browser closes explicitly, exit0. Evidence: `evidence/ble-pad-host.json` and native/unit logs. Final TypeScript passes. This covers keyboard-held physical-cap/plunger paths, not a new all-parts pointer certificate.
+
+The host display is currently a separate2Dexercise; integrating its actual output into the3Dcomputer/phone remains open. The requested-link button also needs source-off wording refinement before release. Guided assembly, final visual/runtime integration, new USB-A part inspection/label coverage, complete clearance and guide/BOM alignment remain open; no sixth-stage registration is added.
+
 ## Remaining work
 
 Finish the USB supply/upload path and observed powered input admission, mechanical and wiring assembly animations, appropriate connection callouts, a clearly identified simulated host/game and reset/reconnect behavior. Align the published five-stage guide, kit/BOM, component imagery and selected3Dviews with this exact kit before sixth-stage release.
