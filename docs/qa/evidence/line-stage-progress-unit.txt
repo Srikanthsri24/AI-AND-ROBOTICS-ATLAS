@@ -1,0 +1,12 @@
+✔ resume discards partial playback and returns the next fitting paused (6.48624ms)
+✔ invalid/stale storage cannot restore impossible or differently sized stages (1.715755ms)
+✔ denied storage preserves an in-memory paused workflow and reset persists zero (0.749623ms)
+✔ every wiring checkpoint reconstructs exactly the ordered fitted endpoints, never partial motion (15.904666ms)
+ℹ tests 4
+ℹ suites 0
+ℹ pass 4
+ℹ fail 0
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 1443.176475

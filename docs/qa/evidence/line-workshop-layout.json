@@ -1,0 +1,41 @@
+{
+  "scope": "Seeded first fitting for layout; expandable explanation, visible model at initial viewport, no page overflow, then natural second fitting at both widths. Not full assembly proof.",
+  "rows": [
+    {
+      "viewport": {
+        "width": 1300,
+        "height": 1000
+      },
+      "layout": {
+        "canvasTop": 623.125,
+        "canvasBottom": 1193.125,
+        "visibleHeight": 376.875,
+        "overflow": false,
+        "detailsOpen": false,
+        "selected": "lf-cradle-left-front",
+        "expected": "lf-cradle-left-front",
+        "scrollY": 211
+      },
+      "nextNaturalFittingCompleted": true,
+      "errors": []
+    },
+    {
+      "viewport": {
+        "width": 390,
+        "height": 844
+      },
+      "layout": {
+        "canvasTop": 480.109375,
+        "canvasBottom": 820.109375,
+        "visibleHeight": 340,
+        "overflow": false,
+        "detailsOpen": false,
+        "selected": "lf-cradle-left-front",
+        "expected": "lf-cradle-left-front",
+        "scrollY": 300
+      },
+      "nextNaturalFittingCompleted": true,
+      "errors": []
+    }
+  ]
+}

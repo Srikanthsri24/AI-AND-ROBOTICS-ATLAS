@@ -1,0 +1,37 @@
+{
+  "scope": "Seed prerequisites and all but the final fitting; naturally complete the last fitting and Continue into the next paused chapter, ending at source-off calibration. Not full natural assembly of all prerequisites.",
+  "rows": [
+    {
+      "stage": "mechanics",
+      "seededCompleted": 54,
+      "naturalFinalFitting": true,
+      "next": "electronics",
+      "continued": true,
+      "errors": []
+    },
+    {
+      "stage": "electronics",
+      "seededCompleted": 9,
+      "naturalFinalFitting": true,
+      "next": "power",
+      "continued": true,
+      "errors": []
+    },
+    {
+      "stage": "power",
+      "seededCompleted": 24,
+      "naturalFinalFitting": true,
+      "next": "wiring",
+      "continued": true,
+      "errors": []
+    },
+    {
+      "stage": "wiring",
+      "seededCompleted": 39,
+      "naturalFinalFitting": true,
+      "next": "run",
+      "continued": true,
+      "errors": []
+    }
+  ]
+}

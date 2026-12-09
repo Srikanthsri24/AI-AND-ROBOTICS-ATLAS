@@ -1,0 +1,77 @@
+{
+  "scope": "Seeded one fitting per chapter and prerequisite records; then one natural next fitting, save, fresh-page restore paused at the correct next actual part, both widths. Not natural completion of all chapter prerequisites.",
+  "rows": [
+    {
+      "width": 1300,
+      "stage": "mechanics",
+      "seededCompleted": 1,
+      "naturalNextFittingSaved": 2,
+      "restoredPausedAtNextPart": true,
+      "storageDeniedBackReturn": false,
+      "errors": []
+    },
+    {
+      "width": 1300,
+      "stage": "electronics",
+      "seededCompleted": 1,
+      "naturalNextFittingSaved": 2,
+      "restoredPausedAtNextPart": true,
+      "storageDeniedBackReturn": true,
+      "errors": []
+    },
+    {
+      "width": 1300,
+      "stage": "power",
+      "seededCompleted": 1,
+      "naturalNextFittingSaved": 2,
+      "restoredPausedAtNextPart": true,
+      "storageDeniedBackReturn": false,
+      "errors": []
+    },
+    {
+      "width": 1300,
+      "stage": "wiring",
+      "seededCompleted": 1,
+      "naturalNextFittingSaved": 2,
+      "restoredPausedAtNextPart": true,
+      "storageDeniedBackReturn": false,
+      "errors": []
+    },
+    {
+      "width": 390,
+      "stage": "mechanics",
+      "seededCompleted": 1,
+      "naturalNextFittingSaved": 2,
+      "restoredPausedAtNextPart": true,
+      "storageDeniedBackReturn": false,
+      "errors": []
+    },
+    {
+      "width": 390,
+      "stage": "electronics",
+      "seededCompleted": 1,
+      "naturalNextFittingSaved": 2,
+      "restoredPausedAtNextPart": true,
+      "storageDeniedBackReturn": false,
+      "errors": []
+    },
+    {
+      "width": 390,
+      "stage": "power",
+      "seededCompleted": 1,
+      "naturalNextFittingSaved": 2,
+      "restoredPausedAtNextPart": true,
+      "storageDeniedBackReturn": false,
+      "errors": []
+    },
+    {
+      "width": 390,
+      "stage": "wiring",
+      "seededCompleted": 1,
+      "naturalNextFittingSaved": 2,
+      "restoredPausedAtNextPart": true,
+      "storageDeniedBackReturn": false,
+      "errors": []
+    }
+  ]
+}

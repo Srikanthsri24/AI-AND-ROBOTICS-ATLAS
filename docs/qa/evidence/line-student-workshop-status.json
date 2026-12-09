@@ -1,0 +1,20 @@
+{
+  "sourceSha256": "e5d552f975e89111cb82dec81474d7ff64c9a024b4397f3dcb0e48b7e450b0b4",
+  "focusedUnitTests": {
+    "passed": 107,
+    "failed": 0
+  },
+  "typescript": "passed",
+  "browser": {
+    "normalChapterResumeCases": 8,
+    "storageDeniedBackReturn": "passed",
+    "naturalFinalFittingTransitions": 4,
+    "compactLayoutWidths": [
+      1300,
+      390
+    ],
+    "lastChapterSourceOffReturn": "passed at initial shell checkpoint; final transitions corroborate safe entry"
+  },
+  "scope": "Seeded prerequisites/checkpoints are explicitly identified in reports. This does not prove a natural full130-fitting journey in the new shell.",
+  "publication": "Private local fixture only; directory77 remains unregistered and phase1 registry stays114/150."
+}

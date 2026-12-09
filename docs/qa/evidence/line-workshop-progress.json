@@ -1,0 +1,47 @@
+{
+  "scope": "One natural mechanical fitting/reload per width; separately seeded completed records test chapter gating/wiring restoration and safe source-off return. Not an all-chapter natural assembly proof.",
+  "rows": [
+    {
+      "width": 1300,
+      "naturalFirstFittingRestored": {
+        "state": {
+          "current": 1,
+          "completed": 1,
+          "progress": 0,
+          "playing": false
+        },
+        "firstPlacement": [
+          0,
+          0,
+          0
+        ],
+        "overflow": false
+      },
+      "seededCompletedWiringRestored": true,
+      "lastChapterRestored": "run",
+      "sourcesOff": true,
+      "errors": []
+    },
+    {
+      "width": 390,
+      "naturalFirstFittingRestored": {
+        "state": {
+          "current": 1,
+          "completed": 1,
+          "progress": 0,
+          "playing": false
+        },
+        "firstPlacement": [
+          0,
+          0,
+          0
+        ],
+        "overflow": false
+      },
+      "seededCompletedWiringRestored": true,
+      "lastChapterRestored": "run",
+      "sourcesOff": true,
+      "errors": []
+    }
+  ]
+}

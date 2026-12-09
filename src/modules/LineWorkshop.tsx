@@ -1,0 +1,33 @@
+import{lazy,Suspense,useCallback,useEffect,useRef,useState}from'react';
+import{lineLoadStage,type LineStage}from'../data/line-stage-progress';
+import{lineMechanicalSteps}from'../data/line-chassis-assembly';
+import{lineElectronicsSteps}from'../data/line-electronics';
+import{linePowerSteps}from'../data/line-power-assembly';
+import{lineHarnessSteps}from'../data/line-harness-assembly';
+import'./line-workshop.css';
+const Chassis=lazy(()=>import('./LineChassisStudy')),Electronics=lazy(()=>import('./LineElectronicsStudy')),Power=lazy(()=>import('./LinePowerStudy')),Connections=lazy(()=>import('./LineConnectorStudy'));
+const chapters=[
+ {id:'mechanics',label:'Chassis',title:'Build the chassis',description:'Fit the motor supports, wheels, caster, controller and downward-facing sensor. Each selected part moves into its actual mounting position.',total:lineMechanicalSteps.length},
+ {id:'electronics',label:'Electronics',title:'Fit the electronics',description:'Fit the motor-driver board and the small breadboard. Inspect the switch contacts and understand how a button press reaches the controller.',total:lineElectronicsSteps.length},
+ {id:'power',label:'Power supplies',title:'Fit the two power supplies',description:'Assemble the rear supports, four-AA holder and USB bank. Both outputs stay off while you fit the hardware.',total:linePowerSteps.length},
+ {id:'wiring',label:'Wiring',title:'Connect the labelled wires',description:'Follow every wire from its source to its destination. The motor and battery joints are prepared; fit the forty removable ends, then check continuity.',total:lineHarnessSteps.length},
+ {id:'run',label:'Calibrate & drive',title:'Calibrate, then drive',description:'Fit USB power and capture the light and dark references. Place the robot on the course, enable motor power, then press Start. Try a bend and a missing section of tape.',total:0},
+]as const;
+type Chapter=typeof chapters[number]['id'];
+const chapterKey='atlas:directory-77:workshop:chapter:v1';
+function initialCounts(){return Object.fromEntries(chapters.filter(c=>c.id!=='run').map(c=>[c.id,lineLoadStage(c.id as LineStage,c.total)]))as Record<LineStage,number>;}
+function unlocked(index:number,counts:Record<LineStage,number>){return chapters.slice(0,index).every(c=>c.id==='run'||counts[c.id]>=c.total);}
+export default function LineWorkshop(){const chapterNav=useRef<HTMLElement>(null);const[counts,setCounts]=useState(initialCounts),[chapter,setChapter]=useState<Chapter>(()=>{const counts=initialCounts();try{const saved=localStorage.getItem(chapterKey),i=chapters.findIndex(c=>c.id===saved);return i>=0&&unlocked(i,counts)?chapters[i].id:'mechanics';}catch{return'mechanics';}}),[storage,setStorage]=useState(''),index=chapters.findIndex(c=>c.id===chapter),current=chapters[index],completed=chapter==='run'?0:counts[chapter],ready=chapter!=='run'&&completed===current.total;
+ const onProgress=useCallback((stage:LineStage,value:number)=>setCounts(previous=>previous[stage]===value?previous:{...previous,[stage]:value}),[]);
+ useEffect(()=>{try{localStorage.setItem(chapterKey,chapter);}catch{setStorage('Your browser cannot save the selected chapter. Keep this page open to continue.');}},[chapter]);
+ useEffect(()=>{const nav=chapterNav.current,active=nav?.querySelector<HTMLElement>('[aria-current=step]');if(nav&&active&&nav.scrollWidth>nav.clientWidth)nav.scrollLeft=Math.max(0,active.offsetLeft-(nav.clientWidth-active.offsetWidth)/2);},[chapter]);
+ const focusWorkbench=()=>{if(chapterNav.current)window.scrollTo({top:chapterNav.current.getBoundingClientRect().top+window.scrollY-12,behavior:'auto'});};
+ useEffect(()=>{if(Object.values(counts).some(value=>value>0))requestAnimationFrame(focusWorkbench);},[chapter]);
+ const go=(id:Chapter)=>{setChapter(id);requestAnimationFrame(focusWorkbench);};
+ return<div className="line-workshop"><header className="line-workshop-hero"><a href={new URL('./#/project-builder/directory-77/overview',document.baseURI).href}>← Project guide</a><span className="line-workshop-eyebrow">ROBOTICS · GUIDED 3D WORKSHOP</span><h1>Line-following robot</h1><p>Fit the parts, trace every connection and test the calibrated robot.</p><div className="line-workshop-tags"><span>Arduino C++</span><span>3 sensors</span><span>2 power supplies</span></div><button className="line-workshop-open" onClick={focusWorkbench}>{Object.values(counts).some(value=>value>0)?'Continue this chapter':'Start the workshop'} →</button></header>
+ <nav ref={chapterNav} className="line-workshop-chapters" aria-label="Workshop chapters">{chapters.map((c,i)=><button key={c.id} disabled={!unlocked(i,counts)} aria-current={chapter===c.id?'step':undefined} onClick={()=>go(c.id)}><b>{c.id!=='run'&&counts[c.id]===c.total?'✓':i+1}</b><span><strong>{c.label}</strong><small>{c.id==='run'?'Calibrate, steer, stop':`${counts[c.id]} / ${c.total} fittings`}</small></span></button>)}</nav>
+ <section className={"line-workshop-intro"+(chapter==='run'?' has-note':'')}><div><span>CHAPTER {index+1} OF {chapters.length}</span><h2>{current.title}</h2><details><summary>What you’ll do in this chapter</summary><p>{current.description}</p></details></div>{chapter==='run'&&<aside>Saved calibration can be reused. Power always starts off and driving requires a fresh Start press.</aside>}</section>{storage&&<p role="status">{storage}</p>}
+ <div className="line-workshop-stage"><Suspense fallback={<div className="line-workshop-loading" role="status">Preparing the detailed workbench…</div>}>{chapter==='mechanics'?<Chassis rememberProgress initialCompleted={counts.mechanics} onProgress={onProgress}/>:chapter==='electronics'?<Electronics rememberProgress initialCompleted={counts.electronics} onProgress={onProgress}/>:chapter==='power'?<Power rememberProgress initialCompleted={counts.power} onProgress={onProgress}/>:chapter==='wiring'?<Connections key="wiring" showJackets guidedHarness rememberProgress initialCompleted={counts.wiring} onProgress={onProgress}/>:<Connections key="run" showJackets showUsb showCalibration showDrive/>}</Suspense></div>
+ <footer className="line-workshop-footer"><button disabled={index===0} onClick={()=>go(chapters[index-1].id)}>← Previous chapter</button><div><strong>{chapter==='run'?'Explore the complete robot':ready?'Chapter complete':`${completed} of ${current.total} fittings complete`}</strong><span>{chapter==='run'?'Compare the sensor readings with the wheel response.':ready?'Continue when you are ready.':'Play each fitting, read its label, then choose the next connection.'}</span></div>{index<chapters.length-1&&<button className="line-workshop-next" disabled={!ready} onClick={()=>go(chapters[index+1].id)}>Continue to {chapters[index+1].label} →</button>}</footer>
+ </div>;
+}
