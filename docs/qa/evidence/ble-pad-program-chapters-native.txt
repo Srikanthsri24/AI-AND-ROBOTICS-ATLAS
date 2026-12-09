@@ -1,0 +1,3 @@
+Integrated assembled gamepad program/play PASS 1300
+Integrated assembled gamepad program/play PASS 390
+BLE pad guided program browser closed

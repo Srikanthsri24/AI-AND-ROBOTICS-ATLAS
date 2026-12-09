@@ -1,0 +1,25 @@
+✔ rendered seating remains valid in a transformed construction frame (7.660754ms)
+✔ a misplaced rendered owner fails even when the requested unit is seated (1.794752ms)
+✔ hidden, incomplete or detached source solids cannot satisfy fitting (2.014363ms)
+✔ closure stays separate from the prepared base stage (0.696691ms)
+✔ extension seating follows the actual aligned plunger through its permitted stroke (9.162142ms)
+✔ missing, detached, displaced or excessive-travel plunger rejects extension seating (9.743689ms)
+✔ upload requires complete power/data and aborts instead of resuming on path loss (2.671632ms)
+✔ host movement uses hat directions, stays bounded and neutral stops (1.98368ms)
+✔ A collects only near a target on a fresh edge; B returns home (0.812525ms)
+✔ partial mechanical, wire, closure and USB positions survive without running state (6.428512ms)
+✔ wrong kit, malformed values, incomplete inventories and impossible phase prerequisites fail closed (4.316488ms)
+✔ saved payload cannot resume power, firmware, host, held buttons, motion or completion counters (1.54332ms)
+✔ unavailable storage is recoverable and invalid progress is never written (0.859936ms)
+✔ observed switch path drives the sketch only after qualification (4.790717ms)
+✔ power and program loss release immediately and reboot behind neutral guard (1.11783ms)
+✔ host loss releases even while powered; held reconnect cannot replay movement (0.424113ms)
+✔ missing return tie cannot synthesize a grounded input (0.81065ms)
+ℹ tests 17
+ℹ suites 0
+ℹ pass 17
+ℹ fail 0
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 1409.729121
