@@ -1,0 +1,354 @@
+{
+  "scope": "Actual USB meshes against non-instanced robot hardware and all harness jackets at seventeen fitting poses. Mating signal-contact intersections reported separately. Instanced hardware and between-pose clearance remain unproven.",
+  "rows": [
+    {
+      "travel": 16,
+      "candidates": 787,
+      "collisions": [],
+      "contacts": []
+    },
+    {
+      "travel": 15,
+      "candidates": 787,
+      "collisions": [],
+      "contacts": []
+    },
+    {
+      "travel": 14,
+      "candidates": 787,
+      "collisions": [],
+      "contacts": []
+    },
+    {
+      "travel": 13,
+      "candidates": 787,
+      "collisions": [],
+      "contacts": []
+    },
+    {
+      "travel": 12,
+      "candidates": 787,
+      "collisions": [],
+      "contacts": []
+    },
+    {
+      "travel": 11,
+      "candidates": 787,
+      "collisions": [],
+      "contacts": []
+    },
+    {
+      "travel": 10,
+      "candidates": 787,
+      "collisions": [],
+      "contacts": []
+    },
+    {
+      "travel": 9,
+      "candidates": 787,
+      "collisions": [],
+      "contacts": []
+    },
+    {
+      "travel": 8,
+      "candidates": 790,
+      "collisions": [],
+      "contacts": []
+    },
+    {
+      "travel": 7,
+      "candidates": 804,
+      "collisions": [],
+      "contacts": []
+    },
+    {
+      "travel": 6,
+      "candidates": 808,
+      "collisions": [],
+      "contacts": [
+        {
+          "part": "lf-usb-a-vbus",
+          "solid": "lf-usb-a-finger-1",
+          "target": "lf-logic-usb-contact-1",
+          "targetSolid": ""
+        },
+        {
+          "part": "lf-usb-a-d-minus",
+          "solid": "lf-usb-a-finger-2",
+          "target": "lf-logic-usb-contact-2",
+          "targetSolid": ""
+        },
+        {
+          "part": "lf-usb-a-d-plus",
+          "solid": "lf-usb-a-finger-3",
+          "target": "lf-logic-usb-contact-3",
+          "targetSolid": ""
+        },
+        {
+          "part": "lf-usb-a-gnd",
+          "solid": "lf-usb-a-finger-4",
+          "target": "lf-logic-usb-contact-4",
+          "targetSolid": ""
+        }
+      ]
+    },
+    {
+      "travel": 5,
+      "candidates": 811,
+      "collisions": [],
+      "contacts": [
+        {
+          "part": "lf-usb-a-vbus",
+          "solid": "lf-usb-a-finger-1",
+          "target": "lf-logic-usb-contact-1",
+          "targetSolid": ""
+        },
+        {
+          "part": "lf-usb-a-d-minus",
+          "solid": "lf-usb-a-finger-2",
+          "target": "lf-logic-usb-contact-2",
+          "targetSolid": ""
+        },
+        {
+          "part": "lf-usb-a-d-plus",
+          "solid": "lf-usb-a-finger-3",
+          "target": "lf-logic-usb-contact-3",
+          "targetSolid": ""
+        },
+        {
+          "part": "lf-usb-a-gnd",
+          "solid": "lf-usb-a-finger-4",
+          "target": "lf-logic-usb-contact-4",
+          "targetSolid": ""
+        }
+      ]
+    },
+    {
+      "travel": 4,
+      "candidates": 815,
+      "collisions": [],
+      "contacts": [
+        {
+          "part": "lf-usb-a-vbus",
+          "solid": "lf-usb-a-finger-1",
+          "target": "lf-logic-usb-contact-1",
+          "targetSolid": ""
+        },
+        {
+          "part": "lf-usb-a-d-minus",
+          "solid": "lf-usb-a-finger-2",
+          "target": "lf-logic-usb-contact-2",
+          "targetSolid": ""
+        },
+        {
+          "part": "lf-usb-a-d-plus",
+          "solid": "lf-usb-a-finger-3",
+          "target": "lf-logic-usb-contact-3",
+          "targetSolid": ""
+        },
+        {
+          "part": "lf-usb-a-gnd",
+          "solid": "lf-usb-a-finger-4",
+          "target": "lf-logic-usb-contact-4",
+          "targetSolid": ""
+        }
+      ]
+    },
+    {
+      "travel": 3,
+      "candidates": 820,
+      "collisions": [],
+      "contacts": [
+        {
+          "part": "lf-usb-a-vbus",
+          "solid": "lf-usb-a-finger-1",
+          "target": "lf-logic-usb-contact-1",
+          "targetSolid": ""
+        },
+        {
+          "part": "lf-usb-a-d-minus",
+          "solid": "lf-usb-a-finger-2",
+          "target": "lf-logic-usb-contact-2",
+          "targetSolid": ""
+        },
+        {
+          "part": "lf-usb-a-d-plus",
+          "solid": "lf-usb-a-finger-3",
+          "target": "lf-logic-usb-contact-3",
+          "targetSolid": ""
+        },
+        {
+          "part": "lf-usb-a-gnd",
+          "solid": "lf-usb-a-finger-4",
+          "target": "lf-logic-usb-contact-4",
+          "targetSolid": ""
+        }
+      ]
+    },
+    {
+      "travel": 2,
+      "candidates": 824,
+      "collisions": [],
+      "contacts": [
+        {
+          "part": "lf-usb-b-vbus",
+          "solid": "lf-usb-b-finger-1",
+          "target": "room-uno-usb-contact-1",
+          "targetSolid": "room-uno-usb-contact-1"
+        },
+        {
+          "part": "lf-usb-b-d-minus",
+          "solid": "lf-usb-b-finger-2",
+          "target": "room-uno-usb-contact-2",
+          "targetSolid": "room-uno-usb-contact-2"
+        },
+        {
+          "part": "lf-usb-b-d-plus",
+          "solid": "lf-usb-b-finger-3",
+          "target": "room-uno-usb-contact-3",
+          "targetSolid": "room-uno-usb-contact-3"
+        },
+        {
+          "part": "lf-usb-b-gnd",
+          "solid": "lf-usb-b-finger-4",
+          "target": "room-uno-usb-contact-4",
+          "targetSolid": "room-uno-usb-contact-4"
+        },
+        {
+          "part": "lf-usb-a-vbus",
+          "solid": "lf-usb-a-finger-1",
+          "target": "lf-logic-usb-contact-1",
+          "targetSolid": ""
+        },
+        {
+          "part": "lf-usb-a-d-minus",
+          "solid": "lf-usb-a-finger-2",
+          "target": "lf-logic-usb-contact-2",
+          "targetSolid": ""
+        },
+        {
+          "part": "lf-usb-a-d-plus",
+          "solid": "lf-usb-a-finger-3",
+          "target": "lf-logic-usb-contact-3",
+          "targetSolid": ""
+        },
+        {
+          "part": "lf-usb-a-gnd",
+          "solid": "lf-usb-a-finger-4",
+          "target": "lf-logic-usb-contact-4",
+          "targetSolid": ""
+        }
+      ]
+    },
+    {
+      "travel": 1,
+      "candidates": 825,
+      "collisions": [],
+      "contacts": [
+        {
+          "part": "lf-usb-b-vbus",
+          "solid": "lf-usb-b-finger-1",
+          "target": "room-uno-usb-contact-1",
+          "targetSolid": "room-uno-usb-contact-1"
+        },
+        {
+          "part": "lf-usb-b-d-minus",
+          "solid": "lf-usb-b-finger-2",
+          "target": "room-uno-usb-contact-2",
+          "targetSolid": "room-uno-usb-contact-2"
+        },
+        {
+          "part": "lf-usb-b-d-plus",
+          "solid": "lf-usb-b-finger-3",
+          "target": "room-uno-usb-contact-3",
+          "targetSolid": "room-uno-usb-contact-3"
+        },
+        {
+          "part": "lf-usb-b-gnd",
+          "solid": "lf-usb-b-finger-4",
+          "target": "room-uno-usb-contact-4",
+          "targetSolid": "room-uno-usb-contact-4"
+        },
+        {
+          "part": "lf-usb-a-vbus",
+          "solid": "lf-usb-a-finger-1",
+          "target": "lf-logic-usb-contact-1",
+          "targetSolid": ""
+        },
+        {
+          "part": "lf-usb-a-d-minus",
+          "solid": "lf-usb-a-finger-2",
+          "target": "lf-logic-usb-contact-2",
+          "targetSolid": ""
+        },
+        {
+          "part": "lf-usb-a-d-plus",
+          "solid": "lf-usb-a-finger-3",
+          "target": "lf-logic-usb-contact-3",
+          "targetSolid": ""
+        },
+        {
+          "part": "lf-usb-a-gnd",
+          "solid": "lf-usb-a-finger-4",
+          "target": "lf-logic-usb-contact-4",
+          "targetSolid": ""
+        }
+      ]
+    },
+    {
+      "travel": 0,
+      "candidates": 825,
+      "collisions": [],
+      "contacts": [
+        {
+          "part": "lf-usb-b-vbus",
+          "solid": "lf-usb-b-finger-1",
+          "target": "room-uno-usb-contact-1",
+          "targetSolid": "room-uno-usb-contact-1"
+        },
+        {
+          "part": "lf-usb-b-d-minus",
+          "solid": "lf-usb-b-finger-2",
+          "target": "room-uno-usb-contact-2",
+          "targetSolid": "room-uno-usb-contact-2"
+        },
+        {
+          "part": "lf-usb-b-d-plus",
+          "solid": "lf-usb-b-finger-3",
+          "target": "room-uno-usb-contact-3",
+          "targetSolid": "room-uno-usb-contact-3"
+        },
+        {
+          "part": "lf-usb-b-gnd",
+          "solid": "lf-usb-b-finger-4",
+          "target": "room-uno-usb-contact-4",
+          "targetSolid": "room-uno-usb-contact-4"
+        },
+        {
+          "part": "lf-usb-a-vbus",
+          "solid": "lf-usb-a-finger-1",
+          "target": "lf-logic-usb-contact-1",
+          "targetSolid": ""
+        },
+        {
+          "part": "lf-usb-a-d-minus",
+          "solid": "lf-usb-a-finger-2",
+          "target": "lf-logic-usb-contact-2",
+          "targetSolid": ""
+        },
+        {
+          "part": "lf-usb-a-d-plus",
+          "solid": "lf-usb-a-finger-3",
+          "target": "lf-logic-usb-contact-3",
+          "targetSolid": ""
+        },
+        {
+          "part": "lf-usb-a-gnd",
+          "solid": "lf-usb-a-finger-4",
+          "target": "lf-logic-usb-contact-4",
+          "targetSolid": ""
+        }
+      ]
+    }
+  ]
+}

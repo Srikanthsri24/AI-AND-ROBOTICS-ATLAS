@@ -1,0 +1,29 @@
+{
+  "scope": "Incremental actual pointer/highlight/label/explanation targets; terminal status is required for complete coverage",
+  "coverage": [
+    {
+      "width": 1300,
+      "id": "lf-usb-b-grip"
+    },
+    {
+      "width": 1300,
+      "id": "lf-usb-a-grip"
+    },
+    {
+      "width": 1300,
+      "id": "lf-usb-cord"
+    },
+    {
+      "width": 390,
+      "id": "lf-usb-b-grip"
+    },
+    {
+      "width": 390,
+      "id": "lf-usb-a-grip"
+    },
+    {
+      "width": 390,
+      "id": "lf-usb-cord"
+    }
+  ]
+}

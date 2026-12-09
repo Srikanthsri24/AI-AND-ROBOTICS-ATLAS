@@ -1,0 +1,9 @@
+Actual connector click, highlight, surface label and explanation PASS 1300 lf-usb-b-grip
+Actual connector click, highlight, surface label and explanation PASS 1300 lf-usb-a-grip
+Actual connector click, highlight, surface label and explanation PASS 1300 lf-usb-cord
+USB grip/cord workbench PASS 1300
+Actual connector click, highlight, surface label and explanation PASS 390 lf-usb-b-grip
+Actual connector click, highlight, surface label and explanation PASS 390 lf-usb-a-grip
+Actual connector click, highlight, surface label and explanation PASS 390 lf-usb-cord
+USB grip/cord workbench PASS 390
+Line USB clicks browser closed
