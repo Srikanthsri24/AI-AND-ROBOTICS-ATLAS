@@ -1,0 +1,7 @@
+Observed upload complete 1300
+Observed A collection 1300
+Observed upload and gamepad host PASS 1300
+Observed upload complete 390
+Observed A collection 390
+Observed upload and gamepad host PASS 390
+BLE pad host browser closed

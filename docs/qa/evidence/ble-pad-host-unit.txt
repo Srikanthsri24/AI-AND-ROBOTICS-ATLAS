@@ -1,0 +1,26 @@
+✔ all64 actual switch combinations produce independent ground paths (8.573171ms)
+✔ opening each daisy-chain link isolates only its downstream controls (1.035478ms)
+✔ a broken GPIO lead or an unfitted switch leg does not fabricate a press (1.925481ms)
+✔ a missing prepared return tie cannot bridge incoming and outgoing plugs (0.584603ms)
+✔ powered pull-ups are modeled only after supply and firmware are both valid (0.653603ms)
+✔ pin order and debounce are anchored to the supplied six-button sketch (16.144555ms)
+✔ initial connection sends neutral once; input changes qualify at20ms (1.326924ms)
+✔ held controls at connection block stale presses until every raw and stable key is released (0.375875ms)
+✔ all64 switch combinations map opposing axes, diagonals and two action bits independently (1.373593ms)
+✔ bounce restarts qualification and uint32 rollover preserves20ms timing (0.403057ms)
+✔ disconnect scans inputs without notifications; reconnect neutralizes before accepting new commands (0.702769ms)
+✔ upload requires complete power/data and aborts instead of resuming on path loss (4.185751ms)
+✔ host movement uses hat directions, stays bounded and neutral stops (2.128488ms)
+✔ A collects only near a target on a fresh edge; B returns home (0.821132ms)
+✔ observed switch path drives the sketch only after qualification (4.773875ms)
+✔ power and program loss release immediately and reboot behind neutral guard (1.137084ms)
+✔ host loss releases even while powered; held reconnect cannot replay movement (0.696912ms)
+✔ missing return tie cannot synthesize a grounded input (2.454452ms)
+ℹ tests 18
+ℹ suites 0
+ℹ pass 18
+ℹ fail 0
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 1324.385271
