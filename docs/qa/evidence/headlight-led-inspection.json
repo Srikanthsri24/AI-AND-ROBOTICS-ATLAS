@@ -1,0 +1,243 @@
+{
+  "scope": "All eight unpowered LED-lead inspection selections at both widths. Retained lens moves above the deck and in front of the fascia; actual selected lead first-surface labels and geometry retention. Complements full component tour; not an arbitrary-motion/static-clearance, powered optical or completed workshop certificate.",
+  "rows": [
+    {
+      "width": 1300,
+      "inspections": [
+        {
+          "id": "hl-led-0-anode",
+          "lensMin": [
+            130.30000000596047,
+            38.09999990463257,
+            -55.90000009536743
+          ],
+          "lensMax": [
+            136,
+            43.90000009536743,
+            -50.09999990463257
+          ],
+          "firstOwner": "hl-led-0-anode"
+        },
+        {
+          "id": "hl-led-0-cathode",
+          "lensMin": [
+            130.30000000596047,
+            38.09999990463257,
+            -55.90000009536743
+          ],
+          "lensMax": [
+            136,
+            43.90000009536743,
+            -50.09999990463257
+          ],
+          "firstOwner": "hl-led-0-cathode"
+        },
+        {
+          "id": "hl-led-1-anode",
+          "lensMin": [
+            130.30000000596047,
+            38.09999990463257,
+            50.09999990463257
+          ],
+          "lensMax": [
+            136,
+            43.90000009536743,
+            55.90000009536743
+          ],
+          "firstOwner": "hl-led-1-anode"
+        },
+        {
+          "id": "hl-led-1-cathode",
+          "lensMin": [
+            130.30000000596047,
+            38.09999990463257,
+            50.09999990463257
+          ],
+          "lensMax": [
+            136,
+            43.90000009536743,
+            55.90000009536743
+          ],
+          "firstOwner": "hl-led-1-cathode"
+        },
+        {
+          "id": "hl-led-2-anode",
+          "lensMin": [
+            130.30000000596047,
+            38.09999990463257,
+            -37.90000009536743
+          ],
+          "lensMax": [
+            136,
+            43.90000009536743,
+            -32.09999990463257
+          ],
+          "firstOwner": "hl-led-2-anode"
+        },
+        {
+          "id": "hl-led-2-cathode",
+          "lensMin": [
+            130.30000000596047,
+            38.09999990463257,
+            -37.90000009536743
+          ],
+          "lensMax": [
+            136,
+            43.90000009536743,
+            -32.09999990463257
+          ],
+          "firstOwner": "hl-led-2-cathode"
+        },
+        {
+          "id": "hl-led-3-anode",
+          "lensMin": [
+            130.30000000596047,
+            38.09999990463257,
+            32.09999990463257
+          ],
+          "lensMax": [
+            136,
+            43.90000009536743,
+            37.90000009536743
+          ],
+          "firstOwner": "hl-led-3-anode"
+        },
+        {
+          "id": "hl-led-3-cathode",
+          "lensMin": [
+            130.30000000596047,
+            38.09999990463257,
+            32.09999990463257
+          ],
+          "lensMax": [
+            136,
+            43.90000009536743,
+            37.90000009536743
+          ],
+          "firstOwner": "hl-led-3-cathode"
+        }
+      ],
+      "retainedGeometry": true,
+      "errors": []
+    },
+    {
+      "width": 390,
+      "inspections": [
+        {
+          "id": "hl-led-0-anode",
+          "lensMin": [
+            130.30000000596047,
+            38.09999990463257,
+            -55.90000009536743
+          ],
+          "lensMax": [
+            136,
+            43.90000009536743,
+            -50.09999990463257
+          ],
+          "firstOwner": "hl-led-0-anode"
+        },
+        {
+          "id": "hl-led-0-cathode",
+          "lensMin": [
+            130.30000000596047,
+            38.09999990463257,
+            -55.90000009536743
+          ],
+          "lensMax": [
+            136,
+            43.90000009536743,
+            -50.09999990463257
+          ],
+          "firstOwner": "hl-led-0-cathode"
+        },
+        {
+          "id": "hl-led-1-anode",
+          "lensMin": [
+            130.30000000596047,
+            38.09999990463257,
+            50.09999990463257
+          ],
+          "lensMax": [
+            136,
+            43.90000009536743,
+            55.90000009536743
+          ],
+          "firstOwner": "hl-led-1-anode"
+        },
+        {
+          "id": "hl-led-1-cathode",
+          "lensMin": [
+            130.30000000596047,
+            38.09999990463257,
+            50.09999990463257
+          ],
+          "lensMax": [
+            136,
+            43.90000009536743,
+            55.90000009536743
+          ],
+          "firstOwner": "hl-led-1-cathode"
+        },
+        {
+          "id": "hl-led-2-anode",
+          "lensMin": [
+            130.30000000596047,
+            38.09999990463257,
+            -37.90000009536743
+          ],
+          "lensMax": [
+            136,
+            43.90000009536743,
+            -32.09999990463257
+          ],
+          "firstOwner": "hl-led-2-anode"
+        },
+        {
+          "id": "hl-led-2-cathode",
+          "lensMin": [
+            130.30000000596047,
+            38.09999990463257,
+            -37.90000009536743
+          ],
+          "lensMax": [
+            136,
+            43.90000009536743,
+            -32.09999990463257
+          ],
+          "firstOwner": "hl-led-2-cathode"
+        },
+        {
+          "id": "hl-led-3-anode",
+          "lensMin": [
+            130.30000000596047,
+            38.09999990463257,
+            32.09999990463257
+          ],
+          "lensMax": [
+            136,
+            43.90000009536743,
+            37.90000009536743
+          ],
+          "firstOwner": "hl-led-3-anode"
+        },
+        {
+          "id": "hl-led-3-cathode",
+          "lensMin": [
+            130.30000000596047,
+            38.09999990463257,
+            32.09999990463257
+          ],
+          "lensMax": [
+            136,
+            43.90000009536743,
+            37.90000009536743
+          ],
+          "firstOwner": "hl-led-3-cathode"
+        }
+      ],
+      "retainedGeometry": true,
+      "errors": []
+    }
+  ]
+}

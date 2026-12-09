@@ -1,0 +1,1151 @@
+{
+  "scope": "Private unpowered headlight component foundation: actual owner inventory, recorded first-surface labels, native source clicks/material highlighting, retained geometry and specific bore/formed-lead/bond/pair-position checks. Later lens-inspection pose checks are recorded separately. Not a powered circuit, full assembly, optical behavior, full clearance or workshop release certificate.",
+  "rows": [
+    {
+      "width": 1300,
+      "inventory": {
+        "owners": [
+          "hl-axle-0",
+          "hl-axle-1",
+          "hl-bb-base",
+          "hl-bb-shell",
+          "hl-bb-tie-1-ae",
+          "hl-bb-tie-1-fj",
+          "hl-bb-tie-10-ae",
+          "hl-bb-tie-10-fj",
+          "hl-bb-tie-11-ae",
+          "hl-bb-tie-11-fj",
+          "hl-bb-tie-12-ae",
+          "hl-bb-tie-12-fj",
+          "hl-bb-tie-13-ae",
+          "hl-bb-tie-13-fj",
+          "hl-bb-tie-14-ae",
+          "hl-bb-tie-14-fj",
+          "hl-bb-tie-15-ae",
+          "hl-bb-tie-15-fj",
+          "hl-bb-tie-16-ae",
+          "hl-bb-tie-16-fj",
+          "hl-bb-tie-17-ae",
+          "hl-bb-tie-17-fj",
+          "hl-bb-tie-2-ae",
+          "hl-bb-tie-2-fj",
+          "hl-bb-tie-3-ae",
+          "hl-bb-tie-3-fj",
+          "hl-bb-tie-4-ae",
+          "hl-bb-tie-4-fj",
+          "hl-bb-tie-5-ae",
+          "hl-bb-tie-5-fj",
+          "hl-bb-tie-6-ae",
+          "hl-bb-tie-6-fj",
+          "hl-bb-tie-7-ae",
+          "hl-bb-tie-7-fj",
+          "hl-bb-tie-8-ae",
+          "hl-bb-tie-8-fj",
+          "hl-bb-tie-9-ae",
+          "hl-bb-tie-9-fj",
+          "hl-bearing-0-0",
+          "hl-bearing-0-1",
+          "hl-bearing-1-0",
+          "hl-bearing-1-1",
+          "hl-board-post-0",
+          "hl-board-post-1",
+          "hl-board-post-2",
+          "hl-board-post-3",
+          "hl-board-screw-0",
+          "hl-board-screw-1",
+          "hl-board-screw-2",
+          "hl-board-screw-3",
+          "hl-body",
+          "hl-deck",
+          "hl-hood",
+          "hl-hood-mount",
+          "hl-hub-0-0",
+          "hl-hub-0-1",
+          "hl-hub-1-0",
+          "hl-hub-1-1",
+          "hl-ldr-front",
+          "hl-ldr-front-signal",
+          "hl-ldr-front-supply",
+          "hl-ldr-roof",
+          "hl-ldr-roof-signal",
+          "hl-ldr-roof-supply",
+          "hl-led-0",
+          "hl-led-0-anode",
+          "hl-led-0-cathode",
+          "hl-led-1",
+          "hl-led-1-anode",
+          "hl-led-1-cathode",
+          "hl-led-2",
+          "hl-led-2-anode",
+          "hl-led-2-cathode",
+          "hl-led-3",
+          "hl-led-3-anode",
+          "hl-led-3-cathode",
+          "hl-resistor-front",
+          "hl-resistor-front-a",
+          "hl-resistor-front-b",
+          "hl-resistor-high-left",
+          "hl-resistor-high-left-a",
+          "hl-resistor-high-left-b",
+          "hl-resistor-high-right",
+          "hl-resistor-high-right-a",
+          "hl-resistor-high-right-b",
+          "hl-resistor-low-left",
+          "hl-resistor-low-left-a",
+          "hl-resistor-low-left-b",
+          "hl-resistor-low-right",
+          "hl-resistor-low-right-a",
+          "hl-resistor-low-right-b",
+          "hl-resistor-roof",
+          "hl-resistor-roof-a",
+          "hl-resistor-roof-b",
+          "hl-roof",
+          "hl-start-cap",
+          "hl-start-case",
+          "hl-start-terminal-a",
+          "hl-start-terminal-b",
+          "hl-tyre-0-0",
+          "hl-tyre-0-1",
+          "hl-tyre-1-0",
+          "hl-tyre-1-1",
+          "hl-uno-element-C1",
+          "hl-uno-element-C10",
+          "hl-uno-element-C11",
+          "hl-uno-element-C2",
+          "hl-uno-element-C3",
+          "hl-uno-element-C4",
+          "hl-uno-element-C5",
+          "hl-uno-element-C6",
+          "hl-uno-element-C7",
+          "hl-uno-element-C8",
+          "hl-uno-element-C9",
+          "hl-uno-element-D1",
+          "hl-uno-element-D2",
+          "hl-uno-element-D3",
+          "hl-uno-element-F1",
+          "hl-uno-element-ICSP",
+          "hl-uno-element-ICSP1",
+          "hl-uno-element-L",
+          "hl-uno-element-L1",
+          "hl-uno-element-L2",
+          "hl-uno-element-ON",
+          "hl-uno-element-PC1",
+          "hl-uno-element-PC2",
+          "hl-uno-element-R1",
+          "hl-uno-element-R2",
+          "hl-uno-element-RESET",
+          "hl-uno-element-RN1",
+          "hl-uno-element-RN2",
+          "hl-uno-element-RN3",
+          "hl-uno-element-RN4",
+          "hl-uno-element-RX",
+          "hl-uno-element-T1",
+          "hl-uno-element-TX",
+          "hl-uno-element-U1",
+          "hl-uno-element-U2",
+          "hl-uno-element-U3",
+          "hl-uno-element-U5",
+          "hl-uno-element-X1",
+          "hl-uno-element-X2",
+          "hl-uno-element-Y1",
+          "hl-uno-element-Y2",
+          "hl-uno-element-Z1",
+          "hl-uno-element-Z2",
+          "hl-uno-element-ZU4",
+          "hl-uno-pcb",
+          "hl-uno-socket-3V3",
+          "hl-uno-socket-5V",
+          "hl-uno-socket-A0",
+          "hl-uno-socket-A1",
+          "hl-uno-socket-A2",
+          "hl-uno-socket-A3",
+          "hl-uno-socket-A4",
+          "hl-uno-socket-A5",
+          "hl-uno-socket-AREF",
+          "hl-uno-socket-D0",
+          "hl-uno-socket-D1",
+          "hl-uno-socket-D10",
+          "hl-uno-socket-D11",
+          "hl-uno-socket-D12",
+          "hl-uno-socket-D13",
+          "hl-uno-socket-D2",
+          "hl-uno-socket-D3",
+          "hl-uno-socket-D4",
+          "hl-uno-socket-D5",
+          "hl-uno-socket-D6",
+          "hl-uno-socket-D7",
+          "hl-uno-socket-D8",
+          "hl-uno-socket-D9",
+          "hl-uno-socket-GND-D",
+          "hl-uno-socket-GND-P1",
+          "hl-uno-socket-GND-P2",
+          "hl-uno-socket-IOREF",
+          "hl-uno-socket-NC",
+          "hl-uno-socket-RESET",
+          "hl-uno-socket-SCL",
+          "hl-uno-socket-SDA",
+          "hl-uno-socket-VIN",
+          "hl-uno-tracks",
+          "hl-uno-unpopulated-JP2"
+        ],
+        "meshes": 1388,
+        "unknown": []
+      },
+      "mechanical": {
+        "openingRays": [
+          "roof lead bore 26.73",
+          "roof lead bore 29.27",
+          "LED fascia bore -53",
+          "LED fascia bore 53",
+          "LED fascia bore -35",
+          "LED fascia bore 35",
+          "hub bore 0-0",
+          "bearing bore 0-0",
+          "hub bore 0-1",
+          "bearing bore 0-1",
+          "hub bore 1-0",
+          "bearing bore 1-0",
+          "hub bore 1-1",
+          "bearing bore 1-1",
+          "lower hood clearance sample 0",
+          "lower hood clearance sample 1",
+          "lower hood clearance sample 2",
+          "lower hood clearance sample 3",
+          "lower hood clearance sample 4",
+          "lower hood clearance sample 5",
+          "lower hood clearance sample 6",
+          "lower hood clearance sample 7",
+          "lower hood clearance sample 8",
+          "lower hood clearance sample 9",
+          "lower hood clearance sample 10",
+          "lower hood clearance sample 11",
+          "lower hood clearance sample 12",
+          "lower hood clearance sample 13",
+          "lower hood clearance sample 14",
+          "lower hood clearance sample 15",
+          "lower hood clearance sample 16",
+          "actual Uno PCB mount 0",
+          "actual Uno support bore 0",
+          "actual Uno PCB mount 1",
+          "actual Uno support bore 1",
+          "actual Uno PCB mount 2",
+          "actual Uno support bore 2",
+          "actual Uno PCB mount 3",
+          "actual Uno support bore 3"
+        ],
+        "resistorContacts": [
+          {
+            "id": "hl-resistor-roof-a",
+            "tip": [
+              -92.78,
+              32.5,
+              25.03
+            ],
+            "gap": 0.5000003799796104
+          },
+          {
+            "id": "hl-resistor-roof-b",
+            "tip": [
+              -85.16,
+              32.5,
+              25.03
+            ],
+            "gap": 0.5000003799796104
+          },
+          {
+            "id": "hl-resistor-front-a",
+            "tip": [
+              -82.62,
+              32.5,
+              25.03
+            ],
+            "gap": 0.49999990314245224
+          },
+          {
+            "id": "hl-resistor-front-b",
+            "tip": [
+              -75,
+              32.5,
+              25.03
+            ],
+            "gap": 0.5000000223517418
+          },
+          {
+            "id": "hl-resistor-low-left-a",
+            "tip": [
+              -92.78,
+              32.5,
+              45.35
+            ],
+            "gap": 0.5000003799796104
+          },
+          {
+            "id": "hl-resistor-low-left-b",
+            "tip": [
+              -85.16,
+              32.5,
+              45.35
+            ],
+            "gap": 0.5000003799796104
+          },
+          {
+            "id": "hl-resistor-low-right-a",
+            "tip": [
+              -90.24,
+              32.5,
+              47.89
+            ],
+            "gap": 0.5000003799796104
+          },
+          {
+            "id": "hl-resistor-low-right-b",
+            "tip": [
+              -82.62,
+              32.5,
+              47.89
+            ],
+            "gap": 0.49999990314245224
+          },
+          {
+            "id": "hl-resistor-high-left-a",
+            "tip": [
+              -87.7,
+              32.5,
+              50.43
+            ],
+            "gap": 0.5000003799796104
+          },
+          {
+            "id": "hl-resistor-high-left-b",
+            "tip": [
+              -80.08,
+              32.5,
+              50.43
+            ],
+            "gap": 0.49999990314245224
+          },
+          {
+            "id": "hl-resistor-high-right-a",
+            "tip": [
+              -62.3,
+              32.5,
+              52.97
+            ],
+            "gap": 0.5000003799796104
+          },
+          {
+            "id": "hl-resistor-high-right-b",
+            "tip": [
+              -54.68,
+              32.5,
+              52.97
+            ],
+            "gap": 0.5000003799796104
+          }
+        ],
+        "ledBonds": [
+          {
+            "id": 0,
+            "tip": [
+              124.87,
+              33.5,
+              -53
+            ],
+            "dieMin": [
+              124.74999999970197,
+              33.32500000298023,
+              -53.17499999701977
+            ],
+            "dieMax": [
+              124.89000000029802,
+              33.67499999701977,
+              -52.82500000298023
+            ]
+          },
+          {
+            "id": 1,
+            "tip": [
+              124.87,
+              33.5,
+              53
+            ],
+            "dieMin": [
+              124.74999999970197,
+              33.32500000298023,
+              52.82500000298023
+            ],
+            "dieMax": [
+              124.89000000029802,
+              33.67499999701977,
+              53.17499999701977
+            ]
+          },
+          {
+            "id": 2,
+            "tip": [
+              124.87,
+              33.5,
+              -35
+            ],
+            "dieMin": [
+              124.74999999970197,
+              33.32500000298023,
+              -35.17499999701977
+            ],
+            "dieMax": [
+              124.89000000029802,
+              33.67499999701977,
+              -34.82500000298023
+            ]
+          },
+          {
+            "id": 3,
+            "tip": [
+              124.87,
+              33.5,
+              35
+            ],
+            "dieMin": [
+              124.74999999970197,
+              33.32500000298023,
+              34.82500000298023
+            ],
+            "dieMax": [
+              124.89000000029802,
+              33.67499999701977,
+              35.17499999701977
+            ]
+          }
+        ],
+        "lampPositions": [
+          {
+            "id": "hl-led-0",
+            "role": "Low-left",
+            "centre": [
+              125.15000000298024,
+              33,
+              -53
+            ]
+          },
+          {
+            "id": "hl-led-1",
+            "role": "Low-right",
+            "centre": [
+              125.15000000298024,
+              33,
+              53
+            ]
+          },
+          {
+            "id": "hl-led-2",
+            "role": "High-left",
+            "centre": [
+              125.15000000298024,
+              33,
+              -35
+            ]
+          },
+          {
+            "id": "hl-led-3",
+            "role": "High-right",
+            "centre": [
+              125.15000000298024,
+              33,
+              35
+            ]
+          }
+        ],
+        "scope": "Prepared bore-centre/sample rays and twelve actual formed resistor tips with their rendered spring gaps. Not full static/swept collision or electrical-network certification."
+      },
+      "selected": [
+        {
+          "id": "hl-deck",
+          "first": "hl-deck"
+        },
+        {
+          "id": "hl-body",
+          "first": "hl-body"
+        },
+        {
+          "id": "hl-roof",
+          "first": "hl-roof"
+        },
+        {
+          "id": "hl-tyre-0-0",
+          "first": "hl-tyre-0-0"
+        },
+        {
+          "id": "hl-hub-1-1",
+          "first": "hl-hub-1-1"
+        },
+        {
+          "id": "hl-bearing-0-0",
+          "first": "hl-bearing-0-0"
+        },
+        {
+          "id": "hl-axle-0",
+          "first": "hl-axle-0"
+        },
+        {
+          "id": "hl-hood",
+          "first": "hl-hood"
+        },
+        {
+          "id": "hl-hood-mount",
+          "first": "hl-hood-mount"
+        },
+        {
+          "id": "hl-ldr-roof",
+          "first": "hl-ldr-roof"
+        },
+        {
+          "id": "hl-ldr-front",
+          "first": "hl-ldr-front"
+        },
+        {
+          "id": "hl-ldr-roof-supply",
+          "first": "hl-ldr-roof-supply"
+        },
+        {
+          "id": "hl-led-0",
+          "first": "hl-led-0"
+        },
+        {
+          "id": "hl-led-1",
+          "first": "hl-led-1"
+        },
+        {
+          "id": "hl-led-2",
+          "first": "hl-led-2"
+        },
+        {
+          "id": "hl-led-3",
+          "first": "hl-led-3"
+        },
+        {
+          "id": "hl-led-0-anode",
+          "first": "hl-led-0-anode"
+        },
+        {
+          "id": "hl-led-0-cathode",
+          "first": "hl-led-0-cathode"
+        },
+        {
+          "id": "hl-uno-pcb",
+          "first": "hl-uno-pcb"
+        },
+        {
+          "id": "hl-uno-socket-A0",
+          "first": "hl-uno-socket-A0"
+        },
+        {
+          "id": "hl-uno-socket-A1",
+          "first": "hl-uno-socket-A1"
+        },
+        {
+          "id": "hl-uno-socket-D2",
+          "first": "hl-uno-socket-D2"
+        },
+        {
+          "id": "hl-uno-socket-D5",
+          "first": "hl-uno-socket-D5"
+        },
+        {
+          "id": "hl-uno-socket-D6",
+          "first": "hl-uno-socket-D6"
+        },
+        {
+          "id": "hl-uno-socket-D9",
+          "first": "hl-uno-socket-D9"
+        },
+        {
+          "id": "hl-uno-socket-D10",
+          "first": "hl-uno-socket-D10"
+        },
+        {
+          "id": "hl-bb-shell",
+          "first": "hl-bb-shell"
+        },
+        {
+          "id": "hl-start-case",
+          "first": "hl-start-case"
+        },
+        {
+          "id": "hl-start-cap",
+          "first": "hl-start-cap"
+        },
+        {
+          "id": "hl-resistor-roof",
+          "first": "hl-resistor-roof"
+        },
+        {
+          "id": "hl-resistor-front",
+          "first": "hl-resistor-front"
+        },
+        {
+          "id": "hl-resistor-low-left",
+          "first": "hl-resistor-low-left"
+        },
+        {
+          "id": "hl-resistor-low-right",
+          "first": "hl-resistor-low-right"
+        },
+        {
+          "id": "hl-resistor-high-left",
+          "first": "hl-resistor-high-left"
+        },
+        {
+          "id": "hl-resistor-high-right",
+          "first": "hl-resistor-high-right"
+        },
+        {
+          "id": "hl-resistor-roof-a",
+          "first": "hl-resistor-roof-a"
+        },
+        {
+          "id": "hl-board-screw-0",
+          "first": "hl-board-screw-0"
+        },
+        {
+          "id": "hl-board-screw-1",
+          "first": "hl-board-screw-1"
+        },
+        {
+          "id": "hl-board-screw-2",
+          "first": "hl-board-screw-2"
+        },
+        {
+          "id": "hl-board-screw-3",
+          "first": "hl-board-screw-3"
+        }
+      ],
+      "pointer": [
+        {
+          "id": "hl-tyre-0-0",
+          "tint": "bd95f4"
+        },
+        {
+          "id": "hl-ldr-front",
+          "tint": "bd95f4"
+        },
+        {
+          "id": "hl-led-0",
+          "tint": "bd95f4"
+        },
+        {
+          "id": "hl-uno-socket-A1",
+          "tint": "b78be8"
+        }
+      ],
+      "retained": true,
+      "errors": []
+    },
+    {
+      "width": 390,
+      "inventory": {
+        "owners": [
+          "hl-axle-0",
+          "hl-axle-1",
+          "hl-bb-base",
+          "hl-bb-shell",
+          "hl-bb-tie-1-ae",
+          "hl-bb-tie-1-fj",
+          "hl-bb-tie-10-ae",
+          "hl-bb-tie-10-fj",
+          "hl-bb-tie-11-ae",
+          "hl-bb-tie-11-fj",
+          "hl-bb-tie-12-ae",
+          "hl-bb-tie-12-fj",
+          "hl-bb-tie-13-ae",
+          "hl-bb-tie-13-fj",
+          "hl-bb-tie-14-ae",
+          "hl-bb-tie-14-fj",
+          "hl-bb-tie-15-ae",
+          "hl-bb-tie-15-fj",
+          "hl-bb-tie-16-ae",
+          "hl-bb-tie-16-fj",
+          "hl-bb-tie-17-ae",
+          "hl-bb-tie-17-fj",
+          "hl-bb-tie-2-ae",
+          "hl-bb-tie-2-fj",
+          "hl-bb-tie-3-ae",
+          "hl-bb-tie-3-fj",
+          "hl-bb-tie-4-ae",
+          "hl-bb-tie-4-fj",
+          "hl-bb-tie-5-ae",
+          "hl-bb-tie-5-fj",
+          "hl-bb-tie-6-ae",
+          "hl-bb-tie-6-fj",
+          "hl-bb-tie-7-ae",
+          "hl-bb-tie-7-fj",
+          "hl-bb-tie-8-ae",
+          "hl-bb-tie-8-fj",
+          "hl-bb-tie-9-ae",
+          "hl-bb-tie-9-fj",
+          "hl-bearing-0-0",
+          "hl-bearing-0-1",
+          "hl-bearing-1-0",
+          "hl-bearing-1-1",
+          "hl-board-post-0",
+          "hl-board-post-1",
+          "hl-board-post-2",
+          "hl-board-post-3",
+          "hl-board-screw-0",
+          "hl-board-screw-1",
+          "hl-board-screw-2",
+          "hl-board-screw-3",
+          "hl-body",
+          "hl-deck",
+          "hl-hood",
+          "hl-hood-mount",
+          "hl-hub-0-0",
+          "hl-hub-0-1",
+          "hl-hub-1-0",
+          "hl-hub-1-1",
+          "hl-ldr-front",
+          "hl-ldr-front-signal",
+          "hl-ldr-front-supply",
+          "hl-ldr-roof",
+          "hl-ldr-roof-signal",
+          "hl-ldr-roof-supply",
+          "hl-led-0",
+          "hl-led-0-anode",
+          "hl-led-0-cathode",
+          "hl-led-1",
+          "hl-led-1-anode",
+          "hl-led-1-cathode",
+          "hl-led-2",
+          "hl-led-2-anode",
+          "hl-led-2-cathode",
+          "hl-led-3",
+          "hl-led-3-anode",
+          "hl-led-3-cathode",
+          "hl-resistor-front",
+          "hl-resistor-front-a",
+          "hl-resistor-front-b",
+          "hl-resistor-high-left",
+          "hl-resistor-high-left-a",
+          "hl-resistor-high-left-b",
+          "hl-resistor-high-right",
+          "hl-resistor-high-right-a",
+          "hl-resistor-high-right-b",
+          "hl-resistor-low-left",
+          "hl-resistor-low-left-a",
+          "hl-resistor-low-left-b",
+          "hl-resistor-low-right",
+          "hl-resistor-low-right-a",
+          "hl-resistor-low-right-b",
+          "hl-resistor-roof",
+          "hl-resistor-roof-a",
+          "hl-resistor-roof-b",
+          "hl-roof",
+          "hl-start-cap",
+          "hl-start-case",
+          "hl-start-terminal-a",
+          "hl-start-terminal-b",
+          "hl-tyre-0-0",
+          "hl-tyre-0-1",
+          "hl-tyre-1-0",
+          "hl-tyre-1-1",
+          "hl-uno-element-C1",
+          "hl-uno-element-C10",
+          "hl-uno-element-C11",
+          "hl-uno-element-C2",
+          "hl-uno-element-C3",
+          "hl-uno-element-C4",
+          "hl-uno-element-C5",
+          "hl-uno-element-C6",
+          "hl-uno-element-C7",
+          "hl-uno-element-C8",
+          "hl-uno-element-C9",
+          "hl-uno-element-D1",
+          "hl-uno-element-D2",
+          "hl-uno-element-D3",
+          "hl-uno-element-F1",
+          "hl-uno-element-ICSP",
+          "hl-uno-element-ICSP1",
+          "hl-uno-element-L",
+          "hl-uno-element-L1",
+          "hl-uno-element-L2",
+          "hl-uno-element-ON",
+          "hl-uno-element-PC1",
+          "hl-uno-element-PC2",
+          "hl-uno-element-R1",
+          "hl-uno-element-R2",
+          "hl-uno-element-RESET",
+          "hl-uno-element-RN1",
+          "hl-uno-element-RN2",
+          "hl-uno-element-RN3",
+          "hl-uno-element-RN4",
+          "hl-uno-element-RX",
+          "hl-uno-element-T1",
+          "hl-uno-element-TX",
+          "hl-uno-element-U1",
+          "hl-uno-element-U2",
+          "hl-uno-element-U3",
+          "hl-uno-element-U5",
+          "hl-uno-element-X1",
+          "hl-uno-element-X2",
+          "hl-uno-element-Y1",
+          "hl-uno-element-Y2",
+          "hl-uno-element-Z1",
+          "hl-uno-element-Z2",
+          "hl-uno-element-ZU4",
+          "hl-uno-pcb",
+          "hl-uno-socket-3V3",
+          "hl-uno-socket-5V",
+          "hl-uno-socket-A0",
+          "hl-uno-socket-A1",
+          "hl-uno-socket-A2",
+          "hl-uno-socket-A3",
+          "hl-uno-socket-A4",
+          "hl-uno-socket-A5",
+          "hl-uno-socket-AREF",
+          "hl-uno-socket-D0",
+          "hl-uno-socket-D1",
+          "hl-uno-socket-D10",
+          "hl-uno-socket-D11",
+          "hl-uno-socket-D12",
+          "hl-uno-socket-D13",
+          "hl-uno-socket-D2",
+          "hl-uno-socket-D3",
+          "hl-uno-socket-D4",
+          "hl-uno-socket-D5",
+          "hl-uno-socket-D6",
+          "hl-uno-socket-D7",
+          "hl-uno-socket-D8",
+          "hl-uno-socket-D9",
+          "hl-uno-socket-GND-D",
+          "hl-uno-socket-GND-P1",
+          "hl-uno-socket-GND-P2",
+          "hl-uno-socket-IOREF",
+          "hl-uno-socket-NC",
+          "hl-uno-socket-RESET",
+          "hl-uno-socket-SCL",
+          "hl-uno-socket-SDA",
+          "hl-uno-socket-VIN",
+          "hl-uno-tracks",
+          "hl-uno-unpopulated-JP2"
+        ],
+        "meshes": 1388,
+        "unknown": []
+      },
+      "mechanical": {
+        "openingRays": [
+          "roof lead bore 26.73",
+          "roof lead bore 29.27",
+          "LED fascia bore -53",
+          "LED fascia bore 53",
+          "LED fascia bore -35",
+          "LED fascia bore 35",
+          "hub bore 0-0",
+          "bearing bore 0-0",
+          "hub bore 0-1",
+          "bearing bore 0-1",
+          "hub bore 1-0",
+          "bearing bore 1-0",
+          "hub bore 1-1",
+          "bearing bore 1-1",
+          "lower hood clearance sample 0",
+          "lower hood clearance sample 1",
+          "lower hood clearance sample 2",
+          "lower hood clearance sample 3",
+          "lower hood clearance sample 4",
+          "lower hood clearance sample 5",
+          "lower hood clearance sample 6",
+          "lower hood clearance sample 7",
+          "lower hood clearance sample 8",
+          "lower hood clearance sample 9",
+          "lower hood clearance sample 10",
+          "lower hood clearance sample 11",
+          "lower hood clearance sample 12",
+          "lower hood clearance sample 13",
+          "lower hood clearance sample 14",
+          "lower hood clearance sample 15",
+          "lower hood clearance sample 16",
+          "actual Uno PCB mount 0",
+          "actual Uno support bore 0",
+          "actual Uno PCB mount 1",
+          "actual Uno support bore 1",
+          "actual Uno PCB mount 2",
+          "actual Uno support bore 2",
+          "actual Uno PCB mount 3",
+          "actual Uno support bore 3"
+        ],
+        "resistorContacts": [
+          {
+            "id": "hl-resistor-roof-a",
+            "tip": [
+              -92.78,
+              32.5,
+              25.03
+            ],
+            "gap": 0.5000003799796104
+          },
+          {
+            "id": "hl-resistor-roof-b",
+            "tip": [
+              -85.16,
+              32.5,
+              25.03
+            ],
+            "gap": 0.5000003799796104
+          },
+          {
+            "id": "hl-resistor-front-a",
+            "tip": [
+              -82.62,
+              32.5,
+              25.03
+            ],
+            "gap": 0.49999990314245224
+          },
+          {
+            "id": "hl-resistor-front-b",
+            "tip": [
+              -75,
+              32.5,
+              25.03
+            ],
+            "gap": 0.5000000223517418
+          },
+          {
+            "id": "hl-resistor-low-left-a",
+            "tip": [
+              -92.78,
+              32.5,
+              45.35
+            ],
+            "gap": 0.5000003799796104
+          },
+          {
+            "id": "hl-resistor-low-left-b",
+            "tip": [
+              -85.16,
+              32.5,
+              45.35
+            ],
+            "gap": 0.5000003799796104
+          },
+          {
+            "id": "hl-resistor-low-right-a",
+            "tip": [
+              -90.24,
+              32.5,
+              47.89
+            ],
+            "gap": 0.5000003799796104
+          },
+          {
+            "id": "hl-resistor-low-right-b",
+            "tip": [
+              -82.62,
+              32.5,
+              47.89
+            ],
+            "gap": 0.49999990314245224
+          },
+          {
+            "id": "hl-resistor-high-left-a",
+            "tip": [
+              -87.7,
+              32.5,
+              50.43
+            ],
+            "gap": 0.5000003799796104
+          },
+          {
+            "id": "hl-resistor-high-left-b",
+            "tip": [
+              -80.08,
+              32.5,
+              50.43
+            ],
+            "gap": 0.49999990314245224
+          },
+          {
+            "id": "hl-resistor-high-right-a",
+            "tip": [
+              -62.3,
+              32.5,
+              52.97
+            ],
+            "gap": 0.5000003799796104
+          },
+          {
+            "id": "hl-resistor-high-right-b",
+            "tip": [
+              -54.68,
+              32.5,
+              52.97
+            ],
+            "gap": 0.5000003799796104
+          }
+        ],
+        "ledBonds": [
+          {
+            "id": 0,
+            "tip": [
+              124.87,
+              33.5,
+              -53
+            ],
+            "dieMin": [
+              124.74999999970197,
+              33.32500000298023,
+              -53.17499999701977
+            ],
+            "dieMax": [
+              124.89000000029802,
+              33.67499999701977,
+              -52.82500000298023
+            ]
+          },
+          {
+            "id": 1,
+            "tip": [
+              124.87,
+              33.5,
+              53
+            ],
+            "dieMin": [
+              124.74999999970197,
+              33.32500000298023,
+              52.82500000298023
+            ],
+            "dieMax": [
+              124.89000000029802,
+              33.67499999701977,
+              53.17499999701977
+            ]
+          },
+          {
+            "id": 2,
+            "tip": [
+              124.87,
+              33.5,
+              -35
+            ],
+            "dieMin": [
+              124.74999999970197,
+              33.32500000298023,
+              -35.17499999701977
+            ],
+            "dieMax": [
+              124.89000000029802,
+              33.67499999701977,
+              -34.82500000298023
+            ]
+          },
+          {
+            "id": 3,
+            "tip": [
+              124.87,
+              33.5,
+              35
+            ],
+            "dieMin": [
+              124.74999999970197,
+              33.32500000298023,
+              34.82500000298023
+            ],
+            "dieMax": [
+              124.89000000029802,
+              33.67499999701977,
+              35.17499999701977
+            ]
+          }
+        ],
+        "lampPositions": [
+          {
+            "id": "hl-led-0",
+            "role": "Low-left",
+            "centre": [
+              125.15000000298024,
+              33,
+              -53
+            ]
+          },
+          {
+            "id": "hl-led-1",
+            "role": "Low-right",
+            "centre": [
+              125.15000000298024,
+              33,
+              53
+            ]
+          },
+          {
+            "id": "hl-led-2",
+            "role": "High-left",
+            "centre": [
+              125.15000000298024,
+              33,
+              -35
+            ]
+          },
+          {
+            "id": "hl-led-3",
+            "role": "High-right",
+            "centre": [
+              125.15000000298024,
+              33,
+              35
+            ]
+          }
+        ],
+        "scope": "Prepared bore-centre/sample rays and twelve actual formed resistor tips with their rendered spring gaps. Not full static/swept collision or electrical-network certification."
+      },
+      "selected": [
+        {
+          "id": "hl-tyre-1-1",
+          "first": "hl-tyre-1-1"
+        },
+        {
+          "id": "hl-ldr-front",
+          "first": "hl-ldr-front"
+        },
+        {
+          "id": "hl-led-3",
+          "first": "hl-led-3"
+        },
+        {
+          "id": "hl-uno-socket-A1",
+          "first": "hl-uno-socket-A1"
+        },
+        {
+          "id": "hl-bb-shell",
+          "first": "hl-bb-shell"
+        },
+        {
+          "id": "hl-start-cap",
+          "first": "hl-start-cap"
+        },
+        {
+          "id": "hl-resistor-high-right",
+          "first": "hl-resistor-high-right"
+        }
+      ],
+      "pointer": [
+        {
+          "id": "hl-tyre-0-0",
+          "tint": "bd95f4"
+        },
+        {
+          "id": "hl-ldr-front",
+          "tint": "bd95f4"
+        },
+        {
+          "id": "hl-led-0",
+          "tint": "bd95f4"
+        },
+        {
+          "id": "hl-uno-socket-A1",
+          "tint": "b78be8"
+        }
+      ],
+      "retained": true,
+      "errors": []
+    }
+  ]
+}

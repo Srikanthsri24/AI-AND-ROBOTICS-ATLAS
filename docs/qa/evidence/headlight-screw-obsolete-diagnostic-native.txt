@@ -1,0 +1,20 @@
+Headlight screw diagnostic browser closed
+page.evaluate: Target page, context or browser has been closed
+Browser logs:
+
+<launching> /Applications/Google Chrome.app/Contents/MacOS/Google Chrome --disable-field-trial-config --disable-background-networking --disable-background-timer-throttling --disable-backgrounding-occluded-windows --disable-back-forward-cache --disable-breakpad --disable-client-side-phishing-detection --disable-component-extensions-with-background-pages --disable-component-update --no-default-browser-check --disable-default-apps --disable-dev-shm-usage --disable-edgeupdater --disable-extensions --disable-features=AvoidUnnecessaryBeforeUnloadCheckSync,BoundaryEventDispatchTracksNodeRemoval,DestroyProfileOnBrowserClose,DialMediaRouteProvider,GlobalMediaControls,HttpsUpgrades,LensOverlay,MediaRouter,PaintHolding,ThirdPartyStoragePartitioning,BlockOriginHeaderModificationOnRedirect,Translate,AutoDeElevate,OptimizationHints,msForceBrowserSignIn,msEdgeUpdateLaunchServicesPreferredVersion --enable-features=CDPScreenshotNewSurface --allow-pre-commit-input --disable-hang-monitor --disable-ipc-flooding-protection --disable-popup-blocking --disable-prompt-on-repost --disable-renderer-backgrounding --disable-updater-scheduler --force-color-profile=srgb --metrics-recording-only --no-first-run --password-store=basic --use-mock-keychain --no-service-autorun --export-tagged-pdf --disable-search-engine-choice-screen --unsafely-disable-devtools-self-xss-warnings --edge-skip-compat-layer-relaunch --disable-infobars --disable-search-engine-choice-screen --disable-sync --enable-unsafe-swiftshader --headless --hide-scrollbars --mute-audio --blink-settings=primaryHoverType=2,availableHoverTypes=2,primaryPointerType=4,availablePointerTypes=4 --no-sandbox --enable-unsafe-swiftshader --user-data-dir=/var/folders/zb/8z0kjrgx1rndmsrj24twvwb00000gn/T/playwright_chromiumdev_profile-DBeaWN --remote-debugging-pipe --no-startup-window
+<launched> pid=60894
+[pid=60894][err] Trying to load the allocator multiple times. This is *not* supported.
+[pid=60894][err] [60917:6825428:1210/001737.814955:ERROR:ui/display/mac/cv_display_link_mac.mm:191] CVDisplayLinkCreateWithCGDisplay failed. CVReturn: -6670
+[pid=60894][err] [60917:6825510:1210/001737.818011:ERROR:ui/display/mac/cv_display_link_mac.mm:191] CVDisplayLinkCreateWithCGDisplay failed. CVReturn: -6670
+[pid=60894][err] [60917:6825428:1210/001737.887667:ERROR:ui/display/mac/cv_display_link_mac.mm:191] CVDisplayLinkCreateWithCGDisplay failed. CVReturn: -6670
+[pid=60894][err] [60917:6825510:1210/001737.887850:ERROR:ui/display/mac/cv_display_link_mac.mm:191] CVDisplayLinkCreateWithCGDisplay failed. CVReturn: -6670
+[pid=60894][err] [60917:6825428:1210/001737.888270:ERROR:ui/display/mac/cv_display_link_mac.mm:191] CVDisplayLinkCreateWithCGDisplay failed. CVReturn: -6670
+[pid=60894][err] [60917:6825510:1210/001737.888434:ERROR:ui/display/mac/cv_display_link_mac.mm:191] CVDisplayLinkCreateWithCGDisplay failed. CVReturn: -6670
+[pid=60894][err] Trying to load the allocator multiple times. This is *not* supported.
+[pid=60894][err] WARNING: All log messages before absl::InitializeLog() is called are written to STDERR
+[pid=60894][err] I0000 00:00:1796842237.218286 6827388 environment.cc:553] Selected adapter: AMD Radeon Pro 5500M, arch=rdna-1, vendor=amd, backend=Metal, adapterType=Discrete GPU
+[pid=60894][err] I0000 00:00:1796842237.234670 6827424 environment.cc:553] Selected adapter: AMD Radeon Pro 5500M, arch=rdna-1, vendor=amd, backend=Metal, adapterType=Discrete GPU
+    at /Users/macbookpro/Documents/ChatGPT/atlas/VisionicX_AI_Robotics_Atlas/scripts/diagnose-headlight-screw.cjs:1:598 {
+  log: []
+}

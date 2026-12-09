@@ -1,0 +1,17 @@
+Actual lifted LED lens/lead label PASS 1300 hl-led-0-anode
+Actual lifted LED lens/lead label PASS 1300 hl-led-0-cathode
+Actual lifted LED lens/lead label PASS 1300 hl-led-1-anode
+Actual lifted LED lens/lead label PASS 1300 hl-led-1-cathode
+Actual lifted LED lens/lead label PASS 1300 hl-led-2-anode
+Actual lifted LED lens/lead label PASS 1300 hl-led-2-cathode
+Actual lifted LED lens/lead label PASS 1300 hl-led-3-anode
+Actual lifted LED lens/lead label PASS 1300 hl-led-3-cathode
+Actual lifted LED lens/lead label PASS 390 hl-led-0-anode
+Actual lifted LED lens/lead label PASS 390 hl-led-0-cathode
+Actual lifted LED lens/lead label PASS 390 hl-led-1-anode
+Actual lifted LED lens/lead label PASS 390 hl-led-1-cathode
+Actual lifted LED lens/lead label PASS 390 hl-led-2-anode
+Actual lifted LED lens/lead label PASS 390 hl-led-2-cathode
+Actual lifted LED lens/lead label PASS 390 hl-led-3-anode
+Actual lifted LED lens/lead label PASS 390 hl-led-3-cathode
+Headlight LED inspection browser closed

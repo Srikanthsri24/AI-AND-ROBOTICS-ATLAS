@@ -1,0 +1,43 @@
+Actual bore/formed-lead foundation PASS 1300 31 12
+Headlight actual selected surface PASS 1300 hl-deck
+Headlight actual selected surface PASS 1300 hl-body
+Headlight actual selected surface PASS 1300 hl-roof
+Headlight actual selected surface PASS 1300 hl-tyre-0-0
+Headlight actual selected surface PASS 1300 hl-hub-1-1
+Headlight actual selected surface PASS 1300 hl-bearing-0-0
+Headlight actual selected surface PASS 1300 hl-axle-0
+Headlight actual selected surface PASS 1300 hl-hood
+Headlight actual selected surface PASS 1300 hl-hood-mount
+Headlight actual selected surface PASS 1300 hl-ldr-roof
+Headlight actual selected surface PASS 1300 hl-ldr-front
+Headlight actual selected surface PASS 1300 hl-ldr-roof-supply
+Headlight actual selected surface PASS 1300 hl-led-0
+Headlight actual selected surface PASS 1300 hl-led-1
+Headlight actual selected surface PASS 1300 hl-led-2
+Headlight actual selected surface PASS 1300 hl-led-3
+Headlight actual selected surface PASS 1300 hl-led-0-anode
+Headlight actual selected surface PASS 1300 hl-led-0-cathode
+Headlight actual selected surface PASS 1300 hl-uno-pcb
+Headlight actual selected surface PASS 1300 hl-uno-socket-A0
+Headlight actual selected surface PASS 1300 hl-uno-socket-A1
+Headlight actual selected surface PASS 1300 hl-uno-socket-D2
+Headlight actual selected surface PASS 1300 hl-uno-socket-D5
+Headlight actual selected surface PASS 1300 hl-uno-socket-D6
+Headlight actual selected surface PASS 1300 hl-uno-socket-D9
+Headlight actual selected surface PASS 1300 hl-uno-socket-D10
+Headlight actual selected surface PASS 1300 hl-bb-shell
+Headlight actual selected surface PASS 1300 hl-start-case
+Headlight actual selected surface PASS 1300 hl-start-cap
+Headlight actual selected surface PASS 1300 hl-resistor-roof
+Headlight actual selected surface PASS 1300 hl-resistor-front
+Headlight actual selected surface PASS 1300 hl-resistor-low-left
+Headlight actual selected surface PASS 1300 hl-resistor-low-right
+Headlight actual selected surface PASS 1300 hl-resistor-high-left
+Headlight actual selected surface PASS 1300 hl-resistor-high-right
+Headlight actual selected surface PASS 1300 hl-resistor-roof-a
+Headlight hardware browser closed
+page.waitForFunction: Timeout 180000ms exceeded.
+    at /Users/macbookpro/Documents/ChatGPT/atlas/VisionicX_AI_Robotics_Atlas/scripts/inspect-headlight-hardware.cjs:2:5011 {
+  log: [],
+  name: 'TimeoutError'
+}

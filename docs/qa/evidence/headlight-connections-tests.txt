@@ -1,0 +1,12 @@
+✔ prepared leads use distinct holes beside the fixed resistor/switch legs (3.124922ms)
+✔ both dividers have separate ADC junctions and grounded return resistors (1.409309ms)
+✔ each LED has its own220ohm series path and a separate cathode return (1.644029ms)
+✔ held override groundsD2 only through the momentary terminal bridge (1.535344ms)
+ℹ tests 4
+ℹ suites 0
+ℹ pass 4
+ℹ fail 0
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 903.207045
