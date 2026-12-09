@@ -1,0 +1,9 @@
+Natural partial mechanical restore/resume/browser-back PASS 1300
+Seeded partial restore/resume PASS 1300 wiring
+Seeded partial restore/resume PASS 1300 closure
+USB partial resume and powered reload source-off/unloaded PASS 1300
+Natural partial mechanical restore/resume/browser-back PASS 390
+Seeded partial restore/resume PASS 390 wiring
+Seeded partial restore/resume PASS 390 closure
+USB partial resume and powered reload source-off/unloaded PASS 390
+BLE pad progress browser closed

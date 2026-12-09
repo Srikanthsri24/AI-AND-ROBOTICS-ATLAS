@@ -1,0 +1,31 @@
+{
+  "scope": "Natural first mechanical fitting paused/reloaded/resumed then browser leave/back. Seeded validated partial wire/closure/USB poses and powered program reload at both widths. Not a full unseeded assembly/program journey or public in-app guide return routing.",
+  "rows": [
+    {
+      "width": 1300,
+      "naturalMechanicalPartialReload": true,
+      "pausedUntilExplicitResume": true,
+      "browserLeaveBackRestores": true,
+      "seededPartialWireResume": true,
+      "seededPartialClosureResume": true,
+      "seededPartialUsbResume": true,
+      "poweredReloadRestoresPositionsOnly": true,
+      "sourceOffHostDisconnectedNoLoadedProgram": true,
+      "noAutomaticButtonReports": true,
+      "errors": []
+    },
+    {
+      "width": 390,
+      "naturalMechanicalPartialReload": true,
+      "pausedUntilExplicitResume": true,
+      "browserLeaveBackRestores": true,
+      "seededPartialWireResume": true,
+      "seededPartialClosureResume": true,
+      "seededPartialUsbResume": true,
+      "poweredReloadRestoresPositionsOnly": true,
+      "sourceOffHostDisconnectedNoLoadedProgram": true,
+      "noAutomaticButtonReports": true,
+      "errors": []
+    }
+  ]
+}

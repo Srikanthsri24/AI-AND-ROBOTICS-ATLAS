@@ -1,0 +1,21 @@
+✔ pin order and debounce are anchored to the supplied six-button sketch (14.2134ms)
+✔ initial connection sends neutral once; input changes qualify at20ms (1.545616ms)
+✔ held controls at connection block stale presses until every raw and stable key is released (0.626215ms)
+✔ all64 switch combinations map opposing axes, diagonals and two action bits independently (2.375364ms)
+✔ bounce restarts qualification and uint32 rollover preserves20ms timing (0.494894ms)
+✔ disconnect scans inputs without notifications; reconnect neutralizes before accepting new commands (1.075329ms)
+✔ unpowered, unloaded, disconnected and neutral-guarded observations cannot start the demonstration (6.000328ms)
+✔ the complete story waits for actual reports, movement, collection and release (2.410142ms)
+✔ time alone cannot move a player or fabricate a collected result (1.357671ms)
+✔ interruptions release requested switches and completion remains quiet (1.28826ms)
+✔ upload requires complete power/data and aborts instead of resuming on path loss (3.945661ms)
+✔ host movement uses hat directions, stays bounded and neutral stops (1.323806ms)
+✔ A collects only near a target on a fresh edge; B returns home (0.555591ms)
+ℹ tests 13
+ℹ suites 0
+ℹ pass 13
+ℹ fail 0
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 843.479618
