@@ -1,0 +1,10 @@
+✔ a course reset lifts before horizontal movement and lowers only at its destination (3.031997ms)
+✔ placement takes the short heading path and rejects invalid elapsed times (0.964167ms)
+ℹ tests 2
+ℹ suites 0
+ℹ pass 2
+ℹ fail 0
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 848.068286

@@ -1,0 +1,833 @@
+{
+  "scope": "Actual rendered body lifts30mm, translates, lowers before controller execution; Start disabled during placement; calibrated driving and Stop then pass at both widths.",
+  "rows": [
+    {
+      "width": 1300,
+      "view": {
+        "selected": "room-uno-element-ZU4",
+        "focus": "lf-line-rover-body",
+        "offset": [
+          189.55984604268875,
+          142.16988453201657,
+          -236.94980755336098
+        ],
+        "anchor": true,
+        "anchorNdc": [
+          -0.4056689365809464,
+          -0.09426803008986419,
+          0.9995202215609075
+        ],
+        "pose": {
+          "x": 4.272449981843307,
+          "z": 336.7740216530639,
+          "heading": 0.16075300578805565
+        },
+        "sourcePowered": true
+      },
+      "placement": [
+        {
+          "position": [
+            0,
+            0,
+            0
+          ],
+          "controller": false,
+          "wheel": 0
+        },
+        {
+          "position": [
+            0,
+            0,
+            0
+          ],
+          "controller": false,
+          "wheel": 0
+        },
+        {
+          "position": [
+            0,
+            0,
+            0
+          ],
+          "controller": false,
+          "wheel": 0
+        },
+        {
+          "position": [
+            0,
+            0,
+            0
+          ],
+          "controller": false,
+          "wheel": 0
+        },
+        {
+          "position": [
+            0,
+            0,
+            0
+          ],
+          "controller": false,
+          "wheel": 0
+        },
+        {
+          "position": [
+            0,
+            0,
+            0
+          ],
+          "controller": false,
+          "wheel": 0
+        },
+        {
+          "position": [
+            0,
+            0,
+            0
+          ],
+          "controller": false,
+          "wheel": 0
+        },
+        {
+          "position": [
+            0,
+            0,
+            0
+          ],
+          "controller": false,
+          "wheel": 0
+        },
+        {
+          "position": [
+            0,
+            0,
+            0
+          ],
+          "controller": false,
+          "wheel": 0
+        },
+        {
+          "position": [
+            0,
+            0,
+            0
+          ],
+          "controller": false,
+          "wheel": 0
+        },
+        {
+          "position": [
+            0,
+            1.9116977696859359,
+            0
+          ],
+          "phase": "Lifting the assembled robot",
+          "controller": false,
+          "wheel": 0
+        },
+        {
+          "position": [
+            0,
+            6.7728720983158865,
+            0
+          ],
+          "phase": "Lifting the assembled robot",
+          "controller": false,
+          "wheel": 0
+        },
+        {
+          "position": [
+            0,
+            13.272644515248066,
+            0
+          ],
+          "phase": "Lifting the assembled robot",
+          "controller": false,
+          "wheel": 0
+        },
+        {
+          "position": [
+            0,
+            20.10013654984069,
+            0
+          ],
+          "phase": "Lifting the assembled robot",
+          "controller": false,
+          "wheel": 0
+        },
+        {
+          "position": [
+            0,
+            25.944469731451978,
+            0
+          ],
+          "phase": "Lifting the assembled robot",
+          "controller": false,
+          "wheel": 0
+        },
+        {
+          "position": [
+            0,
+            29.494765589440146,
+            0
+          ],
+          "phase": "Lifting the assembled robot",
+          "controller": false,
+          "wheel": 0
+        },
+        {
+          "position": [
+            0,
+            30,
+            0.4324078288575318
+          ],
+          "phase": "Moving to the course start",
+          "controller": false,
+          "wheel": 0
+        },
+        {
+          "position": [
+            0,
+            30,
+            3.6868456986800133
+          ],
+          "phase": "Moving to the course start",
+          "controller": false,
+          "wheel": 0
+        },
+        {
+          "position": [
+            0,
+            30,
+            9.672280382339544
+          ],
+          "phase": "Moving to the course start",
+          "controller": false,
+          "wheel": 0
+        },
+        {
+          "position": [
+            0,
+            30,
+            17.842512517068716
+          ],
+          "phase": "Moving to the course start",
+          "controller": false,
+          "wheel": 0
+        },
+        {
+          "position": [
+            0,
+            30,
+            27.65134274010012
+          ],
+          "phase": "Moving to the course start",
+          "controller": false,
+          "wheel": 0
+        },
+        {
+          "position": [
+            0,
+            30,
+            38.55257168866636
+          ],
+          "phase": "Moving to the course start",
+          "controller": false,
+          "wheel": 0
+        },
+        {
+          "position": [
+            0,
+            30,
+            50
+          ],
+          "phase": "Moving to the course start",
+          "controller": false,
+          "wheel": 0
+        },
+        {
+          "position": [
+            0,
+            30,
+            61.44742831133365
+          ],
+          "phase": "Moving to the course start",
+          "controller": false,
+          "wheel": 0
+        },
+        {
+          "position": [
+            0,
+            30,
+            72.34865725989988
+          ],
+          "phase": "Moving to the course start",
+          "controller": false,
+          "wheel": 0
+        },
+        {
+          "position": [
+            0,
+            30,
+            82.15748748293129
+          ],
+          "phase": "Moving to the course start",
+          "controller": false,
+          "wheel": 0
+        },
+        {
+          "position": [
+            0,
+            30,
+            90.32771961766045
+          ],
+          "phase": "Moving to the course start",
+          "controller": false,
+          "wheel": 0
+        },
+        {
+          "position": [
+            0,
+            30,
+            96.31315430132
+          ],
+          "phase": "Moving to the course start",
+          "controller": false,
+          "wheel": 0
+        },
+        {
+          "position": [
+            0,
+            30,
+            99.56759217114246
+          ],
+          "phase": "Moving to the course start",
+          "controller": false,
+          "wheel": 0
+        },
+        {
+          "position": [
+            0,
+            29.494765589440135,
+            100
+          ],
+          "phase": "Lowering the tyres onto the course",
+          "controller": false,
+          "wheel": 0
+        },
+        {
+          "position": [
+            0,
+            25.944469731451953,
+            100
+          ],
+          "phase": "Lowering the tyres onto the course",
+          "controller": false,
+          "wheel": 0
+        },
+        {
+          "position": [
+            0,
+            20.10013654984065,
+            100
+          ],
+          "phase": "Lowering the tyres onto the course",
+          "controller": false,
+          "wheel": 0
+        },
+        {
+          "position": [
+            0,
+            13.272644515248011,
+            100
+          ],
+          "phase": "Lowering the tyres onto the course",
+          "controller": false,
+          "wheel": 0
+        },
+        {
+          "position": [
+            0,
+            6.772872098315833,
+            100
+          ],
+          "phase": "Lowering the tyres onto the course",
+          "controller": false,
+          "wheel": 0
+        },
+        {
+          "position": [
+            0,
+            1.911697769685901,
+            100
+          ],
+          "phase": "Lowering the tyres onto the course",
+          "controller": false,
+          "wheel": 0
+        },
+        {
+          "position": [
+            0,
+            0,
+            100
+          ],
+          "phase": "ready",
+          "controller": true,
+          "wheel": 0
+        },
+        {
+          "position": [
+            0,
+            0,
+            100
+          ],
+          "phase": "ready",
+          "controller": true,
+          "wheel": 0
+        }
+      ],
+      "errors": []
+    },
+    {
+      "width": 390,
+      "view": {
+        "selected": "room-uno-element-ZU4",
+        "focus": "lf-line-rover-body",
+        "offset": [
+          225.79733565795226,
+          169.34800174346407,
+          -282.2466695724404
+        ],
+        "anchor": true,
+        "anchorNdc": [
+          -0.4024604570280799,
+          -0.09645083445509033,
+          0.9996109757709701
+        ],
+        "pose": {
+          "x": 4.272449981843307,
+          "z": 336.7740216530639,
+          "heading": 0.16075300578805565
+        },
+        "sourcePowered": true
+      },
+      "placement": [
+        {
+          "position": [
+            0,
+            0,
+            0
+          ],
+          "controller": false,
+          "wheel": 0
+        },
+        {
+          "position": [
+            0,
+            0,
+            0
+          ],
+          "controller": false,
+          "wheel": 0
+        },
+        {
+          "position": [
+            0,
+            0,
+            0
+          ],
+          "controller": false,
+          "wheel": 0
+        },
+        {
+          "position": [
+            0,
+            0,
+            0
+          ],
+          "controller": false,
+          "wheel": 0
+        },
+        {
+          "position": [
+            0,
+            0,
+            0
+          ],
+          "controller": false,
+          "wheel": 0
+        },
+        {
+          "position": [
+            0,
+            0,
+            0
+          ],
+          "controller": false,
+          "wheel": 0
+        },
+        {
+          "position": [
+            0,
+            0,
+            0
+          ],
+          "controller": false,
+          "wheel": 0
+        },
+        {
+          "position": [
+            0,
+            0,
+            0
+          ],
+          "controller": false,
+          "wheel": 0
+        },
+        {
+          "position": [
+            0,
+            0,
+            0
+          ],
+          "controller": false,
+          "wheel": 0
+        },
+        {
+          "position": [
+            0,
+            0,
+            0
+          ],
+          "controller": false,
+          "wheel": 0
+        },
+        {
+          "position": [
+            0,
+            0,
+            0
+          ],
+          "controller": false,
+          "wheel": 0
+        },
+        {
+          "position": [
+            0,
+            0,
+            0
+          ],
+          "controller": false,
+          "wheel": 0
+        },
+        {
+          "position": [
+            0,
+            0,
+            0
+          ],
+          "controller": false,
+          "wheel": 0
+        },
+        {
+          "position": [
+            0,
+            0,
+            0
+          ],
+          "controller": false,
+          "wheel": 0
+        },
+        {
+          "position": [
+            0,
+            0,
+            0
+          ],
+          "controller": false,
+          "wheel": 0
+        },
+        {
+          "position": [
+            0,
+            0,
+            0
+          ],
+          "controller": false,
+          "wheel": 0
+        },
+        {
+          "position": [
+            0,
+            1.9116977696859359,
+            0
+          ],
+          "phase": "Lifting the assembled robot",
+          "controller": false,
+          "wheel": 0
+        },
+        {
+          "position": [
+            0,
+            6.7728720983158865,
+            0
+          ],
+          "phase": "Lifting the assembled robot",
+          "controller": false,
+          "wheel": 0
+        },
+        {
+          "position": [
+            0,
+            13.272644515248066,
+            0
+          ],
+          "phase": "Lifting the assembled robot",
+          "controller": false,
+          "wheel": 0
+        },
+        {
+          "position": [
+            0,
+            20.10013654984069,
+            0
+          ],
+          "phase": "Lifting the assembled robot",
+          "controller": false,
+          "wheel": 0
+        },
+        {
+          "position": [
+            0,
+            25.944469731451978,
+            0
+          ],
+          "phase": "Lifting the assembled robot",
+          "controller": false,
+          "wheel": 0
+        },
+        {
+          "position": [
+            0,
+            29.494765589440146,
+            0
+          ],
+          "phase": "Lifting the assembled robot",
+          "controller": false,
+          "wheel": 0
+        },
+        {
+          "position": [
+            0,
+            30,
+            0.4324078288575318
+          ],
+          "phase": "Moving to the course start",
+          "controller": false,
+          "wheel": 0
+        },
+        {
+          "position": [
+            0,
+            30,
+            3.6868456986800133
+          ],
+          "phase": "Moving to the course start",
+          "controller": false,
+          "wheel": 0
+        },
+        {
+          "position": [
+            0,
+            30,
+            9.672280382339544
+          ],
+          "phase": "Moving to the course start",
+          "controller": false,
+          "wheel": 0
+        },
+        {
+          "position": [
+            0,
+            30,
+            17.842512517068716
+          ],
+          "phase": "Moving to the course start",
+          "controller": false,
+          "wheel": 0
+        },
+        {
+          "position": [
+            0,
+            30,
+            27.65134274010012
+          ],
+          "phase": "Moving to the course start",
+          "controller": false,
+          "wheel": 0
+        },
+        {
+          "position": [
+            0,
+            30,
+            38.55257168866636
+          ],
+          "phase": "Moving to the course start",
+          "controller": false,
+          "wheel": 0
+        },
+        {
+          "position": [
+            0,
+            30,
+            50
+          ],
+          "phase": "Moving to the course start",
+          "controller": false,
+          "wheel": 0
+        },
+        {
+          "position": [
+            0,
+            30,
+            61.44742831133365
+          ],
+          "phase": "Moving to the course start",
+          "controller": false,
+          "wheel": 0
+        },
+        {
+          "position": [
+            0,
+            30,
+            72.34865725989988
+          ],
+          "phase": "Moving to the course start",
+          "controller": false,
+          "wheel": 0
+        },
+        {
+          "position": [
+            0,
+            30,
+            82.15748748293129
+          ],
+          "phase": "Moving to the course start",
+          "controller": false,
+          "wheel": 0
+        },
+        {
+          "position": [
+            0,
+            30,
+            90.32771961766045
+          ],
+          "phase": "Moving to the course start",
+          "controller": false,
+          "wheel": 0
+        },
+        {
+          "position": [
+            0,
+            30,
+            96.31315430132
+          ],
+          "phase": "Moving to the course start",
+          "controller": false,
+          "wheel": 0
+        },
+        {
+          "position": [
+            0,
+            30,
+            99.56759217114246
+          ],
+          "phase": "Moving to the course start",
+          "controller": false,
+          "wheel": 0
+        },
+        {
+          "position": [
+            0,
+            29.494765589440135,
+            100
+          ],
+          "phase": "Lowering the tyres onto the course",
+          "controller": false,
+          "wheel": 0
+        },
+        {
+          "position": [
+            0,
+            25.944469731451953,
+            100
+          ],
+          "phase": "Lowering the tyres onto the course",
+          "controller": false,
+          "wheel": 0
+        },
+        {
+          "position": [
+            0,
+            20.10013654984065,
+            100
+          ],
+          "phase": "Lowering the tyres onto the course",
+          "controller": false,
+          "wheel": 0
+        },
+        {
+          "position": [
+            0,
+            13.272644515248011,
+            100
+          ],
+          "phase": "Lowering the tyres onto the course",
+          "controller": false,
+          "wheel": 0
+        },
+        {
+          "position": [
+            0,
+            6.772872098315833,
+            100
+          ],
+          "phase": "Lowering the tyres onto the course",
+          "controller": false,
+          "wheel": 0
+        },
+        {
+          "position": [
+            0,
+            1.911697769685901,
+            100
+          ],
+          "phase": "Lowering the tyres onto the course",
+          "controller": false,
+          "wheel": 0
+        },
+        {
+          "position": [
+            0,
+            0,
+            100
+          ],
+          "phase": "ready",
+          "controller": true,
+          "wheel": 0
+        },
+        {
+          "position": [
+            0,
+            0,
+            100
+          ],
+          "phase": "ready",
+          "controller": true,
+          "wheel": 0
+        }
+      ],
+      "errors": []
+    }
+  ]
+}
