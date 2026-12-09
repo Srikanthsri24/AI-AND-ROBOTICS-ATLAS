@@ -47,6 +47,7 @@
       ]
     }
   ],
+  "outside": true,
   "retained": true,
   "errors": []
 }

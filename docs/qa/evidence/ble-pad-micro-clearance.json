@@ -1,0 +1,36 @@
+{
+  "scope": "Seated Micro-B plug vs actual socket solids; only each matching finger-to-contact pair is an intended mating overlap. Not a continuous insertion or whole-assembly certificate.",
+  "hits": [],
+  "matings": [
+    {
+      "plug": "bp-micro-finger-0",
+      "plugOwner": "bp-micro-contact-0",
+      "socket": "ExtrudeGeometry",
+      "socketContact": "0"
+    },
+    {
+      "plug": "bp-micro-finger-1",
+      "plugOwner": "bp-micro-contact-1",
+      "socket": "ExtrudeGeometry",
+      "socketContact": "1"
+    },
+    {
+      "plug": "bp-micro-finger-2",
+      "plugOwner": "bp-micro-contact-2",
+      "socket": "ExtrudeGeometry",
+      "socketContact": "2"
+    },
+    {
+      "plug": "bp-micro-finger-3",
+      "plugOwner": "bp-micro-contact-3",
+      "socket": "ExtrudeGeometry",
+      "socketContact": "3"
+    },
+    {
+      "plug": "bp-micro-finger-4",
+      "plugOwner": "bp-micro-contact-4",
+      "socket": "ExtrudeGeometry",
+      "socketContact": "4"
+    }
+  ]
+}
