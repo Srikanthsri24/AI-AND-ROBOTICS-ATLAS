@@ -1,0 +1,4 @@
+All40 actual withdrawals,6 prepared-joint disruptions, damaged core/pin/leaf/index, rigid frame and circuit consequences PASS
+Geometry-derived connection checking UI PASS 1300
+Geometry-derived connection checking UI PASS 390
+Line harness circuit browser closed

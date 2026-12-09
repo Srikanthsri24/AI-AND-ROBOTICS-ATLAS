@@ -1,0 +1,2232 @@
+[
+  {
+    "width": 1300,
+    "uiSequence": [
+      23,
+      0,
+      23
+    ],
+    "baseline": {
+      "leads": [
+        {
+          "id": "logic-feed",
+          "from": "uno:5V",
+          "to": "bb:1:A",
+          "conducting": true
+        },
+        {
+          "id": "sensor-vcc",
+          "from": "bb:1:B",
+          "to": "sensor:VCC",
+          "conducting": true
+        },
+        {
+          "id": "driver-vcc",
+          "from": "bb:1:C",
+          "to": "driver:VCC",
+          "conducting": true
+        },
+        {
+          "id": "sensor-gnd",
+          "from": "uno:GND-P1",
+          "to": "sensor:GND",
+          "conducting": true
+        },
+        {
+          "id": "left-reading",
+          "from": "sensor:OUT1",
+          "to": "uno:A0",
+          "conducting": true
+        },
+        {
+          "id": "centre-reading",
+          "from": "sensor:OUT3",
+          "to": "uno:A1",
+          "conducting": true
+        },
+        {
+          "id": "right-reading",
+          "from": "sensor:OUT5",
+          "to": "uno:A2",
+          "conducting": true
+        },
+        {
+          "id": "driver-reference",
+          "from": "uno:GND-P2",
+          "to": "driver:GND2",
+          "conducting": true
+        },
+        {
+          "id": "left-pwm",
+          "from": "uno:D3",
+          "to": "driver:PWMA",
+          "conducting": true
+        },
+        {
+          "id": "right-pwm",
+          "from": "uno:D5",
+          "to": "driver:PWMB",
+          "conducting": true
+        },
+        {
+          "id": "left-direction-1",
+          "from": "uno:D4",
+          "to": "driver:AIN1",
+          "conducting": true
+        },
+        {
+          "id": "left-direction-2",
+          "from": "uno:D7",
+          "to": "driver:AIN2",
+          "conducting": true
+        },
+        {
+          "id": "right-direction-1",
+          "from": "uno:D8",
+          "to": "driver:BIN1",
+          "conducting": true
+        },
+        {
+          "id": "right-direction-2",
+          "from": "uno:D11",
+          "to": "driver:BIN2",
+          "conducting": true
+        },
+        {
+          "id": "standby",
+          "from": "uno:D12",
+          "to": "driver:STBY",
+          "conducting": true
+        },
+        {
+          "id": "start-input",
+          "from": "uno:D2",
+          "to": "bb:11:C",
+          "conducting": true
+        },
+        {
+          "id": "start-return",
+          "from": "uno:GND-D",
+          "to": "bb:11:H",
+          "conducting": true
+        },
+        {
+          "id": "left-motor-1",
+          "from": "driver:A01",
+          "to": "motor:left:+",
+          "conducting": true
+        },
+        {
+          "id": "left-motor-2",
+          "from": "driver:A02",
+          "to": "motor:left:-",
+          "conducting": true
+        },
+        {
+          "id": "right-motor-1",
+          "from": "driver:B01",
+          "to": "motor:right:+",
+          "conducting": true
+        },
+        {
+          "id": "right-motor-2",
+          "from": "driver:B02",
+          "to": "motor:right:-",
+          "conducting": true
+        },
+        {
+          "id": "wheel-positive",
+          "from": "pack:+",
+          "to": "driver:VM",
+          "conducting": true
+        },
+        {
+          "id": "wheel-return",
+          "from": "pack:-",
+          "to": "driver:GND1",
+          "conducting": true
+        }
+      ],
+      "contacts": [
+        {
+          "node": "uno:5V",
+          "engaged": true,
+          "reason": "Actual nominal metal sides overlap at the named contact.",
+          "overlap": 1.3000000000000043,
+          "alignment": 0,
+          "sideGap": 5.662441182607836e-9
+        },
+        {
+          "node": "bb:1:A",
+          "engaged": true,
+          "reason": "Actual nominal metal sides overlap at the named contact.",
+          "overlap": 0.6000000000000014,
+          "alignment": 6.484985348720329e-7,
+          "sideGap": 7.565319535274284e-7
+        },
+        {
+          "node": "bb:1:B",
+          "engaged": true,
+          "reason": "Actual nominal metal sides overlap at the named contact.",
+          "overlap": 0.6000000000000014,
+          "alignment": 6.484985348720329e-7,
+          "sideGap": 7.565319535274284e-7
+        },
+        {
+          "node": "sensor:VCC",
+          "engaged": true,
+          "reason": "Actual nominal metal sides overlap at the named contact.",
+          "overlap": 4.799999952316282,
+          "alignment": 4.440892098500626e-16,
+          "sideGap": 8.046626920332756e-9
+        },
+        {
+          "node": "bb:1:C",
+          "engaged": true,
+          "reason": "Actual nominal metal sides overlap at the named contact.",
+          "overlap": 0.6000000000000014,
+          "alignment": 6.484985348720329e-7,
+          "sideGap": 7.565319535274284e-7
+        },
+        {
+          "node": "driver:VCC",
+          "engaged": true,
+          "reason": "Actual nominal metal sides overlap at the named contact.",
+          "overlap": 4.834999856948848,
+          "alignment": 3.552713678800501e-15,
+          "sideGap": 8.046628252600385e-9
+        },
+        {
+          "node": "uno:GND-P1",
+          "engaged": true,
+          "reason": "Actual nominal metal sides overlap at the named contact.",
+          "overlap": 1.3000000000000043,
+          "alignment": 0,
+          "sideGap": 5.662441182607836e-9
+        },
+        {
+          "node": "sensor:GND",
+          "engaged": true,
+          "reason": "Actual nominal metal sides overlap at the named contact.",
+          "overlap": 4.799999952316282,
+          "alignment": 0,
+          "sideGap": 8.046627364421965e-9
+        },
+        {
+          "node": "sensor:OUT1",
+          "engaged": true,
+          "reason": "Actual nominal metal sides overlap at the named contact.",
+          "overlap": 4.799999952316282,
+          "alignment": 0,
+          "sideGap": 8.046627031355058e-9
+        },
+        {
+          "node": "uno:A0",
+          "engaged": true,
+          "reason": "Actual nominal metal sides overlap at the named contact.",
+          "overlap": 1.3000000000000043,
+          "alignment": 0,
+          "sideGap": 5.662442958964675e-9
+        },
+        {
+          "node": "sensor:OUT3",
+          "engaged": true,
+          "reason": "Actual nominal metal sides overlap at the named contact.",
+          "overlap": 4.799999952316282,
+          "alignment": 4.440892098500626e-16,
+          "sideGap": 8.046626920332756e-9
+        },
+        {
+          "node": "uno:A1",
+          "engaged": true,
+          "reason": "Actual nominal metal sides overlap at the named contact.",
+          "overlap": 1.3000000000000043,
+          "alignment": 0,
+          "sideGap": 5.662442958964675e-9
+        },
+        {
+          "node": "sensor:OUT5",
+          "engaged": true,
+          "reason": "Actual nominal metal sides overlap at the named contact.",
+          "overlap": 4.799999952316282,
+          "alignment": 0,
+          "sideGap": 8.046627364421965e-9
+        },
+        {
+          "node": "uno:A2",
+          "engaged": true,
+          "reason": "Actual nominal metal sides overlap at the named contact.",
+          "overlap": 1.3000000000000043,
+          "alignment": 0,
+          "sideGap": 5.662442958964675e-9
+        },
+        {
+          "node": "uno:GND-P2",
+          "engaged": true,
+          "reason": "Actual nominal metal sides overlap at the named contact.",
+          "overlap": 1.3000000000000043,
+          "alignment": 0,
+          "sideGap": 5.662441182607836e-9
+        },
+        {
+          "node": "driver:GND2",
+          "engaged": true,
+          "reason": "Actual nominal metal sides overlap at the named contact.",
+          "overlap": 4.834999856948848,
+          "alignment": 1.3322676295501878e-15,
+          "sideGap": 8.046628252600385e-9
+        },
+        {
+          "node": "uno:D3",
+          "engaged": true,
+          "reason": "Actual nominal metal sides overlap at the named contact.",
+          "overlap": 1.3000000000000043,
+          "alignment": 0,
+          "sideGap": 5.662442958964675e-9
+        },
+        {
+          "node": "driver:PWMA",
+          "engaged": true,
+          "reason": "Actual nominal metal sides overlap at the named contact.",
+          "overlap": 4.834999856948848,
+          "alignment": 3.552713678800501e-15,
+          "sideGap": 8.046628252600385e-9
+        },
+        {
+          "node": "uno:D5",
+          "engaged": true,
+          "reason": "Actual nominal metal sides overlap at the named contact.",
+          "overlap": 1.3000000000000043,
+          "alignment": 0,
+          "sideGap": 5.662442958964675e-9
+        },
+        {
+          "node": "driver:PWMB",
+          "engaged": true,
+          "reason": "Actual nominal metal sides overlap at the named contact.",
+          "overlap": 4.834999856948848,
+          "alignment": 1.3322676295501878e-15,
+          "sideGap": 8.046627808511175e-9
+        },
+        {
+          "node": "uno:D4",
+          "engaged": true,
+          "reason": "Actual nominal metal sides overlap at the named contact.",
+          "overlap": 1.3000000000000043,
+          "alignment": 0,
+          "sideGap": 5.662442958964675e-9
+        },
+        {
+          "node": "driver:AIN1",
+          "engaged": true,
+          "reason": "Actual nominal metal sides overlap at the named contact.",
+          "overlap": 4.834999856948848,
+          "alignment": 3.552713678800501e-15,
+          "sideGap": 8.046629140778805e-9
+        },
+        {
+          "node": "uno:D7",
+          "engaged": true,
+          "reason": "Actual nominal metal sides overlap at the named contact.",
+          "overlap": 1.3000000000000043,
+          "alignment": 0,
+          "sideGap": 5.662441182607836e-9
+        },
+        {
+          "node": "driver:AIN2",
+          "engaged": true,
+          "reason": "Actual nominal metal sides overlap at the named contact.",
+          "overlap": 4.834999856948848,
+          "alignment": 1.7763568394002505e-15,
+          "sideGap": 8.046628252600385e-9
+        },
+        {
+          "node": "uno:D8",
+          "engaged": true,
+          "reason": "Actual nominal metal sides overlap at the named contact.",
+          "overlap": 1.3000000000000043,
+          "alignment": 0,
+          "sideGap": 5.662441182607836e-9
+        },
+        {
+          "node": "driver:BIN1",
+          "engaged": true,
+          "reason": "Actual nominal metal sides overlap at the named contact.",
+          "overlap": 4.834999856948848,
+          "alignment": 1.1102230246251565e-15,
+          "sideGap": 8.04662803055578e-9
+        },
+        {
+          "node": "uno:D11",
+          "engaged": true,
+          "reason": "Actual nominal metal sides overlap at the named contact.",
+          "overlap": 1.3000000000000043,
+          "alignment": 0,
+          "sideGap": 5.662441293630138e-9
+        },
+        {
+          "node": "driver:BIN2",
+          "engaged": true,
+          "reason": "Actual nominal metal sides overlap at the named contact.",
+          "overlap": 4.834999856948848,
+          "alignment": 1.1102230246251565e-15,
+          "sideGap": 8.046628141578083e-9
+        },
+        {
+          "node": "uno:D12",
+          "engaged": true,
+          "reason": "Actual nominal metal sides overlap at the named contact.",
+          "overlap": 1.3000000000000043,
+          "alignment": 0,
+          "sideGap": 5.662441182607836e-9
+        },
+        {
+          "node": "driver:STBY",
+          "engaged": true,
+          "reason": "Actual nominal metal sides overlap at the named contact.",
+          "overlap": 4.834999856948848,
+          "alignment": 3.552713678800501e-15,
+          "sideGap": 8.046627364421965e-9
+        },
+        {
+          "node": "uno:D2",
+          "engaged": true,
+          "reason": "Actual nominal metal sides overlap at the named contact.",
+          "overlap": 1.3000000000000043,
+          "alignment": 0,
+          "sideGap": 5.662442958964675e-9
+        },
+        {
+          "node": "bb:11:C",
+          "engaged": true,
+          "reason": "Actual nominal metal sides overlap at the named contact.",
+          "overlap": 0.6000000000000014,
+          "alignment": 3.433227533378158e-7,
+          "sideGap": 1.8432736403894978e-7
+        },
+        {
+          "node": "uno:GND-D",
+          "engaged": true,
+          "reason": "Actual nominal metal sides overlap at the named contact.",
+          "overlap": 1.3000000000000043,
+          "alignment": 0,
+          "sideGap": 5.662441182607836e-9
+        },
+        {
+          "node": "bb:11:H",
+          "engaged": true,
+          "reason": "Actual nominal metal sides overlap at the named contact.",
+          "overlap": 0.6000000000000014,
+          "alignment": 3.433227533378158e-7,
+          "sideGap": 1.8432736403894978e-7
+        },
+        {
+          "node": "driver:A01",
+          "engaged": true,
+          "reason": "Actual nominal metal sides overlap at the named contact.",
+          "overlap": 4.834999856948848,
+          "alignment": 7.105427357601002e-15,
+          "sideGap": 8.046628252600385e-9
+        },
+        {
+          "node": "motor:left:+",
+          "engaged": true,
+          "reason": "Actual nominal metal sides overlap at the named contact.",
+          "overlap": 0.5,
+          "alignment": 0,
+          "sideGap": 0
+        },
+        {
+          "node": "driver:A02",
+          "engaged": true,
+          "reason": "Actual nominal metal sides overlap at the named contact.",
+          "overlap": 4.834999856948848,
+          "alignment": 1.3322676295501878e-15,
+          "sideGap": 8.046628252600385e-9
+        },
+        {
+          "node": "motor:left:-",
+          "engaged": true,
+          "reason": "Actual nominal metal sides overlap at the named contact.",
+          "overlap": 0.5,
+          "alignment": 0,
+          "sideGap": 0
+        },
+        {
+          "node": "driver:B01",
+          "engaged": true,
+          "reason": "Actual nominal metal sides overlap at the named contact.",
+          "overlap": 4.834999856948848,
+          "alignment": 8.881784197001252e-16,
+          "sideGap": 8.046628252600385e-9
+        },
+        {
+          "node": "motor:right:+",
+          "engaged": true,
+          "reason": "Actual nominal metal sides overlap at the named contact.",
+          "overlap": 0.5,
+          "alignment": 0,
+          "sideGap": 0
+        },
+        {
+          "node": "driver:B02",
+          "engaged": true,
+          "reason": "Actual nominal metal sides overlap at the named contact.",
+          "overlap": 4.834999856948848,
+          "alignment": 1.3322676295501878e-15,
+          "sideGap": 8.046628252600385e-9
+        },
+        {
+          "node": "motor:right:-",
+          "engaged": true,
+          "reason": "Actual nominal metal sides overlap at the named contact.",
+          "overlap": 0.5,
+          "alignment": 0,
+          "sideGap": 0
+        },
+        {
+          "node": "pack:+",
+          "engaged": true,
+          "reason": "Actual nominal metal sides overlap at the named contact.",
+          "overlap": 0.25,
+          "alignment": 0,
+          "sideGap": 0
+        },
+        {
+          "node": "driver:VM",
+          "engaged": true,
+          "reason": "Actual nominal metal sides overlap at the named contact.",
+          "overlap": 4.834999856948848,
+          "alignment": 3.552713678800501e-15,
+          "sideGap": 8.046628252600385e-9
+        },
+        {
+          "node": "pack:-",
+          "engaged": true,
+          "reason": "Actual nominal metal sides overlap at the named contact.",
+          "overlap": 0.25,
+          "alignment": 0,
+          "sideGap": 0
+        },
+        {
+          "node": "driver:GND1",
+          "engaged": true,
+          "reason": "Actual nominal metal sides overlap at the named contact.",
+          "overlap": 4.834999856948848,
+          "alignment": 1.3322676295501878e-15,
+          "sideGap": 8.046628363622688e-9
+        }
+      ],
+      "jacketFaults": []
+    },
+    "faults": {
+      "scope": "Actual rendered harness admission. USB/pack/program flags below are circuit test stimuli; the fixture has no USB cable or powered driving session.",
+      "rows": [
+        {
+          "node": "uno:5V",
+          "expectedWire": "logic-feed",
+          "open": [
+            "logic-feed"
+          ],
+          "engaged": false,
+          "jacketFaults": []
+        },
+        {
+          "node": "bb:1:A",
+          "expectedWire": "logic-feed",
+          "open": [
+            "logic-feed"
+          ],
+          "engaged": false,
+          "jacketFaults": []
+        },
+        {
+          "node": "bb:1:B",
+          "expectedWire": "sensor-vcc",
+          "open": [
+            "sensor-vcc"
+          ],
+          "engaged": false,
+          "jacketFaults": []
+        },
+        {
+          "node": "sensor:VCC",
+          "expectedWire": "sensor-vcc",
+          "open": [
+            "sensor-vcc"
+          ],
+          "engaged": false,
+          "jacketFaults": []
+        },
+        {
+          "node": "bb:1:C",
+          "expectedWire": "driver-vcc",
+          "open": [
+            "driver-vcc"
+          ],
+          "engaged": false,
+          "jacketFaults": []
+        },
+        {
+          "node": "driver:VCC",
+          "expectedWire": "driver-vcc",
+          "open": [
+            "driver-vcc"
+          ],
+          "engaged": false,
+          "jacketFaults": []
+        },
+        {
+          "node": "uno:GND-P1",
+          "expectedWire": "sensor-gnd",
+          "open": [
+            "sensor-gnd"
+          ],
+          "engaged": false,
+          "jacketFaults": []
+        },
+        {
+          "node": "sensor:GND",
+          "expectedWire": "sensor-gnd",
+          "open": [
+            "sensor-gnd"
+          ],
+          "engaged": false,
+          "jacketFaults": []
+        },
+        {
+          "node": "sensor:OUT1",
+          "expectedWire": "left-reading",
+          "open": [
+            "left-reading"
+          ],
+          "engaged": false,
+          "jacketFaults": []
+        },
+        {
+          "node": "uno:A0",
+          "expectedWire": "left-reading",
+          "open": [
+            "left-reading"
+          ],
+          "engaged": false,
+          "jacketFaults": []
+        },
+        {
+          "node": "sensor:OUT3",
+          "expectedWire": "centre-reading",
+          "open": [
+            "centre-reading"
+          ],
+          "engaged": false,
+          "jacketFaults": []
+        },
+        {
+          "node": "uno:A1",
+          "expectedWire": "centre-reading",
+          "open": [
+            "centre-reading"
+          ],
+          "engaged": false,
+          "jacketFaults": []
+        },
+        {
+          "node": "sensor:OUT5",
+          "expectedWire": "right-reading",
+          "open": [
+            "right-reading"
+          ],
+          "engaged": false,
+          "jacketFaults": []
+        },
+        {
+          "node": "uno:A2",
+          "expectedWire": "right-reading",
+          "open": [
+            "right-reading"
+          ],
+          "engaged": false,
+          "jacketFaults": []
+        },
+        {
+          "node": "uno:GND-P2",
+          "expectedWire": "driver-reference",
+          "open": [
+            "driver-reference"
+          ],
+          "engaged": false,
+          "jacketFaults": []
+        },
+        {
+          "node": "driver:GND2",
+          "expectedWire": "driver-reference",
+          "open": [
+            "driver-reference"
+          ],
+          "engaged": false,
+          "jacketFaults": []
+        },
+        {
+          "node": "uno:D3",
+          "expectedWire": "left-pwm",
+          "open": [
+            "left-pwm"
+          ],
+          "engaged": false,
+          "jacketFaults": []
+        },
+        {
+          "node": "driver:PWMA",
+          "expectedWire": "left-pwm",
+          "open": [
+            "left-pwm"
+          ],
+          "engaged": false,
+          "jacketFaults": []
+        },
+        {
+          "node": "uno:D5",
+          "expectedWire": "right-pwm",
+          "open": [
+            "right-pwm"
+          ],
+          "engaged": false,
+          "jacketFaults": []
+        },
+        {
+          "node": "driver:PWMB",
+          "expectedWire": "right-pwm",
+          "open": [
+            "right-pwm"
+          ],
+          "engaged": false,
+          "jacketFaults": []
+        },
+        {
+          "node": "uno:D4",
+          "expectedWire": "left-direction-1",
+          "open": [
+            "left-direction-1"
+          ],
+          "engaged": false,
+          "jacketFaults": []
+        },
+        {
+          "node": "driver:AIN1",
+          "expectedWire": "left-direction-1",
+          "open": [
+            "left-direction-1"
+          ],
+          "engaged": false,
+          "jacketFaults": []
+        },
+        {
+          "node": "uno:D7",
+          "expectedWire": "left-direction-2",
+          "open": [
+            "left-direction-2"
+          ],
+          "engaged": false,
+          "jacketFaults": []
+        },
+        {
+          "node": "driver:AIN2",
+          "expectedWire": "left-direction-2",
+          "open": [
+            "left-direction-2"
+          ],
+          "engaged": false,
+          "jacketFaults": []
+        },
+        {
+          "node": "uno:D8",
+          "expectedWire": "right-direction-1",
+          "open": [
+            "right-direction-1"
+          ],
+          "engaged": false,
+          "jacketFaults": []
+        },
+        {
+          "node": "driver:BIN1",
+          "expectedWire": "right-direction-1",
+          "open": [
+            "right-direction-1"
+          ],
+          "engaged": false,
+          "jacketFaults": []
+        },
+        {
+          "node": "uno:D11",
+          "expectedWire": "right-direction-2",
+          "open": [
+            "right-direction-2"
+          ],
+          "engaged": false,
+          "jacketFaults": []
+        },
+        {
+          "node": "driver:BIN2",
+          "expectedWire": "right-direction-2",
+          "open": [
+            "right-direction-2"
+          ],
+          "engaged": false,
+          "jacketFaults": []
+        },
+        {
+          "node": "uno:D12",
+          "expectedWire": "standby",
+          "open": [
+            "standby"
+          ],
+          "engaged": false,
+          "jacketFaults": []
+        },
+        {
+          "node": "driver:STBY",
+          "expectedWire": "standby",
+          "open": [
+            "standby"
+          ],
+          "engaged": false,
+          "jacketFaults": []
+        },
+        {
+          "node": "uno:D2",
+          "expectedWire": "start-input",
+          "open": [
+            "start-input"
+          ],
+          "engaged": false,
+          "jacketFaults": []
+        },
+        {
+          "node": "bb:11:C",
+          "expectedWire": "start-input",
+          "open": [
+            "start-input"
+          ],
+          "engaged": false,
+          "jacketFaults": []
+        },
+        {
+          "node": "uno:GND-D",
+          "expectedWire": "start-return",
+          "open": [
+            "start-return"
+          ],
+          "engaged": false,
+          "jacketFaults": []
+        },
+        {
+          "node": "bb:11:H",
+          "expectedWire": "start-return",
+          "open": [
+            "start-return"
+          ],
+          "engaged": false,
+          "jacketFaults": []
+        },
+        {
+          "node": "driver:A01",
+          "expectedWire": "left-motor-1",
+          "open": [
+            "left-motor-1"
+          ],
+          "engaged": false,
+          "jacketFaults": []
+        },
+        {
+          "node": "driver:A02",
+          "expectedWire": "left-motor-2",
+          "open": [
+            "left-motor-2"
+          ],
+          "engaged": false,
+          "jacketFaults": []
+        },
+        {
+          "node": "driver:B01",
+          "expectedWire": "right-motor-1",
+          "open": [
+            "right-motor-1"
+          ],
+          "engaged": false,
+          "jacketFaults": []
+        },
+        {
+          "node": "driver:B02",
+          "expectedWire": "right-motor-2",
+          "open": [
+            "right-motor-2"
+          ],
+          "engaged": false,
+          "jacketFaults": []
+        },
+        {
+          "node": "driver:VM",
+          "expectedWire": "wheel-positive",
+          "open": [
+            "wheel-positive"
+          ],
+          "engaged": false,
+          "jacketFaults": []
+        },
+        {
+          "node": "driver:GND1",
+          "expectedWire": "wheel-return",
+          "open": [
+            "wheel-return"
+          ],
+          "engaged": false,
+          "jacketFaults": []
+        }
+      ],
+      "disruptions": [
+        {
+          "node": "motor:left:+",
+          "expectedWire": "left-motor-1",
+          "open": [
+            "left-motor-1"
+          ]
+        },
+        {
+          "node": "motor:left:-",
+          "expectedWire": "left-motor-2",
+          "open": [
+            "left-motor-2"
+          ]
+        },
+        {
+          "node": "motor:right:+",
+          "expectedWire": "right-motor-1",
+          "open": [
+            "right-motor-1"
+          ]
+        },
+        {
+          "node": "motor:right:-",
+          "expectedWire": "right-motor-2",
+          "open": [
+            "right-motor-2"
+          ]
+        },
+        {
+          "node": "pack:+",
+          "expectedWire": "wheel-positive",
+          "open": [
+            "wheel-positive"
+          ]
+        },
+        {
+          "node": "pack:-",
+          "expectedWire": "wheel-return",
+          "open": [
+            "wheel-return"
+          ]
+        }
+      ],
+      "detached": {
+        "contacts": [],
+        "open": [
+          "logic-feed"
+        ],
+        "jacketFaults": [
+          "logic-feed"
+        ]
+      },
+      "hidden": [
+        "sensor-vcc"
+      ],
+      "missingInstance": [
+        "logic-feed"
+      ],
+      "broken": [
+        "left-reading"
+      ],
+      "transformed": [],
+      "stopped": {
+        "logicPowered": true,
+        "sensorPowered": true,
+        "driverLogicPowered": true,
+        "motorSupplyValid": true,
+        "commonReference": true,
+        "inputPressed": false,
+        "adc": [
+          180,
+          170,
+          190
+        ],
+        "standby": "LOW",
+        "wheelCommand": [
+          0,
+          0
+        ],
+        "faults": [],
+        "referenceMissing": [],
+        "referenceReady": true,
+        "nets": {
+          "uno:D0": "uno:D0",
+          "uno:D1": "uno:D1",
+          "uno:D2": "bb:11:A",
+          "uno:D3": "driver:PWMA",
+          "uno:D4": "driver:AIN1",
+          "uno:D5": "driver:PWMB",
+          "uno:D6": "uno:D6",
+          "uno:D7": "driver:AIN2",
+          "uno:D8": "driver:BIN1",
+          "uno:D9": "uno:D9",
+          "uno:D10": "uno:D10",
+          "uno:D11": "driver:BIN2",
+          "uno:D12": "driver:STBY",
+          "uno:D13": "uno:D13",
+          "uno:GND-D": "bb:11:F",
+          "uno:AREF": "uno:AREF",
+          "uno:SDA": "uno:SDA",
+          "uno:SCL": "uno:SCL",
+          "uno:A0": "sensor:OUT1",
+          "uno:A1": "sensor:OUT3",
+          "uno:A2": "sensor:OUT5",
+          "uno:A3": "uno:A3",
+          "uno:A4": "uno:A4",
+          "uno:A5": "uno:A5",
+          "uno:NC": "uno:NC",
+          "uno:IOREF": "uno:IOREF",
+          "uno:RESET": "uno:RESET",
+          "uno:3V3": "uno:3V3",
+          "uno:5V": "bb:1:A",
+          "uno:GND-P1": "bb:11:F",
+          "uno:GND-P2": "bb:11:F",
+          "uno:VIN": "uno:VIN",
+          "driver:VM": "driver:VM",
+          "driver:VCC": "bb:1:A",
+          "driver:GND": "bb:11:F",
+          "driver:PWMB": "driver:PWMB",
+          "driver:BIN2": "driver:BIN2",
+          "driver:BIN1": "driver:BIN1",
+          "driver:STBY": "driver:STBY",
+          "driver:AIN1": "driver:AIN1",
+          "driver:AIN2": "driver:AIN2",
+          "driver:PWMA": "driver:PWMA",
+          "driver:A01": "driver:A01",
+          "driver:A02": "driver:A02",
+          "driver:GND1": "bb:11:F",
+          "driver:GND2": "bb:11:F",
+          "driver:B02": "driver:B02",
+          "driver:B01": "driver:B01",
+          "sensor:GND": "bb:11:F",
+          "sensor:VCC": "bb:1:A",
+          "sensor:OUT1": "sensor:OUT1",
+          "sensor:OUT3": "sensor:OUT3",
+          "sensor:OUT5": "sensor:OUT5",
+          "bb:1:A": "bb:1:A",
+          "bb:1:B": "bb:1:A",
+          "bb:1:C": "bb:1:A",
+          "bb:1:D": "bb:1:A",
+          "bb:1:E": "bb:1:A",
+          "bb:1:F": "bb:1:F",
+          "bb:1:G": "bb:1:F",
+          "bb:1:H": "bb:1:F",
+          "bb:1:I": "bb:1:F",
+          "bb:1:J": "bb:1:F",
+          "bb:2:A": "bb:2:A",
+          "bb:2:B": "bb:2:A",
+          "bb:2:C": "bb:2:A",
+          "bb:2:D": "bb:2:A",
+          "bb:2:E": "bb:2:A",
+          "bb:2:F": "bb:2:F",
+          "bb:2:G": "bb:2:F",
+          "bb:2:H": "bb:2:F",
+          "bb:2:I": "bb:2:F",
+          "bb:2:J": "bb:2:F",
+          "bb:3:A": "bb:3:A",
+          "bb:3:B": "bb:3:A",
+          "bb:3:C": "bb:3:A",
+          "bb:3:D": "bb:3:A",
+          "bb:3:E": "bb:3:A",
+          "bb:3:F": "bb:3:F",
+          "bb:3:G": "bb:3:F",
+          "bb:3:H": "bb:3:F",
+          "bb:3:I": "bb:3:F",
+          "bb:3:J": "bb:3:F",
+          "bb:4:A": "bb:4:A",
+          "bb:4:B": "bb:4:A",
+          "bb:4:C": "bb:4:A",
+          "bb:4:D": "bb:4:A",
+          "bb:4:E": "bb:4:A",
+          "bb:4:F": "bb:4:F",
+          "bb:4:G": "bb:4:F",
+          "bb:4:H": "bb:4:F",
+          "bb:4:I": "bb:4:F",
+          "bb:4:J": "bb:4:F",
+          "bb:5:A": "bb:5:A",
+          "bb:5:B": "bb:5:A",
+          "bb:5:C": "bb:5:A",
+          "bb:5:D": "bb:5:A",
+          "bb:5:E": "bb:5:A",
+          "bb:5:F": "bb:5:F",
+          "bb:5:G": "bb:5:F",
+          "bb:5:H": "bb:5:F",
+          "bb:5:I": "bb:5:F",
+          "bb:5:J": "bb:5:F",
+          "bb:6:A": "bb:6:A",
+          "bb:6:B": "bb:6:A",
+          "bb:6:C": "bb:6:A",
+          "bb:6:D": "bb:6:A",
+          "bb:6:E": "bb:6:A",
+          "bb:6:F": "bb:6:F",
+          "bb:6:G": "bb:6:F",
+          "bb:6:H": "bb:6:F",
+          "bb:6:I": "bb:6:F",
+          "bb:6:J": "bb:6:F",
+          "bb:7:A": "bb:7:A",
+          "bb:7:B": "bb:7:A",
+          "bb:7:C": "bb:7:A",
+          "bb:7:D": "bb:7:A",
+          "bb:7:E": "bb:7:A",
+          "bb:7:F": "bb:7:F",
+          "bb:7:G": "bb:7:F",
+          "bb:7:H": "bb:7:F",
+          "bb:7:I": "bb:7:F",
+          "bb:7:J": "bb:7:F",
+          "bb:8:A": "bb:8:A",
+          "bb:8:B": "bb:8:A",
+          "bb:8:C": "bb:8:A",
+          "bb:8:D": "bb:8:A",
+          "bb:8:E": "bb:8:A",
+          "bb:8:F": "bb:8:F",
+          "bb:8:G": "bb:8:F",
+          "bb:8:H": "bb:8:F",
+          "bb:8:I": "bb:8:F",
+          "bb:8:J": "bb:8:F",
+          "bb:9:A": "bb:9:A",
+          "bb:9:B": "bb:9:A",
+          "bb:9:C": "bb:9:A",
+          "bb:9:D": "bb:9:A",
+          "bb:9:E": "bb:9:A",
+          "bb:9:F": "bb:9:F",
+          "bb:9:G": "bb:9:F",
+          "bb:9:H": "bb:9:F",
+          "bb:9:I": "bb:9:F",
+          "bb:9:J": "bb:9:F",
+          "bb:10:A": "bb:10:A",
+          "bb:10:B": "bb:10:A",
+          "bb:10:C": "bb:10:A",
+          "bb:10:D": "bb:10:A",
+          "bb:10:E": "bb:10:A",
+          "bb:10:F": "bb:10:F",
+          "bb:10:G": "bb:10:F",
+          "bb:10:H": "bb:10:F",
+          "bb:10:I": "bb:10:F",
+          "bb:10:J": "bb:10:F",
+          "bb:11:A": "bb:11:A",
+          "bb:11:B": "bb:11:A",
+          "bb:11:C": "bb:11:A",
+          "bb:11:D": "bb:11:A",
+          "bb:11:E": "bb:11:A",
+          "bb:11:F": "bb:11:F",
+          "bb:11:G": "bb:11:F",
+          "bb:11:H": "bb:11:F",
+          "bb:11:I": "bb:11:F",
+          "bb:11:J": "bb:11:F",
+          "bb:12:A": "bb:12:A",
+          "bb:12:B": "bb:12:A",
+          "bb:12:C": "bb:12:A",
+          "bb:12:D": "bb:12:A",
+          "bb:12:E": "bb:12:A",
+          "bb:12:F": "bb:12:F",
+          "bb:12:G": "bb:12:F",
+          "bb:12:H": "bb:12:F",
+          "bb:12:I": "bb:12:F",
+          "bb:12:J": "bb:12:F",
+          "bb:13:A": "bb:11:A",
+          "bb:13:B": "bb:11:A",
+          "bb:13:C": "bb:11:A",
+          "bb:13:D": "bb:11:A",
+          "bb:13:E": "bb:11:A",
+          "bb:13:F": "bb:11:F",
+          "bb:13:G": "bb:11:F",
+          "bb:13:H": "bb:11:F",
+          "bb:13:I": "bb:11:F",
+          "bb:13:J": "bb:11:F",
+          "bb:14:A": "bb:14:A",
+          "bb:14:B": "bb:14:A",
+          "bb:14:C": "bb:14:A",
+          "bb:14:D": "bb:14:A",
+          "bb:14:E": "bb:14:A",
+          "bb:14:F": "bb:14:F",
+          "bb:14:G": "bb:14:F",
+          "bb:14:H": "bb:14:F",
+          "bb:14:I": "bb:14:F",
+          "bb:14:J": "bb:14:F",
+          "bb:15:A": "bb:15:A",
+          "bb:15:B": "bb:15:A",
+          "bb:15:C": "bb:15:A",
+          "bb:15:D": "bb:15:A",
+          "bb:15:E": "bb:15:A",
+          "bb:15:F": "bb:15:F",
+          "bb:15:G": "bb:15:F",
+          "bb:15:H": "bb:15:F",
+          "bb:15:I": "bb:15:F",
+          "bb:15:J": "bb:15:F",
+          "bb:16:A": "bb:16:A",
+          "bb:16:B": "bb:16:A",
+          "bb:16:C": "bb:16:A",
+          "bb:16:D": "bb:16:A",
+          "bb:16:E": "bb:16:A",
+          "bb:16:F": "bb:16:F",
+          "bb:16:G": "bb:16:F",
+          "bb:16:H": "bb:16:F",
+          "bb:16:I": "bb:16:F",
+          "bb:16:J": "bb:16:F",
+          "bb:17:A": "bb:17:A",
+          "bb:17:B": "bb:17:A",
+          "bb:17:C": "bb:17:A",
+          "bb:17:D": "bb:17:A",
+          "bb:17:E": "bb:17:A",
+          "bb:17:F": "bb:17:F",
+          "bb:17:G": "bb:17:F",
+          "bb:17:H": "bb:17:F",
+          "bb:17:I": "bb:17:F",
+          "bb:17:J": "bb:17:F",
+          "pack:+": "driver:VM",
+          "pack:-": "bb:11:F",
+          "motor:left:+": "driver:A01",
+          "motor:left:-": "driver:A02",
+          "motor:right:+": "driver:B01",
+          "motor:right:-": "driver:B02"
+        }
+      },
+      "stopWireOpen": {
+        "logicPowered": true,
+        "sensorPowered": true,
+        "driverLogicPowered": true,
+        "motorSupplyValid": true,
+        "commonReference": true,
+        "inputPressed": false,
+        "adc": [
+          180,
+          170,
+          190
+        ],
+        "standby": "HIGH",
+        "wheelCommand": [
+          92,
+          92
+        ],
+        "faults": [],
+        "referenceMissing": [
+          "standby"
+        ],
+        "referenceReady": false,
+        "nets": {
+          "uno:D0": "uno:D0",
+          "uno:D1": "uno:D1",
+          "uno:D2": "bb:11:A",
+          "uno:D3": "driver:PWMA",
+          "uno:D4": "driver:AIN1",
+          "uno:D5": "driver:PWMB",
+          "uno:D6": "uno:D6",
+          "uno:D7": "driver:AIN2",
+          "uno:D8": "driver:BIN1",
+          "uno:D9": "uno:D9",
+          "uno:D10": "uno:D10",
+          "uno:D11": "driver:BIN2",
+          "uno:D12": "uno:D12",
+          "uno:D13": "uno:D13",
+          "uno:GND-D": "bb:11:F",
+          "uno:AREF": "uno:AREF",
+          "uno:SDA": "uno:SDA",
+          "uno:SCL": "uno:SCL",
+          "uno:A0": "sensor:OUT1",
+          "uno:A1": "sensor:OUT3",
+          "uno:A2": "sensor:OUT5",
+          "uno:A3": "uno:A3",
+          "uno:A4": "uno:A4",
+          "uno:A5": "uno:A5",
+          "uno:NC": "uno:NC",
+          "uno:IOREF": "uno:IOREF",
+          "uno:RESET": "uno:RESET",
+          "uno:3V3": "uno:3V3",
+          "uno:5V": "bb:1:A",
+          "uno:GND-P1": "bb:11:F",
+          "uno:GND-P2": "bb:11:F",
+          "uno:VIN": "uno:VIN",
+          "driver:VM": "driver:VM",
+          "driver:VCC": "bb:1:A",
+          "driver:GND": "bb:11:F",
+          "driver:PWMB": "driver:PWMB",
+          "driver:BIN2": "driver:BIN2",
+          "driver:BIN1": "driver:BIN1",
+          "driver:STBY": "driver:STBY",
+          "driver:AIN1": "driver:AIN1",
+          "driver:AIN2": "driver:AIN2",
+          "driver:PWMA": "driver:PWMA",
+          "driver:A01": "driver:A01",
+          "driver:A02": "driver:A02",
+          "driver:GND1": "bb:11:F",
+          "driver:GND2": "bb:11:F",
+          "driver:B02": "driver:B02",
+          "driver:B01": "driver:B01",
+          "sensor:GND": "bb:11:F",
+          "sensor:VCC": "bb:1:A",
+          "sensor:OUT1": "sensor:OUT1",
+          "sensor:OUT3": "sensor:OUT3",
+          "sensor:OUT5": "sensor:OUT5",
+          "bb:1:A": "bb:1:A",
+          "bb:1:B": "bb:1:A",
+          "bb:1:C": "bb:1:A",
+          "bb:1:D": "bb:1:A",
+          "bb:1:E": "bb:1:A",
+          "bb:1:F": "bb:1:F",
+          "bb:1:G": "bb:1:F",
+          "bb:1:H": "bb:1:F",
+          "bb:1:I": "bb:1:F",
+          "bb:1:J": "bb:1:F",
+          "bb:2:A": "bb:2:A",
+          "bb:2:B": "bb:2:A",
+          "bb:2:C": "bb:2:A",
+          "bb:2:D": "bb:2:A",
+          "bb:2:E": "bb:2:A",
+          "bb:2:F": "bb:2:F",
+          "bb:2:G": "bb:2:F",
+          "bb:2:H": "bb:2:F",
+          "bb:2:I": "bb:2:F",
+          "bb:2:J": "bb:2:F",
+          "bb:3:A": "bb:3:A",
+          "bb:3:B": "bb:3:A",
+          "bb:3:C": "bb:3:A",
+          "bb:3:D": "bb:3:A",
+          "bb:3:E": "bb:3:A",
+          "bb:3:F": "bb:3:F",
+          "bb:3:G": "bb:3:F",
+          "bb:3:H": "bb:3:F",
+          "bb:3:I": "bb:3:F",
+          "bb:3:J": "bb:3:F",
+          "bb:4:A": "bb:4:A",
+          "bb:4:B": "bb:4:A",
+          "bb:4:C": "bb:4:A",
+          "bb:4:D": "bb:4:A",
+          "bb:4:E": "bb:4:A",
+          "bb:4:F": "bb:4:F",
+          "bb:4:G": "bb:4:F",
+          "bb:4:H": "bb:4:F",
+          "bb:4:I": "bb:4:F",
+          "bb:4:J": "bb:4:F",
+          "bb:5:A": "bb:5:A",
+          "bb:5:B": "bb:5:A",
+          "bb:5:C": "bb:5:A",
+          "bb:5:D": "bb:5:A",
+          "bb:5:E": "bb:5:A",
+          "bb:5:F": "bb:5:F",
+          "bb:5:G": "bb:5:F",
+          "bb:5:H": "bb:5:F",
+          "bb:5:I": "bb:5:F",
+          "bb:5:J": "bb:5:F",
+          "bb:6:A": "bb:6:A",
+          "bb:6:B": "bb:6:A",
+          "bb:6:C": "bb:6:A",
+          "bb:6:D": "bb:6:A",
+          "bb:6:E": "bb:6:A",
+          "bb:6:F": "bb:6:F",
+          "bb:6:G": "bb:6:F",
+          "bb:6:H": "bb:6:F",
+          "bb:6:I": "bb:6:F",
+          "bb:6:J": "bb:6:F",
+          "bb:7:A": "bb:7:A",
+          "bb:7:B": "bb:7:A",
+          "bb:7:C": "bb:7:A",
+          "bb:7:D": "bb:7:A",
+          "bb:7:E": "bb:7:A",
+          "bb:7:F": "bb:7:F",
+          "bb:7:G": "bb:7:F",
+          "bb:7:H": "bb:7:F",
+          "bb:7:I": "bb:7:F",
+          "bb:7:J": "bb:7:F",
+          "bb:8:A": "bb:8:A",
+          "bb:8:B": "bb:8:A",
+          "bb:8:C": "bb:8:A",
+          "bb:8:D": "bb:8:A",
+          "bb:8:E": "bb:8:A",
+          "bb:8:F": "bb:8:F",
+          "bb:8:G": "bb:8:F",
+          "bb:8:H": "bb:8:F",
+          "bb:8:I": "bb:8:F",
+          "bb:8:J": "bb:8:F",
+          "bb:9:A": "bb:9:A",
+          "bb:9:B": "bb:9:A",
+          "bb:9:C": "bb:9:A",
+          "bb:9:D": "bb:9:A",
+          "bb:9:E": "bb:9:A",
+          "bb:9:F": "bb:9:F",
+          "bb:9:G": "bb:9:F",
+          "bb:9:H": "bb:9:F",
+          "bb:9:I": "bb:9:F",
+          "bb:9:J": "bb:9:F",
+          "bb:10:A": "bb:10:A",
+          "bb:10:B": "bb:10:A",
+          "bb:10:C": "bb:10:A",
+          "bb:10:D": "bb:10:A",
+          "bb:10:E": "bb:10:A",
+          "bb:10:F": "bb:10:F",
+          "bb:10:G": "bb:10:F",
+          "bb:10:H": "bb:10:F",
+          "bb:10:I": "bb:10:F",
+          "bb:10:J": "bb:10:F",
+          "bb:11:A": "bb:11:A",
+          "bb:11:B": "bb:11:A",
+          "bb:11:C": "bb:11:A",
+          "bb:11:D": "bb:11:A",
+          "bb:11:E": "bb:11:A",
+          "bb:11:F": "bb:11:F",
+          "bb:11:G": "bb:11:F",
+          "bb:11:H": "bb:11:F",
+          "bb:11:I": "bb:11:F",
+          "bb:11:J": "bb:11:F",
+          "bb:12:A": "bb:12:A",
+          "bb:12:B": "bb:12:A",
+          "bb:12:C": "bb:12:A",
+          "bb:12:D": "bb:12:A",
+          "bb:12:E": "bb:12:A",
+          "bb:12:F": "bb:12:F",
+          "bb:12:G": "bb:12:F",
+          "bb:12:H": "bb:12:F",
+          "bb:12:I": "bb:12:F",
+          "bb:12:J": "bb:12:F",
+          "bb:13:A": "bb:11:A",
+          "bb:13:B": "bb:11:A",
+          "bb:13:C": "bb:11:A",
+          "bb:13:D": "bb:11:A",
+          "bb:13:E": "bb:11:A",
+          "bb:13:F": "bb:11:F",
+          "bb:13:G": "bb:11:F",
+          "bb:13:H": "bb:11:F",
+          "bb:13:I": "bb:11:F",
+          "bb:13:J": "bb:11:F",
+          "bb:14:A": "bb:14:A",
+          "bb:14:B": "bb:14:A",
+          "bb:14:C": "bb:14:A",
+          "bb:14:D": "bb:14:A",
+          "bb:14:E": "bb:14:A",
+          "bb:14:F": "bb:14:F",
+          "bb:14:G": "bb:14:F",
+          "bb:14:H": "bb:14:F",
+          "bb:14:I": "bb:14:F",
+          "bb:14:J": "bb:14:F",
+          "bb:15:A": "bb:15:A",
+          "bb:15:B": "bb:15:A",
+          "bb:15:C": "bb:15:A",
+          "bb:15:D": "bb:15:A",
+          "bb:15:E": "bb:15:A",
+          "bb:15:F": "bb:15:F",
+          "bb:15:G": "bb:15:F",
+          "bb:15:H": "bb:15:F",
+          "bb:15:I": "bb:15:F",
+          "bb:15:J": "bb:15:F",
+          "bb:16:A": "bb:16:A",
+          "bb:16:B": "bb:16:A",
+          "bb:16:C": "bb:16:A",
+          "bb:16:D": "bb:16:A",
+          "bb:16:E": "bb:16:A",
+          "bb:16:F": "bb:16:F",
+          "bb:16:G": "bb:16:F",
+          "bb:16:H": "bb:16:F",
+          "bb:16:I": "bb:16:F",
+          "bb:16:J": "bb:16:F",
+          "bb:17:A": "bb:17:A",
+          "bb:17:B": "bb:17:A",
+          "bb:17:C": "bb:17:A",
+          "bb:17:D": "bb:17:A",
+          "bb:17:E": "bb:17:A",
+          "bb:17:F": "bb:17:F",
+          "bb:17:G": "bb:17:F",
+          "bb:17:H": "bb:17:F",
+          "bb:17:I": "bb:17:F",
+          "bb:17:J": "bb:17:F",
+          "pack:+": "driver:VM",
+          "pack:-": "bb:11:F",
+          "motor:left:+": "driver:A01",
+          "motor:left:-": "driver:A02",
+          "motor:right:+": "driver:B01",
+          "motor:right:-": "driver:B02"
+        }
+      },
+      "adcOpen": {
+        "logicPowered": true,
+        "sensorPowered": true,
+        "driverLogicPowered": true,
+        "motorSupplyValid": true,
+        "commonReference": true,
+        "inputPressed": false,
+        "adc": null,
+        "standby": "LOW",
+        "wheelCommand": [
+          0,
+          0
+        ],
+        "faults": [],
+        "referenceMissing": [
+          "centre-reading"
+        ],
+        "referenceReady": false,
+        "nets": {
+          "uno:D0": "uno:D0",
+          "uno:D1": "uno:D1",
+          "uno:D2": "bb:11:A",
+          "uno:D3": "driver:PWMA",
+          "uno:D4": "driver:AIN1",
+          "uno:D5": "driver:PWMB",
+          "uno:D6": "uno:D6",
+          "uno:D7": "driver:AIN2",
+          "uno:D8": "driver:BIN1",
+          "uno:D9": "uno:D9",
+          "uno:D10": "uno:D10",
+          "uno:D11": "driver:BIN2",
+          "uno:D12": "driver:STBY",
+          "uno:D13": "uno:D13",
+          "uno:GND-D": "bb:11:F",
+          "uno:AREF": "uno:AREF",
+          "uno:SDA": "uno:SDA",
+          "uno:SCL": "uno:SCL",
+          "uno:A0": "sensor:OUT1",
+          "uno:A1": "uno:A1",
+          "uno:A2": "sensor:OUT5",
+          "uno:A3": "uno:A3",
+          "uno:A4": "uno:A4",
+          "uno:A5": "uno:A5",
+          "uno:NC": "uno:NC",
+          "uno:IOREF": "uno:IOREF",
+          "uno:RESET": "uno:RESET",
+          "uno:3V3": "uno:3V3",
+          "uno:5V": "bb:1:A",
+          "uno:GND-P1": "bb:11:F",
+          "uno:GND-P2": "bb:11:F",
+          "uno:VIN": "uno:VIN",
+          "driver:VM": "driver:VM",
+          "driver:VCC": "bb:1:A",
+          "driver:GND": "bb:11:F",
+          "driver:PWMB": "driver:PWMB",
+          "driver:BIN2": "driver:BIN2",
+          "driver:BIN1": "driver:BIN1",
+          "driver:STBY": "driver:STBY",
+          "driver:AIN1": "driver:AIN1",
+          "driver:AIN2": "driver:AIN2",
+          "driver:PWMA": "driver:PWMA",
+          "driver:A01": "driver:A01",
+          "driver:A02": "driver:A02",
+          "driver:GND1": "bb:11:F",
+          "driver:GND2": "bb:11:F",
+          "driver:B02": "driver:B02",
+          "driver:B01": "driver:B01",
+          "sensor:GND": "bb:11:F",
+          "sensor:VCC": "bb:1:A",
+          "sensor:OUT1": "sensor:OUT1",
+          "sensor:OUT3": "sensor:OUT3",
+          "sensor:OUT5": "sensor:OUT5",
+          "bb:1:A": "bb:1:A",
+          "bb:1:B": "bb:1:A",
+          "bb:1:C": "bb:1:A",
+          "bb:1:D": "bb:1:A",
+          "bb:1:E": "bb:1:A",
+          "bb:1:F": "bb:1:F",
+          "bb:1:G": "bb:1:F",
+          "bb:1:H": "bb:1:F",
+          "bb:1:I": "bb:1:F",
+          "bb:1:J": "bb:1:F",
+          "bb:2:A": "bb:2:A",
+          "bb:2:B": "bb:2:A",
+          "bb:2:C": "bb:2:A",
+          "bb:2:D": "bb:2:A",
+          "bb:2:E": "bb:2:A",
+          "bb:2:F": "bb:2:F",
+          "bb:2:G": "bb:2:F",
+          "bb:2:H": "bb:2:F",
+          "bb:2:I": "bb:2:F",
+          "bb:2:J": "bb:2:F",
+          "bb:3:A": "bb:3:A",
+          "bb:3:B": "bb:3:A",
+          "bb:3:C": "bb:3:A",
+          "bb:3:D": "bb:3:A",
+          "bb:3:E": "bb:3:A",
+          "bb:3:F": "bb:3:F",
+          "bb:3:G": "bb:3:F",
+          "bb:3:H": "bb:3:F",
+          "bb:3:I": "bb:3:F",
+          "bb:3:J": "bb:3:F",
+          "bb:4:A": "bb:4:A",
+          "bb:4:B": "bb:4:A",
+          "bb:4:C": "bb:4:A",
+          "bb:4:D": "bb:4:A",
+          "bb:4:E": "bb:4:A",
+          "bb:4:F": "bb:4:F",
+          "bb:4:G": "bb:4:F",
+          "bb:4:H": "bb:4:F",
+          "bb:4:I": "bb:4:F",
+          "bb:4:J": "bb:4:F",
+          "bb:5:A": "bb:5:A",
+          "bb:5:B": "bb:5:A",
+          "bb:5:C": "bb:5:A",
+          "bb:5:D": "bb:5:A",
+          "bb:5:E": "bb:5:A",
+          "bb:5:F": "bb:5:F",
+          "bb:5:G": "bb:5:F",
+          "bb:5:H": "bb:5:F",
+          "bb:5:I": "bb:5:F",
+          "bb:5:J": "bb:5:F",
+          "bb:6:A": "bb:6:A",
+          "bb:6:B": "bb:6:A",
+          "bb:6:C": "bb:6:A",
+          "bb:6:D": "bb:6:A",
+          "bb:6:E": "bb:6:A",
+          "bb:6:F": "bb:6:F",
+          "bb:6:G": "bb:6:F",
+          "bb:6:H": "bb:6:F",
+          "bb:6:I": "bb:6:F",
+          "bb:6:J": "bb:6:F",
+          "bb:7:A": "bb:7:A",
+          "bb:7:B": "bb:7:A",
+          "bb:7:C": "bb:7:A",
+          "bb:7:D": "bb:7:A",
+          "bb:7:E": "bb:7:A",
+          "bb:7:F": "bb:7:F",
+          "bb:7:G": "bb:7:F",
+          "bb:7:H": "bb:7:F",
+          "bb:7:I": "bb:7:F",
+          "bb:7:J": "bb:7:F",
+          "bb:8:A": "bb:8:A",
+          "bb:8:B": "bb:8:A",
+          "bb:8:C": "bb:8:A",
+          "bb:8:D": "bb:8:A",
+          "bb:8:E": "bb:8:A",
+          "bb:8:F": "bb:8:F",
+          "bb:8:G": "bb:8:F",
+          "bb:8:H": "bb:8:F",
+          "bb:8:I": "bb:8:F",
+          "bb:8:J": "bb:8:F",
+          "bb:9:A": "bb:9:A",
+          "bb:9:B": "bb:9:A",
+          "bb:9:C": "bb:9:A",
+          "bb:9:D": "bb:9:A",
+          "bb:9:E": "bb:9:A",
+          "bb:9:F": "bb:9:F",
+          "bb:9:G": "bb:9:F",
+          "bb:9:H": "bb:9:F",
+          "bb:9:I": "bb:9:F",
+          "bb:9:J": "bb:9:F",
+          "bb:10:A": "bb:10:A",
+          "bb:10:B": "bb:10:A",
+          "bb:10:C": "bb:10:A",
+          "bb:10:D": "bb:10:A",
+          "bb:10:E": "bb:10:A",
+          "bb:10:F": "bb:10:F",
+          "bb:10:G": "bb:10:F",
+          "bb:10:H": "bb:10:F",
+          "bb:10:I": "bb:10:F",
+          "bb:10:J": "bb:10:F",
+          "bb:11:A": "bb:11:A",
+          "bb:11:B": "bb:11:A",
+          "bb:11:C": "bb:11:A",
+          "bb:11:D": "bb:11:A",
+          "bb:11:E": "bb:11:A",
+          "bb:11:F": "bb:11:F",
+          "bb:11:G": "bb:11:F",
+          "bb:11:H": "bb:11:F",
+          "bb:11:I": "bb:11:F",
+          "bb:11:J": "bb:11:F",
+          "bb:12:A": "bb:12:A",
+          "bb:12:B": "bb:12:A",
+          "bb:12:C": "bb:12:A",
+          "bb:12:D": "bb:12:A",
+          "bb:12:E": "bb:12:A",
+          "bb:12:F": "bb:12:F",
+          "bb:12:G": "bb:12:F",
+          "bb:12:H": "bb:12:F",
+          "bb:12:I": "bb:12:F",
+          "bb:12:J": "bb:12:F",
+          "bb:13:A": "bb:11:A",
+          "bb:13:B": "bb:11:A",
+          "bb:13:C": "bb:11:A",
+          "bb:13:D": "bb:11:A",
+          "bb:13:E": "bb:11:A",
+          "bb:13:F": "bb:11:F",
+          "bb:13:G": "bb:11:F",
+          "bb:13:H": "bb:11:F",
+          "bb:13:I": "bb:11:F",
+          "bb:13:J": "bb:11:F",
+          "bb:14:A": "bb:14:A",
+          "bb:14:B": "bb:14:A",
+          "bb:14:C": "bb:14:A",
+          "bb:14:D": "bb:14:A",
+          "bb:14:E": "bb:14:A",
+          "bb:14:F": "bb:14:F",
+          "bb:14:G": "bb:14:F",
+          "bb:14:H": "bb:14:F",
+          "bb:14:I": "bb:14:F",
+          "bb:14:J": "bb:14:F",
+          "bb:15:A": "bb:15:A",
+          "bb:15:B": "bb:15:A",
+          "bb:15:C": "bb:15:A",
+          "bb:15:D": "bb:15:A",
+          "bb:15:E": "bb:15:A",
+          "bb:15:F": "bb:15:F",
+          "bb:15:G": "bb:15:F",
+          "bb:15:H": "bb:15:F",
+          "bb:15:I": "bb:15:F",
+          "bb:15:J": "bb:15:F",
+          "bb:16:A": "bb:16:A",
+          "bb:16:B": "bb:16:A",
+          "bb:16:C": "bb:16:A",
+          "bb:16:D": "bb:16:A",
+          "bb:16:E": "bb:16:A",
+          "bb:16:F": "bb:16:F",
+          "bb:16:G": "bb:16:F",
+          "bb:16:H": "bb:16:F",
+          "bb:16:I": "bb:16:F",
+          "bb:16:J": "bb:16:F",
+          "bb:17:A": "bb:17:A",
+          "bb:17:B": "bb:17:A",
+          "bb:17:C": "bb:17:A",
+          "bb:17:D": "bb:17:A",
+          "bb:17:E": "bb:17:A",
+          "bb:17:F": "bb:17:F",
+          "bb:17:G": "bb:17:F",
+          "bb:17:H": "bb:17:F",
+          "bb:17:I": "bb:17:F",
+          "bb:17:J": "bb:17:F",
+          "pack:+": "driver:VM",
+          "pack:-": "bb:11:F",
+          "motor:left:+": "driver:A01",
+          "motor:left:-": "driver:A02",
+          "motor:right:+": "driver:B01",
+          "motor:right:-": "driver:B02"
+        }
+      },
+      "restored": true
+    },
+    "errors": []
+  },
+  {
+    "width": 390,
+    "uiSequence": [
+      23,
+      0,
+      23
+    ],
+    "baseline": {
+      "leads": [
+        {
+          "id": "logic-feed",
+          "from": "uno:5V",
+          "to": "bb:1:A",
+          "conducting": true
+        },
+        {
+          "id": "sensor-vcc",
+          "from": "bb:1:B",
+          "to": "sensor:VCC",
+          "conducting": true
+        },
+        {
+          "id": "driver-vcc",
+          "from": "bb:1:C",
+          "to": "driver:VCC",
+          "conducting": true
+        },
+        {
+          "id": "sensor-gnd",
+          "from": "uno:GND-P1",
+          "to": "sensor:GND",
+          "conducting": true
+        },
+        {
+          "id": "left-reading",
+          "from": "sensor:OUT1",
+          "to": "uno:A0",
+          "conducting": true
+        },
+        {
+          "id": "centre-reading",
+          "from": "sensor:OUT3",
+          "to": "uno:A1",
+          "conducting": true
+        },
+        {
+          "id": "right-reading",
+          "from": "sensor:OUT5",
+          "to": "uno:A2",
+          "conducting": true
+        },
+        {
+          "id": "driver-reference",
+          "from": "uno:GND-P2",
+          "to": "driver:GND2",
+          "conducting": true
+        },
+        {
+          "id": "left-pwm",
+          "from": "uno:D3",
+          "to": "driver:PWMA",
+          "conducting": true
+        },
+        {
+          "id": "right-pwm",
+          "from": "uno:D5",
+          "to": "driver:PWMB",
+          "conducting": true
+        },
+        {
+          "id": "left-direction-1",
+          "from": "uno:D4",
+          "to": "driver:AIN1",
+          "conducting": true
+        },
+        {
+          "id": "left-direction-2",
+          "from": "uno:D7",
+          "to": "driver:AIN2",
+          "conducting": true
+        },
+        {
+          "id": "right-direction-1",
+          "from": "uno:D8",
+          "to": "driver:BIN1",
+          "conducting": true
+        },
+        {
+          "id": "right-direction-2",
+          "from": "uno:D11",
+          "to": "driver:BIN2",
+          "conducting": true
+        },
+        {
+          "id": "standby",
+          "from": "uno:D12",
+          "to": "driver:STBY",
+          "conducting": true
+        },
+        {
+          "id": "start-input",
+          "from": "uno:D2",
+          "to": "bb:11:C",
+          "conducting": true
+        },
+        {
+          "id": "start-return",
+          "from": "uno:GND-D",
+          "to": "bb:11:H",
+          "conducting": true
+        },
+        {
+          "id": "left-motor-1",
+          "from": "driver:A01",
+          "to": "motor:left:+",
+          "conducting": true
+        },
+        {
+          "id": "left-motor-2",
+          "from": "driver:A02",
+          "to": "motor:left:-",
+          "conducting": true
+        },
+        {
+          "id": "right-motor-1",
+          "from": "driver:B01",
+          "to": "motor:right:+",
+          "conducting": true
+        },
+        {
+          "id": "right-motor-2",
+          "from": "driver:B02",
+          "to": "motor:right:-",
+          "conducting": true
+        },
+        {
+          "id": "wheel-positive",
+          "from": "pack:+",
+          "to": "driver:VM",
+          "conducting": true
+        },
+        {
+          "id": "wheel-return",
+          "from": "pack:-",
+          "to": "driver:GND1",
+          "conducting": true
+        }
+      ],
+      "contacts": [
+        {
+          "node": "uno:5V",
+          "engaged": true,
+          "reason": "Actual nominal metal sides overlap at the named contact.",
+          "overlap": 1.3000000000000043,
+          "alignment": 0,
+          "sideGap": 5.662441182607836e-9
+        },
+        {
+          "node": "bb:1:A",
+          "engaged": true,
+          "reason": "Actual nominal metal sides overlap at the named contact.",
+          "overlap": 0.6000000000000014,
+          "alignment": 6.484985348720329e-7,
+          "sideGap": 7.565319535274284e-7
+        },
+        {
+          "node": "bb:1:B",
+          "engaged": true,
+          "reason": "Actual nominal metal sides overlap at the named contact.",
+          "overlap": 0.6000000000000014,
+          "alignment": 6.484985348720329e-7,
+          "sideGap": 7.565319535274284e-7
+        },
+        {
+          "node": "sensor:VCC",
+          "engaged": true,
+          "reason": "Actual nominal metal sides overlap at the named contact.",
+          "overlap": 4.799999952316282,
+          "alignment": 4.440892098500626e-16,
+          "sideGap": 8.046626920332756e-9
+        },
+        {
+          "node": "bb:1:C",
+          "engaged": true,
+          "reason": "Actual nominal metal sides overlap at the named contact.",
+          "overlap": 0.6000000000000014,
+          "alignment": 6.484985348720329e-7,
+          "sideGap": 7.565319535274284e-7
+        },
+        {
+          "node": "driver:VCC",
+          "engaged": true,
+          "reason": "Actual nominal metal sides overlap at the named contact.",
+          "overlap": 4.834999856948848,
+          "alignment": 3.552713678800501e-15,
+          "sideGap": 8.046628252600385e-9
+        },
+        {
+          "node": "uno:GND-P1",
+          "engaged": true,
+          "reason": "Actual nominal metal sides overlap at the named contact.",
+          "overlap": 1.3000000000000043,
+          "alignment": 0,
+          "sideGap": 5.662441182607836e-9
+        },
+        {
+          "node": "sensor:GND",
+          "engaged": true,
+          "reason": "Actual nominal metal sides overlap at the named contact.",
+          "overlap": 4.799999952316282,
+          "alignment": 0,
+          "sideGap": 8.046627364421965e-9
+        },
+        {
+          "node": "sensor:OUT1",
+          "engaged": true,
+          "reason": "Actual nominal metal sides overlap at the named contact.",
+          "overlap": 4.799999952316282,
+          "alignment": 0,
+          "sideGap": 8.046627031355058e-9
+        },
+        {
+          "node": "uno:A0",
+          "engaged": true,
+          "reason": "Actual nominal metal sides overlap at the named contact.",
+          "overlap": 1.3000000000000043,
+          "alignment": 0,
+          "sideGap": 5.662442958964675e-9
+        },
+        {
+          "node": "sensor:OUT3",
+          "engaged": true,
+          "reason": "Actual nominal metal sides overlap at the named contact.",
+          "overlap": 4.799999952316282,
+          "alignment": 4.440892098500626e-16,
+          "sideGap": 8.046626920332756e-9
+        },
+        {
+          "node": "uno:A1",
+          "engaged": true,
+          "reason": "Actual nominal metal sides overlap at the named contact.",
+          "overlap": 1.3000000000000043,
+          "alignment": 0,
+          "sideGap": 5.662442958964675e-9
+        },
+        {
+          "node": "sensor:OUT5",
+          "engaged": true,
+          "reason": "Actual nominal metal sides overlap at the named contact.",
+          "overlap": 4.799999952316282,
+          "alignment": 0,
+          "sideGap": 8.046627364421965e-9
+        },
+        {
+          "node": "uno:A2",
+          "engaged": true,
+          "reason": "Actual nominal metal sides overlap at the named contact.",
+          "overlap": 1.3000000000000043,
+          "alignment": 0,
+          "sideGap": 5.662442958964675e-9
+        },
+        {
+          "node": "uno:GND-P2",
+          "engaged": true,
+          "reason": "Actual nominal metal sides overlap at the named contact.",
+          "overlap": 1.3000000000000043,
+          "alignment": 0,
+          "sideGap": 5.662441182607836e-9
+        },
+        {
+          "node": "driver:GND2",
+          "engaged": true,
+          "reason": "Actual nominal metal sides overlap at the named contact.",
+          "overlap": 4.834999856948848,
+          "alignment": 1.3322676295501878e-15,
+          "sideGap": 8.046628252600385e-9
+        },
+        {
+          "node": "uno:D3",
+          "engaged": true,
+          "reason": "Actual nominal metal sides overlap at the named contact.",
+          "overlap": 1.3000000000000043,
+          "alignment": 0,
+          "sideGap": 5.662442958964675e-9
+        },
+        {
+          "node": "driver:PWMA",
+          "engaged": true,
+          "reason": "Actual nominal metal sides overlap at the named contact.",
+          "overlap": 4.834999856948848,
+          "alignment": 3.552713678800501e-15,
+          "sideGap": 8.046628252600385e-9
+        },
+        {
+          "node": "uno:D5",
+          "engaged": true,
+          "reason": "Actual nominal metal sides overlap at the named contact.",
+          "overlap": 1.3000000000000043,
+          "alignment": 0,
+          "sideGap": 5.662442958964675e-9
+        },
+        {
+          "node": "driver:PWMB",
+          "engaged": true,
+          "reason": "Actual nominal metal sides overlap at the named contact.",
+          "overlap": 4.834999856948848,
+          "alignment": 1.3322676295501878e-15,
+          "sideGap": 8.046627808511175e-9
+        },
+        {
+          "node": "uno:D4",
+          "engaged": true,
+          "reason": "Actual nominal metal sides overlap at the named contact.",
+          "overlap": 1.3000000000000043,
+          "alignment": 0,
+          "sideGap": 5.662442958964675e-9
+        },
+        {
+          "node": "driver:AIN1",
+          "engaged": true,
+          "reason": "Actual nominal metal sides overlap at the named contact.",
+          "overlap": 4.834999856948848,
+          "alignment": 3.552713678800501e-15,
+          "sideGap": 8.046629140778805e-9
+        },
+        {
+          "node": "uno:D7",
+          "engaged": true,
+          "reason": "Actual nominal metal sides overlap at the named contact.",
+          "overlap": 1.3000000000000043,
+          "alignment": 0,
+          "sideGap": 5.662441182607836e-9
+        },
+        {
+          "node": "driver:AIN2",
+          "engaged": true,
+          "reason": "Actual nominal metal sides overlap at the named contact.",
+          "overlap": 4.834999856948848,
+          "alignment": 1.7763568394002505e-15,
+          "sideGap": 8.046628252600385e-9
+        },
+        {
+          "node": "uno:D8",
+          "engaged": true,
+          "reason": "Actual nominal metal sides overlap at the named contact.",
+          "overlap": 1.3000000000000043,
+          "alignment": 0,
+          "sideGap": 5.662441182607836e-9
+        },
+        {
+          "node": "driver:BIN1",
+          "engaged": true,
+          "reason": "Actual nominal metal sides overlap at the named contact.",
+          "overlap": 4.834999856948848,
+          "alignment": 1.1102230246251565e-15,
+          "sideGap": 8.04662803055578e-9
+        },
+        {
+          "node": "uno:D11",
+          "engaged": true,
+          "reason": "Actual nominal metal sides overlap at the named contact.",
+          "overlap": 1.3000000000000043,
+          "alignment": 0,
+          "sideGap": 5.662441293630138e-9
+        },
+        {
+          "node": "driver:BIN2",
+          "engaged": true,
+          "reason": "Actual nominal metal sides overlap at the named contact.",
+          "overlap": 4.834999856948848,
+          "alignment": 1.1102230246251565e-15,
+          "sideGap": 8.046628141578083e-9
+        },
+        {
+          "node": "uno:D12",
+          "engaged": true,
+          "reason": "Actual nominal metal sides overlap at the named contact.",
+          "overlap": 1.3000000000000043,
+          "alignment": 0,
+          "sideGap": 5.662441182607836e-9
+        },
+        {
+          "node": "driver:STBY",
+          "engaged": true,
+          "reason": "Actual nominal metal sides overlap at the named contact.",
+          "overlap": 4.834999856948848,
+          "alignment": 3.552713678800501e-15,
+          "sideGap": 8.046627364421965e-9
+        },
+        {
+          "node": "uno:D2",
+          "engaged": true,
+          "reason": "Actual nominal metal sides overlap at the named contact.",
+          "overlap": 1.3000000000000043,
+          "alignment": 0,
+          "sideGap": 5.662442958964675e-9
+        },
+        {
+          "node": "bb:11:C",
+          "engaged": true,
+          "reason": "Actual nominal metal sides overlap at the named contact.",
+          "overlap": 0.6000000000000014,
+          "alignment": 3.433227533378158e-7,
+          "sideGap": 1.8432736403894978e-7
+        },
+        {
+          "node": "uno:GND-D",
+          "engaged": true,
+          "reason": "Actual nominal metal sides overlap at the named contact.",
+          "overlap": 1.3000000000000043,
+          "alignment": 0,
+          "sideGap": 5.662441182607836e-9
+        },
+        {
+          "node": "bb:11:H",
+          "engaged": true,
+          "reason": "Actual nominal metal sides overlap at the named contact.",
+          "overlap": 0.6000000000000014,
+          "alignment": 3.433227533378158e-7,
+          "sideGap": 1.8432736403894978e-7
+        },
+        {
+          "node": "driver:A01",
+          "engaged": true,
+          "reason": "Actual nominal metal sides overlap at the named contact.",
+          "overlap": 4.834999856948848,
+          "alignment": 7.105427357601002e-15,
+          "sideGap": 8.046628252600385e-9
+        },
+        {
+          "node": "motor:left:+",
+          "engaged": true,
+          "reason": "Actual nominal metal sides overlap at the named contact.",
+          "overlap": 0.5,
+          "alignment": 0,
+          "sideGap": 0
+        },
+        {
+          "node": "driver:A02",
+          "engaged": true,
+          "reason": "Actual nominal metal sides overlap at the named contact.",
+          "overlap": 4.834999856948848,
+          "alignment": 1.3322676295501878e-15,
+          "sideGap": 8.046628252600385e-9
+        },
+        {
+          "node": "motor:left:-",
+          "engaged": true,
+          "reason": "Actual nominal metal sides overlap at the named contact.",
+          "overlap": 0.5,
+          "alignment": 0,
+          "sideGap": 0
+        },
+        {
+          "node": "driver:B01",
+          "engaged": true,
+          "reason": "Actual nominal metal sides overlap at the named contact.",
+          "overlap": 4.834999856948848,
+          "alignment": 8.881784197001252e-16,
+          "sideGap": 8.046628252600385e-9
+        },
+        {
+          "node": "motor:right:+",
+          "engaged": true,
+          "reason": "Actual nominal metal sides overlap at the named contact.",
+          "overlap": 0.5,
+          "alignment": 0,
+          "sideGap": 0
+        },
+        {
+          "node": "driver:B02",
+          "engaged": true,
+          "reason": "Actual nominal metal sides overlap at the named contact.",
+          "overlap": 4.834999856948848,
+          "alignment": 1.3322676295501878e-15,
+          "sideGap": 8.046628252600385e-9
+        },
+        {
+          "node": "motor:right:-",
+          "engaged": true,
+          "reason": "Actual nominal metal sides overlap at the named contact.",
+          "overlap": 0.5,
+          "alignment": 0,
+          "sideGap": 0
+        },
+        {
+          "node": "pack:+",
+          "engaged": true,
+          "reason": "Actual nominal metal sides overlap at the named contact.",
+          "overlap": 0.25,
+          "alignment": 0,
+          "sideGap": 0
+        },
+        {
+          "node": "driver:VM",
+          "engaged": true,
+          "reason": "Actual nominal metal sides overlap at the named contact.",
+          "overlap": 4.834999856948848,
+          "alignment": 3.552713678800501e-15,
+          "sideGap": 8.046628252600385e-9
+        },
+        {
+          "node": "pack:-",
+          "engaged": true,
+          "reason": "Actual nominal metal sides overlap at the named contact.",
+          "overlap": 0.25,
+          "alignment": 0,
+          "sideGap": 0
+        },
+        {
+          "node": "driver:GND1",
+          "engaged": true,
+          "reason": "Actual nominal metal sides overlap at the named contact.",
+          "overlap": 4.834999856948848,
+          "alignment": 1.3322676295501878e-15,
+          "sideGap": 8.046628363622688e-9
+        }
+      ],
+      "jacketFaults": []
+    },
+    "faults": null,
+    "errors": []
+  }
+]

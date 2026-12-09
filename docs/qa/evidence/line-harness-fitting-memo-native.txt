@@ -1,0 +1,23 @@
+Natural harness fitting with actual moving-surface label PASS 1300 1 uno:5V
+Natural harness fitting with actual moving-surface label PASS 1300 2 bb:1:A
+Natural harness fitting with actual moving-surface label PASS 1300 3 bb:1:B
+Natural harness fitting with actual moving-surface label PASS 1300 4 sensor:VCC
+Natural harness fitting with actual moving-surface label PASS 1300 5 bb:1:C
+Natural harness fitting with actual moving-surface label PASS 1300 6 driver:VCC
+Natural harness fitting with actual moving-surface label PASS 1300 7 uno:GND-P1
+Natural harness fitting with actual moving-surface label PASS 1300 8 sensor:GND
+Natural harness fitting with actual moving-surface label PASS 1300 9 sensor:OUT1
+Natural harness fitting with actual moving-surface label PASS 1300 10 uno:A0
+Guided harness PASS 1300 10 natural actions
+Natural harness fitting with actual moving-surface label PASS 390 1 uno:5V
+Natural harness fitting with actual moving-surface label PASS 390 2 bb:1:A
+Natural harness fitting with actual moving-surface label PASS 390 3 bb:1:B
+Natural harness fitting with actual moving-surface label PASS 390 4 sensor:VCC
+Natural harness fitting with actual moving-surface label PASS 390 5 bb:1:C
+Natural harness fitting with actual moving-surface label PASS 390 6 driver:VCC
+Natural harness fitting with actual moving-surface label PASS 390 7 uno:GND-P1
+Natural harness fitting with actual moving-surface label PASS 390 8 sensor:GND
+Natural harness fitting with actual moving-surface label PASS 390 9 sensor:OUT1
+Natural harness fitting with actual moving-surface label PASS 390 10 uno:A0
+Guided harness PASS 390 10 natural actions
+Line harness fitting browser closed
