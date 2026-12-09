@@ -1,0 +1,74 @@
+Actual connector click, highlight, surface label and explanation PASS 1300 lf-contact-end-0-metal
+Actual connector click, highlight, surface label and explanation PASS 1300 lf-contact-end-0-grip
+Actual connector click, highlight, surface label and explanation PASS 1300 lf-contact-end-1-metal
+Actual connector click, highlight, surface label and explanation PASS 1300 lf-contact-end-1-grip
+Actual connector click, highlight, surface label and explanation PASS 1300 lf-contact-end-2-metal
+Actual connector click, highlight, surface label and explanation PASS 1300 lf-contact-end-2-grip
+Actual connector click, highlight, surface label and explanation PASS 1300 lf-contact-end-3-metal
+Actual connector click, highlight, surface label and explanation PASS 1300 lf-contact-end-3-grip
+Actual connector click, highlight, surface label and explanation PASS 1300 lf-contact-end-4-metal
+Actual connector click, highlight, surface label and explanation PASS 1300 lf-contact-end-4-grip
+Actual connector click, highlight, surface label and explanation PASS 1300 lf-contact-end-5-metal
+Actual connector click, highlight, surface label and explanation PASS 1300 lf-contact-end-5-grip
+Actual connector click, highlight, surface label and explanation PASS 1300 lf-contact-end-6-metal
+Actual connector click, highlight, surface label and explanation PASS 1300 lf-contact-end-6-grip
+Actual connector click, highlight, surface label and explanation PASS 1300 lf-contact-end-7-metal
+Actual connector click, highlight, surface label and explanation PASS 1300 lf-contact-end-7-grip
+Actual connector click, highlight, surface label and explanation PASS 1300 lf-contact-end-8-metal
+Actual connector click, highlight, surface label and explanation PASS 1300 lf-contact-end-8-grip
+Actual connector click, highlight, surface label and explanation PASS 1300 lf-contact-end-9-metal
+Actual connector click, highlight, surface label and explanation PASS 1300 lf-contact-end-9-grip
+Actual connector click, highlight, surface label and explanation PASS 1300 lf-contact-end-10-metal
+Actual connector click, highlight, surface label and explanation PASS 1300 lf-contact-end-10-grip
+Actual connector click, highlight, surface label and explanation PASS 1300 lf-contact-end-11-metal
+Actual connector click, highlight, surface label and explanation PASS 1300 lf-contact-end-11-grip
+Actual connector click, highlight, surface label and explanation PASS 1300 lf-contact-end-12-metal
+Actual connector click, highlight, surface label and explanation PASS 1300 lf-contact-end-12-grip
+Actual connector click, highlight, surface label and explanation PASS 1300 lf-contact-end-13-metal
+Actual connector click, highlight, surface label and explanation PASS 1300 lf-contact-end-13-grip
+Actual connector click, highlight, surface label and explanation PASS 1300 lf-contact-end-14-metal
+Actual connector click, highlight, surface label and explanation PASS 1300 lf-contact-end-14-grip
+Actual connector click, highlight, surface label and explanation PASS 1300 lf-contact-end-15-metal
+Actual connector click, highlight, surface label and explanation PASS 1300 lf-contact-end-15-grip
+Actual connector click, highlight, surface label and explanation PASS 1300 lf-contact-end-16-metal
+Actual connector click, highlight, surface label and explanation PASS 1300 lf-contact-end-16-grip
+Actual connector click, highlight, surface label and explanation PASS 1300 lf-contact-end-17-metal
+Actual connector click, highlight, surface label and explanation PASS 1300 lf-contact-end-17-grip
+Actual connector click, highlight, surface label and explanation PASS 1300 lf-contact-end-18-metal
+Actual connector click, highlight, surface label and explanation PASS 1300 lf-contact-end-18-grip
+Actual connector click, highlight, surface label and explanation PASS 1300 lf-contact-end-19-metal
+Actual connector click, highlight, surface label and explanation PASS 1300 lf-contact-end-19-grip
+Actual connector click, highlight, surface label and explanation PASS 1300 lf-contact-end-20-metal
+Actual connector click, highlight, surface label and explanation PASS 1300 lf-contact-end-20-grip
+Actual connector click, highlight, surface label and explanation PASS 1300 lf-contact-end-21-metal
+Actual connector click, highlight, surface label and explanation PASS 1300 lf-contact-end-21-grip
+Actual connector click, highlight, surface label and explanation PASS 1300 lf-contact-end-22-metal
+Actual connector click, highlight, surface label and explanation PASS 1300 lf-contact-end-22-grip
+Actual connector click, highlight, surface label and explanation PASS 1300 lf-contact-end-23-metal
+Actual connector click, highlight, surface label and explanation PASS 1300 lf-contact-end-23-grip
+Actual connector click, highlight, surface label and explanation PASS 1300 lf-contact-end-24-metal
+Actual connector click, highlight, surface label and explanation PASS 1300 lf-contact-end-24-grip
+Actual connector click, highlight, surface label and explanation PASS 1300 lf-contact-end-25-metal
+Actual connector click, highlight, surface label and explanation PASS 1300 lf-contact-end-25-grip
+Actual connector click, highlight, surface label and explanation PASS 1300 lf-contact-end-26-metal
+Actual connector click, highlight, surface label and explanation PASS 1300 lf-contact-end-26-grip
+Actual connector click, highlight, surface label and explanation PASS 1300 lf-contact-end-27-metal
+Actual connector click, highlight, surface label and explanation PASS 1300 lf-contact-end-27-grip
+Actual connector click, highlight, surface label and explanation PASS 1300 lf-contact-end-28-metal
+Actual connector click, highlight, surface label and explanation PASS 1300 lf-contact-end-28-grip
+Actual connector click, highlight, surface label and explanation PASS 1300 lf-contact-end-29-metal
+Actual connector click, highlight, surface label and explanation PASS 1300 lf-contact-end-29-grip
+Actual connector click, highlight, surface label and explanation PASS 1300 lf-contact-end-30-metal
+Actual connector click, highlight, surface label and explanation PASS 1300 lf-contact-end-30-grip
+Actual connector click, highlight, surface label and explanation PASS 1300 lf-contact-end-31-metal
+Actual connector click, highlight, surface label and explanation PASS 1300 lf-contact-end-31-grip
+Actual connector click, highlight, surface label and explanation PASS 1300 lf-contact-end-32-metal
+Actual connector click, highlight, surface label and explanation PASS 1300 lf-contact-end-32-grip
+Actual connector click, highlight, surface label and explanation PASS 1300 lf-contact-end-33-metal
+Actual connector click, highlight, surface label and explanation PASS 1300 lf-contact-end-33-grip
+Line connector clicks browser closed
+page.waitForFunction: Timeout 20000ms exceeded.
+    at /Users/macbookpro/Documents/ChatGPT/atlas/VisionicX_AI_Robotics_Atlas/scripts/inspect-line-connectors-clicks.cjs:2:1528 {
+  log: [],
+  name: 'TimeoutError'
+}

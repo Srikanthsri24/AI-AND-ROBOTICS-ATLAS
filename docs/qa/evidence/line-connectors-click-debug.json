@@ -1,0 +1,24 @@
+[
+  {
+    "width": 1300,
+    "owners": 421,
+    "actualPartClicks": 2,
+    "errors": [],
+    "scope": "Focused A01 metal/grip click regression after frontmost-hit guard",
+    "ids": [
+      "lf-contact-end-34-metal",
+      "lf-contact-end-34-grip"
+    ]
+  },
+  {
+    "width": 390,
+    "owners": 421,
+    "actualPartClicks": 2,
+    "errors": [],
+    "scope": "Focused A01 metal/grip click regression after frontmost-hit guard",
+    "ids": [
+      "lf-contact-end-34-metal",
+      "lf-contact-end-34-grip"
+    ]
+  }
+]

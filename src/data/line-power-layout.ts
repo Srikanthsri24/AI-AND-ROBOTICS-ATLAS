@@ -2,9 +2,9 @@ import {pickWheelBatteryParts,pickBatteryMountPads} from './pick-rover-battery';
 import type {LineQtrPart} from './line-qtr-parts';
 /** Specific rear layout, mm. Holder is rotated +90 degrees about Y; the
  * elevated shelf clears the already fitted driver and its future plugs. */
-export const lineWheelBattery={at:[-30,60.8,-70] as const,width:58,length:65,height:17.5,cellLength:49,cellRadius:7.2,rows:[-23.25,-7.75,7.75,23.25] as const};
+export const lineWheelBattery={at:[-30,60.8,-80] as const,width:58,length:65,height:17.5,cellLength:49,cellRadius:7.2,rows:[-23.25,-7.75,7.75,23.25] as const};
 export const lineBatteryMountPads=pickBatteryMountPads.map(p=>({...p,id:p.id.replace(/^pick-/,'lf-')}));
-export const linePowerShelf={x:-30,z:-70,width:68,length:60,bottom:57,top:60,postBottom:33,postHeight:24}as const;
+export const linePowerShelf={x:-30,z:-81,width:68,length:60,bottom:57,top:60,postBottom:33,postHeight:24}as const;
 export const linePowerMounts=[-57,-5].flatMap(x=>[-94,-66].map(z=>({id:`lf-power-mount-${x===-57?'left':'right'}-${z===-94?'rear':'front'}`,x,z})));
 export const lineLogicSource={at:[34,37.8,-75],width:58,length:30,height:12,port:[34,43.8,-90]}as const;
 export function lineBatteryWorld(point:readonly[number,number,number]):[number,number,number]{return[lineWheelBattery.at[0]+point[2],lineWheelBattery.at[1]+point[1],lineWheelBattery.at[2]-point[0]];}

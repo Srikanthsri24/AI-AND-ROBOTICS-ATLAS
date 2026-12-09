@@ -1,0 +1,744 @@
+{
+  "scope": "Construction coordinates and actual fixed hardware only; no external wire seating/continuity claim",
+  "rows": [
+    {
+      "node": "uno:5V",
+      "location": "uno",
+      "owner": "room-uno-socket-5V",
+      "exists": true,
+      "metadata": true,
+      "meshes": [
+        {
+          "name": "room-uno-socket-5V-leaf--1",
+          "exists": true
+        },
+        {
+          "name": "room-uno-socket-5V-leaf-1",
+          "exists": true
+        }
+      ],
+      "axisGap": 0,
+      "topGap": null,
+      "blocked": [],
+      "inside": null,
+      "tipGap": 0.19999999850988104
+    },
+    {
+      "node": "bb:1:A",
+      "location": "breadboard",
+      "owner": "lf-bb-tie-1-ae",
+      "exists": true,
+      "metadata": true,
+      "meshes": [
+        {
+          "name": "lf-bb-tie-1-ae-leaves",
+          "exists": true
+        }
+      ],
+      "axisGap": 4.0550788261286733e-7,
+      "topGap": null,
+      "blocked": [],
+      "inside": null,
+      "tipGap": 1.8999999999999986
+    },
+    {
+      "node": "bb:1:B",
+      "location": "breadboard",
+      "owner": "lf-bb-tie-1-ae",
+      "exists": true,
+      "metadata": true,
+      "meshes": [
+        {
+          "name": "lf-bb-tie-1-ae-leaves",
+          "exists": true
+        }
+      ],
+      "axisGap": 4.315837291534986e-7,
+      "topGap": null,
+      "blocked": [],
+      "inside": null,
+      "tipGap": 1.8999999999999986
+    },
+    {
+      "node": "sensor:VCC",
+      "location": "sensor",
+      "owner": "lf-qtr-header-pin-vcc",
+      "exists": true,
+      "metadata": true,
+      "meshes": [],
+      "axisGap": null,
+      "topGap": 6.0402662910232525e-15,
+      "blocked": [],
+      "inside": null
+    },
+    {
+      "node": "bb:1:C",
+      "location": "breadboard",
+      "owner": "lf-bb-tie-1-ae",
+      "exists": true,
+      "metadata": true,
+      "meshes": [
+        {
+          "name": "lf-bb-tie-1-ae-leaves",
+          "exists": true
+        }
+      ],
+      "axisGap": 4.593503788988085e-7,
+      "topGap": null,
+      "blocked": [],
+      "inside": null,
+      "tipGap": 1.8999999999999986
+    },
+    {
+      "node": "driver:VCC",
+      "location": "driver",
+      "owner": "lf-driver-pin-VCC",
+      "exists": true,
+      "metadata": true,
+      "meshes": [],
+      "axisGap": null,
+      "topGap": 3.972054645195637e-15,
+      "blocked": [],
+      "inside": null
+    },
+    {
+      "node": "uno:GND-P1",
+      "location": "uno",
+      "owner": "room-uno-socket-GND-P1",
+      "exists": true,
+      "metadata": true,
+      "meshes": [
+        {
+          "name": "room-uno-socket-GND-P1-leaf--1",
+          "exists": true
+        },
+        {
+          "name": "room-uno-socket-GND-P1-leaf-1",
+          "exists": true
+        }
+      ],
+      "axisGap": 0,
+      "topGap": null,
+      "blocked": [],
+      "inside": null,
+      "tipGap": 0.19999999850988104
+    },
+    {
+      "node": "sensor:GND",
+      "location": "sensor",
+      "owner": "lf-qtr-header-pin-gnd",
+      "exists": true,
+      "metadata": true,
+      "meshes": [],
+      "axisGap": null,
+      "topGap": 1.464821375527116e-14,
+      "blocked": [],
+      "inside": null
+    },
+    {
+      "node": "sensor:OUT1",
+      "location": "sensor",
+      "owner": "lf-qtr-header-pin-out-1",
+      "exists": true,
+      "metadata": true,
+      "meshes": [],
+      "axisGap": null,
+      "topGap": 6.221212756561689e-15,
+      "blocked": [],
+      "inside": null
+    },
+    {
+      "node": "uno:A0",
+      "location": "uno",
+      "owner": "room-uno-socket-A0",
+      "exists": true,
+      "metadata": true,
+      "meshes": [
+        {
+          "name": "room-uno-socket-A0-leaf--1",
+          "exists": true
+        },
+        {
+          "name": "room-uno-socket-A0-leaf-1",
+          "exists": true
+        }
+      ],
+      "axisGap": 0,
+      "topGap": null,
+      "blocked": [],
+      "inside": null,
+      "tipGap": 0.19999999850988104
+    },
+    {
+      "node": "sensor:OUT3",
+      "location": "sensor",
+      "owner": "lf-qtr-header-pin-out-3",
+      "exists": true,
+      "metadata": true,
+      "meshes": [],
+      "axisGap": null,
+      "topGap": 6.0402662910232525e-15,
+      "blocked": [],
+      "inside": null
+    },
+    {
+      "node": "uno:A1",
+      "location": "uno",
+      "owner": "room-uno-socket-A1",
+      "exists": true,
+      "metadata": true,
+      "meshes": [
+        {
+          "name": "room-uno-socket-A1-leaf--1",
+          "exists": true
+        },
+        {
+          "name": "room-uno-socket-A1-leaf-1",
+          "exists": true
+        }
+      ],
+      "axisGap": 0,
+      "topGap": null,
+      "blocked": [],
+      "inside": null,
+      "tipGap": 0.19999999850988104
+    },
+    {
+      "node": "sensor:OUT5",
+      "location": "sensor",
+      "owner": "lf-qtr-header-pin-out-5",
+      "exists": true,
+      "metadata": true,
+      "meshes": [],
+      "axisGap": null,
+      "topGap": 6.4047456679787536e-15,
+      "blocked": [],
+      "inside": null
+    },
+    {
+      "node": "uno:A2",
+      "location": "uno",
+      "owner": "room-uno-socket-A2",
+      "exists": true,
+      "metadata": true,
+      "meshes": [
+        {
+          "name": "room-uno-socket-A2-leaf--1",
+          "exists": true
+        },
+        {
+          "name": "room-uno-socket-A2-leaf-1",
+          "exists": true
+        }
+      ],
+      "axisGap": 0,
+      "topGap": null,
+      "blocked": [],
+      "inside": null,
+      "tipGap": 0.19999999850988104
+    },
+    {
+      "node": "uno:GND-P2",
+      "location": "uno",
+      "owner": "room-uno-socket-GND-P2",
+      "exists": true,
+      "metadata": true,
+      "meshes": [
+        {
+          "name": "room-uno-socket-GND-P2-leaf--1",
+          "exists": true
+        },
+        {
+          "name": "room-uno-socket-GND-P2-leaf-1",
+          "exists": true
+        }
+      ],
+      "axisGap": 0,
+      "topGap": null,
+      "blocked": [],
+      "inside": null,
+      "tipGap": 0.19999999850988104
+    },
+    {
+      "node": "driver:GND2",
+      "location": "driver",
+      "owner": "lf-driver-pin-GND2",
+      "exists": true,
+      "metadata": true,
+      "meshes": [],
+      "axisGap": null,
+      "topGap": 1.3322676295501878e-15,
+      "blocked": [],
+      "inside": null
+    },
+    {
+      "node": "uno:D3",
+      "location": "uno",
+      "owner": "room-uno-socket-D3",
+      "exists": true,
+      "metadata": true,
+      "meshes": [
+        {
+          "name": "room-uno-socket-D3-leaf--1",
+          "exists": true
+        },
+        {
+          "name": "room-uno-socket-D3-leaf-1",
+          "exists": true
+        }
+      ],
+      "axisGap": 0,
+      "topGap": null,
+      "blocked": [],
+      "inside": null,
+      "tipGap": 0.19999999850988104
+    },
+    {
+      "node": "driver:PWMA",
+      "location": "driver",
+      "owner": "lf-driver-pin-PWMA",
+      "exists": true,
+      "metadata": true,
+      "meshes": [],
+      "axisGap": null,
+      "topGap": 1.7763568394002505e-15,
+      "blocked": [],
+      "inside": null
+    },
+    {
+      "node": "uno:D5",
+      "location": "uno",
+      "owner": "room-uno-socket-D5",
+      "exists": true,
+      "metadata": true,
+      "meshes": [
+        {
+          "name": "room-uno-socket-D5-leaf--1",
+          "exists": true
+        },
+        {
+          "name": "room-uno-socket-D5-leaf-1",
+          "exists": true
+        }
+      ],
+      "axisGap": 0,
+      "topGap": null,
+      "blocked": [],
+      "inside": null,
+      "tipGap": 0.19999999850988104
+    },
+    {
+      "node": "driver:PWMB",
+      "location": "driver",
+      "owner": "lf-driver-pin-PWMB",
+      "exists": true,
+      "metadata": true,
+      "meshes": [],
+      "axisGap": null,
+      "topGap": 8.881784197001252e-16,
+      "blocked": [],
+      "inside": null
+    },
+    {
+      "node": "uno:D4",
+      "location": "uno",
+      "owner": "room-uno-socket-D4",
+      "exists": true,
+      "metadata": true,
+      "meshes": [
+        {
+          "name": "room-uno-socket-D4-leaf--1",
+          "exists": true
+        },
+        {
+          "name": "room-uno-socket-D4-leaf-1",
+          "exists": true
+        }
+      ],
+      "axisGap": 0,
+      "topGap": null,
+      "blocked": [],
+      "inside": null,
+      "tipGap": 0.19999999850988104
+    },
+    {
+      "node": "driver:AIN1",
+      "location": "driver",
+      "owner": "lf-driver-pin-AIN1",
+      "exists": true,
+      "metadata": true,
+      "meshes": [],
+      "axisGap": null,
+      "topGap": 7.160723346098895e-15,
+      "blocked": [],
+      "inside": null
+    },
+    {
+      "node": "uno:D7",
+      "location": "uno",
+      "owner": "room-uno-socket-D7",
+      "exists": true,
+      "metadata": true,
+      "meshes": [
+        {
+          "name": "room-uno-socket-D7-leaf--1",
+          "exists": true
+        },
+        {
+          "name": "room-uno-socket-D7-leaf-1",
+          "exists": true
+        }
+      ],
+      "axisGap": 0,
+      "topGap": null,
+      "blocked": [],
+      "inside": null,
+      "tipGap": 0.19999999850988104
+    },
+    {
+      "node": "driver:AIN2",
+      "location": "driver",
+      "owner": "lf-driver-pin-AIN2",
+      "exists": true,
+      "metadata": true,
+      "meshes": [],
+      "axisGap": null,
+      "topGap": 3.552713678800501e-15,
+      "blocked": [],
+      "inside": null
+    },
+    {
+      "node": "uno:D8",
+      "location": "uno",
+      "owner": "room-uno-socket-D8",
+      "exists": true,
+      "metadata": true,
+      "meshes": [
+        {
+          "name": "room-uno-socket-D8-leaf--1",
+          "exists": true
+        },
+        {
+          "name": "room-uno-socket-D8-leaf-1",
+          "exists": true
+        }
+      ],
+      "axisGap": 0,
+      "topGap": null,
+      "blocked": [],
+      "inside": null,
+      "tipGap": 0.19999999850988104
+    },
+    {
+      "node": "driver:BIN1",
+      "location": "driver",
+      "owner": "lf-driver-pin-BIN1",
+      "exists": true,
+      "metadata": true,
+      "meshes": [],
+      "axisGap": null,
+      "topGap": 1.1102230246251565e-15,
+      "blocked": [],
+      "inside": null
+    },
+    {
+      "node": "uno:D11",
+      "location": "uno",
+      "owner": "room-uno-socket-D11",
+      "exists": true,
+      "metadata": true,
+      "meshes": [
+        {
+          "name": "room-uno-socket-D11-leaf--1",
+          "exists": true
+        },
+        {
+          "name": "room-uno-socket-D11-leaf-1",
+          "exists": true
+        }
+      ],
+      "axisGap": 0,
+      "topGap": null,
+      "blocked": [],
+      "inside": null,
+      "tipGap": 0.19999999850988104
+    },
+    {
+      "node": "driver:BIN2",
+      "location": "driver",
+      "owner": "lf-driver-pin-BIN2",
+      "exists": true,
+      "metadata": true,
+      "meshes": [],
+      "axisGap": null,
+      "topGap": 1.1102230246251565e-15,
+      "blocked": [],
+      "inside": null
+    },
+    {
+      "node": "uno:D12",
+      "location": "uno",
+      "owner": "room-uno-socket-D12",
+      "exists": true,
+      "metadata": true,
+      "meshes": [
+        {
+          "name": "room-uno-socket-D12-leaf--1",
+          "exists": true
+        },
+        {
+          "name": "room-uno-socket-D12-leaf-1",
+          "exists": true
+        }
+      ],
+      "axisGap": 0,
+      "topGap": null,
+      "blocked": [],
+      "inside": null,
+      "tipGap": 0.19999999850988104
+    },
+    {
+      "node": "driver:STBY",
+      "location": "driver",
+      "owner": "lf-driver-pin-STBY",
+      "exists": true,
+      "metadata": true,
+      "meshes": [],
+      "axisGap": null,
+      "topGap": 3.66205343881779e-15,
+      "blocked": [],
+      "inside": null
+    },
+    {
+      "node": "uno:D2",
+      "location": "uno",
+      "owner": "room-uno-socket-D2",
+      "exists": true,
+      "metadata": true,
+      "meshes": [
+        {
+          "name": "room-uno-socket-D2-leaf--1",
+          "exists": true
+        },
+        {
+          "name": "room-uno-socket-D2-leaf-1",
+          "exists": true
+        }
+      ],
+      "axisGap": 0,
+      "topGap": null,
+      "blocked": [],
+      "inside": null,
+      "tipGap": 0.19999999850988104
+    },
+    {
+      "node": "bb:11:C",
+      "location": "breadboard",
+      "owner": "lf-bb-tie-11-ae",
+      "exists": true,
+      "metadata": true,
+      "meshes": [
+        {
+          "name": "lf-bb-tie-11-ae-leaves",
+          "exists": true
+        }
+      ],
+      "axisGap": 3.5169770977594873e-7,
+      "topGap": null,
+      "blocked": [],
+      "inside": null,
+      "tipGap": 1.8999999999999986
+    },
+    {
+      "node": "uno:GND-D",
+      "location": "uno",
+      "owner": "room-uno-socket-GND-D",
+      "exists": true,
+      "metadata": true,
+      "meshes": [
+        {
+          "name": "room-uno-socket-GND-D-leaf--1",
+          "exists": true
+        },
+        {
+          "name": "room-uno-socket-GND-D-leaf-1",
+          "exists": true
+        }
+      ],
+      "axisGap": 0,
+      "topGap": null,
+      "blocked": [],
+      "inside": null,
+      "tipGap": 0.19999999850988104
+    },
+    {
+      "node": "bb:11:H",
+      "location": "breadboard",
+      "owner": "lf-bb-tie-11-fj",
+      "exists": true,
+      "metadata": true,
+      "meshes": [
+        {
+          "name": "lf-bb-tie-11-fj-leaves",
+          "exists": true
+        }
+      ],
+      "axisGap": 3.5169770977594873e-7,
+      "topGap": null,
+      "blocked": [],
+      "inside": null,
+      "tipGap": 1.8999999999999986
+    },
+    {
+      "node": "driver:A01",
+      "location": "driver",
+      "owner": "lf-driver-pin-A01",
+      "exists": true,
+      "metadata": true,
+      "meshes": [],
+      "axisGap": null,
+      "topGap": 4.440892098500626e-15,
+      "blocked": [],
+      "inside": null
+    },
+    {
+      "node": "motor:left:+",
+      "location": "motor",
+      "owner": "lf-drive-left-positive",
+      "exists": true,
+      "metadata": true,
+      "meshes": [],
+      "axisGap": null,
+      "topGap": null,
+      "blocked": [],
+      "inside": true,
+      "factoryRay": true
+    },
+    {
+      "node": "driver:A02",
+      "location": "driver",
+      "owner": "lf-driver-pin-A02",
+      "exists": true,
+      "metadata": true,
+      "meshes": [],
+      "axisGap": null,
+      "topGap": 1.3322676295501878e-15,
+      "blocked": [],
+      "inside": null
+    },
+    {
+      "node": "motor:left:-",
+      "location": "motor",
+      "owner": "lf-drive-left-negative",
+      "exists": true,
+      "metadata": true,
+      "meshes": [],
+      "axisGap": null,
+      "topGap": null,
+      "blocked": [],
+      "inside": true,
+      "factoryRay": true
+    },
+    {
+      "node": "driver:B01",
+      "location": "driver",
+      "owner": "lf-driver-pin-B01",
+      "exists": true,
+      "metadata": true,
+      "meshes": [],
+      "axisGap": null,
+      "topGap": 8.379058453350832e-15,
+      "blocked": [],
+      "inside": null
+    },
+    {
+      "node": "motor:right:+",
+      "location": "motor",
+      "owner": "lf-drive-right-positive",
+      "exists": true,
+      "metadata": true,
+      "meshes": [],
+      "axisGap": null,
+      "topGap": null,
+      "blocked": [],
+      "inside": true,
+      "factoryRay": true
+    },
+    {
+      "node": "driver:B02",
+      "location": "driver",
+      "owner": "lf-driver-pin-B02",
+      "exists": true,
+      "metadata": true,
+      "meshes": [],
+      "axisGap": null,
+      "topGap": 1.3322676295501878e-15,
+      "blocked": [],
+      "inside": null
+    },
+    {
+      "node": "motor:right:-",
+      "location": "motor",
+      "owner": "lf-drive-right-negative",
+      "exists": true,
+      "metadata": true,
+      "meshes": [],
+      "axisGap": null,
+      "topGap": null,
+      "blocked": [],
+      "inside": true,
+      "factoryRay": true
+    },
+    {
+      "node": "pack:+",
+      "location": "pack",
+      "owner": "lf-wheel-battery-positive",
+      "exists": true,
+      "metadata": true,
+      "meshes": [],
+      "axisGap": null,
+      "topGap": null,
+      "blocked": [],
+      "inside": true,
+      "factoryRay": true
+    },
+    {
+      "node": "driver:VM",
+      "location": "driver",
+      "owner": "lf-driver-pin-VM",
+      "exists": true,
+      "metadata": true,
+      "meshes": [],
+      "axisGap": null,
+      "topGap": 0,
+      "blocked": [],
+      "inside": null
+    },
+    {
+      "node": "pack:-",
+      "location": "pack",
+      "owner": "lf-wheel-battery-negative",
+      "exists": true,
+      "metadata": true,
+      "meshes": [],
+      "axisGap": null,
+      "topGap": null,
+      "blocked": [],
+      "inside": true,
+      "factoryRay": true
+    },
+    {
+      "node": "driver:GND1",
+      "location": "driver",
+      "owner": "lf-driver-pin-GND1",
+      "exists": true,
+      "metadata": true,
+      "meshes": [],
+      "axisGap": null,
+      "topGap": 1.3322676295501878e-15,
+      "blocked": [],
+      "inside": null
+    }
+  ],
+  "errors": []
+}

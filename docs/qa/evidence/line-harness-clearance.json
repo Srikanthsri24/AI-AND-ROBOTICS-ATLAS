@@ -1,0 +1,8 @@
+{
+  "scope": "All seated actual rendered jacket triangles against fixed hardware, all connector ends and the other jackets. Moving fitting paths remain a separate gate.",
+  "wires": 23,
+  "hardwareMeshes": 2010,
+  "candidatePairs": 2290,
+  "hits": [],
+  "errors": []
+}

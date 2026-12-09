@@ -1,0 +1,120 @@
+{
+  "description": "Authored jacket routes; continuous upper-arch and sampled independent endpoint checks only. Full installed-hardware clearance remains a release gate.",
+  "profiles": [
+    {
+      "level": 85,
+      "height": 12,
+      "side": 8
+    },
+    {
+      "level": 85,
+      "height": 8,
+      "side": 15
+    },
+    {
+      "level": 85,
+      "height": 8,
+      "side": 25
+    },
+    {
+      "level": 85,
+      "height": 52,
+      "side": -50
+    },
+    {
+      "level": 85,
+      "height": 8,
+      "side": -8
+    },
+    {
+      "level": 85,
+      "height": 20.75,
+      "side": -8
+    },
+    {
+      "level": 85,
+      "height": 8,
+      "side": -15
+    },
+    {
+      "level": 85,
+      "height": 8,
+      "side": 25
+    },
+    {
+      "level": 85,
+      "height": 8,
+      "side": 15
+    },
+    {
+      "level": 85,
+      "height": 65,
+      "side": -65
+    },
+    {
+      "level": 85,
+      "height": 8,
+      "side": -15
+    },
+    {
+      "level": 85,
+      "height": 31.25,
+      "side": -11
+    },
+    {
+      "level": 85,
+      "height": 33,
+      "side": 14
+    },
+    {
+      "level": 85,
+      "height": 40,
+      "side": 0
+    },
+    {
+      "level": 85,
+      "height": 65,
+      "side": 25
+    },
+    {
+      "level": 85,
+      "height": 24,
+      "side": 15
+    },
+    {
+      "level": 85,
+      "height": 40,
+      "side": 11
+    },
+    {
+      "level": 85,
+      "height": 41.75,
+      "side": -14
+    },
+    {
+      "level": 85,
+      "height": 30,
+      "side": -25
+    },
+    {
+      "level": 85,
+      "height": 65,
+      "side": -35
+    },
+    {
+      "level": 85,
+      "height": 8,
+      "side": 25
+    },
+    {
+      "level": 85,
+      "height": 48.75,
+      "side": -11
+    },
+    {
+      "level": 85,
+      "height": 50.5,
+      "side": 14
+    }
+  ]
+}

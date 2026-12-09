@@ -6,7 +6,7 @@
     "blocked": [],
     "penetrations": [],
     "held": {
-      "y": -0.39999996240108837,
+      "y": -0.3999999783382825,
       "selected": "lf-start-cap",
       "visible": true,
       "camera": [
@@ -17,7 +17,7 @@
       "pressed": "true"
     },
     "released": {
-      "y": -1.4030882864165903e-8,
+      "y": -2.9156835844735534e-8,
       "selected": "lf-start-cap",
       "visible": true,
       "camera": [
@@ -40,7 +40,7 @@
     "blocked": [],
     "penetrations": [],
     "held": {
-      "y": -0.3999999699980968,
+      "y": -0.3999999700836942,
       "selected": "lf-start-cap",
       "visible": true,
       "camera": [
@@ -51,7 +51,7 @@
       "pressed": "true"
     },
     "released": {
-      "y": -2.5131397509055485e-8,
+      "y": -3.879935709755972e-8,
       "selected": "lf-start-cap",
       "visible": true,
       "camera": [

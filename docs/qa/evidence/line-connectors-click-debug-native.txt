@@ -1,0 +1,7 @@
+Actual connector click, highlight, surface label and explanation PASS 1300 lf-contact-end-34-metal
+Actual connector click, highlight, surface label and explanation PASS 1300 lf-contact-end-34-grip
+Connector workbench PASS 1300
+Actual connector click, highlight, surface label and explanation PASS 390 lf-contact-end-34-metal
+Actual connector click, highlight, surface label and explanation PASS 390 lf-contact-end-34-grip
+Connector workbench PASS 390
+Line connector click debug browser closed
