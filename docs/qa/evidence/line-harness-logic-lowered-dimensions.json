@@ -1,0 +1,257 @@
+{
+  "scope": "Seated authored centreline peaks and prepared jacket lengths in mm; not a clearance proof.",
+  "rows": [
+    {
+      "wire": "driver-vcc",
+      "before": {
+        "profile": {
+          "level": 85,
+          "height": 8,
+          "side": 25
+        },
+        "length": 145,
+        "peak": 95.03311002710736
+      },
+      "after": {
+        "profile": {
+          "level": 65,
+          "height": 8,
+          "side": 25
+        },
+        "length": 105,
+        "peak": 75.03310083933545
+      }
+    },
+    {
+      "wire": "sensor-gnd",
+      "before": {
+        "profile": {
+          "level": 85,
+          "height": 52,
+          "side": -50
+        },
+        "length": 215,
+        "peak": 127.60104606411487
+      },
+      "after": {
+        "profile": {
+          "level": 65,
+          "height": 52,
+          "side": -50
+        },
+        "length": 175,
+        "peak": 107.60093108497446
+      }
+    },
+    {
+      "wire": "driver-reference",
+      "before": {
+        "profile": {
+          "level": 85,
+          "height": 8,
+          "side": 25
+        },
+        "length": 140,
+        "peak": 94.56076456760213
+      },
+      "after": {
+        "profile": {
+          "level": 65,
+          "height": 8,
+          "side": 25
+        },
+        "length": 105,
+        "peak": 72.89847515721624
+      }
+    },
+    {
+      "wire": "left-pwm",
+      "before": {
+        "profile": {
+          "level": 85,
+          "height": 8,
+          "side": 15
+        },
+        "length": 85,
+        "peak": 92.63192830163662
+      },
+      "after": {
+        "profile": {
+          "level": 65,
+          "height": 8,
+          "side": 15
+        },
+        "length": 45,
+        "peak": 72.6319674216211
+      }
+    },
+    {
+      "wire": "right-pwm",
+      "before": {
+        "profile": {
+          "level": 85,
+          "height": 65,
+          "side": -65
+        },
+        "length": 200,
+        "peak": 139.81824337577356
+      },
+      "after": {
+        "profile": {
+          "level": 65,
+          "height": 15,
+          "side": 45
+        },
+        "length": 85,
+        "peak": 77.89992732968143
+      }
+    },
+    {
+      "wire": "left-direction-1",
+      "before": {
+        "profile": {
+          "level": 85,
+          "height": 8,
+          "side": -15
+        },
+        "length": 85,
+        "peak": 91.54864761370865
+      },
+      "after": {
+        "profile": {
+          "level": 65,
+          "height": 8,
+          "side": -15
+        },
+        "length": 45,
+        "peak": 71.54867215082048
+      }
+    },
+    {
+      "wire": "left-direction-2",
+      "before": {
+        "profile": {
+          "level": 85,
+          "height": 31.25,
+          "side": -11
+        },
+        "length": 110,
+        "peak": 110.44053484394487
+      },
+      "after": {
+        "profile": {
+          "level": 65,
+          "height": 31.25,
+          "side": -11
+        },
+        "length": 70,
+        "peak": 90.44070343532111
+      }
+    },
+    {
+      "wire": "right-direction-1",
+      "before": {
+        "profile": {
+          "level": 85,
+          "height": 33,
+          "side": 14
+        },
+        "length": 115,
+        "peak": 112.13440292226873
+      },
+      "after": {
+        "profile": {
+          "level": 65,
+          "height": 33,
+          "side": 14
+        },
+        "length": 75,
+        "peak": 92.13392459437908
+      }
+    },
+    {
+      "wire": "right-direction-2",
+      "before": {
+        "profile": {
+          "level": 85,
+          "height": 40,
+          "side": 0
+        },
+        "length": 125,
+        "peak": 119.21530040971918
+      },
+      "after": {
+        "profile": {
+          "level": 65,
+          "height": 40,
+          "side": 0
+        },
+        "length": 85,
+        "peak": 99.21592061994386
+      }
+    },
+    {
+      "wire": "standby",
+      "before": {
+        "profile": {
+          "level": 85,
+          "height": 65,
+          "side": 25
+        },
+        "length": 170,
+        "peak": 138.92719737206022
+      },
+      "after": {
+        "profile": {
+          "level": 65,
+          "height": 30,
+          "side": -25
+        },
+        "length": 80,
+        "peak": 91.3194156341539
+      }
+    },
+    {
+      "wire": "start-input",
+      "before": {
+        "profile": {
+          "level": 85,
+          "height": 24,
+          "side": 15
+        },
+        "length": 145,
+        "peak": 107.5624230075772
+      },
+      "after": {
+        "profile": {
+          "level": 65,
+          "height": 24,
+          "side": 15
+        },
+        "length": 105,
+        "peak": 87.56242300754586
+      }
+    },
+    {
+      "wire": "start-return",
+      "before": {
+        "profile": {
+          "level": 85,
+          "height": 40,
+          "side": 11
+        },
+        "length": 175,
+        "peak": 119.99268089785076
+      },
+      "after": {
+        "profile": {
+          "level": 65,
+          "height": 40,
+          "side": 11
+        },
+        "length": 135,
+        "peak": 99.99268776975552
+      }
+    }
+  ]
+}

@@ -1,5 +1,5 @@
 {
-  "description": "Authored jacket routes. Five lower front routes have seated and sampled grouped fitting checks; full independent/continuous fitting and driving clearance remain release gates. See scoped QA reports.",
+  "description": "Authored jacket routes. Seventeen lower logic/sensor routes have sampled grouped fitting checks; full independent/continuous fitting and driving clearance remain release gates. See scoped QA reports.",
   "profiles": [
     {
       "level": 65,
@@ -12,12 +12,12 @@
       "side": 15
     },
     {
-      "level": 85,
+      "level": 65,
       "height": 8,
       "side": 25
     },
     {
-      "level": 85,
+      "level": 65,
       "height": 52,
       "side": -50
     },
@@ -37,52 +37,52 @@
       "side": -15
     },
     {
-      "level": 85,
+      "level": 65,
       "height": 8,
       "side": 25
     },
     {
-      "level": 85,
+      "level": 65,
       "height": 8,
       "side": 15
     },
     {
-      "level": 85,
-      "height": 65,
-      "side": -65
+      "level": 65,
+      "height": 15,
+      "side": 45
     },
     {
-      "level": 85,
+      "level": 65,
       "height": 8,
       "side": -15
     },
     {
-      "level": 85,
+      "level": 65,
       "height": 31.25,
       "side": -11
     },
     {
-      "level": 85,
+      "level": 65,
       "height": 33,
       "side": 14
     },
     {
-      "level": 85,
+      "level": 65,
       "height": 40,
       "side": 0
     },
     {
-      "level": 85,
-      "height": 65,
-      "side": 25
+      "level": 65,
+      "height": 30,
+      "side": -25
     },
     {
-      "level": 85,
+      "level": 65,
       "height": 24,
       "side": 15
     },
     {
-      "level": 85,
+      "level": 65,
       "height": 40,
       "side": 11
     },

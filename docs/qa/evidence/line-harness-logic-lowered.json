@@ -1,0 +1,60 @@
+{
+  "scope": "Seventeen logic/sensor jackets at grouped0/6/12mm fitting states against all hardware and other jackets with USB0/16mm; sampled proof, independent/intermediate fitting remains open.",
+  "rows": [
+    {
+      "usb": 0,
+      "withdrawal": 0,
+      "scope": "Seventeen lowered logic/sensor jackets against all retained hardware/ends and all other jackets, seated only; trial routing, not a release proof.",
+      "wires": 23,
+      "hardwareMeshes": 2029,
+      "candidatePairs": 1203,
+      "hits": []
+    },
+    {
+      "usb": 0,
+      "withdrawal": 6,
+      "scope": "Seventeen lowered logic/sensor jackets against all retained hardware/ends and all other jackets, seated only; trial routing, not a release proof.",
+      "wires": 23,
+      "hardwareMeshes": 2029,
+      "candidatePairs": 1186,
+      "hits": []
+    },
+    {
+      "usb": 0,
+      "withdrawal": 12,
+      "scope": "Seventeen lowered logic/sensor jackets against all retained hardware/ends and all other jackets, seated only; trial routing, not a release proof.",
+      "wires": 23,
+      "hardwareMeshes": 2029,
+      "candidatePairs": 1163,
+      "hits": []
+    },
+    {
+      "usb": 16,
+      "withdrawal": 0,
+      "scope": "Seventeen lowered logic/sensor jackets against all retained hardware/ends and all other jackets, seated only; trial routing, not a release proof.",
+      "wires": 23,
+      "hardwareMeshes": 2029,
+      "candidatePairs": 1203,
+      "hits": []
+    },
+    {
+      "usb": 16,
+      "withdrawal": 6,
+      "scope": "Seventeen lowered logic/sensor jackets against all retained hardware/ends and all other jackets, seated only; trial routing, not a release proof.",
+      "wires": 23,
+      "hardwareMeshes": 2029,
+      "candidatePairs": 1186,
+      "hits": []
+    },
+    {
+      "usb": 16,
+      "withdrawal": 12,
+      "scope": "Seventeen lowered logic/sensor jackets against all retained hardware/ends and all other jackets, seated only; trial routing, not a release proof.",
+      "wires": 23,
+      "hardwareMeshes": 2029,
+      "candidatePairs": 1163,
+      "hits": []
+    }
+  ],
+  "errors": []
+}

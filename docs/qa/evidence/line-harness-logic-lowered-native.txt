@@ -1,0 +1,7 @@
+Lowered wire clearance 0 0 {"scope":"Seventeen lowered logic/sensor jackets against all retained hardware/ends and all other jackets, seated only; trial routing, not a release proof.","wires":23,"hardwareMeshes":2029,"candidatePairs":1203,"hits":[]}
+Lowered wire clearance 0 6 {"scope":"Seventeen lowered logic/sensor jackets against all retained hardware/ends and all other jackets, seated only; trial routing, not a release proof.","wires":23,"hardwareMeshes":2029,"candidatePairs":1186,"hits":[]}
+Lowered wire clearance 0 12 {"scope":"Seventeen lowered logic/sensor jackets against all retained hardware/ends and all other jackets, seated only; trial routing, not a release proof.","wires":23,"hardwareMeshes":2029,"candidatePairs":1163,"hits":[]}
+Lowered wire clearance 16 0 {"scope":"Seventeen lowered logic/sensor jackets against all retained hardware/ends and all other jackets, seated only; trial routing, not a release proof.","wires":23,"hardwareMeshes":2029,"candidatePairs":1203,"hits":[]}
+Lowered wire clearance 16 6 {"scope":"Seventeen lowered logic/sensor jackets against all retained hardware/ends and all other jackets, seated only; trial routing, not a release proof.","wires":23,"hardwareMeshes":2029,"candidatePairs":1186,"hits":[]}
+Lowered wire clearance 16 12 {"scope":"Seventeen lowered logic/sensor jackets against all retained hardware/ends and all other jackets, seated only; trial routing, not a release proof.","wires":23,"hardwareMeshes":2029,"candidatePairs":1163,"hits":[]}
+Line lowered harness browser closed

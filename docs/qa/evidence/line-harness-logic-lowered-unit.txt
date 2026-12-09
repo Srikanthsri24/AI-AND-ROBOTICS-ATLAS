@@ -1,0 +1,12 @@
+✔ the full harness covers the circuit exactly once with distinct endpoints and wire-specific explanations (4.377396ms)
+✔ each jacket ends at its real connector boot and maintains its own prepared length as either end moves (3165.986583ms)
+✔ only removable ends start withdrawn; prepared motor and battery joints remain fixed (1.167345ms)
+✔ invalid routing poses fail rather than silently stretching or disconnecting a prepared joint (1.583624ms)
+ℹ tests 4
+ℹ suites 0
+ℹ pass 4
+ℹ fail 0
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 4986.756772
