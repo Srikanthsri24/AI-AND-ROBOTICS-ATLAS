@@ -1,0 +1,32 @@
+{"step":"hat-up","actualTravel":94.99999998807908,"structuralSolids":3,"fixedMeshes":1177,"candidates":15,"excluded":[],"hits":[]}
+{"step":"hat-down","actualTravel":94.99999998807908,"structuralSolids":3,"fixedMeshes":1177,"candidates":14,"excluded":[],"hits":[]}
+{"step":"hat-left","actualTravel":94.99999998807908,"structuralSolids":3,"fixedMeshes":1177,"candidates":7,"excluded":[],"hits":[]}
+{"step":"hat-right","actualTravel":94.99999998807908,"structuralSolids":3,"fixedMeshes":1177,"candidates":16,"excluded":[],"hits":[]}
+{"step":"hat-a","actualTravel":94.99999998807908,"structuralSolids":3,"fixedMeshes":1177,"candidates":20,"excluded":[],"hits":[]}
+{"step":"hat-b","actualTravel":94.99999998807908,"structuralSolids":3,"fixedMeshes":1177,"candidates":6,"excluded":[],"hits":[]}
+{"step":"faceplate","actualTravel":149.99999999999997,"structuralSolids":1,"fixedMeshes":1178,"candidates":110,"excluded":[{"owner":"bp-faceplate","type":"decorative ShapeGeometry"}],"hits":[]}
+{"step":"screw-0","actualTravel":190,"structuralSolids":3,"fixedMeshes":1177,"candidates":2,"excluded":[],"hits":[{"moving":"bp-screw-0","movingSolid":"","movingType":"CylinderGeometry","target":"bp-post-0","targetSolid":"","targetType":"ExtrudeGeometry"}]}
+BLE pad closure swept clearance browser closed
+AssertionError [ERR_ASSERTION]: {"step":"screw-0","actualTravel":190,"structuralSolids":3,"fixedMeshes":1177,"candidates":2,"excluded":[],"hits":[{"moving":"bp-screw-0","movingSolid":"","movingType":"CylinderGeometry","target":"bp-post-0","targetSolid":"","targetType":"ExtrudeGeometry"}]}
++ actual - expected
+
++ [
++   {
++     moving: 'bp-screw-0',
++     movingSolid: '',
++     movingType: 'CylinderGeometry',
++     target: 'bp-post-0',
++     targetSolid: '',
++     targetType: 'ExtrudeGeometry'
++   }
++ ]
+- []
+
+    at /Users/macbookpro/Documents/ChatGPT/atlas/VisionicX_AI_Robotics_Atlas/scripts/inspect-ble-pad-closure-swept-clearance.cjs:2:4832 {
+  generatedMessage: false,
+  code: 'ERR_ASSERTION',
+  actual: [Array],
+  expected: [],
+  operator: 'deepStrictEqual',
+  diff: 'simple'
+}

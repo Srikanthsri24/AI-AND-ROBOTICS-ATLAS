@@ -1,0 +1,23 @@
+✔ rendered seating remains valid in a transformed construction frame (8.681112ms)
+✔ a misplaced rendered owner fails even when the requested unit is seated (2.885324ms)
+✔ hidden, incomplete or detached source solids cannot satisfy fitting (2.730876ms)
+✔ closure stays separate from the prepared base stage (1.530486ms)
+✔ extension seating follows the actual aligned plunger through its permitted stroke (6.276853ms)
+✔ missing, detached, displaced or excessive-travel plunger rejects extension seating (8.982365ms)
+✔ unpowered, unloaded, disconnected and neutral-guarded observations cannot start the demonstration (3.409417ms)
+✔ the complete story waits for actual reports, movement, collection and release (0.896471ms)
+✔ time alone cannot move a player or fabricate a collected result (0.837967ms)
+✔ interruptions release requested switches and completion remains quiet (1.600394ms)
+✔ replay first releases stale directions/actions and retries a fresh B edge if needed (1.053968ms)
+✔ prepared bore leaves positive clearance around the retainer after faceting (4.552337ms)
+✔ actual prepared post clears seated and full swept retainer shafts (117.316769ms)
+✔ old zero-clearance faceted bore reproduces the rejected sweep (9.368558ms)
+✔ prepared sleeve surrounds the nominal tactile plunger; stem bears on its top (198.914209ms)
+ℹ tests 15
+ℹ suites 0
+ℹ pass 15
+ℹ fail 0
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 1339.565043

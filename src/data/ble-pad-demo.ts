@@ -23,13 +23,13 @@ export function blePadDemoTick(s:BlePadDemoState,session:Pick<BlePadSession,'run
  if(!r.powered||!r.programLoaded||!r.hostConnected||r.controller.needsNeutral)return{...s,pressed:[]};
  const next=(step:BlePadDemoStep,pressed:PadKey[]=[],collected=s.collected):BlePadDemoState=>({step,elapsed:0,pressed,collected,done:step==='done'});
  switch(s.step){
- case'home':return r.buttons===2&&g.x===50&&g.y===50?next('release-home'):{...s,pressed:['B']};
+ case'home':if(r.hat!==8||r.buttons!==0&&r.buttons!==2)return{...s,pressed:[]};return r.buttons===2?(g.x===50&&g.y===50?next('release-home'):{...s,pressed:[]}):{...s,pressed:['B']};
  case'release-home':return r.buttons===0?next('right',['Right']):{...s,pressed:[]};
  case'right':return g.x>=72?next('release-right'):{...s,pressed:['Right']};
  case'release-right':return r.hat===8?next('collect',['A']):{...s,pressed:[]};
  case'collect':return r.buttons===1&&g.score>0?next('celebrate',[],g.score):{...s,pressed:['A']};
  case'celebrate':{const elapsed=r.buttons===0?s.elapsed+dt:0;return elapsed>=1200?next('home-again',['B']):{...s,elapsed,pressed:[]};}
- case'home-again':return r.buttons===2&&g.x===50&&g.y===50?next('release-final'):{...s,pressed:['B']};
+ case'home-again':if(r.hat!==8||r.buttons!==0&&r.buttons!==2)return{...s,pressed:[]};return r.buttons===2?(g.x===50&&g.y===50?next('release-final'):{...s,pressed:[]}):{...s,pressed:['B']};
  case'release-final':return r.buttons===0&&r.hat===8?next('done'):{...s,pressed:[]};
  case'done':return next('done');
  }

@@ -1,0 +1,3 @@
+import{useRef}from'react';import{useFrame}from'@react-three/fiber';
+import{blePadDemoTick,type BlePadDemoState}from'../data/ble-pad-demo';import type{BlePadSession}from'./BlePadRuntimeMonitor';
+export default function BlePadDemoDrive({running,state,session,onChange}:{running:{current:boolean};state:{current:BlePadDemoState};session:BlePadSession;onChange:(s:BlePadDemoState)=>void}){const last=useRef('');useFrame((_,dt)=>{if(!running.current)return;const next=blePadDemoTick(state.current,session,Math.min(dt*1000,50));state.current=next;(window as any).__blePadDemo=next;const key=JSON.stringify([next.step,next.pressed,next.collected,next.done]);if(key!==last.current){last.current=key;onChange(next);}},0);return null;}

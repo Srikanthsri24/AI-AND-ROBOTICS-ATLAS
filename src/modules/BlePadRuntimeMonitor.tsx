@@ -2,10 +2,10 @@ import{useRef}from'react';import{useFrame}from'@react-three/fiber';import type{G
 import{blePadObservedHarness}from'./ble-pad-contact';import{blePadObservedUsb}from'./ble-pad-usb-contact';
 import{blePadRuntimeInitial,blePadRuntimeLoop}from'../data/ble-pad-runtime';
 import{blePadProgramInitial,blePadProgramStart,blePadProgramTick,blePadGameInitial,blePadGameTick}from'../data/ble-pad-program';
-export const blePadSessionInitial=()=>({runtime:blePadRuntimeInitial(),program:blePadProgramInitial(),game:blePadGameInitial(),dataPath:false});
+export const blePadSessionInitial=(preloaded=false)=>({runtime:blePadRuntimeInitial(),program:preloaded?{...blePadProgramInitial(),loaded:true,message:'Supplied Arduino C++ sketch preloaded for this finished demonstration.'}:blePadProgramInitial(),game:blePadGameInitial(),dataPath:false});
 export type BlePadSession=ReturnType<typeof blePadSessionInitial>;
-export default function BlePadRuntimeMonitor({root,source,link,uploadRequest,onChange}:{root:{current:Group|null};source:boolean;link:boolean;uploadRequest:number;onChange:(s:BlePadSession)=>void}){
- const state=useRef(blePadSessionInitial()),lastUpload=useRef(0),ms=useRef(0),remainder=useRef(0),publish=useRef(0);
+export default function BlePadRuntimeMonitor({root,source,link,uploadRequest,onChange,preloaded=false}:{preloaded?:boolean;root:{current:Group|null};source:boolean;link:boolean;uploadRequest:number;onChange:(s:BlePadSession)=>void}){
+ const state=useRef(blePadSessionInitial(preloaded)),lastUpload=useRef(0),ms=useRef(0),remainder=useRef(0),publish=useRef(0);
  useFrame((_,dt)=>{if(!root.current)return;const elapsed=Math.min(dt*1000,50),usb=blePadObservedUsb(root.current),wires=blePadObservedHarness(root.current),powered=source&&usb.powerPath;let s=state.current;
  if(lastUpload.current!==uploadRequest){lastUpload.current=uploadRequest;s={...s,program:blePadProgramStart(powered,usb.dataPath)};}
  const program=blePadProgramTick(s.program,powered,usb.dataPath,elapsed);let runtime=s.runtime,game=s.game;remainder.current+=elapsed;

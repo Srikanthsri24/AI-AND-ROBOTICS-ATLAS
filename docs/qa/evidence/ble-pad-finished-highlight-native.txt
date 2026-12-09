@@ -1,0 +1,7 @@
+Finished demo pause releases actual movement PASS 1300
+Finished actual B/Right/A/release/new-round sequence PASS 1300
+Finished gamepad observed demo/native cap PASS 1300
+Finished demo pause releases actual movement PASS 390
+Finished actual B/Right/A/release/new-round sequence PASS 390
+Finished gamepad observed demo/native cap PASS 390
+BLE pad finished browser closed

@@ -1,0 +1,230 @@
+{
+  "scope": "Twenty-five ordered settled states, from all ends withdrawn through twenty-four fitted ends, with closure raised. Not continuous insertion clearance.",
+  "rows": [
+    {
+      "scope": "Ordered settled wiring state: actual jacket triangles vs visible hardware/connectors/jackets, no mating exemptions. Not continuous fitting clearance.",
+      "wires": 12,
+      "hardwareMeshes": 1168,
+      "candidates": 1268,
+      "hits": [],
+      "endsFitted": 0,
+      "lastNode": null
+    },
+    {
+      "scope": "Ordered settled wiring state: actual jacket triangles vs visible hardware/connectors/jackets, no mating exemptions. Not continuous fitting clearance.",
+      "wires": 12,
+      "hardwareMeshes": 1168,
+      "candidates": 1271,
+      "hits": [],
+      "endsFitted": 1,
+      "lastNode": "ground"
+    },
+    {
+      "scope": "Ordered settled wiring state: actual jacket triangles vs visible hardware/connectors/jackets, no mating exemptions. Not continuous fitting clearance.",
+      "wires": 12,
+      "hardwareMeshes": 1168,
+      "candidates": 1267,
+      "hits": [],
+      "endsFitted": 2,
+      "lastNode": "up:H11"
+    },
+    {
+      "scope": "Ordered settled wiring state: actual jacket triangles vs visible hardware/connectors/jackets, no mating exemptions. Not continuous fitting clearance.",
+      "wires": 12,
+      "hardwareMeshes": 1168,
+      "candidates": 1262,
+      "hits": [],
+      "endsFitted": 3,
+      "lastNode": "up:I11"
+    },
+    {
+      "scope": "Ordered settled wiring state: actual jacket triangles vs visible hardware/connectors/jackets, no mating exemptions. Not continuous fitting clearance.",
+      "wires": 12,
+      "hardwareMeshes": 1168,
+      "candidates": 1255,
+      "hits": [],
+      "endsFitted": 4,
+      "lastNode": "left:H11"
+    },
+    {
+      "scope": "Ordered settled wiring state: actual jacket triangles vs visible hardware/connectors/jackets, no mating exemptions. Not continuous fitting clearance.",
+      "wires": 12,
+      "hardwareMeshes": 1168,
+      "candidates": 1252,
+      "hits": [],
+      "endsFitted": 5,
+      "lastNode": "left:I11"
+    },
+    {
+      "scope": "Ordered settled wiring state: actual jacket triangles vs visible hardware/connectors/jackets, no mating exemptions. Not continuous fitting clearance.",
+      "wires": 12,
+      "hardwareMeshes": 1168,
+      "candidates": 1241,
+      "hits": [],
+      "endsFitted": 6,
+      "lastNode": "down:H11"
+    },
+    {
+      "scope": "Ordered settled wiring state: actual jacket triangles vs visible hardware/connectors/jackets, no mating exemptions. Not continuous fitting clearance.",
+      "wires": 12,
+      "hardwareMeshes": 1168,
+      "candidates": 1236,
+      "hits": [],
+      "endsFitted": 7,
+      "lastNode": "down:I11"
+    },
+    {
+      "scope": "Ordered settled wiring state: actual jacket triangles vs visible hardware/connectors/jackets, no mating exemptions. Not continuous fitting clearance.",
+      "wires": 12,
+      "hardwareMeshes": 1168,
+      "candidates": 1223,
+      "hits": [],
+      "endsFitted": 8,
+      "lastNode": "right:H11"
+    },
+    {
+      "scope": "Ordered settled wiring state: actual jacket triangles vs visible hardware/connectors/jackets, no mating exemptions. Not continuous fitting clearance.",
+      "wires": 12,
+      "hardwareMeshes": 1168,
+      "candidates": 1216,
+      "hits": [],
+      "endsFitted": 9,
+      "lastNode": "right:I11"
+    },
+    {
+      "scope": "Ordered settled wiring state: actual jacket triangles vs visible hardware/connectors/jackets, no mating exemptions. Not continuous fitting clearance.",
+      "wires": 12,
+      "hardwareMeshes": 1168,
+      "candidates": 1196,
+      "hits": [],
+      "endsFitted": 10,
+      "lastNode": "a:H11"
+    },
+    {
+      "scope": "Ordered settled wiring state: actual jacket triangles vs visible hardware/connectors/jackets, no mating exemptions. Not continuous fitting clearance.",
+      "wires": 12,
+      "hardwareMeshes": 1168,
+      "candidates": 1180,
+      "hits": [],
+      "endsFitted": 11,
+      "lastNode": "a:I11"
+    },
+    {
+      "scope": "Ordered settled wiring state: actual jacket triangles vs visible hardware/connectors/jackets, no mating exemptions. Not continuous fitting clearance.",
+      "wires": 12,
+      "hardwareMeshes": 1168,
+      "candidates": 1172,
+      "hits": [],
+      "endsFitted": 12,
+      "lastNode": "b:H11"
+    },
+    {
+      "scope": "Ordered settled wiring state: actual jacket triangles vs visible hardware/connectors/jackets, no mating exemptions. Not continuous fitting clearance.",
+      "wires": 12,
+      "hardwareMeshes": 1168,
+      "candidates": 1164,
+      "hits": [],
+      "endsFitted": 13,
+      "lastNode": "gpio:25"
+    },
+    {
+      "scope": "Ordered settled wiring state: actual jacket triangles vs visible hardware/connectors/jackets, no mating exemptions. Not continuous fitting clearance.",
+      "wires": 12,
+      "hardwareMeshes": 1168,
+      "candidates": 1159,
+      "hits": [],
+      "endsFitted": 14,
+      "lastNode": "up:C11"
+    },
+    {
+      "scope": "Ordered settled wiring state: actual jacket triangles vs visible hardware/connectors/jackets, no mating exemptions. Not continuous fitting clearance.",
+      "wires": 12,
+      "hardwareMeshes": 1168,
+      "candidates": 1151,
+      "hits": [],
+      "endsFitted": 15,
+      "lastNode": "gpio:26"
+    },
+    {
+      "scope": "Ordered settled wiring state: actual jacket triangles vs visible hardware/connectors/jackets, no mating exemptions. Not continuous fitting clearance.",
+      "wires": 12,
+      "hardwareMeshes": 1168,
+      "candidates": 1148,
+      "hits": [],
+      "endsFitted": 16,
+      "lastNode": "down:C11"
+    },
+    {
+      "scope": "Ordered settled wiring state: actual jacket triangles vs visible hardware/connectors/jackets, no mating exemptions. Not continuous fitting clearance.",
+      "wires": 12,
+      "hardwareMeshes": 1168,
+      "candidates": 1140,
+      "hits": [],
+      "endsFitted": 17,
+      "lastNode": "gpio:27"
+    },
+    {
+      "scope": "Ordered settled wiring state: actual jacket triangles vs visible hardware/connectors/jackets, no mating exemptions. Not continuous fitting clearance.",
+      "wires": 12,
+      "hardwareMeshes": 1168,
+      "candidates": 1139,
+      "hits": [],
+      "endsFitted": 18,
+      "lastNode": "left:C11"
+    },
+    {
+      "scope": "Ordered settled wiring state: actual jacket triangles vs visible hardware/connectors/jackets, no mating exemptions. Not continuous fitting clearance.",
+      "wires": 12,
+      "hardwareMeshes": 1168,
+      "candidates": 1151,
+      "hits": [],
+      "endsFitted": 19,
+      "lastNode": "gpio:32"
+    },
+    {
+      "scope": "Ordered settled wiring state: actual jacket triangles vs visible hardware/connectors/jackets, no mating exemptions. Not continuous fitting clearance.",
+      "wires": 12,
+      "hardwareMeshes": 1168,
+      "candidates": 1146,
+      "hits": [],
+      "endsFitted": 20,
+      "lastNode": "right:C11"
+    },
+    {
+      "scope": "Ordered settled wiring state: actual jacket triangles vs visible hardware/connectors/jackets, no mating exemptions. Not continuous fitting clearance.",
+      "wires": 12,
+      "hardwareMeshes": 1168,
+      "candidates": 1158,
+      "hits": [],
+      "endsFitted": 21,
+      "lastNode": "gpio:33"
+    },
+    {
+      "scope": "Ordered settled wiring state: actual jacket triangles vs visible hardware/connectors/jackets, no mating exemptions. Not continuous fitting clearance.",
+      "wires": 12,
+      "hardwareMeshes": 1168,
+      "candidates": 1150,
+      "hits": [],
+      "endsFitted": 22,
+      "lastNode": "a:C11"
+    },
+    {
+      "scope": "Ordered settled wiring state: actual jacket triangles vs visible hardware/connectors/jackets, no mating exemptions. Not continuous fitting clearance.",
+      "wires": 12,
+      "hardwareMeshes": 1168,
+      "candidates": 1150,
+      "hits": [],
+      "endsFitted": 23,
+      "lastNode": "gpio:14"
+    },
+    {
+      "scope": "Ordered settled wiring state: actual jacket triangles vs visible hardware/connectors/jackets, no mating exemptions. Not continuous fitting clearance.",
+      "wires": 12,
+      "hardwareMeshes": 1168,
+      "candidates": 1218,
+      "hits": [],
+      "endsFitted": 24,
+      "lastNode": "b:C11"
+    }
+  ]
+}

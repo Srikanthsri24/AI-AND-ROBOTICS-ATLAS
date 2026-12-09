@@ -1,0 +1,109 @@
+{
+  "scope": "Actual axis-aligned structural source cylinders/boxes/extrusions swept vertically through each closure travel in guided order. Same unit internal joins excluded; decorative text/flat graphics excluded. Shared-face bearing is not penetration; no mating-pair exemptions. Compared with all other visible fixed source meshes including the12seated jackets. Not force/flex/manufacturing, arbitrary motion, preparation/USB insertion or whole-project certification.",
+  "rows": [
+    {
+      "step": "hat-up",
+      "actualTravel": 94.99999998807908,
+      "structuralSolids": 3,
+      "fixedMeshes": 1177,
+      "candidates": 15,
+      "excluded": [],
+      "hits": []
+    },
+    {
+      "step": "hat-down",
+      "actualTravel": 94.99999998807908,
+      "structuralSolids": 3,
+      "fixedMeshes": 1177,
+      "candidates": 14,
+      "excluded": [],
+      "hits": []
+    },
+    {
+      "step": "hat-left",
+      "actualTravel": 94.99999998807908,
+      "structuralSolids": 3,
+      "fixedMeshes": 1177,
+      "candidates": 7,
+      "excluded": [],
+      "hits": []
+    },
+    {
+      "step": "hat-right",
+      "actualTravel": 94.99999998807908,
+      "structuralSolids": 3,
+      "fixedMeshes": 1177,
+      "candidates": 16,
+      "excluded": [],
+      "hits": []
+    },
+    {
+      "step": "hat-a",
+      "actualTravel": 94.99999998807908,
+      "structuralSolids": 3,
+      "fixedMeshes": 1177,
+      "candidates": 20,
+      "excluded": [],
+      "hits": []
+    },
+    {
+      "step": "hat-b",
+      "actualTravel": 94.99999998807908,
+      "structuralSolids": 3,
+      "fixedMeshes": 1177,
+      "candidates": 6,
+      "excluded": [],
+      "hits": []
+    },
+    {
+      "step": "faceplate",
+      "actualTravel": 149.99999999999997,
+      "structuralSolids": 1,
+      "fixedMeshes": 1178,
+      "candidates": 110,
+      "excluded": [
+        {
+          "owner": "bp-faceplate",
+          "type": "decorative ShapeGeometry"
+        }
+      ],
+      "hits": []
+    },
+    {
+      "step": "screw-0",
+      "actualTravel": 190,
+      "structuralSolids": 3,
+      "fixedMeshes": 1177,
+      "candidates": 2,
+      "excluded": [],
+      "hits": []
+    },
+    {
+      "step": "screw-1",
+      "actualTravel": 190,
+      "structuralSolids": 3,
+      "fixedMeshes": 1177,
+      "candidates": 2,
+      "excluded": [],
+      "hits": []
+    },
+    {
+      "step": "screw-2",
+      "actualTravel": 190,
+      "structuralSolids": 3,
+      "fixedMeshes": 1177,
+      "candidates": 2,
+      "excluded": [],
+      "hits": []
+    },
+    {
+      "step": "screw-3",
+      "actualTravel": 190,
+      "structuralSolids": 3,
+      "fixedMeshes": 1177,
+      "candidates": 2,
+      "excluded": [],
+      "hits": []
+    }
+  ]
+}

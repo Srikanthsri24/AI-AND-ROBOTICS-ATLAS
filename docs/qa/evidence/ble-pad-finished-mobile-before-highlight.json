@@ -1,0 +1,41 @@
+{
+  "scope": "Private finished demonstration uses same fully assembled source hardware with supplied sketch explicitly preloaded. Actual observed B/Right/A/new-round/release sequence, pause, physical screen parity and native first-surface Right-cap press/release at both widths. Not public fifth-stage/kit-image alignment, all-owner pointer, assembly or clearance proof.",
+  "rows": [
+    {
+      "width": 1300,
+      "defaultWorkshopNotPreloaded": true,
+      "finishedSketchExplicitlyPreloaded": true,
+      "sourceOffUntilPlay": true,
+      "automaticObservedSequence": true,
+      "observedCollection": 1,
+      "physicalScreenParity": true,
+      "pauseReleasesAndStops": true,
+      "finalReleaseAndHome": true,
+      "directNativeRightCapPressRelease": true,
+      "mobileNarrationInViewport": null,
+      "firstSurfaceOwner": "bp-hat-right",
+      "closedAssemblyStaysSeated": true,
+      "retainedGeometry": true,
+      "powerOffNeutralizes": true,
+      "errors": []
+    },
+    {
+      "width": 390,
+      "defaultWorkshopNotPreloaded": true,
+      "finishedSketchExplicitlyPreloaded": true,
+      "sourceOffUntilPlay": true,
+      "automaticObservedSequence": true,
+      "observedCollection": 1,
+      "physicalScreenParity": true,
+      "pauseReleasesAndStops": true,
+      "finalReleaseAndHome": true,
+      "directNativeRightCapPressRelease": true,
+      "mobileNarrationInViewport": true,
+      "firstSurfaceOwner": "bp-hat-right",
+      "closedAssemblyStaysSeated": true,
+      "retainedGeometry": true,
+      "powerOffNeutralizes": true,
+      "errors": []
+    }
+  ]
+}
