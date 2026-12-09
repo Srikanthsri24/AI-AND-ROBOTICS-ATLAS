@@ -1,0 +1,7 @@
+Integrated actual USB power + upload admission PASS
+Integrated8state headlight lesson PASS
+Stored lighting sketch restarts after actual USB power cycle PASS
+Connected phone actual USB source click PASS hl-usb-b-grip
+Connected phone actual USB source click PASS hl-usb-display
+Default room USB title and bench placement regression PASS
+Headlight connected browser closed

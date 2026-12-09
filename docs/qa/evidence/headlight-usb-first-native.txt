@@ -1,0 +1,9 @@
+Initial headlight USB {"observed":{"contacts":[{"end":"a","key":"vbus","pin":1,"engaged":false,"overlap":0},{"end":"a","key":"d-minus","pin":2,"engaged":false,"overlap":0},{"end":"a","key":"d-plus","pin":3,"engaged":false,"overlap":0},{"end":"a","key":"gnd","pin":4,"engaged":false,"overlap":0},{"end":"b","key":"vbus","pin":1,"engaged":false,"overlap":0},{"end":"b","key":"d-minus","pin":2,"engaged":false,"overlap":0},{"end":"b","key":"d-plus","pin":3,"engaged":false,"overlap":0},{"end":"b","key":"gnd","pin":4,"engaged":false,"overlap":0}],"cableIntact":true,"powerPath":false,"dataPath":false,"powered":false,"reason":"Seat both plugs so VBUS and ground meet at both ends."},"motion":{"unoWithdrawal":16,"hostWithdrawal":16},"upload":{"phase":"idle","elapsed":0,"stored":false,"message":"Fit USB, enable computer output and start the teaching upload."}} 348 owners 0 footY
+Eight actual USB contacts fit PASS
+Observed power/data-gated upload PASS
+Headlight USB browser closed
+page.waitForFunction: Timeout 180000ms exceeded.
+    at /Users/macbookpro/Documents/ChatGPT/atlas/VisionicX_AI_Robotics_Atlas/scripts/inspect-headlight-usb.cjs:1:3112 {
+  log: [],
+  name: 'TimeoutError'
+}

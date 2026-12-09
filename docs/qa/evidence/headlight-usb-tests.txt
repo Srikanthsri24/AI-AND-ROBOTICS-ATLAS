@@ -1,0 +1,20 @@
+✔ two dividers are independent and CdS count rises with illumination (16.557694ms)
+✔ all25 lead openings affect their intended circuit rather than preserving a fake complete path (18.672716ms)
+✔ one lamp return opens only that branch; held override needs both actual wired sides (3.160546ms)
+✔ hysteresis, immediate dipping and the complete recovery interval use exclusive pairs (0.999443ms)
+✔ override works in daylight, sensor faults and power loss do not fabricate output (0.567143ms)
+✔ calibration rejects reversed/narrow captures and computes ordered separate thresholds (0.413418ms)
+✔ the higher headlight Uno mates at its own height while the computer stays on the bench (88.168341ms)
+✔ teaching upload needs separate power/data and never commits interrupted transfers (1.715513ms)
+✔ USB matches the current source-layout socket and each actual contact net (4.478619ms)
+✔ both plugs preserve jacket length/endpoints over a complete disconnected/seated grid (196.858527ms)
+✔ connect host first, disconnect Uno first; frame partitioning and pauses cannot create early power (1.662942ms)
+✔ fractional frame times never create negative travel or start the second plug early (3.447789ms)
+ℹ tests 12
+ℹ suites 0
+ℹ pass 12
+ℹ fail 0
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 1225.704057
