@@ -1,0 +1,32 @@
+✔ pin order and debounce are anchored to the supplied six-button sketch (29.303278ms)
+✔ initial connection sends neutral once; input changes qualify at20ms (3.567159ms)
+✔ held controls at connection block stale presses until every raw and stable key is released (3.804411ms)
+✔ all64 switch combinations map opposing axes, diagonals and two action bits independently (2.893526ms)
+✔ bounce restarts qualification and uint32 rollover preserves20ms timing (0.715527ms)
+✔ disconnect scans inputs without notifications; reconnect neutralizes before accepting new commands (1.694423ms)
+✔ carrier uses four genuine fixing holes plus the two driver holes, never fictional ESP32 holes (6.418882ms)
+✔ board fits its ledges, pin tails clear the carrier floor and all antenna copper lies beyond the front edge (0.762131ms)
+✔ twenty unique leads occupy forty distinct contacts and emerge beyond actual connector housings (6.790742ms)
+✔ 3.3 V logic and switched AA motor current stay separate; female housings seat on header plastic (4.52314ms)
+✔ control pins follow the actual sketch, including separate standby tie contacts and a real axial resistor span (2.255294ms)
+✔ boot jumper lifts only its own ground plug and polarity changes swap only motor lugs (4.666704ms)
+✔ Micro USB plug approaches the controller from the rear; bank USB-A approaches from its front (0.542924ms)
+✔ rendered cable segments retain clearance, including USB and both motor-polarity changes (3365.39891ms)
+✔ boot samples one link and leaves outputs disabled; the other transport cannot submit (5.144895ms)
+✔ queue / task startup failures return before starting either radio (0.769291ms)
+✔ unchanged Wi-Fi password and failed AP leave the independent motor worker running (0.796993ms)
+✔ all five HTTP commands queue before the motor task applies the actual pins (1.279752ms)
+✔ one-slot queue overwrites earlier unconsumed requests; it is not a FIFO of movements (0.852242ms)
+✔ HTTP rejects unsupported / multi-byte input with 400 and queues Stop instead of preserving drive (1.728226ms)
+✔ Bluetooth consumes one byte each loop; line endings do not refresh the motor deadline (1.328715ms)
+✔ an unsupported Classic byte queues Stop while keeping remaining UTF-8 bytes buffered (0.671036ms)
+✔ motor watchdog runs without any network main-loop callback, including unsigned clock wrap (1.662284ms)
+✔ pending command at deadline wins and establishes a new receive interval (0.670984ms)
+ℹ tests 24
+ℹ suites 0
+ℹ pass 24
+ℹ fail 0
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 7515.943502

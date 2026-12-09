@@ -1,0 +1,2 @@
+All38 actual pin tips match wiring coordinates PASS
+BLE pad pin geometry browser closed

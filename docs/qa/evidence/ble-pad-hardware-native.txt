@@ -1,0 +1,29 @@
+Gamepad part focus actual surface PASS 1300 esp-module
+Gamepad part focus actual surface PASS 1300 esp-pin-J2-9
+Gamepad part focus actual surface PASS 1300 esp-pin-J3-1
+Gamepad part focus actual surface PASS 1300 bp-up/lf-bb-shell
+Gamepad part focus actual surface PASS 1300 bp-up/lf-bb-tie-11-ae
+Gamepad part focus actual surface PASS 1300 bp-up/lf-start-cap
+Gamepad part focus actual surface PASS 1300 bp-hat-up
+Gamepad part focus actual surface PASS 1300 bp-hat-down
+Gamepad part focus actual surface PASS 1300 bp-hat-left
+Gamepad part focus actual surface PASS 1300 bp-hat-right
+Gamepad part focus actual surface PASS 1300 bp-hat-a
+Gamepad part focus actual surface PASS 1300 bp-hat-b
+Gamepad part focus actual surface PASS 1300 bp-post-0
+Gamepad unique hardware inventory PASS 1300 307
+Gamepad part focus actual surface PASS 390 esp-module
+Gamepad part focus actual surface PASS 390 esp-pin-J2-9
+Gamepad part focus actual surface PASS 390 esp-pin-J3-1
+Gamepad part focus actual surface PASS 390 bp-up/lf-bb-shell
+Gamepad part focus actual surface PASS 390 bp-up/lf-bb-tie-11-ae
+Gamepad part focus actual surface PASS 390 bp-up/lf-start-cap
+Gamepad part focus actual surface PASS 390 bp-hat-up
+Gamepad part focus actual surface PASS 390 bp-hat-down
+Gamepad part focus actual surface PASS 390 bp-hat-left
+Gamepad part focus actual surface PASS 390 bp-hat-right
+Gamepad part focus actual surface PASS 390 bp-hat-a
+Gamepad part focus actual surface PASS 390 bp-hat-b
+Gamepad part focus actual surface PASS 390 bp-post-0
+Gamepad unique hardware inventory PASS 390 307
+BLE pad hardware browser closed
