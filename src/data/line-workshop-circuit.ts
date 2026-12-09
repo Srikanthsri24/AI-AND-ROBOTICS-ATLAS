@@ -30,7 +30,7 @@ export const lineReferenceLeads:LineCircuitLead[]=[
  ['wheel-positive','pack:+','driver:VM'],['wheel-return','pack:-','driver:GND1'],
 ].map(([id,from,to])=>({id,from,to,conducting:true}));
 export const lineReferenceCircuit=()=>lineReferenceLeads.map(w=>({...w}));
-export type LineCircuitInput={leads:readonly LineCircuitLead[];usbPower:boolean;packPower:boolean;buttonInstalled:boolean;buttonPressed:boolean;buttonContacts?:readonly boolean[];programLoaded:boolean;controller:Pick<LineControllerState,'pwm'|'standby'>;optical:LineChannels};
+export type LineCircuitInput={leads:readonly LineCircuitLead[];usbPower:boolean;packPower:boolean;buttonInstalled:boolean;buttonPressed:boolean;buttonContacts?:readonly boolean[];programLoaded:boolean;controller:Pick<LineControllerState,'pwm'|'standby'>;optical:LineChannels|null};
 export type LineCircuitResult={logicPowered:boolean;sensorPowered:boolean;driverLogicPowered:boolean;motorSupplyValid:boolean;commonReference:boolean;inputPressed:boolean;adc:LineChannels|null;standby:'HIGH'|'LOW'|'UNRESOLVED';wheelCommand:[number|null,number|null];faults:string[];referenceMissing:string[];referenceReady:boolean;nets:Record<string,string>};
 export function lineResolveCircuit(input:LineCircuitInput):LineCircuitResult{
  for(const key of ['usbPower','packPower','buttonInstalled','buttonPressed','programLoaded'] as const)if(typeof input[key]!=='boolean')throw new TypeError('Expected boolean '+key);
@@ -46,7 +46,7 @@ export function lineResolveCircuit(input:LineCircuitInput):LineCircuitResult{
  if(input.buttonPressed)for(let i=1;i<buttonPins.length;i++)join(lineBbPort(buttonPins[0].column,buttonPins[0].bank,buttonPins[0].row),lineBbPort(buttonPins[i].column,buttonPins[i].bank,buttonPins[i].row));
  for(const p of buttonPins)occupied.set(lineBbPort(p.column,p.bank,p.row),'prepared switch leg');
  const ids=new Set<string>();for(const w of input.leads){if(ids.has(w.id))throw new RangeError('Duplicate wire id '+w.id);ids.add(w.id);find(w.from);find(w.to);if(typeof w.conducting!=='boolean')throw new TypeError('Expected boolean wire conductivity');for(const end of[w.from,w.to]){if(occupied.has(end))faults.push(`Two external connectors occupy ${end} (${occupied.get(end)} / ${w.id}).`);occupied.set(end,w.id);}if(w.conducting)join(w.from,w.to);}
- if(input.optical.length!==3||input.optical.some(v=>!Number.isInteger(v)||v<0||v>1023)||input.controller.pwm.length!==2||input.controller.pwm.some(v=>!Number.isInteger(v)||v<0||v>255))throw new RangeError('Invalid controller or sensor signal.');
+ if((input.optical!==null&&(input.optical.length!==3||input.optical.some(v=>!Number.isInteger(v)||v<0||v>1023)))||input.controller.pwm.length!==2||input.controller.pwm.some(v=>!Number.isInteger(v)||v<0||v>255))throw new RangeError('Invalid controller or sensor signal.');
  const ground='uno:GND-D',logic='uno:5V';
  if(same(logic,ground))faults.push('The 5 V logic rail is shorted to ground.');
  if(same('pack:+','pack:-'))faults.push('The motor source positive and negative are joined.');
@@ -65,7 +65,8 @@ export function lineResolveCircuit(input:LineCircuitInput):LineCircuitResult{
   if(same(port,ground))return 0;if(same(port,logic))return 255;return pullUp?255:null;
  };
  const stby=signal('driver:STBY',true),standby=stby===255?'HIGH':stby===0?'LOW':'UNRESOLVED';
- const adc=sensorPowered?(['uno:A0','uno:A1','uno:A2'].map(port=>{const found=['sensor:OUT1','sensor:OUT3','sensor:OUT5'].map((p,i)=>same(p,port)?i:-1).filter(i=>i>=0);if(found.length!==1||same(port,ground)||same(port,logic))return null;return input.optical[found[0]];}).every(v=>v!==null)?(['uno:A0','uno:A1','uno:A2'].map(port=>input.optical[['sensor:OUT1','sensor:OUT3','sensor:OUT5'].findIndex(p=>same(p,port))])as LineChannels):null):null;
+ const optical=input.optical;
+ const adc=sensorPowered&&optical!==null?(['uno:A0','uno:A1','uno:A2'].map(port=>{const found=['sensor:OUT1','sensor:OUT3','sensor:OUT5'].map((p,i)=>same(p,port)?i:-1).filter(i=>i>=0);if(found.length!==1||same(port,ground)||same(port,logic))return null;return optical[found[0]];}).every(v=>v!==null)?(['uno:A0','uno:A1','uno:A2'].map(port=>optical[['sensor:OUT1','sensor:OUT3','sensor:OUT5'].findIndex(p=>same(p,port))])as LineChannels):null):null;
  const inputPressed=logicPowered&&same('uno:D2',ground);
  const channel=(key:'A'|'B'):number|null=>{const pwm=signal('driver:PWM'+key),one=signal('driver:'+key+'IN1'),two=signal('driver:'+key+'IN2');if(pwm===null||one===null||two===null)return null;if(one===255&&two===0)return pwm;if(one===0&&two===255)return-pwm;faults.push(`Driver ${key} direction combination is outside this teaching model.`);return null;};
  const channels:[number|null,number|null]=standby==='HIGH'&&motorSupplyValid&&driverLogicPowered?[channel('A'),channel('B')]:[0,0];

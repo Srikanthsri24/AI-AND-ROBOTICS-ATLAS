@@ -1,0 +1,3 @@
+Actual AA switch and independent motor source PASS 1300 [150.19999998807907,140.5,169.89999997615814]
+Actual AA switch and independent motor source PASS 390 [159.4000000357628,182.30000001192093,144.5999999642372]
+Line AA source click browser closed
