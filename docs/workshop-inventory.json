@@ -4,11 +4,11 @@
   "counts": {
     "catalog": 211,
     "publishedGuides": 150,
-    "registeredWorkshops": 114,
-    "registeredRenderBranches": 114,
+    "registeredWorkshops": 115,
+    "registeredRenderBranches": 115,
     "phase1Cohort": 150,
-    "phase1Registered": 114,
-    "phase1AwaitingWorkshop": 36,
+    "phase1Registered": 115,
+    "phase1AwaitingWorkshop": 35,
     "phase2Cohort": 61,
     "phase2Published": 0,
     "phase2Registered": 0,
@@ -16,6 +16,9 @@
     "phase2Unpublished": 61
   },
   "renderedWorkshopComponents": {
+    "directory-77": [
+      "LineWorkshop"
+    ],
     "directory-76": [
       "RoomWorkshop"
     ],
@@ -815,13 +818,13 @@
     {
       "id": "directory-76",
       "title": "Smart Room Temperature Controller"
-    }
-  ],
-  "phase1AwaitingWorkshop": [
+    },
     {
       "id": "directory-77",
       "title": "Autonomous Line Following Robot"
-    },
+    }
+  ],
+  "phase1AwaitingWorkshop": [
     {
       "id": "directory-78",
       "title": "Bluetooth Gamepad for Android Gaming"

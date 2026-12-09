@@ -1,0 +1,48 @@
+{
+  "origin": "http://127.0.0.1:5196",
+  "scope": "App route at1300/390. Natural first fitting→guide back→paused resume, guide stages and seeded completed-record run entry (not a second full130-action journey).",
+  "rows": [
+    {
+      "width": 1300,
+      "canvas": {
+        "x": 324,
+        "y": 544.109375,
+        "width": 922,
+        "height": 570
+      },
+      "runCanvas": {
+        "x": 324,
+        "y": 407.96875,
+        "width": 922,
+        "height": 320
+      },
+      "sixStages": true,
+      "naturalFirstFitBackResume": true,
+      "guidePhotos": 10,
+      "wiringRows": 23,
+      "completedRecordsRunStartsOff": true,
+      "errors": []
+    },
+    {
+      "width": 390,
+      "canvas": {
+        "x": 29,
+        "y": 544.421875,
+        "width": 332,
+        "height": 340
+      },
+      "runCanvas": {
+        "x": 29,
+        "y": 413.46875,
+        "width": 332,
+        "height": 320
+      },
+      "sixStages": true,
+      "naturalFirstFitBackResume": true,
+      "guidePhotos": 10,
+      "wiringRows": 23,
+      "completedRecordsRunStartsOff": true,
+      "errors": []
+    }
+  ]
+}

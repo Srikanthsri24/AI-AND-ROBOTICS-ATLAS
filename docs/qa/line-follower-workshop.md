@@ -441,3 +441,10 @@ All twelve plug-internal targets (A/B shields, insulating carriers and eight sep
 Review of the full student-run snapshots found one obscured final label at the right-rear lower shelf screw (power fitting7), despite completed motion. Guided power fitting now requests visibility recovery while a fitting remains focused, including its completed position. The targeted desktop/phone25-fitting checks are tracked separately. The earlier full130-action proof predates this camera-only change.
 
 The camera follow-up passes all25 natural power fittings at both1300px and390px (50 completed fittings). At each final fitting position the label is visible and its first actual ray-hit belongs to the selected physical part, including the previously obscured right-rear lower shelf screw. No page errors; browser closes explicitly and exits0. TypeScript passes on the final source. This samples final fitting poses rather than every animation frame. Evidence: line-power-fitting-labels.json/native.txt and rear-screw screenshots.
+
+
+### Sixth-stage integration and release
+
+The project now registers its sixth-stage LineWorkshop branch. The embedded layout responds to available panel width with stacked model/inspector panels, compact horizontal chapter cards and proper Atlas header offset. Actual screenshot review found inherited global header/nav sizing that interaction checks alone missed; scoped hero/nav resets fix the large gaps and unreachable phone Start button.
+
+Local and independently served compiled application checks pass at1300/390px: all six stages,10 component photo groups,23 wiring rows, natural first fitting→guide back→paused resume and separately seeded completed-record source-off run entry. Compact hero/chapter heights are asserted. Both native browsers close explicitly and return0. Final incremental TypeScript and bundled-runtime Vite production build pass. See line-workshop-release.md for the consolidated evidence and limits. No deployment. Structural inventory is now115/150 Phase1 registered,35+61 pending; registration is not proof of other workshops' quality.
