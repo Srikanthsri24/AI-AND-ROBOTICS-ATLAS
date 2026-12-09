@@ -1,0 +1,15 @@
+Headlight assembly source inventory 349 1792
+Assembly actual stage PASS 0 leads 0
+Headlight assembly browser closed
+AssertionError [ERR_ASSERTION]: The expression evaluated to a falsy value:
+
+  assert(Math.abs(axle[0]+82)<1e-7&&Math.abs(axle[1]-18.4)<1e-7&&Math.abs(axle[2]+110.5)<1e-7)
+
+    at /Users/macbookpro/Documents/ChatGPT/atlas/VisionicX_AI_Robotics_Atlas/scripts/inspect-headlight-assembly.cjs:1:2600 {
+  generatedMessage: true,
+  code: 'ERR_ASSERTION',
+  actual: false,
+  expected: true,
+  operator: '==',
+  diff: 'simple'
+}

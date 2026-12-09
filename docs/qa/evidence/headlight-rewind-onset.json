@@ -1,0 +1,613 @@
+{
+  "firstMotion": {
+    "frame": 25,
+    "stage": 41,
+    "progress": 0.08333333333333333,
+    "leadLift": 11.763888888888893,
+    "aWithdrawal": 16,
+    "bWithdrawal": 16,
+    "powered": false,
+    "running": false,
+    "currents": [
+      0,
+      0,
+      0,
+      0
+    ]
+  },
+  "trace": [
+    {
+      "frame": 0,
+      "stage": 42,
+      "progress": 1,
+      "leadLift": 0,
+      "aWithdrawal": 0,
+      "bWithdrawal": 0,
+      "powered": true,
+      "running": true,
+      "currents": [
+        0,
+        0,
+        9.09090909090909,
+        9.09090909090909
+      ]
+    },
+    {
+      "frame": 1,
+      "stage": 42,
+      "progress": 1,
+      "leadLift": 0,
+      "aWithdrawal": 0,
+      "bWithdrawal": 0,
+      "powered": true,
+      "running": true,
+      "currents": [
+        0,
+        0,
+        9.09090909090909,
+        9.09090909090909
+      ]
+    },
+    {
+      "frame": 2,
+      "stage": 42,
+      "progress": 1,
+      "leadLift": 0,
+      "aWithdrawal": 0,
+      "bWithdrawal": 0,
+      "powered": true,
+      "running": true,
+      "currents": [
+        0,
+        0,
+        9.09090909090909,
+        9.09090909090909
+      ]
+    },
+    {
+      "frame": 3,
+      "stage": 42,
+      "progress": 1,
+      "leadLift": 0,
+      "aWithdrawal": 0,
+      "bWithdrawal": 0,
+      "powered": true,
+      "running": true,
+      "currents": [
+        0,
+        0,
+        9.09090909090909,
+        9.09090909090909
+      ]
+    },
+    {
+      "frame": 4,
+      "stage": 42,
+      "progress": 1,
+      "leadLift": 0,
+      "aWithdrawal": 0,
+      "bWithdrawal": 0,
+      "powered": true,
+      "running": true,
+      "currents": [
+        0,
+        0,
+        9.09090909090909,
+        9.09090909090909
+      ]
+    },
+    {
+      "frame": 5,
+      "stage": 42,
+      "progress": 1,
+      "leadLift": 0,
+      "aWithdrawal": 0,
+      "bWithdrawal": 0,
+      "powered": true,
+      "running": true,
+      "currents": [
+        0,
+        0,
+        9.09090909090909,
+        9.09090909090909
+      ]
+    },
+    {
+      "frame": 6,
+      "stage": 42,
+      "progress": 1,
+      "leadLift": 0,
+      "aWithdrawal": 0,
+      "bWithdrawal": 0,
+      "powered": true,
+      "running": true,
+      "currents": [
+        0,
+        0,
+        9.09090909090909,
+        9.09090909090909
+      ]
+    },
+    {
+      "frame": 7,
+      "stage": 42,
+      "progress": 1,
+      "leadLift": 0,
+      "aWithdrawal": 0,
+      "bWithdrawal": 0,
+      "powered": true,
+      "running": true,
+      "currents": [
+        0,
+        0,
+        9.09090909090909,
+        9.09090909090909
+      ]
+    },
+    {
+      "frame": 8,
+      "stage": 42,
+      "progress": 1,
+      "leadLift": 0,
+      "aWithdrawal": 0,
+      "bWithdrawal": 0,
+      "powered": true,
+      "running": true,
+      "currents": [
+        0,
+        0,
+        9.09090909090909,
+        9.09090909090909
+      ]
+    },
+    {
+      "frame": 9,
+      "stage": 42,
+      "progress": 1,
+      "leadLift": 0,
+      "aWithdrawal": 0,
+      "bWithdrawal": 0,
+      "powered": true,
+      "running": true,
+      "currents": [
+        0,
+        0,
+        9.09090909090909,
+        9.09090909090909
+      ]
+    },
+    {
+      "frame": 10,
+      "stage": 42,
+      "progress": 1,
+      "leadLift": 0,
+      "aWithdrawal": 0,
+      "bWithdrawal": 2.3999999999999986,
+      "powered": false,
+      "running": false,
+      "currents": [
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "frame": 11,
+      "stage": 42,
+      "progress": 1,
+      "leadLift": 0,
+      "aWithdrawal": 0,
+      "bWithdrawal": 4.799999999999997,
+      "powered": false,
+      "running": false,
+      "currents": [
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "frame": 12,
+      "stage": 42,
+      "progress": 1,
+      "leadLift": 0,
+      "aWithdrawal": 0,
+      "bWithdrawal": 7.200000000000003,
+      "powered": false,
+      "running": false,
+      "currents": [
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "frame": 13,
+      "stage": 42,
+      "progress": 1,
+      "leadLift": 0,
+      "aWithdrawal": 0,
+      "bWithdrawal": 9.600000000000001,
+      "powered": false,
+      "running": false,
+      "currents": [
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "frame": 14,
+      "stage": 42,
+      "progress": 1,
+      "leadLift": 0,
+      "aWithdrawal": 0,
+      "bWithdrawal": 12,
+      "powered": false,
+      "running": false,
+      "currents": [
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "frame": 15,
+      "stage": 42,
+      "progress": 1,
+      "leadLift": 0,
+      "aWithdrawal": 0,
+      "bWithdrawal": 14.400000000000006,
+      "powered": false,
+      "running": false,
+      "currents": [
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "frame": 16,
+      "stage": 42,
+      "progress": 1,
+      "leadLift": 0,
+      "aWithdrawal": 0.8000000000000114,
+      "bWithdrawal": 16,
+      "powered": false,
+      "running": false,
+      "currents": [
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "frame": 17,
+      "stage": 42,
+      "progress": 1,
+      "leadLift": 0,
+      "aWithdrawal": 3.1999999999999886,
+      "bWithdrawal": 16,
+      "powered": false,
+      "running": false,
+      "currents": [
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "frame": 18,
+      "stage": 42,
+      "progress": 1,
+      "leadLift": 0,
+      "aWithdrawal": 5.599999999999994,
+      "bWithdrawal": 16,
+      "powered": false,
+      "running": false,
+      "currents": [
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "frame": 19,
+      "stage": 42,
+      "progress": 1,
+      "leadLift": 0,
+      "aWithdrawal": 8,
+      "bWithdrawal": 16,
+      "powered": false,
+      "running": false,
+      "currents": [
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "frame": 20,
+      "stage": 42,
+      "progress": 1,
+      "leadLift": 0,
+      "aWithdrawal": 10.400000000000006,
+      "bWithdrawal": 16,
+      "powered": false,
+      "running": false,
+      "currents": [
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "frame": 21,
+      "stage": 42,
+      "progress": 1,
+      "leadLift": 0,
+      "aWithdrawal": 12.800000000000011,
+      "bWithdrawal": 16,
+      "powered": false,
+      "running": false,
+      "currents": [
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "frame": 22,
+      "stage": 42,
+      "progress": 1,
+      "leadLift": 0,
+      "aWithdrawal": 15.199999999999989,
+      "bWithdrawal": 16,
+      "powered": false,
+      "running": false,
+      "currents": [
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "frame": 23,
+      "stage": 42,
+      "progress": 1,
+      "leadLift": 0,
+      "aWithdrawal": 16,
+      "bWithdrawal": 16,
+      "powered": false,
+      "running": false,
+      "currents": [
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "frame": 24,
+      "stage": 42,
+      "progress": 1,
+      "leadLift": 0,
+      "aWithdrawal": 16,
+      "bWithdrawal": 16,
+      "powered": false,
+      "running": false,
+      "currents": [
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "frame": 25,
+      "stage": 41,
+      "progress": 0.08333333333333333,
+      "leadLift": 11.763888888888893,
+      "aWithdrawal": 16,
+      "bWithdrawal": 16,
+      "powered": false,
+      "running": false,
+      "currents": [
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "frame": 26,
+      "stage": 41,
+      "progress": 0.16666666666666666,
+      "leadLift": 11.111111111111114,
+      "aWithdrawal": 16,
+      "bWithdrawal": 16,
+      "powered": false,
+      "running": false,
+      "currents": [
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "frame": 27,
+      "stage": 41,
+      "progress": 0.25,
+      "leadLift": 10.125,
+      "aWithdrawal": 16,
+      "bWithdrawal": 16,
+      "powered": false,
+      "running": false,
+      "currents": [
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "frame": 28,
+      "stage": 41,
+      "progress": 0.3333333333333333,
+      "leadLift": 8.888888888888893,
+      "aWithdrawal": 16,
+      "bWithdrawal": 16,
+      "powered": false,
+      "running": false,
+      "currents": [
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "frame": 29,
+      "stage": 41,
+      "progress": 0.4166666666666667,
+      "leadLift": 7.486111111111114,
+      "aWithdrawal": 16,
+      "bWithdrawal": 16,
+      "powered": false,
+      "running": false,
+      "currents": [
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "frame": 30,
+      "stage": 41,
+      "progress": 0.5,
+      "leadLift": 6,
+      "aWithdrawal": 16,
+      "bWithdrawal": 16,
+      "powered": false,
+      "running": false,
+      "currents": [
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "frame": 31,
+      "stage": 41,
+      "progress": 0.5833333333333334,
+      "leadLift": 4.513888888888893,
+      "aWithdrawal": 16,
+      "bWithdrawal": 16,
+      "powered": false,
+      "running": false,
+      "currents": [
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "frame": 32,
+      "stage": 41,
+      "progress": 0.6666666666666666,
+      "leadLift": 3.1111111111111143,
+      "aWithdrawal": 16,
+      "bWithdrawal": 16,
+      "powered": false,
+      "running": false,
+      "currents": [
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "frame": 33,
+      "stage": 41,
+      "progress": 0.75,
+      "leadLift": 1.875,
+      "aWithdrawal": 16,
+      "bWithdrawal": 16,
+      "powered": false,
+      "running": false,
+      "currents": [
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "frame": 34,
+      "stage": 41,
+      "progress": 0.8333333333333334,
+      "leadLift": 0.8888888888888928,
+      "aWithdrawal": 16,
+      "bWithdrawal": 16,
+      "powered": false,
+      "running": false,
+      "currents": [
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "frame": 35,
+      "stage": 41,
+      "progress": 0.9166666666666666,
+      "leadLift": 0.23611111111111427,
+      "aWithdrawal": 16,
+      "bWithdrawal": 16,
+      "powered": false,
+      "running": false,
+      "currents": [
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "frame": 36,
+      "stage": 41,
+      "progress": 1,
+      "leadLift": 0,
+      "aWithdrawal": 16,
+      "bWithdrawal": 16,
+      "powered": false,
+      "running": false,
+      "currents": [
+        0,
+        0,
+        0,
+        0
+      ]
+    }
+  ],
+  "scope": "Per-frame actual plug transforms and first replayed connector movement:both USB plugs fully withdrawn and outputs off before fitting restarts. Private fixture."
+}

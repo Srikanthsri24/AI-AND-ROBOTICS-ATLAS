@@ -1,0 +1,22 @@
+✔ the43-stage sequence fits real kit modules and each of25named leads before USB (27.64229ms)
+✔ wheel units slide along their axle and screws turn about their own support centres (4.058482ms)
+✔ prepared sensor tails move with the shell and permanent ends never become removable (8.208595ms)
+✔ prepared leads use distinct holes beside the fixed resistor/switch legs (12.427724ms)
+✔ both dividers have separate ADC junctions and grounded return resistors (7.716247ms)
+✔ each LED has its own220ohm series path and a separate cathode return (5.819201ms)
+✔ held override groundsD2 only through the momentary terminal bridge (3.212126ms)
+✔ actual shaft/fork/crimp/tube geometry admits the prepared lead under a common transform (45.099253ms)
+✔ displaced or incomplete shaft cannot borrow a seated grip as contact evidence (19.967781ms)
+✔ broken crimp/core and missing copper tube stop continuity while the pin stays engaged (16.080513ms)
+✔ housing inspection is distinct from electrical engagement and a broken tie rejects conduction (18.961015ms)
+✔ segment clearance handles skew crossings, parallel separation and degenerate segments (0.815283ms)
+✔ all baked headlight routes match current ports and stay distinct (76.711327ms)
+✔ prepared tails require the actual complete solder joint and both metal ends (97.459037ms)
+ℹ tests 14
+ℹ suites 0
+ℹ pass 14
+ℹ fail 0
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 2802.181352

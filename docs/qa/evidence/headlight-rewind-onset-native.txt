@@ -1,0 +1,2 @@
+Actual first assembly motion after full USB unplug PASS {"frame":25,"stage":41,"progress":0.08333333333333333,"leadLift":11.763888888888893,"aWithdrawal":16,"bWithdrawal":16,"powered":false,"running":false,"currents":[0,0,0,0]}
+Headlight rewind onset browser closed

@@ -1,0 +1,6 @@
+Phone paused actual buffer-end solder attachment PASS
+Phone actual sensor click in paused module PASS
+Saved assembly stage resumes with actual USB unplugged PASS
+Assembly rig releases the actual plugs for independent fault tests PASS
+Powered rewind waits for actual unplugging before assembly motion PASS
+Headlight assembly phone browser closed

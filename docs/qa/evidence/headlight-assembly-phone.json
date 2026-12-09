@@ -1,0 +1,541 @@
+{
+  "steps": [
+    {
+      "stage": "compact-next",
+      "assembly": {
+        "stage": 1,
+        "progress": 1,
+        "settled": true,
+        "missing": [],
+        "engaged": 0,
+        "conducting": 0,
+        "fixedEngaged": 0,
+        "allSeated": false,
+        "currentWireSeated": true
+      }
+    },
+    {
+      "stage": "half-module-actual-buffers",
+      "joints": [
+        {
+          "node": "roof-supply:1",
+          "tip": [
+            26.730000019073486,
+            96.5,
+            0
+          ],
+          "distance": 1.907348590179936e-8
+        },
+        {
+          "node": "roof-signal:0",
+          "tip": [
+            29.269999980926514,
+            96.5,
+            0
+          ],
+          "distance": 1.907348590179936e-8
+        },
+        {
+          "node": "front-supply:1",
+          "tip": [
+            100,
+            85.76999998092651,
+            0
+          ],
+          "distance": 1.9073496559940395e-8
+        },
+        {
+          "node": "front-signal:0",
+          "tip": [
+            100,
+            83.23000001907349,
+            0
+          ],
+          "distance": 1.9073496559940395e-8
+        },
+        {
+          "node": "low-left-anode:1",
+          "tip": [
+            111,
+            64.22999997138977,
+            -51
+          ],
+          "distance": 2.8610230629055877e-8
+        },
+        {
+          "node": "low-left-return:0",
+          "tip": [
+            111,
+            66.77000002861023,
+            -55
+          ],
+          "distance": 2.8610216418201162e-8
+        },
+        {
+          "node": "low-right-anode:1",
+          "tip": [
+            111,
+            64.22999997138977,
+            55
+          ],
+          "distance": 2.8610230629055877e-8
+        },
+        {
+          "node": "low-right-return:0",
+          "tip": [
+            111,
+            66.77000002861023,
+            51
+          ],
+          "distance": 2.8610216418201162e-8
+        },
+        {
+          "node": "high-left-anode:1",
+          "tip": [
+            111,
+            64.22999997138977,
+            -33
+          ],
+          "distance": 2.8610230629055877e-8
+        },
+        {
+          "node": "high-left-return:0",
+          "tip": [
+            111,
+            66.77000002861023,
+            -37
+          ],
+          "distance": 2.8610216418201162e-8
+        },
+        {
+          "node": "high-right-anode:1",
+          "tip": [
+            111,
+            64.22999997138977,
+            37
+          ],
+          "distance": 2.8610230629055877e-8
+        },
+        {
+          "node": "high-right-return:0",
+          "tip": [
+            111,
+            66.77000002861023,
+            33
+          ],
+          "distance": 2.8610216418201162e-8
+        }
+      ]
+    },
+    {
+      "stage": "safe-resume",
+      "assembly": {
+        "stage": 42,
+        "progress": 1,
+        "settled": true,
+        "missing": [],
+        "engaged": 50,
+        "conducting": 25,
+        "fixedEngaged": 12,
+        "allSeated": true,
+        "currentWireSeated": true
+      },
+      "usb": {
+        "observed": {
+          "contacts": [
+            {
+              "end": "a",
+              "key": "vbus",
+              "pin": 1,
+              "engaged": false,
+              "overlap": 0
+            },
+            {
+              "end": "a",
+              "key": "d-minus",
+              "pin": 2,
+              "engaged": false,
+              "overlap": 0
+            },
+            {
+              "end": "a",
+              "key": "d-plus",
+              "pin": 3,
+              "engaged": false,
+              "overlap": 0
+            },
+            {
+              "end": "a",
+              "key": "gnd",
+              "pin": 4,
+              "engaged": false,
+              "overlap": 0
+            },
+            {
+              "end": "b",
+              "key": "vbus",
+              "pin": 1,
+              "engaged": false,
+              "overlap": 0
+            },
+            {
+              "end": "b",
+              "key": "d-minus",
+              "pin": 2,
+              "engaged": false,
+              "overlap": 0
+            },
+            {
+              "end": "b",
+              "key": "d-plus",
+              "pin": 3,
+              "engaged": false,
+              "overlap": 0
+            },
+            {
+              "end": "b",
+              "key": "gnd",
+              "pin": 4,
+              "engaged": false,
+              "overlap": 0
+            }
+          ],
+          "cableIntact": true,
+          "powerPath": false,
+          "dataPath": false,
+          "powered": false,
+          "reason": "Seat both plugs so VBUS and ground meet at both ends."
+        },
+        "motion": {
+          "unoWithdrawal": 16,
+          "hostWithdrawal": 16
+        },
+        "upload": {
+          "phase": "idle",
+          "elapsed": 0,
+          "stored": false,
+          "message": "Fit USB, enable computer output and start the teaching upload."
+        }
+      }
+    },
+    {
+      "stage": "post-assembly-independent-fault",
+      "lighting": {
+        "running": true,
+        "roofLux": 1,
+        "frontLux": 2000,
+        "program": {
+          "dark": true,
+          "glare": true,
+          "clearMs": 0,
+          "mode": "Low",
+          "reason": "Forward glare: high beam dips immediately."
+        },
+        "roof": 20,
+        "front": 821,
+        "currents": [
+          9.09090909090909,
+          0,
+          0,
+          0
+        ],
+        "circuit": {
+          "roof": true,
+          "front": true,
+          "override": false,
+          "lamps": [
+            true,
+            false,
+            true,
+            true
+          ]
+        },
+        "observed": {
+          "leads": [
+            {
+              "id": "supply",
+              "continuous": true,
+              "conducting": true
+            },
+            {
+              "id": "ground-feed",
+              "continuous": true,
+              "conducting": true
+            },
+            {
+              "id": "ground-bridge",
+              "continuous": true,
+              "conducting": true
+            },
+            {
+              "id": "roof-return",
+              "continuous": true,
+              "conducting": true
+            },
+            {
+              "id": "front-return",
+              "continuous": true,
+              "conducting": true
+            },
+            {
+              "id": "override-return",
+              "continuous": true,
+              "conducting": true
+            },
+            {
+              "id": "override-input",
+              "continuous": true,
+              "conducting": true
+            },
+            {
+              "id": "roof-supply",
+              "continuous": true,
+              "conducting": true
+            },
+            {
+              "id": "roof-signal",
+              "continuous": true,
+              "conducting": true
+            },
+            {
+              "id": "roof-adc",
+              "continuous": true,
+              "conducting": true
+            },
+            {
+              "id": "front-supply",
+              "continuous": true,
+              "conducting": true
+            },
+            {
+              "id": "front-signal",
+              "continuous": true,
+              "conducting": true
+            },
+            {
+              "id": "front-adc",
+              "continuous": true,
+              "conducting": true
+            },
+            {
+              "id": "low-left-drive",
+              "continuous": true,
+              "conducting": true
+            },
+            {
+              "id": "low-left-anode",
+              "continuous": true,
+              "conducting": true
+            },
+            {
+              "id": "low-left-return",
+              "continuous": true,
+              "conducting": true
+            },
+            {
+              "id": "low-right-drive",
+              "continuous": true,
+              "conducting": true
+            },
+            {
+              "id": "low-right-anode",
+              "continuous": true,
+              "conducting": true
+            },
+            {
+              "id": "low-right-return",
+              "continuous": true,
+              "conducting": false
+            },
+            {
+              "id": "high-left-drive",
+              "continuous": true,
+              "conducting": true
+            },
+            {
+              "id": "high-left-anode",
+              "continuous": true,
+              "conducting": true
+            },
+            {
+              "id": "high-left-return",
+              "continuous": true,
+              "conducting": true
+            },
+            {
+              "id": "high-right-drive",
+              "continuous": true,
+              "conducting": true
+            },
+            {
+              "id": "high-right-anode",
+              "continuous": true,
+              "conducting": true
+            },
+            {
+              "id": "high-right-return",
+              "continuous": true,
+              "conducting": true
+            }
+          ],
+          "resistors": [
+            {
+              "id": "roof",
+              "connected": true
+            },
+            {
+              "id": "front",
+              "connected": true
+            },
+            {
+              "id": "low-left",
+              "connected": true
+            },
+            {
+              "id": "low-right",
+              "connected": true
+            },
+            {
+              "id": "high-left",
+              "connected": true
+            },
+            {
+              "id": "high-right",
+              "connected": true
+            }
+          ],
+          "sensors": {
+            "roof": true,
+            "front": true
+          },
+          "overrideClosed": false
+        }
+      }
+    },
+    {
+      "stage": "powered-rewind-preflight",
+      "assembly": {
+        "stage": 41,
+        "progress": 1,
+        "settled": true,
+        "missing": [],
+        "engaged": 50,
+        "conducting": 25,
+        "fixedEngaged": 12,
+        "allSeated": true,
+        "currentWireSeated": true
+      },
+      "usb": {
+        "observed": {
+          "contacts": [
+            {
+              "end": "a",
+              "key": "vbus",
+              "pin": 1,
+              "engaged": false,
+              "overlap": 0
+            },
+            {
+              "end": "a",
+              "key": "d-minus",
+              "pin": 2,
+              "engaged": false,
+              "overlap": 0
+            },
+            {
+              "end": "a",
+              "key": "d-plus",
+              "pin": 3,
+              "engaged": false,
+              "overlap": 0
+            },
+            {
+              "end": "a",
+              "key": "gnd",
+              "pin": 4,
+              "engaged": false,
+              "overlap": 0
+            },
+            {
+              "end": "b",
+              "key": "vbus",
+              "pin": 1,
+              "engaged": false,
+              "overlap": 0
+            },
+            {
+              "end": "b",
+              "key": "d-minus",
+              "pin": 2,
+              "engaged": false,
+              "overlap": 0
+            },
+            {
+              "end": "b",
+              "key": "d-plus",
+              "pin": 3,
+              "engaged": false,
+              "overlap": 0
+            },
+            {
+              "end": "b",
+              "key": "gnd",
+              "pin": 4,
+              "engaged": false,
+              "overlap": 0
+            }
+          ],
+          "cableIntact": false,
+          "powerPath": false,
+          "dataPath": false,
+          "powered": false,
+          "reason": "Factory cord does not meet both strain reliefs."
+        },
+        "motion": {
+          "unoWithdrawal": 16,
+          "hostWithdrawal": 16
+        },
+        "upload": {
+          "phase": "done",
+          "elapsed": 0,
+          "stored": true,
+          "message": "Teaching sketch stored. It can restart after a USB power cycle."
+        }
+      },
+      "lighting": {
+        "running": false,
+        "roofLux": 1,
+        "frontLux": 2000,
+        "program": {
+          "dark": false,
+          "glare": false,
+          "clearMs": 0,
+          "mode": "Off",
+          "reason": "Teaching sketch is not running."
+        },
+        "roof": null,
+        "front": null,
+        "currents": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "circuit": {
+          "roof": false,
+          "front": false,
+          "override": false,
+          "lamps": [
+            false,
+            false,
+            false,
+            false
+          ]
+        },
+        "sampled": false
+      }
+    }
+  ],
+  "errors": [],
+  "scope": "390px compact navigation,actual rendered buffer-end solder alignment/native paused sensor pick,safe saved-stage resume,post-build independent fault and powered rewind. Private fixture,not public guide release."
+}
