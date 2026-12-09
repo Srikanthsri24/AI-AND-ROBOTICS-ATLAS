@@ -1,0 +1,741 @@
+{
+  "scope": "Incremental actual pointer/highlight/label/explanation targets; terminal status is required for complete coverage",
+  "coverage": [
+    {
+      "width": 1300,
+      "id": "lf-contact-end-0-metal"
+    },
+    {
+      "width": 1300,
+      "id": "lf-contact-end-0-grip"
+    },
+    {
+      "width": 1300,
+      "id": "lf-contact-end-1-metal"
+    },
+    {
+      "width": 1300,
+      "id": "lf-contact-end-1-grip"
+    },
+    {
+      "width": 1300,
+      "id": "lf-contact-end-2-metal"
+    },
+    {
+      "width": 1300,
+      "id": "lf-contact-end-2-grip"
+    },
+    {
+      "width": 1300,
+      "id": "lf-contact-end-3-metal"
+    },
+    {
+      "width": 1300,
+      "id": "lf-contact-end-3-grip"
+    },
+    {
+      "width": 1300,
+      "id": "lf-contact-end-4-metal"
+    },
+    {
+      "width": 1300,
+      "id": "lf-contact-end-4-grip"
+    },
+    {
+      "width": 1300,
+      "id": "lf-contact-end-5-metal"
+    },
+    {
+      "width": 1300,
+      "id": "lf-contact-end-5-grip"
+    },
+    {
+      "width": 1300,
+      "id": "lf-contact-end-6-metal"
+    },
+    {
+      "width": 1300,
+      "id": "lf-contact-end-6-grip"
+    },
+    {
+      "width": 1300,
+      "id": "lf-contact-end-7-metal"
+    },
+    {
+      "width": 1300,
+      "id": "lf-contact-end-7-grip"
+    },
+    {
+      "width": 1300,
+      "id": "lf-contact-end-8-metal"
+    },
+    {
+      "width": 1300,
+      "id": "lf-contact-end-8-grip"
+    },
+    {
+      "width": 1300,
+      "id": "lf-contact-end-9-metal"
+    },
+    {
+      "width": 1300,
+      "id": "lf-contact-end-9-grip"
+    },
+    {
+      "width": 1300,
+      "id": "lf-contact-end-10-metal"
+    },
+    {
+      "width": 1300,
+      "id": "lf-contact-end-10-grip"
+    },
+    {
+      "width": 1300,
+      "id": "lf-contact-end-11-metal"
+    },
+    {
+      "width": 1300,
+      "id": "lf-contact-end-11-grip"
+    },
+    {
+      "width": 1300,
+      "id": "lf-contact-end-12-metal"
+    },
+    {
+      "width": 1300,
+      "id": "lf-contact-end-12-grip"
+    },
+    {
+      "width": 1300,
+      "id": "lf-contact-end-13-metal"
+    },
+    {
+      "width": 1300,
+      "id": "lf-contact-end-13-grip"
+    },
+    {
+      "width": 1300,
+      "id": "lf-contact-end-14-metal"
+    },
+    {
+      "width": 1300,
+      "id": "lf-contact-end-14-grip"
+    },
+    {
+      "width": 1300,
+      "id": "lf-contact-end-15-metal"
+    },
+    {
+      "width": 1300,
+      "id": "lf-contact-end-15-grip"
+    },
+    {
+      "width": 1300,
+      "id": "lf-contact-end-16-metal"
+    },
+    {
+      "width": 1300,
+      "id": "lf-contact-end-16-grip"
+    },
+    {
+      "width": 1300,
+      "id": "lf-contact-end-17-metal"
+    },
+    {
+      "width": 1300,
+      "id": "lf-contact-end-17-grip"
+    },
+    {
+      "width": 1300,
+      "id": "lf-contact-end-18-metal"
+    },
+    {
+      "width": 1300,
+      "id": "lf-contact-end-18-grip"
+    },
+    {
+      "width": 1300,
+      "id": "lf-contact-end-19-metal"
+    },
+    {
+      "width": 1300,
+      "id": "lf-contact-end-19-grip"
+    },
+    {
+      "width": 1300,
+      "id": "lf-contact-end-20-metal"
+    },
+    {
+      "width": 1300,
+      "id": "lf-contact-end-20-grip"
+    },
+    {
+      "width": 1300,
+      "id": "lf-contact-end-21-metal"
+    },
+    {
+      "width": 1300,
+      "id": "lf-contact-end-21-grip"
+    },
+    {
+      "width": 1300,
+      "id": "lf-contact-end-22-metal"
+    },
+    {
+      "width": 1300,
+      "id": "lf-contact-end-22-grip"
+    },
+    {
+      "width": 1300,
+      "id": "lf-contact-end-23-metal"
+    },
+    {
+      "width": 1300,
+      "id": "lf-contact-end-23-grip"
+    },
+    {
+      "width": 1300,
+      "id": "lf-contact-end-24-metal"
+    },
+    {
+      "width": 1300,
+      "id": "lf-contact-end-24-grip"
+    },
+    {
+      "width": 1300,
+      "id": "lf-contact-end-25-metal"
+    },
+    {
+      "width": 1300,
+      "id": "lf-contact-end-25-grip"
+    },
+    {
+      "width": 1300,
+      "id": "lf-contact-end-26-metal"
+    },
+    {
+      "width": 1300,
+      "id": "lf-contact-end-26-grip"
+    },
+    {
+      "width": 1300,
+      "id": "lf-contact-end-27-metal"
+    },
+    {
+      "width": 1300,
+      "id": "lf-contact-end-27-grip"
+    },
+    {
+      "width": 1300,
+      "id": "lf-contact-end-28-metal"
+    },
+    {
+      "width": 1300,
+      "id": "lf-contact-end-28-grip"
+    },
+    {
+      "width": 1300,
+      "id": "lf-contact-end-29-metal"
+    },
+    {
+      "width": 1300,
+      "id": "lf-contact-end-29-grip"
+    },
+    {
+      "width": 1300,
+      "id": "lf-contact-end-30-metal"
+    },
+    {
+      "width": 1300,
+      "id": "lf-contact-end-30-grip"
+    },
+    {
+      "width": 1300,
+      "id": "lf-contact-end-31-metal"
+    },
+    {
+      "width": 1300,
+      "id": "lf-contact-end-31-grip"
+    },
+    {
+      "width": 1300,
+      "id": "lf-contact-end-32-metal"
+    },
+    {
+      "width": 1300,
+      "id": "lf-contact-end-32-grip"
+    },
+    {
+      "width": 1300,
+      "id": "lf-contact-end-33-metal"
+    },
+    {
+      "width": 1300,
+      "id": "lf-contact-end-33-grip"
+    },
+    {
+      "width": 1300,
+      "id": "lf-contact-end-34-metal"
+    },
+    {
+      "width": 1300,
+      "id": "lf-contact-end-34-grip"
+    },
+    {
+      "width": 1300,
+      "id": "lf-contact-end-35-metal"
+    },
+    {
+      "width": 1300,
+      "id": "lf-contact-end-35-sleeve"
+    },
+    {
+      "width": 1300,
+      "id": "lf-contact-end-36-metal"
+    },
+    {
+      "width": 1300,
+      "id": "lf-contact-end-36-grip"
+    },
+    {
+      "width": 1300,
+      "id": "lf-contact-end-37-metal"
+    },
+    {
+      "width": 1300,
+      "id": "lf-contact-end-37-sleeve"
+    },
+    {
+      "width": 1300,
+      "id": "lf-contact-end-38-metal"
+    },
+    {
+      "width": 1300,
+      "id": "lf-contact-end-38-grip"
+    },
+    {
+      "width": 1300,
+      "id": "lf-contact-end-39-metal"
+    },
+    {
+      "width": 1300,
+      "id": "lf-contact-end-39-sleeve"
+    },
+    {
+      "width": 1300,
+      "id": "lf-contact-end-40-metal"
+    },
+    {
+      "width": 1300,
+      "id": "lf-contact-end-40-grip"
+    },
+    {
+      "width": 1300,
+      "id": "lf-contact-end-41-metal"
+    },
+    {
+      "width": 1300,
+      "id": "lf-contact-end-41-sleeve"
+    },
+    {
+      "width": 1300,
+      "id": "lf-contact-end-42-metal"
+    },
+    {
+      "width": 1300,
+      "id": "lf-contact-end-42-sleeve"
+    },
+    {
+      "width": 1300,
+      "id": "lf-contact-end-43-metal"
+    },
+    {
+      "width": 1300,
+      "id": "lf-contact-end-43-grip"
+    },
+    {
+      "width": 1300,
+      "id": "lf-contact-end-44-metal"
+    },
+    {
+      "width": 1300,
+      "id": "lf-contact-end-44-sleeve"
+    },
+    {
+      "width": 1300,
+      "id": "lf-contact-end-45-metal"
+    },
+    {
+      "width": 1300,
+      "id": "lf-contact-end-45-grip"
+    },
+    {
+      "width": 390,
+      "id": "lf-contact-end-0-metal"
+    },
+    {
+      "width": 390,
+      "id": "lf-contact-end-0-grip"
+    },
+    {
+      "width": 390,
+      "id": "lf-contact-end-1-metal"
+    },
+    {
+      "width": 390,
+      "id": "lf-contact-end-1-grip"
+    },
+    {
+      "width": 390,
+      "id": "lf-contact-end-2-metal"
+    },
+    {
+      "width": 390,
+      "id": "lf-contact-end-2-grip"
+    },
+    {
+      "width": 390,
+      "id": "lf-contact-end-3-metal"
+    },
+    {
+      "width": 390,
+      "id": "lf-contact-end-3-grip"
+    },
+    {
+      "width": 390,
+      "id": "lf-contact-end-4-metal"
+    },
+    {
+      "width": 390,
+      "id": "lf-contact-end-4-grip"
+    },
+    {
+      "width": 390,
+      "id": "lf-contact-end-5-metal"
+    },
+    {
+      "width": 390,
+      "id": "lf-contact-end-5-grip"
+    },
+    {
+      "width": 390,
+      "id": "lf-contact-end-6-metal"
+    },
+    {
+      "width": 390,
+      "id": "lf-contact-end-6-grip"
+    },
+    {
+      "width": 390,
+      "id": "lf-contact-end-7-metal"
+    },
+    {
+      "width": 390,
+      "id": "lf-contact-end-7-grip"
+    },
+    {
+      "width": 390,
+      "id": "lf-contact-end-8-metal"
+    },
+    {
+      "width": 390,
+      "id": "lf-contact-end-8-grip"
+    },
+    {
+      "width": 390,
+      "id": "lf-contact-end-9-metal"
+    },
+    {
+      "width": 390,
+      "id": "lf-contact-end-9-grip"
+    },
+    {
+      "width": 390,
+      "id": "lf-contact-end-10-metal"
+    },
+    {
+      "width": 390,
+      "id": "lf-contact-end-10-grip"
+    },
+    {
+      "width": 390,
+      "id": "lf-contact-end-11-metal"
+    },
+    {
+      "width": 390,
+      "id": "lf-contact-end-11-grip"
+    },
+    {
+      "width": 390,
+      "id": "lf-contact-end-12-metal"
+    },
+    {
+      "width": 390,
+      "id": "lf-contact-end-12-grip"
+    },
+    {
+      "width": 390,
+      "id": "lf-contact-end-13-metal"
+    },
+    {
+      "width": 390,
+      "id": "lf-contact-end-13-grip"
+    },
+    {
+      "width": 390,
+      "id": "lf-contact-end-14-metal"
+    },
+    {
+      "width": 390,
+      "id": "lf-contact-end-14-grip"
+    },
+    {
+      "width": 390,
+      "id": "lf-contact-end-15-metal"
+    },
+    {
+      "width": 390,
+      "id": "lf-contact-end-15-grip"
+    },
+    {
+      "width": 390,
+      "id": "lf-contact-end-16-metal"
+    },
+    {
+      "width": 390,
+      "id": "lf-contact-end-16-grip"
+    },
+    {
+      "width": 390,
+      "id": "lf-contact-end-17-metal"
+    },
+    {
+      "width": 390,
+      "id": "lf-contact-end-17-grip"
+    },
+    {
+      "width": 390,
+      "id": "lf-contact-end-18-metal"
+    },
+    {
+      "width": 390,
+      "id": "lf-contact-end-18-grip"
+    },
+    {
+      "width": 390,
+      "id": "lf-contact-end-19-metal"
+    },
+    {
+      "width": 390,
+      "id": "lf-contact-end-19-grip"
+    },
+    {
+      "width": 390,
+      "id": "lf-contact-end-20-metal"
+    },
+    {
+      "width": 390,
+      "id": "lf-contact-end-20-grip"
+    },
+    {
+      "width": 390,
+      "id": "lf-contact-end-21-metal"
+    },
+    {
+      "width": 390,
+      "id": "lf-contact-end-21-grip"
+    },
+    {
+      "width": 390,
+      "id": "lf-contact-end-22-metal"
+    },
+    {
+      "width": 390,
+      "id": "lf-contact-end-22-grip"
+    },
+    {
+      "width": 390,
+      "id": "lf-contact-end-23-metal"
+    },
+    {
+      "width": 390,
+      "id": "lf-contact-end-23-grip"
+    },
+    {
+      "width": 390,
+      "id": "lf-contact-end-24-metal"
+    },
+    {
+      "width": 390,
+      "id": "lf-contact-end-24-grip"
+    },
+    {
+      "width": 390,
+      "id": "lf-contact-end-25-metal"
+    },
+    {
+      "width": 390,
+      "id": "lf-contact-end-25-grip"
+    },
+    {
+      "width": 390,
+      "id": "lf-contact-end-26-metal"
+    },
+    {
+      "width": 390,
+      "id": "lf-contact-end-26-grip"
+    },
+    {
+      "width": 390,
+      "id": "lf-contact-end-27-metal"
+    },
+    {
+      "width": 390,
+      "id": "lf-contact-end-27-grip"
+    },
+    {
+      "width": 390,
+      "id": "lf-contact-end-28-metal"
+    },
+    {
+      "width": 390,
+      "id": "lf-contact-end-28-grip"
+    },
+    {
+      "width": 390,
+      "id": "lf-contact-end-29-metal"
+    },
+    {
+      "width": 390,
+      "id": "lf-contact-end-29-grip"
+    },
+    {
+      "width": 390,
+      "id": "lf-contact-end-30-metal"
+    },
+    {
+      "width": 390,
+      "id": "lf-contact-end-30-grip"
+    },
+    {
+      "width": 390,
+      "id": "lf-contact-end-31-metal"
+    },
+    {
+      "width": 390,
+      "id": "lf-contact-end-31-grip"
+    },
+    {
+      "width": 390,
+      "id": "lf-contact-end-32-metal"
+    },
+    {
+      "width": 390,
+      "id": "lf-contact-end-32-grip"
+    },
+    {
+      "width": 390,
+      "id": "lf-contact-end-33-metal"
+    },
+    {
+      "width": 390,
+      "id": "lf-contact-end-33-grip"
+    },
+    {
+      "width": 390,
+      "id": "lf-contact-end-34-metal"
+    },
+    {
+      "width": 390,
+      "id": "lf-contact-end-34-grip"
+    },
+    {
+      "width": 390,
+      "id": "lf-contact-end-35-metal"
+    },
+    {
+      "width": 390,
+      "id": "lf-contact-end-35-sleeve"
+    },
+    {
+      "width": 390,
+      "id": "lf-contact-end-36-metal"
+    },
+    {
+      "width": 390,
+      "id": "lf-contact-end-36-grip"
+    },
+    {
+      "width": 390,
+      "id": "lf-contact-end-37-metal"
+    },
+    {
+      "width": 390,
+      "id": "lf-contact-end-37-sleeve"
+    },
+    {
+      "width": 390,
+      "id": "lf-contact-end-38-metal"
+    },
+    {
+      "width": 390,
+      "id": "lf-contact-end-38-grip"
+    },
+    {
+      "width": 390,
+      "id": "lf-contact-end-39-metal"
+    },
+    {
+      "width": 390,
+      "id": "lf-contact-end-39-sleeve"
+    },
+    {
+      "width": 390,
+      "id": "lf-contact-end-40-metal"
+    },
+    {
+      "width": 390,
+      "id": "lf-contact-end-40-grip"
+    },
+    {
+      "width": 390,
+      "id": "lf-contact-end-41-metal"
+    },
+    {
+      "width": 390,
+      "id": "lf-contact-end-41-sleeve"
+    },
+    {
+      "width": 390,
+      "id": "lf-contact-end-42-metal"
+    },
+    {
+      "width": 390,
+      "id": "lf-contact-end-42-sleeve"
+    },
+    {
+      "width": 390,
+      "id": "lf-contact-end-43-metal"
+    },
+    {
+      "width": 390,
+      "id": "lf-contact-end-43-grip"
+    },
+    {
+      "width": 390,
+      "id": "lf-contact-end-44-metal"
+    },
+    {
+      "width": 390,
+      "id": "lf-contact-end-44-sleeve"
+    },
+    {
+      "width": 390,
+      "id": "lf-contact-end-45-metal"
+    },
+    {
+      "width": 390,
+      "id": "lf-contact-end-45-grip"
+    }
+  ]
+}
