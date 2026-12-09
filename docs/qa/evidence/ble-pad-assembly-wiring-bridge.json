@@ -1,0 +1,467 @@
+{
+  "scope": "Natural19mechanical placements followed by first guided two-end lead atdesktop/phone; retained hardware/jackets across chapter transition, moving/seated mechanical labels, contact/housing admission and raised closure. The other22end steps retain the separate seeded-base guided proof. Not a full43step single-session or final closure/clearance/powered-host certificate.",
+  "rows": [
+    {
+      "width": 1300,
+      "steps": [
+        "support-0",
+        "support-1",
+        "board",
+        "mini-up",
+        "mini-down",
+        "mini-left",
+        "mini-right",
+        "mini-a",
+        "mini-b",
+        "switch-up",
+        "switch-down",
+        "switch-left",
+        "switch-right",
+        "switch-a",
+        "switch-b",
+        "post-0",
+        "post-1",
+        "post-2",
+        "post-3"
+      ],
+      "movingAndSeatedSurfaceLabels": [
+        "bp-board-support-0",
+        "bp-board-support-1",
+        "esp-pcb",
+        "bp-up/lf-bb-shell",
+        "bp-down/lf-bb-shell",
+        "bp-left/lf-bb-shell",
+        "bp-right/lf-bb-shell",
+        "bp-a/lf-bb-shell",
+        "bp-b/lf-bb-shell",
+        "bp-up/lf-start-case",
+        "bp-down/lf-start-case",
+        "bp-left/lf-start-case",
+        "bp-right/lf-start-case",
+        "bp-a/lf-start-case",
+        "bp-b/lf-start-case",
+        "bp-post-0",
+        "bp-post-1",
+        "bp-post-2",
+        "bp-post-3"
+      ],
+      "pauseResume": true,
+      "hiddenPartRejected": true,
+      "misplacedRenderedPartRejected": true,
+      "retainedNonTextGeometry": true,
+      "closureStillRaised": [
+        {
+          "id": "hat-up",
+          "present": true,
+          "actual": [
+            -57.379999999999995,
+            108.89999980926514,
+            -42
+          ],
+          "expected": [
+            -57.38,
+            13.9,
+            -42
+          ],
+          "error": 94.99999980926513,
+          "seated": false
+        },
+        {
+          "id": "hat-down",
+          "present": true,
+          "actual": [
+            -57.379999999999995,
+            108.89999980926514,
+            42
+          ],
+          "expected": [
+            -57.38,
+            13.9,
+            42
+          ],
+          "error": 94.99999980926513,
+          "seated": false
+        },
+        {
+          "id": "hat-left",
+          "present": true,
+          "actual": [
+            -109.38,
+            108.89999980926514,
+            0
+          ],
+          "expected": [
+            -109.38,
+            13.9,
+            0
+          ],
+          "error": 94.99999980926513,
+          "seated": false
+        },
+        {
+          "id": "hat-right",
+          "present": true,
+          "actual": [
+            -5.379999999999999,
+            108.89999980926514,
+            0
+          ],
+          "expected": [
+            -5.38,
+            13.9,
+            0
+          ],
+          "error": 94.99999980926513,
+          "seated": false
+        },
+        {
+          "id": "hat-a",
+          "present": true,
+          "actual": [
+            72.62,
+            108.89999980926514,
+            -21
+          ],
+          "expected": [
+            72.62,
+            13.9,
+            -21
+          ],
+          "error": 94.99999980926513,
+          "seated": false
+        },
+        {
+          "id": "hat-b",
+          "present": true,
+          "actual": [
+            124.62,
+            108.89999980926514,
+            21
+          ],
+          "expected": [
+            124.62,
+            13.9,
+            21
+          ],
+          "error": 94.99999980926513,
+          "seated": false
+        },
+        {
+          "id": "faceplate",
+          "present": true,
+          "actual": [
+            0,
+            171.99999999999997,
+            0
+          ],
+          "expected": [
+            0,
+            22,
+            0
+          ],
+          "error": 149.99999999999997,
+          "seated": false
+        },
+        {
+          "id": "screw-0",
+          "present": true,
+          "actual": [
+            -142,
+            208.7,
+            -112
+          ],
+          "expected": [
+            -142,
+            18.7,
+            -112
+          ],
+          "error": 190,
+          "seated": false
+        },
+        {
+          "id": "screw-1",
+          "present": true,
+          "actual": [
+            142,
+            208.7,
+            -112
+          ],
+          "expected": [
+            142,
+            18.7,
+            -112
+          ],
+          "error": 190,
+          "seated": false
+        },
+        {
+          "id": "screw-2",
+          "present": true,
+          "actual": [
+            -142,
+            208.7,
+            112
+          ],
+          "expected": [
+            -142,
+            18.7,
+            112
+          ],
+          "error": 190,
+          "seated": false
+        },
+        {
+          "id": "screw-3",
+          "present": true,
+          "actual": [
+            142,
+            208.7,
+            112
+          ],
+          "expected": [
+            142,
+            18.7,
+            112
+          ],
+          "error": 190,
+          "seated": false
+        }
+      ],
+      "naturalMechanicalToFirstLead": true,
+      "oneCompleteLead": true,
+      "visibleJacketAndTieDiagnostics": true,
+      "errors": []
+    },
+    {
+      "width": 390,
+      "steps": [
+        "support-0",
+        "support-1",
+        "board",
+        "mini-up",
+        "mini-down",
+        "mini-left",
+        "mini-right",
+        "mini-a",
+        "mini-b",
+        "switch-up",
+        "switch-down",
+        "switch-left",
+        "switch-right",
+        "switch-a",
+        "switch-b",
+        "post-0",
+        "post-1",
+        "post-2",
+        "post-3"
+      ],
+      "movingAndSeatedSurfaceLabels": [
+        "bp-board-support-0",
+        "bp-board-support-1",
+        "esp-pcb",
+        "bp-up/lf-bb-shell",
+        "bp-down/lf-bb-shell",
+        "bp-left/lf-bb-shell",
+        "bp-right/lf-bb-shell",
+        "bp-a/lf-bb-shell",
+        "bp-b/lf-bb-shell",
+        "bp-up/lf-start-case",
+        "bp-down/lf-start-case",
+        "bp-left/lf-start-case",
+        "bp-right/lf-start-case",
+        "bp-a/lf-start-case",
+        "bp-b/lf-start-case",
+        "bp-post-0",
+        "bp-post-1",
+        "bp-post-2",
+        "bp-post-3"
+      ],
+      "pauseResume": true,
+      "hiddenPartRejected": true,
+      "misplacedRenderedPartRejected": true,
+      "retainedNonTextGeometry": true,
+      "closureStillRaised": [
+        {
+          "id": "hat-up",
+          "present": true,
+          "actual": [
+            -57.379999999999995,
+            108.89999980926514,
+            -42
+          ],
+          "expected": [
+            -57.38,
+            13.9,
+            -42
+          ],
+          "error": 94.99999980926513,
+          "seated": false
+        },
+        {
+          "id": "hat-down",
+          "present": true,
+          "actual": [
+            -57.379999999999995,
+            108.89999980926514,
+            42
+          ],
+          "expected": [
+            -57.38,
+            13.9,
+            42
+          ],
+          "error": 94.99999980926513,
+          "seated": false
+        },
+        {
+          "id": "hat-left",
+          "present": true,
+          "actual": [
+            -109.38,
+            108.89999980926514,
+            0
+          ],
+          "expected": [
+            -109.38,
+            13.9,
+            0
+          ],
+          "error": 94.99999980926513,
+          "seated": false
+        },
+        {
+          "id": "hat-right",
+          "present": true,
+          "actual": [
+            -5.379999999999999,
+            108.89999980926514,
+            0
+          ],
+          "expected": [
+            -5.38,
+            13.9,
+            0
+          ],
+          "error": 94.99999980926513,
+          "seated": false
+        },
+        {
+          "id": "hat-a",
+          "present": true,
+          "actual": [
+            72.62,
+            108.89999980926514,
+            -21
+          ],
+          "expected": [
+            72.62,
+            13.9,
+            -21
+          ],
+          "error": 94.99999980926513,
+          "seated": false
+        },
+        {
+          "id": "hat-b",
+          "present": true,
+          "actual": [
+            124.62,
+            108.89999980926514,
+            21
+          ],
+          "expected": [
+            124.62,
+            13.9,
+            21
+          ],
+          "error": 94.99999980926513,
+          "seated": false
+        },
+        {
+          "id": "faceplate",
+          "present": true,
+          "actual": [
+            0,
+            171.99999999999997,
+            0
+          ],
+          "expected": [
+            0,
+            22,
+            0
+          ],
+          "error": 149.99999999999997,
+          "seated": false
+        },
+        {
+          "id": "screw-0",
+          "present": true,
+          "actual": [
+            -142,
+            208.7,
+            -112
+          ],
+          "expected": [
+            -142,
+            18.7,
+            -112
+          ],
+          "error": 190,
+          "seated": false
+        },
+        {
+          "id": "screw-1",
+          "present": true,
+          "actual": [
+            142,
+            208.7,
+            -112
+          ],
+          "expected": [
+            142,
+            18.7,
+            -112
+          ],
+          "error": 190,
+          "seated": false
+        },
+        {
+          "id": "screw-2",
+          "present": true,
+          "actual": [
+            -142,
+            208.7,
+            112
+          ],
+          "expected": [
+            -142,
+            18.7,
+            112
+          ],
+          "error": 190,
+          "seated": false
+        },
+        {
+          "id": "screw-3",
+          "present": true,
+          "actual": [
+            142,
+            208.7,
+            112
+          ],
+          "expected": [
+            142,
+            18.7,
+            112
+          ],
+          "error": 190,
+          "seated": false
+        }
+      ],
+      "naturalMechanicalToFirstLead": true,
+      "oneCompleteLead": true,
+      "visibleJacketAndTieDiagnostics": true,
+      "errors": []
+    }
+  ]
+}

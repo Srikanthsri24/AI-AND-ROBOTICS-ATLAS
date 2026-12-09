@@ -1,0 +1,79 @@
+Actual moving surface label PASS 1300 support-0
+Actual mechanical fitting PASS 1300 support-0
+Actual moving surface label PASS 1300 support-1
+Actual mechanical fitting PASS 1300 support-1
+Actual moving surface label PASS 1300 board
+Actual mechanical fitting PASS 1300 board
+Actual moving surface label PASS 1300 mini-up
+Actual mechanical fitting PASS 1300 mini-up
+Actual moving surface label PASS 1300 mini-down
+Actual mechanical fitting PASS 1300 mini-down
+Actual moving surface label PASS 1300 mini-left
+Actual mechanical fitting PASS 1300 mini-left
+Actual moving surface label PASS 1300 mini-right
+Actual mechanical fitting PASS 1300 mini-right
+Actual moving surface label PASS 1300 mini-a
+Actual mechanical fitting PASS 1300 mini-a
+Actual moving surface label PASS 1300 mini-b
+Actual mechanical fitting PASS 1300 mini-b
+Actual moving surface label PASS 1300 switch-up
+Actual mechanical fitting PASS 1300 switch-up
+Actual moving surface label PASS 1300 switch-down
+Actual mechanical fitting PASS 1300 switch-down
+Actual moving surface label PASS 1300 switch-left
+Actual mechanical fitting PASS 1300 switch-left
+Actual moving surface label PASS 1300 switch-right
+Actual mechanical fitting PASS 1300 switch-right
+Actual moving surface label PASS 1300 switch-a
+Actual mechanical fitting PASS 1300 switch-a
+Actual moving surface label PASS 1300 switch-b
+Actual mechanical fitting PASS 1300 switch-b
+Actual moving surface label PASS 1300 post-0
+Actual mechanical fitting PASS 1300 post-0
+Actual moving surface label PASS 1300 post-1
+Actual mechanical fitting PASS 1300 post-1
+Actual moving surface label PASS 1300 post-2
+Actual mechanical fitting PASS 1300 post-2
+Actual moving surface label PASS 1300 post-3
+Actual mechanical fitting PASS 1300 post-3
+Gamepad mechanical stage PASS 1300
+Actual moving surface label PASS 390 support-0
+Actual mechanical fitting PASS 390 support-0
+Actual moving surface label PASS 390 support-1
+Actual mechanical fitting PASS 390 support-1
+Actual moving surface label PASS 390 board
+Actual mechanical fitting PASS 390 board
+Actual moving surface label PASS 390 mini-up
+Actual mechanical fitting PASS 390 mini-up
+Actual moving surface label PASS 390 mini-down
+Actual mechanical fitting PASS 390 mini-down
+Actual moving surface label PASS 390 mini-left
+Actual mechanical fitting PASS 390 mini-left
+Actual moving surface label PASS 390 mini-right
+Actual mechanical fitting PASS 390 mini-right
+Actual moving surface label PASS 390 mini-a
+Actual mechanical fitting PASS 390 mini-a
+Actual moving surface label PASS 390 mini-b
+Actual mechanical fitting PASS 390 mini-b
+Actual moving surface label PASS 390 switch-up
+Actual mechanical fitting PASS 390 switch-up
+Actual moving surface label PASS 390 switch-down
+Actual mechanical fitting PASS 390 switch-down
+Actual moving surface label PASS 390 switch-left
+Actual mechanical fitting PASS 390 switch-left
+Actual moving surface label PASS 390 switch-right
+Actual mechanical fitting PASS 390 switch-right
+Actual moving surface label PASS 390 switch-a
+Actual mechanical fitting PASS 390 switch-a
+Actual moving surface label PASS 390 switch-b
+Actual mechanical fitting PASS 390 switch-b
+Actual moving surface label PASS 390 post-0
+Actual mechanical fitting PASS 390 post-0
+Actual moving surface label PASS 390 post-1
+Actual mechanical fitting PASS 390 post-1
+Actual moving surface label PASS 390 post-2
+Actual mechanical fitting PASS 390 post-2
+Actual moving surface label PASS 390 post-3
+Actual mechanical fitting PASS 390 post-3
+Gamepad mechanical stage PASS 390
+BLE pad assembly wiring bridge browser closed

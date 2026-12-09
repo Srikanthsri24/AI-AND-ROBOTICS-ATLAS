@@ -1,0 +1,23 @@
+✔ rendered seating remains valid in a transformed construction frame (12.827427ms)
+✔ a misplaced rendered owner fails even when the requested unit is seated (4.175086ms)
+✔ hidden, incomplete or detached source solids cannot satisfy fitting (2.485756ms)
+✔ closure stays separate from the prepared base stage (0.648446ms)
+✔ all64 actual switch combinations produce independent ground paths (8.034872ms)
+✔ opening each daisy-chain link isolates only its downstream controls (0.78391ms)
+✔ a broken GPIO lead or an unfitted switch leg does not fabricate a press (3.212528ms)
+✔ a missing prepared return tie cannot bridge incoming and outgoing plugs (0.399412ms)
+✔ powered pull-ups are modeled only after supply and firmware are both valid (0.43269ms)
+✔ six independent GPIO leads and one daisy ground chain occupy24 distinct sockets (2.344722ms)
+✔ each prepared lead retains its length and actual boot endpoints through independent fitting poses (2334.324858ms)
+✔ empty breadboard forks narrow; seated square pins spread only their named hole (1.266591ms)
+✔ the return chain precedes six input leads and each physical end appears once (4.328612ms)
+✔ both connector families require a physically seated housing in the construction frame (8.461864ms)
+✔ hidden, clipped and shifted grip solids fail housing admission (1.281897ms)
+ℹ tests 15
+ℹ suites 0
+ℹ pass 15
+ℹ fail 0
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 3827.806272

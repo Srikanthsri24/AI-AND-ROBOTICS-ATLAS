@@ -1,0 +1,14 @@
+{
+  "scope": "Guided wiring initial all-withdrawn pose, with raised closure. No ordered/continuous moving-fit clearance claim.",
+  "rows": [
+    {
+      "scope": "Guided initial pose: all24ends withdrawn8mm,19mechanical units seated and11closure parts raised. Actual jacket triangles vs visible hardware/connectors/jackets, no mating exemptions. Not ordered mixed-state or continuous fitting clearance.",
+      "wires": 12,
+      "hardwareMeshes": 1162,
+      "candidates": 1268,
+      "hits": [],
+      "closureRaised": true,
+      "pose": "all-ends-withdrawn"
+    }
+  ]
+}
