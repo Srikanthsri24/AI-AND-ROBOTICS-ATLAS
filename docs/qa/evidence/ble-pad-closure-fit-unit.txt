@@ -1,0 +1,16 @@
+✔ rendered seating remains valid in a transformed construction frame (9.564128ms)
+✔ a misplaced rendered owner fails even when the requested unit is seated (2.848329ms)
+✔ hidden, incomplete or detached source solids cannot satisfy fitting (1.505407ms)
+✔ closure stays separate from the prepared base stage (0.456683ms)
+✔ prepared sleeve surrounds the nominal tactile plunger; stem bears on its top (179.770965ms)
+✔ the return chain precedes six input leads and each physical end appears once (5.216625ms)
+✔ both connector families require a physically seated housing in the construction frame (6.311783ms)
+✔ hidden, clipped and shifted grip solids fail housing admission (0.931753ms)
+ℹ tests 8
+ℹ suites 0
+ℹ pass 8
+ℹ fail 0
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 1483.808915
