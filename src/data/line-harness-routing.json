@@ -98,8 +98,8 @@
     },
     {
       "level": 75,
-      "height": 65,
-      "side": -35
+      "height": 8,
+      "side": 45
     },
     {
       "level": 75,
@@ -108,13 +108,13 @@
     },
     {
       "level": 75,
-      "height": 48.75,
-      "side": -11
+      "height": 8,
+      "side": 0
     },
     {
       "level": 75,
-      "height": 50.5,
-      "side": 14
+      "height": 15,
+      "side": 0
     }
   ]
 }

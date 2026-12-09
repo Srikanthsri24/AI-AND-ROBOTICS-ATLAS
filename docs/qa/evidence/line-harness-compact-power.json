@@ -1,0 +1,186 @@
+{
+  "scope": "Three reshaped power jackets with independently grouped logic/motor0/6/12mm and USB0/16mm:18 sampled configurations, not continuous/asymmetric individual fitting proof.",
+  "rows": [
+    {
+      "logic": 0,
+      "usb": 0,
+      "withdrawal": 0,
+      "scope": "Three reshaped motor/AA jackets against all retained hardware/ends and all other jackets, at the sampled fitting state; not a continuous clearance proof.",
+      "wires": 23,
+      "hardwareMeshes": 2029,
+      "candidatePairs": 240,
+      "hits": []
+    },
+    {
+      "logic": 0,
+      "usb": 0,
+      "withdrawal": 6,
+      "scope": "Three reshaped motor/AA jackets against all retained hardware/ends and all other jackets, at the sampled fitting state; not a continuous clearance proof.",
+      "wires": 23,
+      "hardwareMeshes": 2029,
+      "candidatePairs": 236,
+      "hits": []
+    },
+    {
+      "logic": 0,
+      "usb": 0,
+      "withdrawal": 12,
+      "scope": "Three reshaped motor/AA jackets against all retained hardware/ends and all other jackets, at the sampled fitting state; not a continuous clearance proof.",
+      "wires": 23,
+      "hardwareMeshes": 2029,
+      "candidatePairs": 226,
+      "hits": []
+    },
+    {
+      "logic": 0,
+      "usb": 16,
+      "withdrawal": 0,
+      "scope": "Three reshaped motor/AA jackets against all retained hardware/ends and all other jackets, at the sampled fitting state; not a continuous clearance proof.",
+      "wires": 23,
+      "hardwareMeshes": 2029,
+      "candidatePairs": 240,
+      "hits": []
+    },
+    {
+      "logic": 0,
+      "usb": 16,
+      "withdrawal": 6,
+      "scope": "Three reshaped motor/AA jackets against all retained hardware/ends and all other jackets, at the sampled fitting state; not a continuous clearance proof.",
+      "wires": 23,
+      "hardwareMeshes": 2029,
+      "candidatePairs": 236,
+      "hits": []
+    },
+    {
+      "logic": 0,
+      "usb": 16,
+      "withdrawal": 12,
+      "scope": "Three reshaped motor/AA jackets against all retained hardware/ends and all other jackets, at the sampled fitting state; not a continuous clearance proof.",
+      "wires": 23,
+      "hardwareMeshes": 2029,
+      "candidatePairs": 226,
+      "hits": []
+    },
+    {
+      "logic": 6,
+      "usb": 0,
+      "withdrawal": 0,
+      "scope": "Three reshaped motor/AA jackets against all retained hardware/ends and all other jackets, at the sampled fitting state; not a continuous clearance proof.",
+      "wires": 23,
+      "hardwareMeshes": 2029,
+      "candidatePairs": 250,
+      "hits": []
+    },
+    {
+      "logic": 6,
+      "usb": 0,
+      "withdrawal": 6,
+      "scope": "Three reshaped motor/AA jackets against all retained hardware/ends and all other jackets, at the sampled fitting state; not a continuous clearance proof.",
+      "wires": 23,
+      "hardwareMeshes": 2029,
+      "candidatePairs": 240,
+      "hits": []
+    },
+    {
+      "logic": 6,
+      "usb": 0,
+      "withdrawal": 12,
+      "scope": "Three reshaped motor/AA jackets against all retained hardware/ends and all other jackets, at the sampled fitting state; not a continuous clearance proof.",
+      "wires": 23,
+      "hardwareMeshes": 2029,
+      "candidatePairs": 226,
+      "hits": []
+    },
+    {
+      "logic": 6,
+      "usb": 16,
+      "withdrawal": 0,
+      "scope": "Three reshaped motor/AA jackets against all retained hardware/ends and all other jackets, at the sampled fitting state; not a continuous clearance proof.",
+      "wires": 23,
+      "hardwareMeshes": 2029,
+      "candidatePairs": 250,
+      "hits": []
+    },
+    {
+      "logic": 6,
+      "usb": 16,
+      "withdrawal": 6,
+      "scope": "Three reshaped motor/AA jackets against all retained hardware/ends and all other jackets, at the sampled fitting state; not a continuous clearance proof.",
+      "wires": 23,
+      "hardwareMeshes": 2029,
+      "candidatePairs": 240,
+      "hits": []
+    },
+    {
+      "logic": 6,
+      "usb": 16,
+      "withdrawal": 12,
+      "scope": "Three reshaped motor/AA jackets against all retained hardware/ends and all other jackets, at the sampled fitting state; not a continuous clearance proof.",
+      "wires": 23,
+      "hardwareMeshes": 2029,
+      "candidatePairs": 226,
+      "hits": []
+    },
+    {
+      "logic": 12,
+      "usb": 0,
+      "withdrawal": 0,
+      "scope": "Three reshaped motor/AA jackets against all retained hardware/ends and all other jackets, at the sampled fitting state; not a continuous clearance proof.",
+      "wires": 23,
+      "hardwareMeshes": 2029,
+      "candidatePairs": 250,
+      "hits": []
+    },
+    {
+      "logic": 12,
+      "usb": 0,
+      "withdrawal": 6,
+      "scope": "Three reshaped motor/AA jackets against all retained hardware/ends and all other jackets, at the sampled fitting state; not a continuous clearance proof.",
+      "wires": 23,
+      "hardwareMeshes": 2029,
+      "candidatePairs": 250,
+      "hits": []
+    },
+    {
+      "logic": 12,
+      "usb": 0,
+      "withdrawal": 12,
+      "scope": "Three reshaped motor/AA jackets against all retained hardware/ends and all other jackets, at the sampled fitting state; not a continuous clearance proof.",
+      "wires": 23,
+      "hardwareMeshes": 2029,
+      "candidatePairs": 226,
+      "hits": []
+    },
+    {
+      "logic": 12,
+      "usb": 16,
+      "withdrawal": 0,
+      "scope": "Three reshaped motor/AA jackets against all retained hardware/ends and all other jackets, at the sampled fitting state; not a continuous clearance proof.",
+      "wires": 23,
+      "hardwareMeshes": 2029,
+      "candidatePairs": 250,
+      "hits": []
+    },
+    {
+      "logic": 12,
+      "usb": 16,
+      "withdrawal": 6,
+      "scope": "Three reshaped motor/AA jackets against all retained hardware/ends and all other jackets, at the sampled fitting state; not a continuous clearance proof.",
+      "wires": 23,
+      "hardwareMeshes": 2029,
+      "candidatePairs": 250,
+      "hits": []
+    },
+    {
+      "logic": 12,
+      "usb": 16,
+      "withdrawal": 12,
+      "scope": "Three reshaped motor/AA jackets against all retained hardware/ends and all other jackets, at the sampled fitting state; not a continuous clearance proof.",
+      "wires": 23,
+      "hardwareMeshes": 2029,
+      "candidatePairs": 226,
+      "hits": []
+    }
+  ],
+  "errors": []
+}

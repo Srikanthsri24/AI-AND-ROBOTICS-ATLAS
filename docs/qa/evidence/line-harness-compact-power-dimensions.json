@@ -1,0 +1,68 @@
+{
+  "scope": "Seated authored centreline peak and prepared jacket length, mm; not a clearance proof.",
+  "rows": [
+    {
+      "wire": "right-motor-1",
+      "before": {
+        "profile": {
+          "level": 75,
+          "height": 65,
+          "side": -35
+        },
+        "length": 225,
+        "peak": 129.27377286404158
+      },
+      "after": {
+        "profile": {
+          "level": 75,
+          "height": 8,
+          "side": 45
+        },
+        "length": 170,
+        "peak": 81.72136363280381
+      }
+    },
+    {
+      "wire": "wheel-positive",
+      "before": {
+        "profile": {
+          "level": 75,
+          "height": 48.75,
+          "side": -11
+        },
+        "length": 115,
+        "peak": 116.19562422205932
+      },
+      "after": {
+        "profile": {
+          "level": 75,
+          "height": 8,
+          "side": 0
+        },
+        "length": 50,
+        "peak": 82.19397375540733
+      }
+    },
+    {
+      "wire": "wheel-return",
+      "before": {
+        "profile": {
+          "level": 75,
+          "height": 50.5,
+          "side": 14
+        },
+        "length": 145,
+        "peak": 116.00119613859852
+      },
+      "after": {
+        "profile": {
+          "level": 75,
+          "height": 15,
+          "side": 0
+        },
+        "length": 100,
+        "peak": 87.7410612951972
+      }
+    }
+  ]
+}
