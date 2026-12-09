@@ -43,7 +43,7 @@ function leadOut(node:string,withdrawal:number,level:number){const p=lineHarness
  if(p.location==='driver'&&['A01','A02','GND1','GND2','B01','B02'].includes(node.slice(7))){points=[start,[start[0],68,start[2]],[start[0],68,start[2]+8],[start[0],level,start[2]+8]];}
  else if(p.location==='motor'){const z=start[2]-3;points=[start,[start[0],start[1],z],[start[0],45,z],[start[0],45,-47.5],[start[0],level,-47.5]];}
  else if(p.location==='pack'){const z=start[2]+3;points=[start,[start[0],start[1],z],[start[0],level,z]];}
- else points=[start,[start[0],level,start[2]]];
+ else points=[start,[start[0],Math.max(level,start[1]+2),start[2]]];
  return{path:mimicCableCurve(points,2),last:new Vector3(...points.at(-1)!),port:p};
 }
 export function lineHarnessAuthoredPath(index:number,fit:readonly[number,number],height:number){const wire=lineHarnessWires[index],profile=lineHarnessProfiles[index];if(!wire||!profile)throw new RangeError('Unknown harness wire.');const a=leadOut(wire.nodes[0],fit[0],profile.level),b=leadOut(wire.nodes[1],fit[1],profile.level),p=new CurvePath<Vector3>();p.add(a.path);p.add(new Arch(a.last,b.last,height,profile.side));p.add(new Reverse(b.path));const tangent=p.getTangent.bind(p);p.getTangent=(t:number,out=new Vector3())=>t<=0?out.set(...a.port.axis):t>=1?out.set(...b.port.axis).negate():tangent(t,out);return p;}

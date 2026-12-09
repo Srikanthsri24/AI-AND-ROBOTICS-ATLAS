@@ -1,0 +1,7 @@
+Lowered wire clearance 0 0 {"scope":"Five lowered front-circuit jackets against all retained hardware/ends and all other jackets, seated only; trial routing, not a release proof.","wires":23,"hardwareMeshes":2029,"candidatePairs":574,"hits":[]}
+Lowered wire clearance 0 6 {"scope":"Five lowered front-circuit jackets against all retained hardware/ends and all other jackets, seated only; trial routing, not a release proof.","wires":23,"hardwareMeshes":2029,"candidatePairs":574,"hits":[]}
+Lowered wire clearance 0 12 {"scope":"Five lowered front-circuit jackets against all retained hardware/ends and all other jackets, seated only; trial routing, not a release proof.","wires":23,"hardwareMeshes":2029,"candidatePairs":577,"hits":[]}
+Lowered wire clearance 16 0 {"scope":"Five lowered front-circuit jackets against all retained hardware/ends and all other jackets, seated only; trial routing, not a release proof.","wires":23,"hardwareMeshes":2029,"candidatePairs":574,"hits":[]}
+Lowered wire clearance 16 6 {"scope":"Five lowered front-circuit jackets against all retained hardware/ends and all other jackets, seated only; trial routing, not a release proof.","wires":23,"hardwareMeshes":2029,"candidatePairs":574,"hits":[]}
+Lowered wire clearance 16 12 {"scope":"Five lowered front-circuit jackets against all retained hardware/ends and all other jackets, seated only; trial routing, not a release proof.","wires":23,"hardwareMeshes":2029,"candidatePairs":577,"hits":[]}
+Line lowered harness browser closed

@@ -1,13 +1,13 @@
 {
-  "description": "Authored jacket routes; continuous upper-arch and sampled independent endpoint checks only. Full installed-hardware clearance remains a release gate.",
+  "description": "Authored jacket routes. Five lower front routes have seated and sampled grouped fitting checks; full independent/continuous fitting and driving clearance remain release gates. See scoped QA reports.",
   "profiles": [
     {
-      "level": 85,
+      "level": 65,
       "height": 12,
       "side": 8
     },
     {
-      "level": 85,
+      "level": 65,
       "height": 8,
       "side": 15
     },
@@ -22,17 +22,17 @@
       "side": -50
     },
     {
-      "level": 85,
+      "level": 65,
       "height": 8,
       "side": -8
     },
     {
-      "level": 85,
+      "level": 65,
       "height": 20.75,
       "side": -8
     },
     {
-      "level": 85,
+      "level": 65,
       "height": 8,
       "side": -15
     },

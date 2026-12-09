@@ -1,0 +1,60 @@
+{
+  "scope": "Authored seated centreline peak Y and prepared jacket length, mm; not a clearance proof.",
+  "rows": [
+    {
+      "wire": "logic-feed",
+      "before": {
+        "length": 95,
+        "peak": 95.4375705935446
+      },
+      "after": {
+        "length": 55,
+        "peak": 75.43761122655387
+      }
+    },
+    {
+      "wire": "sensor-vcc",
+      "before": {
+        "length": 150,
+        "peak": 95.99095260816537
+      },
+      "after": {
+        "length": 110,
+        "peak": 75.99100191346442
+      }
+    },
+    {
+      "wire": "left-reading",
+      "before": {
+        "length": 145,
+        "peak": 94.7651238016429
+      },
+      "after": {
+        "length": 105,
+        "peak": 74.76515186058761
+      }
+    },
+    {
+      "wire": "centre-reading",
+      "before": {
+        "length": 155,
+        "peak": 102.42865601008663
+      },
+      "after": {
+        "length": 115,
+        "peak": 82.42872713133694
+      }
+    },
+    {
+      "wire": "right-reading",
+      "before": {
+        "length": 145,
+        "peak": 91.93557747320722
+      },
+      "after": {
+        "length": 105,
+        "peak": 71.9355974016644
+      }
+    }
+  ]
+}
