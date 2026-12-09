@@ -34,6 +34,10 @@ Final TypeScript and42 focused BLE, ESP32-car and line-harness regression tests 
 
 `ble-pad-runtime.ts` connects observed circuit edges to the sketch loop and a clearly simulated host output. Four tests verify qualification, immediate release/reset on power or program loss, neutral/release guard after reconnection, host-loss release and missing-tie rejection. Supply/program/link observations are caller inputs: they are not yet backed by a visible USB assembly or upload interface. This module is not mounted in the private preview yet.
 
+## Micro-B fitting foundation
+
+The wired private preview now includes a source-frame Micro-B plug with separately described hollow shield, moulded grip, ribbed strain relief and five actual contact fingers. A millimetre withdrawal control moves the retained solids along the socket axis. Named existing socket contact groups expose the same source-board metals without changing their geometry. A native browser run verifies all five plug/socket metals engaged at the seated pose and disengaged at12mm, retained plug geometry and no page errors, followed by explicit browser closure and exit0. Evidence: `evidence/ble-pad-micro.json`. This is contact-overlap evidence, not pointer coverage, continuous clearance, shell/tongue fit certification, source power, cable continuity or USB protocol. The insulated contact carrier, cable and computer-end/source assembly remain unfinished; hidden fingers also require an explicit inspection view before full label verification.
+
 ## Remaining work
 
 Add the Micro-B supply/upload path, observed powered input admission, mechanical and wiring assembly animations, appropriate connection callouts, a clearly identified simulated host/game and reset/reconnect behavior. Align the published five-stage guide, kit/BOM, component imagery and selected3Dviews with this exact kit before sixth-stage release.

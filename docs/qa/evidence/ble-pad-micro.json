@@ -1,0 +1,52 @@
+{
+  "scope": "Private Micro-B fitting only: all five actual metals engaged at seated pose and disengaged at12mm withdrawal; retained meshes. No cable, source admission, upload, protocol, continuous clearance or pointer coverage claimed.",
+  "fitted": [
+    {
+      "key": "vbus",
+      "engaged": true,
+      "overlap": [
+        0.24999999441206455,
+        0.10025000115856741,
+        3.999999910593033
+      ]
+    },
+    {
+      "key": "d-minus",
+      "engaged": true,
+      "overlap": [
+        0.24999999441206455,
+        0.10025000115856741,
+        3.999999910593033
+      ]
+    },
+    {
+      "key": "d-plus",
+      "engaged": true,
+      "overlap": [
+        0.24999999441206455,
+        0.10025000115856741,
+        3.999999910593033
+      ]
+    },
+    {
+      "key": "id",
+      "engaged": true,
+      "overlap": [
+        0.24999999441206455,
+        0.10025000115856741,
+        3.999999910593033
+      ]
+    },
+    {
+      "key": "gnd",
+      "engaged": true,
+      "overlap": [
+        0.24999999441206455,
+        0.10025000115856741,
+        3.999999910593033
+      ]
+    }
+  ],
+  "retained": true,
+  "errors": []
+}
