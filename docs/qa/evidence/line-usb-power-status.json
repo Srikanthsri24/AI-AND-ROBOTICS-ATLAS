@@ -1,0 +1,14 @@
+{
+  "exitCode": 0,
+  "browserClosed": true,
+  "widths": [
+    1300,
+    390
+  ],
+  "transitionsPerWidth": 15,
+  "observationModulesSha256": {
+    "src/modules/line-usb-contact.ts": "0a7956f58b9ecc2809bade4bbf5a1c541825484aa337806cdd5d951c5f32dd3f",
+    "src/modules/LineUsbPowerMonitor.tsx": "c23ecab47e69c33e15a9251ba612e496f076516ca68b465ed0fd786f1ed48d23"
+  },
+  "scope": "Power sequence preceded the subsequent DOM-only part-selector correction. No power-observation or source-control behaviour changed in that correction."
+}

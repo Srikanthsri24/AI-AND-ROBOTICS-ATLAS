@@ -1,0 +1,2268 @@
+[
+  {
+    "width": 1300,
+    "scope": "Actual retained USB geometry admission and rendered Uno ON indicator; no sketch, motor power, calibration or driving is claimed.",
+    "states": [
+      {
+        "label": "initial disconnected",
+        "contacts": [
+          {
+            "end": "a",
+            "pin": 1,
+            "key": "vbus",
+            "engaged": false,
+            "axialOverlap": 0,
+            "reason": "Actual metal lacks sufficient aligned engagement."
+          },
+          {
+            "end": "a",
+            "pin": 2,
+            "key": "d-minus",
+            "engaged": false,
+            "axialOverlap": 0,
+            "reason": "Actual metal lacks sufficient aligned engagement."
+          },
+          {
+            "end": "a",
+            "pin": 3,
+            "key": "d-plus",
+            "engaged": false,
+            "axialOverlap": 0,
+            "reason": "Actual metal lacks sufficient aligned engagement."
+          },
+          {
+            "end": "a",
+            "pin": 4,
+            "key": "gnd",
+            "engaged": false,
+            "axialOverlap": 0,
+            "reason": "Actual metal lacks sufficient aligned engagement."
+          },
+          {
+            "end": "b",
+            "pin": 1,
+            "key": "vbus",
+            "engaged": false,
+            "axialOverlap": 0,
+            "reason": "Actual metal lacks sufficient aligned engagement."
+          },
+          {
+            "end": "b",
+            "pin": 2,
+            "key": "d-minus",
+            "engaged": false,
+            "axialOverlap": 0,
+            "reason": "Actual metal lacks sufficient aligned engagement."
+          },
+          {
+            "end": "b",
+            "pin": 3,
+            "key": "d-plus",
+            "engaged": false,
+            "axialOverlap": 0,
+            "reason": "Actual metal lacks sufficient aligned engagement."
+          },
+          {
+            "end": "b",
+            "pin": 4,
+            "key": "gnd",
+            "engaged": false,
+            "axialOverlap": 0,
+            "reason": "Actual metal lacks sufficient aligned engagement."
+          }
+        ],
+        "cableIntact": true,
+        "powerPath": false,
+        "dataPath": false,
+        "powered": false,
+        "reason": "Fit both plugs: 5 V and ground must meet at both ends.",
+        "indicator": 0
+      },
+      {
+        "label": "bank enabled but both plugs out",
+        "contacts": [
+          {
+            "end": "a",
+            "pin": 1,
+            "key": "vbus",
+            "engaged": false,
+            "axialOverlap": 0,
+            "reason": "Actual metal lacks sufficient aligned engagement."
+          },
+          {
+            "end": "a",
+            "pin": 2,
+            "key": "d-minus",
+            "engaged": false,
+            "axialOverlap": 0,
+            "reason": "Actual metal lacks sufficient aligned engagement."
+          },
+          {
+            "end": "a",
+            "pin": 3,
+            "key": "d-plus",
+            "engaged": false,
+            "axialOverlap": 0,
+            "reason": "Actual metal lacks sufficient aligned engagement."
+          },
+          {
+            "end": "a",
+            "pin": 4,
+            "key": "gnd",
+            "engaged": false,
+            "axialOverlap": 0,
+            "reason": "Actual metal lacks sufficient aligned engagement."
+          },
+          {
+            "end": "b",
+            "pin": 1,
+            "key": "vbus",
+            "engaged": false,
+            "axialOverlap": 0,
+            "reason": "Actual metal lacks sufficient aligned engagement."
+          },
+          {
+            "end": "b",
+            "pin": 2,
+            "key": "d-minus",
+            "engaged": false,
+            "axialOverlap": 0,
+            "reason": "Actual metal lacks sufficient aligned engagement."
+          },
+          {
+            "end": "b",
+            "pin": 3,
+            "key": "d-plus",
+            "engaged": false,
+            "axialOverlap": 0,
+            "reason": "Actual metal lacks sufficient aligned engagement."
+          },
+          {
+            "end": "b",
+            "pin": 4,
+            "key": "gnd",
+            "engaged": false,
+            "axialOverlap": 0,
+            "reason": "Actual metal lacks sufficient aligned engagement."
+          }
+        ],
+        "cableIntact": true,
+        "powerPath": false,
+        "dataPath": false,
+        "powered": false,
+        "reason": "Fit both plugs: 5 V and ground must meet at both ends.",
+        "indicator": 0
+      },
+      {
+        "label": "bank end only",
+        "contacts": [
+          {
+            "end": "a",
+            "pin": 1,
+            "key": "vbus",
+            "engaged": true,
+            "axialOverlap": 4.5,
+            "reason": "Actual plug and socket metals meet."
+          },
+          {
+            "end": "a",
+            "pin": 2,
+            "key": "d-minus",
+            "engaged": true,
+            "axialOverlap": 4.5,
+            "reason": "Actual plug and socket metals meet."
+          },
+          {
+            "end": "a",
+            "pin": 3,
+            "key": "d-plus",
+            "engaged": true,
+            "axialOverlap": 4.5,
+            "reason": "Actual plug and socket metals meet."
+          },
+          {
+            "end": "a",
+            "pin": 4,
+            "key": "gnd",
+            "engaged": true,
+            "axialOverlap": 4.5,
+            "reason": "Actual plug and socket metals meet."
+          },
+          {
+            "end": "b",
+            "pin": 1,
+            "key": "vbus",
+            "engaged": false,
+            "axialOverlap": 0,
+            "reason": "Actual metal lacks sufficient aligned engagement."
+          },
+          {
+            "end": "b",
+            "pin": 2,
+            "key": "d-minus",
+            "engaged": false,
+            "axialOverlap": 0,
+            "reason": "Actual metal lacks sufficient aligned engagement."
+          },
+          {
+            "end": "b",
+            "pin": 3,
+            "key": "d-plus",
+            "engaged": false,
+            "axialOverlap": 0,
+            "reason": "Actual metal lacks sufficient aligned engagement."
+          },
+          {
+            "end": "b",
+            "pin": 4,
+            "key": "gnd",
+            "engaged": false,
+            "axialOverlap": 0,
+            "reason": "Actual metal lacks sufficient aligned engagement."
+          }
+        ],
+        "cableIntact": true,
+        "powerPath": false,
+        "dataPath": false,
+        "powered": false,
+        "reason": "Fit both plugs: 5 V and ground must meet at both ends.",
+        "indicator": 0
+      },
+      {
+        "label": "both plugs seated",
+        "contacts": [
+          {
+            "end": "a",
+            "pin": 1,
+            "key": "vbus",
+            "engaged": true,
+            "axialOverlap": 4.5,
+            "reason": "Actual plug and socket metals meet."
+          },
+          {
+            "end": "a",
+            "pin": 2,
+            "key": "d-minus",
+            "engaged": true,
+            "axialOverlap": 4.5,
+            "reason": "Actual plug and socket metals meet."
+          },
+          {
+            "end": "a",
+            "pin": 3,
+            "key": "d-plus",
+            "engaged": true,
+            "axialOverlap": 4.5,
+            "reason": "Actual plug and socket metals meet."
+          },
+          {
+            "end": "a",
+            "pin": 4,
+            "key": "gnd",
+            "engaged": true,
+            "axialOverlap": 4.5,
+            "reason": "Actual plug and socket metals meet."
+          },
+          {
+            "end": "b",
+            "pin": 1,
+            "key": "vbus",
+            "engaged": true,
+            "axialOverlap": 2.799999952316284,
+            "reason": "Actual plug and socket metals meet."
+          },
+          {
+            "end": "b",
+            "pin": 2,
+            "key": "d-minus",
+            "engaged": true,
+            "axialOverlap": 2.799999952316284,
+            "reason": "Actual plug and socket metals meet."
+          },
+          {
+            "end": "b",
+            "pin": 3,
+            "key": "d-plus",
+            "engaged": true,
+            "axialOverlap": 2.799999952316284,
+            "reason": "Actual plug and socket metals meet."
+          },
+          {
+            "end": "b",
+            "pin": 4,
+            "key": "gnd",
+            "engaged": true,
+            "axialOverlap": 2.799999952316284,
+            "reason": "Actual plug and socket metals meet."
+          }
+        ],
+        "cableIntact": true,
+        "powerPath": true,
+        "dataPath": true,
+        "powered": true,
+        "reason": "Bank 5 V reaches the Uno through the actual USB contacts.",
+        "indicator": 1.3
+      },
+      {
+        "label": "hidden actual ground metal",
+        "contacts": [
+          {
+            "end": "a",
+            "pin": 1,
+            "key": "vbus",
+            "engaged": true,
+            "axialOverlap": 4.5,
+            "reason": "Actual plug and socket metals meet."
+          },
+          {
+            "end": "a",
+            "pin": 2,
+            "key": "d-minus",
+            "engaged": true,
+            "axialOverlap": 4.5,
+            "reason": "Actual plug and socket metals meet."
+          },
+          {
+            "end": "a",
+            "pin": 3,
+            "key": "d-plus",
+            "engaged": true,
+            "axialOverlap": 4.5,
+            "reason": "Actual plug and socket metals meet."
+          },
+          {
+            "end": "a",
+            "pin": 4,
+            "key": "gnd",
+            "engaged": true,
+            "axialOverlap": 4.5,
+            "reason": "Actual plug and socket metals meet."
+          },
+          {
+            "end": "b",
+            "pin": 1,
+            "key": "vbus",
+            "engaged": true,
+            "axialOverlap": 2.799999952316284,
+            "reason": "Actual plug and socket metals meet."
+          },
+          {
+            "end": "b",
+            "pin": 2,
+            "key": "d-minus",
+            "engaged": true,
+            "axialOverlap": 2.799999952316284,
+            "reason": "Actual plug and socket metals meet."
+          },
+          {
+            "end": "b",
+            "pin": 3,
+            "key": "d-plus",
+            "engaged": true,
+            "axialOverlap": 2.799999952316284,
+            "reason": "Actual plug and socket metals meet."
+          },
+          {
+            "end": "b",
+            "pin": 4,
+            "key": "gnd",
+            "engaged": false,
+            "axialOverlap": 0,
+            "reason": "Actual contact metal is absent, hidden or clipped."
+          }
+        ],
+        "cableIntact": true,
+        "powerPath": false,
+        "dataPath": true,
+        "powered": false,
+        "reason": "Fit both plugs: 5 V and ground must meet at both ends.",
+        "indicator": 0
+      },
+      {
+        "label": "ground restored",
+        "contacts": [
+          {
+            "end": "a",
+            "pin": 1,
+            "key": "vbus",
+            "engaged": true,
+            "axialOverlap": 4.5,
+            "reason": "Actual plug and socket metals meet."
+          },
+          {
+            "end": "a",
+            "pin": 2,
+            "key": "d-minus",
+            "engaged": true,
+            "axialOverlap": 4.5,
+            "reason": "Actual plug and socket metals meet."
+          },
+          {
+            "end": "a",
+            "pin": 3,
+            "key": "d-plus",
+            "engaged": true,
+            "axialOverlap": 4.5,
+            "reason": "Actual plug and socket metals meet."
+          },
+          {
+            "end": "a",
+            "pin": 4,
+            "key": "gnd",
+            "engaged": true,
+            "axialOverlap": 4.5,
+            "reason": "Actual plug and socket metals meet."
+          },
+          {
+            "end": "b",
+            "pin": 1,
+            "key": "vbus",
+            "engaged": true,
+            "axialOverlap": 2.799999952316284,
+            "reason": "Actual plug and socket metals meet."
+          },
+          {
+            "end": "b",
+            "pin": 2,
+            "key": "d-minus",
+            "engaged": true,
+            "axialOverlap": 2.799999952316284,
+            "reason": "Actual plug and socket metals meet."
+          },
+          {
+            "end": "b",
+            "pin": 3,
+            "key": "d-plus",
+            "engaged": true,
+            "axialOverlap": 2.799999952316284,
+            "reason": "Actual plug and socket metals meet."
+          },
+          {
+            "end": "b",
+            "pin": 4,
+            "key": "gnd",
+            "engaged": true,
+            "axialOverlap": 2.799999952316284,
+            "reason": "Actual plug and socket metals meet."
+          }
+        ],
+        "cableIntact": true,
+        "powerPath": true,
+        "dataPath": true,
+        "powered": true,
+        "reason": "Bank 5 V reaches the Uno through the actual USB contacts.",
+        "indicator": 1.3
+      },
+      {
+        "label": "data conductor open, power intact",
+        "contacts": [
+          {
+            "end": "a",
+            "pin": 1,
+            "key": "vbus",
+            "engaged": true,
+            "axialOverlap": 4.5,
+            "reason": "Actual plug and socket metals meet."
+          },
+          {
+            "end": "a",
+            "pin": 2,
+            "key": "d-minus",
+            "engaged": true,
+            "axialOverlap": 4.5,
+            "reason": "Actual plug and socket metals meet."
+          },
+          {
+            "end": "a",
+            "pin": 3,
+            "key": "d-plus",
+            "engaged": true,
+            "axialOverlap": 4.5,
+            "reason": "Actual plug and socket metals meet."
+          },
+          {
+            "end": "a",
+            "pin": 4,
+            "key": "gnd",
+            "engaged": true,
+            "axialOverlap": 4.5,
+            "reason": "Actual plug and socket metals meet."
+          },
+          {
+            "end": "b",
+            "pin": 1,
+            "key": "vbus",
+            "engaged": true,
+            "axialOverlap": 2.799999952316284,
+            "reason": "Actual plug and socket metals meet."
+          },
+          {
+            "end": "b",
+            "pin": 2,
+            "key": "d-minus",
+            "engaged": false,
+            "axialOverlap": 0,
+            "reason": "Actual contact metal is absent, hidden or clipped."
+          },
+          {
+            "end": "b",
+            "pin": 3,
+            "key": "d-plus",
+            "engaged": true,
+            "axialOverlap": 2.799999952316284,
+            "reason": "Actual plug and socket metals meet."
+          },
+          {
+            "end": "b",
+            "pin": 4,
+            "key": "gnd",
+            "engaged": true,
+            "axialOverlap": 2.799999952316284,
+            "reason": "Actual plug and socket metals meet."
+          }
+        ],
+        "cableIntact": true,
+        "powerPath": true,
+        "dataPath": false,
+        "powered": true,
+        "reason": "Bank 5 V reaches the Uno through the actual USB contacts.",
+        "indicator": 1.3
+      },
+      {
+        "label": "data restored",
+        "contacts": [
+          {
+            "end": "a",
+            "pin": 1,
+            "key": "vbus",
+            "engaged": true,
+            "axialOverlap": 4.5,
+            "reason": "Actual plug and socket metals meet."
+          },
+          {
+            "end": "a",
+            "pin": 2,
+            "key": "d-minus",
+            "engaged": true,
+            "axialOverlap": 4.5,
+            "reason": "Actual plug and socket metals meet."
+          },
+          {
+            "end": "a",
+            "pin": 3,
+            "key": "d-plus",
+            "engaged": true,
+            "axialOverlap": 4.5,
+            "reason": "Actual plug and socket metals meet."
+          },
+          {
+            "end": "a",
+            "pin": 4,
+            "key": "gnd",
+            "engaged": true,
+            "axialOverlap": 4.5,
+            "reason": "Actual plug and socket metals meet."
+          },
+          {
+            "end": "b",
+            "pin": 1,
+            "key": "vbus",
+            "engaged": true,
+            "axialOverlap": 2.799999952316284,
+            "reason": "Actual plug and socket metals meet."
+          },
+          {
+            "end": "b",
+            "pin": 2,
+            "key": "d-minus",
+            "engaged": true,
+            "axialOverlap": 2.799999952316284,
+            "reason": "Actual plug and socket metals meet."
+          },
+          {
+            "end": "b",
+            "pin": 3,
+            "key": "d-plus",
+            "engaged": true,
+            "axialOverlap": 2.799999952316284,
+            "reason": "Actual plug and socket metals meet."
+          },
+          {
+            "end": "b",
+            "pin": 4,
+            "key": "gnd",
+            "engaged": true,
+            "axialOverlap": 2.799999952316284,
+            "reason": "Actual plug and socket metals meet."
+          }
+        ],
+        "cableIntact": true,
+        "powerPath": true,
+        "dataPath": true,
+        "powered": true,
+        "reason": "Bank 5 V reaches the Uno through the actual USB contacts.",
+        "indicator": 1.3
+      },
+      {
+        "label": "bank VBUS pad displaced",
+        "contacts": [
+          {
+            "end": "a",
+            "pin": 1,
+            "key": "vbus",
+            "engaged": false,
+            "axialOverlap": 0,
+            "reason": "Actual metal lacks sufficient aligned engagement."
+          },
+          {
+            "end": "a",
+            "pin": 2,
+            "key": "d-minus",
+            "engaged": true,
+            "axialOverlap": 4.5,
+            "reason": "Actual plug and socket metals meet."
+          },
+          {
+            "end": "a",
+            "pin": 3,
+            "key": "d-plus",
+            "engaged": true,
+            "axialOverlap": 4.5,
+            "reason": "Actual plug and socket metals meet."
+          },
+          {
+            "end": "a",
+            "pin": 4,
+            "key": "gnd",
+            "engaged": true,
+            "axialOverlap": 4.5,
+            "reason": "Actual plug and socket metals meet."
+          },
+          {
+            "end": "b",
+            "pin": 1,
+            "key": "vbus",
+            "engaged": true,
+            "axialOverlap": 2.799999952316284,
+            "reason": "Actual plug and socket metals meet."
+          },
+          {
+            "end": "b",
+            "pin": 2,
+            "key": "d-minus",
+            "engaged": true,
+            "axialOverlap": 2.799999952316284,
+            "reason": "Actual plug and socket metals meet."
+          },
+          {
+            "end": "b",
+            "pin": 3,
+            "key": "d-plus",
+            "engaged": true,
+            "axialOverlap": 2.799999952316284,
+            "reason": "Actual plug and socket metals meet."
+          },
+          {
+            "end": "b",
+            "pin": 4,
+            "key": "gnd",
+            "engaged": true,
+            "axialOverlap": 2.799999952316284,
+            "reason": "Actual plug and socket metals meet."
+          }
+        ],
+        "cableIntact": true,
+        "powerPath": false,
+        "dataPath": true,
+        "powered": false,
+        "reason": "Fit both plugs: 5 V and ground must meet at both ends.",
+        "indicator": 0
+      },
+      {
+        "label": "bank VBUS pad restored",
+        "contacts": [
+          {
+            "end": "a",
+            "pin": 1,
+            "key": "vbus",
+            "engaged": true,
+            "axialOverlap": 4.5,
+            "reason": "Actual plug and socket metals meet."
+          },
+          {
+            "end": "a",
+            "pin": 2,
+            "key": "d-minus",
+            "engaged": true,
+            "axialOverlap": 4.5,
+            "reason": "Actual plug and socket metals meet."
+          },
+          {
+            "end": "a",
+            "pin": 3,
+            "key": "d-plus",
+            "engaged": true,
+            "axialOverlap": 4.5,
+            "reason": "Actual plug and socket metals meet."
+          },
+          {
+            "end": "a",
+            "pin": 4,
+            "key": "gnd",
+            "engaged": true,
+            "axialOverlap": 4.5,
+            "reason": "Actual plug and socket metals meet."
+          },
+          {
+            "end": "b",
+            "pin": 1,
+            "key": "vbus",
+            "engaged": true,
+            "axialOverlap": 2.799999952316284,
+            "reason": "Actual plug and socket metals meet."
+          },
+          {
+            "end": "b",
+            "pin": 2,
+            "key": "d-minus",
+            "engaged": true,
+            "axialOverlap": 2.799999952316284,
+            "reason": "Actual plug and socket metals meet."
+          },
+          {
+            "end": "b",
+            "pin": 3,
+            "key": "d-plus",
+            "engaged": true,
+            "axialOverlap": 2.799999952316284,
+            "reason": "Actual plug and socket metals meet."
+          },
+          {
+            "end": "b",
+            "pin": 4,
+            "key": "gnd",
+            "engaged": true,
+            "axialOverlap": 2.799999952316284,
+            "reason": "Actual plug and socket metals meet."
+          }
+        ],
+        "cableIntact": true,
+        "powerPath": true,
+        "dataPath": true,
+        "powered": true,
+        "reason": "Bank 5 V reaches the Uno through the actual USB contacts.",
+        "indicator": 1.3
+      },
+      {
+        "label": "actual cable clipped",
+        "contacts": [
+          {
+            "end": "a",
+            "pin": 1,
+            "key": "vbus",
+            "engaged": true,
+            "axialOverlap": 4.5,
+            "reason": "Actual plug and socket metals meet."
+          },
+          {
+            "end": "a",
+            "pin": 2,
+            "key": "d-minus",
+            "engaged": true,
+            "axialOverlap": 4.5,
+            "reason": "Actual plug and socket metals meet."
+          },
+          {
+            "end": "a",
+            "pin": 3,
+            "key": "d-plus",
+            "engaged": true,
+            "axialOverlap": 4.5,
+            "reason": "Actual plug and socket metals meet."
+          },
+          {
+            "end": "a",
+            "pin": 4,
+            "key": "gnd",
+            "engaged": true,
+            "axialOverlap": 4.5,
+            "reason": "Actual plug and socket metals meet."
+          },
+          {
+            "end": "b",
+            "pin": 1,
+            "key": "vbus",
+            "engaged": true,
+            "axialOverlap": 2.799999952316284,
+            "reason": "Actual plug and socket metals meet."
+          },
+          {
+            "end": "b",
+            "pin": 2,
+            "key": "d-minus",
+            "engaged": true,
+            "axialOverlap": 2.799999952316284,
+            "reason": "Actual plug and socket metals meet."
+          },
+          {
+            "end": "b",
+            "pin": 3,
+            "key": "d-plus",
+            "engaged": true,
+            "axialOverlap": 2.799999952316284,
+            "reason": "Actual plug and socket metals meet."
+          },
+          {
+            "end": "b",
+            "pin": 4,
+            "key": "gnd",
+            "engaged": true,
+            "axialOverlap": 2.799999952316284,
+            "reason": "Actual plug and socket metals meet."
+          }
+        ],
+        "cableIntact": false,
+        "powerPath": false,
+        "dataPath": false,
+        "powered": false,
+        "reason": "The cable does not meet both actual strain-relief exits.",
+        "indicator": 0
+      },
+      {
+        "label": "cable restored",
+        "contacts": [
+          {
+            "end": "a",
+            "pin": 1,
+            "key": "vbus",
+            "engaged": true,
+            "axialOverlap": 4.5,
+            "reason": "Actual plug and socket metals meet."
+          },
+          {
+            "end": "a",
+            "pin": 2,
+            "key": "d-minus",
+            "engaged": true,
+            "axialOverlap": 4.5,
+            "reason": "Actual plug and socket metals meet."
+          },
+          {
+            "end": "a",
+            "pin": 3,
+            "key": "d-plus",
+            "engaged": true,
+            "axialOverlap": 4.5,
+            "reason": "Actual plug and socket metals meet."
+          },
+          {
+            "end": "a",
+            "pin": 4,
+            "key": "gnd",
+            "engaged": true,
+            "axialOverlap": 4.5,
+            "reason": "Actual plug and socket metals meet."
+          },
+          {
+            "end": "b",
+            "pin": 1,
+            "key": "vbus",
+            "engaged": true,
+            "axialOverlap": 2.799999952316284,
+            "reason": "Actual plug and socket metals meet."
+          },
+          {
+            "end": "b",
+            "pin": 2,
+            "key": "d-minus",
+            "engaged": true,
+            "axialOverlap": 2.799999952316284,
+            "reason": "Actual plug and socket metals meet."
+          },
+          {
+            "end": "b",
+            "pin": 3,
+            "key": "d-plus",
+            "engaged": true,
+            "axialOverlap": 2.799999952316284,
+            "reason": "Actual plug and socket metals meet."
+          },
+          {
+            "end": "b",
+            "pin": 4,
+            "key": "gnd",
+            "engaged": true,
+            "axialOverlap": 2.799999952316284,
+            "reason": "Actual plug and socket metals meet."
+          }
+        ],
+        "cableIntact": true,
+        "powerPath": true,
+        "dataPath": true,
+        "powered": true,
+        "reason": "Bank 5 V reaches the Uno through the actual USB contacts.",
+        "indicator": 1.3
+      },
+      {
+        "label": "Uno unplugged, bank remains on",
+        "contacts": [
+          {
+            "end": "a",
+            "pin": 1,
+            "key": "vbus",
+            "engaged": true,
+            "axialOverlap": 4.5,
+            "reason": "Actual plug and socket metals meet."
+          },
+          {
+            "end": "a",
+            "pin": 2,
+            "key": "d-minus",
+            "engaged": true,
+            "axialOverlap": 4.5,
+            "reason": "Actual plug and socket metals meet."
+          },
+          {
+            "end": "a",
+            "pin": 3,
+            "key": "d-plus",
+            "engaged": true,
+            "axialOverlap": 4.5,
+            "reason": "Actual plug and socket metals meet."
+          },
+          {
+            "end": "a",
+            "pin": 4,
+            "key": "gnd",
+            "engaged": true,
+            "axialOverlap": 4.5,
+            "reason": "Actual plug and socket metals meet."
+          },
+          {
+            "end": "b",
+            "pin": 1,
+            "key": "vbus",
+            "engaged": false,
+            "axialOverlap": 0,
+            "reason": "Actual metal lacks sufficient aligned engagement."
+          },
+          {
+            "end": "b",
+            "pin": 2,
+            "key": "d-minus",
+            "engaged": false,
+            "axialOverlap": 0,
+            "reason": "Actual metal lacks sufficient aligned engagement."
+          },
+          {
+            "end": "b",
+            "pin": 3,
+            "key": "d-plus",
+            "engaged": false,
+            "axialOverlap": 0,
+            "reason": "Actual metal lacks sufficient aligned engagement."
+          },
+          {
+            "end": "b",
+            "pin": 4,
+            "key": "gnd",
+            "engaged": false,
+            "axialOverlap": 0,
+            "reason": "Actual metal lacks sufficient aligned engagement."
+          }
+        ],
+        "cableIntact": true,
+        "powerPath": false,
+        "dataPath": false,
+        "powered": false,
+        "reason": "Fit both plugs: 5 V and ground must meet at both ends.",
+        "indicator": 0
+      },
+      {
+        "label": "Uno reconnected",
+        "contacts": [
+          {
+            "end": "a",
+            "pin": 1,
+            "key": "vbus",
+            "engaged": true,
+            "axialOverlap": 4.5,
+            "reason": "Actual plug and socket metals meet."
+          },
+          {
+            "end": "a",
+            "pin": 2,
+            "key": "d-minus",
+            "engaged": true,
+            "axialOverlap": 4.5,
+            "reason": "Actual plug and socket metals meet."
+          },
+          {
+            "end": "a",
+            "pin": 3,
+            "key": "d-plus",
+            "engaged": true,
+            "axialOverlap": 4.5,
+            "reason": "Actual plug and socket metals meet."
+          },
+          {
+            "end": "a",
+            "pin": 4,
+            "key": "gnd",
+            "engaged": true,
+            "axialOverlap": 4.5,
+            "reason": "Actual plug and socket metals meet."
+          },
+          {
+            "end": "b",
+            "pin": 1,
+            "key": "vbus",
+            "engaged": true,
+            "axialOverlap": 2.799999952316284,
+            "reason": "Actual plug and socket metals meet."
+          },
+          {
+            "end": "b",
+            "pin": 2,
+            "key": "d-minus",
+            "engaged": true,
+            "axialOverlap": 2.799999952316284,
+            "reason": "Actual plug and socket metals meet."
+          },
+          {
+            "end": "b",
+            "pin": 3,
+            "key": "d-plus",
+            "engaged": true,
+            "axialOverlap": 2.799999952316284,
+            "reason": "Actual plug and socket metals meet."
+          },
+          {
+            "end": "b",
+            "pin": 4,
+            "key": "gnd",
+            "engaged": true,
+            "axialOverlap": 2.799999952316284,
+            "reason": "Actual plug and socket metals meet."
+          }
+        ],
+        "cableIntact": true,
+        "powerPath": true,
+        "dataPath": true,
+        "powered": true,
+        "reason": "Bank 5 V reaches the Uno through the actual USB contacts.",
+        "indicator": 1.3
+      },
+      {
+        "label": "bank disabled with both plugs seated",
+        "contacts": [
+          {
+            "end": "a",
+            "pin": 1,
+            "key": "vbus",
+            "engaged": true,
+            "axialOverlap": 4.5,
+            "reason": "Actual plug and socket metals meet."
+          },
+          {
+            "end": "a",
+            "pin": 2,
+            "key": "d-minus",
+            "engaged": true,
+            "axialOverlap": 4.5,
+            "reason": "Actual plug and socket metals meet."
+          },
+          {
+            "end": "a",
+            "pin": 3,
+            "key": "d-plus",
+            "engaged": true,
+            "axialOverlap": 4.5,
+            "reason": "Actual plug and socket metals meet."
+          },
+          {
+            "end": "a",
+            "pin": 4,
+            "key": "gnd",
+            "engaged": true,
+            "axialOverlap": 4.5,
+            "reason": "Actual plug and socket metals meet."
+          },
+          {
+            "end": "b",
+            "pin": 1,
+            "key": "vbus",
+            "engaged": true,
+            "axialOverlap": 2.799999952316284,
+            "reason": "Actual plug and socket metals meet."
+          },
+          {
+            "end": "b",
+            "pin": 2,
+            "key": "d-minus",
+            "engaged": true,
+            "axialOverlap": 2.799999952316284,
+            "reason": "Actual plug and socket metals meet."
+          },
+          {
+            "end": "b",
+            "pin": 3,
+            "key": "d-plus",
+            "engaged": true,
+            "axialOverlap": 2.799999952316284,
+            "reason": "Actual plug and socket metals meet."
+          },
+          {
+            "end": "b",
+            "pin": 4,
+            "key": "gnd",
+            "engaged": true,
+            "axialOverlap": 2.799999952316284,
+            "reason": "Actual plug and socket metals meet."
+          }
+        ],
+        "cableIntact": true,
+        "powerPath": true,
+        "dataPath": true,
+        "powered": false,
+        "reason": "Both power contacts meet. Enable the bank output to power the Uno.",
+        "indicator": 0
+      }
+    ],
+    "retained": true,
+    "errors": []
+  },
+  {
+    "width": 390,
+    "scope": "Actual retained USB geometry admission and rendered Uno ON indicator; no sketch, motor power, calibration or driving is claimed.",
+    "states": [
+      {
+        "label": "initial disconnected",
+        "contacts": [
+          {
+            "end": "a",
+            "pin": 1,
+            "key": "vbus",
+            "engaged": false,
+            "axialOverlap": 0,
+            "reason": "Actual metal lacks sufficient aligned engagement."
+          },
+          {
+            "end": "a",
+            "pin": 2,
+            "key": "d-minus",
+            "engaged": false,
+            "axialOverlap": 0,
+            "reason": "Actual metal lacks sufficient aligned engagement."
+          },
+          {
+            "end": "a",
+            "pin": 3,
+            "key": "d-plus",
+            "engaged": false,
+            "axialOverlap": 0,
+            "reason": "Actual metal lacks sufficient aligned engagement."
+          },
+          {
+            "end": "a",
+            "pin": 4,
+            "key": "gnd",
+            "engaged": false,
+            "axialOverlap": 0,
+            "reason": "Actual metal lacks sufficient aligned engagement."
+          },
+          {
+            "end": "b",
+            "pin": 1,
+            "key": "vbus",
+            "engaged": false,
+            "axialOverlap": 0,
+            "reason": "Actual metal lacks sufficient aligned engagement."
+          },
+          {
+            "end": "b",
+            "pin": 2,
+            "key": "d-minus",
+            "engaged": false,
+            "axialOverlap": 0,
+            "reason": "Actual metal lacks sufficient aligned engagement."
+          },
+          {
+            "end": "b",
+            "pin": 3,
+            "key": "d-plus",
+            "engaged": false,
+            "axialOverlap": 0,
+            "reason": "Actual metal lacks sufficient aligned engagement."
+          },
+          {
+            "end": "b",
+            "pin": 4,
+            "key": "gnd",
+            "engaged": false,
+            "axialOverlap": 0,
+            "reason": "Actual metal lacks sufficient aligned engagement."
+          }
+        ],
+        "cableIntact": true,
+        "powerPath": false,
+        "dataPath": false,
+        "powered": false,
+        "reason": "Fit both plugs: 5 V and ground must meet at both ends.",
+        "indicator": 0
+      },
+      {
+        "label": "bank enabled but both plugs out",
+        "contacts": [
+          {
+            "end": "a",
+            "pin": 1,
+            "key": "vbus",
+            "engaged": false,
+            "axialOverlap": 0,
+            "reason": "Actual metal lacks sufficient aligned engagement."
+          },
+          {
+            "end": "a",
+            "pin": 2,
+            "key": "d-minus",
+            "engaged": false,
+            "axialOverlap": 0,
+            "reason": "Actual metal lacks sufficient aligned engagement."
+          },
+          {
+            "end": "a",
+            "pin": 3,
+            "key": "d-plus",
+            "engaged": false,
+            "axialOverlap": 0,
+            "reason": "Actual metal lacks sufficient aligned engagement."
+          },
+          {
+            "end": "a",
+            "pin": 4,
+            "key": "gnd",
+            "engaged": false,
+            "axialOverlap": 0,
+            "reason": "Actual metal lacks sufficient aligned engagement."
+          },
+          {
+            "end": "b",
+            "pin": 1,
+            "key": "vbus",
+            "engaged": false,
+            "axialOverlap": 0,
+            "reason": "Actual metal lacks sufficient aligned engagement."
+          },
+          {
+            "end": "b",
+            "pin": 2,
+            "key": "d-minus",
+            "engaged": false,
+            "axialOverlap": 0,
+            "reason": "Actual metal lacks sufficient aligned engagement."
+          },
+          {
+            "end": "b",
+            "pin": 3,
+            "key": "d-plus",
+            "engaged": false,
+            "axialOverlap": 0,
+            "reason": "Actual metal lacks sufficient aligned engagement."
+          },
+          {
+            "end": "b",
+            "pin": 4,
+            "key": "gnd",
+            "engaged": false,
+            "axialOverlap": 0,
+            "reason": "Actual metal lacks sufficient aligned engagement."
+          }
+        ],
+        "cableIntact": true,
+        "powerPath": false,
+        "dataPath": false,
+        "powered": false,
+        "reason": "Fit both plugs: 5 V and ground must meet at both ends.",
+        "indicator": 0
+      },
+      {
+        "label": "bank end only",
+        "contacts": [
+          {
+            "end": "a",
+            "pin": 1,
+            "key": "vbus",
+            "engaged": true,
+            "axialOverlap": 4.5,
+            "reason": "Actual plug and socket metals meet."
+          },
+          {
+            "end": "a",
+            "pin": 2,
+            "key": "d-minus",
+            "engaged": true,
+            "axialOverlap": 4.5,
+            "reason": "Actual plug and socket metals meet."
+          },
+          {
+            "end": "a",
+            "pin": 3,
+            "key": "d-plus",
+            "engaged": true,
+            "axialOverlap": 4.5,
+            "reason": "Actual plug and socket metals meet."
+          },
+          {
+            "end": "a",
+            "pin": 4,
+            "key": "gnd",
+            "engaged": true,
+            "axialOverlap": 4.5,
+            "reason": "Actual plug and socket metals meet."
+          },
+          {
+            "end": "b",
+            "pin": 1,
+            "key": "vbus",
+            "engaged": false,
+            "axialOverlap": 0,
+            "reason": "Actual metal lacks sufficient aligned engagement."
+          },
+          {
+            "end": "b",
+            "pin": 2,
+            "key": "d-minus",
+            "engaged": false,
+            "axialOverlap": 0,
+            "reason": "Actual metal lacks sufficient aligned engagement."
+          },
+          {
+            "end": "b",
+            "pin": 3,
+            "key": "d-plus",
+            "engaged": false,
+            "axialOverlap": 0,
+            "reason": "Actual metal lacks sufficient aligned engagement."
+          },
+          {
+            "end": "b",
+            "pin": 4,
+            "key": "gnd",
+            "engaged": false,
+            "axialOverlap": 0,
+            "reason": "Actual metal lacks sufficient aligned engagement."
+          }
+        ],
+        "cableIntact": true,
+        "powerPath": false,
+        "dataPath": false,
+        "powered": false,
+        "reason": "Fit both plugs: 5 V and ground must meet at both ends.",
+        "indicator": 0
+      },
+      {
+        "label": "both plugs seated",
+        "contacts": [
+          {
+            "end": "a",
+            "pin": 1,
+            "key": "vbus",
+            "engaged": true,
+            "axialOverlap": 4.5,
+            "reason": "Actual plug and socket metals meet."
+          },
+          {
+            "end": "a",
+            "pin": 2,
+            "key": "d-minus",
+            "engaged": true,
+            "axialOverlap": 4.5,
+            "reason": "Actual plug and socket metals meet."
+          },
+          {
+            "end": "a",
+            "pin": 3,
+            "key": "d-plus",
+            "engaged": true,
+            "axialOverlap": 4.5,
+            "reason": "Actual plug and socket metals meet."
+          },
+          {
+            "end": "a",
+            "pin": 4,
+            "key": "gnd",
+            "engaged": true,
+            "axialOverlap": 4.5,
+            "reason": "Actual plug and socket metals meet."
+          },
+          {
+            "end": "b",
+            "pin": 1,
+            "key": "vbus",
+            "engaged": true,
+            "axialOverlap": 2.799999952316284,
+            "reason": "Actual plug and socket metals meet."
+          },
+          {
+            "end": "b",
+            "pin": 2,
+            "key": "d-minus",
+            "engaged": true,
+            "axialOverlap": 2.799999952316284,
+            "reason": "Actual plug and socket metals meet."
+          },
+          {
+            "end": "b",
+            "pin": 3,
+            "key": "d-plus",
+            "engaged": true,
+            "axialOverlap": 2.799999952316284,
+            "reason": "Actual plug and socket metals meet."
+          },
+          {
+            "end": "b",
+            "pin": 4,
+            "key": "gnd",
+            "engaged": true,
+            "axialOverlap": 2.799999952316284,
+            "reason": "Actual plug and socket metals meet."
+          }
+        ],
+        "cableIntact": true,
+        "powerPath": true,
+        "dataPath": true,
+        "powered": true,
+        "reason": "Bank 5 V reaches the Uno through the actual USB contacts.",
+        "indicator": 1.3
+      },
+      {
+        "label": "hidden actual ground metal",
+        "contacts": [
+          {
+            "end": "a",
+            "pin": 1,
+            "key": "vbus",
+            "engaged": true,
+            "axialOverlap": 4.5,
+            "reason": "Actual plug and socket metals meet."
+          },
+          {
+            "end": "a",
+            "pin": 2,
+            "key": "d-minus",
+            "engaged": true,
+            "axialOverlap": 4.5,
+            "reason": "Actual plug and socket metals meet."
+          },
+          {
+            "end": "a",
+            "pin": 3,
+            "key": "d-plus",
+            "engaged": true,
+            "axialOverlap": 4.5,
+            "reason": "Actual plug and socket metals meet."
+          },
+          {
+            "end": "a",
+            "pin": 4,
+            "key": "gnd",
+            "engaged": true,
+            "axialOverlap": 4.5,
+            "reason": "Actual plug and socket metals meet."
+          },
+          {
+            "end": "b",
+            "pin": 1,
+            "key": "vbus",
+            "engaged": true,
+            "axialOverlap": 2.799999952316284,
+            "reason": "Actual plug and socket metals meet."
+          },
+          {
+            "end": "b",
+            "pin": 2,
+            "key": "d-minus",
+            "engaged": true,
+            "axialOverlap": 2.799999952316284,
+            "reason": "Actual plug and socket metals meet."
+          },
+          {
+            "end": "b",
+            "pin": 3,
+            "key": "d-plus",
+            "engaged": true,
+            "axialOverlap": 2.799999952316284,
+            "reason": "Actual plug and socket metals meet."
+          },
+          {
+            "end": "b",
+            "pin": 4,
+            "key": "gnd",
+            "engaged": false,
+            "axialOverlap": 0,
+            "reason": "Actual contact metal is absent, hidden or clipped."
+          }
+        ],
+        "cableIntact": true,
+        "powerPath": false,
+        "dataPath": true,
+        "powered": false,
+        "reason": "Fit both plugs: 5 V and ground must meet at both ends.",
+        "indicator": 0
+      },
+      {
+        "label": "ground restored",
+        "contacts": [
+          {
+            "end": "a",
+            "pin": 1,
+            "key": "vbus",
+            "engaged": true,
+            "axialOverlap": 4.5,
+            "reason": "Actual plug and socket metals meet."
+          },
+          {
+            "end": "a",
+            "pin": 2,
+            "key": "d-minus",
+            "engaged": true,
+            "axialOverlap": 4.5,
+            "reason": "Actual plug and socket metals meet."
+          },
+          {
+            "end": "a",
+            "pin": 3,
+            "key": "d-plus",
+            "engaged": true,
+            "axialOverlap": 4.5,
+            "reason": "Actual plug and socket metals meet."
+          },
+          {
+            "end": "a",
+            "pin": 4,
+            "key": "gnd",
+            "engaged": true,
+            "axialOverlap": 4.5,
+            "reason": "Actual plug and socket metals meet."
+          },
+          {
+            "end": "b",
+            "pin": 1,
+            "key": "vbus",
+            "engaged": true,
+            "axialOverlap": 2.799999952316284,
+            "reason": "Actual plug and socket metals meet."
+          },
+          {
+            "end": "b",
+            "pin": 2,
+            "key": "d-minus",
+            "engaged": true,
+            "axialOverlap": 2.799999952316284,
+            "reason": "Actual plug and socket metals meet."
+          },
+          {
+            "end": "b",
+            "pin": 3,
+            "key": "d-plus",
+            "engaged": true,
+            "axialOverlap": 2.799999952316284,
+            "reason": "Actual plug and socket metals meet."
+          },
+          {
+            "end": "b",
+            "pin": 4,
+            "key": "gnd",
+            "engaged": true,
+            "axialOverlap": 2.799999952316284,
+            "reason": "Actual plug and socket metals meet."
+          }
+        ],
+        "cableIntact": true,
+        "powerPath": true,
+        "dataPath": true,
+        "powered": true,
+        "reason": "Bank 5 V reaches the Uno through the actual USB contacts.",
+        "indicator": 1.3
+      },
+      {
+        "label": "data conductor open, power intact",
+        "contacts": [
+          {
+            "end": "a",
+            "pin": 1,
+            "key": "vbus",
+            "engaged": true,
+            "axialOverlap": 4.5,
+            "reason": "Actual plug and socket metals meet."
+          },
+          {
+            "end": "a",
+            "pin": 2,
+            "key": "d-minus",
+            "engaged": true,
+            "axialOverlap": 4.5,
+            "reason": "Actual plug and socket metals meet."
+          },
+          {
+            "end": "a",
+            "pin": 3,
+            "key": "d-plus",
+            "engaged": true,
+            "axialOverlap": 4.5,
+            "reason": "Actual plug and socket metals meet."
+          },
+          {
+            "end": "a",
+            "pin": 4,
+            "key": "gnd",
+            "engaged": true,
+            "axialOverlap": 4.5,
+            "reason": "Actual plug and socket metals meet."
+          },
+          {
+            "end": "b",
+            "pin": 1,
+            "key": "vbus",
+            "engaged": true,
+            "axialOverlap": 2.799999952316284,
+            "reason": "Actual plug and socket metals meet."
+          },
+          {
+            "end": "b",
+            "pin": 2,
+            "key": "d-minus",
+            "engaged": false,
+            "axialOverlap": 0,
+            "reason": "Actual contact metal is absent, hidden or clipped."
+          },
+          {
+            "end": "b",
+            "pin": 3,
+            "key": "d-plus",
+            "engaged": true,
+            "axialOverlap": 2.799999952316284,
+            "reason": "Actual plug and socket metals meet."
+          },
+          {
+            "end": "b",
+            "pin": 4,
+            "key": "gnd",
+            "engaged": true,
+            "axialOverlap": 2.799999952316284,
+            "reason": "Actual plug and socket metals meet."
+          }
+        ],
+        "cableIntact": true,
+        "powerPath": true,
+        "dataPath": false,
+        "powered": true,
+        "reason": "Bank 5 V reaches the Uno through the actual USB contacts.",
+        "indicator": 1.3
+      },
+      {
+        "label": "data restored",
+        "contacts": [
+          {
+            "end": "a",
+            "pin": 1,
+            "key": "vbus",
+            "engaged": true,
+            "axialOverlap": 4.5,
+            "reason": "Actual plug and socket metals meet."
+          },
+          {
+            "end": "a",
+            "pin": 2,
+            "key": "d-minus",
+            "engaged": true,
+            "axialOverlap": 4.5,
+            "reason": "Actual plug and socket metals meet."
+          },
+          {
+            "end": "a",
+            "pin": 3,
+            "key": "d-plus",
+            "engaged": true,
+            "axialOverlap": 4.5,
+            "reason": "Actual plug and socket metals meet."
+          },
+          {
+            "end": "a",
+            "pin": 4,
+            "key": "gnd",
+            "engaged": true,
+            "axialOverlap": 4.5,
+            "reason": "Actual plug and socket metals meet."
+          },
+          {
+            "end": "b",
+            "pin": 1,
+            "key": "vbus",
+            "engaged": true,
+            "axialOverlap": 2.799999952316284,
+            "reason": "Actual plug and socket metals meet."
+          },
+          {
+            "end": "b",
+            "pin": 2,
+            "key": "d-minus",
+            "engaged": true,
+            "axialOverlap": 2.799999952316284,
+            "reason": "Actual plug and socket metals meet."
+          },
+          {
+            "end": "b",
+            "pin": 3,
+            "key": "d-plus",
+            "engaged": true,
+            "axialOverlap": 2.799999952316284,
+            "reason": "Actual plug and socket metals meet."
+          },
+          {
+            "end": "b",
+            "pin": 4,
+            "key": "gnd",
+            "engaged": true,
+            "axialOverlap": 2.799999952316284,
+            "reason": "Actual plug and socket metals meet."
+          }
+        ],
+        "cableIntact": true,
+        "powerPath": true,
+        "dataPath": true,
+        "powered": true,
+        "reason": "Bank 5 V reaches the Uno through the actual USB contacts.",
+        "indicator": 1.3
+      },
+      {
+        "label": "bank VBUS pad displaced",
+        "contacts": [
+          {
+            "end": "a",
+            "pin": 1,
+            "key": "vbus",
+            "engaged": false,
+            "axialOverlap": 0,
+            "reason": "Actual metal lacks sufficient aligned engagement."
+          },
+          {
+            "end": "a",
+            "pin": 2,
+            "key": "d-minus",
+            "engaged": true,
+            "axialOverlap": 4.5,
+            "reason": "Actual plug and socket metals meet."
+          },
+          {
+            "end": "a",
+            "pin": 3,
+            "key": "d-plus",
+            "engaged": true,
+            "axialOverlap": 4.5,
+            "reason": "Actual plug and socket metals meet."
+          },
+          {
+            "end": "a",
+            "pin": 4,
+            "key": "gnd",
+            "engaged": true,
+            "axialOverlap": 4.5,
+            "reason": "Actual plug and socket metals meet."
+          },
+          {
+            "end": "b",
+            "pin": 1,
+            "key": "vbus",
+            "engaged": true,
+            "axialOverlap": 2.799999952316284,
+            "reason": "Actual plug and socket metals meet."
+          },
+          {
+            "end": "b",
+            "pin": 2,
+            "key": "d-minus",
+            "engaged": true,
+            "axialOverlap": 2.799999952316284,
+            "reason": "Actual plug and socket metals meet."
+          },
+          {
+            "end": "b",
+            "pin": 3,
+            "key": "d-plus",
+            "engaged": true,
+            "axialOverlap": 2.799999952316284,
+            "reason": "Actual plug and socket metals meet."
+          },
+          {
+            "end": "b",
+            "pin": 4,
+            "key": "gnd",
+            "engaged": true,
+            "axialOverlap": 2.799999952316284,
+            "reason": "Actual plug and socket metals meet."
+          }
+        ],
+        "cableIntact": true,
+        "powerPath": false,
+        "dataPath": true,
+        "powered": false,
+        "reason": "Fit both plugs: 5 V and ground must meet at both ends.",
+        "indicator": 0
+      },
+      {
+        "label": "bank VBUS pad restored",
+        "contacts": [
+          {
+            "end": "a",
+            "pin": 1,
+            "key": "vbus",
+            "engaged": true,
+            "axialOverlap": 4.5,
+            "reason": "Actual plug and socket metals meet."
+          },
+          {
+            "end": "a",
+            "pin": 2,
+            "key": "d-minus",
+            "engaged": true,
+            "axialOverlap": 4.5,
+            "reason": "Actual plug and socket metals meet."
+          },
+          {
+            "end": "a",
+            "pin": 3,
+            "key": "d-plus",
+            "engaged": true,
+            "axialOverlap": 4.5,
+            "reason": "Actual plug and socket metals meet."
+          },
+          {
+            "end": "a",
+            "pin": 4,
+            "key": "gnd",
+            "engaged": true,
+            "axialOverlap": 4.5,
+            "reason": "Actual plug and socket metals meet."
+          },
+          {
+            "end": "b",
+            "pin": 1,
+            "key": "vbus",
+            "engaged": true,
+            "axialOverlap": 2.799999952316284,
+            "reason": "Actual plug and socket metals meet."
+          },
+          {
+            "end": "b",
+            "pin": 2,
+            "key": "d-minus",
+            "engaged": true,
+            "axialOverlap": 2.799999952316284,
+            "reason": "Actual plug and socket metals meet."
+          },
+          {
+            "end": "b",
+            "pin": 3,
+            "key": "d-plus",
+            "engaged": true,
+            "axialOverlap": 2.799999952316284,
+            "reason": "Actual plug and socket metals meet."
+          },
+          {
+            "end": "b",
+            "pin": 4,
+            "key": "gnd",
+            "engaged": true,
+            "axialOverlap": 2.799999952316284,
+            "reason": "Actual plug and socket metals meet."
+          }
+        ],
+        "cableIntact": true,
+        "powerPath": true,
+        "dataPath": true,
+        "powered": true,
+        "reason": "Bank 5 V reaches the Uno through the actual USB contacts.",
+        "indicator": 1.3
+      },
+      {
+        "label": "actual cable clipped",
+        "contacts": [
+          {
+            "end": "a",
+            "pin": 1,
+            "key": "vbus",
+            "engaged": true,
+            "axialOverlap": 4.5,
+            "reason": "Actual plug and socket metals meet."
+          },
+          {
+            "end": "a",
+            "pin": 2,
+            "key": "d-minus",
+            "engaged": true,
+            "axialOverlap": 4.5,
+            "reason": "Actual plug and socket metals meet."
+          },
+          {
+            "end": "a",
+            "pin": 3,
+            "key": "d-plus",
+            "engaged": true,
+            "axialOverlap": 4.5,
+            "reason": "Actual plug and socket metals meet."
+          },
+          {
+            "end": "a",
+            "pin": 4,
+            "key": "gnd",
+            "engaged": true,
+            "axialOverlap": 4.5,
+            "reason": "Actual plug and socket metals meet."
+          },
+          {
+            "end": "b",
+            "pin": 1,
+            "key": "vbus",
+            "engaged": true,
+            "axialOverlap": 2.799999952316284,
+            "reason": "Actual plug and socket metals meet."
+          },
+          {
+            "end": "b",
+            "pin": 2,
+            "key": "d-minus",
+            "engaged": true,
+            "axialOverlap": 2.799999952316284,
+            "reason": "Actual plug and socket metals meet."
+          },
+          {
+            "end": "b",
+            "pin": 3,
+            "key": "d-plus",
+            "engaged": true,
+            "axialOverlap": 2.799999952316284,
+            "reason": "Actual plug and socket metals meet."
+          },
+          {
+            "end": "b",
+            "pin": 4,
+            "key": "gnd",
+            "engaged": true,
+            "axialOverlap": 2.799999952316284,
+            "reason": "Actual plug and socket metals meet."
+          }
+        ],
+        "cableIntact": false,
+        "powerPath": false,
+        "dataPath": false,
+        "powered": false,
+        "reason": "The cable does not meet both actual strain-relief exits.",
+        "indicator": 0
+      },
+      {
+        "label": "cable restored",
+        "contacts": [
+          {
+            "end": "a",
+            "pin": 1,
+            "key": "vbus",
+            "engaged": true,
+            "axialOverlap": 4.5,
+            "reason": "Actual plug and socket metals meet."
+          },
+          {
+            "end": "a",
+            "pin": 2,
+            "key": "d-minus",
+            "engaged": true,
+            "axialOverlap": 4.5,
+            "reason": "Actual plug and socket metals meet."
+          },
+          {
+            "end": "a",
+            "pin": 3,
+            "key": "d-plus",
+            "engaged": true,
+            "axialOverlap": 4.5,
+            "reason": "Actual plug and socket metals meet."
+          },
+          {
+            "end": "a",
+            "pin": 4,
+            "key": "gnd",
+            "engaged": true,
+            "axialOverlap": 4.5,
+            "reason": "Actual plug and socket metals meet."
+          },
+          {
+            "end": "b",
+            "pin": 1,
+            "key": "vbus",
+            "engaged": true,
+            "axialOverlap": 2.799999952316284,
+            "reason": "Actual plug and socket metals meet."
+          },
+          {
+            "end": "b",
+            "pin": 2,
+            "key": "d-minus",
+            "engaged": true,
+            "axialOverlap": 2.799999952316284,
+            "reason": "Actual plug and socket metals meet."
+          },
+          {
+            "end": "b",
+            "pin": 3,
+            "key": "d-plus",
+            "engaged": true,
+            "axialOverlap": 2.799999952316284,
+            "reason": "Actual plug and socket metals meet."
+          },
+          {
+            "end": "b",
+            "pin": 4,
+            "key": "gnd",
+            "engaged": true,
+            "axialOverlap": 2.799999952316284,
+            "reason": "Actual plug and socket metals meet."
+          }
+        ],
+        "cableIntact": true,
+        "powerPath": true,
+        "dataPath": true,
+        "powered": true,
+        "reason": "Bank 5 V reaches the Uno through the actual USB contacts.",
+        "indicator": 1.3
+      },
+      {
+        "label": "Uno unplugged, bank remains on",
+        "contacts": [
+          {
+            "end": "a",
+            "pin": 1,
+            "key": "vbus",
+            "engaged": true,
+            "axialOverlap": 4.5,
+            "reason": "Actual plug and socket metals meet."
+          },
+          {
+            "end": "a",
+            "pin": 2,
+            "key": "d-minus",
+            "engaged": true,
+            "axialOverlap": 4.5,
+            "reason": "Actual plug and socket metals meet."
+          },
+          {
+            "end": "a",
+            "pin": 3,
+            "key": "d-plus",
+            "engaged": true,
+            "axialOverlap": 4.5,
+            "reason": "Actual plug and socket metals meet."
+          },
+          {
+            "end": "a",
+            "pin": 4,
+            "key": "gnd",
+            "engaged": true,
+            "axialOverlap": 4.5,
+            "reason": "Actual plug and socket metals meet."
+          },
+          {
+            "end": "b",
+            "pin": 1,
+            "key": "vbus",
+            "engaged": false,
+            "axialOverlap": 0,
+            "reason": "Actual metal lacks sufficient aligned engagement."
+          },
+          {
+            "end": "b",
+            "pin": 2,
+            "key": "d-minus",
+            "engaged": false,
+            "axialOverlap": 0,
+            "reason": "Actual metal lacks sufficient aligned engagement."
+          },
+          {
+            "end": "b",
+            "pin": 3,
+            "key": "d-plus",
+            "engaged": false,
+            "axialOverlap": 0,
+            "reason": "Actual metal lacks sufficient aligned engagement."
+          },
+          {
+            "end": "b",
+            "pin": 4,
+            "key": "gnd",
+            "engaged": false,
+            "axialOverlap": 0,
+            "reason": "Actual metal lacks sufficient aligned engagement."
+          }
+        ],
+        "cableIntact": true,
+        "powerPath": false,
+        "dataPath": false,
+        "powered": false,
+        "reason": "Fit both plugs: 5 V and ground must meet at both ends.",
+        "indicator": 0
+      },
+      {
+        "label": "Uno reconnected",
+        "contacts": [
+          {
+            "end": "a",
+            "pin": 1,
+            "key": "vbus",
+            "engaged": true,
+            "axialOverlap": 4.5,
+            "reason": "Actual plug and socket metals meet."
+          },
+          {
+            "end": "a",
+            "pin": 2,
+            "key": "d-minus",
+            "engaged": true,
+            "axialOverlap": 4.5,
+            "reason": "Actual plug and socket metals meet."
+          },
+          {
+            "end": "a",
+            "pin": 3,
+            "key": "d-plus",
+            "engaged": true,
+            "axialOverlap": 4.5,
+            "reason": "Actual plug and socket metals meet."
+          },
+          {
+            "end": "a",
+            "pin": 4,
+            "key": "gnd",
+            "engaged": true,
+            "axialOverlap": 4.5,
+            "reason": "Actual plug and socket metals meet."
+          },
+          {
+            "end": "b",
+            "pin": 1,
+            "key": "vbus",
+            "engaged": true,
+            "axialOverlap": 2.799999952316284,
+            "reason": "Actual plug and socket metals meet."
+          },
+          {
+            "end": "b",
+            "pin": 2,
+            "key": "d-minus",
+            "engaged": true,
+            "axialOverlap": 2.799999952316284,
+            "reason": "Actual plug and socket metals meet."
+          },
+          {
+            "end": "b",
+            "pin": 3,
+            "key": "d-plus",
+            "engaged": true,
+            "axialOverlap": 2.799999952316284,
+            "reason": "Actual plug and socket metals meet."
+          },
+          {
+            "end": "b",
+            "pin": 4,
+            "key": "gnd",
+            "engaged": true,
+            "axialOverlap": 2.799999952316284,
+            "reason": "Actual plug and socket metals meet."
+          }
+        ],
+        "cableIntact": true,
+        "powerPath": true,
+        "dataPath": true,
+        "powered": true,
+        "reason": "Bank 5 V reaches the Uno through the actual USB contacts.",
+        "indicator": 1.3
+      },
+      {
+        "label": "bank disabled with both plugs seated",
+        "contacts": [
+          {
+            "end": "a",
+            "pin": 1,
+            "key": "vbus",
+            "engaged": true,
+            "axialOverlap": 4.5,
+            "reason": "Actual plug and socket metals meet."
+          },
+          {
+            "end": "a",
+            "pin": 2,
+            "key": "d-minus",
+            "engaged": true,
+            "axialOverlap": 4.5,
+            "reason": "Actual plug and socket metals meet."
+          },
+          {
+            "end": "a",
+            "pin": 3,
+            "key": "d-plus",
+            "engaged": true,
+            "axialOverlap": 4.5,
+            "reason": "Actual plug and socket metals meet."
+          },
+          {
+            "end": "a",
+            "pin": 4,
+            "key": "gnd",
+            "engaged": true,
+            "axialOverlap": 4.5,
+            "reason": "Actual plug and socket metals meet."
+          },
+          {
+            "end": "b",
+            "pin": 1,
+            "key": "vbus",
+            "engaged": true,
+            "axialOverlap": 2.799999952316284,
+            "reason": "Actual plug and socket metals meet."
+          },
+          {
+            "end": "b",
+            "pin": 2,
+            "key": "d-minus",
+            "engaged": true,
+            "axialOverlap": 2.799999952316284,
+            "reason": "Actual plug and socket metals meet."
+          },
+          {
+            "end": "b",
+            "pin": 3,
+            "key": "d-plus",
+            "engaged": true,
+            "axialOverlap": 2.799999952316284,
+            "reason": "Actual plug and socket metals meet."
+          },
+          {
+            "end": "b",
+            "pin": 4,
+            "key": "gnd",
+            "engaged": true,
+            "axialOverlap": 2.799999952316284,
+            "reason": "Actual plug and socket metals meet."
+          }
+        ],
+        "cableIntact": true,
+        "powerPath": true,
+        "dataPath": true,
+        "powered": false,
+        "reason": "Both power contacts meet. Enable the bank output to power the Uno.",
+        "indicator": 0
+      }
+    ],
+    "retained": true,
+    "errors": []
+  }
+]

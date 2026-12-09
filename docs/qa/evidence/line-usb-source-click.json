@@ -1,0 +1,21 @@
+{
+  "scope": "Native pointer click on the actual enabled-source switch with both USB plugs seated, using an inspection camera close-up.",
+  "rows": [
+    {
+      "width": 1300,
+      "clickedOwner": "lf-logic-switch",
+      "label": "Logic-source output button",
+      "anchor": true,
+      "power": true,
+      "errors": []
+    },
+    {
+      "width": 390,
+      "clickedOwner": "lf-logic-switch",
+      "label": "Logic-source output button",
+      "anchor": true,
+      "power": true,
+      "errors": []
+    }
+  ]
+}

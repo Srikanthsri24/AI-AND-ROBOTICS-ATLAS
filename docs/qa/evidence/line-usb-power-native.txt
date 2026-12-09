@@ -1,0 +1,33 @@
+USB transition PASS 1300 initial disconnected
+USB transition PASS 1300 bank enabled but both plugs out
+USB transition PASS 1300 bank end only
+USB transition PASS 1300 both plugs seated
+USB transition PASS 1300 hidden actual ground metal
+USB transition PASS 1300 ground restored
+USB transition PASS 1300 data conductor open, power intact
+USB transition PASS 1300 data restored
+USB transition PASS 1300 bank VBUS pad displaced
+USB transition PASS 1300 bank VBUS pad restored
+USB transition PASS 1300 actual cable clipped
+USB transition PASS 1300 cable restored
+USB transition PASS 1300 Uno unplugged, bank remains on
+USB transition PASS 1300 Uno reconnected
+USB transition PASS 1300 bank disabled with both plugs seated
+USB geometry/source/indicator transitions PASS 1300 15
+USB transition PASS 390 initial disconnected
+USB transition PASS 390 bank enabled but both plugs out
+USB transition PASS 390 bank end only
+USB transition PASS 390 both plugs seated
+USB transition PASS 390 hidden actual ground metal
+USB transition PASS 390 ground restored
+USB transition PASS 390 data conductor open, power intact
+USB transition PASS 390 data restored
+USB transition PASS 390 bank VBUS pad displaced
+USB transition PASS 390 bank VBUS pad restored
+USB transition PASS 390 actual cable clipped
+USB transition PASS 390 cable restored
+USB transition PASS 390 Uno unplugged, bank remains on
+USB transition PASS 390 Uno reconnected
+USB transition PASS 390 bank disabled with both plugs seated
+USB geometry/source/indicator transitions PASS 390 15
+Line USB power browser closed
