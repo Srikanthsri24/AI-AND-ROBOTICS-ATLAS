@@ -1,0 +1,27 @@
+Actual connector click, highlight, surface label and explanation PASS 1300 lf-usb-a-shield
+Actual connector click, highlight, surface label and explanation PASS 1300 lf-usb-a-insert
+Actual connector click, highlight, surface label and explanation PASS 1300 lf-usb-a-vbus
+Actual connector click, highlight, surface label and explanation PASS 1300 lf-usb-a-d-minus
+Actual connector click, highlight, surface label and explanation PASS 1300 lf-usb-a-d-plus
+Actual connector click, highlight, surface label and explanation PASS 1300 lf-usb-a-gnd
+Actual connector click, highlight, surface label and explanation PASS 1300 lf-usb-b-shield
+Actual connector click, highlight, surface label and explanation PASS 1300 lf-usb-b-insert
+Actual connector click, highlight, surface label and explanation PASS 1300 lf-usb-b-vbus
+Actual connector click, highlight, surface label and explanation PASS 1300 lf-usb-b-d-minus
+Actual connector click, highlight, surface label and explanation PASS 1300 lf-usb-b-d-plus
+Actual connector click, highlight, surface label and explanation PASS 1300 lf-usb-b-gnd
+USB internal parts workbench PASS 1300
+Actual connector click, highlight, surface label and explanation PASS 390 lf-usb-a-shield
+Actual connector click, highlight, surface label and explanation PASS 390 lf-usb-a-insert
+Actual connector click, highlight, surface label and explanation PASS 390 lf-usb-a-vbus
+Actual connector click, highlight, surface label and explanation PASS 390 lf-usb-a-d-minus
+Actual connector click, highlight, surface label and explanation PASS 390 lf-usb-a-d-plus
+Actual connector click, highlight, surface label and explanation PASS 390 lf-usb-a-gnd
+Actual connector click, highlight, surface label and explanation PASS 390 lf-usb-b-shield
+Actual connector click, highlight, surface label and explanation PASS 390 lf-usb-b-insert
+Actual connector click, highlight, surface label and explanation PASS 390 lf-usb-b-vbus
+Actual connector click, highlight, surface label and explanation PASS 390 lf-usb-b-d-minus
+Actual connector click, highlight, surface label and explanation PASS 390 lf-usb-b-d-plus
+Actual connector click, highlight, surface label and explanation PASS 390 lf-usb-b-gnd
+USB internal parts workbench PASS 390
+Line USB internal clicks browser closed

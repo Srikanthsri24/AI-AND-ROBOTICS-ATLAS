@@ -1,0 +1,355 @@
+{
+  "scope": "All25 natural power fittings at1300/390: final selected label visible and first actual ray-hit belongs to its part. Does not sample every intermediate animation frame.",
+  "rows": [
+    {
+      "width": 1300,
+      "completed": 1,
+      "selected": "lf-power-mount-left-rear-post",
+      "firstOwner": "lf-power-mount-left-rear-post",
+      "visible": true
+    },
+    {
+      "width": 1300,
+      "completed": 2,
+      "selected": "lf-power-mount-left-front-post",
+      "firstOwner": "lf-power-mount-left-front-post",
+      "visible": true
+    },
+    {
+      "width": 1300,
+      "completed": 3,
+      "selected": "lf-power-mount-right-rear-post",
+      "firstOwner": "lf-power-mount-right-rear-post",
+      "visible": true
+    },
+    {
+      "width": 1300,
+      "completed": 4,
+      "selected": "lf-power-mount-right-front-post",
+      "firstOwner": "lf-power-mount-right-front-post",
+      "visible": true
+    },
+    {
+      "width": 1300,
+      "completed": 5,
+      "selected": "lf-power-mount-left-rear-base-screw",
+      "firstOwner": "lf-power-mount-left-rear-base-screw",
+      "visible": true
+    },
+    {
+      "width": 1300,
+      "completed": 6,
+      "selected": "lf-power-mount-left-front-base-screw",
+      "firstOwner": "lf-power-mount-left-front-base-screw",
+      "visible": true
+    },
+    {
+      "width": 1300,
+      "completed": 7,
+      "selected": "lf-power-mount-right-rear-base-screw",
+      "firstOwner": "lf-power-mount-right-rear-base-screw",
+      "visible": true
+    },
+    {
+      "width": 1300,
+      "completed": 8,
+      "selected": "lf-power-mount-right-front-base-screw",
+      "firstOwner": "lf-power-mount-right-front-base-screw",
+      "visible": true
+    },
+    {
+      "width": 1300,
+      "completed": 9,
+      "selected": "lf-power-shelf",
+      "firstOwner": "lf-power-shelf",
+      "visible": true
+    },
+    {
+      "width": 1300,
+      "completed": 10,
+      "selected": "lf-power-mount-left-rear-top-screw",
+      "firstOwner": "lf-power-mount-left-rear-top-screw",
+      "visible": true
+    },
+    {
+      "width": 1300,
+      "completed": 11,
+      "selected": "lf-power-mount-left-front-top-screw",
+      "firstOwner": "lf-power-mount-left-front-top-screw",
+      "visible": true
+    },
+    {
+      "width": 1300,
+      "completed": 12,
+      "selected": "lf-power-mount-right-rear-top-screw",
+      "firstOwner": "lf-power-mount-right-rear-top-screw",
+      "visible": true
+    },
+    {
+      "width": 1300,
+      "completed": 13,
+      "selected": "lf-power-mount-right-front-top-screw",
+      "firstOwner": "lf-power-mount-right-front-top-screw",
+      "visible": true
+    },
+    {
+      "width": 1300,
+      "completed": 14,
+      "selected": "lf-wheel-battery-mount-0",
+      "firstOwner": "lf-wheel-battery-mount-0",
+      "visible": true
+    },
+    {
+      "width": 1300,
+      "completed": 15,
+      "selected": "lf-wheel-battery-mount-1",
+      "firstOwner": "lf-wheel-battery-mount-1",
+      "visible": true
+    },
+    {
+      "width": 1300,
+      "completed": 16,
+      "selected": "lf-wheel-battery-holder",
+      "firstOwner": "lf-wheel-battery-holder",
+      "visible": true
+    },
+    {
+      "width": 1300,
+      "completed": 17,
+      "selected": "lf-wheel-cell-0",
+      "firstOwner": "lf-wheel-cell-0",
+      "visible": true
+    },
+    {
+      "width": 1300,
+      "completed": 18,
+      "selected": "lf-wheel-cell-1",
+      "firstOwner": "lf-wheel-cell-1",
+      "visible": true
+    },
+    {
+      "width": 1300,
+      "completed": 19,
+      "selected": "lf-wheel-cell-2",
+      "firstOwner": "lf-wheel-cell-2",
+      "visible": true
+    },
+    {
+      "width": 1300,
+      "completed": 20,
+      "selected": "lf-wheel-cell-3",
+      "firstOwner": "lf-wheel-cell-3",
+      "visible": true
+    },
+    {
+      "width": 1300,
+      "completed": 21,
+      "selected": "lf-logic-spacer-0",
+      "firstOwner": "lf-logic-spacer-0",
+      "visible": true
+    },
+    {
+      "width": 1300,
+      "completed": 22,
+      "selected": "lf-logic-spacer-1",
+      "firstOwner": "lf-logic-spacer-1",
+      "visible": true
+    },
+    {
+      "width": 1300,
+      "completed": 23,
+      "selected": "lf-logic-mount-0",
+      "firstOwner": "lf-logic-mount-0",
+      "visible": true
+    },
+    {
+      "width": 1300,
+      "completed": 24,
+      "selected": "lf-logic-mount-1",
+      "firstOwner": "lf-logic-mount-1",
+      "visible": true
+    },
+    {
+      "width": 1300,
+      "completed": 25,
+      "selected": "lf-logic-case",
+      "firstOwner": "lf-logic-case",
+      "visible": true
+    },
+    {
+      "width": 390,
+      "completed": 1,
+      "selected": "lf-power-mount-left-rear-post",
+      "firstOwner": "lf-power-mount-left-rear-post",
+      "visible": true
+    },
+    {
+      "width": 390,
+      "completed": 2,
+      "selected": "lf-power-mount-left-front-post",
+      "firstOwner": "lf-power-mount-left-front-post",
+      "visible": true
+    },
+    {
+      "width": 390,
+      "completed": 3,
+      "selected": "lf-power-mount-right-rear-post",
+      "firstOwner": "lf-power-mount-right-rear-post",
+      "visible": true
+    },
+    {
+      "width": 390,
+      "completed": 4,
+      "selected": "lf-power-mount-right-front-post",
+      "firstOwner": "lf-power-mount-right-front-post",
+      "visible": true
+    },
+    {
+      "width": 390,
+      "completed": 5,
+      "selected": "lf-power-mount-left-rear-base-screw",
+      "firstOwner": "lf-power-mount-left-rear-base-screw",
+      "visible": true
+    },
+    {
+      "width": 390,
+      "completed": 6,
+      "selected": "lf-power-mount-left-front-base-screw",
+      "firstOwner": "lf-power-mount-left-front-base-screw",
+      "visible": true
+    },
+    {
+      "width": 390,
+      "completed": 7,
+      "selected": "lf-power-mount-right-rear-base-screw",
+      "firstOwner": "lf-power-mount-right-rear-base-screw",
+      "visible": true
+    },
+    {
+      "width": 390,
+      "completed": 8,
+      "selected": "lf-power-mount-right-front-base-screw",
+      "firstOwner": "lf-power-mount-right-front-base-screw",
+      "visible": true
+    },
+    {
+      "width": 390,
+      "completed": 9,
+      "selected": "lf-power-shelf",
+      "firstOwner": "lf-power-shelf",
+      "visible": true
+    },
+    {
+      "width": 390,
+      "completed": 10,
+      "selected": "lf-power-mount-left-rear-top-screw",
+      "firstOwner": "lf-power-mount-left-rear-top-screw",
+      "visible": true
+    },
+    {
+      "width": 390,
+      "completed": 11,
+      "selected": "lf-power-mount-left-front-top-screw",
+      "firstOwner": "lf-power-mount-left-front-top-screw",
+      "visible": true
+    },
+    {
+      "width": 390,
+      "completed": 12,
+      "selected": "lf-power-mount-right-rear-top-screw",
+      "firstOwner": "lf-power-mount-right-rear-top-screw",
+      "visible": true
+    },
+    {
+      "width": 390,
+      "completed": 13,
+      "selected": "lf-power-mount-right-front-top-screw",
+      "firstOwner": "lf-power-mount-right-front-top-screw",
+      "visible": true
+    },
+    {
+      "width": 390,
+      "completed": 14,
+      "selected": "lf-wheel-battery-mount-0",
+      "firstOwner": "lf-wheel-battery-mount-0",
+      "visible": true
+    },
+    {
+      "width": 390,
+      "completed": 15,
+      "selected": "lf-wheel-battery-mount-1",
+      "firstOwner": "lf-wheel-battery-mount-1",
+      "visible": true
+    },
+    {
+      "width": 390,
+      "completed": 16,
+      "selected": "lf-wheel-battery-holder",
+      "firstOwner": "lf-wheel-battery-holder",
+      "visible": true
+    },
+    {
+      "width": 390,
+      "completed": 17,
+      "selected": "lf-wheel-cell-0",
+      "firstOwner": "lf-wheel-cell-0",
+      "visible": true
+    },
+    {
+      "width": 390,
+      "completed": 18,
+      "selected": "lf-wheel-cell-1",
+      "firstOwner": "lf-wheel-cell-1",
+      "visible": true
+    },
+    {
+      "width": 390,
+      "completed": 19,
+      "selected": "lf-wheel-cell-2",
+      "firstOwner": "lf-wheel-cell-2",
+      "visible": true
+    },
+    {
+      "width": 390,
+      "completed": 20,
+      "selected": "lf-wheel-cell-3",
+      "firstOwner": "lf-wheel-cell-3",
+      "visible": true
+    },
+    {
+      "width": 390,
+      "completed": 21,
+      "selected": "lf-logic-spacer-0",
+      "firstOwner": "lf-logic-spacer-0",
+      "visible": true
+    },
+    {
+      "width": 390,
+      "completed": 22,
+      "selected": "lf-logic-spacer-1",
+      "firstOwner": "lf-logic-spacer-1",
+      "visible": true
+    },
+    {
+      "width": 390,
+      "completed": 23,
+      "selected": "lf-logic-mount-0",
+      "firstOwner": "lf-logic-mount-0",
+      "visible": true
+    },
+    {
+      "width": 390,
+      "completed": 24,
+      "selected": "lf-logic-mount-1",
+      "firstOwner": "lf-logic-mount-1",
+      "visible": true
+    },
+    {
+      "width": 390,
+      "completed": 25,
+      "selected": "lf-logic-case",
+      "firstOwner": "lf-logic-case",
+      "visible": true
+    }
+  ]
+}

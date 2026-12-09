@@ -425,3 +425,19 @@ The line-follower guide now lists the actual carrier, 170-contact breadboard, se
 Each selected component now renders the workshop source geometry: Uno, QTR array, driver, paired motors/wheels, chassis/caster, AA holder/cells, button, mini breadboard, bank/cable and track. Native desktop verification renders all ten groups, loads all component photo sets, checks 23 wiring rows and records no page errors. The native browser closed explicitly. Sensor and bank/cable captures were visually reviewed. Component photos are labeled reference photographs; this does not certify exact photographic correspondence for the custom chassis or prepared kit. Evidence: line-guide-alignment.json and line-guide-part-0 through 9.png.
 
 Final incremental TypeScript passes. Four guide-specific unit tests cover circuit correspondence, distinct sockets/tie holes, retained assembly indexes and local reference-photo availability. All 111 focused line-follower regression tests pass (zero failures). No public workshop registration is added; inventory remains 114/150, with final student-flow, USB access/clearance and release gates still open.
+
+
+### Full natural student journey (desktop)
+
+A fresh native browser now completes all 130 fittings through the five-chapter student shell: 55 mechanical,10 electronics,25 power and40 wire-end actions, without seeded prerequisites or programmatic completion shortcuts. Each fitting is played and advanced through the visible student controls. The same session captures physical W/B references, places the assembled robot, enables the separate AA supply, starts travel and stops with STBY LOW, both motor commands zero and coasting to negligible velocity. No page errors. Browser explicitly closed; terminal exit0.
+
+Evidence: line-student-journey.json and screenshot, plus native log. Scope is1300px desktop; prior phone chapter/resume and driving checks remain separately scoped. The first attempt completed90 fittings before a verifier-only mismatch (Next fitting versus the actual wiring label Next connection). The corrected fresh run completes all130. No application source changed between attempts. USB internal inspection and remaining release gates are still open; no registry increment.
+
+
+### USB internal inspection and power-label follow-up
+
+All twelve plug-internal targets (A/B shields, insulating carriers and eight separate signal contacts) pass actual native pointer click, selected material highlight, actual-surface label and exact catalog explanation checks at1300px and390px. Geometry references are retained, no page errors or horizontal overflow; browser closes explicitly and exits0. Evidence: line-usb-internal-clicks.json and targets/screens/native log. This closes the plug-internal selection scope; it does not assert USB compliance or new continuous collision coverage.
+
+Review of the full student-run snapshots found one obscured final label at the right-rear lower shelf screw (power fitting7), despite completed motion. Guided power fitting now requests visibility recovery while a fitting remains focused, including its completed position. The targeted desktop/phone25-fitting checks are tracked separately. The earlier full130-action proof predates this camera-only change.
+
+The camera follow-up passes all25 natural power fittings at both1300px and390px (50 completed fittings). At each final fitting position the label is visible and its first actual ray-hit belongs to the selected physical part, including the previously obscured right-rear lower shelf screw. No page errors; browser closes explicitly and exits0. TypeScript passes on the final source. This samples final fitting poses rather than every animation frame. Evidence: line-power-fitting-labels.json/native.txt and rear-screw screenshots.

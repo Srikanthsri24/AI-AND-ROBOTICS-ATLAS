@@ -1,0 +1,1184 @@
+{
+  "scope": "Fresh browser, no seeded assembly records: all130 natural fittings through student shell, then actual W/B calibration, placement, Start, travel and Stop. Desktop1300px only.",
+  "rows": [
+    {
+      "stage": "mechanics",
+      "index": 0,
+      "completed": 1,
+      "selected": "lf-cradle-left-rear",
+      "anchorVisible": true
+    },
+    {
+      "stage": "mechanics",
+      "index": 1,
+      "completed": 2,
+      "selected": "lf-cradle-left-front",
+      "anchorVisible": true
+    },
+    {
+      "stage": "mechanics",
+      "index": 2,
+      "completed": 3,
+      "selected": "lf-cradle-right-rear",
+      "anchorVisible": true
+    },
+    {
+      "stage": "mechanics",
+      "index": 3,
+      "completed": 4,
+      "selected": "lf-cradle-right-front",
+      "anchorVisible": true
+    },
+    {
+      "stage": "mechanics",
+      "index": 4,
+      "completed": 5,
+      "selected": "lf-cradle-left-rear-deck-bolt",
+      "anchorVisible": true
+    },
+    {
+      "stage": "mechanics",
+      "index": 5,
+      "completed": 6,
+      "selected": "lf-cradle-left-front-deck-bolt",
+      "anchorVisible": true
+    },
+    {
+      "stage": "mechanics",
+      "index": 6,
+      "completed": 7,
+      "selected": "lf-cradle-right-rear-deck-bolt",
+      "anchorVisible": true
+    },
+    {
+      "stage": "mechanics",
+      "index": 7,
+      "completed": 8,
+      "selected": "lf-cradle-right-front-deck-bolt",
+      "anchorVisible": true
+    },
+    {
+      "stage": "mechanics",
+      "index": 8,
+      "completed": 9,
+      "selected": "lf-cradle-left-rear-deck-nut",
+      "anchorVisible": true
+    },
+    {
+      "stage": "mechanics",
+      "index": 9,
+      "completed": 10,
+      "selected": "lf-cradle-left-front-deck-nut",
+      "anchorVisible": true
+    },
+    {
+      "stage": "mechanics",
+      "index": 10,
+      "completed": 11,
+      "selected": "lf-cradle-right-rear-deck-nut",
+      "anchorVisible": true
+    },
+    {
+      "stage": "mechanics",
+      "index": 11,
+      "completed": 12,
+      "selected": "lf-cradle-right-front-deck-nut",
+      "anchorVisible": true
+    },
+    {
+      "stage": "mechanics",
+      "index": 12,
+      "completed": 13,
+      "selected": "lf-drive-left-case",
+      "anchorVisible": true
+    },
+    {
+      "stage": "mechanics",
+      "index": 13,
+      "completed": 14,
+      "selected": "lf-drive-right-case",
+      "anchorVisible": true
+    },
+    {
+      "stage": "mechanics",
+      "index": 14,
+      "completed": 15,
+      "selected": "lf-clamp-left-rear",
+      "anchorVisible": true
+    },
+    {
+      "stage": "mechanics",
+      "index": 15,
+      "completed": 16,
+      "selected": "lf-clamp-left-front",
+      "anchorVisible": true
+    },
+    {
+      "stage": "mechanics",
+      "index": 16,
+      "completed": 17,
+      "selected": "lf-clamp-right-rear",
+      "anchorVisible": true
+    },
+    {
+      "stage": "mechanics",
+      "index": 17,
+      "completed": 18,
+      "selected": "lf-clamp-right-front",
+      "anchorVisible": true
+    },
+    {
+      "stage": "mechanics",
+      "index": 18,
+      "completed": 19,
+      "selected": "lf-clamp-left-rear-inner-screw",
+      "anchorVisible": true
+    },
+    {
+      "stage": "mechanics",
+      "index": 19,
+      "completed": 20,
+      "selected": "lf-clamp-left-rear-outer-screw",
+      "anchorVisible": true
+    },
+    {
+      "stage": "mechanics",
+      "index": 20,
+      "completed": 21,
+      "selected": "lf-clamp-left-front-inner-screw",
+      "anchorVisible": true
+    },
+    {
+      "stage": "mechanics",
+      "index": 21,
+      "completed": 22,
+      "selected": "lf-clamp-left-front-outer-screw",
+      "anchorVisible": true
+    },
+    {
+      "stage": "mechanics",
+      "index": 22,
+      "completed": 23,
+      "selected": "lf-clamp-right-rear-inner-screw",
+      "anchorVisible": true
+    },
+    {
+      "stage": "mechanics",
+      "index": 23,
+      "completed": 24,
+      "selected": "lf-clamp-right-rear-outer-screw",
+      "anchorVisible": true
+    },
+    {
+      "stage": "mechanics",
+      "index": 24,
+      "completed": 25,
+      "selected": "lf-clamp-right-front-inner-screw",
+      "anchorVisible": true
+    },
+    {
+      "stage": "mechanics",
+      "index": 25,
+      "completed": 26,
+      "selected": "lf-clamp-right-front-outer-screw",
+      "anchorVisible": true
+    },
+    {
+      "stage": "mechanics",
+      "index": 26,
+      "completed": 27,
+      "selected": "lf-drive-left-wheel",
+      "anchorVisible": true
+    },
+    {
+      "stage": "mechanics",
+      "index": 27,
+      "completed": 28,
+      "selected": "lf-drive-left-washer",
+      "anchorVisible": true
+    },
+    {
+      "stage": "mechanics",
+      "index": 28,
+      "completed": 29,
+      "selected": "lf-drive-left-screw",
+      "anchorVisible": true
+    },
+    {
+      "stage": "mechanics",
+      "index": 29,
+      "completed": 30,
+      "selected": "lf-drive-right-wheel",
+      "anchorVisible": true
+    },
+    {
+      "stage": "mechanics",
+      "index": 30,
+      "completed": 31,
+      "selected": "lf-drive-right-washer",
+      "anchorVisible": true
+    },
+    {
+      "stage": "mechanics",
+      "index": 31,
+      "completed": 32,
+      "selected": "lf-drive-right-screw",
+      "anchorVisible": true
+    },
+    {
+      "stage": "mechanics",
+      "index": 32,
+      "completed": 33,
+      "selected": "lf-caster-fork",
+      "anchorVisible": true
+    },
+    {
+      "stage": "mechanics",
+      "index": 33,
+      "completed": 34,
+      "selected": "lf-caster-top-washer",
+      "anchorVisible": true
+    },
+    {
+      "stage": "mechanics",
+      "index": 34,
+      "completed": 35,
+      "selected": "lf-caster-stem-nut",
+      "anchorVisible": true
+    },
+    {
+      "stage": "mechanics",
+      "index": 35,
+      "completed": 36,
+      "selected": "lf-uno-mount-1-post",
+      "anchorVisible": true
+    },
+    {
+      "stage": "mechanics",
+      "index": 36,
+      "completed": 37,
+      "selected": "lf-uno-mount-2-post",
+      "anchorVisible": true
+    },
+    {
+      "stage": "mechanics",
+      "index": 37,
+      "completed": 38,
+      "selected": "lf-uno-mount-3-post",
+      "anchorVisible": true
+    },
+    {
+      "stage": "mechanics",
+      "index": 38,
+      "completed": 39,
+      "selected": "lf-uno-mount-4-post",
+      "anchorVisible": true
+    },
+    {
+      "stage": "mechanics",
+      "index": 39,
+      "completed": 40,
+      "selected": "lf-uno-mount-1-base-screw",
+      "anchorVisible": true
+    },
+    {
+      "stage": "mechanics",
+      "index": 40,
+      "completed": 41,
+      "selected": "lf-uno-mount-2-base-screw",
+      "anchorVisible": true
+    },
+    {
+      "stage": "mechanics",
+      "index": 41,
+      "completed": 42,
+      "selected": "lf-uno-mount-3-base-screw",
+      "anchorVisible": true
+    },
+    {
+      "stage": "mechanics",
+      "index": 42,
+      "completed": 43,
+      "selected": "lf-uno-mount-4-base-screw",
+      "anchorVisible": true
+    },
+    {
+      "stage": "mechanics",
+      "index": 43,
+      "completed": 44,
+      "selected": "room-uno-pcb",
+      "anchorVisible": true
+    },
+    {
+      "stage": "mechanics",
+      "index": 44,
+      "completed": 45,
+      "selected": "lf-uno-mount-1-screw",
+      "anchorVisible": true
+    },
+    {
+      "stage": "mechanics",
+      "index": 45,
+      "completed": 46,
+      "selected": "lf-uno-mount-2-screw",
+      "anchorVisible": true
+    },
+    {
+      "stage": "mechanics",
+      "index": 46,
+      "completed": 47,
+      "selected": "lf-uno-mount-3-screw",
+      "anchorVisible": true
+    },
+    {
+      "stage": "mechanics",
+      "index": 47,
+      "completed": 48,
+      "selected": "lf-uno-mount-4-screw",
+      "anchorVisible": true
+    },
+    {
+      "stage": "mechanics",
+      "index": 48,
+      "completed": 49,
+      "selected": "lf-sensor-mount-1-post",
+      "anchorVisible": true
+    },
+    {
+      "stage": "mechanics",
+      "index": 49,
+      "completed": 50,
+      "selected": "lf-sensor-mount-2-post",
+      "anchorVisible": true
+    },
+    {
+      "stage": "mechanics",
+      "index": 50,
+      "completed": 51,
+      "selected": "lf-sensor-mount-1-top-screw",
+      "anchorVisible": true
+    },
+    {
+      "stage": "mechanics",
+      "index": 51,
+      "completed": 52,
+      "selected": "lf-sensor-mount-2-top-screw",
+      "anchorVisible": true
+    },
+    {
+      "stage": "mechanics",
+      "index": 52,
+      "completed": 53,
+      "selected": "lf-qtr-pcb",
+      "anchorVisible": true
+    },
+    {
+      "stage": "mechanics",
+      "index": 53,
+      "completed": 54,
+      "selected": "lf-sensor-mount-1-bottom-screw",
+      "anchorVisible": true
+    },
+    {
+      "stage": "mechanics",
+      "index": 54,
+      "completed": 55,
+      "selected": "lf-sensor-mount-2-bottom-screw",
+      "anchorVisible": true
+    },
+    {
+      "stage": "electronics",
+      "index": 0,
+      "completed": 1,
+      "selected": "lf-driver-mount-1-post",
+      "anchorVisible": true
+    },
+    {
+      "stage": "electronics",
+      "index": 1,
+      "completed": 2,
+      "selected": "lf-driver-mount-2-post",
+      "anchorVisible": true
+    },
+    {
+      "stage": "electronics",
+      "index": 2,
+      "completed": 3,
+      "selected": "lf-driver-mount-1-base-screw",
+      "anchorVisible": true
+    },
+    {
+      "stage": "electronics",
+      "index": 3,
+      "completed": 4,
+      "selected": "lf-driver-mount-2-base-screw",
+      "anchorVisible": true
+    },
+    {
+      "stage": "electronics",
+      "index": 4,
+      "completed": 5,
+      "selected": "lf-driver-pcb",
+      "anchorVisible": true
+    },
+    {
+      "stage": "electronics",
+      "index": 5,
+      "completed": 6,
+      "selected": "lf-driver-mount-1-screw",
+      "anchorVisible": true
+    },
+    {
+      "stage": "electronics",
+      "index": 6,
+      "completed": 7,
+      "selected": "lf-driver-mount-2-screw",
+      "anchorVisible": true
+    },
+    {
+      "stage": "electronics",
+      "index": 7,
+      "completed": 8,
+      "selected": "lf-bb-foam",
+      "anchorVisible": true
+    },
+    {
+      "stage": "electronics",
+      "index": 8,
+      "completed": 9,
+      "selected": "lf-bb-shell",
+      "anchorVisible": true
+    },
+    {
+      "stage": "electronics",
+      "index": 9,
+      "completed": 10,
+      "selected": "lf-start-case",
+      "anchorVisible": true
+    },
+    {
+      "stage": "power",
+      "index": 0,
+      "completed": 1,
+      "selected": "lf-power-mount-left-rear-post",
+      "anchorVisible": true
+    },
+    {
+      "stage": "power",
+      "index": 1,
+      "completed": 2,
+      "selected": "lf-power-mount-left-front-post",
+      "anchorVisible": true
+    },
+    {
+      "stage": "power",
+      "index": 2,
+      "completed": 3,
+      "selected": "lf-power-mount-right-rear-post",
+      "anchorVisible": true
+    },
+    {
+      "stage": "power",
+      "index": 3,
+      "completed": 4,
+      "selected": "lf-power-mount-right-front-post",
+      "anchorVisible": true
+    },
+    {
+      "stage": "power",
+      "index": 4,
+      "completed": 5,
+      "selected": "lf-power-mount-left-rear-base-screw",
+      "anchorVisible": true
+    },
+    {
+      "stage": "power",
+      "index": 5,
+      "completed": 6,
+      "selected": "lf-power-mount-left-front-base-screw",
+      "anchorVisible": true
+    },
+    {
+      "stage": "power",
+      "index": 6,
+      "completed": 7,
+      "selected": "lf-power-mount-right-rear-base-screw",
+      "anchorVisible": false
+    },
+    {
+      "stage": "power",
+      "index": 7,
+      "completed": 8,
+      "selected": "lf-power-mount-right-front-base-screw",
+      "anchorVisible": true
+    },
+    {
+      "stage": "power",
+      "index": 8,
+      "completed": 9,
+      "selected": "lf-power-shelf",
+      "anchorVisible": true
+    },
+    {
+      "stage": "power",
+      "index": 9,
+      "completed": 10,
+      "selected": "lf-power-mount-left-rear-top-screw",
+      "anchorVisible": true
+    },
+    {
+      "stage": "power",
+      "index": 10,
+      "completed": 11,
+      "selected": "lf-power-mount-left-front-top-screw",
+      "anchorVisible": true
+    },
+    {
+      "stage": "power",
+      "index": 11,
+      "completed": 12,
+      "selected": "lf-power-mount-right-rear-top-screw",
+      "anchorVisible": true
+    },
+    {
+      "stage": "power",
+      "index": 12,
+      "completed": 13,
+      "selected": "lf-power-mount-right-front-top-screw",
+      "anchorVisible": true
+    },
+    {
+      "stage": "power",
+      "index": 13,
+      "completed": 14,
+      "selected": "lf-wheel-battery-mount-0",
+      "anchorVisible": true
+    },
+    {
+      "stage": "power",
+      "index": 14,
+      "completed": 15,
+      "selected": "lf-wheel-battery-mount-1",
+      "anchorVisible": true
+    },
+    {
+      "stage": "power",
+      "index": 15,
+      "completed": 16,
+      "selected": "lf-wheel-battery-holder",
+      "anchorVisible": true
+    },
+    {
+      "stage": "power",
+      "index": 16,
+      "completed": 17,
+      "selected": "lf-wheel-cell-0",
+      "anchorVisible": true
+    },
+    {
+      "stage": "power",
+      "index": 17,
+      "completed": 18,
+      "selected": "lf-wheel-cell-1",
+      "anchorVisible": true
+    },
+    {
+      "stage": "power",
+      "index": 18,
+      "completed": 19,
+      "selected": "lf-wheel-cell-2",
+      "anchorVisible": true
+    },
+    {
+      "stage": "power",
+      "index": 19,
+      "completed": 20,
+      "selected": "lf-wheel-cell-3",
+      "anchorVisible": true
+    },
+    {
+      "stage": "power",
+      "index": 20,
+      "completed": 21,
+      "selected": "lf-logic-spacer-0",
+      "anchorVisible": true
+    },
+    {
+      "stage": "power",
+      "index": 21,
+      "completed": 22,
+      "selected": "lf-logic-spacer-1",
+      "anchorVisible": true
+    },
+    {
+      "stage": "power",
+      "index": 22,
+      "completed": 23,
+      "selected": "lf-logic-mount-0",
+      "anchorVisible": true
+    },
+    {
+      "stage": "power",
+      "index": 23,
+      "completed": 24,
+      "selected": "lf-logic-mount-1",
+      "anchorVisible": true
+    },
+    {
+      "stage": "power",
+      "index": 24,
+      "completed": 25,
+      "selected": "lf-logic-case",
+      "anchorVisible": true
+    },
+    {
+      "stage": "wiring",
+      "index": 0,
+      "completed": 1,
+      "selected": "lf-contact-end-0-grip",
+      "anchorVisible": true
+    },
+    {
+      "stage": "wiring",
+      "index": 1,
+      "completed": 2,
+      "selected": "lf-contact-end-1-grip",
+      "anchorVisible": true
+    },
+    {
+      "stage": "wiring",
+      "index": 2,
+      "completed": 3,
+      "selected": "lf-contact-end-2-grip",
+      "anchorVisible": true
+    },
+    {
+      "stage": "wiring",
+      "index": 3,
+      "completed": 4,
+      "selected": "lf-contact-end-3-grip",
+      "anchorVisible": true
+    },
+    {
+      "stage": "wiring",
+      "index": 4,
+      "completed": 5,
+      "selected": "lf-contact-end-4-grip",
+      "anchorVisible": true
+    },
+    {
+      "stage": "wiring",
+      "index": 5,
+      "completed": 6,
+      "selected": "lf-contact-end-5-grip",
+      "anchorVisible": true
+    },
+    {
+      "stage": "wiring",
+      "index": 6,
+      "completed": 7,
+      "selected": "lf-contact-end-6-grip",
+      "anchorVisible": true
+    },
+    {
+      "stage": "wiring",
+      "index": 7,
+      "completed": 8,
+      "selected": "lf-contact-end-7-grip",
+      "anchorVisible": true
+    },
+    {
+      "stage": "wiring",
+      "index": 8,
+      "completed": 9,
+      "selected": "lf-contact-end-8-grip",
+      "anchorVisible": true
+    },
+    {
+      "stage": "wiring",
+      "index": 9,
+      "completed": 10,
+      "selected": "lf-contact-end-9-grip",
+      "anchorVisible": true
+    },
+    {
+      "stage": "wiring",
+      "index": 10,
+      "completed": 11,
+      "selected": "lf-contact-end-10-grip",
+      "anchorVisible": true
+    },
+    {
+      "stage": "wiring",
+      "index": 11,
+      "completed": 12,
+      "selected": "lf-contact-end-11-grip",
+      "anchorVisible": true
+    },
+    {
+      "stage": "wiring",
+      "index": 12,
+      "completed": 13,
+      "selected": "lf-contact-end-12-grip",
+      "anchorVisible": true
+    },
+    {
+      "stage": "wiring",
+      "index": 13,
+      "completed": 14,
+      "selected": "lf-contact-end-13-grip",
+      "anchorVisible": true
+    },
+    {
+      "stage": "wiring",
+      "index": 14,
+      "completed": 15,
+      "selected": "lf-contact-end-14-grip",
+      "anchorVisible": true
+    },
+    {
+      "stage": "wiring",
+      "index": 15,
+      "completed": 16,
+      "selected": "lf-contact-end-15-grip",
+      "anchorVisible": true
+    },
+    {
+      "stage": "wiring",
+      "index": 16,
+      "completed": 17,
+      "selected": "lf-contact-end-16-grip",
+      "anchorVisible": true
+    },
+    {
+      "stage": "wiring",
+      "index": 17,
+      "completed": 18,
+      "selected": "lf-contact-end-17-grip",
+      "anchorVisible": true
+    },
+    {
+      "stage": "wiring",
+      "index": 18,
+      "completed": 19,
+      "selected": "lf-contact-end-18-grip",
+      "anchorVisible": true
+    },
+    {
+      "stage": "wiring",
+      "index": 19,
+      "completed": 20,
+      "selected": "lf-contact-end-19-grip",
+      "anchorVisible": true
+    },
+    {
+      "stage": "wiring",
+      "index": 20,
+      "completed": 21,
+      "selected": "lf-contact-end-20-grip",
+      "anchorVisible": true
+    },
+    {
+      "stage": "wiring",
+      "index": 21,
+      "completed": 22,
+      "selected": "lf-contact-end-21-grip",
+      "anchorVisible": true
+    },
+    {
+      "stage": "wiring",
+      "index": 22,
+      "completed": 23,
+      "selected": "lf-contact-end-22-grip",
+      "anchorVisible": true
+    },
+    {
+      "stage": "wiring",
+      "index": 23,
+      "completed": 24,
+      "selected": "lf-contact-end-23-grip",
+      "anchorVisible": true
+    },
+    {
+      "stage": "wiring",
+      "index": 24,
+      "completed": 25,
+      "selected": "lf-contact-end-24-grip",
+      "anchorVisible": true
+    },
+    {
+      "stage": "wiring",
+      "index": 25,
+      "completed": 26,
+      "selected": "lf-contact-end-25-grip",
+      "anchorVisible": true
+    },
+    {
+      "stage": "wiring",
+      "index": 26,
+      "completed": 27,
+      "selected": "lf-contact-end-26-grip",
+      "anchorVisible": true
+    },
+    {
+      "stage": "wiring",
+      "index": 27,
+      "completed": 28,
+      "selected": "lf-contact-end-27-grip",
+      "anchorVisible": true
+    },
+    {
+      "stage": "wiring",
+      "index": 28,
+      "completed": 29,
+      "selected": "lf-contact-end-28-grip",
+      "anchorVisible": true
+    },
+    {
+      "stage": "wiring",
+      "index": 29,
+      "completed": 30,
+      "selected": "lf-contact-end-29-grip",
+      "anchorVisible": true
+    },
+    {
+      "stage": "wiring",
+      "index": 30,
+      "completed": 31,
+      "selected": "lf-contact-end-30-grip",
+      "anchorVisible": true
+    },
+    {
+      "stage": "wiring",
+      "index": 31,
+      "completed": 32,
+      "selected": "lf-contact-end-31-grip",
+      "anchorVisible": true
+    },
+    {
+      "stage": "wiring",
+      "index": 32,
+      "completed": 33,
+      "selected": "lf-contact-end-32-grip",
+      "anchorVisible": true
+    },
+    {
+      "stage": "wiring",
+      "index": 33,
+      "completed": 34,
+      "selected": "lf-contact-end-33-grip",
+      "anchorVisible": true
+    },
+    {
+      "stage": "wiring",
+      "index": 34,
+      "completed": 35,
+      "selected": "lf-contact-end-34-grip",
+      "anchorVisible": true
+    },
+    {
+      "stage": "wiring",
+      "index": 35,
+      "completed": 36,
+      "selected": "lf-contact-end-36-grip",
+      "anchorVisible": true
+    },
+    {
+      "stage": "wiring",
+      "index": 36,
+      "completed": 37,
+      "selected": "lf-contact-end-38-grip",
+      "anchorVisible": true
+    },
+    {
+      "stage": "wiring",
+      "index": 37,
+      "completed": 38,
+      "selected": "lf-contact-end-40-grip",
+      "anchorVisible": true
+    },
+    {
+      "stage": "wiring",
+      "index": 38,
+      "completed": 39,
+      "selected": "lf-contact-end-45-grip",
+      "anchorVisible": true
+    },
+    {
+      "stage": "wiring",
+      "index": 39,
+      "completed": 40,
+      "selected": "lf-contact-end-43-grip",
+      "anchorVisible": true
+    }
+  ],
+  "drive": {
+    "pose": {
+      "x": 0,
+      "z": 238.78340055303593,
+      "heading": 0
+    },
+    "running": true,
+    "circuit": {
+      "logicPowered": true,
+      "sensorPowered": true,
+      "driverLogicPowered": true,
+      "motorSupplyValid": true,
+      "commonReference": true,
+      "inputPressed": false,
+      "adc": [
+        471,
+        850,
+        481
+      ],
+      "standby": "HIGH",
+      "wheelCommand": [
+        92,
+        92
+      ],
+      "faults": [],
+      "referenceMissing": [],
+      "referenceReady": true,
+      "nets": {
+        "uno:D0": "uno:D0",
+        "uno:D1": "uno:D1",
+        "uno:D2": "bb:11:A",
+        "uno:D3": "driver:PWMA",
+        "uno:D4": "driver:AIN1",
+        "uno:D5": "driver:PWMB",
+        "uno:D6": "uno:D6",
+        "uno:D7": "driver:AIN2",
+        "uno:D8": "driver:BIN1",
+        "uno:D9": "uno:D9",
+        "uno:D10": "uno:D10",
+        "uno:D11": "driver:BIN2",
+        "uno:D12": "driver:STBY",
+        "uno:D13": "uno:D13",
+        "uno:GND-D": "bb:11:F",
+        "uno:AREF": "uno:AREF",
+        "uno:SDA": "uno:SDA",
+        "uno:SCL": "uno:SCL",
+        "uno:A0": "sensor:OUT1",
+        "uno:A1": "sensor:OUT3",
+        "uno:A2": "sensor:OUT5",
+        "uno:A3": "uno:A3",
+        "uno:A4": "uno:A4",
+        "uno:A5": "uno:A5",
+        "uno:NC": "uno:NC",
+        "uno:IOREF": "uno:IOREF",
+        "uno:RESET": "uno:RESET",
+        "uno:3V3": "uno:3V3",
+        "uno:5V": "bb:1:A",
+        "uno:GND-P1": "bb:11:F",
+        "uno:GND-P2": "bb:11:F",
+        "uno:VIN": "uno:VIN",
+        "driver:VM": "driver:VM",
+        "driver:VCC": "bb:1:A",
+        "driver:GND": "bb:11:F",
+        "driver:PWMB": "driver:PWMB",
+        "driver:BIN2": "driver:BIN2",
+        "driver:BIN1": "driver:BIN1",
+        "driver:STBY": "driver:STBY",
+        "driver:AIN1": "driver:AIN1",
+        "driver:AIN2": "driver:AIN2",
+        "driver:PWMA": "driver:PWMA",
+        "driver:A01": "driver:A01",
+        "driver:A02": "driver:A02",
+        "driver:GND1": "bb:11:F",
+        "driver:GND2": "bb:11:F",
+        "driver:B02": "driver:B02",
+        "driver:B01": "driver:B01",
+        "sensor:GND": "bb:11:F",
+        "sensor:VCC": "bb:1:A",
+        "sensor:OUT1": "sensor:OUT1",
+        "sensor:OUT3": "sensor:OUT3",
+        "sensor:OUT5": "sensor:OUT5",
+        "bb:1:A": "bb:1:A",
+        "bb:1:B": "bb:1:A",
+        "bb:1:C": "bb:1:A",
+        "bb:1:D": "bb:1:A",
+        "bb:1:E": "bb:1:A",
+        "bb:1:F": "bb:1:F",
+        "bb:1:G": "bb:1:F",
+        "bb:1:H": "bb:1:F",
+        "bb:1:I": "bb:1:F",
+        "bb:1:J": "bb:1:F",
+        "bb:2:A": "bb:2:A",
+        "bb:2:B": "bb:2:A",
+        "bb:2:C": "bb:2:A",
+        "bb:2:D": "bb:2:A",
+        "bb:2:E": "bb:2:A",
+        "bb:2:F": "bb:2:F",
+        "bb:2:G": "bb:2:F",
+        "bb:2:H": "bb:2:F",
+        "bb:2:I": "bb:2:F",
+        "bb:2:J": "bb:2:F",
+        "bb:3:A": "bb:3:A",
+        "bb:3:B": "bb:3:A",
+        "bb:3:C": "bb:3:A",
+        "bb:3:D": "bb:3:A",
+        "bb:3:E": "bb:3:A",
+        "bb:3:F": "bb:3:F",
+        "bb:3:G": "bb:3:F",
+        "bb:3:H": "bb:3:F",
+        "bb:3:I": "bb:3:F",
+        "bb:3:J": "bb:3:F",
+        "bb:4:A": "bb:4:A",
+        "bb:4:B": "bb:4:A",
+        "bb:4:C": "bb:4:A",
+        "bb:4:D": "bb:4:A",
+        "bb:4:E": "bb:4:A",
+        "bb:4:F": "bb:4:F",
+        "bb:4:G": "bb:4:F",
+        "bb:4:H": "bb:4:F",
+        "bb:4:I": "bb:4:F",
+        "bb:4:J": "bb:4:F",
+        "bb:5:A": "bb:5:A",
+        "bb:5:B": "bb:5:A",
+        "bb:5:C": "bb:5:A",
+        "bb:5:D": "bb:5:A",
+        "bb:5:E": "bb:5:A",
+        "bb:5:F": "bb:5:F",
+        "bb:5:G": "bb:5:F",
+        "bb:5:H": "bb:5:F",
+        "bb:5:I": "bb:5:F",
+        "bb:5:J": "bb:5:F",
+        "bb:6:A": "bb:6:A",
+        "bb:6:B": "bb:6:A",
+        "bb:6:C": "bb:6:A",
+        "bb:6:D": "bb:6:A",
+        "bb:6:E": "bb:6:A",
+        "bb:6:F": "bb:6:F",
+        "bb:6:G": "bb:6:F",
+        "bb:6:H": "bb:6:F",
+        "bb:6:I": "bb:6:F",
+        "bb:6:J": "bb:6:F",
+        "bb:7:A": "bb:7:A",
+        "bb:7:B": "bb:7:A",
+        "bb:7:C": "bb:7:A",
+        "bb:7:D": "bb:7:A",
+        "bb:7:E": "bb:7:A",
+        "bb:7:F": "bb:7:F",
+        "bb:7:G": "bb:7:F",
+        "bb:7:H": "bb:7:F",
+        "bb:7:I": "bb:7:F",
+        "bb:7:J": "bb:7:F",
+        "bb:8:A": "bb:8:A",
+        "bb:8:B": "bb:8:A",
+        "bb:8:C": "bb:8:A",
+        "bb:8:D": "bb:8:A",
+        "bb:8:E": "bb:8:A",
+        "bb:8:F": "bb:8:F",
+        "bb:8:G": "bb:8:F",
+        "bb:8:H": "bb:8:F",
+        "bb:8:I": "bb:8:F",
+        "bb:8:J": "bb:8:F",
+        "bb:9:A": "bb:9:A",
+        "bb:9:B": "bb:9:A",
+        "bb:9:C": "bb:9:A",
+        "bb:9:D": "bb:9:A",
+        "bb:9:E": "bb:9:A",
+        "bb:9:F": "bb:9:F",
+        "bb:9:G": "bb:9:F",
+        "bb:9:H": "bb:9:F",
+        "bb:9:I": "bb:9:F",
+        "bb:9:J": "bb:9:F",
+        "bb:10:A": "bb:10:A",
+        "bb:10:B": "bb:10:A",
+        "bb:10:C": "bb:10:A",
+        "bb:10:D": "bb:10:A",
+        "bb:10:E": "bb:10:A",
+        "bb:10:F": "bb:10:F",
+        "bb:10:G": "bb:10:F",
+        "bb:10:H": "bb:10:F",
+        "bb:10:I": "bb:10:F",
+        "bb:10:J": "bb:10:F",
+        "bb:11:A": "bb:11:A",
+        "bb:11:B": "bb:11:A",
+        "bb:11:C": "bb:11:A",
+        "bb:11:D": "bb:11:A",
+        "bb:11:E": "bb:11:A",
+        "bb:11:F": "bb:11:F",
+        "bb:11:G": "bb:11:F",
+        "bb:11:H": "bb:11:F",
+        "bb:11:I": "bb:11:F",
+        "bb:11:J": "bb:11:F",
+        "bb:12:A": "bb:12:A",
+        "bb:12:B": "bb:12:A",
+        "bb:12:C": "bb:12:A",
+        "bb:12:D": "bb:12:A",
+        "bb:12:E": "bb:12:A",
+        "bb:12:F": "bb:12:F",
+        "bb:12:G": "bb:12:F",
+        "bb:12:H": "bb:12:F",
+        "bb:12:I": "bb:12:F",
+        "bb:12:J": "bb:12:F",
+        "bb:13:A": "bb:11:A",
+        "bb:13:B": "bb:11:A",
+        "bb:13:C": "bb:11:A",
+        "bb:13:D": "bb:11:A",
+        "bb:13:E": "bb:11:A",
+        "bb:13:F": "bb:11:F",
+        "bb:13:G": "bb:11:F",
+        "bb:13:H": "bb:11:F",
+        "bb:13:I": "bb:11:F",
+        "bb:13:J": "bb:11:F",
+        "bb:14:A": "bb:14:A",
+        "bb:14:B": "bb:14:A",
+        "bb:14:C": "bb:14:A",
+        "bb:14:D": "bb:14:A",
+        "bb:14:E": "bb:14:A",
+        "bb:14:F": "bb:14:F",
+        "bb:14:G": "bb:14:F",
+        "bb:14:H": "bb:14:F",
+        "bb:14:I": "bb:14:F",
+        "bb:14:J": "bb:14:F",
+        "bb:15:A": "bb:15:A",
+        "bb:15:B": "bb:15:A",
+        "bb:15:C": "bb:15:A",
+        "bb:15:D": "bb:15:A",
+        "bb:15:E": "bb:15:A",
+        "bb:15:F": "bb:15:F",
+        "bb:15:G": "bb:15:F",
+        "bb:15:H": "bb:15:F",
+        "bb:15:I": "bb:15:F",
+        "bb:15:J": "bb:15:F",
+        "bb:16:A": "bb:16:A",
+        "bb:16:B": "bb:16:A",
+        "bb:16:C": "bb:16:A",
+        "bb:16:D": "bb:16:A",
+        "bb:16:E": "bb:16:A",
+        "bb:16:F": "bb:16:F",
+        "bb:16:G": "bb:16:F",
+        "bb:16:H": "bb:16:F",
+        "bb:16:I": "bb:16:F",
+        "bb:16:J": "bb:16:F",
+        "bb:17:A": "bb:17:A",
+        "bb:17:B": "bb:17:A",
+        "bb:17:C": "bb:17:A",
+        "bb:17:D": "bb:17:A",
+        "bb:17:E": "bb:17:A",
+        "bb:17:F": "bb:17:F",
+        "bb:17:G": "bb:17:F",
+        "bb:17:H": "bb:17:F",
+        "bb:17:I": "bb:17:F",
+        "bb:17:J": "bb:17:F",
+        "pack:+": "driver:VM",
+        "pack:-": "bb:11:F",
+        "motor:left:+": "driver:A01",
+        "motor:left:-": "driver:A02",
+        "motor:right:+": "driver:B01",
+        "motor:right:-": "driver:B02"
+      }
+    },
+    "needsReset": false
+  },
+  "stopped": {
+    "standby": "LOW",
+    "commands": [
+      0,
+      0
+    ]
+  },
+  "errors": []
+}

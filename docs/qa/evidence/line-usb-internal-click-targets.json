@@ -1,0 +1,101 @@
+{
+  "scope": "Incremental actual pointer/highlight/label/explanation targets; terminal status is required for complete coverage",
+  "coverage": [
+    {
+      "width": 1300,
+      "id": "lf-usb-a-shield"
+    },
+    {
+      "width": 1300,
+      "id": "lf-usb-a-insert"
+    },
+    {
+      "width": 1300,
+      "id": "lf-usb-a-vbus"
+    },
+    {
+      "width": 1300,
+      "id": "lf-usb-a-d-minus"
+    },
+    {
+      "width": 1300,
+      "id": "lf-usb-a-d-plus"
+    },
+    {
+      "width": 1300,
+      "id": "lf-usb-a-gnd"
+    },
+    {
+      "width": 1300,
+      "id": "lf-usb-b-shield"
+    },
+    {
+      "width": 1300,
+      "id": "lf-usb-b-insert"
+    },
+    {
+      "width": 1300,
+      "id": "lf-usb-b-vbus"
+    },
+    {
+      "width": 1300,
+      "id": "lf-usb-b-d-minus"
+    },
+    {
+      "width": 1300,
+      "id": "lf-usb-b-d-plus"
+    },
+    {
+      "width": 1300,
+      "id": "lf-usb-b-gnd"
+    },
+    {
+      "width": 390,
+      "id": "lf-usb-a-shield"
+    },
+    {
+      "width": 390,
+      "id": "lf-usb-a-insert"
+    },
+    {
+      "width": 390,
+      "id": "lf-usb-a-vbus"
+    },
+    {
+      "width": 390,
+      "id": "lf-usb-a-d-minus"
+    },
+    {
+      "width": 390,
+      "id": "lf-usb-a-d-plus"
+    },
+    {
+      "width": 390,
+      "id": "lf-usb-a-gnd"
+    },
+    {
+      "width": 390,
+      "id": "lf-usb-b-shield"
+    },
+    {
+      "width": 390,
+      "id": "lf-usb-b-insert"
+    },
+    {
+      "width": 390,
+      "id": "lf-usb-b-vbus"
+    },
+    {
+      "width": 390,
+      "id": "lf-usb-b-d-minus"
+    },
+    {
+      "width": 390,
+      "id": "lf-usb-b-d-plus"
+    },
+    {
+      "width": 390,
+      "id": "lf-usb-b-gnd"
+    }
+  ]
+}
