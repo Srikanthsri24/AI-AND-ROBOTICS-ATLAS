@@ -1,0 +1,47 @@
+{
+  "scope": "Full Atlas public fifth-stage finished demonstration uses the aligned prepared kit with supplied sketch explicitly preloaded. Actual observed B/Right/A/new-round/release sequence, pause, physical screen parity and native first-surface Right-cap press/release at both widths. Not all-owner pointer, natural assembly, clearance or physical Bluetooth certification.",
+  "rows": [
+    {
+      "width": 1300,
+      "defaultWorkshopNotPreloaded": true,
+      "finishedSketchExplicitlyPreloaded": true,
+      "sourceOffUntilPlay": true,
+      "automaticObservedSequence": true,
+      "observedCollection": 1,
+      "physicalScreenParity": true,
+      "pauseReleasesAndStops": true,
+      "finalReleaseAndHome": true,
+      "directNativeRightCapPressRelease": true,
+      "actualCapMaterialHighlighted": true,
+      "labelOnActualCapSurface": true,
+      "selectedExplanationNamesGpio32AndGround": true,
+      "mobileNarrationInViewport": null,
+      "firstSurfaceOwner": "bp-hat-right",
+      "closedAssemblyStaysSeated": true,
+      "retainedGeometry": true,
+      "powerOffNeutralizes": true,
+      "errors": []
+    },
+    {
+      "width": 390,
+      "defaultWorkshopNotPreloaded": true,
+      "finishedSketchExplicitlyPreloaded": true,
+      "sourceOffUntilPlay": true,
+      "automaticObservedSequence": true,
+      "observedCollection": 1,
+      "physicalScreenParity": true,
+      "pauseReleasesAndStops": true,
+      "finalReleaseAndHome": true,
+      "directNativeRightCapPressRelease": true,
+      "actualCapMaterialHighlighted": true,
+      "labelOnActualCapSurface": true,
+      "selectedExplanationNamesGpio32AndGround": true,
+      "mobileNarrationInViewport": true,
+      "firstSurfaceOwner": "bp-hat-right",
+      "closedAssemblyStaysSeated": true,
+      "retainedGeometry": true,
+      "powerOffNeutralizes": true,
+      "errors": []
+    }
+  ]
+}

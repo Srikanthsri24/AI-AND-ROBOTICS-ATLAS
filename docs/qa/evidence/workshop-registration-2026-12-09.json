@@ -1,0 +1,179 @@
+{
+  "scope": "Registration inventory, not blanket visual/interaction certification. Directory-78 has passed its recorded release gates. Phase2 remains held until Phase1 is complete.",
+  "published": 150,
+  "registered": 116,
+  "phase1Pending": [
+    {
+      "id": "directory-79",
+      "title": "Smart Vehicle Headlight Auto Switching",
+      "source": "src/data/smart-headlights.ts"
+    },
+    {
+      "id": "directory-80",
+      "title": "Contactless Gesture-Controlled Study Lamp",
+      "source": "src/data/gesture-lamp.ts"
+    },
+    {
+      "id": "directory-81",
+      "title": "Four-Slot Coin-Operated Cola Vending Machine",
+      "source": "src/data/four-slot-vending.ts"
+    },
+    {
+      "id": "directory-82",
+      "title": "Waste and Garbage Recycling Vending Machine",
+      "source": "src/data/recycling-vending.ts"
+    },
+    {
+      "id": "directory-84",
+      "title": "Women Safety Night Patrolling Robot",
+      "source": "src/data/night-patrol.ts"
+    },
+    {
+      "id": "directory-85",
+      "title": "Wireless Red Signal Alerting For Trains",
+      "source": "src/data/wireless-rail-signal.ts"
+    },
+    {
+      "id": "directory-86",
+      "title": "Voice Controlled Robotic Vehicle",
+      "source": "src/data/voice-rover.ts"
+    },
+    {
+      "id": "directory-87",
+      "title": "IR Wireless Underwater Communication System",
+      "source": "src/data/underwater-ir.ts"
+    },
+    {
+      "id": "directory-88",
+      "title": "Advanced Footstep Power Generation System using RFID",
+      "source": "src/data/footstep-rfid.ts"
+    },
+    {
+      "id": "directory-89",
+      "title": "Prepaid Energy Meter With Theft Detection",
+      "source": "src/data/prepaid-meter.ts"
+    },
+    {
+      "id": "directory-90",
+      "title": "Programmable Omni Direction Robotic Arm Vehicle",
+      "source": "src/data/omni-arm.ts"
+    },
+    {
+      "id": "directory-91",
+      "title": "Smart Follower Shopping Trolley",
+      "source": "src/data/follower-trolley.ts"
+    },
+    {
+      "id": "directory-92",
+      "title": "Earthquake Monitor with Alerting using Arduino",
+      "source": "src/data/shake-monitor.ts"
+    },
+    {
+      "id": "directory-93",
+      "title": "Indoor Farming Hydroponic Plant Grow Chamber",
+      "source": "src/data/hydroponic-chamber.ts"
+    },
+    {
+      "id": "directory-94",
+      "title": "Fingerprint Vehicle Starter Project",
+      "source": "src/data/fingerprint-starter.ts"
+    },
+    {
+      "id": "directory-95",
+      "title": "Multi Robot Coordination For Swarm Robotics",
+      "source": "src/data/swarm-coordination.ts"
+    },
+    {
+      "id": "directory-96",
+      "title": "IoT-Based Smart Home Automation Using ESP32",
+      "source": "src/data/esp32-smart-home.ts"
+    },
+    {
+      "id": "directory-97",
+      "title": "ESP32-CAM-Based Smart Security and Surveillance System",
+      "source": "src/data/esp32-door-camera.ts"
+    },
+    {
+      "id": "directory-98",
+      "title": "Face Recognition-Based Attendance System",
+      "source": "src/data/attendance-project.ts"
+    },
+    {
+      "id": "directory-99",
+      "title": "Voice-Controlled Home Automation Using ESP32",
+      "source": "src/data/voice-home.ts"
+    },
+    {
+      "id": "directory-100",
+      "title": "IoT Fruit Sweetness Prediction System (ML & Flask)",
+      "source": "src/data/fruit-sweetness.ts"
+    },
+    {
+      "id": "directory-101",
+      "title": "Blockchain-based e-voting system & organic agriculture",
+      "source": "src/data/classroom-ledger-project.ts"
+    },
+    {
+      "id": "directory-102",
+      "title": "Smart stand-up wheelchair using Raspberry Pi & RF",
+      "source": "src/data/stand-up-chair-project.ts"
+    },
+    {
+      "id": "directory-103",
+      "title": "Face Recognition Door Lock System Using Raspberry Pi",
+      "source": "src/data/pi-face-lock.ts"
+    },
+    {
+      "id": "directory-104",
+      "title": "IOT Garbage Monitoring Using Raspberry Pi",
+      "source": "src/data/pi-bin-monitor.ts"
+    },
+    {
+      "id": "directory-105",
+      "title": "Object Tracker & Follower Robot Using Raspberry Pi",
+      "source": "src/data/pi-object-follower.ts"
+    },
+    {
+      "id": "directory-106",
+      "title": "Voice Based Hot Cold-Water Dispenser System (Ras Pi)",
+      "source": "src/data/voice-water.ts"
+    },
+    {
+      "id": "directory-107",
+      "title": "Web app job portal for freelancers in the IT sector",
+      "source": "src/data/freelancer-project.ts"
+    },
+    {
+      "id": "directory-108",
+      "title": "Data analysis to improve public transport routes",
+      "source": "src/data/transit-project.ts"
+    },
+    {
+      "id": "directory-109",
+      "title": "AI tool to detect phone user demographics",
+      "source": "src/data/phone-cohort-project.ts"
+    },
+    {
+      "id": "directory-110",
+      "title": "Chat application with end-to-end encryption",
+      "source": "src/data/private-chat-project.ts"
+    },
+    {
+      "id": "directory-111",
+      "title": "Social media trend analysis for stock market prediction",
+      "source": "src/data/stock-trend-project.ts"
+    },
+    {
+      "id": "directory-112",
+      "title": "Machine learning prediction app for customer attrition",
+      "source": "src/data/attrition-project.ts"
+    },
+    {
+      "id": "directory-113",
+      "title": "AI early prediction of forest fires using satellite imagery",
+      "source": "src/data/forest-fire-project.ts"
+    }
+  ],
+  "phase2PendingCount": 61,
+  "candidate": "directory-79"
+}

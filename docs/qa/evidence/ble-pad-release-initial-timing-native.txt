@@ -1,0 +1,14 @@
+Normal public gamepad workshop release PASS 1300
+BLE pad release browser closed
+AssertionError [ERR_ASSERTION]: Expected values to be strictly equal:
+
+0 !== 6
+
+    at /Users/macbookpro/Documents/ChatGPT/atlas/VisionicX_AI_Robotics_Atlas/scripts/inspect-ble-pad-release.cjs:2:852 {
+  generatedMessage: true,
+  code: 'ERR_ASSERTION',
+  actual: 0,
+  expected: 6,
+  operator: 'strictEqual',
+  diff: 'simple'
+}

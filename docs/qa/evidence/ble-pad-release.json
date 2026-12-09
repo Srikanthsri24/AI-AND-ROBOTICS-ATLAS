@@ -1,0 +1,33 @@
+{
+  "scope": "Normal public routes/filter after directory-78 registration. Both widths; natural first fit and public component-guide return. Complements the full unseeded54fitting preview tour and full public finished demo. Registration inventory is not a blanket visual-quality certification of116workshops.",
+  "rows": [
+    {
+      "width": 1300,
+      "registeredWorkshops": 116,
+      "publishedGuides": 150,
+      "pageSize": 15,
+      "gamepadInWorkshopFilter": true,
+      "sixStages": true,
+      "noPreviewQuery": true,
+      "naturalFirstFit": true,
+      "guideReturnRestoresActualFit": true,
+      "powerAndProgramOff": true,
+      "nextUnfinishedWorkshopExcluded": true,
+      "errors": []
+    },
+    {
+      "width": 390,
+      "registeredWorkshops": 116,
+      "publishedGuides": 150,
+      "pageSize": 15,
+      "gamepadInWorkshopFilter": true,
+      "sixStages": true,
+      "noPreviewQuery": true,
+      "naturalFirstFit": true,
+      "guideReturnRestoresActualFit": true,
+      "powerAndProgramOff": true,
+      "nextUnfinishedWorkshopExcluded": true,
+      "errors": []
+    }
+  ]
+}

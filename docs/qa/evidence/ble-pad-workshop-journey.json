@@ -1,0 +1,495 @@
+{
+  "scope": "Natural full Atlas preview journey:19base+24ends+11enclosure fittings with actual visible first-surface labels, guide-return after first fit, bothUSBends, observed upload andRight/local-host movement, neutral release. Phone reload restores seated kit/cable positions but output/host/program off. No authored poses seeded. Not arbitrary paths/forces/manufacturing or all-owner native pointer proof.",
+  "fittings": [
+    {
+      "phase": "prepare",
+      "id": "support-0",
+      "label": {
+        "selected": "bp-board-support-0",
+        "visible": true,
+        "owner": "bp-board-support-0"
+      }
+    },
+    {
+      "phase": "prepare",
+      "id": "support-1",
+      "label": {
+        "selected": "bp-board-support-1",
+        "visible": true,
+        "owner": "bp-board-support-1"
+      }
+    },
+    {
+      "phase": "prepare",
+      "id": "board",
+      "label": {
+        "selected": "esp-pcb",
+        "visible": true,
+        "owner": "esp-pcb"
+      }
+    },
+    {
+      "phase": "prepare",
+      "id": "mini-up",
+      "label": {
+        "selected": "bp-up/lf-bb-shell",
+        "visible": true,
+        "owner": "bp-up/lf-bb-shell"
+      }
+    },
+    {
+      "phase": "prepare",
+      "id": "mini-down",
+      "label": {
+        "selected": "bp-down/lf-bb-shell",
+        "visible": true,
+        "owner": "bp-down/lf-bb-shell"
+      }
+    },
+    {
+      "phase": "prepare",
+      "id": "mini-left",
+      "label": {
+        "selected": "bp-left/lf-bb-shell",
+        "visible": true,
+        "owner": "bp-left/lf-bb-shell"
+      }
+    },
+    {
+      "phase": "prepare",
+      "id": "mini-right",
+      "label": {
+        "selected": "bp-right/lf-bb-shell",
+        "visible": true,
+        "owner": "bp-right/lf-bb-shell"
+      }
+    },
+    {
+      "phase": "prepare",
+      "id": "mini-a",
+      "label": {
+        "selected": "bp-a/lf-bb-shell",
+        "visible": true,
+        "owner": "bp-a/lf-bb-shell"
+      }
+    },
+    {
+      "phase": "prepare",
+      "id": "mini-b",
+      "label": {
+        "selected": "bp-b/lf-bb-shell",
+        "visible": true,
+        "owner": "bp-b/lf-bb-shell"
+      }
+    },
+    {
+      "phase": "prepare",
+      "id": "switch-up",
+      "label": {
+        "selected": "bp-up/lf-start-case",
+        "visible": true,
+        "owner": "bp-up/lf-start-case"
+      }
+    },
+    {
+      "phase": "prepare",
+      "id": "switch-down",
+      "label": {
+        "selected": "bp-down/lf-start-case",
+        "visible": true,
+        "owner": "bp-down/lf-start-case"
+      }
+    },
+    {
+      "phase": "prepare",
+      "id": "switch-left",
+      "label": {
+        "selected": "bp-left/lf-start-case",
+        "visible": true,
+        "owner": "bp-left/lf-start-case"
+      }
+    },
+    {
+      "phase": "prepare",
+      "id": "switch-right",
+      "label": {
+        "selected": "bp-right/lf-start-case",
+        "visible": true,
+        "owner": "bp-right/lf-start-case"
+      }
+    },
+    {
+      "phase": "prepare",
+      "id": "switch-a",
+      "label": {
+        "selected": "bp-a/lf-start-case",
+        "visible": true,
+        "owner": "bp-a/lf-start-case"
+      }
+    },
+    {
+      "phase": "prepare",
+      "id": "switch-b",
+      "label": {
+        "selected": "bp-b/lf-start-case",
+        "visible": true,
+        "owner": "bp-b/lf-start-case"
+      }
+    },
+    {
+      "phase": "prepare",
+      "id": "post-0",
+      "label": {
+        "selected": "bp-post-0",
+        "visible": true,
+        "owner": "bp-post-0"
+      }
+    },
+    {
+      "phase": "prepare",
+      "id": "post-1",
+      "label": {
+        "selected": "bp-post-1",
+        "visible": true,
+        "owner": "bp-post-1"
+      }
+    },
+    {
+      "phase": "prepare",
+      "id": "post-2",
+      "label": {
+        "selected": "bp-post-2",
+        "visible": true,
+        "owner": "bp-post-2"
+      }
+    },
+    {
+      "phase": "prepare",
+      "id": "post-3",
+      "label": {
+        "selected": "bp-post-3",
+        "visible": true,
+        "owner": "bp-post-3"
+      }
+    },
+    {
+      "phase": "wires",
+      "id": "ground-up-end-0",
+      "label": {
+        "selected": "bp-end-12-grip",
+        "visible": true,
+        "owner": "bp-end-12-grip"
+      }
+    },
+    {
+      "phase": "wires",
+      "id": "ground-up-end-1",
+      "label": {
+        "selected": "bp-end-13-grip",
+        "visible": true,
+        "owner": "bp-end-13-grip"
+      }
+    },
+    {
+      "phase": "wires",
+      "id": "ground-left-end-0",
+      "label": {
+        "selected": "bp-end-14-grip",
+        "visible": true,
+        "owner": "bp-end-14-grip"
+      }
+    },
+    {
+      "phase": "wires",
+      "id": "ground-left-end-1",
+      "label": {
+        "selected": "bp-end-15-grip",
+        "visible": true,
+        "owner": "bp-end-15-grip"
+      }
+    },
+    {
+      "phase": "wires",
+      "id": "ground-down-end-0",
+      "label": {
+        "selected": "bp-end-16-grip",
+        "visible": true,
+        "owner": "bp-end-16-grip"
+      }
+    },
+    {
+      "phase": "wires",
+      "id": "ground-down-end-1",
+      "label": {
+        "selected": "bp-end-17-grip",
+        "visible": true,
+        "owner": "bp-end-17-grip"
+      }
+    },
+    {
+      "phase": "wires",
+      "id": "ground-right-end-0",
+      "label": {
+        "selected": "bp-end-18-grip",
+        "visible": true,
+        "owner": "bp-end-18-grip"
+      }
+    },
+    {
+      "phase": "wires",
+      "id": "ground-right-end-1",
+      "label": {
+        "selected": "bp-end-19-grip",
+        "visible": true,
+        "owner": "bp-end-19-grip"
+      }
+    },
+    {
+      "phase": "wires",
+      "id": "ground-a-end-0",
+      "label": {
+        "selected": "bp-end-20-grip",
+        "visible": true,
+        "owner": "bp-end-20-grip"
+      }
+    },
+    {
+      "phase": "wires",
+      "id": "ground-a-end-1",
+      "label": {
+        "selected": "bp-end-21-grip",
+        "visible": true,
+        "owner": "bp-end-21-grip"
+      }
+    },
+    {
+      "phase": "wires",
+      "id": "ground-b-end-0",
+      "label": {
+        "selected": "bp-end-22-grip",
+        "visible": true,
+        "owner": "bp-end-22-grip"
+      }
+    },
+    {
+      "phase": "wires",
+      "id": "ground-b-end-1",
+      "label": {
+        "selected": "bp-end-23-grip",
+        "visible": true,
+        "owner": "bp-end-23-grip"
+      }
+    },
+    {
+      "phase": "wires",
+      "id": "signal-up-end-0",
+      "label": {
+        "selected": "bp-end-0-grip",
+        "visible": true,
+        "owner": "bp-end-0-grip"
+      }
+    },
+    {
+      "phase": "wires",
+      "id": "signal-up-end-1",
+      "label": {
+        "selected": "bp-end-1-grip",
+        "visible": true,
+        "owner": "bp-end-1-grip"
+      }
+    },
+    {
+      "phase": "wires",
+      "id": "signal-down-end-0",
+      "label": {
+        "selected": "bp-end-2-grip",
+        "visible": true,
+        "owner": "bp-end-2-grip"
+      }
+    },
+    {
+      "phase": "wires",
+      "id": "signal-down-end-1",
+      "label": {
+        "selected": "bp-end-3-grip",
+        "visible": true,
+        "owner": "bp-end-3-grip"
+      }
+    },
+    {
+      "phase": "wires",
+      "id": "signal-left-end-0",
+      "label": {
+        "selected": "bp-end-4-grip",
+        "visible": true,
+        "owner": "bp-end-4-grip"
+      }
+    },
+    {
+      "phase": "wires",
+      "id": "signal-left-end-1",
+      "label": {
+        "selected": "bp-end-5-grip",
+        "visible": true,
+        "owner": "bp-end-5-grip"
+      }
+    },
+    {
+      "phase": "wires",
+      "id": "signal-right-end-0",
+      "label": {
+        "selected": "bp-end-6-grip",
+        "visible": true,
+        "owner": "bp-end-6-grip"
+      }
+    },
+    {
+      "phase": "wires",
+      "id": "signal-right-end-1",
+      "label": {
+        "selected": "bp-end-7-grip",
+        "visible": true,
+        "owner": "bp-end-7-grip"
+      }
+    },
+    {
+      "phase": "wires",
+      "id": "signal-a-end-0",
+      "label": {
+        "selected": "bp-end-8-grip",
+        "visible": true,
+        "owner": "bp-end-8-grip"
+      }
+    },
+    {
+      "phase": "wires",
+      "id": "signal-a-end-1",
+      "label": {
+        "selected": "bp-end-9-grip",
+        "visible": true,
+        "owner": "bp-end-9-grip"
+      }
+    },
+    {
+      "phase": "wires",
+      "id": "signal-b-end-0",
+      "label": {
+        "selected": "bp-end-10-grip",
+        "visible": true,
+        "owner": "bp-end-10-grip"
+      }
+    },
+    {
+      "phase": "wires",
+      "id": "signal-b-end-1",
+      "label": {
+        "selected": "bp-end-11-grip",
+        "visible": true,
+        "owner": "bp-end-11-grip"
+      }
+    },
+    {
+      "phase": "closure",
+      "id": "hat-up",
+      "label": {
+        "selected": "bp-hat-up",
+        "visible": true,
+        "owner": "bp-hat-up"
+      }
+    },
+    {
+      "phase": "closure",
+      "id": "hat-down",
+      "label": {
+        "selected": "bp-hat-down",
+        "visible": true,
+        "owner": "bp-hat-down"
+      }
+    },
+    {
+      "phase": "closure",
+      "id": "hat-left",
+      "label": {
+        "selected": "bp-hat-left",
+        "visible": true,
+        "owner": "bp-hat-left"
+      }
+    },
+    {
+      "phase": "closure",
+      "id": "hat-right",
+      "label": {
+        "selected": "bp-hat-right",
+        "visible": true,
+        "owner": "bp-hat-right"
+      }
+    },
+    {
+      "phase": "closure",
+      "id": "hat-a",
+      "label": {
+        "selected": "bp-hat-a",
+        "visible": true,
+        "owner": "bp-hat-a"
+      }
+    },
+    {
+      "phase": "closure",
+      "id": "hat-b",
+      "label": {
+        "selected": "bp-hat-b",
+        "visible": true,
+        "owner": "bp-hat-b"
+      }
+    },
+    {
+      "phase": "closure",
+      "id": "faceplate",
+      "label": {
+        "selected": "bp-faceplate",
+        "visible": true,
+        "owner": "bp-faceplate"
+      }
+    },
+    {
+      "phase": "closure",
+      "id": "screw-0",
+      "label": {
+        "selected": "bp-screw-0",
+        "visible": true,
+        "owner": "bp-screw-0"
+      }
+    },
+    {
+      "phase": "closure",
+      "id": "screw-1",
+      "label": {
+        "selected": "bp-screw-1",
+        "visible": true,
+        "owner": "bp-screw-1"
+      }
+    },
+    {
+      "phase": "closure",
+      "id": "screw-2",
+      "label": {
+        "selected": "bp-screw-2",
+        "visible": true,
+        "owner": "bp-screw-2"
+      }
+    },
+    {
+      "phase": "closure",
+      "id": "screw-3",
+      "label": {
+        "selected": "bp-screw-3",
+        "visible": true,
+        "owner": "bp-screw-3"
+      }
+    }
+  ],
+  "guideReturn": true,
+  "programming": true,
+  "mobileRestore": true,
+  "errors": []
+}
