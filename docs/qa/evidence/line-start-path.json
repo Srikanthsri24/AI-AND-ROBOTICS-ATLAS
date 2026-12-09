@@ -1,0 +1,563 @@
+{
+  "scope": "Private USB/Start-path diagnostic, actual rendered four-leg switch, cap/stem motion, two observed wire jackets and actual USB contacts. No sketch, internal pull-up or driving session is claimed.",
+  "report": [
+    {
+      "width": 1300,
+      "initial": {
+        "contacts": [
+          {
+            "hole": "E11",
+            "engaged": true,
+            "legJoined": true,
+            "axialOverlap": 1.8000001907348633,
+            "reason": "Actual stamped leg meets both spring faces."
+          },
+          {
+            "hole": "E13",
+            "engaged": true,
+            "legJoined": true,
+            "axialOverlap": 1.8000001907348633,
+            "reason": "Actual stamped leg meets both spring faces."
+          },
+          {
+            "hole": "F11",
+            "engaged": true,
+            "legJoined": true,
+            "axialOverlap": 1.8000001907348633,
+            "reason": "Actual stamped leg meets both spring faces."
+          },
+          {
+            "hole": "F13",
+            "engaged": true,
+            "legJoined": true,
+            "axialOverlap": 1.8000001907348633,
+            "reason": "Actual stamped leg meets both spring faces."
+          }
+        ],
+        "fitted": true,
+        "closed": false,
+        "travel": -3.552713678800501e-15,
+        "usb": false,
+        "inputGrounded": false,
+        "leads": [
+          {
+            "id": "start-input",
+            "from": "uno:D2",
+            "to": "bb:11:C",
+            "conducting": true
+          },
+          {
+            "id": "start-return",
+            "from": "uno:GND-D",
+            "to": "bb:11:H",
+            "conducting": true
+          }
+        ],
+        "commands": [
+          0,
+          0
+        ]
+      },
+      "pressed": {
+        "contacts": [
+          {
+            "hole": "E11",
+            "engaged": true,
+            "legJoined": true,
+            "axialOverlap": 1.8000001907348633,
+            "reason": "Actual stamped leg meets both spring faces."
+          },
+          {
+            "hole": "E13",
+            "engaged": true,
+            "legJoined": true,
+            "axialOverlap": 1.8000001907348633,
+            "reason": "Actual stamped leg meets both spring faces."
+          },
+          {
+            "hole": "F11",
+            "engaged": true,
+            "legJoined": true,
+            "axialOverlap": 1.8000001907348633,
+            "reason": "Actual stamped leg meets both spring faces."
+          },
+          {
+            "hole": "F13",
+            "engaged": true,
+            "legJoined": true,
+            "axialOverlap": 1.8000001907348633,
+            "reason": "Actual stamped leg meets both spring faces."
+          }
+        ],
+        "fitted": true,
+        "closed": true,
+        "travel": 0.3999242232699025,
+        "usb": true,
+        "inputGrounded": true,
+        "leads": [
+          {
+            "id": "start-input",
+            "from": "uno:D2",
+            "to": "bb:11:C",
+            "conducting": true
+          },
+          {
+            "id": "start-return",
+            "from": "uno:GND-D",
+            "to": "bb:11:H",
+            "conducting": true
+          }
+        ],
+        "commands": [
+          0,
+          0
+        ]
+      },
+      "released": {
+        "contacts": [
+          {
+            "hole": "E11",
+            "engaged": true,
+            "legJoined": true,
+            "axialOverlap": 1.8000001907348633,
+            "reason": "Actual stamped leg meets both spring faces."
+          },
+          {
+            "hole": "E13",
+            "engaged": true,
+            "legJoined": true,
+            "axialOverlap": 1.8000001907348633,
+            "reason": "Actual stamped leg meets both spring faces."
+          },
+          {
+            "hole": "F11",
+            "engaged": true,
+            "legJoined": true,
+            "axialOverlap": 1.8000001907348633,
+            "reason": "Actual stamped leg meets both spring faces."
+          },
+          {
+            "hole": "F13",
+            "engaged": true,
+            "legJoined": true,
+            "axialOverlap": 1.8000001907348633,
+            "reason": "Actual stamped leg meets both spring faces."
+          }
+        ],
+        "fitted": true,
+        "closed": false,
+        "travel": 0.00007577590562490855,
+        "usb": true,
+        "inputGrounded": false,
+        "leads": [
+          {
+            "id": "start-input",
+            "from": "uno:D2",
+            "to": "bb:11:C",
+            "conducting": true
+          },
+          {
+            "id": "start-return",
+            "from": "uno:GND-D",
+            "to": "bb:11:H",
+            "conducting": true
+          }
+        ],
+        "commands": [
+          0,
+          0
+        ]
+      },
+      "unusedOpen": {
+        "contacts": [
+          {
+            "hole": "E11",
+            "engaged": true,
+            "legJoined": true,
+            "axialOverlap": 1.8000001907348633,
+            "reason": "Actual stamped leg meets both spring faces."
+          },
+          {
+            "hole": "E13",
+            "engaged": false,
+            "legJoined": false,
+            "axialOverlap": 0,
+            "reason": "Actual leg, terminal bridge or spring contacts are absent."
+          },
+          {
+            "hole": "F11",
+            "engaged": true,
+            "legJoined": true,
+            "axialOverlap": 1.8000001907348633,
+            "reason": "Actual stamped leg meets both spring faces."
+          },
+          {
+            "hole": "F13",
+            "engaged": true,
+            "legJoined": true,
+            "axialOverlap": 1.8000001907348633,
+            "reason": "Actual stamped leg meets both spring faces."
+          }
+        ],
+        "fitted": false,
+        "closed": true,
+        "travel": 0.3999242232699025,
+        "usb": true,
+        "inputGrounded": true,
+        "leads": [
+          {
+            "id": "start-input",
+            "from": "uno:D2",
+            "to": "bb:11:C",
+            "conducting": true
+          },
+          {
+            "id": "start-return",
+            "from": "uno:GND-D",
+            "to": "bb:11:H",
+            "conducting": true
+          }
+        ],
+        "commands": [
+          0,
+          0
+        ]
+      },
+      "bothOpen": {
+        "contacts": [
+          {
+            "hole": "E11",
+            "engaged": false,
+            "legJoined": false,
+            "axialOverlap": 0,
+            "reason": "Actual leg, terminal bridge or spring contacts are absent."
+          },
+          {
+            "hole": "E13",
+            "engaged": false,
+            "legJoined": false,
+            "axialOverlap": 0,
+            "reason": "Actual leg, terminal bridge or spring contacts are absent."
+          },
+          {
+            "hole": "F11",
+            "engaged": true,
+            "legJoined": true,
+            "axialOverlap": 1.8000001907348633,
+            "reason": "Actual stamped leg meets both spring faces."
+          },
+          {
+            "hole": "F13",
+            "engaged": true,
+            "legJoined": true,
+            "axialOverlap": 1.8000001907348633,
+            "reason": "Actual stamped leg meets both spring faces."
+          }
+        ],
+        "fitted": false,
+        "closed": true,
+        "travel": 0.3999999991755452,
+        "usb": true,
+        "inputGrounded": false,
+        "leads": [
+          {
+            "id": "start-input",
+            "from": "uno:D2",
+            "to": "bb:11:C",
+            "conducting": true
+          },
+          {
+            "id": "start-return",
+            "from": "uno:GND-D",
+            "to": "bb:11:H",
+            "conducting": true
+          }
+        ],
+        "commands": [
+          0,
+          0
+        ]
+      },
+      "errors": []
+    },
+    {
+      "width": 390,
+      "initial": {
+        "contacts": [
+          {
+            "hole": "E11",
+            "engaged": true,
+            "legJoined": true,
+            "axialOverlap": 1.8000001907348633,
+            "reason": "Actual stamped leg meets both spring faces."
+          },
+          {
+            "hole": "E13",
+            "engaged": true,
+            "legJoined": true,
+            "axialOverlap": 1.8000001907348633,
+            "reason": "Actual stamped leg meets both spring faces."
+          },
+          {
+            "hole": "F11",
+            "engaged": true,
+            "legJoined": true,
+            "axialOverlap": 1.8000001907348633,
+            "reason": "Actual stamped leg meets both spring faces."
+          },
+          {
+            "hole": "F13",
+            "engaged": true,
+            "legJoined": true,
+            "axialOverlap": 1.8000001907348633,
+            "reason": "Actual stamped leg meets both spring faces."
+          }
+        ],
+        "fitted": true,
+        "closed": false,
+        "travel": -3.552713678800501e-15,
+        "usb": false,
+        "inputGrounded": false,
+        "leads": [
+          {
+            "id": "start-input",
+            "from": "uno:D2",
+            "to": "bb:11:C",
+            "conducting": true
+          },
+          {
+            "id": "start-return",
+            "from": "uno:GND-D",
+            "to": "bb:11:H",
+            "conducting": true
+          }
+        ],
+        "commands": [
+          0,
+          0
+        ]
+      },
+      "pressed": {
+        "contacts": [
+          {
+            "hole": "E11",
+            "engaged": true,
+            "legJoined": true,
+            "axialOverlap": 1.8000001907348633,
+            "reason": "Actual stamped leg meets both spring faces."
+          },
+          {
+            "hole": "E13",
+            "engaged": true,
+            "legJoined": true,
+            "axialOverlap": 1.8000001907348633,
+            "reason": "Actual stamped leg meets both spring faces."
+          },
+          {
+            "hole": "F11",
+            "engaged": true,
+            "legJoined": true,
+            "axialOverlap": 1.8000001907348633,
+            "reason": "Actual stamped leg meets both spring faces."
+          },
+          {
+            "hole": "F13",
+            "engaged": true,
+            "legJoined": true,
+            "axialOverlap": 1.8000001907348633,
+            "reason": "Actual stamped leg meets both spring faces."
+          }
+        ],
+        "fitted": true,
+        "closed": true,
+        "travel": 0.3999242232699025,
+        "usb": true,
+        "inputGrounded": true,
+        "leads": [
+          {
+            "id": "start-input",
+            "from": "uno:D2",
+            "to": "bb:11:C",
+            "conducting": true
+          },
+          {
+            "id": "start-return",
+            "from": "uno:GND-D",
+            "to": "bb:11:H",
+            "conducting": true
+          }
+        ],
+        "commands": [
+          0,
+          0
+        ]
+      },
+      "released": {
+        "contacts": [
+          {
+            "hole": "E11",
+            "engaged": true,
+            "legJoined": true,
+            "axialOverlap": 1.8000001907348633,
+            "reason": "Actual stamped leg meets both spring faces."
+          },
+          {
+            "hole": "E13",
+            "engaged": true,
+            "legJoined": true,
+            "axialOverlap": 1.8000001907348633,
+            "reason": "Actual stamped leg meets both spring faces."
+          },
+          {
+            "hole": "F11",
+            "engaged": true,
+            "legJoined": true,
+            "axialOverlap": 1.8000001907348633,
+            "reason": "Actual stamped leg meets both spring faces."
+          },
+          {
+            "hole": "F13",
+            "engaged": true,
+            "legJoined": true,
+            "axialOverlap": 1.8000001907348633,
+            "reason": "Actual stamped leg meets both spring faces."
+          }
+        ],
+        "fitted": true,
+        "closed": false,
+        "travel": 0.00007577590562490855,
+        "usb": true,
+        "inputGrounded": false,
+        "leads": [
+          {
+            "id": "start-input",
+            "from": "uno:D2",
+            "to": "bb:11:C",
+            "conducting": true
+          },
+          {
+            "id": "start-return",
+            "from": "uno:GND-D",
+            "to": "bb:11:H",
+            "conducting": true
+          }
+        ],
+        "commands": [
+          0,
+          0
+        ]
+      },
+      "unusedOpen": {
+        "contacts": [
+          {
+            "hole": "E11",
+            "engaged": true,
+            "legJoined": true,
+            "axialOverlap": 1.8000001907348633,
+            "reason": "Actual stamped leg meets both spring faces."
+          },
+          {
+            "hole": "E13",
+            "engaged": false,
+            "legJoined": false,
+            "axialOverlap": 0,
+            "reason": "Actual leg, terminal bridge or spring contacts are absent."
+          },
+          {
+            "hole": "F11",
+            "engaged": true,
+            "legJoined": true,
+            "axialOverlap": 1.8000001907348633,
+            "reason": "Actual stamped leg meets both spring faces."
+          },
+          {
+            "hole": "F13",
+            "engaged": true,
+            "legJoined": true,
+            "axialOverlap": 1.8000001907348633,
+            "reason": "Actual stamped leg meets both spring faces."
+          }
+        ],
+        "fitted": false,
+        "closed": true,
+        "travel": 0.3999242232699025,
+        "usb": true,
+        "inputGrounded": true,
+        "leads": [
+          {
+            "id": "start-input",
+            "from": "uno:D2",
+            "to": "bb:11:C",
+            "conducting": true
+          },
+          {
+            "id": "start-return",
+            "from": "uno:GND-D",
+            "to": "bb:11:H",
+            "conducting": true
+          }
+        ],
+        "commands": [
+          0,
+          0
+        ]
+      },
+      "bothOpen": {
+        "contacts": [
+          {
+            "hole": "E11",
+            "engaged": false,
+            "legJoined": false,
+            "axialOverlap": 0,
+            "reason": "Actual leg, terminal bridge or spring contacts are absent."
+          },
+          {
+            "hole": "E13",
+            "engaged": false,
+            "legJoined": false,
+            "axialOverlap": 0,
+            "reason": "Actual leg, terminal bridge or spring contacts are absent."
+          },
+          {
+            "hole": "F11",
+            "engaged": true,
+            "legJoined": true,
+            "axialOverlap": 1.8000001907348633,
+            "reason": "Actual stamped leg meets both spring faces."
+          },
+          {
+            "hole": "F13",
+            "engaged": true,
+            "legJoined": true,
+            "axialOverlap": 1.8000001907348633,
+            "reason": "Actual stamped leg meets both spring faces."
+          }
+        ],
+        "fitted": false,
+        "closed": true,
+        "travel": 0.3999999991755452,
+        "usb": true,
+        "inputGrounded": false,
+        "leads": [
+          {
+            "id": "start-input",
+            "from": "uno:D2",
+            "to": "bb:11:C",
+            "conducting": true
+          },
+          {
+            "id": "start-return",
+            "from": "uno:GND-D",
+            "to": "bb:11:H",
+            "conducting": true
+          }
+        ],
+        "commands": [
+          0,
+          0
+        ]
+      },
+      "errors": []
+    }
+  ]
+}

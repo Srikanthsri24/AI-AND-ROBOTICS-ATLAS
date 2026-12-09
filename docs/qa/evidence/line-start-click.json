@@ -1,0 +1,51 @@
+{
+  "scope": "Actual native plunger pointer hold/release, retained cap/stem travel, observed USB and two wire paths, surface label. Unprogrammed, motor-off private diagnostic.",
+  "rows": [
+    {
+      "width": 1300,
+      "pressed": {
+        "owner": "lf-start-cap",
+        "selected": "lf-start-cap",
+        "anchor": true,
+        "gap": 0,
+        "travel": 0.39999999999727365,
+        "grounded": true,
+        "contacts": [
+          true,
+          true,
+          true,
+          true
+        ],
+        "commands": [
+          0,
+          0
+        ]
+      },
+      "released": true,
+      "errors": []
+    },
+    {
+      "width": 390,
+      "pressed": {
+        "owner": "lf-start-cap",
+        "selected": "lf-start-cap",
+        "anchor": true,
+        "gap": 0,
+        "travel": 0.39999999999727365,
+        "grounded": true,
+        "contacts": [
+          true,
+          true,
+          true,
+          true
+        ],
+        "commands": [
+          0,
+          0
+        ]
+      },
+      "released": true,
+      "errors": []
+    }
+  ]
+}

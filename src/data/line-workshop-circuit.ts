@@ -30,7 +30,7 @@ export const lineReferenceLeads:LineCircuitLead[]=[
  ['wheel-positive','pack:+','driver:VM'],['wheel-return','pack:-','driver:GND1'],
 ].map(([id,from,to])=>({id,from,to,conducting:true}));
 export const lineReferenceCircuit=()=>lineReferenceLeads.map(w=>({...w}));
-export type LineCircuitInput={leads:readonly LineCircuitLead[];usbPower:boolean;packPower:boolean;buttonInstalled:boolean;buttonPressed:boolean;programLoaded:boolean;controller:Pick<LineControllerState,'pwm'|'standby'>;optical:LineChannels};
+export type LineCircuitInput={leads:readonly LineCircuitLead[];usbPower:boolean;packPower:boolean;buttonInstalled:boolean;buttonPressed:boolean;buttonContacts?:readonly boolean[];programLoaded:boolean;controller:Pick<LineControllerState,'pwm'|'standby'>;optical:LineChannels};
 export type LineCircuitResult={logicPowered:boolean;sensorPowered:boolean;driverLogicPowered:boolean;motorSupplyValid:boolean;commonReference:boolean;inputPressed:boolean;adc:LineChannels|null;standby:'HIGH'|'LOW'|'UNRESOLVED';wheelCommand:[number|null,number|null];faults:string[];referenceMissing:string[];referenceReady:boolean;nets:Record<string,string>};
 export function lineResolveCircuit(input:LineCircuitInput):LineCircuitResult{
  for(const key of ['usbPower','packPower','buttonInstalled','buttonPressed','programLoaded'] as const)if(typeof input[key]!=='boolean')throw new TypeError('Expected boolean '+key);
@@ -40,7 +40,11 @@ export function lineResolveCircuit(input:LineCircuitInput):LineCircuitResult{
  const join=(a:string,b:string)=>{const x=find(a),y=find(b);if(x!==y)roots.set(x<y?y:x,x<y?x:y);},same=(a:string,b:string)=>find(a)===find(b);
  for(const t of lineBreadboardTies)for(let row=1;row<5;row++)join(lineBbPort(t.column,t.bank,0),lineBbPort(t.column,t.bank,row));
  join('uno:GND-D','uno:GND-P1');join('uno:GND-D','uno:GND-P2');join('driver:GND','driver:GND1');join('driver:GND','driver:GND2');
- if(input.buttonInstalled){join(lineBbPort(10,-1,4),lineBbPort(12,-1,4));join(lineBbPort(10,1,0),lineBbPort(12,1,0));if(input.buttonPressed)join(lineBbPort(10,-1,4),lineBbPort(10,1,0));for(const p of lineButtonPins)occupied.set(lineBbPort(p.column,p.bank,p.row),'prepared switch leg');}
+ if(input.buttonContacts!==undefined&&(!Array.isArray(input.buttonContacts)||input.buttonContacts.length!==4||Array.from(input.buttonContacts).some(v=>typeof v!=='boolean')))throw new TypeError('Expected four actual switch-contact flags');
+ const buttonPins=lineButtonPins.filter((_,i)=>input.buttonInstalled&&(input.buttonContacts?.[i]??true));
+ for(const bank of[-1,1]){const group=buttonPins.filter(p=>p.bank===bank);for(let i=1;i<group.length;i++)join(lineBbPort(group[0].column,group[0].bank,group[0].row),lineBbPort(group[i].column,group[i].bank,group[i].row));}
+ if(input.buttonPressed)for(let i=1;i<buttonPins.length;i++)join(lineBbPort(buttonPins[0].column,buttonPins[0].bank,buttonPins[0].row),lineBbPort(buttonPins[i].column,buttonPins[i].bank,buttonPins[i].row));
+ for(const p of buttonPins)occupied.set(lineBbPort(p.column,p.bank,p.row),'prepared switch leg');
  const ids=new Set<string>();for(const w of input.leads){if(ids.has(w.id))throw new RangeError('Duplicate wire id '+w.id);ids.add(w.id);find(w.from);find(w.to);if(typeof w.conducting!=='boolean')throw new TypeError('Expected boolean wire conductivity');for(const end of[w.from,w.to]){if(occupied.has(end))faults.push(`Two external connectors occupy ${end} (${occupied.get(end)} / ${w.id}).`);occupied.set(end,w.id);}if(w.conducting)join(w.from,w.to);}
  if(input.optical.length!==3||input.optical.some(v=>!Number.isInteger(v)||v<0||v>1023)||input.controller.pwm.length!==2||input.controller.pwm.some(v=>!Number.isInteger(v)||v<0||v>255))throw new RangeError('Invalid controller or sensor signal.');
  const ground='uno:GND-D',logic='uno:5V';

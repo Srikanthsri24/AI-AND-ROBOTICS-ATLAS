@@ -64,9 +64,11 @@ function conductorEnd(root:Object3D,node:string):Vector3|null{
 }
 /** Each jacket endpoint is observed from its current retained tube rings. A
  * broken/missing tube index strip or displaced crimp does not conduct. */
-export function lineObservedHarness(root:Object3D):{leads:LineCircuitLead[];contacts:LineContactResult[];jacketFaults:string[]}{
- root.updateWorldMatrix(true,true);const contacts=lineHarnessReferenceNodes.map(node=>lineObservedContact(root,node,true)),byNode=new Map(contacts.map(c=>[c.node,c])),jacketFaults:string[]=[];
- const leads=lineHarnessWires.map(w=>{const group=root.getObjectByName('lf-harness-'+w.id+'-jacket'),mesh=meshes(group)[0],g=mesh?.geometry as any;let joined=visible(group??null)&&!!g?.parameters&&g.type==='TubeGeometry';
+export function lineObservedHarness(root:Object3D,wireIds?:readonly string[]):{leads:LineCircuitLead[];contacts:LineContactResult[];jacketFaults:string[]}{
+ const requested=wireIds?new Set(wireIds):null;if(requested&&[...requested].some(id=>!lineHarnessWires.some(w=>w.id===id)))throw new RangeError('Unknown observed harness wire');
+ const wires=requested?lineHarnessWires.filter(w=>requested.has(w.id)):lineHarnessWires,nodes=requested?[...new Set(wires.flatMap(w=>w.nodes))]:lineHarnessReferenceNodes;
+ root.updateWorldMatrix(true,true);const contacts=nodes.map(node=>lineObservedContact(root,node,true)),byNode=new Map(contacts.map(c=>[c.node,c])),jacketFaults:string[]=[];
+ const leads=wires.map(w=>{const group=root.getObjectByName('lf-harness-'+w.id+'-jacket'),mesh=meshes(group)[0],g=mesh?.geometry as any;let joined=visible(group??null)&&!!g?.parameters&&g.type==='TubeGeometry';
   if(joined){const radial=g.parameters.radialSegments,segments=g.parameters.tubularSegments,p=g.attributes.position;joined=g.index?.count===segments*radial*6;
    for(const end of[0,1]){const ring=new Vector3();for(let k=0;k<radial;k++)ring.add(new Vector3().fromBufferAttribute(p,(end?segments:0)*(radial+1)+k));ring.multiplyScalar(1/radial).applyMatrix4(mesh.matrixWorld).applyMatrix4(new Matrix4().copy(root.matrixWorld).invert());
     const actual=conductorEnd(root,w.nodes[end]);if(!actual||ring.distanceTo(actual)>tolerance)joined=false;
