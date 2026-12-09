@@ -3,6 +3,7 @@ import {useFrame,type ThreeEvent} from '@react-three/fiber';
 import {Text} from '@react-three/drei';
 import {Box3,Group,Matrix4,Path,Quaternion,Shape,Vector2,Vector3} from 'three';
 import {lineChassis as C,lineCradles,lineUnoMounts,lineSensorMounts} from '../data/line-chassis-layout';
+import {linePowerMounts} from '../data/line-power-layout';
 import {lineDriverMounts} from '../data/line-driver-layout';
 import {lineMechanicalPose,type LineMechanicalState} from '../data/line-chassis-assembly';
 import {BluetoothCarWheel} from './BluetoothCarMechanics';
@@ -35,7 +36,7 @@ export default function LineChassisHardware({selected,choose,state,leftAngle=0,r
   points.forEach(([x,z],i)=>i?deck.lineTo(x,-z):deck.moveTo(x,-z));deck.closePath();
   const window=new Path();[[-7.7,63],[-7.7,74],[7.7,74],[7.7,63]].forEach(([x,z],i)=>i?window.lineTo(x,-z):window.moveTo(x,-z));window.closePath();deck.holes.push(window);
   for(const c of lineCradles)hole(deck,c.side*C.flangeX,-c.z,1.1);
-  for(const m of [...lineUnoMounts,...lineSensorMounts,...lineDriverMounts])hole(deck,m.x,-m.z,1.1);
+  for(const m of [...lineUnoMounts,...lineSensorMounts,...lineDriverMounts,...linePowerMounts])hole(deck,m.x,-m.z,1.1);
   hole(deck,0,-C.casterZ,3.1);
   const flange=rectangle(18,8),notchedFlange=new Shape();[[-9,-4],[9,-4],[9,4],[2.15,4],[2.15,-.45],[-2.65,-.45],[-2.65,4],[-9,4]].forEach(([x,y],i)=>i?notchedFlange.lineTo(x,y):notchedFlange.moveTo(x,y));notchedFlange.closePath();for(const s of[flange,notchedFlange]){hole(s,-5.5,0,1.1);hole(s,6.5,0,1.1);}
   const clamp=rectangle(32.75,8);for(const x of[-13.875,13.875])hole(clamp,x,0,1.1);

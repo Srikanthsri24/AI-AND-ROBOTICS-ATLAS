@@ -1,0 +1,21 @@
+import {linePowerMounts,lineBatteryParts,lineLogicParts} from './line-power-layout';
+export type LinePowerState={current:number;completed:number;progress:number;playing:boolean};
+const make=(id:string,parts:string[],label:string,instruction:string,from=20,fastener=false,part=parts[0],axis:'x'|'y'='y')=>({id,parts,part,label,instruction,from,fastener,axis});
+const cells=[0,1,2,3].map(i=>'lf-wheel-cell-'+i),batteryPads=[0,1].map(i=>'lf-wheel-battery-mount-'+i);
+export const linePowerSteps=[
+ ...linePowerMounts.map((m,i)=>make(m.id+'-post',[m.id+'-post'],'Align shelf post '+(i+1),'Keep both sources disconnected. Align the bored insulating post over its specific rear deck hole.',20)),
+ ...linePowerMounts.map((m,i)=>make(m.id+'-base-screw',[m.id+'-base-screw'],'Secure shelf post '+(i+1)+' from below','Support the unpowered deck above the bench. Fit the lower M2×6 screw upward through the actual hole into the post.',-10,true)),
+ make('lf-power-shelf',['lf-power-shelf'],'Lower the rear shelf','Align all four real bores with the posts. The shelf clears the driver and leaves the front electronics accessible.',30),
+ ...linePowerMounts.map((m,i)=>make(m.id+'-top-screw',[m.id+'-top-screw'],'Fit flush shelf screw '+(i+1),'Fit the screw into the real counterbore. Its head finishes flush so the adhesive mounting surface remains clear.',14,true)),
+ ...batteryPads.map((id,i)=>make(id,[id],'Bond holder strip '+(i+1),'Clean and dry the shelf. Bond the 0.8 mm insulating strip and check that the flush screws do not lift it.',15)),
+ make('lf-aa-holder',[...lineBatteryParts.keys()].filter(id=>!cells.includes(id)&&!batteryPads.includes(id)),'Lower the empty switched holder','Leave the accessible motor switch OFF. Seat the empty holder on both strips; its prepared internal switch/contact parts remain together.',30,false,'lf-wheel-battery-holder'),
+ ...cells.map((id,i)=>make(id,[id],'Fit AA cell '+(i+1),'Follow the alternating bay polarity: the raised button is positive. Fit the cell between the actual spring and flat contact. The motor output stays OFF.',22)),
+ ...[0,1].map(i=>make('lf-logic-spacer-'+i,['lf-logic-spacer-'+i],'Seat USB-source riser '+(i+1),'Seat the 4 mm insulating support on the solid rear deck. The pair lifts the bank above the caster stem nut and leaves the driver clear.',15)),
+ ...[0,1].map(i=>make('lf-logic-mount-'+i,['lf-logic-mount-'+i],'Bond USB-source strip '+(i+1),'Bond the strip on its fitted insulating riser, clear of the driver, shelf posts and wheel paths. Keep the source output disabled.',15)),
+ make('lf-usb-bank',[...lineLogicParts.keys()].filter(id=>!id.includes('-mount-')&&!id.includes('-spacer-')),'Slide in the separate USB power bank','Approach from the right at the fitted riser height, below the holder switch. Slide the bank onto both adhesive strips with its USB-A outlet facing rearward. Leave its output OFF and its USB cable disconnected.',30,false,'lf-logic-case','x'),
+];
+export const linePowerActionForPart=new Map(linePowerSteps.flatMap(s=>s.parts.map(id=>[id,s.id]as const)));
+export const linePowerInitial=():LinePowerState=>({current:0,completed:0,progress:0,playing:false});
+export function linePowerTick(s:LinePowerState,ms:number):LinePowerState{if(!Number.isFinite(ms)||ms<0)throw new RangeError('Invalid fitting interval.');if(!s.playing||s.completed>s.current)return s;const progress=Math.min(1,s.progress+ms/2400);return{...s,progress,completed:progress===1?s.current+1:s.completed,playing:progress!==1};}
+export function linePowerNext(s:LinePowerState):LinePowerState{return s.playing||s.completed!==s.current+1||s.current===linePowerSteps.length-1?s:{...s,current:s.current+1,progress:0};}
+export function linePowerPose(s:LinePowerState,id:string){const index=linePowerSteps.findIndex(v=>v.id===id);if(index<0)throw new RangeError('Unknown power fitting '+id);const step=linePowerSteps[index],p=index<s.current||index<s.completed?1:index===s.current?s.progress:0,ease=p*p*(3-2*p),withdrawal=step.from*(1-ease);return{visible:index<=s.current||index<s.completed,withdrawal,offset:[step.axis==='x'?withdrawal:0,step.axis==='y'?withdrawal:0,0]as[number,number,number],turn:step.fastener?Math.max(0,(p-.6)/.4)*Math.PI*4:0};}

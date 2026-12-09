@@ -1,0 +1,1131 @@
+{
+  "controlled": true,
+  "samples": [
+    {
+      "step": 0,
+      "progress": 0,
+      "action": "lf-power-mount-left-rear-post",
+      "moving": 1,
+      "fixed": 1626,
+      "candidates": 0,
+      "collisions": []
+    },
+    {
+      "step": 0,
+      "progress": 0.25,
+      "action": "lf-power-mount-left-rear-post",
+      "moving": 1,
+      "fixed": 1626,
+      "candidates": 0,
+      "collisions": []
+    },
+    {
+      "step": 0,
+      "progress": 0.5,
+      "action": "lf-power-mount-left-rear-post",
+      "moving": 1,
+      "fixed": 1626,
+      "candidates": 0,
+      "collisions": []
+    },
+    {
+      "step": 0,
+      "progress": 0.75,
+      "action": "lf-power-mount-left-rear-post",
+      "moving": 1,
+      "fixed": 1626,
+      "candidates": 0,
+      "collisions": []
+    },
+    {
+      "step": 0,
+      "progress": 1,
+      "action": "lf-power-mount-left-rear-post",
+      "moving": 1,
+      "fixed": 1626,
+      "candidates": 1,
+      "collisions": []
+    },
+    {
+      "step": 1,
+      "progress": 0,
+      "action": "lf-power-mount-left-front-post",
+      "moving": 1,
+      "fixed": 1627,
+      "candidates": 0,
+      "collisions": []
+    },
+    {
+      "step": 1,
+      "progress": 0.25,
+      "action": "lf-power-mount-left-front-post",
+      "moving": 1,
+      "fixed": 1627,
+      "candidates": 0,
+      "collisions": []
+    },
+    {
+      "step": 1,
+      "progress": 0.5,
+      "action": "lf-power-mount-left-front-post",
+      "moving": 1,
+      "fixed": 1627,
+      "candidates": 0,
+      "collisions": []
+    },
+    {
+      "step": 1,
+      "progress": 0.75,
+      "action": "lf-power-mount-left-front-post",
+      "moving": 1,
+      "fixed": 1627,
+      "candidates": 0,
+      "collisions": []
+    },
+    {
+      "step": 1,
+      "progress": 1,
+      "action": "lf-power-mount-left-front-post",
+      "moving": 1,
+      "fixed": 1627,
+      "candidates": 1,
+      "collisions": []
+    },
+    {
+      "step": 2,
+      "progress": 0,
+      "action": "lf-power-mount-right-rear-post",
+      "moving": 1,
+      "fixed": 1628,
+      "candidates": 0,
+      "collisions": []
+    },
+    {
+      "step": 2,
+      "progress": 0.25,
+      "action": "lf-power-mount-right-rear-post",
+      "moving": 1,
+      "fixed": 1628,
+      "candidates": 0,
+      "collisions": []
+    },
+    {
+      "step": 2,
+      "progress": 0.5,
+      "action": "lf-power-mount-right-rear-post",
+      "moving": 1,
+      "fixed": 1628,
+      "candidates": 0,
+      "collisions": []
+    },
+    {
+      "step": 2,
+      "progress": 0.75,
+      "action": "lf-power-mount-right-rear-post",
+      "moving": 1,
+      "fixed": 1628,
+      "candidates": 0,
+      "collisions": []
+    },
+    {
+      "step": 2,
+      "progress": 1,
+      "action": "lf-power-mount-right-rear-post",
+      "moving": 1,
+      "fixed": 1628,
+      "candidates": 1,
+      "collisions": []
+    },
+    {
+      "step": 3,
+      "progress": 0,
+      "action": "lf-power-mount-right-front-post",
+      "moving": 1,
+      "fixed": 1629,
+      "candidates": 0,
+      "collisions": []
+    },
+    {
+      "step": 3,
+      "progress": 0.25,
+      "action": "lf-power-mount-right-front-post",
+      "moving": 1,
+      "fixed": 1629,
+      "candidates": 0,
+      "collisions": []
+    },
+    {
+      "step": 3,
+      "progress": 0.5,
+      "action": "lf-power-mount-right-front-post",
+      "moving": 1,
+      "fixed": 1629,
+      "candidates": 0,
+      "collisions": []
+    },
+    {
+      "step": 3,
+      "progress": 0.75,
+      "action": "lf-power-mount-right-front-post",
+      "moving": 1,
+      "fixed": 1629,
+      "candidates": 0,
+      "collisions": []
+    },
+    {
+      "step": 3,
+      "progress": 1,
+      "action": "lf-power-mount-right-front-post",
+      "moving": 1,
+      "fixed": 1629,
+      "candidates": 1,
+      "collisions": []
+    },
+    {
+      "step": 4,
+      "progress": 0,
+      "action": "lf-power-mount-left-rear-base-screw",
+      "moving": 3,
+      "fixed": 1630,
+      "candidates": 0,
+      "collisions": []
+    },
+    {
+      "step": 4,
+      "progress": 0.25,
+      "action": "lf-power-mount-left-rear-base-screw",
+      "moving": 3,
+      "fixed": 1630,
+      "candidates": 0,
+      "collisions": []
+    },
+    {
+      "step": 4,
+      "progress": 0.5,
+      "action": "lf-power-mount-left-rear-base-screw",
+      "moving": 3,
+      "fixed": 1630,
+      "candidates": 1,
+      "collisions": []
+    },
+    {
+      "step": 4,
+      "progress": 0.75,
+      "action": "lf-power-mount-left-rear-base-screw",
+      "moving": 3,
+      "fixed": 1630,
+      "candidates": 2,
+      "collisions": []
+    },
+    {
+      "step": 4,
+      "progress": 1,
+      "action": "lf-power-mount-left-rear-base-screw",
+      "moving": 3,
+      "fixed": 1630,
+      "candidates": 3,
+      "collisions": []
+    },
+    {
+      "step": 5,
+      "progress": 0,
+      "action": "lf-power-mount-left-front-base-screw",
+      "moving": 3,
+      "fixed": 1633,
+      "candidates": 0,
+      "collisions": []
+    },
+    {
+      "step": 5,
+      "progress": 0.25,
+      "action": "lf-power-mount-left-front-base-screw",
+      "moving": 3,
+      "fixed": 1633,
+      "candidates": 0,
+      "collisions": []
+    },
+    {
+      "step": 5,
+      "progress": 0.5,
+      "action": "lf-power-mount-left-front-base-screw",
+      "moving": 3,
+      "fixed": 1633,
+      "candidates": 1,
+      "collisions": []
+    },
+    {
+      "step": 5,
+      "progress": 0.75,
+      "action": "lf-power-mount-left-front-base-screw",
+      "moving": 3,
+      "fixed": 1633,
+      "candidates": 2,
+      "collisions": []
+    },
+    {
+      "step": 5,
+      "progress": 1,
+      "action": "lf-power-mount-left-front-base-screw",
+      "moving": 3,
+      "fixed": 1633,
+      "candidates": 3,
+      "collisions": []
+    },
+    {
+      "step": 6,
+      "progress": 0,
+      "action": "lf-power-mount-right-rear-base-screw",
+      "moving": 3,
+      "fixed": 1636,
+      "candidates": 0,
+      "collisions": []
+    },
+    {
+      "step": 6,
+      "progress": 0.25,
+      "action": "lf-power-mount-right-rear-base-screw",
+      "moving": 3,
+      "fixed": 1636,
+      "candidates": 0,
+      "collisions": []
+    },
+    {
+      "step": 6,
+      "progress": 0.5,
+      "action": "lf-power-mount-right-rear-base-screw",
+      "moving": 3,
+      "fixed": 1636,
+      "candidates": 1,
+      "collisions": []
+    },
+    {
+      "step": 6,
+      "progress": 0.75,
+      "action": "lf-power-mount-right-rear-base-screw",
+      "moving": 3,
+      "fixed": 1636,
+      "candidates": 2,
+      "collisions": []
+    },
+    {
+      "step": 6,
+      "progress": 1,
+      "action": "lf-power-mount-right-rear-base-screw",
+      "moving": 3,
+      "fixed": 1636,
+      "candidates": 3,
+      "collisions": []
+    },
+    {
+      "step": 7,
+      "progress": 0,
+      "action": "lf-power-mount-right-front-base-screw",
+      "moving": 3,
+      "fixed": 1639,
+      "candidates": 0,
+      "collisions": []
+    },
+    {
+      "step": 7,
+      "progress": 0.25,
+      "action": "lf-power-mount-right-front-base-screw",
+      "moving": 3,
+      "fixed": 1639,
+      "candidates": 0,
+      "collisions": []
+    },
+    {
+      "step": 7,
+      "progress": 0.5,
+      "action": "lf-power-mount-right-front-base-screw",
+      "moving": 3,
+      "fixed": 1639,
+      "candidates": 1,
+      "collisions": []
+    },
+    {
+      "step": 7,
+      "progress": 0.75,
+      "action": "lf-power-mount-right-front-base-screw",
+      "moving": 3,
+      "fixed": 1639,
+      "candidates": 2,
+      "collisions": []
+    },
+    {
+      "step": 7,
+      "progress": 1,
+      "action": "lf-power-mount-right-front-base-screw",
+      "moving": 3,
+      "fixed": 1639,
+      "candidates": 3,
+      "collisions": []
+    },
+    {
+      "step": 8,
+      "progress": 0,
+      "action": "lf-power-shelf",
+      "moving": 2,
+      "fixed": 1642,
+      "candidates": 0,
+      "collisions": []
+    },
+    {
+      "step": 8,
+      "progress": 0.25,
+      "action": "lf-power-shelf",
+      "moving": 2,
+      "fixed": 1642,
+      "candidates": 0,
+      "collisions": []
+    },
+    {
+      "step": 8,
+      "progress": 0.5,
+      "action": "lf-power-shelf",
+      "moving": 2,
+      "fixed": 1642,
+      "candidates": 0,
+      "collisions": []
+    },
+    {
+      "step": 8,
+      "progress": 0.75,
+      "action": "lf-power-shelf",
+      "moving": 2,
+      "fixed": 1642,
+      "candidates": 0,
+      "collisions": []
+    },
+    {
+      "step": 8,
+      "progress": 1,
+      "action": "lf-power-shelf",
+      "moving": 2,
+      "fixed": 1642,
+      "candidates": 0,
+      "collisions": []
+    },
+    {
+      "step": 9,
+      "progress": 0,
+      "action": "lf-power-mount-left-rear-top-screw",
+      "moving": 3,
+      "fixed": 1644,
+      "candidates": 0,
+      "collisions": []
+    },
+    {
+      "step": 9,
+      "progress": 0.25,
+      "action": "lf-power-mount-left-rear-top-screw",
+      "moving": 3,
+      "fixed": 1644,
+      "candidates": 0,
+      "collisions": []
+    },
+    {
+      "step": 9,
+      "progress": 0.5,
+      "action": "lf-power-mount-left-rear-top-screw",
+      "moving": 3,
+      "fixed": 1644,
+      "candidates": 1,
+      "collisions": []
+    },
+    {
+      "step": 9,
+      "progress": 0.75,
+      "action": "lf-power-mount-left-rear-top-screw",
+      "moving": 3,
+      "fixed": 1644,
+      "candidates": 3,
+      "collisions": []
+    },
+    {
+      "step": 9,
+      "progress": 1,
+      "action": "lf-power-mount-left-rear-top-screw",
+      "moving": 3,
+      "fixed": 1644,
+      "candidates": 5,
+      "collisions": []
+    },
+    {
+      "step": 10,
+      "progress": 0,
+      "action": "lf-power-mount-left-front-top-screw",
+      "moving": 3,
+      "fixed": 1647,
+      "candidates": 0,
+      "collisions": []
+    },
+    {
+      "step": 10,
+      "progress": 0.25,
+      "action": "lf-power-mount-left-front-top-screw",
+      "moving": 3,
+      "fixed": 1647,
+      "candidates": 0,
+      "collisions": []
+    },
+    {
+      "step": 10,
+      "progress": 0.5,
+      "action": "lf-power-mount-left-front-top-screw",
+      "moving": 3,
+      "fixed": 1647,
+      "candidates": 1,
+      "collisions": []
+    },
+    {
+      "step": 10,
+      "progress": 0.75,
+      "action": "lf-power-mount-left-front-top-screw",
+      "moving": 3,
+      "fixed": 1647,
+      "candidates": 3,
+      "collisions": []
+    },
+    {
+      "step": 10,
+      "progress": 1,
+      "action": "lf-power-mount-left-front-top-screw",
+      "moving": 3,
+      "fixed": 1647,
+      "candidates": 5,
+      "collisions": []
+    },
+    {
+      "step": 11,
+      "progress": 0,
+      "action": "lf-power-mount-right-rear-top-screw",
+      "moving": 3,
+      "fixed": 1650,
+      "candidates": 0,
+      "collisions": []
+    },
+    {
+      "step": 11,
+      "progress": 0.25,
+      "action": "lf-power-mount-right-rear-top-screw",
+      "moving": 3,
+      "fixed": 1650,
+      "candidates": 0,
+      "collisions": []
+    },
+    {
+      "step": 11,
+      "progress": 0.5,
+      "action": "lf-power-mount-right-rear-top-screw",
+      "moving": 3,
+      "fixed": 1650,
+      "candidates": 1,
+      "collisions": []
+    },
+    {
+      "step": 11,
+      "progress": 0.75,
+      "action": "lf-power-mount-right-rear-top-screw",
+      "moving": 3,
+      "fixed": 1650,
+      "candidates": 3,
+      "collisions": []
+    },
+    {
+      "step": 11,
+      "progress": 1,
+      "action": "lf-power-mount-right-rear-top-screw",
+      "moving": 3,
+      "fixed": 1650,
+      "candidates": 5,
+      "collisions": []
+    },
+    {
+      "step": 12,
+      "progress": 0,
+      "action": "lf-power-mount-right-front-top-screw",
+      "moving": 3,
+      "fixed": 1653,
+      "candidates": 0,
+      "collisions": []
+    },
+    {
+      "step": 12,
+      "progress": 0.25,
+      "action": "lf-power-mount-right-front-top-screw",
+      "moving": 3,
+      "fixed": 1653,
+      "candidates": 0,
+      "collisions": []
+    },
+    {
+      "step": 12,
+      "progress": 0.5,
+      "action": "lf-power-mount-right-front-top-screw",
+      "moving": 3,
+      "fixed": 1653,
+      "candidates": 1,
+      "collisions": []
+    },
+    {
+      "step": 12,
+      "progress": 0.75,
+      "action": "lf-power-mount-right-front-top-screw",
+      "moving": 3,
+      "fixed": 1653,
+      "candidates": 3,
+      "collisions": []
+    },
+    {
+      "step": 12,
+      "progress": 1,
+      "action": "lf-power-mount-right-front-top-screw",
+      "moving": 3,
+      "fixed": 1653,
+      "candidates": 5,
+      "collisions": []
+    },
+    {
+      "step": 13,
+      "progress": 0,
+      "action": "lf-wheel-battery-mount-0",
+      "moving": 1,
+      "fixed": 1656,
+      "candidates": 0,
+      "collisions": []
+    },
+    {
+      "step": 13,
+      "progress": 0.25,
+      "action": "lf-wheel-battery-mount-0",
+      "moving": 1,
+      "fixed": 1656,
+      "candidates": 0,
+      "collisions": []
+    },
+    {
+      "step": 13,
+      "progress": 0.5,
+      "action": "lf-wheel-battery-mount-0",
+      "moving": 1,
+      "fixed": 1656,
+      "candidates": 0,
+      "collisions": []
+    },
+    {
+      "step": 13,
+      "progress": 0.75,
+      "action": "lf-wheel-battery-mount-0",
+      "moving": 1,
+      "fixed": 1656,
+      "candidates": 0,
+      "collisions": []
+    },
+    {
+      "step": 13,
+      "progress": 1,
+      "action": "lf-wheel-battery-mount-0",
+      "moving": 1,
+      "fixed": 1656,
+      "candidates": 0,
+      "collisions": []
+    },
+    {
+      "step": 14,
+      "progress": 0,
+      "action": "lf-wheel-battery-mount-1",
+      "moving": 1,
+      "fixed": 1657,
+      "candidates": 0,
+      "collisions": []
+    },
+    {
+      "step": 14,
+      "progress": 0.25,
+      "action": "lf-wheel-battery-mount-1",
+      "moving": 1,
+      "fixed": 1657,
+      "candidates": 0,
+      "collisions": []
+    },
+    {
+      "step": 14,
+      "progress": 0.5,
+      "action": "lf-wheel-battery-mount-1",
+      "moving": 1,
+      "fixed": 1657,
+      "candidates": 0,
+      "collisions": []
+    },
+    {
+      "step": 14,
+      "progress": 0.75,
+      "action": "lf-wheel-battery-mount-1",
+      "moving": 1,
+      "fixed": 1657,
+      "candidates": 0,
+      "collisions": []
+    },
+    {
+      "step": 14,
+      "progress": 1,
+      "action": "lf-wheel-battery-mount-1",
+      "moving": 1,
+      "fixed": 1657,
+      "candidates": 0,
+      "collisions": []
+    },
+    {
+      "step": 15,
+      "progress": 0,
+      "action": "lf-aa-holder",
+      "moving": 46,
+      "fixed": 1658,
+      "candidates": 0,
+      "collisions": []
+    },
+    {
+      "step": 15,
+      "progress": 0.25,
+      "action": "lf-aa-holder",
+      "moving": 46,
+      "fixed": 1658,
+      "candidates": 0,
+      "collisions": []
+    },
+    {
+      "step": 15,
+      "progress": 0.5,
+      "action": "lf-aa-holder",
+      "moving": 46,
+      "fixed": 1658,
+      "candidates": 0,
+      "collisions": []
+    },
+    {
+      "step": 15,
+      "progress": 0.75,
+      "action": "lf-aa-holder",
+      "moving": 46,
+      "fixed": 1658,
+      "candidates": 0,
+      "collisions": []
+    },
+    {
+      "step": 15,
+      "progress": 1,
+      "action": "lf-aa-holder",
+      "moving": 46,
+      "fixed": 1658,
+      "candidates": 2,
+      "collisions": []
+    },
+    {
+      "step": 16,
+      "progress": 0,
+      "action": "lf-wheel-cell-0",
+      "moving": 4,
+      "fixed": 1704,
+      "candidates": 0,
+      "collisions": []
+    },
+    {
+      "step": 16,
+      "progress": 0.25,
+      "action": "lf-wheel-cell-0",
+      "moving": 4,
+      "fixed": 1704,
+      "candidates": 0,
+      "collisions": []
+    },
+    {
+      "step": 16,
+      "progress": 0.5,
+      "action": "lf-wheel-cell-0",
+      "moving": 4,
+      "fixed": 1704,
+      "candidates": 0,
+      "collisions": []
+    },
+    {
+      "step": 16,
+      "progress": 0.75,
+      "action": "lf-wheel-cell-0",
+      "moving": 4,
+      "fixed": 1704,
+      "candidates": 0,
+      "collisions": []
+    },
+    {
+      "step": 16,
+      "progress": 1,
+      "action": "lf-wheel-cell-0",
+      "moving": 4,
+      "fixed": 1704,
+      "candidates": 0,
+      "collisions": []
+    },
+    {
+      "step": 17,
+      "progress": 0,
+      "action": "lf-wheel-cell-1",
+      "moving": 4,
+      "fixed": 1708,
+      "candidates": 0,
+      "collisions": []
+    },
+    {
+      "step": 17,
+      "progress": 0.25,
+      "action": "lf-wheel-cell-1",
+      "moving": 4,
+      "fixed": 1708,
+      "candidates": 0,
+      "collisions": []
+    },
+    {
+      "step": 17,
+      "progress": 0.5,
+      "action": "lf-wheel-cell-1",
+      "moving": 4,
+      "fixed": 1708,
+      "candidates": 0,
+      "collisions": []
+    },
+    {
+      "step": 17,
+      "progress": 0.75,
+      "action": "lf-wheel-cell-1",
+      "moving": 4,
+      "fixed": 1708,
+      "candidates": 0,
+      "collisions": []
+    },
+    {
+      "step": 17,
+      "progress": 1,
+      "action": "lf-wheel-cell-1",
+      "moving": 4,
+      "fixed": 1708,
+      "candidates": 0,
+      "collisions": []
+    },
+    {
+      "step": 18,
+      "progress": 0,
+      "action": "lf-wheel-cell-2",
+      "moving": 4,
+      "fixed": 1712,
+      "candidates": 0,
+      "collisions": []
+    },
+    {
+      "step": 18,
+      "progress": 0.25,
+      "action": "lf-wheel-cell-2",
+      "moving": 4,
+      "fixed": 1712,
+      "candidates": 0,
+      "collisions": []
+    },
+    {
+      "step": 18,
+      "progress": 0.5,
+      "action": "lf-wheel-cell-2",
+      "moving": 4,
+      "fixed": 1712,
+      "candidates": 0,
+      "collisions": []
+    },
+    {
+      "step": 18,
+      "progress": 0.75,
+      "action": "lf-wheel-cell-2",
+      "moving": 4,
+      "fixed": 1712,
+      "candidates": 0,
+      "collisions": []
+    },
+    {
+      "step": 18,
+      "progress": 1,
+      "action": "lf-wheel-cell-2",
+      "moving": 4,
+      "fixed": 1712,
+      "candidates": 0,
+      "collisions": []
+    },
+    {
+      "step": 19,
+      "progress": 0,
+      "action": "lf-wheel-cell-3",
+      "moving": 4,
+      "fixed": 1716,
+      "candidates": 0,
+      "collisions": []
+    },
+    {
+      "step": 19,
+      "progress": 0.25,
+      "action": "lf-wheel-cell-3",
+      "moving": 4,
+      "fixed": 1716,
+      "candidates": 0,
+      "collisions": []
+    },
+    {
+      "step": 19,
+      "progress": 0.5,
+      "action": "lf-wheel-cell-3",
+      "moving": 4,
+      "fixed": 1716,
+      "candidates": 3,
+      "collisions": []
+    },
+    {
+      "step": 19,
+      "progress": 0.75,
+      "action": "lf-wheel-cell-3",
+      "moving": 4,
+      "fixed": 1716,
+      "candidates": 6,
+      "collisions": []
+    },
+    {
+      "step": 19,
+      "progress": 1,
+      "action": "lf-wheel-cell-3",
+      "moving": 4,
+      "fixed": 1716,
+      "candidates": 6,
+      "collisions": []
+    },
+    {
+      "step": 20,
+      "progress": 0,
+      "action": "lf-logic-spacer-0",
+      "moving": 1,
+      "fixed": 1720,
+      "candidates": 0,
+      "collisions": []
+    },
+    {
+      "step": 20,
+      "progress": 0.25,
+      "action": "lf-logic-spacer-0",
+      "moving": 1,
+      "fixed": 1720,
+      "candidates": 0,
+      "collisions": []
+    },
+    {
+      "step": 20,
+      "progress": 0.5,
+      "action": "lf-logic-spacer-0",
+      "moving": 1,
+      "fixed": 1720,
+      "candidates": 0,
+      "collisions": []
+    },
+    {
+      "step": 20,
+      "progress": 0.75,
+      "action": "lf-logic-spacer-0",
+      "moving": 1,
+      "fixed": 1720,
+      "candidates": 0,
+      "collisions": []
+    },
+    {
+      "step": 20,
+      "progress": 1,
+      "action": "lf-logic-spacer-0",
+      "moving": 1,
+      "fixed": 1720,
+      "candidates": 1,
+      "collisions": []
+    },
+    {
+      "step": 21,
+      "progress": 0,
+      "action": "lf-logic-spacer-1",
+      "moving": 1,
+      "fixed": 1721,
+      "candidates": 0,
+      "collisions": []
+    },
+    {
+      "step": 21,
+      "progress": 0.25,
+      "action": "lf-logic-spacer-1",
+      "moving": 1,
+      "fixed": 1721,
+      "candidates": 0,
+      "collisions": []
+    },
+    {
+      "step": 21,
+      "progress": 0.5,
+      "action": "lf-logic-spacer-1",
+      "moving": 1,
+      "fixed": 1721,
+      "candidates": 0,
+      "collisions": []
+    },
+    {
+      "step": 21,
+      "progress": 0.75,
+      "action": "lf-logic-spacer-1",
+      "moving": 1,
+      "fixed": 1721,
+      "candidates": 0,
+      "collisions": []
+    },
+    {
+      "step": 21,
+      "progress": 1,
+      "action": "lf-logic-spacer-1",
+      "moving": 1,
+      "fixed": 1721,
+      "candidates": 1,
+      "collisions": []
+    },
+    {
+      "step": 22,
+      "progress": 0,
+      "action": "lf-logic-mount-0",
+      "moving": 1,
+      "fixed": 1722,
+      "candidates": 0,
+      "collisions": []
+    },
+    {
+      "step": 22,
+      "progress": 0.25,
+      "action": "lf-logic-mount-0",
+      "moving": 1,
+      "fixed": 1722,
+      "candidates": 0,
+      "collisions": []
+    },
+    {
+      "step": 22,
+      "progress": 0.5,
+      "action": "lf-logic-mount-0",
+      "moving": 1,
+      "fixed": 1722,
+      "candidates": 0,
+      "collisions": []
+    },
+    {
+      "step": 22,
+      "progress": 0.75,
+      "action": "lf-logic-mount-0",
+      "moving": 1,
+      "fixed": 1722,
+      "candidates": 0,
+      "collisions": []
+    },
+    {
+      "step": 22,
+      "progress": 1,
+      "action": "lf-logic-mount-0",
+      "moving": 1,
+      "fixed": 1722,
+      "candidates": 1,
+      "collisions": []
+    },
+    {
+      "step": 23,
+      "progress": 0,
+      "action": "lf-logic-mount-1",
+      "moving": 1,
+      "fixed": 1723,
+      "candidates": 0,
+      "collisions": []
+    },
+    {
+      "step": 23,
+      "progress": 0.25,
+      "action": "lf-logic-mount-1",
+      "moving": 1,
+      "fixed": 1723,
+      "candidates": 0,
+      "collisions": []
+    },
+    {
+      "step": 23,
+      "progress": 0.5,
+      "action": "lf-logic-mount-1",
+      "moving": 1,
+      "fixed": 1723,
+      "candidates": 0,
+      "collisions": []
+    },
+    {
+      "step": 23,
+      "progress": 0.75,
+      "action": "lf-logic-mount-1",
+      "moving": 1,
+      "fixed": 1723,
+      "candidates": 0,
+      "collisions": []
+    },
+    {
+      "step": 23,
+      "progress": 1,
+      "action": "lf-logic-mount-1",
+      "moving": 1,
+      "fixed": 1723,
+      "candidates": 1,
+      "collisions": []
+    },
+    {
+      "step": 24,
+      "progress": 0,
+      "action": "lf-usb-bank",
+      "moving": 14,
+      "fixed": 1724,
+      "candidates": 1,
+      "collisions": []
+    },
+    {
+      "step": 24,
+      "progress": 0.25,
+      "action": "lf-usb-bank",
+      "moving": 14,
+      "fixed": 1724,
+      "candidates": 1,
+      "collisions": []
+    },
+    {
+      "step": 24,
+      "progress": 0.5,
+      "action": "lf-usb-bank",
+      "moving": 14,
+      "fixed": 1724,
+      "candidates": 2,
+      "collisions": []
+    },
+    {
+      "step": 24,
+      "progress": 0.75,
+      "action": "lf-usb-bank",
+      "moving": 14,
+      "fixed": 1724,
+      "candidates": 2,
+      "collisions": []
+    },
+    {
+      "step": 24,
+      "progress": 1,
+      "action": "lf-usb-bank",
+      "moving": 14,
+      "fixed": 1724,
+      "candidates": 2,
+      "collisions": []
+    }
+  ],
+  "errors": []
+}
