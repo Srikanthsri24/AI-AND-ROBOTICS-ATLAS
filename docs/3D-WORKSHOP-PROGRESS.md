@@ -3948,3 +3948,11 @@ The physical sensor gap is 5 mm. 248 sampled aperture rays and all four 0.6 mm o
 An authored optical/differential-drive plant now uses the actual 1/3/5 sensor positions, exported tape polygons, nominal wheel dimensions and the unchanged sketch controller. It passes closed-loop straight/curve/end/gap behavior tests and preserves coasting after drive disables. It is not yet wired to a rendered/electrical workshop session. Combined focused tests:21 passes; configured TypeScript check passes. The final native regression passes 136 actual part clicks and 110 natural fitting actions across desktop and phone; exact scope and remaining gates are in docs/qa/line-follower-workshop.md.
 
 Project77 remains private/unregistered. Driver/power/distribution/button hardware, final full-length wire routing/restraints and electrical validation, calibration/working session, persistence/navigation, matching guide assets and learner release review remain required. Inventory audit is unchanged:114/150 Phase1 registered;36 Phase1 plus61 Phase2 pending. Full goal active; no dist/deployment.
+
+## Line follower77: prepared electronics and circuit foundation, still private
+
+Added a source-layout TB6612 carrier with prepared header/solder hardware, two real deck supports, a 170-hole/34-tie mini breadboard and a four-leg momentary Start switch. Its ten fitting actions pass 90 sampled actual-mesh clearance poses. The private bench now has 293 owners, including 106 electronics targets. Direct Start press/release selection is corrected; complete desktop/phone interaction checks are still running and remain a release gate.
+
+Eleven focused electronics/circuit tests and configured TypeScript pass. The explicit 23-lead electrical resolver separates VM/VCC, uses distinct physical 5 V distribution holes, follows actual switch pairs and detects missing/shorted/misoccupied connections. Exact-controller/circuit/teaching-plant straight/curve/gap traces pass. These are software/electronics foundations, not a finished rendered harness or driving workshop. Details and pending release gates: docs/qa/line-follower-workshop.md.
+
+Inventory remains114/150 Phase1 registered;36 Phase1 +61 Phase2 pending. Project77 stays private/unregistered; full goal active. No dist/deployment.

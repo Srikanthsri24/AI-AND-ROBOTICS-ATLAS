@@ -1,0 +1,19 @@
+✔ driver contact locations independently follow source pad rotation and the mounted board transform (3.919311ms)
+✔ each breadboard bank has exactly five contacts and the fitted switch straddles distinct ties (3.029478ms)
+✔ ten fitting actions gate Next, pause at exact poses and never skip on a large elapsed frame (0.928345ms)
+✔ the driver source has a standby pull-up and all project-specific contacts have explicit roles (0.813783ms)
+✔ reference wiring separates power rails, distributes logic through three distinct real holes and maps optical channels (7.525366ms)
+✔ the four-leg switch closes through actual same-side pairs and only a complete D2 return reads pressed (6.744478ms)
+✔ stop relies on the actual STBY wire; its missing connection leaves the source-board pull-up enabled (1.997406ms)
+✔ swapped optical and motor leads change the actual resolved readings and wheel direction (1.032189ms)
+✔ missing power, sensor and reference wires do not invent ADC or motor values (5.454512ms)
+✔ shorted rails, duplicate plugs and unsupported PWM-to-STBY wiring are rejected (2.566832ms)
+✔ unknown ports, invalid saved flags, duplicate IDs and invalid hole coordinates fail explicitly (1.743682ms)
+ℹ tests 11
+ℹ suites 0
+ℹ pass 11
+ℹ fail 0
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 1029.040219

@@ -1,0 +1,19 @@
+import type {LineQtrPart} from './line-qtr-parts';
+export const lineBreadboard={at:[0,33.8,44.5],width:47,length:35,height:10,pitch:2.54,rows:5,columns:17,bankGap:7.62,contactBottom:4,contactTop:7} as const;
+export type LineBreadboardBank=-1|1;
+export function lineBreadboardHole(column:number,bank:LineBreadboardBank,row:number):[number,number,number]{if(!Number.isInteger(column)||column<0||column>16||!Number.isInteger(row)||row<0||row>4||bank!==-1&&bank!==1)throw new RangeError('Unknown mini-breadboard contact.');return[(column-8)*2.54,10,bank<0?-3.81-(4-row)*2.54:3.81+row*2.54];}
+export function lineBreadboardWorld(column:number,bank:LineBreadboardBank,row:number){const p=lineBreadboardHole(column,bank,row);return p.map((v,i)=>v+lineBreadboard.at[i])as[number,number,number];}
+export const lineBreadboardTies=Array.from({length:17},(_,column)=>([-1,1]as const).map(bank=>({id:`lf-bb-tie-${column+1}-${bank<0?'ae':'fj'}`,column,bank,letters:bank<0?'A–E':'F–J'}))).flat();
+export const lineButtonPins=[{column:10,bank:-1 as const,row:4},{column:12,bank:-1 as const,row:4},{column:10,bank:1 as const,row:0},{column:12,bank:1 as const,row:0}];
+export const lineButtonAt=[7.62,0,0] as const;
+export function lineBreadboardPinHalf(column:number,bank:LineBreadboardBank,row:number,buttonFitted:boolean){return buttonFitted&&lineButtonPins.some(p=>p.column===column&&p.bank===bank&&p.row===row)?.25:null;}
+export const lineBreadboardParts=new Map<string,LineQtrPart>([
+ {id:'lf-bb-foam',label:'Breadboard adhesive mounting pad',description:'This 0.8 mm insulating adhesive pad sits on the front deck and holds the mini breadboard. It does not carry an electrical signal or join any contact ties.'},
+ {id:'lf-bb-base',label:'Breadboard insulating base',description:'The bottom insulator supports 34 separate five-contact metal ties. There is no full-length power rail inside this 170-contact mini board.'},
+ {id:'lf-bb-shell',label:'Drilled breadboard shell',description:'Its 170 actual openings guide the pins to spring contacts below. Each numbered column has two separate five-hole ties, A–E and F–J. The centre gap keeps the two banks apart.'},
+ ...lineBreadboardTies.map(t=>({id:t.id,label:`Column ${t.column+1} · ${t.letters} contact tie`,description:t.column===0&&t.bank===-1?'These five holes are one common low-current 5 V tie. The final harness uses separate holes for the Uno 5 V feed, sensor VCC and driver VCC. No motor VM lead belongs here. The adjacent column and opposite bank remain separate.':`The five ${t.letters} holes in column ${t.column+1} share this actual metal strip. They do not connect along the whole printed row or across the centre gap.${(t.column===10||t.column===12)?' The fitted start switch occupies one end hole here; its same-side legs form a prepared terminal pair.':''}`})),
+ {id:'lf-start-case',label:'Start switch body and cover',description:'The matched four-leg tactile switch straddles the centre gap. Its two terminal pairs are separate when released; pressing the plunger connects the pairs. Uno INPUT_PULLUP then reads LOW through the ground lead.'},
+ {id:'lf-start-cap',label:'Momentary Start plunger',description:'Press and hold the actual plunger to join the two internal terminal pairs. Releasing it opens the contact. The sketch debounces the input for 35 ms and toggles running only on a fresh press.'},
+ {id:'lf-start-terminal-a',label:'Switch terminal A · paired legs',description:'These two same-side legs are permanently joined inside the switch. They occupy E11 and E13. The final D2 lead uses their breadboard tie; these two legs are not two sides of the momentary contact.'},
+ {id:'lf-start-terminal-b',label:'Switch terminal B · paired legs',description:'The F11 and F13 legs are the other permanent pair. Its ground lead pulls D2 LOW only when the plunger joins A to B. The central breadboard gap keeps A and B apart when the switch is released.'},
+].map(p=>[p.id,p]));

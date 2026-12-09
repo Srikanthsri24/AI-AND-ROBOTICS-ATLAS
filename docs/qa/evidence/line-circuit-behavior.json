@@ -1,0 +1,3512 @@
+{
+  "scope": "Software circuit/controller/plant; no rendered-harness or physical seating claim",
+  "sources": {
+    "src/data/line-workshop-circuit.ts": "325644b9def9a5ed7708d30593b18e73dd39470f0892d45ba95313c0035f45c2",
+    "src/data/line-workshop-controller.ts": "d399ab17530cb19069fc77cc1ad49046a4d697e8e86d56a63207aee0aa86b597",
+    "src/data/line-workshop-plant.ts": "da794d93b83fe9d873da61657608342d8907b1c24573343d9fbb9456d72e87d8",
+    "public/project-files/autonomous_line_following.ino": "1f77b29d4206abd96cd5e1492a167f671e562431b82372d69e29ed7ef0b4bd62"
+  },
+  "runs": [
+    {
+      "kind": "straight",
+      "track": {
+        "length": 2000,
+        "width": 15,
+        "amplitude": 0,
+        "wavelength": 900,
+        "leadIn": 320,
+        "gap": null
+      },
+      "lostAt": {
+        "clock": 7568,
+        "pose": {
+          "x": 0,
+          "z": 1924.1432361539846,
+          "heading": 0
+        }
+      },
+      "finalPose": {
+        "x": 0,
+        "z": 1967.375814595524,
+        "heading": 0
+      },
+      "trace": [
+        {
+          "clock": 8,
+          "pose": {
+            "x": 0,
+            "z": 100,
+            "heading": 0
+          },
+          "adc": [
+            471,
+            850,
+            481
+          ],
+          "inputPressed": true,
+          "command": [
+            0,
+            0
+          ],
+          "standby": "LOW"
+        },
+        {
+          "clock": 208,
+          "pose": {
+            "x": 0,
+            "z": 121.27624683392544,
+            "heading": 0
+          },
+          "adc": [
+            471,
+            850,
+            481
+          ],
+          "inputPressed": false,
+          "command": [
+            92,
+            92
+          ],
+          "standby": "HIGH"
+        },
+        {
+          "clock": 408,
+          "pose": {
+            "x": 0,
+            "z": 166.43434976719837,
+            "heading": 0
+          },
+          "adc": [
+            471,
+            850,
+            481
+          ],
+          "inputPressed": false,
+          "command": [
+            92,
+            92
+          ],
+          "standby": "HIGH"
+        },
+        {
+          "clock": 608,
+          "pose": {
+            "x": 0,
+            "z": 215.01437675946804,
+            "heading": 0
+          },
+          "adc": [
+            471,
+            850,
+            481
+          ],
+          "inputPressed": false,
+          "command": [
+            92,
+            92
+          ],
+          "standby": "HIGH"
+        },
+        {
+          "clock": 808,
+          "pose": {
+            "x": 0,
+            "z": 264.05751081347614,
+            "heading": 0
+          },
+          "adc": [
+            471,
+            850,
+            481
+          ],
+          "inputPressed": false,
+          "command": [
+            92,
+            92
+          ],
+          "standby": "HIGH"
+        },
+        {
+          "clock": 1008,
+          "pose": {
+            "x": 0,
+            "z": 313.1633195928535,
+            "heading": 0
+          },
+          "adc": [
+            471,
+            850,
+            481
+          ],
+          "inputPressed": false,
+          "command": [
+            92,
+            92
+          ],
+          "standby": "HIGH"
+        },
+        {
+          "clock": 1208,
+          "pose": {
+            "x": 0,
+            "z": 362.27761047394057,
+            "heading": 0
+          },
+          "adc": [
+            471,
+            850,
+            481
+          ],
+          "inputPressed": false,
+          "command": [
+            92,
+            92
+          ],
+          "standby": "HIGH"
+        },
+        {
+          "clock": 1408,
+          "pose": {
+            "x": 0,
+            "z": 411.3930492826647,
+            "heading": 0
+          },
+          "adc": [
+            471,
+            850,
+            481
+          ],
+          "inputPressed": false,
+          "command": [
+            92,
+            92
+          ],
+          "standby": "HIGH"
+        },
+        {
+          "clock": 1608,
+          "pose": {
+            "x": 0,
+            "z": 460.5086434465011,
+            "heading": 0
+          },
+          "adc": [
+            471,
+            850,
+            481
+          ],
+          "inputPressed": false,
+          "command": [
+            92,
+            92
+          ],
+          "standby": "HIGH"
+        },
+        {
+          "clock": 1808,
+          "pose": {
+            "x": 0,
+            "z": 509.62425863536555,
+            "heading": 0
+          },
+          "adc": [
+            471,
+            850,
+            481
+          ],
+          "inputPressed": false,
+          "command": [
+            92,
+            92
+          ],
+          "standby": "HIGH"
+        },
+        {
+          "clock": 2008,
+          "pose": {
+            "x": 0,
+            "z": 558.739876669658,
+            "heading": 0
+          },
+          "adc": [
+            471,
+            850,
+            481
+          ],
+          "inputPressed": false,
+          "command": [
+            92,
+            92
+          ],
+          "standby": "HIGH"
+        },
+        {
+          "clock": 2208,
+          "pose": {
+            "x": 0,
+            "z": 607.8554950890373,
+            "heading": 0
+          },
+          "adc": [
+            471,
+            850,
+            481
+          ],
+          "inputPressed": false,
+          "command": [
+            92,
+            92
+          ],
+          "standby": "HIGH"
+        },
+        {
+          "clock": 2408,
+          "pose": {
+            "x": 0,
+            "z": 656.9711135605319,
+            "heading": 0
+          },
+          "adc": [
+            471,
+            850,
+            481
+          ],
+          "inputPressed": false,
+          "command": [
+            92,
+            92
+          ],
+          "standby": "HIGH"
+        },
+        {
+          "clock": 2608,
+          "pose": {
+            "x": 0,
+            "z": 706.0867320390798,
+            "heading": 0
+          },
+          "adc": [
+            471,
+            850,
+            481
+          ],
+          "inputPressed": false,
+          "command": [
+            92,
+            92
+          ],
+          "standby": "HIGH"
+        },
+        {
+          "clock": 2808,
+          "pose": {
+            "x": 0,
+            "z": 755.2023505185825,
+            "heading": 0
+          },
+          "adc": [
+            471,
+            850,
+            481
+          ],
+          "inputPressed": false,
+          "command": [
+            92,
+            92
+          ],
+          "standby": "HIGH"
+        },
+        {
+          "clock": 3008,
+          "pose": {
+            "x": 0,
+            "z": 804.3179689982147,
+            "heading": 0
+          },
+          "adc": [
+            471,
+            850,
+            481
+          ],
+          "inputPressed": false,
+          "command": [
+            92,
+            92
+          ],
+          "standby": "HIGH"
+        },
+        {
+          "clock": 3208,
+          "pose": {
+            "x": 0,
+            "z": 853.4335874778646,
+            "heading": 0
+          },
+          "adc": [
+            471,
+            850,
+            481
+          ],
+          "inputPressed": false,
+          "command": [
+            92,
+            92
+          ],
+          "standby": "HIGH"
+        },
+        {
+          "clock": 3408,
+          "pose": {
+            "x": 0,
+            "z": 902.549205957517,
+            "heading": 0
+          },
+          "adc": [
+            471,
+            850,
+            481
+          ],
+          "inputPressed": false,
+          "command": [
+            92,
+            92
+          ],
+          "standby": "HIGH"
+        },
+        {
+          "clock": 3608,
+          "pose": {
+            "x": 0,
+            "z": 951.6648244371693,
+            "heading": 0
+          },
+          "adc": [
+            471,
+            850,
+            481
+          ],
+          "inputPressed": false,
+          "command": [
+            92,
+            92
+          ],
+          "standby": "HIGH"
+        },
+        {
+          "clock": 3808,
+          "pose": {
+            "x": 0,
+            "z": 1000.7804429168216,
+            "heading": 0
+          },
+          "adc": [
+            471,
+            850,
+            481
+          ],
+          "inputPressed": false,
+          "command": [
+            92,
+            92
+          ],
+          "standby": "HIGH"
+        },
+        {
+          "clock": 4008,
+          "pose": {
+            "x": 0,
+            "z": 1049.896061396474,
+            "heading": 0
+          },
+          "adc": [
+            471,
+            850,
+            481
+          ],
+          "inputPressed": false,
+          "command": [
+            92,
+            92
+          ],
+          "standby": "HIGH"
+        },
+        {
+          "clock": 4208,
+          "pose": {
+            "x": 0,
+            "z": 1099.0116798761262,
+            "heading": 0
+          },
+          "adc": [
+            471,
+            850,
+            481
+          ],
+          "inputPressed": false,
+          "command": [
+            92,
+            92
+          ],
+          "standby": "HIGH"
+        },
+        {
+          "clock": 4408,
+          "pose": {
+            "x": 0,
+            "z": 1148.1272983557785,
+            "heading": 0
+          },
+          "adc": [
+            471,
+            850,
+            481
+          ],
+          "inputPressed": false,
+          "command": [
+            92,
+            92
+          ],
+          "standby": "HIGH"
+        },
+        {
+          "clock": 4608,
+          "pose": {
+            "x": 0,
+            "z": 1197.2429168354308,
+            "heading": 0
+          },
+          "adc": [
+            471,
+            850,
+            481
+          ],
+          "inputPressed": false,
+          "command": [
+            92,
+            92
+          ],
+          "standby": "HIGH"
+        },
+        {
+          "clock": 4808,
+          "pose": {
+            "x": 0,
+            "z": 1246.3585353150831,
+            "heading": 0
+          },
+          "adc": [
+            471,
+            850,
+            481
+          ],
+          "inputPressed": false,
+          "command": [
+            92,
+            92
+          ],
+          "standby": "HIGH"
+        },
+        {
+          "clock": 5008,
+          "pose": {
+            "x": 0,
+            "z": 1295.4741537947355,
+            "heading": 0
+          },
+          "adc": [
+            471,
+            850,
+            481
+          ],
+          "inputPressed": false,
+          "command": [
+            92,
+            92
+          ],
+          "standby": "HIGH"
+        },
+        {
+          "clock": 5208,
+          "pose": {
+            "x": 0,
+            "z": 1344.5897722743878,
+            "heading": 0
+          },
+          "adc": [
+            471,
+            850,
+            481
+          ],
+          "inputPressed": false,
+          "command": [
+            92,
+            92
+          ],
+          "standby": "HIGH"
+        },
+        {
+          "clock": 5408,
+          "pose": {
+            "x": 0,
+            "z": 1393.70539075404,
+            "heading": 0
+          },
+          "adc": [
+            471,
+            850,
+            481
+          ],
+          "inputPressed": false,
+          "command": [
+            92,
+            92
+          ],
+          "standby": "HIGH"
+        },
+        {
+          "clock": 5608,
+          "pose": {
+            "x": 0,
+            "z": 1442.8210092336924,
+            "heading": 0
+          },
+          "adc": [
+            471,
+            850,
+            481
+          ],
+          "inputPressed": false,
+          "command": [
+            92,
+            92
+          ],
+          "standby": "HIGH"
+        },
+        {
+          "clock": 5808,
+          "pose": {
+            "x": 0,
+            "z": 1491.9366277133447,
+            "heading": 0
+          },
+          "adc": [
+            471,
+            850,
+            481
+          ],
+          "inputPressed": false,
+          "command": [
+            92,
+            92
+          ],
+          "standby": "HIGH"
+        },
+        {
+          "clock": 6008,
+          "pose": {
+            "x": 0,
+            "z": 1541.052246192997,
+            "heading": 0
+          },
+          "adc": [
+            471,
+            850,
+            481
+          ],
+          "inputPressed": false,
+          "command": [
+            92,
+            92
+          ],
+          "standby": "HIGH"
+        },
+        {
+          "clock": 6208,
+          "pose": {
+            "x": 0,
+            "z": 1590.1678646726493,
+            "heading": 0
+          },
+          "adc": [
+            471,
+            850,
+            481
+          ],
+          "inputPressed": false,
+          "command": [
+            92,
+            92
+          ],
+          "standby": "HIGH"
+        },
+        {
+          "clock": 6408,
+          "pose": {
+            "x": 0,
+            "z": 1639.2834831523016,
+            "heading": 0
+          },
+          "adc": [
+            471,
+            850,
+            481
+          ],
+          "inputPressed": false,
+          "command": [
+            92,
+            92
+          ],
+          "standby": "HIGH"
+        },
+        {
+          "clock": 6608,
+          "pose": {
+            "x": 0,
+            "z": 1688.399101631954,
+            "heading": 0
+          },
+          "adc": [
+            471,
+            850,
+            481
+          ],
+          "inputPressed": false,
+          "command": [
+            92,
+            92
+          ],
+          "standby": "HIGH"
+        },
+        {
+          "clock": 6808,
+          "pose": {
+            "x": 0,
+            "z": 1737.5147201116063,
+            "heading": 0
+          },
+          "adc": [
+            471,
+            850,
+            481
+          ],
+          "inputPressed": false,
+          "command": [
+            92,
+            92
+          ],
+          "standby": "HIGH"
+        },
+        {
+          "clock": 7008,
+          "pose": {
+            "x": 0,
+            "z": 1786.6303385912586,
+            "heading": 0
+          },
+          "adc": [
+            471,
+            850,
+            481
+          ],
+          "inputPressed": false,
+          "command": [
+            92,
+            92
+          ],
+          "standby": "HIGH"
+        },
+        {
+          "clock": 7208,
+          "pose": {
+            "x": 0,
+            "z": 1835.745957070911,
+            "heading": 0
+          },
+          "adc": [
+            471,
+            850,
+            481
+          ],
+          "inputPressed": false,
+          "command": [
+            92,
+            92
+          ],
+          "standby": "HIGH"
+        },
+        {
+          "clock": 7408,
+          "pose": {
+            "x": 0,
+            "z": 1884.8615755505632,
+            "heading": 0
+          },
+          "adc": [
+            471,
+            850,
+            481
+          ],
+          "inputPressed": false,
+          "command": [
+            92,
+            92
+          ],
+          "standby": "HIGH"
+        },
+        {
+          "clock": 7608,
+          "pose": {
+            "x": 0,
+            "z": 1932.757872013019,
+            "heading": 0
+          },
+          "adc": [
+            180,
+            170,
+            190
+          ],
+          "inputPressed": false,
+          "command": [
+            0,
+            0
+          ],
+          "standby": "LOW"
+        },
+        {
+          "clock": 7808,
+          "pose": {
+            "x": 0,
+            "z": 1955.9798306456003,
+            "heading": 0
+          },
+          "adc": [
+            180,
+            170,
+            190
+          ],
+          "inputPressed": false,
+          "command": [
+            0,
+            0
+          ],
+          "standby": "LOW"
+        },
+        {
+          "clock": 8008,
+          "pose": {
+            "x": 0,
+            "z": 1963.624336590611,
+            "heading": 0
+          },
+          "adc": [
+            180,
+            170,
+            190
+          ],
+          "inputPressed": false,
+          "command": [
+            0,
+            0
+          ],
+          "standby": "LOW"
+        },
+        {
+          "clock": 8208,
+          "pose": {
+            "x": 0,
+            "z": 1966.1408543429643,
+            "heading": 0
+          },
+          "adc": [
+            180,
+            170,
+            190
+          ],
+          "inputPressed": false,
+          "command": [
+            0,
+            0
+          ],
+          "standby": "LOW"
+        },
+        {
+          "clock": 8408,
+          "pose": {
+            "x": 0,
+            "z": 1966.9692743407343,
+            "heading": 0
+          },
+          "adc": [
+            180,
+            170,
+            190
+          ],
+          "inputPressed": false,
+          "command": [
+            0,
+            0
+          ],
+          "standby": "LOW"
+        },
+        {
+          "clock": 8608,
+          "pose": {
+            "x": 0,
+            "z": 1967.2419843949604,
+            "heading": 0
+          },
+          "adc": [
+            180,
+            170,
+            190
+          ],
+          "inputPressed": false,
+          "command": [
+            0,
+            0
+          ],
+          "standby": "LOW"
+        },
+        {
+          "clock": 8808,
+          "pose": {
+            "x": 0,
+            "z": 1967.331758632516,
+            "heading": 0
+          },
+          "adc": [
+            180,
+            170,
+            190
+          ],
+          "inputPressed": false,
+          "command": [
+            0,
+            0
+          ],
+          "standby": "LOW"
+        },
+        {
+          "clock": 9008,
+          "pose": {
+            "x": 0,
+            "z": 1967.3613116820052,
+            "heading": 0
+          },
+          "adc": [
+            180,
+            170,
+            190
+          ],
+          "inputPressed": false,
+          "command": [
+            0,
+            0
+          ],
+          "standby": "LOW"
+        },
+        {
+          "clock": 9208,
+          "pose": {
+            "x": 0,
+            "z": 1967.371040338666,
+            "heading": 0
+          },
+          "adc": [
+            180,
+            170,
+            190
+          ],
+          "inputPressed": false,
+          "command": [
+            0,
+            0
+          ],
+          "standby": "LOW"
+        },
+        {
+          "clock": 9408,
+          "pose": {
+            "x": 0,
+            "z": 1967.3742429442193,
+            "heading": 0
+          },
+          "adc": [
+            180,
+            170,
+            190
+          ],
+          "inputPressed": false,
+          "command": [
+            0,
+            0
+          ],
+          "standby": "LOW"
+        },
+        {
+          "clock": 9608,
+          "pose": {
+            "x": 0,
+            "z": 1967.37529721951,
+            "heading": 0
+          },
+          "adc": [
+            180,
+            170,
+            190
+          ],
+          "inputPressed": false,
+          "command": [
+            0,
+            0
+          ],
+          "standby": "LOW"
+        },
+        {
+          "clock": 9808,
+          "pose": {
+            "x": 0,
+            "z": 1967.375644279543,
+            "heading": 0
+          },
+          "adc": [
+            180,
+            170,
+            190
+          ],
+          "inputPressed": false,
+          "command": [
+            0,
+            0
+          ],
+          "standby": "LOW"
+        },
+        {
+          "clock": 10008,
+          "pose": {
+            "x": 0,
+            "z": 1967.375758529272,
+            "heading": 0
+          },
+          "adc": [
+            180,
+            170,
+            190
+          ],
+          "inputPressed": false,
+          "command": [
+            0,
+            0
+          ],
+          "standby": "LOW"
+        },
+        {
+          "clock": 10208,
+          "pose": {
+            "x": 0,
+            "z": 1967.3757961394815,
+            "heading": 0
+          },
+          "adc": [
+            180,
+            170,
+            190
+          ],
+          "inputPressed": false,
+          "command": [
+            0,
+            0
+          ],
+          "standby": "LOW"
+        },
+        {
+          "clock": 10408,
+          "pose": {
+            "x": 0,
+            "z": 1967.375808520499,
+            "heading": 0
+          },
+          "adc": [
+            180,
+            170,
+            190
+          ],
+          "inputPressed": false,
+          "command": [
+            0,
+            0
+          ],
+          "standby": "LOW"
+        },
+        {
+          "clock": 10608,
+          "pose": {
+            "x": 0,
+            "z": 1967.3758125962431,
+            "heading": 0
+          },
+          "adc": [
+            180,
+            170,
+            190
+          ],
+          "inputPressed": false,
+          "command": [
+            0,
+            0
+          ],
+          "standby": "LOW"
+        },
+        {
+          "clock": 10808,
+          "pose": {
+            "x": 0,
+            "z": 1967.37581393795,
+            "heading": 0
+          },
+          "adc": [
+            180,
+            170,
+            190
+          ],
+          "inputPressed": false,
+          "command": [
+            0,
+            0
+          ],
+          "standby": "LOW"
+        },
+        {
+          "clock": 11008,
+          "pose": {
+            "x": 0,
+            "z": 1967.3758143796306,
+            "heading": 0
+          },
+          "adc": [
+            180,
+            170,
+            190
+          ],
+          "inputPressed": false,
+          "command": [
+            0,
+            0
+          ],
+          "standby": "LOW"
+        },
+        {
+          "clock": 11208,
+          "pose": {
+            "x": 0,
+            "z": 1967.3758145250283,
+            "heading": 0
+          },
+          "adc": [
+            180,
+            170,
+            190
+          ],
+          "inputPressed": false,
+          "command": [
+            0,
+            0
+          ],
+          "standby": "LOW"
+        },
+        {
+          "clock": 11408,
+          "pose": {
+            "x": 0,
+            "z": 1967.375814572892,
+            "heading": 0
+          },
+          "adc": [
+            180,
+            170,
+            190
+          ],
+          "inputPressed": false,
+          "command": [
+            0,
+            0
+          ],
+          "standby": "LOW"
+        },
+        {
+          "clock": 11608,
+          "pose": {
+            "x": 0,
+            "z": 1967.3758145886486,
+            "heading": 0
+          },
+          "adc": [
+            180,
+            170,
+            190
+          ],
+          "inputPressed": false,
+          "command": [
+            0,
+            0
+          ],
+          "standby": "LOW"
+        },
+        {
+          "clock": 11808,
+          "pose": {
+            "x": 0,
+            "z": 1967.375814593835,
+            "heading": 0
+          },
+          "adc": [
+            180,
+            170,
+            190
+          ],
+          "inputPressed": false,
+          "command": [
+            0,
+            0
+          ],
+          "standby": "LOW"
+        }
+      ]
+    },
+    {
+      "kind": "curve",
+      "track": {
+        "length": 2000,
+        "width": 15,
+        "amplitude": 55,
+        "wavelength": 900,
+        "leadIn": 320,
+        "gap": null
+      },
+      "lostAt": {
+        "clock": 7760,
+        "pose": {
+          "x": -47.27471623816478,
+          "z": 1926.8680741204942,
+          "heading": 0.08654224330825076
+        }
+      },
+      "finalPose": {
+        "x": -42.03884267126608,
+        "z": 1969.7735887065685,
+        "heading": 0.15632222708059162
+      },
+      "trace": [
+        {
+          "clock": 8,
+          "pose": {
+            "x": 0,
+            "z": 100,
+            "heading": 0
+          },
+          "adc": [
+            471,
+            850,
+            481
+          ],
+          "inputPressed": true,
+          "command": [
+            0,
+            0
+          ],
+          "standby": "LOW"
+        },
+        {
+          "clock": 208,
+          "pose": {
+            "x": 0,
+            "z": 121.27624683392544,
+            "heading": 0
+          },
+          "adc": [
+            471,
+            850,
+            481
+          ],
+          "inputPressed": false,
+          "command": [
+            92,
+            92
+          ],
+          "standby": "HIGH"
+        },
+        {
+          "clock": 408,
+          "pose": {
+            "x": 0,
+            "z": 166.43434976719837,
+            "heading": 0
+          },
+          "adc": [
+            471,
+            850,
+            481
+          ],
+          "inputPressed": false,
+          "command": [
+            92,
+            92
+          ],
+          "standby": "HIGH"
+        },
+        {
+          "clock": 608,
+          "pose": {
+            "x": 0,
+            "z": 215.01437675946804,
+            "heading": 0
+          },
+          "adc": [
+            471,
+            850,
+            481
+          ],
+          "inputPressed": false,
+          "command": [
+            92,
+            92
+          ],
+          "standby": "HIGH"
+        },
+        {
+          "clock": 808,
+          "pose": {
+            "x": 0.027018441153797597,
+            "z": 264.05747684867873,
+            "heading": 0.003986198381172978
+          },
+          "adc": [
+            416,
+            850,
+            468
+          ],
+          "inputPressed": false,
+          "command": [
+            92,
+            92
+          ],
+          "standby": "HIGH"
+        },
+        {
+          "clock": 1008,
+          "pose": {
+            "x": 1.4266604318991989,
+            "z": 313.131127601776,
+            "heading": 0.07986865113996423
+          },
+          "adc": [
+            194,
+            850,
+            759
+          ],
+          "inputPressed": false,
+          "command": [
+            124,
+            60
+          ],
+          "standby": "HIGH"
+        },
+        {
+          "clock": 1208,
+          "pose": {
+            "x": 9.372406666361368,
+            "z": 361.54149260105675,
+            "heading": 0.24264832948479995
+          },
+          "adc": [
+            319,
+            850,
+            620
+          ],
+          "inputPressed": false,
+          "command": [
+            109,
+            75
+          ],
+          "standby": "HIGH"
+        },
+        {
+          "clock": 1408,
+          "pose": {
+            "x": 23.796583252602154,
+            "z": 408.47258314213127,
+            "heading": 0.3302825628706893
+          },
+          "adc": [
+            569,
+            850,
+            301
+          ],
+          "inputPressed": false,
+          "command": [
+            77,
+            107
+          ],
+          "standby": "HIGH"
+        },
+        {
+          "clock": 1608,
+          "pose": {
+            "x": 37.87692927431478,
+            "z": 455.49889100714796,
+            "heading": 0.22508759817462548
+          },
+          "adc": [
+            596,
+            850,
+            329
+          ],
+          "inputPressed": false,
+          "command": [
+            76,
+            108
+          ],
+          "standby": "HIGH"
+        },
+        {
+          "clock": 1808,
+          "pose": {
+            "x": 45.98926752731629,
+            "z": 503.9140364272078,
+            "heading": 0.10728501805573909
+          },
+          "adc": [
+            680,
+            850,
+            246
+          ],
+          "inputPressed": false,
+          "command": [
+            66,
+            118
+          ],
+          "standby": "HIGH"
+        },
+        {
+          "clock": 2008,
+          "pose": {
+            "x": 47.87673081772628,
+            "z": 552.9588728646594,
+            "heading": -0.021205017194385924
+          },
+          "adc": [
+            624,
+            850,
+            287
+          ],
+          "inputPressed": false,
+          "command": [
+            74,
+            110
+          ],
+          "standby": "HIGH"
+        },
+        {
+          "clock": 2208,
+          "pose": {
+            "x": 43.896432682469936,
+            "z": 601.8820790460702,
+            "heading": -0.14008913983269586
+          },
+          "adc": [
+            527,
+            850,
+            370
+          ],
+          "inputPressed": false,
+          "command": [
+            82,
+            102
+          ],
+          "standby": "HIGH"
+        },
+        {
+          "clock": 2408,
+          "pose": {
+            "x": 34.83894830643212,
+            "z": 650.1384534002457,
+            "heading": -0.2307411864461528
+          },
+          "adc": [
+            513,
+            850,
+            370
+          ],
+          "inputPressed": false,
+          "command": [
+            83,
+            101
+          ],
+          "standby": "HIGH"
+        },
+        {
+          "clock": 2608,
+          "pose": {
+            "x": 21.99353517952818,
+            "z": 697.5368903851202,
+            "heading": -0.2918297055768748
+          },
+          "adc": [
+            485,
+            850,
+            384
+          ],
+          "inputPressed": false,
+          "command": [
+            86,
+            98
+          ],
+          "standby": "HIGH"
+        },
+        {
+          "clock": 2808,
+          "pose": {
+            "x": 6.88236473026069,
+            "z": 744.2668445426177,
+            "heading": -0.32837004537927633
+          },
+          "adc": [
+            374,
+            850,
+            481
+          ],
+          "inputPressed": false,
+          "command": [
+            98,
+            86
+          ],
+          "standby": "HIGH"
+        },
+        {
+          "clock": 3008,
+          "pose": {
+            "x": -8.966707579890448,
+            "z": 790.754998578303,
+            "heading": -0.3281891829503434
+          },
+          "adc": [
+            374,
+            850,
+            481
+          ],
+          "inputPressed": false,
+          "command": [
+            98,
+            86
+          ],
+          "standby": "HIGH"
+        },
+        {
+          "clock": 3208,
+          "pose": {
+            "x": -24.069232146889096,
+            "z": 837.4878432925026,
+            "heading": -0.29128714422621627
+          },
+          "adc": [
+            347,
+            850,
+            537
+          ],
+          "inputPressed": false,
+          "command": [
+            102,
+            82
+          ],
+          "standby": "HIGH"
+        },
+        {
+          "clock": 3408,
+          "pose": {
+            "x": -36.70848659501979,
+            "z": 884.9393740914172,
+            "heading": -0.22332431077689965
+          },
+          "adc": [
+            347,
+            850,
+            551
+          ],
+          "inputPressed": false,
+          "command": [
+            104,
+            80
+          ],
+          "standby": "HIGH"
+        },
+        {
+          "clock": 3608,
+          "pose": {
+            "x": -45.41217243607214,
+            "z": 933.258926752667,
+            "heading": -0.12845559090438408
+          },
+          "adc": [
+            291,
+            850,
+            620
+          ],
+          "inputPressed": false,
+          "command": [
+            111,
+            73
+          ],
+          "standby": "HIGH"
+        },
+        {
+          "clock": 3808,
+          "pose": {
+            "x": -48.95634565657947,
+            "z": 982.2201501846706,
+            "heading": -0.015209367740992947
+          },
+          "adc": [
+            305,
+            850,
+            606
+          ],
+          "inputPressed": false,
+          "command": [
+            109,
+            75
+          ],
+          "standby": "HIGH"
+        },
+        {
+          "clock": 4008,
+          "pose": {
+            "x": -46.86564688472633,
+            "z": 1031.2641284167692,
+            "heading": 0.0992989369283884
+          },
+          "adc": [
+            319,
+            850,
+            592
+          ],
+          "inputPressed": false,
+          "command": [
+            107,
+            77
+          ],
+          "standby": "HIGH"
+        },
+        {
+          "clock": 4208,
+          "pose": {
+            "x": -39.523995777050885,
+            "z": 1079.8076909189529,
+            "heading": 0.19826625411692986
+          },
+          "adc": [
+            347,
+            850,
+            551
+          ],
+          "inputPressed": false,
+          "command": [
+            103,
+            81
+          ],
+          "standby": "HIGH"
+        },
+        {
+          "clock": 4408,
+          "pose": {
+            "x": -27.967072403133763,
+            "z": 1127.5329775203052,
+            "heading": 0.2715762472895092
+          },
+          "adc": [
+            374,
+            850,
+            509
+          ],
+          "inputPressed": false,
+          "command": [
+            99,
+            85
+          ],
+          "standby": "HIGH"
+        },
+        {
+          "clock": 4608,
+          "pose": {
+            "x": -13.57987962889089,
+            "z": 1174.4891604778252,
+            "heading": 0.3198656663320894
+          },
+          "adc": [
+            471,
+            850,
+            412
+          ],
+          "inputPressed": false,
+          "command": [
+            89,
+            95
+          ],
+          "standby": "HIGH"
+        },
+        {
+          "clock": 4808,
+          "pose": {
+            "x": 2.2031733227448,
+            "z": 1220.9994839252226,
+            "heading": 0.3319258730505196
+          },
+          "adc": [
+            471,
+            850,
+            384
+          ],
+          "inputPressed": false,
+          "command": [
+            86,
+            98
+          ],
+          "standby": "HIGH"
+        },
+        {
+          "clock": 5008,
+          "pose": {
+            "x": 17.75570932864872,
+            "z": 1267.586410761015,
+            "heading": 0.30876825054846196
+          },
+          "adc": [
+            471,
+            850,
+            412
+          ],
+          "inputPressed": false,
+          "command": [
+            87,
+            97
+          ],
+          "standby": "HIGH"
+        },
+        {
+          "clock": 5208,
+          "pose": {
+            "x": 31.70271773731587,
+            "z": 1314.6743639645374,
+            "heading": 0.25598214347305565
+          },
+          "adc": [
+            555,
+            850,
+            343
+          ],
+          "inputPressed": false,
+          "command": [
+            79,
+            105
+          ],
+          "standby": "HIGH"
+        },
+        {
+          "clock": 5408,
+          "pose": {
+            "x": 42.261970439208675,
+            "z": 1362.6285103953378,
+            "heading": 0.17416994951359982
+          },
+          "adc": [
+            610,
+            850,
+            287
+          ],
+          "inputPressed": false,
+          "command": [
+            72,
+            112
+          ],
+          "standby": "HIGH"
+        },
+        {
+          "clock": 5608,
+          "pose": {
+            "x": 48.09644485548506,
+            "z": 1411.3714717320026,
+            "heading": 0.06498374663924161
+          },
+          "adc": [
+            624,
+            850,
+            301
+          ],
+          "inputPressed": false,
+          "command": [
+            74,
+            110
+          ],
+          "standby": "HIGH"
+        },
+        {
+          "clock": 5808,
+          "pose": {
+            "x": 48.42125691703353,
+            "z": 1460.4567493260386,
+            "heading": -0.05275810689397579
+          },
+          "adc": [
+            555,
+            850,
+            343
+          ],
+          "inputPressed": false,
+          "command": [
+            78,
+            106
+          ],
+          "standby": "HIGH"
+        },
+        {
+          "clock": 6008,
+          "pose": {
+            "x": 43.2269576347559,
+            "z": 1509.2740138490215,
+            "heading": -0.1585346474034454
+          },
+          "adc": [
+            555,
+            850,
+            343
+          ],
+          "inputPressed": false,
+          "command": [
+            79,
+            105
+          ],
+          "standby": "HIGH"
+        },
+        {
+          "clock": 6208,
+          "pose": {
+            "x": 33.298169909831266,
+            "z": 1557.3605642398268,
+            "heading": -0.24374655358330477
+          },
+          "adc": [
+            527,
+            850,
+            370
+          ],
+          "inputPressed": false,
+          "command": [
+            82,
+            102
+          ],
+          "standby": "HIGH"
+        },
+        {
+          "clock": 6408,
+          "pose": {
+            "x": 19.95449890169341,
+            "z": 1604.6217517170603,
+            "heading": -0.30173352238702783
+          },
+          "adc": [
+            471,
+            850,
+            384
+          ],
+          "inputPressed": false,
+          "command": [
+            86,
+            98
+          ],
+          "standby": "HIGH"
+        },
+        {
+          "clock": 6608,
+          "pose": {
+            "x": 4.565873735435096,
+            "z": 1651.2629039348342,
+            "heading": -0.32720846124431363
+          },
+          "adc": [
+            471,
+            850,
+            384
+          ],
+          "inputPressed": false,
+          "command": [
+            86,
+            98
+          ],
+          "standby": "HIGH"
+        },
+        {
+          "clock": 6808,
+          "pose": {
+            "x": -11.269718122056887,
+            "z": 1697.755434014059,
+            "heading": -0.3207047983160657
+          },
+          "adc": [
+            388,
+            850,
+            481
+          ],
+          "inputPressed": false,
+          "command": [
+            97,
+            87
+          ],
+          "standby": "HIGH"
+        },
+        {
+          "clock": 7008,
+          "pose": {
+            "x": -26.10890615039846,
+            "z": 1744.573513575545,
+            "heading": -0.28582057458349747
+          },
+          "adc": [
+            305,
+            850,
+            579
+          ],
+          "inputPressed": false,
+          "command": [
+            108,
+            76
+          ],
+          "standby": "HIGH"
+        },
+        {
+          "clock": 7208,
+          "pose": {
+            "x": -38.25869886546754,
+            "z": 1792.1521507205969,
+            "heading": -0.21369389254884757
+          },
+          "adc": [
+            277,
+            850,
+            620
+          ],
+          "inputPressed": false,
+          "command": [
+            112,
+            72
+          ],
+          "standby": "HIGH"
+        },
+        {
+          "clock": 7408,
+          "pose": {
+            "x": -46.25962885089324,
+            "z": 1840.5894238976753,
+            "heading": -0.11149191534145798
+          },
+          "adc": [
+            305,
+            850,
+            592
+          ],
+          "inputPressed": false,
+          "command": [
+            109,
+            75
+          ],
+          "standby": "HIGH"
+        },
+        {
+          "clock": 7608,
+          "pose": {
+            "x": -48.99120200680107,
+            "z": 1889.6015798805213,
+            "heading": 0.003282482109010878
+          },
+          "adc": [
+            319,
+            850,
+            606
+          ],
+          "inputPressed": false,
+          "command": [
+            108,
+            76
+          ],
+          "standby": "HIGH"
+        },
+        {
+          "clock": 7808,
+          "pose": {
+            "x": -46.31774924709131,
+            "z": 1936.942132507107,
+            "heading": 0.10287576005967095
+          },
+          "adc": [
+            180,
+            170,
+            190
+          ],
+          "inputPressed": false,
+          "command": [
+            0,
+            0
+          ],
+          "standby": "LOW"
+        },
+        {
+          "clock": 8008,
+          "pose": {
+            "x": -43.64110563333269,
+            "z": 1958.9915449855457,
+            "heading": 0.13872802491689337
+          },
+          "adc": [
+            180,
+            170,
+            190
+          ],
+          "inputPressed": false,
+          "command": [
+            0,
+            0
+          ],
+          "standby": "LOW"
+        },
+        {
+          "clock": 8208,
+          "pose": {
+            "x": -42.58723881280349,
+            "z": 1966.227349108067,
+            "heading": 0.15053033910492283
+          },
+          "adc": [
+            180,
+            170,
+            190
+          ],
+          "inputPressed": false,
+          "command": [
+            0,
+            0
+          ],
+          "standby": "LOW"
+        },
+        {
+          "clock": 8408,
+          "pose": {
+            "x": -42.22163852971824,
+            "z": 1968.6065429449052,
+            "heading": 0.15441557817552795
+          },
+          "adc": [
+            180,
+            170,
+            190
+          ],
+          "inputPressed": false,
+          "command": [
+            0,
+            0
+          ],
+          "standby": "LOW"
+        },
+        {
+          "clock": 8608,
+          "pose": {
+            "x": -42.09926346560002,
+            "z": 1969.3894439354904,
+            "heading": 0.15569457163352843
+          },
+          "adc": [
+            180,
+            170,
+            190
+          ],
+          "inputPressed": false,
+          "command": [
+            0,
+            0
+          ],
+          "standby": "LOW"
+        },
+        {
+          "clock": 8808,
+          "pose": {
+            "x": -42.058759394284706,
+            "z": 1969.647135131449,
+            "heading": 0.15611560731135432
+          },
+          "adc": [
+            180,
+            170,
+            190
+          ],
+          "inputPressed": false,
+          "command": [
+            0,
+            0
+          ],
+          "standby": "LOW"
+        },
+        {
+          "clock": 9008,
+          "pose": {
+            "x": -42.0454020013949,
+            "z": 1969.7319615324075,
+            "heading": 0.15625420930411166
+          },
+          "adc": [
+            180,
+            170,
+            190
+          ],
+          "inputPressed": false,
+          "command": [
+            0,
+            0
+          ],
+          "standby": "LOW"
+        },
+        {
+          "clock": 9208,
+          "pose": {
+            "x": -42.04100226910961,
+            "z": 1969.759885383645,
+            "heading": 0.1562998361082235
+          },
+          "adc": [
+            180,
+            170,
+            190
+          ],
+          "inputPressed": false,
+          "command": [
+            0,
+            0
+          ],
+          "standby": "LOW"
+        },
+        {
+          "clock": 9408,
+          "pose": {
+            "x": -42.03955362935059,
+            "z": 1969.7690776757427,
+            "heading": 0.15631485613219326
+          },
+          "adc": [
+            180,
+            170,
+            190
+          ],
+          "inputPressed": false,
+          "command": [
+            0,
+            0
+          ],
+          "standby": "LOW"
+        },
+        {
+          "clock": 9608,
+          "pose": {
+            "x": -42.03907671709341,
+            "z": 1969.7721037090819,
+            "heading": 0.15631980061876077
+          },
+          "adc": [
+            180,
+            170,
+            190
+          ],
+          "inputPressed": false,
+          "command": [
+            0,
+            0
+          ],
+          "standby": "LOW"
+        },
+        {
+          "clock": 9808,
+          "pose": {
+            "x": -42.03891971764912,
+            "z": 1969.7730998575219,
+            "heading": 0.15632142830906712
+          },
+          "adc": [
+            180,
+            170,
+            190
+          ],
+          "inputPressed": false,
+          "command": [
+            0,
+            0
+          ],
+          "standby": "LOW"
+        },
+        {
+          "clock": 10008,
+          "pose": {
+            "x": -42.03886803417821,
+            "z": 1969.7734277825468,
+            "heading": 0.15632196413330235
+          },
+          "adc": [
+            180,
+            170,
+            190
+          ],
+          "inputPressed": false,
+          "command": [
+            0,
+            0
+          ],
+          "standby": "LOW"
+        },
+        {
+          "clock": 10208,
+          "pose": {
+            "x": -42.03885102030356,
+            "z": 1969.7735357331592,
+            "heading": 0.15632214052288326
+          },
+          "adc": [
+            180,
+            170,
+            190
+          ],
+          "inputPressed": false,
+          "command": [
+            0,
+            0
+          ],
+          "standby": "LOW"
+        },
+        {
+          "clock": 10408,
+          "pose": {
+            "x": -42.03884541945118,
+            "z": 1969.773571269743,
+            "heading": 0.15632219858909646
+          },
+          "adc": [
+            180,
+            170,
+            190
+          ],
+          "inputPressed": false,
+          "command": [
+            0,
+            0
+          ],
+          "standby": "LOW"
+        },
+        {
+          "clock": 10608,
+          "pose": {
+            "x": -42.03884357568942,
+            "z": 1969.7735829681374,
+            "heading": 0.1563222177040866
+          },
+          "adc": [
+            180,
+            170,
+            190
+          ],
+          "inputPressed": false,
+          "command": [
+            0,
+            0
+          ],
+          "standby": "LOW"
+        },
+        {
+          "clock": 10808,
+          "pose": {
+            "x": -42.03884296873592,
+            "z": 1969.7735868191664,
+            "heading": 0.15632222399660733
+          },
+          "adc": [
+            180,
+            170,
+            190
+          ],
+          "inputPressed": false,
+          "command": [
+            0,
+            0
+          ],
+          "standby": "LOW"
+        },
+        {
+          "clock": 11008,
+          "pose": {
+            "x": -42.038842768931076,
+            "z": 1969.7735880868986,
+            "heading": 0.15632222606806107
+          },
+          "adc": [
+            180,
+            170,
+            190
+          ],
+          "inputPressed": false,
+          "command": [
+            0,
+            0
+          ],
+          "standby": "LOW"
+        },
+        {
+          "clock": 11208,
+          "pose": {
+            "x": -42.03884270315673,
+            "z": 1969.7735885042273,
+            "heading": 0.1563222267499691
+          },
+          "adc": [
+            180,
+            170,
+            190
+          ],
+          "inputPressed": false,
+          "command": [
+            0,
+            0
+          ],
+          "standby": "LOW"
+        },
+        {
+          "clock": 11408,
+          "pose": {
+            "x": -42.03884268150426,
+            "z": 1969.7735886416092,
+            "heading": 0.15632222697444845
+          },
+          "adc": [
+            180,
+            170,
+            190
+          ],
+          "inputPressed": false,
+          "command": [
+            0,
+            0
+          ],
+          "standby": "LOW"
+        },
+        {
+          "clock": 11608,
+          "pose": {
+            "x": -42.03884267437644,
+            "z": 1969.7735886868338,
+            "heading": 0.15632222704834553
+          },
+          "adc": [
+            180,
+            170,
+            190
+          ],
+          "inputPressed": false,
+          "command": [
+            0,
+            0
+          ],
+          "standby": "LOW"
+        },
+        {
+          "clock": 11808,
+          "pose": {
+            "x": -42.038842672029986,
+            "z": 1969.7735887017216,
+            "heading": 0.15632222707267188
+          },
+          "adc": [
+            180,
+            170,
+            190
+          ],
+          "inputPressed": false,
+          "command": [
+            0,
+            0
+          ],
+          "standby": "LOW"
+        }
+      ]
+    },
+    {
+      "kind": "gap",
+      "track": {
+        "length": 2000,
+        "width": 15,
+        "amplitude": 0,
+        "wavelength": 900,
+        "leadIn": 320,
+        "gap": [
+          800,
+          900
+        ]
+      },
+      "lostAt": {
+        "clock": 2684,
+        "pose": {
+          "x": 0,
+          "z": 724.7398328809552,
+          "heading": 0
+        }
+      },
+      "finalPose": {
+        "x": 0,
+        "z": 767.9724113232027,
+        "heading": 0
+      },
+      "trace": [
+        {
+          "clock": 8,
+          "pose": {
+            "x": 0,
+            "z": 100,
+            "heading": 0
+          },
+          "adc": [
+            471,
+            850,
+            481
+          ],
+          "inputPressed": true,
+          "command": [
+            0,
+            0
+          ],
+          "standby": "LOW"
+        },
+        {
+          "clock": 208,
+          "pose": {
+            "x": 0,
+            "z": 121.27624683392544,
+            "heading": 0
+          },
+          "adc": [
+            471,
+            850,
+            481
+          ],
+          "inputPressed": false,
+          "command": [
+            92,
+            92
+          ],
+          "standby": "HIGH"
+        },
+        {
+          "clock": 408,
+          "pose": {
+            "x": 0,
+            "z": 166.43434976719837,
+            "heading": 0
+          },
+          "adc": [
+            471,
+            850,
+            481
+          ],
+          "inputPressed": false,
+          "command": [
+            92,
+            92
+          ],
+          "standby": "HIGH"
+        },
+        {
+          "clock": 608,
+          "pose": {
+            "x": 0,
+            "z": 215.01437675946804,
+            "heading": 0
+          },
+          "adc": [
+            471,
+            850,
+            481
+          ],
+          "inputPressed": false,
+          "command": [
+            92,
+            92
+          ],
+          "standby": "HIGH"
+        },
+        {
+          "clock": 808,
+          "pose": {
+            "x": 0,
+            "z": 264.05751081347614,
+            "heading": 0
+          },
+          "adc": [
+            471,
+            850,
+            481
+          ],
+          "inputPressed": false,
+          "command": [
+            92,
+            92
+          ],
+          "standby": "HIGH"
+        },
+        {
+          "clock": 1008,
+          "pose": {
+            "x": 0,
+            "z": 313.1633195928535,
+            "heading": 0
+          },
+          "adc": [
+            471,
+            850,
+            481
+          ],
+          "inputPressed": false,
+          "command": [
+            92,
+            92
+          ],
+          "standby": "HIGH"
+        },
+        {
+          "clock": 1208,
+          "pose": {
+            "x": 0,
+            "z": 362.27761047394057,
+            "heading": 0
+          },
+          "adc": [
+            471,
+            850,
+            481
+          ],
+          "inputPressed": false,
+          "command": [
+            92,
+            92
+          ],
+          "standby": "HIGH"
+        },
+        {
+          "clock": 1408,
+          "pose": {
+            "x": 0,
+            "z": 411.3930492826647,
+            "heading": 0
+          },
+          "adc": [
+            471,
+            850,
+            481
+          ],
+          "inputPressed": false,
+          "command": [
+            92,
+            92
+          ],
+          "standby": "HIGH"
+        },
+        {
+          "clock": 1608,
+          "pose": {
+            "x": 0,
+            "z": 460.5086434465011,
+            "heading": 0
+          },
+          "adc": [
+            471,
+            850,
+            481
+          ],
+          "inputPressed": false,
+          "command": [
+            92,
+            92
+          ],
+          "standby": "HIGH"
+        },
+        {
+          "clock": 1808,
+          "pose": {
+            "x": 0,
+            "z": 509.62425863536555,
+            "heading": 0
+          },
+          "adc": [
+            471,
+            850,
+            481
+          ],
+          "inputPressed": false,
+          "command": [
+            92,
+            92
+          ],
+          "standby": "HIGH"
+        },
+        {
+          "clock": 2008,
+          "pose": {
+            "x": 0,
+            "z": 558.739876669658,
+            "heading": 0
+          },
+          "adc": [
+            471,
+            850,
+            481
+          ],
+          "inputPressed": false,
+          "command": [
+            92,
+            92
+          ],
+          "standby": "HIGH"
+        },
+        {
+          "clock": 2208,
+          "pose": {
+            "x": 0,
+            "z": 607.8554950890373,
+            "heading": 0
+          },
+          "adc": [
+            471,
+            850,
+            481
+          ],
+          "inputPressed": false,
+          "command": [
+            92,
+            92
+          ],
+          "standby": "HIGH"
+        },
+        {
+          "clock": 2408,
+          "pose": {
+            "x": 0,
+            "z": 656.9711135605319,
+            "heading": 0
+          },
+          "adc": [
+            471,
+            850,
+            481
+          ],
+          "inputPressed": false,
+          "command": [
+            92,
+            92
+          ],
+          "standby": "HIGH"
+        },
+        {
+          "clock": 2608,
+          "pose": {
+            "x": 0,
+            "z": 706.0867320390798,
+            "heading": 0
+          },
+          "adc": [
+            471,
+            850,
+            481
+          ],
+          "inputPressed": false,
+          "command": [
+            92,
+            92
+          ],
+          "standby": "HIGH"
+        },
+        {
+          "clock": 2808,
+          "pose": {
+            "x": 0,
+            "z": 746.2638773746415,
+            "heading": 0
+          },
+          "adc": [
+            180,
+            170,
+            190
+          ],
+          "inputPressed": false,
+          "command": [
+            0,
+            0
+          ],
+          "standby": "LOW"
+        },
+        {
+          "clock": 3008,
+          "pose": {
+            "x": 0,
+            "z": 760.8261141717459,
+            "heading": 0
+          },
+          "adc": [
+            180,
+            170,
+            190
+          ],
+          "inputPressed": false,
+          "command": [
+            0,
+            0
+          ],
+          "standby": "LOW"
+        },
+        {
+          "clock": 3208,
+          "pose": {
+            "x": 0,
+            "z": 765.6199004121512,
+            "heading": 0
+          },
+          "adc": [
+            180,
+            170,
+            190
+          ],
+          "inputPressed": false,
+          "command": [
+            0,
+            0
+          ],
+          "standby": "LOW"
+        },
+        {
+          "clock": 3408,
+          "pose": {
+            "x": 0,
+            "z": 767.1979812275426,
+            "heading": 0
+          },
+          "adc": [
+            180,
+            170,
+            190
+          ],
+          "inputPressed": false,
+          "command": [
+            0,
+            0
+          ],
+          "standby": "LOW"
+        },
+        {
+          "clock": 3608,
+          "pose": {
+            "x": 0,
+            "z": 767.7174743661636,
+            "heading": 0
+          },
+          "adc": [
+            180,
+            170,
+            190
+          ],
+          "inputPressed": false,
+          "command": [
+            0,
+            0
+          ],
+          "standby": "LOW"
+        },
+        {
+          "clock": 3808,
+          "pose": {
+            "x": 0,
+            "z": 767.888487864612,
+            "heading": 0
+          },
+          "adc": [
+            180,
+            170,
+            190
+          ],
+          "inputPressed": false,
+          "command": [
+            0,
+            0
+          ],
+          "standby": "LOW"
+        },
+        {
+          "clock": 4008,
+          "pose": {
+            "x": 0,
+            "z": 767.9447843091219,
+            "heading": 0
+          },
+          "adc": [
+            180,
+            170,
+            190
+          ],
+          "inputPressed": false,
+          "command": [
+            0,
+            0
+          ],
+          "standby": "LOW"
+        },
+        {
+          "clock": 4208,
+          "pose": {
+            "x": 0,
+            "z": 767.9633167038929,
+            "heading": 0
+          },
+          "adc": [
+            180,
+            170,
+            190
+          ],
+          "inputPressed": false,
+          "command": [
+            0,
+            0
+          ],
+          "standby": "LOW"
+        },
+        {
+          "clock": 4408,
+          "pose": {
+            "x": 0,
+            "z": 767.9694174382987,
+            "heading": 0
+          },
+          "adc": [
+            180,
+            170,
+            190
+          ],
+          "inputPressed": false,
+          "command": [
+            0,
+            0
+          ],
+          "standby": "LOW"
+        },
+        {
+          "clock": 4608,
+          "pose": {
+            "x": 0,
+            "z": 767.9714257572859,
+            "heading": 0
+          },
+          "adc": [
+            180,
+            170,
+            190
+          ],
+          "inputPressed": false,
+          "command": [
+            0,
+            0
+          ],
+          "standby": "LOW"
+        },
+        {
+          "clock": 4808,
+          "pose": {
+            "x": 0,
+            "z": 767.9720868818139,
+            "heading": 0
+          },
+          "adc": [
+            180,
+            170,
+            190
+          ],
+          "inputPressed": false,
+          "command": [
+            0,
+            0
+          ],
+          "standby": "LOW"
+        },
+        {
+          "clock": 5008,
+          "pose": {
+            "x": 0,
+            "z": 767.9723045193726,
+            "heading": 0
+          },
+          "adc": [
+            180,
+            170,
+            190
+          ],
+          "inputPressed": false,
+          "command": [
+            0,
+            0
+          ],
+          "standby": "LOW"
+        },
+        {
+          "clock": 5208,
+          "pose": {
+            "x": 0,
+            "z": 767.9723761641316,
+            "heading": 0
+          },
+          "adc": [
+            180,
+            170,
+            190
+          ],
+          "inputPressed": false,
+          "command": [
+            0,
+            0
+          ],
+          "standby": "LOW"
+        },
+        {
+          "clock": 5408,
+          "pose": {
+            "x": 0,
+            "z": 767.9723997490833,
+            "heading": 0
+          },
+          "adc": [
+            180,
+            170,
+            190
+          ],
+          "inputPressed": false,
+          "command": [
+            0,
+            0
+          ],
+          "standby": "LOW"
+        },
+        {
+          "clock": 5608,
+          "pose": {
+            "x": 0,
+            "z": 767.9724075130845,
+            "heading": 0
+          },
+          "adc": [
+            180,
+            170,
+            190
+          ],
+          "inputPressed": false,
+          "command": [
+            0,
+            0
+          ],
+          "standby": "LOW"
+        },
+        {
+          "clock": 5808,
+          "pose": {
+            "x": 0,
+            "z": 767.9724100689391,
+            "heading": 0
+          },
+          "adc": [
+            180,
+            170,
+            190
+          ],
+          "inputPressed": false,
+          "command": [
+            0,
+            0
+          ],
+          "standby": "LOW"
+        },
+        {
+          "clock": 6008,
+          "pose": {
+            "x": 0,
+            "z": 767.9724109103083,
+            "heading": 0
+          },
+          "adc": [
+            180,
+            170,
+            190
+          ],
+          "inputPressed": false,
+          "command": [
+            0,
+            0
+          ],
+          "standby": "LOW"
+        },
+        {
+          "clock": 6208,
+          "pose": {
+            "x": 0,
+            "z": 767.9724111872811,
+            "heading": 0
+          },
+          "adc": [
+            180,
+            170,
+            190
+          ],
+          "inputPressed": false,
+          "command": [
+            0,
+            0
+          ],
+          "standby": "LOW"
+        },
+        {
+          "clock": 6408,
+          "pose": {
+            "x": 0,
+            "z": 767.9724112784585,
+            "heading": 0
+          },
+          "adc": [
+            180,
+            170,
+            190
+          ],
+          "inputPressed": false,
+          "command": [
+            0,
+            0
+          ],
+          "standby": "LOW"
+        },
+        {
+          "clock": 6608,
+          "pose": {
+            "x": 0,
+            "z": 767.9724113084739,
+            "heading": 0
+          },
+          "adc": [
+            180,
+            170,
+            190
+          ],
+          "inputPressed": false,
+          "command": [
+            0,
+            0
+          ],
+          "standby": "LOW"
+        },
+        {
+          "clock": 6808,
+          "pose": {
+            "x": 0,
+            "z": 767.9724113183547,
+            "heading": 0
+          },
+          "adc": [
+            180,
+            170,
+            190
+          ],
+          "inputPressed": false,
+          "command": [
+            0,
+            0
+          ],
+          "standby": "LOW"
+        },
+        {
+          "clock": 7008,
+          "pose": {
+            "x": 0,
+            "z": 767.9724113216076,
+            "heading": 0
+          },
+          "adc": [
+            180,
+            170,
+            190
+          ],
+          "inputPressed": false,
+          "command": [
+            0,
+            0
+          ],
+          "standby": "LOW"
+        },
+        {
+          "clock": 7208,
+          "pose": {
+            "x": 0,
+            "z": 767.9724113226786,
+            "heading": 0
+          },
+          "adc": [
+            180,
+            170,
+            190
+          ],
+          "inputPressed": false,
+          "command": [
+            0,
+            0
+          ],
+          "standby": "LOW"
+        },
+        {
+          "clock": 7408,
+          "pose": {
+            "x": 0,
+            "z": 767.9724113230315,
+            "heading": 0
+          },
+          "adc": [
+            180,
+            170,
+            190
+          ],
+          "inputPressed": false,
+          "command": [
+            0,
+            0
+          ],
+          "standby": "LOW"
+        },
+        {
+          "clock": 7608,
+          "pose": {
+            "x": 0,
+            "z": 767.9724113231474,
+            "heading": 0
+          },
+          "adc": [
+            180,
+            170,
+            190
+          ],
+          "inputPressed": false,
+          "command": [
+            0,
+            0
+          ],
+          "standby": "LOW"
+        },
+        {
+          "clock": 7808,
+          "pose": {
+            "x": 0,
+            "z": 767.9724113231857,
+            "heading": 0
+          },
+          "adc": [
+            180,
+            170,
+            190
+          ],
+          "inputPressed": false,
+          "command": [
+            0,
+            0
+          ],
+          "standby": "LOW"
+        },
+        {
+          "clock": 8008,
+          "pose": {
+            "x": 0,
+            "z": 767.9724113231981,
+            "heading": 0
+          },
+          "adc": [
+            180,
+            170,
+            190
+          ],
+          "inputPressed": false,
+          "command": [
+            0,
+            0
+          ],
+          "standby": "LOW"
+        },
+        {
+          "clock": 8208,
+          "pose": {
+            "x": 0,
+            "z": 767.9724113232027,
+            "heading": 0
+          },
+          "adc": [
+            180,
+            170,
+            190
+          ],
+          "inputPressed": false,
+          "command": [
+            0,
+            0
+          ],
+          "standby": "LOW"
+        },
+        {
+          "clock": 8408,
+          "pose": {
+            "x": 0,
+            "z": 767.9724113232027,
+            "heading": 0
+          },
+          "adc": [
+            180,
+            170,
+            190
+          ],
+          "inputPressed": false,
+          "command": [
+            0,
+            0
+          ],
+          "standby": "LOW"
+        },
+        {
+          "clock": 8608,
+          "pose": {
+            "x": 0,
+            "z": 767.9724113232027,
+            "heading": 0
+          },
+          "adc": [
+            180,
+            170,
+            190
+          ],
+          "inputPressed": false,
+          "command": [
+            0,
+            0
+          ],
+          "standby": "LOW"
+        },
+        {
+          "clock": 8808,
+          "pose": {
+            "x": 0,
+            "z": 767.9724113232027,
+            "heading": 0
+          },
+          "adc": [
+            180,
+            170,
+            190
+          ],
+          "inputPressed": false,
+          "command": [
+            0,
+            0
+          ],
+          "standby": "LOW"
+        },
+        {
+          "clock": 9008,
+          "pose": {
+            "x": 0,
+            "z": 767.9724113232027,
+            "heading": 0
+          },
+          "adc": [
+            180,
+            170,
+            190
+          ],
+          "inputPressed": false,
+          "command": [
+            0,
+            0
+          ],
+          "standby": "LOW"
+        },
+        {
+          "clock": 9208,
+          "pose": {
+            "x": 0,
+            "z": 767.9724113232027,
+            "heading": 0
+          },
+          "adc": [
+            180,
+            170,
+            190
+          ],
+          "inputPressed": false,
+          "command": [
+            0,
+            0
+          ],
+          "standby": "LOW"
+        },
+        {
+          "clock": 9408,
+          "pose": {
+            "x": 0,
+            "z": 767.9724113232027,
+            "heading": 0
+          },
+          "adc": [
+            180,
+            170,
+            190
+          ],
+          "inputPressed": false,
+          "command": [
+            0,
+            0
+          ],
+          "standby": "LOW"
+        },
+        {
+          "clock": 9608,
+          "pose": {
+            "x": 0,
+            "z": 767.9724113232027,
+            "heading": 0
+          },
+          "adc": [
+            180,
+            170,
+            190
+          ],
+          "inputPressed": false,
+          "command": [
+            0,
+            0
+          ],
+          "standby": "LOW"
+        },
+        {
+          "clock": 9808,
+          "pose": {
+            "x": 0,
+            "z": 767.9724113232027,
+            "heading": 0
+          },
+          "adc": [
+            180,
+            170,
+            190
+          ],
+          "inputPressed": false,
+          "command": [
+            0,
+            0
+          ],
+          "standby": "LOW"
+        },
+        {
+          "clock": 10008,
+          "pose": {
+            "x": 0,
+            "z": 767.9724113232027,
+            "heading": 0
+          },
+          "adc": [
+            180,
+            170,
+            190
+          ],
+          "inputPressed": false,
+          "command": [
+            0,
+            0
+          ],
+          "standby": "LOW"
+        },
+        {
+          "clock": 10208,
+          "pose": {
+            "x": 0,
+            "z": 767.9724113232027,
+            "heading": 0
+          },
+          "adc": [
+            180,
+            170,
+            190
+          ],
+          "inputPressed": false,
+          "command": [
+            0,
+            0
+          ],
+          "standby": "LOW"
+        },
+        {
+          "clock": 10408,
+          "pose": {
+            "x": 0,
+            "z": 767.9724113232027,
+            "heading": 0
+          },
+          "adc": [
+            180,
+            170,
+            190
+          ],
+          "inputPressed": false,
+          "command": [
+            0,
+            0
+          ],
+          "standby": "LOW"
+        },
+        {
+          "clock": 10608,
+          "pose": {
+            "x": 0,
+            "z": 767.9724113232027,
+            "heading": 0
+          },
+          "adc": [
+            180,
+            170,
+            190
+          ],
+          "inputPressed": false,
+          "command": [
+            0,
+            0
+          ],
+          "standby": "LOW"
+        },
+        {
+          "clock": 10808,
+          "pose": {
+            "x": 0,
+            "z": 767.9724113232027,
+            "heading": 0
+          },
+          "adc": [
+            180,
+            170,
+            190
+          ],
+          "inputPressed": false,
+          "command": [
+            0,
+            0
+          ],
+          "standby": "LOW"
+        },
+        {
+          "clock": 11008,
+          "pose": {
+            "x": 0,
+            "z": 767.9724113232027,
+            "heading": 0
+          },
+          "adc": [
+            180,
+            170,
+            190
+          ],
+          "inputPressed": false,
+          "command": [
+            0,
+            0
+          ],
+          "standby": "LOW"
+        },
+        {
+          "clock": 11208,
+          "pose": {
+            "x": 0,
+            "z": 767.9724113232027,
+            "heading": 0
+          },
+          "adc": [
+            180,
+            170,
+            190
+          ],
+          "inputPressed": false,
+          "command": [
+            0,
+            0
+          ],
+          "standby": "LOW"
+        },
+        {
+          "clock": 11408,
+          "pose": {
+            "x": 0,
+            "z": 767.9724113232027,
+            "heading": 0
+          },
+          "adc": [
+            180,
+            170,
+            190
+          ],
+          "inputPressed": false,
+          "command": [
+            0,
+            0
+          ],
+          "standby": "LOW"
+        },
+        {
+          "clock": 11608,
+          "pose": {
+            "x": 0,
+            "z": 767.9724113232027,
+            "heading": 0
+          },
+          "adc": [
+            180,
+            170,
+            190
+          ],
+          "inputPressed": false,
+          "command": [
+            0,
+            0
+          ],
+          "standby": "LOW"
+        },
+        {
+          "clock": 11808,
+          "pose": {
+            "x": 0,
+            "z": 767.9724113232027,
+            "heading": 0
+          },
+          "adc": [
+            180,
+            170,
+            190
+          ],
+          "inputPressed": false,
+          "command": [
+            0,
+            0
+          ],
+          "standby": "LOW"
+        }
+      ]
+    }
+  ]
+}

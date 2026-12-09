@@ -1,0 +1,816 @@
+{
+  "controlled": true,
+  "samples": [
+    {
+      "step": 0,
+      "progress": 0,
+      "action": "lf-driver-mount-1-post",
+      "moving": 1,
+      "fixed": 1246,
+      "candidates": 0,
+      "collisions": []
+    },
+    {
+      "step": 0,
+      "progress": 0.1,
+      "action": "lf-driver-mount-1-post",
+      "moving": 1,
+      "fixed": 1246,
+      "candidates": 0,
+      "collisions": []
+    },
+    {
+      "step": 0,
+      "progress": 0.25,
+      "action": "lf-driver-mount-1-post",
+      "moving": 1,
+      "fixed": 1246,
+      "candidates": 0,
+      "collisions": []
+    },
+    {
+      "step": 0,
+      "progress": 0.5,
+      "action": "lf-driver-mount-1-post",
+      "moving": 1,
+      "fixed": 1246,
+      "candidates": 0,
+      "collisions": []
+    },
+    {
+      "step": 0,
+      "progress": 0.75,
+      "action": "lf-driver-mount-1-post",
+      "moving": 1,
+      "fixed": 1246,
+      "candidates": 0,
+      "collisions": []
+    },
+    {
+      "step": 0,
+      "progress": 0.8,
+      "action": "lf-driver-mount-1-post",
+      "moving": 1,
+      "fixed": 1246,
+      "candidates": 0,
+      "collisions": []
+    },
+    {
+      "step": 0,
+      "progress": 0.81,
+      "action": "lf-driver-mount-1-post",
+      "moving": 1,
+      "fixed": 1246,
+      "candidates": 0,
+      "collisions": []
+    },
+    {
+      "step": 0,
+      "progress": 0.9,
+      "action": "lf-driver-mount-1-post",
+      "moving": 1,
+      "fixed": 1246,
+      "candidates": 0,
+      "collisions": []
+    },
+    {
+      "step": 0,
+      "progress": 1,
+      "action": "lf-driver-mount-1-post",
+      "moving": 1,
+      "fixed": 1246,
+      "candidates": 1,
+      "collisions": []
+    },
+    {
+      "step": 1,
+      "progress": 0,
+      "action": "lf-driver-mount-2-post",
+      "moving": 1,
+      "fixed": 1247,
+      "candidates": 0,
+      "collisions": []
+    },
+    {
+      "step": 1,
+      "progress": 0.1,
+      "action": "lf-driver-mount-2-post",
+      "moving": 1,
+      "fixed": 1247,
+      "candidates": 0,
+      "collisions": []
+    },
+    {
+      "step": 1,
+      "progress": 0.25,
+      "action": "lf-driver-mount-2-post",
+      "moving": 1,
+      "fixed": 1247,
+      "candidates": 0,
+      "collisions": []
+    },
+    {
+      "step": 1,
+      "progress": 0.5,
+      "action": "lf-driver-mount-2-post",
+      "moving": 1,
+      "fixed": 1247,
+      "candidates": 0,
+      "collisions": []
+    },
+    {
+      "step": 1,
+      "progress": 0.75,
+      "action": "lf-driver-mount-2-post",
+      "moving": 1,
+      "fixed": 1247,
+      "candidates": 0,
+      "collisions": []
+    },
+    {
+      "step": 1,
+      "progress": 0.8,
+      "action": "lf-driver-mount-2-post",
+      "moving": 1,
+      "fixed": 1247,
+      "candidates": 0,
+      "collisions": []
+    },
+    {
+      "step": 1,
+      "progress": 0.81,
+      "action": "lf-driver-mount-2-post",
+      "moving": 1,
+      "fixed": 1247,
+      "candidates": 0,
+      "collisions": []
+    },
+    {
+      "step": 1,
+      "progress": 0.9,
+      "action": "lf-driver-mount-2-post",
+      "moving": 1,
+      "fixed": 1247,
+      "candidates": 0,
+      "collisions": []
+    },
+    {
+      "step": 1,
+      "progress": 1,
+      "action": "lf-driver-mount-2-post",
+      "moving": 1,
+      "fixed": 1247,
+      "candidates": 1,
+      "collisions": []
+    },
+    {
+      "step": 2,
+      "progress": 0,
+      "action": "lf-driver-mount-1-base-screw",
+      "moving": 3,
+      "fixed": 1248,
+      "candidates": 0,
+      "collisions": []
+    },
+    {
+      "step": 2,
+      "progress": 0.1,
+      "action": "lf-driver-mount-1-base-screw",
+      "moving": 3,
+      "fixed": 1248,
+      "candidates": 0,
+      "collisions": []
+    },
+    {
+      "step": 2,
+      "progress": 0.25,
+      "action": "lf-driver-mount-1-base-screw",
+      "moving": 3,
+      "fixed": 1248,
+      "candidates": 0,
+      "collisions": []
+    },
+    {
+      "step": 2,
+      "progress": 0.5,
+      "action": "lf-driver-mount-1-base-screw",
+      "moving": 3,
+      "fixed": 1248,
+      "candidates": 1,
+      "collisions": []
+    },
+    {
+      "step": 2,
+      "progress": 0.75,
+      "action": "lf-driver-mount-1-base-screw",
+      "moving": 3,
+      "fixed": 1248,
+      "candidates": 2,
+      "collisions": []
+    },
+    {
+      "step": 2,
+      "progress": 0.8,
+      "action": "lf-driver-mount-1-base-screw",
+      "moving": 3,
+      "fixed": 1248,
+      "candidates": 2,
+      "collisions": []
+    },
+    {
+      "step": 2,
+      "progress": 0.81,
+      "action": "lf-driver-mount-1-base-screw",
+      "moving": 3,
+      "fixed": 1248,
+      "candidates": 2,
+      "collisions": []
+    },
+    {
+      "step": 2,
+      "progress": 0.9,
+      "action": "lf-driver-mount-1-base-screw",
+      "moving": 3,
+      "fixed": 1248,
+      "candidates": 2,
+      "collisions": []
+    },
+    {
+      "step": 2,
+      "progress": 1,
+      "action": "lf-driver-mount-1-base-screw",
+      "moving": 3,
+      "fixed": 1248,
+      "candidates": 3,
+      "collisions": []
+    },
+    {
+      "step": 3,
+      "progress": 0,
+      "action": "lf-driver-mount-2-base-screw",
+      "moving": 3,
+      "fixed": 1251,
+      "candidates": 0,
+      "collisions": []
+    },
+    {
+      "step": 3,
+      "progress": 0.1,
+      "action": "lf-driver-mount-2-base-screw",
+      "moving": 3,
+      "fixed": 1251,
+      "candidates": 0,
+      "collisions": []
+    },
+    {
+      "step": 3,
+      "progress": 0.25,
+      "action": "lf-driver-mount-2-base-screw",
+      "moving": 3,
+      "fixed": 1251,
+      "candidates": 0,
+      "collisions": []
+    },
+    {
+      "step": 3,
+      "progress": 0.5,
+      "action": "lf-driver-mount-2-base-screw",
+      "moving": 3,
+      "fixed": 1251,
+      "candidates": 1,
+      "collisions": []
+    },
+    {
+      "step": 3,
+      "progress": 0.75,
+      "action": "lf-driver-mount-2-base-screw",
+      "moving": 3,
+      "fixed": 1251,
+      "candidates": 2,
+      "collisions": []
+    },
+    {
+      "step": 3,
+      "progress": 0.8,
+      "action": "lf-driver-mount-2-base-screw",
+      "moving": 3,
+      "fixed": 1251,
+      "candidates": 2,
+      "collisions": []
+    },
+    {
+      "step": 3,
+      "progress": 0.81,
+      "action": "lf-driver-mount-2-base-screw",
+      "moving": 3,
+      "fixed": 1251,
+      "candidates": 2,
+      "collisions": []
+    },
+    {
+      "step": 3,
+      "progress": 0.9,
+      "action": "lf-driver-mount-2-base-screw",
+      "moving": 3,
+      "fixed": 1251,
+      "candidates": 2,
+      "collisions": []
+    },
+    {
+      "step": 3,
+      "progress": 1,
+      "action": "lf-driver-mount-2-base-screw",
+      "moving": 3,
+      "fixed": 1251,
+      "candidates": 3,
+      "collisions": []
+    },
+    {
+      "step": 4,
+      "progress": 0,
+      "action": "lf-driver-kit",
+      "moving": 246,
+      "fixed": 1254,
+      "candidates": 0,
+      "collisions": []
+    },
+    {
+      "step": 4,
+      "progress": 0.1,
+      "action": "lf-driver-kit",
+      "moving": 246,
+      "fixed": 1254,
+      "candidates": 0,
+      "collisions": []
+    },
+    {
+      "step": 4,
+      "progress": 0.25,
+      "action": "lf-driver-kit",
+      "moving": 246,
+      "fixed": 1254,
+      "candidates": 0,
+      "collisions": []
+    },
+    {
+      "step": 4,
+      "progress": 0.5,
+      "action": "lf-driver-kit",
+      "moving": 246,
+      "fixed": 1254,
+      "candidates": 0,
+      "collisions": []
+    },
+    {
+      "step": 4,
+      "progress": 0.75,
+      "action": "lf-driver-kit",
+      "moving": 246,
+      "fixed": 1254,
+      "candidates": 0,
+      "collisions": []
+    },
+    {
+      "step": 4,
+      "progress": 0.8,
+      "action": "lf-driver-kit",
+      "moving": 246,
+      "fixed": 1254,
+      "candidates": 0,
+      "collisions": []
+    },
+    {
+      "step": 4,
+      "progress": 0.81,
+      "action": "lf-driver-kit",
+      "moving": 246,
+      "fixed": 1254,
+      "candidates": 0,
+      "collisions": []
+    },
+    {
+      "step": 4,
+      "progress": 0.9,
+      "action": "lf-driver-kit",
+      "moving": 246,
+      "fixed": 1254,
+      "candidates": 0,
+      "collisions": []
+    },
+    {
+      "step": 4,
+      "progress": 1,
+      "action": "lf-driver-kit",
+      "moving": 246,
+      "fixed": 1254,
+      "candidates": 2,
+      "collisions": []
+    },
+    {
+      "step": 5,
+      "progress": 0,
+      "action": "lf-driver-mount-1-screw",
+      "moving": 3,
+      "fixed": 1500,
+      "candidates": 0,
+      "collisions": []
+    },
+    {
+      "step": 5,
+      "progress": 0.1,
+      "action": "lf-driver-mount-1-screw",
+      "moving": 3,
+      "fixed": 1500,
+      "candidates": 0,
+      "collisions": []
+    },
+    {
+      "step": 5,
+      "progress": 0.25,
+      "action": "lf-driver-mount-1-screw",
+      "moving": 3,
+      "fixed": 1500,
+      "candidates": 0,
+      "collisions": []
+    },
+    {
+      "step": 5,
+      "progress": 0.5,
+      "action": "lf-driver-mount-1-screw",
+      "moving": 3,
+      "fixed": 1500,
+      "candidates": 1,
+      "collisions": []
+    },
+    {
+      "step": 5,
+      "progress": 0.75,
+      "action": "lf-driver-mount-1-screw",
+      "moving": 3,
+      "fixed": 1500,
+      "candidates": 6,
+      "collisions": []
+    },
+    {
+      "step": 5,
+      "progress": 0.8,
+      "action": "lf-driver-mount-1-screw",
+      "moving": 3,
+      "fixed": 1500,
+      "candidates": 6,
+      "collisions": []
+    },
+    {
+      "step": 5,
+      "progress": 0.81,
+      "action": "lf-driver-mount-1-screw",
+      "moving": 3,
+      "fixed": 1500,
+      "candidates": 6,
+      "collisions": []
+    },
+    {
+      "step": 5,
+      "progress": 0.9,
+      "action": "lf-driver-mount-1-screw",
+      "moving": 3,
+      "fixed": 1500,
+      "candidates": 6,
+      "collisions": []
+    },
+    {
+      "step": 5,
+      "progress": 1,
+      "action": "lf-driver-mount-1-screw",
+      "moving": 3,
+      "fixed": 1500,
+      "candidates": 7,
+      "collisions": []
+    },
+    {
+      "step": 6,
+      "progress": 0,
+      "action": "lf-driver-mount-2-screw",
+      "moving": 3,
+      "fixed": 1503,
+      "candidates": 0,
+      "collisions": []
+    },
+    {
+      "step": 6,
+      "progress": 0.1,
+      "action": "lf-driver-mount-2-screw",
+      "moving": 3,
+      "fixed": 1503,
+      "candidates": 0,
+      "collisions": []
+    },
+    {
+      "step": 6,
+      "progress": 0.25,
+      "action": "lf-driver-mount-2-screw",
+      "moving": 3,
+      "fixed": 1503,
+      "candidates": 0,
+      "collisions": []
+    },
+    {
+      "step": 6,
+      "progress": 0.5,
+      "action": "lf-driver-mount-2-screw",
+      "moving": 3,
+      "fixed": 1503,
+      "candidates": 1,
+      "collisions": []
+    },
+    {
+      "step": 6,
+      "progress": 0.75,
+      "action": "lf-driver-mount-2-screw",
+      "moving": 3,
+      "fixed": 1503,
+      "candidates": 6,
+      "collisions": []
+    },
+    {
+      "step": 6,
+      "progress": 0.8,
+      "action": "lf-driver-mount-2-screw",
+      "moving": 3,
+      "fixed": 1503,
+      "candidates": 6,
+      "collisions": []
+    },
+    {
+      "step": 6,
+      "progress": 0.81,
+      "action": "lf-driver-mount-2-screw",
+      "moving": 3,
+      "fixed": 1503,
+      "candidates": 6,
+      "collisions": []
+    },
+    {
+      "step": 6,
+      "progress": 0.9,
+      "action": "lf-driver-mount-2-screw",
+      "moving": 3,
+      "fixed": 1503,
+      "candidates": 6,
+      "collisions": []
+    },
+    {
+      "step": 6,
+      "progress": 1,
+      "action": "lf-driver-mount-2-screw",
+      "moving": 3,
+      "fixed": 1503,
+      "candidates": 7,
+      "collisions": []
+    },
+    {
+      "step": 7,
+      "progress": 0,
+      "action": "lf-bb-foam",
+      "moving": 1,
+      "fixed": 1506,
+      "candidates": 0,
+      "collisions": []
+    },
+    {
+      "step": 7,
+      "progress": 0.1,
+      "action": "lf-bb-foam",
+      "moving": 1,
+      "fixed": 1506,
+      "candidates": 0,
+      "collisions": []
+    },
+    {
+      "step": 7,
+      "progress": 0.25,
+      "action": "lf-bb-foam",
+      "moving": 1,
+      "fixed": 1506,
+      "candidates": 0,
+      "collisions": []
+    },
+    {
+      "step": 7,
+      "progress": 0.5,
+      "action": "lf-bb-foam",
+      "moving": 1,
+      "fixed": 1506,
+      "candidates": 0,
+      "collisions": []
+    },
+    {
+      "step": 7,
+      "progress": 0.75,
+      "action": "lf-bb-foam",
+      "moving": 1,
+      "fixed": 1506,
+      "candidates": 0,
+      "collisions": []
+    },
+    {
+      "step": 7,
+      "progress": 0.8,
+      "action": "lf-bb-foam",
+      "moving": 1,
+      "fixed": 1506,
+      "candidates": 0,
+      "collisions": []
+    },
+    {
+      "step": 7,
+      "progress": 0.81,
+      "action": "lf-bb-foam",
+      "moving": 1,
+      "fixed": 1506,
+      "candidates": 0,
+      "collisions": []
+    },
+    {
+      "step": 7,
+      "progress": 0.9,
+      "action": "lf-bb-foam",
+      "moving": 1,
+      "fixed": 1506,
+      "candidates": 0,
+      "collisions": []
+    },
+    {
+      "step": 7,
+      "progress": 1,
+      "action": "lf-bb-foam",
+      "moving": 1,
+      "fixed": 1506,
+      "candidates": 1,
+      "collisions": []
+    },
+    {
+      "step": 8,
+      "progress": 0,
+      "action": "lf-bb-kit",
+      "moving": 105,
+      "fixed": 1507,
+      "candidates": 0,
+      "collisions": []
+    },
+    {
+      "step": 8,
+      "progress": 0.1,
+      "action": "lf-bb-kit",
+      "moving": 105,
+      "fixed": 1507,
+      "candidates": 0,
+      "collisions": []
+    },
+    {
+      "step": 8,
+      "progress": 0.25,
+      "action": "lf-bb-kit",
+      "moving": 105,
+      "fixed": 1507,
+      "candidates": 0,
+      "collisions": []
+    },
+    {
+      "step": 8,
+      "progress": 0.5,
+      "action": "lf-bb-kit",
+      "moving": 105,
+      "fixed": 1507,
+      "candidates": 0,
+      "collisions": []
+    },
+    {
+      "step": 8,
+      "progress": 0.75,
+      "action": "lf-bb-kit",
+      "moving": 105,
+      "fixed": 1507,
+      "candidates": 0,
+      "collisions": []
+    },
+    {
+      "step": 8,
+      "progress": 0.8,
+      "action": "lf-bb-kit",
+      "moving": 105,
+      "fixed": 1507,
+      "candidates": 0,
+      "collisions": []
+    },
+    {
+      "step": 8,
+      "progress": 0.81,
+      "action": "lf-bb-kit",
+      "moving": 105,
+      "fixed": 1507,
+      "candidates": 0,
+      "collisions": []
+    },
+    {
+      "step": 8,
+      "progress": 0.9,
+      "action": "lf-bb-kit",
+      "moving": 105,
+      "fixed": 1507,
+      "candidates": 0,
+      "collisions": []
+    },
+    {
+      "step": 8,
+      "progress": 1,
+      "action": "lf-bb-kit",
+      "moving": 105,
+      "fixed": 1507,
+      "candidates": 1,
+      "collisions": []
+    },
+    {
+      "step": 9,
+      "progress": 0,
+      "action": "lf-start-kit",
+      "moving": 14,
+      "fixed": 1612,
+      "candidates": 0,
+      "collisions": []
+    },
+    {
+      "step": 9,
+      "progress": 0.1,
+      "action": "lf-start-kit",
+      "moving": 14,
+      "fixed": 1612,
+      "candidates": 0,
+      "collisions": []
+    },
+    {
+      "step": 9,
+      "progress": 0.25,
+      "action": "lf-start-kit",
+      "moving": 14,
+      "fixed": 1612,
+      "candidates": 0,
+      "collisions": []
+    },
+    {
+      "step": 9,
+      "progress": 0.5,
+      "action": "lf-start-kit",
+      "moving": 14,
+      "fixed": 1612,
+      "candidates": 0,
+      "collisions": []
+    },
+    {
+      "step": 9,
+      "progress": 0.75,
+      "action": "lf-start-kit",
+      "moving": 14,
+      "fixed": 1612,
+      "candidates": 8,
+      "collisions": []
+    },
+    {
+      "step": 9,
+      "progress": 0.8,
+      "action": "lf-start-kit",
+      "moving": 14,
+      "fixed": 1612,
+      "candidates": 8,
+      "collisions": []
+    },
+    {
+      "step": 9,
+      "progress": 0.81,
+      "action": "lf-start-kit",
+      "moving": 14,
+      "fixed": 1612,
+      "candidates": 12,
+      "collisions": []
+    },
+    {
+      "step": 9,
+      "progress": 0.9,
+      "action": "lf-start-kit",
+      "moving": 14,
+      "fixed": 1612,
+      "candidates": 12,
+      "collisions": []
+    },
+    {
+      "step": 9,
+      "progress": 1,
+      "action": "lf-start-kit",
+      "moving": 14,
+      "fixed": 1612,
+      "candidates": 12,
+      "collisions": []
+    }
+  ],
+  "errors": []
+}
