@@ -18,9 +18,9 @@ The molded 3mm optical form and nominal range were checked against [Adafruit pro
 
 ## Controller and physical code
 
-The pure controller debounces all six active-low inputs, including busy buttons, with18ms qualification. Startup-held inputs do not count as new edges. It implements prices1/2/2/3, capped classroom credit, two initial software-stock units per lane,650ms release commands,220ms return settling and1600ms chute-confirmation timeout. Only a timely debounced chute event can authorize accounting. Timeout locks while retaining credit and stock. Known browser contact faults are explicitly distinct from what a physical INPUT_PULLUP can diagnose.
+The pure controller continuously tracks all six active-low inputs, including busy buttons. Mechanical switches use18ms debounce; optical edges now use3ms qualification, following the measured12ms washer passage recorded below. Startup-held inputs do not count as new edges. It implements prices1/2/2/3, capped classroom credit, two initial software-stock units per lane,650ms release commands,220ms return settling and1600ms chute-confirmation timeout. Only a timely debounced chute event can authorize accounting. Timeout locks while retaining credit and stock. Known browser contact faults are explicitly distinct from what a physical INPUT_PULLUP can diagnose.
 
-The private candidate Arduino source uses the same return interval, timely confirmation boundary and continuously updated button debouncers. Host-compiled exact-source parity passes2425 samples across all four lanes, two sales/empty lane, held busy buttons, insufficient credit, jams and uint32 rollover, plus random inputs. The released public download is deliberately unchanged until the matched electrical workshop is complete.
+The private candidate Arduino source uses the same return interval, timely confirmation boundary and continuously updated button debouncers. Host-compiled exact-source parity passes2626 samples across all four lanes, two sales/empty lane, held busy buttons, insufficient credit, jams and uint32 rollover, plus random inputs. The released public download is deliberately unchanged until the matched electrical workshop is complete.
 
 ## Planned wiring graph
 
@@ -28,7 +28,7 @@ The private wiring plan now assigns37 leads and74 distinct physical ends, includ
 
 ## Reproducible checks
 
-- `node --test tests/vending81-program.test.mjs tests/vending81-mechanics.test.mjs tests/vending81-sketch.test.mjs tests/vending81-connections.test.mjs`:10 focused tests (controller5, mechanics2, exact C++1, planned wiring2).
+- `node --test tests/vending81-program.test.mjs tests/vending81-mechanics.test.mjs tests/vending81-sketch.test.mjs tests/vending81-connections.test.mjs tests/vending81-fixed-clearance.test.mjs tests/vending81-optical-tails.test.mjs`:17 focused tests (controller6, mechanics2, exact C++1, planned wiring2, fixed clearance3, optical tails3).
 - `scripts/inspect-vending81-mechanics.cjs`: actual inventory, aperture/rim rays, flange/washer fits, four pilot bores, four one-can releases, physical obstruction and retained geometry. Browser exits and explicitly closes.
 - `scripts/inspect-vending81-optics.cjs`: finite lens alignment/misalignment, washer passage, actual can passage and390px actual-stop pointer click/tint/visible label/no overflow. Browser exits and explicitly closes.
 - Fixture: `http://127.0.0.1:5190/scripts/fixtures/vending81.html`.
@@ -64,6 +64,22 @@ A new conservative fixed-hardware check reconstructs capsule envelopes from the 
 The final390px job also exits0 and explicitly closes. It exposes the Zero switch D7 female contact, clears selection, clicks the actual metal leaf, verifies its owner/highlight/label and retained electrical continuity, then replaces its grip with all30 ends seated. There is no horizontal overflow or page error. Final13 focused tests pass, including exact candidate C++ parity2425 samples. Full TypeScript passed after the structural changes; only explanatory label text changed afterward. Evidence: `evidence/vending81-switch-*`. The first-sweep evidence intentionally retains its later clearance failure; the final harness and phone records are the passing jobs.
 
 Twenty-two optical/servo leads remain unfitted. The browser controller is still unpowered and no vending operation, upload, full assembly or release is claimed by this partial harness. Review cable supports and final visual dressing before public release.
+
+## Prepared optical units — current private stage
+
+The two emitters and two receivers now have separate hollow cases, drilled rear covers, front covers seated on their walls, lens collars, fastener heads, internal nominal boards/pads, strain-relief boots and ten individual prepared copper/jacket pigtails. Each pigtail joins its own internal pad to an actual vertical header post through separate solder joints. Four plates/webs support the headers on the existing guide ledges or cabinet sides. The token receiver header preserves the housing's mirrored physical pole order; this avoids crossing its prepared conductors. Printed5V/GND/SIG marks identify the real terminal roles.
+
+Prepared tails use tangent-continuous curves and flat final entry lines through open header chambers. This replaces initial crossing routes and avoids driving a diagonal jacket through a cover. They remain illustrative flexible shapes, not constant-length cable or stress simulations. Moving the actual receiver housing flexes its tails while the header remains mounted. These ten prepared pigtails belong to the optical units: they do **not** replace the ten removable sensor leads in the37-lead plan.
+
+The factory observer reads the actual drawn copper rings, both solder spheres' triangles, post cross-sections and internal pad bearing on the board. Missing drawn copper disconnects only its own prepared path. A signature cache avoids repeating triangle queries while the retained geometry and transforms remain unchanged.
+
+Final native factory job70037 exits0 and explicitly closes:2043 described nontext meshes, ten connected prepared paths, ten rear cable bores and ten header bores with solid rims, four carrier bearing fits, front/rear cover-to-wall bearing, all ten copper interruptions/recoveries, actual receiver displacement with continuous flexible tails and retained mesh/geometry identities. The combined15 removable /10 prepared jacket envelopes cover5100 segments with no proximity pairs. Prepared fixed-hardware checks cover1200 segments against1795 visible meshes, including9658 narrow triangle checks, with no findings; the15 removable jackets also remain clear. These are settled-pose observations, not swept clearance certification.
+
+The updated optical path job71747 exits0 and explicitly closes: actual receiver displacement, one washer interruption, actual released-can interruption and390px actual stop clicking/highlighting. Final phone job92214 confirms a single rendered token pulse at1ms samples: first82ms, last93ms,12 samples. It also clicks the actual prepared pigtail and verifies its owner, highlight, label and no overflow. The old18ms optical debounce could miss this observed passage. Both the private TypeScript controller and private Arduino candidate now use3ms optical qualification while retaining18ms for switches. A captured-pulse regression test counts exactly one token and rejects a12ms mechanical press; exact host-compiled C++ parity now covers2626 samples. The public download remains unchanged until the whole matched guide is released.
+
+Final17 focused tests pass. Final full TypeScript72448 exits0 after the printed terminal markings. Final390px job86664 exits0 and explicitly closes after the scoped high-contrast callout, leader and actual-surface point were added; white text on the Atlas dark-purple card remains readable over the dark component. The fitted-wire readout now shows15/37 removable leads and30/30 fitted ends, separately from the ten prepared optical pigtails. Evidence: `evidence/vending81-optical-*` and `evidence/vending81-token-pulse.json`.
+
+Before powered integration, sample actual moving optical geometry in physical integration substeps (5ms or finer). A coarse video-frame-held level would stretch or miss the measured12ms pulse; it is not acceptable as firmware input evidence. The existing unpowered preview is not yet an energized controller demonstration.
 
 ## Required before public release
 

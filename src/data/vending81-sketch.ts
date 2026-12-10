@@ -11,6 +11,9 @@ const byte prices[]={1,2,2,3};
 const byte REST[]={90,90,90,90}, OPEN[]={120,120,120,120};
 byte stock[]={2,2,2,2}, credit=0;
 constexpr uint32_t GATE_MS=650,RETURN_MS=220,TIMEOUT_MS=1600;
+// The rendered uniform washer interrupts its beam for about12ms.
+// Qualify optical edges quickly; keep mechanical-switch debounce separate.
+constexpr uint32_t OPTICAL_FILTER_MS=3,SWITCH_DEBOUNCE_MS=18;
 Servo gate[COUNT];
 struct Input {
   bool raw=false, stable=false;
@@ -18,7 +21,7 @@ struct Input {
   bool update(byte pin,uint32_t now) {
     const bool value=digitalRead(pin)==LOW;
     if(value!=raw){raw=value;at=now;}
-    if(raw==stable||uint32_t(now-at)<18)return false;
+    if(raw==stable||uint32_t(now-at)<(pin==TOKEN||pin==CHUTE?OPTICAL_FILTER_MS:SWITCH_DEBOUNCE_MS))return false;
     stable=raw;
     return stable;
   }

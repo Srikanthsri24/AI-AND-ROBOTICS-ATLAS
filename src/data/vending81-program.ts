@@ -3,7 +3,7 @@ import { vendingLanes } from './four-slot-vending';
 /** Classroom token dispenser: six active-low inputs, four servo commands.
  * Signal levels are supplied by the rendered contact/optical observers later.
  * This controller never declares a can delivered from an animation timer. */
-export const vending81Timing = { debounce: 18, gate: 650, returnSettle: 220, timeout: 1600 } as const;
+export const vending81Timing = { debounce: 18, opticalDebounce: 3, gate: 650, returnSettle: 220, timeout: 1600 } as const;
 export const vending81Pins = { token: 'D2', chute: 'D3', buttons: ['D4','D5','D6','D7'], servos: ['D8','D9','D10','D11'] } as const;
 export type Vending81Input = { raw: boolean; stable: boolean; since: number };
 export type Vending81Program = {
@@ -44,7 +44,7 @@ export function vending81Step(previous: Vending81Program, input: {running:boolea
   const edges=input.levels.map((value,i)=>{
     const channel=s.inputs[i];
     if (value!==channel.raw) { channel.raw=!!value; channel.since=now; }
-    if (channel.raw===channel.stable||elapsed(now,channel.since)<vending81Timing.debounce) return false;
+    if (channel.raw===channel.stable||elapsed(now,channel.since)<(i<2?vending81Timing.opticalDebounce:vending81Timing.debounce)) return false;
     channel.stable=channel.raw;
     return channel.stable;
   });

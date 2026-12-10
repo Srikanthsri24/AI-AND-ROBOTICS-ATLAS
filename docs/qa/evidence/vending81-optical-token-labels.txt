@@ -1,0 +1,3 @@
+Vending81 actual rendered washer pulse at1ms samples {"first":82,"last":93,"samples":12,"intervals":1}
+Vending81390 actual prepared pigtail click/tint/label/nooverflow PASS
+Vending81 optical labels browser closed

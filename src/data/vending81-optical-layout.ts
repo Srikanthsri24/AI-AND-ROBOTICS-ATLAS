@@ -1,0 +1,15 @@
+import{Curve,CurvePath,LineCurve3,Vector3}from'three';
+export type V81OpticalUnit={id:string;pair:'token'|'chute';receiver:boolean;point:[number,number,number];yaw:number;adapter:[number,number,number]};
+export const vending81OpticalUnits:V81OpticalUnit[]=[
+ {id:'v81-token-emitter',pair:'token',receiver:false,point:[112,100,62],yaw:0,adapter:[124,100,48]},
+ {id:'v81-token-receiver',pair:'token',receiver:true,point:[112,100,78],yaw:Math.PI,adapter:[124,100,92]},
+ {id:'v81-chute-emitter',pair:'chute',receiver:false,point:[-100,50,80],yaw:Math.PI/2,adapter:[-116,50,96]},
+ {id:'v81-chute-receiver',pair:'chute',receiver:true,point:[100,50,80],yaw:-Math.PI/2,adapter:[116,50,96]},
+];
+export const vending81OpticalPinX=(u:V81OpticalUnit,pin:number)=>{const count=u.receiver?3:2;if(!Number.isInteger(pin)||pin<0||pin>=count)throw new RangeError('Unknown optical pin');return(pin-(count-1)/2)*2.54;};
+export const vending81OpticalAdapterX=(u:V81OpticalUnit,pin:number)=>(u.pair==='token'&&u.receiver?-1:1)*vending81OpticalPinX(u,pin);
+export function vending81OpticalPin(pair:'token'|'chute',receiver:boolean,pin:number):[number,number,number]{const u=vending81OpticalUnits.find(u=>u.pair===pair&&u.receiver===receiver)!;return[u.adapter[0]+vending81OpticalAdapterX(u,pin),u.adapter[1]+8.5,u.adapter[2]];}
+export function vending81OpticalWorld(u:V81OpticalUnit,p:[number,number,number]){return new Vector3(p[0],p[1],p[2]).applyAxisAngle(new Vector3(0,1,0),u.yaw).add(new Vector3(...u.point));}
+export function vending81OpticalTailPoints(u:V81OpticalUnit,pin:number){const x=vending81OpticalPinX(u,pin);return{start:vending81OpticalWorld(u,[x,1.6,-6.95]),bore:vending81OpticalWorld(u,[x,1.6,-8.2]),stub:vending81OpticalWorld(u,[x,1.6,-10.5]),end:new Vector3(u.adapter[0]+vending81OpticalAdapterX(u,pin),u.adapter[1]+1.6,u.adapter[2]),out:new Vector3(0,0,-1).applyAxisAngle(new Vector3(0,1,0),u.yaw)};}
+class SmoothPigtail extends Curve<Vector3>{constructor(readonly points:readonly Vector3[]){super();}getPoint(t:number,target=new Vector3()){target.set(0,0,0);const u=1-t,weights=[u**5,5*u**4*t,10*u**3*t*t,10*u*u*t**3,5*u*t**4,t**5];this.points.forEach((p,i)=>target.addScaledVector(p,weights[i]));return target;}}
+export function vending81OpticalTailCurves(u:V81OpticalUnit,pin:number,p=vending81OpticalTailPoints(u,pin)){const count=u.receiver?3:2,bump=2+(count-1-pin)*5,approach=new Vector3(0,0,u.pair==='token'&&u.receiver?1:-1),entry=p.end.clone().addScaledVector(approach,3),lift=new Vector3(0,bump,0),bend=new SmoothPigtail([p.stub,p.stub.clone().addScaledVector(p.out,6),p.stub.clone().addScaledVector(p.out,8).add(lift),entry.clone().addScaledVector(approach,8).add(lift),entry.clone().addScaledVector(approach,4),entry]),copper=new CurvePath<Vector3>(),jacket=new CurvePath<Vector3>();copper.add(new LineCurve3(p.start,p.bore));copper.add(new LineCurve3(p.bore,p.stub));copper.add(bend);copper.add(new LineCurve3(entry,p.end));jacket.add(new LineCurve3(p.bore,p.stub));jacket.add(bend);jacket.add(new LineCurve3(entry,p.end.clone().addScaledVector(approach,1.2)));return{copper,jacket};}

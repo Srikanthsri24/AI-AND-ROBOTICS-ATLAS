@@ -1,0 +1,5 @@
+Vending81 actual lens displacement changes only its optical path PASS
+Vending81 finite washer-rim path one interruption / clear at rest PASS
+Vending81 actual released can interrupts shared optical path PASS
+Vending81390 actual-stop pointer/tint/label/nooverflow PASS
+Vending81 optics browser closed

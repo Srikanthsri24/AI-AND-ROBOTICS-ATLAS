@@ -1,0 +1,8 @@
+{
+  "first": 82,
+  "last": 93,
+  "samples": 12,
+  "intervals": 1,
+  "stepMs": 1,
+  "source": "Actual rendered washer sampled by scripts/inspect-vending81-optical-labels.cjs; final native job92214 exited0 and explicitly closed. The1ms sweep uses the same gravity and actual optical triangles, with pose restored afterward."
+}
