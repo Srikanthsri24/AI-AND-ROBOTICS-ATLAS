@@ -1,0 +1,4 @@
+Vending81 settled jacket/fixed-triangle clearance {"scope":"Settled drawn-jacket capsule envelopes versus actual drawn fixed triangles; negative clearance is a conservative proximity finding, not a dynamic or triangle-penetration certificate.","jackets":15,"fixedMeshes":1685,"segments":3900,"candidates":20,"triangleChecks":0,"faults":[],"findings":[]}
+Vending81 actual bored output terminal insulators PASS
+Vending81390 exposed actual female leaf click/tint/label / replace grip / no overflow PASS
+Vending81 rig layout browser closed

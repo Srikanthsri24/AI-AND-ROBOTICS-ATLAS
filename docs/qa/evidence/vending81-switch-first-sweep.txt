@@ -1,0 +1,108 @@
+Vending81 actual15conductors30seated ends PASS
+Vending81 four real rear service holes / eight right-angle header bores PASS
+Vending81 switch wire sweep start button-0-signal:0
+Vending81 switch wire sweep PASS button-0-signal:0
+Vending81 switch wire sweep start button-0-signal:1
+Vending81 switch wire sweep PASS button-0-signal:1
+Vending81 switch wire sweep start button-0-ground:0
+Vending81 switch wire sweep PASS button-0-ground:0
+Vending81 switch wire sweep start button-0-ground:1
+Vending81 switch wire sweep PASS button-0-ground:1
+Vending81 switch wire sweep start button-1-signal:0
+Vending81 switch wire sweep PASS button-1-signal:0
+Vending81 switch wire sweep start button-1-signal:1
+Vending81 switch wire sweep PASS button-1-signal:1
+Vending81 switch wire sweep start button-1-ground:0
+Vending81 switch wire sweep PASS button-1-ground:0
+Vending81 switch wire sweep start button-1-ground:1
+Vending81 switch wire sweep PASS button-1-ground:1
+Vending81 switch wire sweep start button-2-signal:0
+Vending81 switch wire sweep PASS button-2-signal:0
+Vending81 switch wire sweep start button-2-signal:1
+Vending81 switch wire sweep PASS button-2-signal:1
+Vending81 switch wire sweep start button-2-ground:0
+Vending81 switch wire sweep PASS button-2-ground:0
+Vending81 switch wire sweep start button-2-ground:1
+Vending81 switch wire sweep PASS button-2-ground:1
+Vending81 switch wire sweep start button-3-signal:0
+Vending81 switch wire sweep PASS button-3-signal:0
+Vending81 switch wire sweep start button-3-signal:1
+Vending81 switch wire sweep PASS button-3-signal:1
+Vending81 switch wire sweep start button-3-ground:0
+Vending81 switch wire sweep PASS button-3-ground:0
+Vending81 switch wire sweep start button-3-ground:1
+Vending81 switch wire sweep PASS button-3-ground:1
+Vending81 actual missing fixed switch contact rejects closure/continuity PASS
+Vending81 all15 settled jacket envelopes {"scope":"Settled actual tube-ring envelopes, with same-lead neighbours within one jacket circumference of arclength excluded. Negative envelope clearance is a proximity finding, not a triangle penetration certificate. No fixed-hardware or dynamic-motion result.","segments":3900,"candidates":75,"faults":[],"pairs":[{"first":"button-3-signal","second":"button-3-ground","clearance":-0.5000030524005583,"point":[82.80444266423662,102.39999923706056,101.55121882422237],"segments":[9,7]},{"first":"button-2-signal","second":"button-2-ground","clearance":-0.500002907340789,"point":[37.02842965427838,102.39999923706056,101.79099675159642],"segments":[9,7]},{"first":"button-0-signal","second":"button-0-ground","clearance":-0.5000018321675342,"point":[-62.224369049072266,102.39999923706056,101.79999923706055],"segments":[5,3]},{"first":"button-1-signal","second":"button-1-ground","clearance":-0.5000014927585309,"point":[-6.405920505523682,102.39999923706056,101.79999923706055],"segments":[10,7]}]}
+AssertionError [ERR_ASSERTION]: Expected values to be strictly deep-equal:
++ actual - expected
+
++ [
++   {
++     clearance: -0.5000030524005583,
++     first: 'button-3-signal',
++     point: [
++       82.80444266423662,
++       102.39999923706056,
++       101.55121882422237
++     ],
++     second: 'button-3-ground',
++     segments: [
++       9,
++       7
++     ]
++   },
++   {
++     clearance: -0.500002907340789,
++     first: 'button-2-signal',
++     point: [
++       37.02842965427838,
++       102.39999923706056,
++       101.79099675159642
++     ],
++     second: 'button-2-ground',
++     segments: [
++       9,
++       7
++     ]
++   },
++   {
++     clearance: -0.5000018321675342,
++     first: 'button-0-signal',
++     point: [
++       -62.224369049072266,
++       102.39999923706056,
++       101.79999923706055
++     ],
++     second: 'button-0-ground',
++     segments: [
++       5,
++       3
++     ]
++   },
++   {
++     clearance: -0.5000014927585309,
++     first: 'button-1-signal',
++     point: [
++       -6.405920505523682,
++       102.39999923706056,
++       101.79999923706055
++     ],
++     second: 'button-1-ground',
++     segments: [
++       10,
++       7
++     ]
++   }
++ ]
+- []
+
+    at /Users/macbookpro/Documents/ChatGPT/atlas/VisionicX_AI_Robotics_Atlas/scripts/inspect-vending81-button-harness.cjs:5:1167 {
+  generatedMessage: true,
+  code: 'ERR_ASSERTION',
+  actual: [Array],
+  expected: [],
+  operator: 'deepStrictEqual',
+  diff: 'simple'
+}
+Vending81 button harness browser closed

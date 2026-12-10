@@ -1,0 +1,39 @@
+Vending81 actual15conductors30seated ends PASS
+Vending81 four real rear service holes / eight right-angle header bores PASS
+Vending81 all15 settled fixed-triangle clearance {"scope":"Settled drawn-jacket capsule envelopes versus actual drawn fixed triangles; negative clearance is a conservative proximity finding, not a dynamic or triangle-penetration certificate.","jackets":15,"fixedMeshes":1685,"segments":3900,"candidates":20,"triangleChecks":0,"faults":[],"findings":[]}
+Vending81 all15initial settled jackets separated PASS
+Vending81 switch wire sweep start button-0-signal:0
+Vending81 switch wire sweep PASS button-0-signal:0
+Vending81 switch wire sweep start button-0-signal:1
+Vending81 switch wire sweep PASS button-0-signal:1
+Vending81 switch wire sweep start button-0-ground:0
+Vending81 switch wire sweep PASS button-0-ground:0
+Vending81 switch wire sweep start button-0-ground:1
+Vending81 switch wire sweep PASS button-0-ground:1
+Vending81 switch wire sweep start button-1-signal:0
+Vending81 switch wire sweep PASS button-1-signal:0
+Vending81 switch wire sweep start button-1-signal:1
+Vending81 switch wire sweep PASS button-1-signal:1
+Vending81 switch wire sweep start button-1-ground:0
+Vending81 switch wire sweep PASS button-1-ground:0
+Vending81 switch wire sweep start button-1-ground:1
+Vending81 switch wire sweep PASS button-1-ground:1
+Vending81 switch wire sweep start button-2-signal:0
+Vending81 switch wire sweep PASS button-2-signal:0
+Vending81 switch wire sweep start button-2-signal:1
+Vending81 switch wire sweep PASS button-2-signal:1
+Vending81 switch wire sweep start button-2-ground:0
+Vending81 switch wire sweep PASS button-2-ground:0
+Vending81 switch wire sweep start button-2-ground:1
+Vending81 switch wire sweep PASS button-2-ground:1
+Vending81 switch wire sweep start button-3-signal:0
+Vending81 switch wire sweep PASS button-3-signal:0
+Vending81 switch wire sweep start button-3-signal:1
+Vending81 switch wire sweep PASS button-3-signal:1
+Vending81 switch wire sweep start button-3-ground:0
+Vending81 switch wire sweep PASS button-3-ground:0
+Vending81 switch wire sweep start button-3-ground:1
+Vending81 switch wire sweep PASS button-3-ground:1
+Vending81 actual missing fixed switch contact rejects closure/continuity PASS
+Vending81 all15 settled jacket envelopes {"scope":"Settled actual tube-ring envelopes, with same-lead neighbours within one jacket circumference of arclength excluded. Negative envelope clearance is a proximity finding, not a triangle penetration certificate. No fixed-hardware or dynamic-motion result.","segments":3900,"candidates":1,"faults":[],"pairs":[]}
+Vending81 button harness browser closed
