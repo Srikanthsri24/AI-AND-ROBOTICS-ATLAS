@@ -1,0 +1,9 @@
+Vending81 retainedphysicalinventory {"owners":89,"meshes":531,"unknown":[],"cans":["rail","rail","rail","rail","rail","rail","rail","rail"]}
+Vending81 actualfloor/openstops/tongueslots/bracketflange/washerfits PASS {"ramps":[{"slots":[true,true,true,true,true,true],"rim":true,"bracketFlangeGap":0,"washerGaps":[0,0]},{"slots":[true,true,true,true,true,true],"rim":true,"bracketFlangeGap":-7.105427357601002e-15,"washerGaps":[-7.105427357601002e-15,-7.105427357601002e-15]},{"slots":[true,true,true,true,true,true],"rim":true,"bracketFlangeGap":-7.105427357601002e-15,"washerGaps":[-5.329070518200751e-15,-5.329070518200751e-15]},{"slots":[true,true,true,true,true,true],"rim":true,"bracketFlangeGap":-7.105427357601002e-15,"washerGaps":[-7.105427357601002e-15,-7.105427357601002e-15]}],"dividerSlots":[{"slot":true,"rim":true},{"slot":true,"rim":true},{"slot":true,"rim":true},{"slot":true,"rim":true},{"slot":true,"rim":true}]}
+Vending81 four actual output-shaft pilot bores PASS
+Vending81 actualobservedbladereleaseonecan PASS Classic
+Vending81 actualobservedbladereleaseonecan PASS Cherry
+Vending81 actualobservedbladereleaseonecan PASS Citrus
+Vending81 actualobservedbladereleaseonecan PASS Zero
+Vending81 physicalobstruction/notimerdelivery/retention/noerrors PASS
+Vending81 mechanics browser closed
