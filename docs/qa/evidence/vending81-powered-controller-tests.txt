@@ -1,0 +1,22 @@
+✔ startup-held signals do not become token/button edges; debounce and clear are required (4.321836ms)
+✔ early chute confirmation waits for actual commanded return interval; all other buttons are consumed while busy (2.6681ms)
+✔ no chute event times out and locks without inventing a sale; late interruption is not redeemed (0.606931ms)
+✔ all four prices, empty lanes, already-blocked chute and twelve-credit cap (2.265952ms)
+✔ uint32 wrap preserves debounce, gate return and timeout; known browser fault retains accounting (1.192506ms)
+✔ measured12ms washer pulse counts once while a12ms mechanical press remains unqualified (1.711021ms)
+✔ a complete observed kit admits the two optical paths, four switches and four servo commands (11.966112ms)
+✔ a switched-off motor supply leaves the controller running and disables all four actuators (2.345327ms)
+✔ each servo lead opening disables its own actuator without inventing an input wire failure (14.275722ms)
+✔ receiver/emitter and selection-switch wiring gaps produce known modeled input faults (7.511964ms)
+✔ assembly, logic power and stored-code gates independently inhibit all servo motion (3.181947ms)
+✔ an open common signal reference inhibits all servo commands even while independent motor power exists (1.86868ms)
+Exact candidate C++ parity samples: 2626
+✔ candidate Arduino source matches browser accounting and all four commands through sales,held inputs,jams and uint32 wrap (5634.955529ms)
+ℹ tests 13
+ℹ suites 0
+ℹ pass 13
+ℹ fail 0
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 7437.829946

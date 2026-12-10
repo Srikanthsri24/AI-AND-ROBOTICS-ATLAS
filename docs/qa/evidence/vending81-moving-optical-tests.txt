@@ -1,0 +1,14 @@
+✔ one prepared frame still observes the12ms moving washer pulse at1ms physical steps (66.036366ms)
+✔ dynamic can passage follows actual transforms, drawn range, visibility and attachment (6.921296ms)
+✔ finite rays do not admit a can beyond the receiver face (5.027336ms)
+✔ static blockers are reobserved at the next frame preparation (3.368763ms)
+✔ receiver misalignment and missing lens triangles fail closed from the actual geometry (2.4838ms)
+✔ a prepared frame reobserves the actual rotating gate and gear owners between physical substeps (2.229564ms)
+ℹ tests 6
+ℹ suites 0
+ℹ pass 6
+ℹ fail 0
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 1494.091195

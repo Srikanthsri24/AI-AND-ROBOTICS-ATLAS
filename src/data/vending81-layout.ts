@@ -1,3 +1,4 @@
+import{microServoGearStages}from'./micro-servo-gears';
 import{vendingLanes}from'./four-slot-vending';import{v81Layout}from'./vending81-mechanics';
 export const vending81Parts=new Map<string,{id:string;label:string;description:string}>();
 const add=(id:string,label:string,description:string)=>vending81Parts.set(id,{id,label,description});
@@ -14,3 +15,5 @@ for(let i=0;i<4;i++){const lane=vendingLanes[i];add('v81-lane-'+i+'-ramp',lane.n
 export const v81RootAt=[0,0,0]as const;export const v81RampPose=(lane:number)=>({position:[v81Layout.laneXs[lane],v81Layout.rampY,0]as[number,number,number],rotation:[v81Layout.angle,0,0]as[number,number,number]});
 
 for(let i=0;i<4;i++){add('v81-lane-'+i+'-servo-bracket',vendingLanes[i].name+' bored servo carrier','This prepared carrier has a real casing cutout and two separate bolt bores. Its top edge meets the underside of the lane at an uncut part of the floor. The flange bears against the carrier instead of floating below the ramp.');add('v81-lane-'+i+'-servo-washers',vendingLanes[i].name+' flange bearing washers','Two bored washers bridge the actual nominal head-to-flange spacing. Each washer clears its own bolt shaft, bears on the flange and meets the head underside.');}
+
+for(let lane=0;lane<4;lane++)for(const g of microServoGearStages)add('v81-servo-'+lane+'-gear-'+g.id,vendingLanes[lane].name+' · '+g.label,g.description+' This stage belongs to the '+vendingLanes[lane].name+' lane servo. It moves with the actual powered output pose, not an independent decorative spin.');

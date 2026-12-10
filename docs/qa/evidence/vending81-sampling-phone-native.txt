@@ -1,0 +1,4 @@
+Vending81 native per-substep actual geometry sampling parity {"mismatch":0,"token":{"first":82,"last":93,"samples":12,"intervals":1},"chute":{"first":275,"last":325,"samples":11,"intervals":1},"departure":1}
+Vending81 actual390 metal surface click/owner/tint/label/connected path/grip/nooverflow PASS token-receiver-signal:0
+Vending81 actual390 metal surface click/owner/tint/label/connected path/grip/nooverflow PASS servo-3-power:1
+Vending81 sampling and phone browser closed

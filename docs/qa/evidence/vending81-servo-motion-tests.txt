@@ -1,0 +1,10 @@
+✔ actual rocker and four gear transforms follow only the independently admitted lane (26.255939ms)
+✔ missing or undrawn actual gearbox parts reject their lane without moving other gates (20.015155ms)
+ℹ tests 2
+ℹ suites 0
+ℹ pass 2
+ℹ fail 0
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 1345.600667

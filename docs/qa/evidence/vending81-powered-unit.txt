@@ -1,0 +1,29 @@
+✔ only a verified actual relief-cap bearing permits the intentional first jacket contact (51.682787ms)
+✔ edited or missing cap triangles reject the end-bearing exemption (24.706203ms)
+✔ a later cable return into its own relief remains a collision (15.897584ms)
+✔ one prepared frame still observes the12ms moving washer pulse at1ms physical steps (72.805862ms)
+✔ dynamic can passage follows actual transforms, drawn range, visibility and attachment (8.68133ms)
+✔ finite rays do not admit a can beyond the receiver face (5.09999ms)
+✔ static blockers are reobserved at the next frame preparation (3.400036ms)
+✔ receiver misalignment and missing lens triangles fail closed from the actual geometry (4.894101ms)
+✔ a missing power/reference/signal admission holds the actual pose rather than inventing a return (3.356992ms)
+✔ the gate opens through bounded intermediate angles and stops without overshoot (1.827275ms)
+✔ the nominal return completes within the controller return-settle interval (13.882914ms)
+✔ only calibrated commands, finite observed poses and small physical steps are admitted (2.22044ms)
+✔ the two actual slider detents admit off/on without consulting a UI flag (14.371187ms)
+✔ switch movement is measured relative to its track and actual bearing (3.706134ms)
+✔ hidden, undrawn or geometrically displaced actuator cannot supply power (6.981604ms)
+✔ the teaching upload requires both observed power and data paths (9.593566ms)
+✔ compile, transfer and reset must all finish before the sketch is stored (1.54049ms)
+✔ an interrupted transfer fails and requires an explicit retry (3.875046ms)
+✔ the authored USB path keeps500mm jacket length and actual relief-cap endpoints throughout fitting (167.824944ms)
+✔ controller and computer offsets preserve their independent source datums (12.535342ms)
+✔ the USB fitting range rejects impossible travel and descriptions belong to this kit (1.467798ms)
+ℹ tests 21
+ℹ suites 0
+ℹ pass 21
+ℹ fail 0
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 2347.938012
