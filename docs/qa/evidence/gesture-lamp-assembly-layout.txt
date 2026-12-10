@@ -1,0 +1,2 @@
+Lamp currentdesktopviewerfirst/checklistcollapse/poweredgesture/reviewback PASS
+Lamp assembly layout browser closed

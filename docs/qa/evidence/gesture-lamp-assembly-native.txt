@@ -1,0 +1,56 @@
+Lamp assembly startslocked {"stage":0,"progress":1,"settled":true,"missing":[],"misplaced":[],"leads":0,"seated":0,"resistors":0,"wireSeated":true,"clock":{"stage":0,"elapsed":1600,"paused":false,"request":0}}
+Lamp actual assembly settled PASS {"stage":0,"progress":1,"missing":[],"misplaced":[],"leads":0,"seated":0,"resistors":0,"wireSeated":true}
+Lamp actual assembly settled PASS {"stage":1,"progress":1,"missing":[],"misplaced":[],"leads":0,"seated":0,"resistors":0,"wireSeated":true}
+Lamp actual assembly settled PASS {"stage":2,"progress":1,"missing":[],"misplaced":[],"leads":0,"seated":0,"resistors":0,"wireSeated":true}
+Lamp actual assembly settled PASS {"stage":3,"progress":1,"missing":[],"misplaced":[],"leads":0,"seated":0,"resistors":0,"wireSeated":true}
+Lamp actual assembly settled PASS {"stage":4,"progress":1,"missing":[],"misplaced":[],"leads":0,"seated":0,"resistors":0,"wireSeated":true}
+Lamp actual assembly settled PASS {"stage":5,"progress":1,"missing":[],"misplaced":[],"leads":0,"seated":0,"resistors":0,"wireSeated":true}
+Lamp actual assembly settled PASS {"stage":6,"progress":1,"missing":[],"misplaced":[],"leads":0,"seated":0,"resistors":0,"wireSeated":true}
+Lamp actual assembly settled PASS {"stage":7,"progress":1,"missing":[],"misplaced":[],"leads":0,"seated":0,"resistors":0,"wireSeated":true}
+Lamp actual assembly settled PASS {"stage":8,"progress":1,"missing":[],"misplaced":[],"leads":0,"seated":0,"resistors":0,"wireSeated":true}
+Lamp actual assembly settled PASS {"stage":9,"progress":1,"missing":[],"misplaced":[],"leads":0,"seated":0,"resistors":0,"wireSeated":true}
+Lamp actual assembly settled PASS {"stage":10,"progress":1,"missing":[],"misplaced":[],"leads":0,"seated":0,"resistors":0,"wireSeated":true}
+Lamp actual assembly settled PASS {"stage":11,"progress":1,"missing":[],"misplaced":[],"leads":0,"seated":2,"resistors":0,"wireSeated":true}
+Lamp actual assembly settled PASS {"stage":12,"progress":1,"missing":[],"misplaced":[],"leads":0,"seated":4,"resistors":0,"wireSeated":true}
+Lamp actual assembly settled PASS {"stage":13,"progress":1,"missing":[],"misplaced":[],"leads":0,"seated":6,"resistors":0,"wireSeated":true}
+Lamp actual assembly settled PASS {"stage":14,"progress":1,"missing":[],"misplaced":[],"leads":0,"seated":6,"resistors":0,"wireSeated":true}
+Lamp actual assembly settled PASS {"stage":15,"progress":1,"missing":[],"misplaced":[],"leads":0,"seated":6,"resistors":0,"wireSeated":true}
+Lamp actual assembly settled PASS {"stage":16,"progress":1,"missing":[],"misplaced":[],"leads":0,"seated":6,"resistors":0,"wireSeated":true}
+Lamp actual assembly settled PASS {"stage":17,"progress":1,"missing":[],"misplaced":[],"leads":0,"seated":6,"resistors":0,"wireSeated":true}
+Lamp actual assembly settled PASS {"stage":18,"progress":1,"missing":[],"misplaced":[],"leads":0,"seated":6,"resistors":0,"wireSeated":true}
+Lamp actual assembly settled PASS {"stage":19,"progress":1,"missing":[],"misplaced":[],"leads":0,"seated":6,"resistors":0,"wireSeated":true}
+Lamp actual assembly settled PASS {"stage":20,"progress":1,"missing":[],"misplaced":[],"leads":0,"seated":6,"resistors":0,"wireSeated":true}
+Lamp actual assembly settled PASS {"stage":21,"progress":1,"missing":[],"misplaced":[],"leads":0,"seated":6,"resistors":0,"wireSeated":true}
+Lamp actual assembly settled PASS {"stage":22,"progress":1,"missing":[],"misplaced":[],"leads":0,"seated":6,"resistors":0,"wireSeated":true}
+Lamp actual assembly settled PASS {"stage":23,"progress":1,"missing":[],"misplaced":[],"leads":0,"seated":6,"resistors":1,"wireSeated":true}
+Lamp actual assembly settled PASS {"stage":24,"progress":1,"missing":[],"misplaced":[],"leads":0,"seated":6,"resistors":2,"wireSeated":true}
+Lamp actual assembly settled PASS {"stage":25,"progress":1,"missing":[],"misplaced":[],"leads":0,"seated":6,"resistors":3,"wireSeated":true}
+Lamp actual assembly settled PASS {"stage":26,"progress":1,"missing":[],"misplaced":[],"leads":1,"seated":8,"resistors":3,"wireSeated":true}
+Lamp actual assembly settled PASS {"stage":27,"progress":1,"missing":[],"misplaced":[],"leads":2,"seated":10,"resistors":3,"wireSeated":true}
+Lamp actual assembly settled PASS {"stage":28,"progress":1,"missing":[],"misplaced":[],"leads":3,"seated":12,"resistors":3,"wireSeated":true}
+Lamp actual assembly settled PASS {"stage":29,"progress":1,"missing":[],"misplaced":[],"leads":4,"seated":14,"resistors":3,"wireSeated":true}
+Lamp actual assembly settled PASS {"stage":30,"progress":1,"missing":[],"misplaced":[],"leads":5,"seated":16,"resistors":3,"wireSeated":true}
+Lamp actual assembly settled PASS {"stage":31,"progress":1,"missing":[],"misplaced":[],"leads":6,"seated":18,"resistors":3,"wireSeated":true}
+Lamp actual assembly settled PASS {"stage":32,"progress":1,"missing":[],"misplaced":[],"leads":7,"seated":20,"resistors":3,"wireSeated":true}
+Lamp actual assembly settled PASS {"stage":33,"progress":1,"missing":[],"misplaced":[],"leads":8,"seated":22,"resistors":3,"wireSeated":true}
+Lamp actual assembly settled PASS {"stage":34,"progress":1,"missing":[],"misplaced":[],"leads":9,"seated":24,"resistors":3,"wireSeated":true}
+Lamp actual assembly settled PASS {"stage":35,"progress":1,"missing":[],"misplaced":[],"leads":10,"seated":26,"resistors":3,"wireSeated":true}
+Lamp actual assembly settled PASS {"stage":36,"progress":1,"missing":[],"misplaced":[],"leads":11,"seated":28,"resistors":3,"wireSeated":true}
+Lamp actual assembly settled PASS {"stage":37,"progress":1,"missing":[],"misplaced":[],"leads":12,"seated":30,"resistors":3,"wireSeated":true}
+Lamp actual assembly settled PASS {"stage":38,"progress":1,"missing":[],"misplaced":[],"leads":13,"seated":32,"resistors":3,"wireSeated":true}
+Lamp actual assembly settled PASS {"stage":39,"progress":1,"missing":[],"misplaced":[],"leads":14,"seated":34,"resistors":3,"wireSeated":true}
+Lamp actual assembly settled PASS {"stage":40,"progress":1,"missing":[],"misplaced":[],"leads":15,"seated":36,"resistors":3,"wireSeated":true}
+Lamp actual assembly settled PASS {"stage":41,"progress":1,"missing":[],"misplaced":[],"leads":16,"seated":37,"resistors":3,"wireSeated":true}
+Lamp actual assembly settled PASS {"stage":42,"progress":1,"missing":[],"misplaced":[],"leads":17,"seated":38,"resistors":3,"wireSeated":true}
+Lamp actual assembly settled PASS {"stage":43,"progress":1,"missing":[],"misplaced":[],"leads":18,"seated":40,"resistors":3,"wireSeated":true}
+Lamp actual assembly settled PASS {"stage":44,"progress":1,"missing":[],"misplaced":[],"leads":19,"seated":41,"resistors":3,"wireSeated":true}
+Lamp actual assembly settled PASS {"stage":45,"progress":1,"missing":[],"misplaced":[],"leads":20,"seated":42,"resistors":3,"wireSeated":true}
+Lamp actual assembly settled PASS {"stage":46,"progress":1,"missing":[],"misplaced":[],"leads":21,"seated":44,"resistors":3,"wireSeated":true}
+Lamp actual assembly settled PASS {"stage":47,"progress":1,"missing":[],"misplaced":[],"leads":22,"seated":45,"resistors":3,"wireSeated":true}
+Lamp actual assembly settled PASS {"stage":48,"progress":1,"missing":[],"misplaced":[],"leads":23,"seated":46,"resistors":3,"wireSeated":true}
+Lamp actual assembly settled PASS {"stage":49,"progress":1,"missing":[],"misplaced":[],"leads":23,"seated":46,"resistors":3,"wireSeated":true}
+Lamp actual assembly settled PASS {"stage":50,"progress":1,"missing":[],"misplaced":[],"leads":23,"seated":46,"resistors":3,"wireSeated":true}
+Lamp fullassemblyactualUSB/upload/animatedswipe PASS
+Lamp actualUSBanimateddisconnectbeforebackstep PASS
+Lamp51stageretainedassemblyall23individualleads PASS
+Lamp assembly browser closed

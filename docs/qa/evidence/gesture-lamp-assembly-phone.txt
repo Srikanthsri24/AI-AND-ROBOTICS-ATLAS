@@ -1,0 +1,3 @@
+Lamp390naturalmotion/pause/resume/actualpostclick+tint PASS
+Lamp390naturalwirefitting/gate/nooverflow/noerrors PASS
+Lamp assembly phone browser closed
