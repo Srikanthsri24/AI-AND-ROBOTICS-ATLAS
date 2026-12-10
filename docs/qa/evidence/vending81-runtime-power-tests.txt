@@ -1,0 +1,14 @@
+✔ a complete observed kit admits the two optical paths, four switches and four servo commands (6.456444ms)
+✔ a switched-off motor supply leaves the controller running and disables all four actuators (2.310288ms)
+✔ each servo lead opening disables its own actuator without inventing an input wire failure (17.919243ms)
+✔ receiver/emitter and selection-switch wiring gaps produce known modeled input faults (9.906612ms)
+✔ assembly, logic power and stored-code gates independently inhibit all servo motion (3.991267ms)
+✔ an open common signal reference inhibits all servo commands even while independent motor power exists (1.568126ms)
+ℹ tests 6
+ℹ suites 0
+ℹ pass 6
+ℹ fail 0
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 1190.918724

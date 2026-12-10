@@ -1,0 +1,12 @@
+✔ cached names never retain a detached or renamed contact in the observed hierarchy (3.195523ms)
+✔ cached local boxes still follow moving parent, root and mesh transforms (4.749945ms)
+✔ actual geometry edits and replacement position buffers invalidate the cached local box (4.310187ms)
+✔ instance movements remain observable without rebuilding geometry (2.253374ms)
+ℹ tests 4
+ℹ suites 0
+ℹ pass 4
+ℹ fail 0
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 1090.730294
