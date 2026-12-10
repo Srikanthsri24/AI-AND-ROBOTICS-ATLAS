@@ -4,7 +4,7 @@ The frozen Phase1 cohort contains150 published guided projects.118 have register
 
 The latest registered workshop is directory-80, Contactless Gesture-Controlled Study Lamp. Its51-step retained assembly, matched kit references, six observed gesture trials, actual USB/contact-gated upload and public desktop/phone journey are recorded in [the lamp QA record](gesture-lamp-workshop.md).
 
-In progress: directory-81, Four-Slot Coin-Operated Cola Vending Machine. Its private cabinet, one-can rocker mechanics, finite optical paths, physical selection buttons, controller wing, separate servo distribution and fifteen observed bench/switch leads plus ten prepared optical pigtails are recorded in [the vending QA record](vending81-workshop.md). Electrical assembly and public integration remain pending; it is not counted as released.
+In progress: directory-81, Four-Slot Coin-Operated Cola Vending Machine. Its private cabinet, one-can rocker mechanics, finite optical paths, physical selection buttons, controller wing, separate servo distribution and fifteen observed bench/switch leads plus ten prepared optical pigtails and twelve prepared servo pigtails are recorded in [the vending QA record](vending81-workshop.md). Electrical assembly and public integration remain pending; it is not counted as released.
 
 ## Remaining Phase1 registrations
 

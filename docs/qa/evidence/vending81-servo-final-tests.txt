@@ -1,0 +1,28 @@
+✔ 37 planned leads have74 distinct physical ends and separated positive supplies (9.803356ms)
+✔ every opened planned lead removes its intended electrical path without inventing servo power from a command (44.353486ms)
+✔ segment/triangle distance covers crossing,parallel,coplanar and point cases (8.785211ms)
+✔ a jacket fully enclosed in a solid is rejected even without a segment crossing a face (20.463979ms)
+✔ actual extruded aperture admits a centered jacket and rejects its edge intrusion; missing drawn wire is a fault (75.046383ms)
+✔ physical lowerstop holds atrest and upperstop catches the second can during release (471.184384ms)
+✔ a physical extra stop prevents departure even with the rocker rotated; oversized timestep rejected (100.860965ms)
+✔ ten distinct optical terminals preserve polarity under the mirrored receiver orientation (4.297845ms)
+✔ factory copper reaches both joints while the jacket has a flat bare-tail approach (12.50903ms)
+✔ all ten actual nominal tube-ring envelopes remain separated (128.086924ms)
+✔ startup-held signals do not become token/button edges; debounce and clear are required (6.362761ms)
+✔ early chute confirmation waits for actual commanded return interval; all other buttons are consumed while busy (4.230167ms)
+✔ no chute event times out and locks without inventing a sale; late interruption is not redeemed (0.977794ms)
+✔ all four prices, empty lanes, already-blocked chute and twelve-credit cap (2.842483ms)
+✔ uint32 wrap preserves debounce, gate return and timeout; known browser fault retains accounting (2.048777ms)
+✔ measured12ms washer pulse counts once while a12ms mechanical press remains unqualified (5.192995ms)
+✔ twelve servo terminals and factory joints remain independent (30.297948ms)
+✔ prepared servo routes clear one another and existing prepared optical tails (421.307636ms)
+Exact candidate C++ parity samples: 2626
+✔ candidate Arduino source matches browser accounting and all four commands through sales,held inputs,jams and uint32 wrap (3995.370047ms)
+ℹ tests 19
+ℹ suites 0
+ℹ pass 19
+ℹ fail 0
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 5460.581144
