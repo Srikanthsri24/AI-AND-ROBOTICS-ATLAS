@@ -1,0 +1,12 @@
+✔ a story needs observed credit, a real selected gate and an accounted sale at rest (4.260128ms)
+✔ missing physical delivery, power loss and stop do not fabricate stock or credit changes (0.914266ms)
+✔ a higher-priced lane requests separate washer passages instead of directly granting credit (0.67853ms)
+✔ fresh-boot accounting is captured only after actual power-up and mismatched physical stock is rejected (0.945661ms)
+ℹ tests 4
+ℹ suites 0
+ℹ pass 4
+ℹ fail 0
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 960.964934

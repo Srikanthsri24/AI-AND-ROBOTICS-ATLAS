@@ -1,0 +1,11 @@
+✔ all37 individually named connections have two separate removable contacts and full explanations (4.737521ms)
+✔ prepared servo and its permanent pigtails share the same world displacement (0.623665ms)
+✔ a halfway cable fit is withdrawn; only its own two ends move and future contacts stay open (2.387084ms)
+ℹ tests 3
+ℹ suites 0
+ℹ pass 3
+ℹ fail 0
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 1420.653022

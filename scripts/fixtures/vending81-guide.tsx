@@ -1,0 +1,1 @@
+import{createRoot}from'react-dom/client';import View from'../../src/modules/Vending81GuidePartView';const index=Math.max(0,Math.min(8,Number(new URLSearchParams(location.search).get('index'))||0));createRoot(document.getElementById('root')!).render(<main style={{maxWidth:1100,margin:'30px auto',padding:20}}><View index={index}/></main>);
