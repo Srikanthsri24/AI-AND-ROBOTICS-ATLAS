@@ -1,0 +1,19 @@
+✔ 37 planned leads have74 distinct physical ends and separated positive supplies (5.092318ms)
+✔ every opened planned lead removes its intended electrical path without inventing servo power from a command (24.886438ms)
+✔ physical lowerstop holds atrest and upperstop catches the second can during release (254.995102ms)
+✔ a physical extra stop prevents departure even with the rocker rotated; oversized timestep rejected (58.707756ms)
+✔ startup-held signals do not become token/button edges; debounce and clear are required (6.632137ms)
+✔ early chute confirmation waits for actual commanded return interval; all other buttons are consumed while busy (3.294605ms)
+✔ no chute event times out and locks without inventing a sale; late interruption is not redeemed (0.756158ms)
+✔ all four prices, empty lanes, already-blocked chute and twelve-credit cap (1.460187ms)
+✔ uint32 wrap preserves debounce, gate return and timeout; known browser fault retains accounting (1.438652ms)
+Exact candidate C++ parity samples: 2425
+✔ candidate Arduino source matches browser accounting and all four commands through sales,held inputs,jams and uint32 wrap (3517.278615ms)
+ℹ tests 10
+ℹ suites 0
+ℹ pass 10
+ℹ fail 0
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 4532.686694

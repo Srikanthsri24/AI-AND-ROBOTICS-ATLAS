@@ -1,0 +1,7 @@
+Vending81 actual7conducting leads14seated ends / described inventory PASS
+Vending81 sweep start logic-feed:0
+Vending81 sweep passed logic-feed:0
+Vending81 focused actual withdrawal/reseat PASS
+Vending81 hidden actual copper rejected / geometry retention PASS
+Vending81 actual settled jacket envelopes {"scope":"Settled actual tube-ring envelopes, with same-lead neighbours within one jacket circumference of arclength excluded. Negative envelope clearance is a proximity finding, not a triangle penetration certificate. No fixed-hardware or dynamic-motion result.","segments":1820,"candidates":0,"faults":[],"pairs":[]}
+Vending81 rig harness browser closed
