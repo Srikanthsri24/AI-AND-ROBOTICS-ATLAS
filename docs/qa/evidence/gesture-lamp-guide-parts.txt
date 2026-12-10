@@ -1,0 +1,8 @@
+Lamp actualkitpartselection/highlight/retention PASS 0 gl80-uno-pcb 83
+Lamp actualkitpartselection/highlight/retention PASS 1 gl80-left-receiver-lens 26
+Lamp actualkitpartselection/highlight/retention PASS 2 gl80-led-0 18
+Lamp actualkitpartselection/highlight/retention PASS 3 gl80-stand-foot 18
+Lamp actualkitpartselection/highlight/retention PASS 4 gl80-bb-shell 36
+Lamp actualkitpartselection/highlight/retention PASS 5 gl80-usb-b-grip 25
+Lamp6actualkitviews/23leads/phonewidth/noerrors PASS
+Lamp guide part browser closed

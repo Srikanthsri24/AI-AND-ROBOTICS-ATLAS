@@ -1,0 +1,7 @@
+Lamp publicoverview/7matchedcomponentreferences/readybuttons PASS
+Lamp publicassembly actualselectedopticalpart/click/highlight PASS
+Lamp publicprogram actualdownloadbyteequality PASS
+Lamp publicfinishedPlay/actualUSB/upload/gesture/Stop PASS
+Lamp public6thworkshop actualreadygate/23leads46ends3limiters PASS
+Lamp currentpublic6stagejourney/390workshop/backrouting/noerrors PASS
+Lamp public browser closed

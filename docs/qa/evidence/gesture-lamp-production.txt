@@ -1,0 +1,4 @@
+Lamp productionbundledPlay/USB/upload/actualgesture/Stop PASS 1
+Lamp productionbundledPlay/USB/upload/actualgesture/Stop PASS 2
+Lamp productionactualcodeDownload/noerrors PASS
+Lamp production browser closed

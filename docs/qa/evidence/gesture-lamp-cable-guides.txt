@@ -1,0 +1,2 @@
+Lamp realclips/flangemeetsweb/actualsixjacketsslotclearance PASS [{"gap":0,"holes":[true,true,true,true,true,true],"rim":true,"tested":165,"hits":0},{"gap":0,"holes":[true,true,true,true,true,true],"rim":true,"tested":165,"hits":0}]
+Lamp cable guide browser closed

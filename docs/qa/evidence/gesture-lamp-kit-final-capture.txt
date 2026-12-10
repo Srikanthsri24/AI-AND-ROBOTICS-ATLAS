@@ -1,0 +1,4 @@
+Lamp matchedkit1800x1350 structure 20 describedowners 12ed7bed5e6a5869
+Lamp matchedkit1800x1350 cover 331 describedowners 3ab21eff9485ccb4
+Lamp selected uniqueactualgeometrykitcaptures PASS
+Lamp kit capture browser closed

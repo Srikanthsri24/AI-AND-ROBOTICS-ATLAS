@@ -1,0 +1,8 @@
+Lamp automatedactualgesture PASS 1 brighter [3.0303030303030303,3.0303030303030303,3.0303030303030303]
+Lamp automatedactualgesture PASS 2 brighter [6.0606060606060606,6.0606060606060606,6.0606060606060606]
+Lamp automatedactualgesture PASS 3 dimmer [3.0303030303030303,3.0303030303030303,3.0303030303030303]
+Lamp automatedactualgesture PASS 4 simultaneous [3.0303030303030303,3.0303030303030303,3.0303030303030303]
+Lamp automatedactualgesture PASS 5 timeout [3.0303030303030303,3.0303030303030303,3.0303030303030303]
+Lamp automatedactualgesture PASS 6 dimmer [0,0,0]
+Lamp6observedchecks/replayfreshUSBupload/stopzero/noerrors PASS
+Lamp story browser closed

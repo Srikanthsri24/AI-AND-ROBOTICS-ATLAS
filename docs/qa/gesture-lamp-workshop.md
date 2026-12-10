@@ -1,6 +1,6 @@
 # Contactless gesture-controlled lamp — directory80
 
-Status: private candidate, not registered or shown as a completed workshop. The published registry remains117. The latest released project is directory79;33Phase1 workshops and61Phase2 guides remain.
+Status: released directory80 sixth workshop. The registry now contains118 of the frozen150 Phase1 projects;32Phase1 workshops and61Phase2 guides remain. All six public stages use the same lamp geometry, matched kit references and host-tested Arduino source. The overall211-guide goal remains active.
 
 ## Component and optical foundation
 
@@ -24,9 +24,9 @@ Captures: `evidence/gesture-lamp-kit-desktop.png`, `evidence/gesture-lamp-kit-ph
 
 Nine focused tests pass across program, connections and continuous card-pose plans. The pose plans cross, lift, return and lower continuously. The broad card approaches above the paths and lowers across both together; it does not teleport laterally through both receivers. Native playback verifies the resulting actual scene trace: left-to-right `00→10→00→01→00`, reverse `00→01→00→10→00`, broad `00→11→00`, hold `00→10→00` lasting over650ms. The four trials used88/88/100/88 measured frames, had no scene teleports or page errors, and passed with teaching rays enabled. The browser explicitly closed.
 
-## Still required before registration
+## Release verification
 
-Retained assembly and its coaching are now implemented and checked below. Complete the cable-support/visual review and align all five public guide stages, exact kit references, code/download and finished demo to this workbench; verify the normal six-stage desktop/phone journey before registering directory80. Review the routed harness's physical cable support and improve the visual finish; settled wire clearance alone does not establish the requested realism. The previously missing receiver mounts, rendered harness and powered runtime have advanced as recorded below; those do not establish final assembly/public-guide completeness.
+The cable-support review and public integration are complete for this project, as recorded below. The initial foundation/harness/assembly sections are historical development evidence. The current public release is the six-stage guide, not the initial unpowered fixture.
 
 ## Rendered harness and receiver mounts (2026-12-10)
 
@@ -78,3 +78,18 @@ Current390px `inspect-gesture-lamp-assembly-phone.cjs` passed natural UI-driven 
 
 
 The relocated1440px layout audit passed with the viewer beginning above500px from the page top. It verified final checklist collapse, actual complete contacts, enabled USB/upload controls, an animated powered swipe, opening the completed checklist, and the connected-to-assembly back transition. It had no page errors or overflow and explicitly closed with exit0. Captures and logs are in `evidence/gesture-lamp-assembly-first-step.png`, `evidence/gesture-lamp-assembly-current-layout.png`, `evidence/gesture-lamp-assembly-phone-wire.png`, and the matching `.txt` audit records. Registered workshop count remains117; directory80 is not yet published.
+
+
+## Matched kit, supported harness and public release
+
+Eight distinct1800×1350 local PNGs are rendered from the actual geometry: source-layout Uno, four molded optical housings/adapters, three LED/resistor sets, prepared structure,170-contact mini board,23-lead routed set, USB/computer and full cover. The six component inspectors filter the same physical owners rather than substitute generic primitives. The LED/resistor kits are separated for identification; all other poses follow the workshop. Actual pointer selection, material highlight and retained geometries passed for all six component groups; the optional routed view exposes all23lead owners. Instanced spring framing uses actual instance bounds; inspection can lift the board shell or expose a crimp grip. No unknown physical owners were found in capture. The photo API declares optional source/product fields for compatibility with the existing gallery; an initial TypeScript union error was fixed without changing the rendered assets.
+
+Two prepared slotted cable guides now support the six vertical LED tails behind the rear stand web. Their flanges meet the actual web with zero gap. Native rays passed through all six intended center paths and hit the solid rims.165 actual retained jacket-vertex samples per guide passed through the physical capsule slots without a plate hit. The added guides are placed at assembly step9; final23-lead/46-end contact checks and both clear optical paths still pass. The structure/cover references were recaptured to include the guides. This validates those settled guide clearances, not gravity, stress or every swept cable/body clearance.
+
+The finished demo uses the same observed USB/contact/upload and actual card/optical controller as the workshop. Six observed actions produce levels1,2,1,1,1,0: brighter, brighter, dimmer, simultaneous-ignore, timeout-ignore, dimmer-to-off. A check requires one new matching controller event, rearmed inputs and all three expected independent currents. Native playback passed all six, then replayed through a fresh disconnect/connect/upload and stopped with zero currents. It does not advance green checks from an animation counter.
+
+The public overview uses the matched cover; components show seven local references across six readiness cards. Assembly provides the selected real component in3D alongside its2D reference and the exact named connection table. Program & test provides board/tool/language steps, timing/PWM explanations and the exact host-tested sketch. The old generic lamp scene and old separately implemented swipe controller were removed; the public demo and sixth workshop share the current model. The public downloadable `contactless_study_lamp.ino` is byte-identical to the tested source.
+
+Normal public1440px navigation passed all six stages, readiness buttons, all seven component images, actual optical-part pointer selection/highlight, code download byte equality, Play/actual USB/upload/gesture/Stop, final workshop gate23leads/46ends/3limiters and390px workshop/back routing with no overflow or page errors. A separate production5191 smoke test passed two Play/Stop cycles through the bundled controller and actual mesh contacts, plus exact code download. Both browsers explicitly closed with exit0.
+
+Final checks:19focused tests pass; final incremental TypeScript check exit0; Vite production build exit0 with the existing large-chunk advisory. The refreshed `dist` folder includes this release. No AWS configuration or deployment was performed. Registry:118unique workshop IDs; nextPhase1 project is directory81, Four-Slot Coin-Operated Cola Vending Machine.

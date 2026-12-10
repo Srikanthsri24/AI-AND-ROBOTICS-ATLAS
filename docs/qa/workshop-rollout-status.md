@@ -1,16 +1,15 @@
 # Workshop rollout — 10 December 2026
 
-The frozen Phase1 cohort contains150 published guided projects.117 have registered sixth workshops;33 remain. Phase2 contains61 unpublished guides and starts after Phase1. The overall211-guide goal remains active. Counts describe registration, not blanket quality certification.
+The frozen Phase1 cohort contains150 published guided projects.118 have registered sixth workshops;32 remain. Phase2 contains61 unpublished guides and starts after Phase1. The overall211-guide goal remains active. Counts describe registration, not blanket quality certification.
 
-The latest registered workshop is directory-79, Smart Vehicle Headlight Auto Switching. Its43-stage assembly, actual USB/contact-gated upload, eight observed lighting checks, matched kit references and public desktop/phone journey are recorded in [the headlight QA record](smart-headlights-workshop.md).
+The latest registered workshop is directory-80, Contactless Gesture-Controlled Study Lamp. Its51-step retained assembly, matched kit references, six observed gesture trials, actual USB/contact-gated upload and public desktop/phone journey are recorded in [the lamp QA record](gesture-lamp-workshop.md).
 
-Next: directory-80, Contactless Gesture-Controlled Study Lamp.
+Next: directory-81, Four-Slot Coin-Operated Cola Vending Machine.
 
 ## Remaining Phase1 registrations
 
 | ID | Project |
 | --- | --- |
-| directory-80 | Contactless Gesture-Controlled Study Lamp |
 | directory-81 | Four-Slot Coin-Operated Cola Vending Machine |
 | directory-82 | Waste and Garbage Recycling Vending Machine |
 | directory-84 | Women Safety Night Patrolling Robot |
