@@ -1,0 +1,5 @@
+Vending81 four actual two-hole adapter PCBs / solid rims PASS
+Vending81 four independent physical bridge gaps / release PASS
+Vending81 actual cap pointer / bridge contact / release PASS
+Vending81 buttons phone layout / no errors PASS
+Vending81 buttons browser closed
