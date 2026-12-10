@@ -1,0 +1,7 @@
+Vending81 animated replay/previous plus incomplete controls guards PASS
+page.waitForFunction: Timeout 120000ms exceeded.
+    at /Users/macbookpro/Documents/ChatGPT/atlas/VisionicX_AI_Robotics_Atlas/scripts/inspect-vending81-controls-story.cjs:1:1865 {
+  log: [],
+  name: 'TimeoutError'
+}
+Vending81 controls/story browser closed

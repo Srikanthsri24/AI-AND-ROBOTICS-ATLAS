@@ -1,0 +1,18 @@
+✔ all37 individually named connections have two separate removable contacts and full explanations (6.686304ms)
+✔ prepared servo and its permanent pigtails share the same world displacement (0.53397ms)
+✔ a halfway cable fit is withdrawn; only its own two ends move and future contacts stay open (2.897254ms)
+✔ actual rocker and four gear transforms follow only the independently admitted lane (27.447364ms)
+✔ missing or undrawn actual gearbox parts reject their lane without moving other gates (21.134281ms)
+✔ an explicit unpowered pose restores an actually moved gate even when its original React pose was zero (13.812238ms)
+✔ a story needs observed credit, a real selected gate and an accounted sale at rest (9.259514ms)
+✔ missing physical delivery, power loss and stop do not fabricate stock or credit changes (1.014886ms)
+✔ a higher-priced lane requests separate washer passages instead of directly granting credit (0.992117ms)
+✔ fresh-boot accounting is captured only after actual power-up and mismatched physical stock is rejected (0.854316ms)
+ℹ tests 10
+ℹ suites 0
+ℹ pass 10
+ℹ fail 0
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 2257.707857

@@ -1,0 +1,38 @@
+{
+  "uno.png": {
+    "bytes": 191940,
+    "sha256": "69074b063521bddde33fca9ee48edff35d1b85db62c7c5bf8957731eee7513b7"
+  },
+  "wiring.png": {
+    "bytes": 168670,
+    "sha256": "0c9f12216fdd6e9b15f4ffdbc4f68f4d60f42e7cb7d6807f96e0b5e0cee9c68e"
+  },
+  "cabinet.png": {
+    "bytes": 62700,
+    "sha256": "8b16fb38e0bc48cc5c3e076fe71cb3ba4ab0a84c4548114044fac9c5de293c89"
+  },
+  "usb.png": {
+    "bytes": 51468,
+    "sha256": "0a459ddfbf87534b003c7647cb78e5b625e5e689d9c0fddc64dde2ad307bfa80"
+  },
+  "servos.png": {
+    "bytes": 136606,
+    "sha256": "2dd9293272ca00b209e0006b728d41f6846fe003baa0e1710c8f633f6b5de897"
+  },
+  "buttons.png": {
+    "bytes": 65408,
+    "sha256": "59588c8d6c53c077e55d5631fa767ec20691287425fe63b29eb432da738afe73"
+  },
+  "optics.png": {
+    "bytes": 81380,
+    "sha256": "52860334f4506c430961e9027cf0292c865403055deb204f5869e8885ac4f8ca"
+  },
+  "supply.png": {
+    "bytes": 45048,
+    "sha256": "a41fd069713045a38b07f8eedb6a19660b29d8e270a73e4b247bdef4cc33b9ae"
+  },
+  "washer.png": {
+    "bytes": 32064,
+    "sha256": "52e2b14cc62b5cadd204a3dd76902eaad3d204e9b63d0e67b648d43fc7e4c217"
+  }
+}
