@@ -1,0 +1,45 @@
+Gesture lamp actual harness initial {"owners":299,"meshes":1460,"unknown":[],"badEnds":[],"badLeads":[],"resistors":[{"id":"led-0","connected":true},{"id":"led-1","connected":true},{"id":"led-2","connected":true}],"circuit":{"left":true,"right":true,"leftEmitter":true,"rightEmitter":true,"lamps":[true,true,true],"shorted":false},"paths":[{"channel":"left","available":true,"aligned":true,"blocked":false,"occluder":null,"length":59.4,"offset":0,"emitter":[15,22,-29.7],"receiver":[15,22,29.7]},{"channel":"right","available":true,"aligned":true,"blocked":false,"occluder":null,"length":59.4,"offset":0,"emitter":[55,22,-29.7],"receiver":[55,22,29.7]}]}
+Gesture lamp rendered jacket envelopes {"scope":"Settled actual tube-ring envelopes, with same-lead neighbours within one jacket circumference of arclength excluded. Negative envelope clearance is a proximity finding, not a triangle penetration certificate. No fixed-hardware or dynamic-motion result.","segments":8740,"candidates":1472,"faults":[],"pairs":[]}
+Gesture lamp real receiver slots/nut clamps PASS [{"holes":[true,true,true,true,true,true],"rim":true,"nutGap":0},{"holes":[true,true,true,true,true,true],"rim":true,"nutGap":0}]
+Gesture lamp actual withdrawal/reseat PASS 5v-feed:0
+Gesture lamp actual withdrawal/reseat PASS 5v-feed:1
+Gesture lamp actual withdrawal/reseat PASS ground-feed:0
+Gesture lamp actual withdrawal/reseat PASS ground-feed:1
+Gesture lamp actual withdrawal/reseat PASS right-ground-bridge:0
+Gesture lamp actual withdrawal/reseat PASS right-ground-bridge:1
+Gesture lamp actual withdrawal/reseat PASS lamp-ground-bridge:0
+Gesture lamp actual withdrawal/reseat PASS lamp-ground-bridge:1
+Gesture lamp actual withdrawal/reseat PASS left-emitter-5v:0
+Gesture lamp actual withdrawal/reseat PASS left-emitter-5v:1
+Gesture lamp actual withdrawal/reseat PASS left-emitter-gnd:0
+Gesture lamp actual withdrawal/reseat PASS left-emitter-gnd:1
+Gesture lamp actual withdrawal/reseat PASS left-receiver-5v:0
+Gesture lamp actual withdrawal/reseat PASS left-receiver-5v:1
+Gesture lamp actual withdrawal/reseat PASS left-receiver-gnd:0
+Gesture lamp actual withdrawal/reseat PASS left-receiver-gnd:1
+Gesture lamp actual withdrawal/reseat PASS left-receiver-signal:0
+Gesture lamp actual withdrawal/reseat PASS left-receiver-signal:1
+Gesture lamp actual withdrawal/reseat PASS right-emitter-5v:0
+Gesture lamp actual withdrawal/reseat PASS right-emitter-5v:1
+Gesture lamp actual withdrawal/reseat PASS right-emitter-gnd:0
+Gesture lamp actual withdrawal/reseat PASS right-emitter-gnd:1
+Gesture lamp actual withdrawal/reseat PASS right-receiver-5v:0
+Gesture lamp actual withdrawal/reseat PASS right-receiver-5v:1
+Gesture lamp actual withdrawal/reseat PASS right-receiver-gnd:0
+Gesture lamp actual withdrawal/reseat PASS right-receiver-gnd:1
+Gesture lamp actual withdrawal/reseat PASS right-receiver-signal:0
+Gesture lamp actual withdrawal/reseat PASS right-receiver-signal:1
+Gesture lamp actual withdrawal/reseat PASS led-0-pwm:0
+Gesture lamp actual withdrawal/reseat PASS led-0-pwm:1
+Gesture lamp actual withdrawal/reseat PASS led-0-anode:1
+Gesture lamp actual withdrawal/reseat PASS led-0-cathode:1
+Gesture lamp actual withdrawal/reseat PASS led-1-pwm:0
+Gesture lamp actual withdrawal/reseat PASS led-1-pwm:1
+Gesture lamp actual withdrawal/reseat PASS led-1-anode:1
+Gesture lamp actual withdrawal/reseat PASS led-1-cathode:1
+Gesture lamp actual withdrawal/reseat PASS led-2-pwm:0
+Gesture lamp actual withdrawal/reseat PASS led-2-pwm:1
+Gesture lamp actual withdrawal/reseat PASS led-2-anode:1
+Gesture lamp actual withdrawal/reseat PASS led-2-cathode:1
+Gesture lamp actual46end/23lead/3limiter harness,40withdrawals,alignment and actualcontact/tint PASS
+Gesture lamp harness browser closed

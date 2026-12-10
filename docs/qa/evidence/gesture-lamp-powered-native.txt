@@ -1,0 +1,10 @@
+Gesture lamp actual8USBcontacts, factoryjacket,hostenable andupload PASS
+Gesture lamp animated actual-card controller PASS Pass left → right {"level":1,"currents":[3.0303030303030303,3.0303030303030303,3.0303030303030303],"lights":[3000,3000,3000],"paths":[false,false]}
+Gesture lamp animated actual-card controller PASS Pass left → right {"level":2,"currents":[6.0606060606060606,6.0606060606060606,6.0606060606060606],"lights":[6000,6000,6000],"paths":[false,false]}
+Gesture lamp animated actual-card controller PASS Pass right → left {"level":1,"currents":[3.0303030303030303,3.0303030303030303,3.0303030303030303],"lights":[3000,3000,3000],"paths":[false,false]}
+Gesture lamp animated actual-card controller PASS Block both paths {"level":1,"currents":[3.0303030303030303,3.0303030303030303,3.0303030303030303],"lights":[3000,3000,3000],"paths":[false,false]}
+Gesture lamp animated actual-card controller PASS Hold over left path {"level":1,"currents":[3.0303030303030303,3.0303030303030303,3.0303030303030303],"lights":[3000,3000,3000],"paths":[false,false]}
+Gesture lamp independent actualLEDbranch opening PASS
+Gesture lamp actualUSB powerloss/restart withstoredsketch PASS
+Gesture lamp powered workshop PASS
+Gesture lamp powered browser closed
