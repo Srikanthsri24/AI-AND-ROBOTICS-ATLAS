@@ -1,0 +1,315 @@
+[
+  {
+    "selector": ".v81-study",
+    "parent": "gp-panel",
+    "box": {
+      "x": 28,
+      "y": 464.546875,
+      "width": 334,
+      "height": 2895.203125,
+      "top": 464.546875,
+      "right": 362,
+      "bottom": 3359.75,
+      "left": 28
+    },
+    "computed": {
+      "display": "block",
+      "height": "2895.2px",
+      "minHeight": "0px",
+      "position": "static",
+      "gridTemplateColumns": "none",
+      "flexDirection": "row",
+      "justifyContent": "normal",
+      "alignItems": "normal",
+      "padding": "16px",
+      "gap": "normal"
+    },
+    "rules": [
+      {
+        "selector": ".atlas *",
+        "css": "box-sizing: border-box;"
+      },
+      {
+        "selector": "*",
+        "css": "box-sizing: border-box;"
+      },
+      {
+        "selector": ".v81-study",
+        "css": "font: 15px / 1.6 system-ui, sans-serif; color: rgb(40, 53, 78); background: rgb(245, 242, 251); max-width: 1600px; margin: auto; padding: clamp(16px, 3vw, 36px);"
+      }
+    ]
+  },
+  {
+    "selector": ".v81-study>header",
+    "parent": "v81-study v81-assembly-mode",
+    "box": {
+      "x": 44,
+      "y": 480.546875,
+      "width": 302,
+      "height": 75,
+      "top": 480.546875,
+      "right": 346,
+      "bottom": 555.546875,
+      "left": 44
+    },
+    "computed": {
+      "display": "flex",
+      "height": "75px",
+      "minHeight": "0px",
+      "position": "static",
+      "gridTemplateColumns": "none",
+      "flexDirection": "row",
+      "justifyContent": "space-between",
+      "alignItems": "center",
+      "padding": "0px 20px",
+      "gap": "24px"
+    },
+    "rules": [
+      {
+        "selector": ".atlas *",
+        "css": "box-sizing: border-box;"
+      },
+      {
+        "selector": "*",
+        "css": "box-sizing: border-box;"
+      },
+      {
+        "selector": "header",
+        "css": "height: 92px; border-bottom: 1px solid rgb(32, 43, 52); display: flex; align-items: center; justify-content: space-between; padding: 0px 4%; gap: 24px;"
+      },
+      {
+        "selector": "header",
+        "css": "height: 75px; padding: 0px 20px;"
+      },
+      {
+        "selector": ".v81-study *",
+        "css": "box-sizing: border-box;"
+      },
+      {
+        "selector": ".v81-study header",
+        "css": "max-width: 950px;"
+      }
+    ]
+  },
+  {
+    "selector": ".v81-phase-tabs",
+    "parent": "v81-study v81-assembly-mode",
+    "box": {
+      "x": 44,
+      "y": 577.546875,
+      "width": 302,
+      "height": 844,
+      "top": 577.546875,
+      "right": 346,
+      "bottom": 1421.546875,
+      "left": 44
+    },
+    "computed": {
+      "display": "flex",
+      "height": "844px",
+      "minHeight": "0px",
+      "position": "static",
+      "gridTemplateColumns": "none",
+      "flexDirection": "row",
+      "justifyContent": "normal",
+      "alignItems": "center",
+      "padding": "6px",
+      "gap": "8px"
+    },
+    "rules": [
+      {
+        "selector": ".atlas *",
+        "css": "box-sizing: border-box;"
+      },
+      {
+        "selector": "*",
+        "css": "box-sizing: border-box;"
+      },
+      {
+        "selector": "nav",
+        "css": "display: flex; gap: 32px; font-size: 13px; align-items: center; height: 100%;"
+      },
+      {
+        "selector": "nav",
+        "css": "gap: 15px;"
+      },
+      {
+        "selector": "nav",
+        "css": "display: none;"
+      },
+      {
+        "selector": ".v81-study *",
+        "css": "box-sizing: border-box;"
+      },
+      {
+        "selector": ".v81-study nav",
+        "css": "display: flex; flex-wrap: wrap; gap: 8px;"
+      },
+      {
+        "selector": ".v81-phase-tabs",
+        "css": "margin-top: 22px; padding: 6px; background: rgb(236, 229, 247); border: 1px solid rgb(217, 203, 237); border-radius: 14px; width: fit-content;"
+      },
+      {
+        "selector": ".v81-phase-tabs",
+        "css": "width: 100%;"
+      }
+    ]
+  },
+  {
+    "selector": ".v81-grid>section",
+    "parent": "v81-grid",
+    "box": {
+      "x": 44,
+      "y": 1445.546875,
+      "width": 302,
+      "height": 1744.1875,
+      "top": 1445.546875,
+      "right": 346,
+      "bottom": 3189.734375,
+      "left": 44
+    },
+    "computed": {
+      "display": "block",
+      "height": "1744.19px",
+      "minHeight": "auto",
+      "position": "static",
+      "gridTemplateColumns": "none",
+      "flexDirection": "row",
+      "justifyContent": "normal",
+      "alignItems": "normal",
+      "padding": "18px",
+      "gap": "normal"
+    },
+    "rules": [
+      {
+        "selector": ".atlas *",
+        "css": "box-sizing: border-box;"
+      },
+      {
+        "selector": "*",
+        "css": "box-sizing: border-box;"
+      },
+      {
+        "selector": ".v81-study *",
+        "css": "box-sizing: border-box;"
+      },
+      {
+        "selector": ".v81-grid > section, .v81-grid > aside",
+        "css": "min-width: 0px; background: white; border: 1px solid rgb(221, 211, 238); border-radius: 18px; padding: 18px; align-self: start;"
+      },
+      {
+        "selector": ".v81-assembly-mode .v81-grid > section",
+        "css": "position: sticky; top: 18px;"
+      },
+      {
+        "selector": ".v81-assembly-mode .v81-grid > section",
+        "css": "position: static;"
+      }
+    ]
+  },
+  {
+    "selector": ".v81-grid>section>nav",
+    "parent": "",
+    "box": {
+      "x": 63,
+      "y": 1464.546875,
+      "width": 264,
+      "height": 972.09375,
+      "top": 1464.546875,
+      "right": 327,
+      "bottom": 2436.640625,
+      "left": 63
+    },
+    "computed": {
+      "display": "flex",
+      "height": "972.094px",
+      "minHeight": "0px",
+      "position": "static",
+      "gridTemplateColumns": "none",
+      "flexDirection": "row",
+      "justifyContent": "normal",
+      "alignItems": "center",
+      "padding": "0px",
+      "gap": "8px"
+    },
+    "rules": [
+      {
+        "selector": ".atlas *",
+        "css": "box-sizing: border-box;"
+      },
+      {
+        "selector": "*",
+        "css": "box-sizing: border-box;"
+      },
+      {
+        "selector": "nav",
+        "css": "display: flex; gap: 32px; font-size: 13px; align-items: center; height: 100%;"
+      },
+      {
+        "selector": "nav",
+        "css": "gap: 15px;"
+      },
+      {
+        "selector": "nav",
+        "css": "display: none;"
+      },
+      {
+        "selector": ".v81-study *",
+        "css": "box-sizing: border-box;"
+      },
+      {
+        "selector": ".v81-study nav",
+        "css": "display: flex; flex-wrap: wrap; gap: 8px;"
+      }
+    ]
+  },
+  {
+    "selector": ".v81-canvas",
+    "parent": "",
+    "box": {
+      "x": 45,
+      "y": 2450.640625,
+      "width": 300,
+      "height": 440,
+      "top": 2450.640625,
+      "right": 345,
+      "bottom": 2890.640625,
+      "left": 45
+    },
+    "computed": {
+      "display": "block",
+      "height": "440px",
+      "minHeight": "0px",
+      "position": "static",
+      "gridTemplateColumns": "none",
+      "flexDirection": "row",
+      "justifyContent": "normal",
+      "alignItems": "normal",
+      "padding": "0px",
+      "gap": "normal"
+    },
+    "rules": [
+      {
+        "selector": ".atlas *",
+        "css": "box-sizing: border-box;"
+      },
+      {
+        "selector": "*",
+        "css": "box-sizing: border-box;"
+      },
+      {
+        "selector": ".v81-study *",
+        "css": "box-sizing: border-box;"
+      },
+      {
+        "selector": ".v81-canvas",
+        "css": "height: 620px; margin: 14px -18px; background: rgb(244, 241, 250);"
+      },
+      {
+        "selector": ".v81-canvas",
+        "css": "height: 440px;"
+      }
+    ]
+  }
+]
+Vending81 layout browser closed

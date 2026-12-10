@@ -1,5 +1,5 @@
 import{vendingMachine}from'./four-slot-vending';import{vending81Parts}from'./vending81-layout';import{vending81UsbParts}from'./vending81-usb';import'./vending81-harness';
-export const vending81GuideParts=new Map([...vending81Parts,...vending81UsbParts]);
+export const vending81GuideParts=vending81Parts;for(const[id,p]of vending81UsbParts)vending81GuideParts.set(id,p);
 export const vending81GuideReferences=[
 {id:'uno',part:'v81-uno-pcb',label:'Source-layout Uno R3, bored supports and actual socket contacts'},
 {id:'optics',part:'v81-token-receiver',label:'Two prepared infrared break-beam pairs with separate pigtails and headers'},
@@ -13,4 +13,4 @@ export const vending81GuideReferences=[
 ]as const;
 export type V81GuideMode=typeof vending81GuideReferences[number]['id']|'cover';
 export function vending81GuideKeep(mode:V81GuideMode,id:string){switch(mode){case'cover':return!!id;case'uno':return id.startsWith('v81-uno-')||/^v81-controller-(pad|post|screw)-/.test(id);case'optics':return/^v81-(token|chute)-(emitter|receiver)/.test(id);case'servos':return /^v81-servo-/.test(id);case'buttons':return /^v81-button-/.test(id);case'washer':return/^v81-token-(washer|guide|floor)$/.test(id);case'cabinet':return/^v81-(base|side-|back$|top$|front-frame$|divider-|lane-|can-|pickup-|window$)/.test(id)&&!id.endsWith('-jam');case'supply':return/^v81-(source-|distribution-)/.test(id);case'wiring':return/^v81-(bb-|wire-|end-|mini-pad$)/.test(id);case'usb':return id.startsWith('v81-usb-');}}
-export function vending81GuidePhotos(name:string){const index=vendingMachine.parts.findIndex(p=>p[0]===name),r=vending81GuideReferences[index];return r?[{path:'./images/vending81-guide-kit/'+r.id+'.png',label:'Matched workshop render · '+r.label,reference:true}]:[];}
+export function vending81GuidePhotos(name:string):{path:string;label:string;reference:boolean;source?:string;product?:number}[]{const index=vendingMachine.parts.findIndex(p=>p[0]===name),r=vending81GuideReferences[index];return r?[{path:'./images/vending81-guide-kit/'+r.id+'.png',label:'Matched workshop render · '+r.label,reference:true}]:[];}

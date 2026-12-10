@@ -4,11 +4,11 @@
   "counts": {
     "catalog": 211,
     "publishedGuides": 150,
-    "registeredWorkshops": 115,
-    "registeredRenderBranches": 115,
+    "registeredWorkshops": 119,
+    "registeredRenderBranches": 119,
     "phase1Cohort": 150,
-    "phase1Registered": 115,
-    "phase1AwaitingWorkshop": 35,
+    "phase1Registered": 119,
+    "phase1AwaitingWorkshop": 31,
     "phase2Cohort": 61,
     "phase2Published": 0,
     "phase2Registered": 0,
@@ -16,6 +16,9 @@
     "phase2Unpublished": 61
   },
   "renderedWorkshopComponents": {
+    "directory-78": [
+      "BlePadWorkshop"
+    ],
     "directory-77": [
       "LineWorkshop"
     ],
@@ -345,6 +348,15 @@
     ],
     "rover-project": [
       "RoverWorkshop"
+    ],
+    "directory-81": [
+      "Vending81Workshop"
+    ],
+    "directory-80": [
+      "GestureLampWorkshop"
+    ],
+    "directory-79": [
+      "HeadlightWorkshop"
     ],
     "directory-46": [
       "PublishingStudio"
@@ -822,9 +834,7 @@
     {
       "id": "directory-77",
       "title": "Autonomous Line Following Robot"
-    }
-  ],
-  "phase1AwaitingWorkshop": [
+    },
     {
       "id": "directory-78",
       "title": "Bluetooth Gamepad for Android Gaming"
@@ -840,7 +850,9 @@
     {
       "id": "directory-81",
       "title": "4 Slot Coin Operated Cola Vending Machine"
-    },
+    }
+  ],
+  "phase1AwaitingWorkshop": [
     {
       "id": "directory-82",
       "title": "Waste and Garbage Recycling Vending Machine"

@@ -1,16 +1,15 @@
 # Workshop rollout — 10 December 2026
 
-The frozen Phase1 cohort contains150 published guided projects.118 have registered sixth workshops;32 remain. Phase2 contains61 unpublished guides and starts after Phase1. The overall211-guide goal remains active. Counts describe registration, not blanket quality certification.
+The frozen Phase1 cohort contains150 published guided projects.119 have registered sixth workshops;31 remain. Phase2 contains61 unpublished guides and starts after Phase1. The overall211-guide goal remains active. Counts describe registration, not blanket quality certification.
 
-The latest registered workshop is directory-80, Contactless Gesture-Controlled Study Lamp. Its51-step retained assembly, matched kit references, six observed gesture trials, actual USB/contact-gated upload and public desktop/phone journey are recorded in [the lamp QA record](gesture-lamp-workshop.md).
+The latest completed registration is directory-81, Four-Slot Coin-Operated Cola Vending Machine. Its97 retained assembly steps,37 removable leads/74 contacts,22 prepared pigtails, actual USB/upload, all four priced deliveries, real jam, Stop/reset/refill/replay, nine matched component references and public desktop/phone production checks are recorded in [the vending QA record](vending81-workshop.md).
 
-In progress: directory-81, Four-Slot Coin-Operated Cola Vending Machine. Its private cabinet, one-can rocker mechanics, finite optical paths, physical selection buttons, controller wing, separate servo distribution and all37 routed removable leads /74 fitted ends plus ten prepared optical pigtails and twelve prepared servo pigtails are recorded in [the vending QA record](vending81-workshop.md). Actual USB upload and all four powered, chute-confirmed lane sales are now checked, including a mid-travel motor supply interruption. All97 retained assembly stages are checked. The actual Classic guided delivery, Stop/unpowered pose restoration, compact phone assembly view and nine matched component references are also checked. The remaining story/jam trials and public guide/demo integration remain pending; it is not counted as released.
+Next: directory-82, Waste and Garbage Recycling Vending Machine. Keep its workshop unregistered until its own model, observed inputs/outputs, assembly and public guide pass.
 
 ## Remaining Phase1 registrations
 
 | ID | Project |
 | --- | --- |
-| directory-81 | Four-Slot Coin-Operated Cola Vending Machine |
 | directory-82 | Waste and Garbage Recycling Vending Machine |
 | directory-84 | Women Safety Night Patrolling Robot |
 | directory-85 | Wireless Red Signal Alerting For Trains |

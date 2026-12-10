@@ -1,0 +1,11 @@
+Exact candidate C++ parity samples: 2626
+✔ candidate Arduino source matches browser accounting and all four commands through sales,held inputs,jams and uint32 wrap (6032.586333ms)
+✔ the public downloadable sketch is exactly the host-tested workshop program (1.266299ms)
+ℹ tests 2
+ℹ suites 0
+ℹ pass 2
+ℹ fail 0
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 7179.744204
