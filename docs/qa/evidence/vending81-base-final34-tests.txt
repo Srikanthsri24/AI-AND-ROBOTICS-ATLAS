@@ -1,0 +1,43 @@
+✔ 37 planned leads have74 distinct physical ends and separated positive supplies (11.042167ms)
+✔ every opened planned lead removes its intended electrical path without inventing servo power from a command (76.847423ms)
+✔ segment/triangle distance covers crossing,parallel,coplanar and point cases (8.0968ms)
+✔ a jacket fully enclosed in a solid is rejected even without a segment crossing a face (15.867893ms)
+✔ actual extruded aperture admits a centered jacket and rejects its edge intrusion; missing drawn wire is a fault (70.280244ms)
+✔ physical lowerstop holds atrest and upperstop catches the second can during release (584.124379ms)
+✔ a physical extra stop prevents departure even with the rocker rotated; oversized timestep rejected (164.011203ms)
+✔ cached names never retain a detached or renamed contact in the observed hierarchy (6.04811ms)
+✔ cached local boxes still follow moving parent, root and mesh transforms (9.857154ms)
+✔ actual geometry edits and replacement position buffers invalidate the cached local box (4.579636ms)
+✔ instance movements remain observable without rebuilding geometry (4.334411ms)
+✔ one prepared frame still observes the12ms moving washer pulse at1ms physical steps (124.276672ms)
+✔ dynamic can passage follows actual transforms, drawn range, visibility and attachment (23.055447ms)
+✔ finite rays do not admit a can beyond the receiver face (8.672028ms)
+✔ static blockers are reobserved at the next frame preparation (3.897381ms)
+✔ receiver misalignment and missing lens triangles fail closed from the actual geometry (6.839002ms)
+✔ ten distinct optical terminals preserve polarity under the mirrored receiver orientation (5.971657ms)
+✔ factory copper reaches both joints while the jacket has a flat bare-tail approach (23.016401ms)
+✔ all ten actual nominal tube-ring envelopes remain separated (166.043375ms)
+✔ startup-held signals do not become token/button edges; debounce and clear are required (8.492755ms)
+✔ early chute confirmation waits for actual commanded return interval; all other buttons are consumed while busy (10.614027ms)
+✔ no chute event times out and locks without inventing a sale; late interruption is not redeemed (4.347249ms)
+✔ all four prices, empty lanes, already-blocked chute and twelve-credit cap (2.297603ms)
+✔ uint32 wrap preserves debounce, gate return and timeout; known browser fault retains accounting (1.928704ms)
+✔ measured12ms washer pulse counts once while a12ms mechanical press remains unqualified (4.058223ms)
+✔ a complete observed kit admits the two optical paths, four switches and four servo commands (37.143778ms)
+✔ a switched-off motor supply leaves the controller running and disables all four actuators (3.013307ms)
+✔ each servo lead opening disables its own actuator without inventing an input wire failure (22.200303ms)
+✔ receiver/emitter and selection-switch wiring gaps produce known modeled input faults (44.055132ms)
+✔ assembly, logic power and stored-code gates independently inhibit all servo motion (4.720649ms)
+✔ an open common signal reference inhibits all servo commands even while independent motor power exists (1.685452ms)
+✔ twelve servo terminals and factory joints remain independent (40.392817ms)
+✔ prepared servo routes clear one another and existing prepared optical tails (625.795453ms)
+Exact candidate C++ parity samples: 2626
+✔ candidate Arduino source matches browser accounting and all four commands through sales,held inputs,jams and uint32 wrap (7071.647691ms)
+ℹ tests 34
+ℹ suites 0
+ℹ pass 34
+ℹ fail 0
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 9474.918521

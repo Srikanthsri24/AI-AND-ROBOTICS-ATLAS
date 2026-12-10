@@ -1,0 +1,20 @@
+chute-receiver-power: 12 points, 200778 explored
+token-emitter-power: 16 points, 375890 explored
+token-emitter-ground: 17 points, 420065 explored
+chute-receiver-signal: 7 points, 329175 explored
+/Users/macbookpro/Documents/ChatGPT/atlas/VisionicX_AI_Robotics_Atlas/scripts/route-vending81-harness.cjs:17
+function solve(wire){const e=ends(wire),a=e[0].at(-1),b=e[1].at(-1),sources=anchors(a,wire),targets=anchors(b,wire),goals=new Map(targets.map(t=>[t.k,t.cost]));if(!sources.length||!targets.length)throw Error('No exit '+wires[wire].id+' '+sources.length+'/'+targets.length);const score=new Float64Array(total).fill(Infinity),prev=new Int32Array(total).fill(-1),closed=new Uint8Array(total),cache=new Int8Array(total),heap=new Heap(),heuristic=k=>v(point(k)).distanceTo(v(b));for(const s of sources){score[s.k]=s.cost;heap.push({k:s.k,f:s.cost+heuristic(s.k)});}let found=-1,visits=0;while(heap.a.length){const{k}=heap.pop();if(closed[k])continue;closed[k]=1;visits++;if(goals.has(k)){found=k;break;}const p=point(k),xyz=p.map((x,j)=>Math.round((x-lo[j])/2));for(let axis=0;axis<3;axis++)for(const direction of[-1,1]){const qx=xyz.slice();qx[axis]+=direction;if(qx[axis]<0||qx[axis]>=N[axis])continue;const next=id(...qx);if(closed[next])continue;const q=point(next);if(!cache[next])cache[next]=free(q,wire)?1:-1;if(cache[next]<0||!segment(p,q,wire))continue;const turn=prev[k]>=0&&point(prev[k]).some((x,j)=>Math.abs(p[j]-x-(q[j]-p[j]))>.1),cost=score[k]+2*(1+.06*Math.max(p[1],q[1]))+(turn?.3:0);if(cost>=score[next])continue;score[next]=cost;prev[next]=k;heap.push({k:next,f:cost+heuristic(next)});}}if(found<0)throw Error('No route '+wires[wire].id+' explored '+visits);const path=[];for(let k=found;k>=0;k=prev[k])path.push(point(k));path.reverse();const p=compact(path);routes[wires[wire].id]=p;insert([...e[0],...p,...e[1].slice().reverse()],wire);console.log(wires[wire].id+': '+p.length+' points, '+visits+' explored');fs.writeFileSync('/tmp/vending81-routes-progress.json',JSON.stringify({routes}));}
+                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                            
+
+Error: No route return-bridge-1 explored 1217778
+    at solve (/Users/macbookpro/Documents/ChatGPT/atlas/VisionicX_AI_Robotics_Atlas/scripts/route-vending81-harness.cjs:17:1319)
+    at Object.<anonymous> (/Users/macbookpro/Documents/ChatGPT/atlas/VisionicX_AI_Robotics_Atlas/scripts/route-vending81-harness.cjs:18:242)
+    at Module._compile (node:internal/modules/cjs/loader:1929:14)
+    at Object..js (node:internal/modules/cjs/loader:2060:10)
+    at Module.load (node:internal/modules/cjs/loader:1651:32)
+    at Module._load (node:internal/modules/cjs/loader:1443:12)
+    at wrapModuleLoad (node:internal/modules/cjs/loader:261:19)
+    at Module.executeUserEntryPoint [as runMain] (node:internal/modules/run_main:154:5)
+    at node:internal/main/run_main_module:33:47
+
+Node.js v24.22.3

@@ -1,0 +1,156 @@
+{
+  "scope": "CPU-constructed moved jacket shapes and actual local endpoint rings; no native or mutual dynamic-clearance certification",
+  "poses": 222,
+  "findings": [
+    {
+      "node": "return-bridge-0:0",
+      "travel": 12,
+      "faults": [],
+      "pairs": [
+        {
+          "first": "return-bridge-0",
+          "second": "return-bridge-0",
+          "clearance": -0.18867669708391505,
+          "point": [
+            -193.09061431884766,
+            39.856612014770505,
+            43.49083461761475
+          ],
+          "segments": [
+            26,
+            46
+          ]
+        }
+      ],
+      "endErrors": [
+        0.0000020199893769274538,
+        0.0000010789593108254363
+      ]
+    },
+    {
+      "node": "return-bridge-0:1",
+      "travel": 3,
+      "faults": [],
+      "pairs": [
+        {
+          "first": "return-bridge-0",
+          "second": "return-bridge-0",
+          "clearance": -0.058477851217974774,
+          "point": [
+            -190.19252243041993,
+            30.92200984954834,
+            35.62843456268311
+          ],
+          "segments": [
+            210,
+            231
+          ]
+        }
+      ],
+      "endErrors": [
+        0.0000020199893769274538,
+        0.0000022888183669541224
+      ]
+    },
+    {
+      "node": "return-bridge-0:1",
+      "travel": 6,
+      "faults": [],
+      "pairs": [
+        {
+          "first": "return-bridge-0",
+          "second": "return-bridge-0",
+          "clearance": -0.36069778407999226,
+          "point": [
+            -190.2083396911621,
+            33.80039024353027,
+            35.76220779418945
+          ],
+          "segments": [
+            213,
+            233
+          ]
+        }
+      ],
+      "endErrors": [
+        0.0000020199893769274538,
+        0.0000012302029077182729
+      ]
+    },
+    {
+      "node": "return-bridge-0:1",
+      "travel": 12,
+      "faults": [],
+      "pairs": [
+        {
+          "first": "return-bridge-0",
+          "second": "return-bridge-0",
+          "clearance": -0.5861147078915525,
+          "point": [
+            -190.22157516479493,
+            39.673026657104494,
+            35.874138069152835
+          ],
+          "segments": [
+            219,
+            237
+          ]
+        }
+      ],
+      "endErrors": [
+        0.0000020199893769274538,
+        0.000002558976721127079
+      ]
+    },
+    {
+      "node": "servo-source-plus:0",
+      "travel": 12,
+      "faults": [],
+      "pairs": [
+        {
+          "first": "servo-source-plus",
+          "second": "servo-source-plus",
+          "clearance": -0.19878241478447806,
+          "point": [
+            -180.15017547607422,
+            54.46668739318848,
+            119.69965019226075
+          ],
+          "segments": [
+            2,
+            5
+          ]
+        }
+      ],
+      "endErrors": [
+        7.629394573882564e-7,
+        3.8146972514141453e-7
+      ]
+    },
+    {
+      "node": "servo-source-return:0",
+      "travel": 12,
+      "faults": [],
+      "pairs": [
+        {
+          "first": "servo-source-return",
+          "second": "servo-source-return",
+          "clearance": -0.23072968848107306,
+          "point": [
+            -170.14964447021487,
+            54.571097946166994,
+            120.29928970336914
+          ],
+          "segments": [
+            2,
+            5
+          ]
+        }
+      ],
+      "endErrors": [
+        7.629394573882564e-7,
+        3.8146972514141453e-7
+      ]
+    }
+  ]
+}

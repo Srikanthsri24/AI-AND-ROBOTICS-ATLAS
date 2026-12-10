@@ -1,0 +1,2 @@
+Vending81 routing capture {"fixed":2410,"leads":37,"ends":74}
+Vending81 routing capture browser closed

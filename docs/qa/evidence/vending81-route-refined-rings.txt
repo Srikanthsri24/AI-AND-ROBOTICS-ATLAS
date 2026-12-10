@@ -1,0 +1,2 @@
+Vending81 baked route candidate rings {"scope":"Settled actual tube-ring envelopes, with same-lead neighbours within one jacket circumference of arclength excluded. Negative envelope clearance is a proximity finding, not a triangle penetration certificate. No fixed-hardware or dynamic-motion result.","segments":13700,"candidates":240,"faults":[],"pairs":[]}
+Vending81 all37 candidate paths plus22 prepared tails separated PASS (CPU plan, not native rendered proof)

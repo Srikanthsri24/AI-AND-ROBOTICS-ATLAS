@@ -1,0 +1,93 @@
+Vending81 baked route candidate rings {"scope":"Settled actual tube-ring envelopes, with same-lead neighbours within one jacket circumference of arclength excluded. Negative envelope clearance is a proximity finding, not a triangle penetration certificate. No fixed-hardware or dynamic-motion result.","segments":13700,"candidates":383,"faults":[],"pairs":[{"first":"chute-receiver-power","second":"chute-receiver-ground","clearance":-0.9000070371644286,"point":[140,72.1992571522832,96],"segments":[18,15]},{"first":"chute-receiver-power","second":"chute-receiver-signal","clearance":-0.900006469570815,"point":[140,69.1999984741211,96],"segments":[20,11]},{"first":"chute-receiver-ground","second":"chute-receiver-signal","clearance":-0.900006469570815,"point":[143,69.1999984741211,96],"segments":[17,12]},{"first":"token-emitter-power","second":"token-emitter-ground","clearance":-0.9000052438934465,"point":[140,119.19999491165703,48],"segments":[10,8]},{"first":"return-bridge-1","second":"return-bridge-1","clearance":-0.8700080526768055,"point":[-187.70000000000002,26.591153500788206,36.015000343322754],"segments":[210,243]}]}
+AssertionError [ERR_ASSERTION]: Expected values to be strictly deep-equal:
++ actual - expected
+
++ [
++   {
++     clearance: -0.9000070371644286,
++     first: 'chute-receiver-power',
++     point: [
++       140,
++       72.1992571522832,
++       96
++     ],
++     second: 'chute-receiver-ground',
++     segments: [
++       18,
++       15
++     ]
++   },
++   {
++     clearance: -0.900006469570815,
++     first: 'chute-receiver-power',
++     point: [
++       140,
++       69.1999984741211,
++       96
++     ],
++     second: 'chute-receiver-signal',
++     segments: [
++       20,
++       11
++     ]
++   },
++   {
++     clearance: -0.900006469570815,
++     first: 'chute-receiver-ground',
++     point: [
++       143,
++       69.1999984741211,
++       96
++     ],
++     second: 'chute-receiver-signal',
++     segments: [
++       17,
++       12
++     ]
++   },
++   {
++     clearance: -0.9000052438934465,
++     first: 'token-emitter-power',
++     point: [
++       140,
++       119.19999491165703,
++       48
++     ],
++     second: 'token-emitter-ground',
++     segments: [
++       10,
++       8
++     ]
++   },
++   {
++     clearance: -0.8700080526768055,
++     first: 'return-bridge-1',
++     point: [
++       -187.70000000000002,
++       26.591153500788206,
++       36.015000343322754
++     ],
++     second: 'return-bridge-1',
++     segments: [
++       210,
++       243
++     ]
++   }
++ ]
+- []
+
+    at Object.<anonymous> (/Users/macbookpro/Documents/ChatGPT/atlas/VisionicX_AI_Robotics_Atlas/scripts/check-vending81-route-plan.cjs:2:1002)
+    at Module._compile (node:internal/modules/cjs/loader:1929:14)
+    at Object..js (node:internal/modules/cjs/loader:2060:10)
+    at Module.load (node:internal/modules/cjs/loader:1651:32)
+    at Module._load (node:internal/modules/cjs/loader:1443:12)
+    at wrapModuleLoad (node:internal/modules/cjs/loader:261:19)
+    at Module.executeUserEntryPoint [as runMain] (node:internal/modules/run_main:154:5)
+    at node:internal/main/run_main_module:33:47 {
+  generatedMessage: true,
+  code: 'ERR_ASSERTION',
+  actual: [Array],
+  expected: [],
+  operator: 'deepStrictEqual',
+  diff: 'simple'
+}

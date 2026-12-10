@@ -1,0 +1,7 @@
+Vending81 full routed baseline {"meshes":2489,"unknown":[],"leads":37,"seated":74,"optical":{"token":false,"chute":false,"tokenAligned":true,"chuteAligned":true,"tokenY":138,"passages":0}}
+Vending81 full routed actual clearances including other contacts {"envelopes":{"scope":"Settled actual tube-ring envelopes, with same-lead neighbours within one jacket circumference of arclength excluded. Negative envelope clearance is a proximity finding, not a triangle penetration certificate. No fixed-hardware or dynamic-motion result.","segments":13700,"candidates":240,"faults":[],"pairs":[]},"prepared":{"scope":"Settled drawn-jacket capsule envelopes versus actual drawn fixed triangles; negative clearance is a conservative proximity finding, not a dynamic or triangle-penetration certificate.","jackets":22,"fixedMeshes":2366,"segments":4080,"candidates":1414,"triangleChecks":17988,"faults":[],"findings":[]},"removable":{"scope":"Settled drawn-jacket capsule envelopes versus actual drawn fixed triangles; negative clearance is a conservative proximity finding, not a dynamic or triangle-penetration certificate.","jackets":37,"fixedMeshes":2410,"segments":9620,"candidates":25,"triangleChecks":19,"faults":[],"findings":[]}}
+Vending81 cached bounds reject actual edited Uno leaf / recover PASS
+Vending81 routed prepared-core fault / recover PASS
+Vending81 actual per-substep washer preview counts exactly one passage PASS
+Vending81 full routed retained geometry PASS
+Vending81 base wiring browser closed
