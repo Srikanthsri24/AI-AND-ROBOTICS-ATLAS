@@ -1,0 +1,115 @@
+{
+  "observations": [
+    {
+      "label": "core",
+      "ms": [
+        254.20000004768372,
+        221.5,
+        225,
+        220.20000004768372,
+        216.39999997615814
+      ],
+      "mean": 227.4600000143051,
+      "coreConnected": 42
+    },
+    {
+      "label": "beams",
+      "ms": [
+        229.10000002384186,
+        232.89999997615814,
+        229.20000004768372,
+        225.09999990463257,
+        228.40000009536743
+      ],
+      "mean": 228.94000000953673
+    },
+    {
+      "label": "prepared-optics",
+      "ms": [
+        3.6999999284744263,
+        3.600000023841858,
+        3,
+        4.600000023841858,
+        3.399999976158142
+      ],
+      "mean": 3.6599999904632567
+    },
+    {
+      "label": "prepared-servos",
+      "ms": [
+        2.899999976158142,
+        3.100000023841858,
+        2.799999952316284,
+        2.4000000953674316,
+        2.5999999046325684
+      ],
+      "mean": 2.759999990463257
+    },
+    {
+      "label": "drives",
+      "ms": [
+        16.899999976158142,
+        14.900000095367432,
+        14.899999976158142,
+        16.199999928474426,
+        11.5
+      ],
+      "mean": 14.879999995231628
+    },
+    {
+      "label": "surfaces",
+      "ms": [
+        27.399999976158142,
+        29.90000009536743,
+        19.09999990463257,
+        18,
+        26.40000009536743
+      ],
+      "mean": 24.160000014305115
+    }
+  ],
+  "frameMs": [
+    949.8999999999942,
+    833.3000000000029,
+    850,
+    833.3000000000029,
+    866.5999999999985,
+    866.5999999999985,
+    883.4000000000015,
+    933.2999999999956,
+    850,
+    833.3000000000029,
+    833.3000000000029,
+    866.5999999999985,
+    850,
+    849.9000000000015,
+    833.2999999999956,
+    850,
+    849.9000000000015,
+    866.5999999999985,
+    850.0999999999985,
+    899.9000000000015,
+    833.3000000000029,
+    999.9000000000015,
+    866.6999999999971,
+    866.5999999999985,
+    866.5999999999985,
+    850,
+    866.6000000000058,
+    866.6999999999971,
+    849.9000000000015,
+    833.2999999999956
+  ],
+  "meanFrameMs": 864.9633333333331,
+  "recordedUtc": "2026-12-11T15:06:18.443262+00:00",
+  "context": "Chrome channel, headless, --enable-unsafe-swiftshader, 1440x1100, local unpowered operating fixture, five synchronous calls per observer and 30 requestAnimationFrame intervals. Full build and other GPU tests were terminal before profiling. This does not establish performance on every user device.",
+  "sha256": {
+    "src/modules/recycling82-core-observation.ts": "8675acfa5b9f7a1e34907b1611e2574948d8dc2f2ef2edd3902a991353e274b1",
+    "src/modules/recycling82-beam-observation.ts": "4bcb330b11ba74003edb474829847bf281a0008975902b7423e859b3344ee9db",
+    "src/modules/recycling82-rgb-observation.ts": "86758033650442157a3cce38a2b17314f6e1bcf8062366147a394556134d845a",
+    "src/modules/Recycling82MechanicalStudy.tsx": "68047d2d0146bfa7fc20eba21f65119ba8670520802a9bfd53733a3461a84a89",
+    "src/modules/Recycling82Camera.tsx": "36bb399b5a375a66d22dc31a3386e429df8aa680907e524c9fddebb055b996a9",
+    "src/modules/Recycling82StudioLighting.tsx": "762e81b14bc5752bb26b4e00316740c6125c20520f6d85e90aa8896ab7dcddd8",
+    "scripts/profile-recycling82-runtime.cjs": "6da01c86b53972b193664bec96ac20519cb10e2297da1567b8a89a5de7002a11"
+  }
+}

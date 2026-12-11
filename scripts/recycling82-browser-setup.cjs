@@ -3,6 +3,8 @@ exports.prepareRecycling82=async function(p,{navigate=true,timeout=120000}={}){
   p.setDefaultTimeout(timeout);
   if(navigate)await p.goto('http://127.0.0.1:5190/scripts/fixtures/recycling82.html');
   await p.waitForFunction(()=>window.__recycling82Program&&window.__recycling82Usb?.observed);
+  const manual=p.locator('.rv82-manual-details');
+  if(await manual.count()&&!(await manual.evaluate(n=>n.open)))await manual.locator('summary').click();
   await p.getByRole('button',{name:'Fit USB cable',exact:true}).click();
   await p.waitForFunction(()=>window.__recycling82Usb.motion.unoWithdrawal===0&&window.__recycling82Usb.motion.hostWithdrawal===0);
   await p.getByRole('button',{name:'Computer USB output OFF',exact:true}).click();

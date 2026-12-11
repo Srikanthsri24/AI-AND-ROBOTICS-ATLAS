@@ -140,7 +140,7 @@ const ProjectDemo = lazy(() => import('./ProjectDemo'));
 const RecyclingVendingDemo = lazy(() => import('./RecyclingVendingDemo'));
 const Recycling82GuidePartView=lazy(()=>import('./Recycling82GuidePartView'));
 const Recycling82ProgrammingGuide=lazy(()=>import('./Recycling82ProgrammingGuide'));
-const Recycling82Bench=lazy(()=>import('./Recycling82MechanicalStudy'));
+const Recycling82Bench=lazy(()=>import('./Recycling82Showcase'));
 const Recycling82Workshop=lazy(()=>import('./Recycling82Workshop'));
 const VendingMachineDemo = lazy(() => import('./Vending81Showcase'));
 const Vending81Workshop=lazy(()=>import('./Vending81Workshop'));
@@ -3610,7 +3610,7 @@ export function Build({project, stage, art, expansion,previewWorkshop=false}: {p
           <pre tabIndex={0} aria-label={program.filename}><code>{program.source}</code></pre></section>}
         </div>
       </div>}
-      {stage===4 && isRecyclingVending && <Suspense fallback={<p role="status">Loading the recycling vending station…</p>}>{recycling82Preview?<Recycling82Bench guidedDemo/>:<RecyclingVendingDemo/>}</Suspense>}
+      {stage===4 && isRecyclingVending && <Suspense fallback={<p role="status">Loading the recycling vending station…</p>}>{recycling82Preview?<Recycling82Bench/>:<RecyclingVendingDemo/>}</Suspense>}
       {stage===5&&isRecyclingVending&&recycling82Preview&&<Suspense fallback={<p role="status">Loading the matched recycling assembly…</p>}><Recycling82Workshop/></Suspense>}
       {stage===4 && isVendingMachine && <Suspense fallback={<p role="status">Loading the four-slot vending machine…</p>}><VendingMachineDemo/></Suspense>}
       {stage===4 && isGestureLamp && <Suspense fallback={<p role="status">Loading the contactless lamp…</p>}><GestureLampDemo/></Suspense>}

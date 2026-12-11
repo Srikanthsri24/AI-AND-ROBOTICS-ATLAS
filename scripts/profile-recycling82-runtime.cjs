@@ -1,0 +1,11 @@
+const{chromium}=require('playwright'),assert=require('node:assert/strict');
+(async()=>{const browser=await chromium.launch({channel:'chrome',headless:true,args:['--enable-unsafe-swiftshader']});try{
+ const p=await browser.newPage({viewport:{width:1440,height:1100}});p.setDefaultTimeout(300000);const errors=[];p.on('pageerror',e=>errors.push(e.message));await p.goto('http://127.0.0.1:5190/scripts/fixtures/recycling82.html');await p.waitForFunction(()=>window.__recycling82Mechanical?.core.leads.every(l=>l.conducting)&&window.__recycling82Scene);
+ const result=await p.evaluate(async()=>{
+  const root=window.__recycling82Scene.getObjectByName('rv82-mechanical-kit');
+  const specs=[['core','/src/modules/recycling82-core-observation.ts','recycling82ObserveCoreHarness'],['beams','/src/modules/recycling82-beam-observation.ts','recycling82ObserveBeams'],['prepared-optics','/src/modules/recycling82-optical-pigtail-observation.ts','recycling82ObserveOpticalPigtails'],['prepared-servos','/src/modules/recycling82-servo-pigtail-observation.ts','recycling82ObserveServoPigtails'],['drives','/src/modules/recycling82-drive-observation.ts','recycling82ObserveDriveCouplings'],['surfaces','/src/modules/recycling82-surface-observation.ts','recycling82ObserveSurfaces']];
+  const observations=[];for(const[label,url,name]of specs){const module=await import(url),times=[];let value;for(let i=0;i<5;i++){const start=performance.now();value=module[name](root);times.push(performance.now()-start);}observations.push({label,ms:times,mean:times.reduce((a,b)=>a+b)/times.length,coreConnected:label==='core'?value.leads.filter(l=>l.conducting).length:undefined});}
+  const frames=[];await new Promise(resolve=>{let previous;function record(now){if(previous!==undefined)frames.push(now-previous);previous=now;if(frames.length>=30)resolve();else requestAnimationFrame(record);}requestAnimationFrame(record);});
+  return{observations,frameMs:frames,meanFrameMs:frames.reduce((a,b)=>a+b)/frames.length};
+ });assert.equal(result.observations[0].coreConnected,42);assert.deepEqual(errors,[]);console.log(JSON.stringify(result,null,2));
+}finally{await browser.close();console.log('Browser closed');}})().catch(e=>{console.error(e);process.exitCode=1;});
