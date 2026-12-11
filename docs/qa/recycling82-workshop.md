@@ -16,7 +16,7 @@ Native checks require Playwright available in the runtime (`NODE_PATH` may be ne
 
 ## Remaining before publication
 
-- Mechanically fitted servo units, shafts/couplings, mounting hardware and realistic fastening details; check clearances across travel, not just floor trajectories.
+- Complete the full swept-clearance check and remaining frame fastenings. Two authored servo units, bored mounting plates, wall stand-offs/fasteners, under-deck supports and stepped drive couplings are now fitted and checked as described below; load capacity and torque remain outside the motion approximation.
 - Revision-specific APDS9960 breakout, illumination, intake and three exit optical pairs, actual labels/pads/connectors and independent servo supply/common return.
 - Individually inspectable wiring with observed continuity and disconnected-contact behavior.
 - Observed color calibration and intake/exit detection, matched Arduino program, upload and automatic cycle; correct exits alone award points; physical jams, invalid readings and wrong exits must fail safely.
@@ -24,3 +24,15 @@ Native checks require Playwright available in the runtime (`NODE_PATH` may be ne
 - Full working narrative, Stop/reset/replay and fault recovery; desktop/phone public-route verification and production build checks.
 
 The motion approximation keeps an upright miniature bottom support point on measured rectangles with gravity and friction. It is not a rigid-body tipping, deformation, load or servo torque simulation. It has no sample tag or selected-bin input. A settled tray contact is only a mechanical result; no electronic reward is implemented yet.
+
+## Servo fitting checkpoint — 2026-12-11
+
+Added separate side-mounted gate and vertical under-deck swivel drives using the detailed authored micro-servo component. Their gear trains, output shafts, control boards, feedback parts, prepared lead exits, brackets, couplings and mounting fasteners have distinct project-prefixed selection IDs and explanations. This is reference geometry, not manufacturer CAD. No electrical enable or powered operation is claimed yet.
+
+Frame review found the earlier collar/rail join and chamber-top join were not actually in contact. The collar underside is now y=200 and meets both rails and the extended chamber walls. Tower posts were moved outside the side-drive envelope; upper rails span them. The left reading wall and servo bracket have two additional real mounting bores. Two bored 19mm stand-offs bridge their faces, with long shafts, washers and inner nuts. Four supports carry the swivel servo bracket from the base.
+
+`scripts/check-recycling82-servo-fit.cjs` passed in native Chrome: six actual plate bore/window ray checks; collar/rail and wall joins; bracket/spacer/wall face joins and two actual wall-bore rays; all four under-deck supports meeting base and plate; both output axes coaxial with their loads; hold coupling meeting the hinge end and swivel coupling reaching the disc underside. Manual load poses also turn the corresponding couplings. These finite checks are not a complete swept-volume or fastening-strength analysis.
+
+`recycling82ObserveDriveCouplings` reads actual shaft and bore vertices, transformed axes and seating faces. Native mutations verified rejection of a hidden or undrawn coupling, a 0.4mm transverse displacement, an enlarged input bore, a hidden load shaft and an inconsistent output/load angle; restoring the geometry restores the observed connection. This reports coupling continuity only, not an electrically enabled or mechanically certified drive.
+
+All three rendered gravity routes and their physical obstructions were rechecked after the frame/drive changes. The live-control/click-highlight/reset/phone test and five surface unit tests passed. The phone and servo-fitting screenshots were reviewed. Targeted strict TypeScript validation of the private study and its import closure passed. The workshop remains private and the completed count stays 119/150.
