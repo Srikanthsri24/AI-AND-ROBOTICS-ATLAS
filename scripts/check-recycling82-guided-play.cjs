@@ -1,7 +1,8 @@
 const{chromium}=require('playwright'),assert=require('node:assert/strict');
+const origin=process.env.ATLAS_ORIGIN||'http://127.0.0.1:5190';
 (async()=>{const browser=await chromium.launch({channel:'chrome',headless:true,args:['--enable-unsafe-swiftshader']});let p;try{
  p=await browser.newPage({viewport:{width:1440,height:1100}});p.setDefaultTimeout(300000);const errors=[];p.on('pageerror',e=>errors.push(e.stack));p.on('console',m=>{if(m.text().startsWith('R82 PLAY '))console.log(m.text());});
- await p.goto('http://127.0.0.1:5190/?preview=recycling82-workshop#/project-builder/directory-82/demo');
+ await p.goto(origin+'/#/project-builder/directory-82/demo');
  const play=p.getByRole('button',{name:'Play guided demonstration',exact:true}),reset=p.getByRole('button',{name:'Reset demo',exact:true});
  const fresh=()=>p.waitForFunction(()=>window.__recycling82Demonstration?.state.phase==='idle'&&[...document.querySelectorAll('button')].some(b=>b.textContent==='Play guided demonstration'&&!b.disabled));
  await fresh();await play.click();await p.waitForFunction(()=>window.__recycling82Demonstration.state.phase==='usb');await p.getByRole('button',{name:'Stop demo',exact:true}).click();await p.waitForFunction(()=>window.__recycling82Demonstration.state.phase==='stopped');assert(await play.isDisabled());assert(await p.getByRole('button',{name:'Stop demonstration',exact:true}).isDisabled());await p.waitForFunction(()=>document.querySelector('.rv82-manual-controls')?.disabled===false);await reset.click();await fresh();assert(await p.evaluate(()=>!window.__recycling82Program.loaded&&window.__recycling82Program.state.rewards===0&&!window.__recycling82Mechanical.body&&Object.values(window.__recycling82Rgb.calibration).every(v=>!v)));console.log('PASS Stop cancels preparation and controller; Reset creates a fresh unpowered measured bench');

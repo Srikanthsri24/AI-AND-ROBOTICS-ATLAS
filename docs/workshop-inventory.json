@@ -4,11 +4,11 @@
   "counts": {
     "catalog": 211,
     "publishedGuides": 150,
-    "registeredWorkshops": 119,
-    "registeredRenderBranches": 119,
+    "registeredWorkshops": 120,
+    "registeredRenderBranches": 120,
     "phase1Cohort": 150,
-    "phase1Registered": 119,
-    "phase1AwaitingWorkshop": 31,
+    "phase1Registered": 120,
+    "phase1AwaitingWorkshop": 30,
     "phase2Cohort": 61,
     "phase2Published": 0,
     "phase2Registered": 0,
@@ -348,6 +348,9 @@
     ],
     "rover-project": [
       "RoverWorkshop"
+    ],
+    "directory-82": [
+      "Recycling82Workshop"
     ],
     "directory-81": [
       "Vending81Workshop"
@@ -850,13 +853,13 @@
     {
       "id": "directory-81",
       "title": "4 Slot Coin Operated Cola Vending Machine"
-    }
-  ],
-  "phase1AwaitingWorkshop": [
+    },
     {
       "id": "directory-82",
       "title": "Waste and Garbage Recycling Vending Machine"
-    },
+    }
+  ],
+  "phase1AwaitingWorkshop": [
     {
       "id": "directory-84",
       "title": "Women Safety Night Patrolling Robot"

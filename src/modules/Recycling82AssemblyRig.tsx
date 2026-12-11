@@ -9,6 +9,7 @@ import { recycling82ObserveBeams } from './recycling82-beam-observation';
 import { recycling82ObserveSurfaces } from './recycling82-surface-observation';
 import { recycling82ObserveOpticalPigtails } from './recycling82-optical-pigtail-observation';
 import { recycling82ObserveServoPigtails } from './recycling82-servo-pigtail-observation';
+import { recycling82NameLookup } from './recycling82-name-lookup';
 
 export type R82AssemblySnapshot = {
   stage: number; progress: number; settled: boolean; missing: string[]; misplaced: string[];
@@ -35,11 +36,12 @@ export default function Recycling82AssemblyRig({ clock, motions, onChange }: {
     const c = clock.current, root = scene.getObjectByName('rv82-mechanical-kit');
     if (!root) return;
     if (!c.enabled) { if (active.current) { restore(); root.updateWorldMatrix(true, true); active.current = false; } return; }
+    const find = recycling82NameLookup(root);
     active.current = true;
     // Capture every target before hiding any parent. Later child fastening steps
     // can then remain separate from their already placed prepared sensor unit.
     for (const name of targetStage.keys()) {
-      const object = root.getObjectByName(name);
+      const object = find(name);
       if (!object || bases.current.has(object)) continue;
       object.updateMatrix(); bases.current.set(object, { matrix: object.matrix.clone(), auto: object.matrixAutoUpdate, visible: object.visible });
       object.traverse(child => { if (physical(child) && visible(child)) meshes.current.set(child, child.geometry.index?.count ?? child.geometry.attributes.position.count); });
@@ -50,7 +52,7 @@ export default function Recycling82AssemblyRig({ clock, motions, onChange }: {
       const motion = motions.get(node); if (motion) { motion.current = travel; motion.target = travel; }
     }
     for (const target of recycling82AssemblyTargets(c.stage, progress)) {
-      const object = root.getObjectByName(target.name), base = object && bases.current.get(object);
+      const object = find(target.name), base = object && bases.current.get(object);
       if (!object || !base) continue;
       object.visible = target.visible;
       // Connector and tube engines own their actual service travel. Giving
@@ -67,10 +69,11 @@ export default function Recycling82AssemblyRig({ clock, motions, onChange }: {
     const c = clock.current, root = scene.getObjectByName('rv82-mechanical-kit');
     if (!c.enabled || !root || !pending.current) return;
     pending.current = false; root.updateWorldMatrix(true, true);
+    const find = recycling82NameLookup(root);
     const progress = c.elapsed / recycling82AssemblyDuration, settled = progress === 1, missing: string[] = [], misplaced: string[] = [], uncovered: string[] = [];
     const expected = (object: Object3D) => { for (let n: Object3D | null = object; n && n !== root; n = n.parent) { const at = targetStage.get(n.name); if (at !== undefined && at > c.stage) return false; } return true; };
     for (const [name, at] of targetStage) {
-      const object = root.getObjectByName(name), base = object && bases.current.get(object);
+      const object = find(name), base = object && bases.current.get(object);
       if (!object || !base) { missing.push(name); continue; }
       if (settled && at <= c.stage && (!visible(object) || object.matrix.elements.some((v, i) => Math.abs(v - base.matrix.elements[i]) > 1e-6))) misplaced.push(name);
     }

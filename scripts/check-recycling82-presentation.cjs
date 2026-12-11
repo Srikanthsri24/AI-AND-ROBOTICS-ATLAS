@@ -1,10 +1,11 @@
 const { chromium } = require('playwright'), assert = require('node:assert/strict');
+const origin = process.env.ATLAS_ORIGIN || 'http://127.0.0.1:5190';
 (async () => {
  const browser = await chromium.launch({ channel: 'chrome', headless: true, args: ['--enable-unsafe-swiftshader'] });
  try {
   const page = await browser.newPage({ viewport: { width: 1440, height: 1100 } }), errors = [];
   page.setDefaultTimeout(300000); page.on('pageerror', error => errors.push(error.message));
-  await page.goto('http://127.0.0.1:5190/?preview=recycling82-workshop#/project-builder/directory-82/workshop');
+  await page.goto(origin+'/#/project-builder/directory-82/workshop');
   await page.waitForFunction(() => window.__recycling82Assembly);
   assert.equal(await page.locator('.rv82-study > header h1').count(), 0);
   assert.equal(await page.locator('.rv82-study > header h2').innerText(), 'Read. Route. Recycle.');

@@ -1,16 +1,15 @@
-# Workshop rollout — 10 December 2026
+# Workshop rollout — current verified checkpoint
 
-The frozen Phase1 cohort contains150 published guided projects.119 have registered sixth workshops;31 remain. Phase2 contains61 unpublished guides and starts after Phase1. The overall211-guide goal remains active. Counts describe registration, not blanket quality certification.
+The frozen Phase 1 cohort contains 150 published guided projects. **120** have registered sixth workshops; **30** remain. Phase 2 contains **61** unpublished guides and starts after Phase 1. The overall 211-guide goal remains active. Counts describe registration, not blanket quality certification.
 
-The latest completed registration is directory-81, Four-Slot Coin-Operated Cola Vending Machine. Its97 retained assembly steps,37 removable leads/74 contacts,22 prepared pigtails, actual USB/upload, all four priced deliveries, real jam, Stop/reset/refill/replay, nine matched component references and public desktop/phone production checks are recorded in [the vending QA record](vending81-workshop.md).
+The latest completed registration is directory-82, Waste and Garbage Recycling Vending Machine. Its 152 retained assembly actions, 42 removable leads/84 contacts, prepared optical/servo pigtails, actual USB/calibration/controller handoff, three physical deliveries, Stop/reset/rebuild, nine matched component references and all six normal/compiled desktop/phone routes are recorded in [the recycling QA record](recycling82-workshop.md).
 
-Next: directory-82, Waste and Garbage Recycling Vending Machine. Keep its workshop unregistered until its own model, observed inputs/outputs, assembly and public guide pass.
+Next: directory-84, Women Safety Night Patrolling Robot. Keep its workshop unregistered until its own model, observed inputs/outputs, assembly and public guide pass. Phase 2 remains unpublished.
 
 ## Remaining Phase1 registrations
 
 | ID | Project |
 | --- | --- |
-| directory-82 | Waste and Garbage Recycling Vending Machine |
 | directory-84 | Women Safety Night Patrolling Robot |
 | directory-85 | Wireless Red Signal Alerting For Trains |
 | directory-86 | Voice Controlled Robotic Vehicle |
