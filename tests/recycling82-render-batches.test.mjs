@@ -63,3 +63,29 @@ test('rebuilds changed shader groups without hiding a singleton sharing a materi
   root.remove(c); renderer.sync(); assert.equal(renderer.entries.length, 2);
   a.material.roughness = .1; renderer.sync(); assert.equal(renderer.entries.length, 0); assert(a.material.visible); assert(b.material.visible); renderer.dispose();
 });
+test('every batch sharing a geometry receives new attribute/index arrays and dirty versions', () => {
+  const { root, a, b, renderer } = bench(), c = new Mesh(a.geometry, new MeshStandardMaterial()), d = new Mesh(a.geometry, new MeshStandardMaterial());
+  c.castShadow = d.castShadow = true; root.add(c, d); renderer.sync(); assert.equal(renderer.entries.length, 4);
+  const g = a.geometry, position = g.attributes.position, index = g.index;
+  position.array = position.array.slice(); position.array[0] += .75;
+  index.array = index.array.slice(); [index.array[0], index.array[1]] = [index.array[1], index.array[0]];
+  renderer.sync(); renderer.entries.forEach(verifyCopy);
+  position.setY(2, position.getY(2) + .4); position.needsUpdate = true;
+  index.setX(3, index.getX(4)); index.needsUpdate = true; renderer.sync(); renderer.entries.forEach(verifyCopy);
+  b.material.color.set('#eebb11'); renderer.sync(); renderer.entries.forEach(verifyCopy); renderer.dispose();
+});
+test('cached plans detect shader, attribute layout, range, shadow and layer changes and restore unsupported users', () => {
+  const { a, b, renderer } = bench(); renderer.sync();
+  a.material.roughness = b.material.roughness = .23; renderer.sync();
+  assert.equal(renderer.entries.length, 2); assert.equal(renderer.entries[0].batch.material.roughness, .23);
+  const colour = a.material.color.clone(); a.material.map = new Texture(); renderer.sync();
+  assert.equal(renderer.entries.length, 0); assert(a.material.visible); assert(b.material.visible); assert(a.material.color.equals(colour));
+  a.material.map = null; renderer.sync(); assert.equal(renderer.entries.length, 2);
+  a.geometry.attributes.position.normalized = true; renderer.sync(); assert.equal(renderer.entries.length, 0);
+  a.geometry.attributes.position.normalized = false; renderer.sync(); assert.equal(renderer.entries.length, 2);
+  a.geometry.setDrawRange(0, 3); renderer.sync(); assert.equal(renderer.entries.length, 0);
+  a.geometry.setDrawRange(0, Infinity); renderer.sync(); assert.equal(renderer.entries.length, 2);
+  a.castShadow = true; renderer.sync(); assert.equal(renderer.entries.length, 0);
+  a.castShadow = false; a.layers.set(2); renderer.sync(); assert.equal(renderer.entries.length, 0);
+  a.layers.set(0); renderer.sync(); assert.equal(renderer.entries.length, 2); renderer.dispose();
+});

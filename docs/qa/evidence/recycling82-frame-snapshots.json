@@ -1,0 +1,207 @@
+{
+  "scope": "Private recycling directory-82 candidate only. Clean idle desktop profile after final presentation changes; physical/optical frozen parity, exact render/selection/cleanup, all three guided operating flows and desktop/phone presentation. No registration or public production-route claim.",
+  "measuredAt": "2026-12-11T17:42:36.189984+00:00",
+  "sourceSha256": {
+    "src/modules/recycling82-render-batches.ts": "fd69e73280879a522c763c430f0898383803d732cfb839375d35932a1bf98023",
+    "src/modules/recycling82-name-lookup.ts": "a3cf53494d3e768e82c1a7dc86063c0f04af9dfb73c1331b914477eee5931fde",
+    "src/modules/recycling82-surface-observation.ts": "f8748c520adb3f6738f1f1b8a74196d91fa12c19128dcb7a03c7174289c3d88b",
+    "src/modules/recycling82-drive-observation.ts": "d7f7e7bec592d39ca6982d65e046f0126391ab9d9279ea275c2bb869c0815dc2",
+    "src/modules/recycling82-rgb-observation.ts": "26d68a63c0398df87c7580c473c5ffb7b7fbb46ab127ba355a40590a83734048",
+    "src/modules/Recycling82MechanicalStudy.tsx": "6bfc3ab156045ed471c9b3b2f5c0cff43917b2997ab6384357e0073d405b42cf",
+    "src/modules/Recycling82PartDetails.tsx": "e9a9a7dc16cd98fb21a6bbae7662fdf42652a8d3a54c57912908315e16e78e02",
+    "src/modules/Recycling82Workshop.tsx": "20ef5b0914134902d0aa6a42e9808a1d5616bdc66b67d92e27e0af20ef7e5ee7",
+    "src/modules/Recycling82Showcase.tsx": "bfa8c9b8ecc3f6b86c7a31bbf750454eda7ace1f10ed767b4c0eb62ce137909f",
+    "src/modules/recycling82-study.css": "eed360c58e4782c6346b44cdc6f11bf88b9fd0d3e77fd8f4de9e3f953e10054f",
+    "scripts/profile-recycling82-runtime.cjs": "c49585ba51d257a984369393454bc5f15e65615416030e523f58196e83821388",
+    "scripts/profile-recycling82-frames.cjs": "4e2e12103132ec1ec0c3de16f859438a0e2653f5420acf458177569bdf16dbc6",
+    "scripts/check-recycling82-surface-drive-parity.cjs": "c6e9cdb8656f7ce6b58dce9985a34dd3883b795334a8200083c88bfcc431f8d5",
+    "scripts/check-recycling82-ray-parity.cjs": "7a95cf4a29da02915a53b9e783a0d85eb74283ad54721c4084fd930eb9893f96",
+    "scripts/check-recycling82-presentation.cjs": "b0b6f35eb21262366fc8521968cfc5e59c38bd15f94d96c775b1464a09a49a1c"
+  },
+  "profile": {
+    "observations": [
+      {
+        "label": "core",
+        "ms": [
+          11.5,
+          7.899999976158142,
+          8,
+          7,
+          9.799999952316284
+        ],
+        "mean": 8.839999985694885,
+        "coreConnected": 42
+      },
+      {
+        "label": "beams",
+        "ms": [
+          23.299999952316284,
+          15,
+          19.100000023841858,
+          14.600000023841858,
+          19.700000047683716
+        ],
+        "mean": 18.340000009536745
+      },
+      {
+        "label": "prepared-optics",
+        "ms": [
+          2.100000023841858,
+          2.200000047683716,
+          1.899999976158142,
+          3.799999952316284,
+          2.3000000715255737
+        ],
+        "mean": 2.460000014305115
+      },
+      {
+        "label": "prepared-servos",
+        "ms": [
+          1.7999999523162842,
+          1.7000000476837158,
+          1.6999999284744263,
+          1.7000000476837158,
+          3.600000023841858
+        ],
+        "mean": 2.1
+      },
+      {
+        "label": "drives",
+        "ms": [
+          7.900000095367432,
+          4,
+          3.899999976158142,
+          3.299999952316284,
+          3.200000047683716
+        ],
+        "mean": 4.460000014305114
+      },
+      {
+        "label": "surfaces",
+        "ms": [
+          5.800000071525574,
+          3.1999999284744263,
+          3.399999976158142,
+          3,
+          2.8000000715255737
+        ],
+        "mean": 3.640000009536743
+      },
+      {
+        "label": "rgb-unpowered-completeness",
+        "ms": [
+          3.1999999284744263,
+          2.3000000715255737,
+          1.899999976158142,
+          1.399999976158142,
+          1.5
+        ],
+        "mean": 2.0599999904632567
+      }
+    ],
+    "frameMs": [
+      100,
+      83.40000000000146,
+      83.29999999999927,
+      133.29999999999927,
+      83.30000000000109,
+      83.39999999999964,
+      99.89999999999964,
+      100,
+      83.30000000000109,
+      116.69999999999891,
+      100,
+      83.30000000000109,
+      100.09999999999854,
+      83.30000000000109,
+      99.89999999999964,
+      116.70000000000073,
+      83.39999999999964,
+      100,
+      83.29999999999927,
+      100,
+      83.30000000000109,
+      100,
+      83.39999999999964,
+      83.29999999999927,
+      100,
+      83.30000000000109,
+      83.29999999999927,
+      133.39999999999964,
+      83.30000000000109,
+      83.39999999999964
+    ],
+    "meanFrameMs": 94.44333333333337,
+    "render": {
+      "calls": 350,
+      "triangles": 2178360,
+      "programs": 21,
+      "shadowAutoUpdate": true,
+      "shadowType": 2,
+      "gpu": "ANGLE (AMD, ANGLE Metal Renderer: AMD Radeon Pro 5500M, Unspecified Version)"
+    }
+  },
+  "nativeRender": {
+    "original": {
+      "calls": 5720,
+      "triangles": 2178360
+    },
+    "batched": {
+      "calls": 350,
+      "triangles": 2178360
+    },
+    "meshes": 2730,
+    "vertices": 1277078,
+    "indices": 2320524,
+    "syncMs": [
+      18,
+      23.700000047683716,
+      23.199999928474426,
+      18.5,
+      24.90000009536743,
+      32.09999990463257,
+      23.300000071525574,
+      19.199999928474426,
+      26.200000047683716,
+      22.299999952316284
+    ],
+    "pixelDifference": {
+      "meanChannelError": 0.001537842190016103,
+      "fractionOver8": 6.820119352088662e-05,
+      "maxError": 69
+    }
+  },
+  "renderChecks": [
+    "PASS exact native model buffers, poses, colours, physical observations and reduced draws {\"original\":{\"calls\":5720,\"triangles\":2178360},\"batched\":{\"calls\":350,\"triangles\":2178360},\"meshes\":2730,\"vertices\":1277078,\"indices\":2320524,\"syncMs\":[18,23.700000047683716,23.199999928474426,18.5,24.90000009536743,32.09999990463257,23.300000071525574,19.199999928474426,26.200000047683716,22.299999952316284],\"pixelDifference\":{\"meanChannelError\":0.001537842190016103,\"fractionOver8\":0.00006820119352088662,\"maxError\":69}}",
+    "PASS actual triangle click highlights its matching draw instance and opens its explanation",
+    "PASS removed-root disposal restores source materials and releases render copies; reattachment rebuilds cleanly",
+    "Browser closed"
+  ],
+  "surfaceDriveChecks": [
+    "PASS exact frozen surface/drive observations, geometry faults, retained poses, names and restoration {\"comparisons\":33,\"floors\":8,\"couplings\":5,\"timings\":[{\"fn\":\"recycling82ObserveSurfaces\",\"before\":13.399999976158142,\"after\":3.4000000953674316},{\"fn\":\"recycling82ObserveDriveCouplings\",\"before\":6.399999976158142,\"after\":2.899999976158142},{\"fn\":\"recycling82ObserveSurfaces\",\"before\":9.600000023841858,\"after\":3.299999952316284},{\"fn\":\"recycling82ObserveDriveCouplings\",\"before\":8.700000047683716,\"after\":2.899999976158142},{\"fn\":\"recycling82ObserveSurfaces\",\"before\":9.399999976158142,\"after\":2.5},{\"fn\":\"recycling82ObserveDriveCouplings\",\"before\":6.600000023841858,\"after\":5.100000023841858},{\"fn\":\"recycling82ObserveSurfaces\",\"before\":11.600000023841858,\"after\":2.799999952316284},{\"fn\":\"recycling82ObserveDriveCouplings\",\"before\":6.700000047683716,\"after\":2.6999999284744263},{\"fn\":\"recycling82ObserveSurfaces\",\"before\":13.600000023841858,\"after\":3.100000023841858},{\"fn\":\"recycling82ObserveDriveCouplings\",\"before\":6.599999904632568,\"after\":2.600000023841858}]}",
+    "Browser closed"
+  ],
+  "rgbBeamChecks": [
+    "PASS exact frozen-baseline parity on actual complete kit, new blocker, finite range, misalignment and retained moving sample [{\"label\":\"complete assembled kit\",\"beams\":[{\"pair\":\"intake\",\"aligned\":true,\"blocked\":false,\"obstruction\":null},{\"pair\":\"exit-0\",\"aligned\":true,\"blocked\":false,\"obstruction\":null},{\"pair\":\"exit-1\",\"aligned\":true,\"blocked\":false,\"obstruction\":null},{\"pair\":\"exit-2\",\"aligned\":true,\"blocked\":false,\"obstruction\":null}],\"rgb\":\"Reading the actual visible surface under the white lamp.\"},{\"label\":\"hidden required reader geometry rv82-color-trace-0\",\"beams\":[{\"pair\":\"intake\",\"aligned\":true,\"blocked\":false,\"obstruction\":null},{\"pair\":\"exit-0\",\"aligned\":true,\"blocked\":false,\"obstruction\":null},{\"pair\":\"exit-1\",\"aligned\":true,\"blocked\":false,\"obstruction\":null},{\"pair\":\"exit-2\",\"aligned\":true,\"blocked\":false,\"obstruction\":null}],\"rgb\":\"The retained color-reader module is incomplete.\"},{\"label\":\"renamed required reader geometry rv82-color-trace-0\",\"beams\":[{\"pair\":\"intake\",\"aligned\":true,\"blocked\":false,\"obstruction\":null},{\"pair\":\"exit-0\",\"aligned\":true,\"blocked\":false,\"obstruction\":null},{\"pair\":\"exit-1\",\"aligned\":true,\"blocked\":false,\"obstruction\":null},{\"pair\":\"exit-2\",\"aligned\":true,\"blocked\":false,\"obstruction\":null}],\"rgb\":\"The retained color-reader module is incomplete.\"},{\"label\":\"hidden required reader geometry rv82-color-rgb-window-solid\",\"beams\":[{\"pair\":\"intake\",\"aligned\":true,\"blocked\":false,\"obstruction\":null},{\"pair\":\"exit-0\",\"aligned\":true,\"blocked\":false,\"obstruction\":null},{\"pair\":\"exit-1\",\"aligned\":true,\"blocked\":false,\"obstruction\":null},{\"pair\":\"exit-2\",\"aligned\":true,\"blocked\":false,\"obstruction\":null}],\"rgb\":\"The retained color-reader module is incomplete.\"},{\"label\":\"renamed required reader geometry rv82-color-rgb-window-solid\",\"beams\":[{\"pair\":\"intake\",\"aligned\":true,\"blocked\":false,\"obstruction\":null},{\"pair\":\"exit-0\",\"aligned\":true,\"blocked\":false,\"obstruction\":null},{\"pair\":\"exit-1\",\"aligned\":true,\"blocked\":false,\"obstruction\":null},{\"pair\":\"exit-2\",\"aligned\":true,\"blocked\":false,\"obstruction\":null}],\"rgb\":\"The retained color-reader module is incomplete.\"},{\"label\":\"restored reader completeness\",\"beams\":[{\"pair\":\"intake\",\"aligned\":true,\"blocked\":false,\"obstruction\":null},{\"pair\":\"exit-0\",\"aligned\":true,\"blocked\":false,\"obstruction\":null},{\"pair\":\"exit-1\",\"aligned\":true,\"blocked\":false,\"obstruction\":null},{\"pair\":\"exit-2\",\"aligned\":true,\"blocked\":false,\"obstruction\":null}],\"rgb\":\"Reading the actual visible surface under the white lamp.\"},{\"label\":\"new opaque object across intake\",\"beams\":[{\"pair\":\"intake\",\"aligned\":true,\"blocked\":true,\"obstruction\":\"r82-parity-actual-obstruction\"},{\"pair\":\"exit-0\",\"aligned\":true,\"blocked\":false,\"obstruction\":null},{\"pair\":\"exit-1\",\"aligned\":true,\"blocked\":false,\"obstruction\":null},{\"pair\":\"exit-2\",\"aligned\":true,\"blocked\":false,\"obstruction\":null}],\"rgb\":\"Reading the actual visible surface under the white lamp.\"},{\"label\":\"same object moved beyond finite receiver segment\",\"beams\":[{\"pair\":\"intake\",\"aligned\":true,\"blocked\":false,\"obstruction\":null},{\"pair\":\"exit-0\",\"aligned\":true,\"blocked\":false,\"obstruction\":null},{\"pair\":\"exit-1\",\"aligned\":true,\"blocked\":false,\"obstruction\":null},{\"pair\":\"exit-2\",\"aligned\":true,\"blocked\":false,\"obstruction\":null}],\"rgb\":\"Reading the actual visible surface under the white lamp.\"},{\"label\":\"actual dense curved tube across intake\",\"beams\":[{\"pair\":\"intake\",\"aligned\":true,\"blocked\":true,\"obstruction\":\"r82-parity-dense-cable\"},{\"pair\":\"exit-0\",\"aligned\":true,\"blocked\":false,\"obstruction\":null},{\"pair\":\"exit-1\",\"aligned\":true,\"blocked\":false,\"obstruction\":null},{\"pair\":\"exit-2\",\"aligned\":true,\"blocked\":false,\"obstruction\":null}],\"rgb\":\"Reading the actual visible surface under the white lamp.\"},{\"label\":\"retained dense cable buffer moved across intake\",\"beams\":[{\"pair\":\"intake\",\"aligned\":true,\"blocked\":true,\"obstruction\":\"r82-parity-dense-cable\"},{\"pair\":\"exit-0\",\"aligned\":true,\"blocked\":false,\"obstruction\":null},{\"pair\":\"exit-1\",\"aligned\":true,\"blocked\":false,\"obstruction\":null},{\"pair\":\"exit-2\",\"aligned\":true,\"blocked\":false,\"obstruction\":null}],\"rgb\":\"Reading the actual visible surface under the white lamp.\"},{\"label\":\"retained dense cable buffer restored\",\"beams\":[{\"pair\":\"intake\",\"aligned\":true,\"blocked\":true,\"obstruction\":\"r82-parity-dense-cable\"},{\"pair\":\"exit-0\",\"aligned\":true,\"blocked\":false,\"obstruction\":null},{\"pair\":\"exit-1\",\"aligned\":true,\"blocked\":false,\"obstruction\":null},{\"pair\":\"exit-2\",\"aligned\":true,\"blocked\":false,\"obstruction\":null}],\"rgb\":\"Reading the actual visible surface under the white lamp.\"},{\"label\":\"actual receiving lens misalignment\",\"beams\":[{\"pair\":\"intake\",\"aligned\":false,\"blocked\":true,\"obstruction\":null},{\"pair\":\"exit-0\",\"aligned\":true,\"blocked\":false,\"obstruction\":null},{\"pair\":\"exit-1\",\"aligned\":true,\"blocked\":false,\"obstruction\":null},{\"pair\":\"exit-2\",\"aligned\":true,\"blocked\":false,\"obstruction\":null}],\"rgb\":\"Reading the actual visible surface under the white lamp.\"},{\"label\":\"same retained sample at beam offset -45\",\"blocked\":false},{\"label\":\"same retained sample at beam offset -10\",\"blocked\":true},{\"label\":\"same retained sample at beam offset 0\",\"blocked\":true},{\"label\":\"same retained sample at beam offset 10\",\"blocked\":true},{\"label\":\"same retained sample at beam offset 45\",\"blocked\":false},{\"label\":\"restored actual geometry\",\"beams\":[{\"pair\":\"intake\",\"aligned\":true,\"blocked\":false,\"obstruction\":null},{\"pair\":\"exit-0\",\"aligned\":true,\"blocked\":false,\"obstruction\":null},{\"pair\":\"exit-1\",\"aligned\":true,\"blocked\":false,\"obstruction\":null},{\"pair\":\"exit-2\",\"aligned\":true,\"blocked\":false,\"obstruction\":null}],\"rgb\":\"Reading the actual visible surface under the white lamp.\"}]",
+    "PASS exact actual lamp/reference reading and physical light-path obstruction parity {\"lit\":\"Reading the actual visible surface under the white lamp.\",\"blocked\":\"The lamp-to-surface path is blocked.\"}",
+    "Browser closed"
+  ],
+  "guidedPlayChecks": [
+    "PASS Stop cancels preparation and controller; Reset creates a fresh unpowered measured bench",
+    "PASS one-click actual calibration, staged load, physical sorting, exit-confirmed result and themed layout for miniature 0",
+    "PASS one-click actual calibration, staged load, physical sorting, exit-confirmed result and themed layout for miniature 1",
+    "PASS one-click actual calibration, staged load, physical sorting, exit-confirmed result and themed layout for miniature 2",
+    "PASS all three real guided demonstrations and no browser exceptions",
+    "Browser closed"
+  ],
+  "presentationChecks": [
+    "PASS embedded heading hierarchy, first selected-part explanation, placement focus lock, full-model return, no hidden-part overview labels, hidden assembly controls and desktop/phone layout",
+    "Browser closed"
+  ],
+  "validation": {
+    "recyclingUnitTests": 78,
+    "fullTypescript": "passed before the final overview-label Boolean expression",
+    "finalStudyImportClosureTypescript": "passed including the final expression",
+    "finalViteBundle": "passed in 41.10s; existing chunk advisory"
+  }
+}
