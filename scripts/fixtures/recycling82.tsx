@@ -1,1 +1,1 @@
-import{createRoot}from'react-dom/client';import Study from'../../src/modules/Recycling82MechanicalStudy';createRoot(document.getElementById('root')!).render(<Study/>);
+import{createRoot}from'react-dom/client';import Study from'../../src/modules/Recycling82MechanicalStudy';createRoot(document.getElementById('root')!).render(<Study withAssembly={new URLSearchParams(location.search).has('assembly')}/>);

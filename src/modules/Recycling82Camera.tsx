@@ -3,29 +3,29 @@ import { useThree } from '@react-three/fiber';
 import { Box3, Vector3, type Object3D, type PerspectiveCamera } from 'three';
 
 export type R82View = 'overview' | 'station' | 'part';
-function visibleBounds(node: Object3D) {
+function meshBounds(node: Object3D, includeHidden = false) {
   const box = new Box3();
   node.updateWorldMatrix(true, true);
   node.traverse(object => {
     const mesh = object as any;
     if (!mesh.isMesh || 'text' in mesh) return;
-    for (let parent: Object3D | null = object; parent; parent = parent.parent) if (!parent.visible) return;
+    for (let parent: Object3D | null = object; parent; parent = parent.parent) if (!includeHidden && !parent.visible) return;
     if (mesh.isInstancedMesh) mesh.computeBoundingBox(); else mesh.geometry.computeBoundingBox();
     const bounds = mesh.isInstancedMesh ? mesh.boundingBox : mesh.geometry.boundingBox;
     if (bounds) box.union(bounds.clone().applyMatrix4(mesh.matrixWorld));
   });
   return box;
 }
-export default function Recycling82Camera({ mode, selected }: { mode: R82View; selected: string }) {
+export default function Recycling82Camera({ mode, selected, fitAll = false }: { mode: R82View; selected: string; fitAll?: boolean }) {
   const { camera, size, scene, controls } = useThree();
   const focus = mode === 'part' ? selected : '';
   useEffect(() => {
     const root = scene.getObjectByName('rv82-mechanical-kit');
     if (!root) return;
     const part = focus && (root.getObjectByName(focus + '-part') ?? root.getObjectByName(focus));
-    let box = part ? visibleBounds(part) : visibleBounds(root);
+    let box = part ? meshBounds(part) : meshBounds(root, fitAll);
     const focused = !!part && !box.isEmpty();
-    if (box.isEmpty()) box = visibleBounds(root);
+    if (box.isEmpty()) box = meshBounds(root, fitAll);
     if (box.isEmpty()) return;
     const control = controls as unknown as { target?: Vector3; update?: () => void } | null;
     const target = focused ? box.getCenter(new Vector3()) : mode === 'station' ? new Vector3(10, 153, 0) : new Vector3(50, 90, 65);
@@ -43,6 +43,6 @@ export default function Recycling82Camera({ mode, selected }: { mode: R82View; s
     if (!focused && mode === 'station') distance = 220 * Math.max(1, .95 / aspect);
     camera.position.copy(target).addScaledVector(direction, distance);
     control?.target?.copy(target); camera.lookAt(target); control?.update?.(); camera.updateProjectionMatrix();
-  }, [camera, scene, controls, size.width, size.height, mode, focus]);
+  }, [camera, scene, controls, size.width, size.height, mode, focus, fitAll]);
   return null;
 }

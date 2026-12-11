@@ -29,9 +29,9 @@ return<group name="rv82-mechanical-kit"><CableBridge selected={selected} choose=
 {(['left','right']as const).map((side,i)=>owner('rv82-bearing-'+side,<mesh name={'rv82-bearing-'+side+'-solid'} position={[i?28:-30,130,-16]} rotation={[0,Math.PI/2,0]}><extrudeGeometry args={[profiles.bearing,thin]}/><meshStandardMaterial color={color('rv82-bearing-'+side,'#aaa3b6')} roughness={.45}/></mesh>))}
 <group name="rv82-hold-gate" position={[0,L.gateHeight,L.gateHingeZ]} rotation={[gate*Math.PI/180,0,0]}>
 {owner('rv82-hinge-shaft',<mesh name="rv82-hinge-shaft-solid" rotation={[0,0,Math.PI/2]}><cylinderGeometry args={[1.5,1.5,62,24]}/><meshStandardMaterial color={color('rv82-hinge-shaft','#b2bbc7')} metalness={.8} roughness={.3}/></mesh>)}
-{owner('rv82-hinge-sleeve',<mesh position={[-22,0,0]} rotation={[0,Math.PI/2,0]}><extrudeGeometry args={[profiles.sleeve,sleeveOptions]}/><meshStandardMaterial color={color('rv82-hinge-sleeve','#79648f')} roughness={.5}/></mesh>)}
+<group name="rv82-hold-floor-unit">{owner('rv82-hinge-sleeve',<mesh position={[-22,0,0]} rotation={[0,Math.PI/2,0]}><extrudeGeometry args={[profiles.sleeve,sleeveOptions]}/><meshStandardMaterial color={color('rv82-hinge-sleeve','#79648f')} roughness={.5}/></mesh>)}
 {owner('rv82-gate-panel',<>{floor('rv82-gate-panel','rv82-floor-gate',[0,-1,19.5],[44,2,33],'#a78d70',{leftWall:'rv82-chamber-left-solid',rightWall:'rv82-chamber-right-solid'})}{[-1,1].map(x=><group key={x}>{box('rv82-gate-panel',[x*18,-1,3.4],[4,1.6,2.4],'#927a60')}</group>)}</>)}
-</group>
+</group></group>
 {[-1,1].flatMap((x,xi)=>[-1,1].map((z,zi)=>{const id='rv82-deck-post-'+(xi*2+zi);return owner(id,box(id,[x*27,42,L.pivot[2]+z*27],[5,76,5],'#a595b6'));}))}
 {owner('rv82-support-deck',<mesh name="rv82-support-deck-solid" position={[0,80,L.pivot[2]]} rotation={[-Math.PI/2,0,0]}><extrudeGeometry args={[profiles.deck,thin]}/><meshStandardMaterial color={color('rv82-support-deck','#907ba7')} roughness={.6}/></mesh>)}
 {owner('rv82-turntable-bearing',<mesh name="rv82-turntable-bearing-solid" position={[0,82,L.pivot[2]]} rotation={[-Math.PI/2,0,0]}><extrudeGeometry args={[profiles.ring,thin]}/><meshStandardMaterial color={color('rv82-turntable-bearing','#b1aabc')} roughness={.5}/></mesh>)}

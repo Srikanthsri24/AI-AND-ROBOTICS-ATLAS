@@ -1,7 +1,7 @@
 const assert=require('node:assert/strict');
-exports.prepareRecycling82=async function(p){
-  p.setDefaultTimeout(120000);
-  await p.goto('http://127.0.0.1:5190/scripts/fixtures/recycling82.html');
+exports.prepareRecycling82=async function(p,{navigate=true,timeout=120000}={}){
+  p.setDefaultTimeout(timeout);
+  if(navigate)await p.goto('http://127.0.0.1:5190/scripts/fixtures/recycling82.html');
   await p.waitForFunction(()=>window.__recycling82Program&&window.__recycling82Usb?.observed);
   await p.getByRole('button',{name:'Fit USB cable',exact:true}).click();
   await p.waitForFunction(()=>window.__recycling82Usb.motion.unoWithdrawal===0&&window.__recycling82Usb.motion.hostWithdrawal===0);
