@@ -1,0 +1,126 @@
+{
+  "observations": [
+    {
+      "label": "core",
+      "ms": [
+        24.200000047683716,
+        17.09999990463257,
+        16.800000071525574,
+        12.799999952316284,
+        13.700000047683716
+      ],
+      "mean": 16.920000004768372,
+      "coreConnected": 42
+    },
+    {
+      "label": "beams",
+      "ms": [
+        32.89999997615814,
+        24.899999976158142,
+        32,
+        28.300000071525574,
+        27.5
+      ],
+      "mean": 29.12000000476837
+    },
+    {
+      "label": "prepared-optics",
+      "ms": [
+        3,
+        3.5999999046325684,
+        5.600000023841858,
+        3.399999976158142,
+        3.700000047683716
+      ],
+      "mean": 3.859999990463257
+    },
+    {
+      "label": "prepared-servos",
+      "ms": [
+        4.300000071525574,
+        2.5,
+        2.299999952316284,
+        2.5,
+        2.399999976158142
+      ],
+      "mean": 2.8
+    },
+    {
+      "label": "drives",
+      "ms": [
+        17.399999976158142,
+        22.399999976158142,
+        16,
+        14.200000047683716,
+        13.399999976158142
+      ],
+      "mean": 16.67999999523163
+    },
+    {
+      "label": "surfaces",
+      "ms": [
+        21.899999976158142,
+        23.5,
+        22.600000023841858,
+        19.600000023841858,
+        26.799999952316284
+      ],
+      "mean": 22.87999999523163
+    }
+  ],
+  "frameMs": [
+    566.7000000000007,
+    566.5999999999985,
+    483.40000000000146,
+    449.90000000000146,
+    483.3999999999978,
+    466.6000000000022,
+    533.2999999999993,
+    466.59999999999854,
+    466.7000000000007,
+    466.7000000000007,
+    466.59999999999854,
+    466.7000000000007,
+    449.90000000000146,
+    483.2999999999993,
+    466.7000000000007,
+    466.6999999999971,
+    499.90000000000146,
+    483.3000000000029,
+    516.6999999999971,
+    483.3000000000029,
+    483.29999999999563,
+    466.70000000000437,
+    449.8999999999942,
+    466.70000000000437,
+    483.29999999999563,
+    466.6000000000058,
+    466.6999999999971,
+    450,
+    483.3000000000029,
+    450
+  ],
+  "meanFrameMs": 479.98333333333346,
+  "render": {
+    "calls": 5720,
+    "triangles": 2178360,
+    "programs": 14,
+    "shadowAutoUpdate": true,
+    "shadowType": 2,
+    "gpu": "ANGLE (AMD, ANGLE Metal Renderer: AMD Radeon Pro 5500M, Unspecified Version)"
+  },
+  "recordedUtc": "2026-12-11T16:16:01.436073+00:00",
+  "context": "Chrome channel, headless, --enable-unsafe-swiftshader, 1440x1100, same local unpowered fixture and observer/frame sampling command as baseline. Full compilation and other GPU tests were terminal before this measurement. Renderer details were captured from the actual Fiber store. This is a local measurement, not a guarantee for every device.",
+  "sha256": {
+    "src/modules/recycling82-core-observation.ts": "ae45afad68bcbc37d3b2f802046785f866318f88a92c73a393b12b5b92aca83d",
+    "src/modules/recycling82-beam-observation.ts": "a306bf08a8007401974855c11bfa4cc402a5f60a019079e52a942e1ac993e675",
+    "src/modules/recycling82-rgb-observation.ts": "6d4cc65198de9dbd87bc33fdc7070a89f991e0d2d833503ecc30474fcb9c5777",
+    "src/modules/recycling82-ray-candidates.ts": "49bd52d42205366594977fe0ec2cad2de4ede26b74a2b557b8b81dae8a49838b",
+    "src/modules/Recycling82MechanicalStudy.tsx": "68047d2d0146bfa7fc20eba21f65119ba8670520802a9bfd53733a3461a84a89",
+    "src/modules/Recycling82Camera.tsx": "36bb399b5a375a66d22dc31a3386e429df8aa680907e524c9fddebb055b996a9",
+    "src/modules/Recycling82StudioLighting.tsx": "762e81b14bc5752bb26b4e00316740c6125c20520f6d85e90aa8896ab7dcddd8",
+    "scripts/profile-recycling82-runtime.cjs": "959514f6bc10794d8da33733846d3c38cb2516109f09e6b9e2e67f89e5ce8d82",
+    "package.json": "a93cdf20fb1c3b3050ba2453acf2fbf463a980aa998c4b217f237690793d390e",
+    "pnpm-lock.yaml": "cef8b5a84f14c1d4fea103d6c243bf1ec0eae107fe4254c7a569bd19869922c6"
+  }
+}
