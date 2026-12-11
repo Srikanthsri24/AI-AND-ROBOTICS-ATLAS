@@ -1,4 +1,4 @@
-import{Raycaster,Vector3,type Mesh,type Object3D}from'three';import{recycling82BeamPairs}from'./Recycling82BeamSensors';
+import{Raycaster,Vector3,type Mesh,type Object3D}from'three';import{recycling82OpticalPairs as recycling82BeamPairs}from'../data/recycling82-optical-layout';
 const visible=(o:Object3D)=>{for(let p:Object3D|null=o;p;p=p.parent)if(!p.visible)return false;return true;};function present(o:Object3D|undefined):o is Mesh{const m=o as Mesh;return!!m?.isMesh&&visible(m)&&m.geometry.drawRange.start===0&&m.geometry.drawRange.count>=(m.geometry.index?.count??m.geometry.attributes.position?.count??Infinity);}
 /** Optical geometry only, deliberately independent of a UI route, sample tag,
  * controller phase or supply flag. Electrical availability is evaluated later. */
