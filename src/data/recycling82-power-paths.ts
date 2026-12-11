@@ -1,0 +1,5 @@
+import{recycling82Circuit}from'./recycling82-connections';
+export type R82PowerInput={usbPowered:boolean;sourceEnabled:boolean;storedSketch:boolean;connected:ReadonlySet<string>;resistorConnected:boolean};
+/** Electrical path readiness only. Mechanical coupling, calibration, actual
+ * input levels and the controller state remain separate runtime requirements. */
+export function recycling82PowerPaths(input:R82PowerInput){const circuit=recycling82Circuit(input.connected,input.resistorConnected),logicPowered=input.usbPowered&&circuit.isolatedPositiveRails,lampLit=logicPowered&&circuit.lamp.viaResistor&&circuit.lamp.return&&!circuit.lamp.bypassed,color=circuit.color;return{circuit,logicPowered,lampLit,color:{powered:logicPowered&&color.power,busPathReady:logicPowered&&color.power&&color.clock&&color.data},optics:circuit.optics.map(o=>({...o,powered:logicPowered&&o.emitter&&o.receiver,inputPathReady:logicPowered&&o.emitter&&o.receiver&&o.signal})),servos:circuit.servos.map(s=>({...s,supplyPresent:input.sourceEnabled&&s.power,controlPathReady:logicPowered&&input.storedSketch&&input.sourceEnabled&&s.power&&s.reference&&s.signal}))};}
