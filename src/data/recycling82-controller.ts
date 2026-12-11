@@ -36,7 +36,7 @@ export const recycling82RouteAngles = [-35, 0, 35] as const;
 const active = (phase: R82Phase) => !['off', 'idle', 'complete', 'fault'].includes(phase);
 const enter = (s: R82ControllerState, phase: R82Phase, reason: string): R82ControllerState => ({ ...s, phase, reason, elapsed: 0, stable: 0 });
 const fault = (s: R82ControllerState, reason: string) => enter(s, 'fault', reason);
-const near = (a: number, b: number) => Number.isFinite(a) && Math.abs(a - b) <= .6;
+const near = (a: number, b: number) => Number.isFinite(a) && Math.abs(a - b) <= Math.fround(.6);
 
 /** One transaction uses powered detector levels, measured colour and observed
  * load angles. No sample ID, UI route, collection flag or animation clock can
@@ -74,7 +74,7 @@ export function recycling82ControllerStep(previous: R82ControllerState, input: R
     if (!near(input.hold.angle, 0)) return fault(s, 'The hold floor opened before colour measurement.');
     if (input.colour.label === 'unavailable' || input.colour.label === 'uncalibrated') return fault(s, 'A usable calibrated colour response is required.');
     const candidate = input.colour.label === 'blue' || input.colour.label === 'green' ? input.colour.label : 'unknown';
-    const trustworthy = candidate === 'unknown' || input.colour.confidence >= .65;
+    const trustworthy = candidate === 'unknown' || input.colour.confidence >= Math.fround(.65);
     s.stable = trustworthy && s.candidate === candidate ? s.stable + dt : 0;
     s.candidate = trustworthy ? candidate : null;
     s.reason = 'Hold still while the measured colour settles.';
