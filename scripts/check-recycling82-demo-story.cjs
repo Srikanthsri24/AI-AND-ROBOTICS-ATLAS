@@ -1,0 +1,20 @@
+const{chromium}=require('playwright'),assert=require('node:assert/strict');
+const{prepareRecycling82}=require('./recycling82-browser-setup.cjs');
+(async()=>{const browser=await chromium.launch({channel:'chrome',headless:true,args:['--enable-unsafe-swiftshader']});let p;try{
+ p=await browser.newPage({viewport:{width:1440,height:1100}});p.setDefaultTimeout(300000);const errors=[];p.on('pageerror',e=>errors.push(e.stack));
+ await p.goto('http://127.0.0.1:5190/?preview=recycling82-workshop#/project-builder/directory-82/demo');
+ const coach=p.getByRole('region',{name:'Live sorting explanation',exact:true});await coach.getByRole('heading',{name:'First, wake up the controller',exact:true}).waitFor();
+ await prepareRecycling82(p,{navigate:false,timeout:300000});await coach.getByRole('heading',{name:'Ready to start one sorting cycle',exact:true}).waitFor();
+ console.log('PASS real UI setup advances live narration through power, measured references, stored code and motor supply');
+ await p.evaluate(()=>{window.__recycling82StoryHistory=[];window.__recycling82StoryTimer=setInterval(()=>{const s=document.querySelector('.rv82-demo-story-content h2')?.textContent,phase=window.__recycling82Program?.state.phase;if(s&&phase){const history=window.__recycling82StoryHistory;if(history.at(-1)?.title!==s)history.push({title:s,phase});}},50);});
+ await p.getByRole('button',{name:'Start sorting cycle',exact:true}).click();await coach.getByRole('heading',{name:'Ready: put one sample through the intake',exact:true}).waitFor();await p.getByRole('button',{name:'Blue bottle',exact:true}).click();
+ await p.waitForFunction(()=>['complete','fault'].includes(window.__recycling82Program.state.phase),null,{timeout:900000});
+ await coach.getByRole('heading',{name:'Cycle complete: inspect the result',exact:true}).waitFor();
+ const result=await p.evaluate(()=>{clearInterval(window.__recycling82StoryTimer);return{state:window.__recycling82Program.state,body:window.__recycling82Mechanical.body,history:window.__recycling82StoryHistory};});
+ assert.equal(result.state.phase,'complete',result.state.reason);assert.equal(result.state.confirmed,1);assert.equal(result.state.rewards,1);assert.equal(result.body.collected,0);
+ for(const phase of['aiming','releasing','closing','homing'])assert(result.history.some(e=>e.phase===phase),'Missing observed story phase '+phase);
+ assert.equal(result.state.exitSeen,true);assert(result.history.some(e=>e.title==='The confirmed sample has passed'));
+ console.log('PASS live narration follows actual aiming, gate release, exit confirmation and home; real bottle collected with one point',JSON.stringify(result.history));
+ await coach.scrollIntoViewIfNeeded();await p.screenshot({path:'/tmp/recycling82-demo-story-desktop.png'});await p.setViewportSize({width:390,height:900});assert(await p.evaluate(()=>document.documentElement.scrollWidth<=innerWidth+1));await coach.scrollIntoViewIfNeeded();await p.screenshot({path:'/tmp/recycling82-demo-story-phone.png'});
+ await p.getByRole('button',{name:'See the tag reader',exact:true}).click();await p.getByRole('button',{name:'Follow the whole machine',exact:true}).click();assert.deepEqual(errors,[]);console.log('PASS desktop/phone narration, observation cameras and no browser exceptions');
+}catch(error){if(p)console.error('Demo failure',JSON.stringify(await p.evaluate(()=>({url:location.href,program:window.__recycling82Program?.state,story:window.__recycling82StoryHistory})).catch(()=>null)));throw error;}finally{await browser.close();console.log('Browser closed');}})().catch(e=>{console.error(e);process.exitCode=1;});
