@@ -1,0 +1,338 @@
+{
+  "scope": "Private directory-82 recycling workshop only; no publication/registration change. Clean idle desktop profile, exact source/copy native comparison, actual triangle selection and removed-root cleanup/reattachment. All three guided operating flows verified separately, including green at 390px. No claim of smooth frame rate or complete release.",
+  "measuredAt": "2026-12-11T17:09:22.199271+00:00",
+  "sourceSha256": {
+    "src/modules/recycling82-render-batches.ts": "a4f0784a6056eb3354380bd63564987e21260d2a6adf0dc06cfc8952dcd62f66",
+    "src/modules/Recycling82RenderBatches.tsx": "aef2172d2bcf477973ecd71a13f6b62a09a3d5c575eba1f15148383487296ff2",
+    "src/modules/Recycling82MechanicalStudy.tsx": "d9708d53ee53a9154efa8e0b180ba3a979c0ce2d78b1b9508d2cd4ee60722920",
+    "scripts/check-recycling82-render-batches.cjs": "1e2049956332c6fd11078736fc30fb537afb021f0ae1fdb0b2e9f8faf1a66dba",
+    "scripts/profile-recycling82-runtime.cjs": "959514f6bc10794d8da33733846d3c38cb2516109f09e6b9e2e67f89e5ce8d82",
+    "scripts/profile-recycling82-batch-sync.cjs": "b9ee2af495c80af5316838cf471aaface820c462cf98b402130d753788164cae"
+  },
+  "profile": {
+    "observations": [
+      {
+        "label": "core",
+        "ms": [
+          8.900000095367432,
+          6.699999928474426,
+          7.200000047683716,
+          7.5,
+          8.600000023841858
+        ],
+        "mean": 7.780000019073486,
+        "coreConnected": 42
+      },
+      {
+        "label": "beams",
+        "ms": [
+          16.799999952316284,
+          17.800000071525574,
+          14.899999976158142,
+          15,
+          14.700000047683716
+        ],
+        "mean": 15.840000009536743
+      },
+      {
+        "label": "prepared-optics",
+        "ms": [
+          2.6999999284744263,
+          2.200000047683716,
+          2.299999952316284,
+          1.8000000715255737,
+          1.399999976158142
+        ],
+        "mean": 2.0799999952316286
+      },
+      {
+        "label": "prepared-servos",
+        "ms": [
+          2.700000047683716,
+          1.6999999284744263,
+          1.399999976158142,
+          1.100000023841858,
+          1
+        ],
+        "mean": 1.5799999952316284
+      },
+      {
+        "label": "drives",
+        "ms": [
+          8.299999952316284,
+          6.700000047683716,
+          7.5,
+          6.399999976158142,
+          8.300000071525574
+        ],
+        "mean": 7.440000009536743
+      },
+      {
+        "label": "surfaces",
+        "ms": [
+          11.399999976158142,
+          11,
+          9.600000023841858,
+          9.100000023841858,
+          10.100000023841858
+        ],
+        "mean": 10.240000009536743
+      }
+    ],
+    "frameMs": [
+      183.29999999999927,
+      133.3000000000011,
+      150,
+      150,
+      133.29999999999927,
+      150,
+      150,
+      150,
+      150,
+      133.3000000000011,
+      183.29999999999927,
+      133.29999999999927,
+      150.10000000000036,
+      133.3000000000011,
+      150,
+      133.39999999999964,
+      150,
+      133.1999999999989,
+      150,
+      133.40000000000146,
+      149.89999999999964,
+      133.39999999999964,
+      166.70000000000073,
+      149.89999999999964,
+      133.39999999999964,
+      133.29999999999927,
+      150,
+      150,
+      150,
+      183.40000000000146
+    ],
+    "meanFrameMs": 147.77333333333337,
+    "render": {
+      "calls": 350,
+      "triangles": 2178360,
+      "programs": 21,
+      "shadowAutoUpdate": true,
+      "shadowType": 2,
+      "gpu": "ANGLE (AMD, ANGLE Metal Renderer: AMD Radeon Pro 5500M, Unspecified Version)"
+    }
+  },
+  "fidelity": {
+    "original": {
+      "calls": 5720,
+      "triangles": 2178360
+    },
+    "batched": {
+      "calls": 350,
+      "triangles": 2178360
+    },
+    "meshes": 2730,
+    "vertices": 1277078,
+    "indices": 2320524,
+    "syncMs": [
+      39.59999990463257,
+      40.5,
+      39.300000071525574,
+      41,
+      39.199999928474426,
+      39.200000047683716,
+      41.299999952316284,
+      39.700000047683716,
+      40.39999997615814,
+      39.700000047683716
+    ],
+    "pixelDifference": {
+      "meanChannelError": 0.001537842190016103,
+      "fractionOver8": 6.820119352088662e-05,
+      "maxError": 69
+    }
+  },
+  "nativeChecks": [
+    "PASS actual triangle click highlights its matching draw instance and opens its explanation",
+    "PASS removed-root disposal restores source materials and releases render copies; reattachment rebuilds cleanly",
+    "Browser closed"
+  ],
+  "guidedPlayChecks": [
+    "PASS Stop cancels preparation and controller; Reset creates a fresh unpowered measured bench",
+    "PASS one-click actual calibration, staged load, physical sorting, exit-confirmed result and themed layout for miniature 0",
+    "PASS one-click actual calibration, staged load, physical sorting, exit-confirmed result and themed layout for miniature 1",
+    "PASS one-click actual calibration, staged load, physical sorting, exit-confirmed result and themed layout for miniature 2",
+    "PASS all three real guided demonstrations and no browser exceptions",
+    "Browser closed"
+  ],
+  "assemblyPicking": [
+    "PASS main assembly bench selects the actual visible base under hidden future hardware",
+    "Browser closed"
+  ],
+  "cpuDiagnostic": {
+    "scope": "CDP captures 30 synchronous bridge updates plus surrounding browser-frame/message overhead; diagnostic hotspots only, not a frame-rate comparison.",
+    "syncMs": [
+      50.90000009536743,
+      49,
+      47.299999952316284,
+      67.29999995231628,
+      50.300000071525574,
+      45.60000002384186,
+      48.09999990463257,
+      67.5,
+      43.90000009536743,
+      43.5,
+      54.699999928474426,
+      51.89999997615814,
+      49.40000009536743,
+      45,
+      55.199999928474426,
+      48.800000071525574,
+      43.299999952316284,
+      43.89999997615814,
+      42.10000002384186,
+      48.60000002384186,
+      45.699999928474426,
+      42.5,
+      48.300000071525574,
+      48,
+      46.5,
+      42,
+      40.299999952316284,
+      44.89999997615814,
+      52,
+      55.800000071525574
+    ],
+    "hottest": [
+      {
+        "function": "(anonymous)",
+        "url": "http://127.0.0.1:5190/src/modules/recycling82-render-batches.ts?t=1797008778466",
+        "selfMs": 574.2359999999935
+      },
+      {
+        "function": "(program)",
+        "url": "",
+        "selfMs": 470.09899999999993
+      },
+      {
+        "function": "sync",
+        "url": "http://127.0.0.1:5190/src/modules/recycling82-render-batches.ts?t=1797008778466",
+        "selfMs": 238.5240000000004
+      },
+      {
+        "function": "getObjectByProperty",
+        "url": "http://127.0.0.1:5190/node_modules/.vite/deps/chunk-U2KAIMT6.js?v=b9dec547",
+        "selfMs": 154.21700000000016
+      },
+      {
+        "function": "bufferRevision",
+        "url": "http://127.0.0.1:5190/src/modules/recycling82-render-batches.ts?t=1797008778466",
+        "selfMs": 116.86100000000023
+      },
+      {
+        "function": "geometryLayout",
+        "url": "http://127.0.0.1:5190/src/modules/recycling82-render-batches.ts?t=1797008778466",
+        "selfMs": 102.43400000000031
+      },
+      {
+        "function": "(anonymous)",
+        "url": "http://127.0.0.1:5190/src/modules/recycling82-surface-observation.ts",
+        "selfMs": 89.523
+      },
+      {
+        "function": "updateWorldMatrix",
+        "url": "http://127.0.0.1:5190/node_modules/.vite/deps/chunk-U2KAIMT6.js?v=b9dec547",
+        "selfMs": 77.11700000000005
+      },
+      {
+        "function": "eligible",
+        "url": "http://127.0.0.1:5190/src/modules/recycling82-render-batches.ts?t=1797008778466",
+        "selfMs": 73.39600000000002
+      },
+      {
+        "function": "paintKey",
+        "url": "http://127.0.0.1:5190/src/modules/recycling82-render-batches.ts?t=1797008778466",
+        "selfMs": 65.24900000000005
+      },
+      {
+        "function": "id",
+        "url": "http://127.0.0.1:5190/src/modules/recycling82-render-batches.ts?t=1797008778466",
+        "selfMs": 60.19499999999998
+      },
+      {
+        "function": "revision",
+        "url": "http://127.0.0.1:5190/src/modules/recycling82-render-batches.ts?t=1797008778466",
+        "selfMs": 54.548000000000016
+      },
+      {
+        "function": "traverse",
+        "url": "http://127.0.0.1:5190/node_modules/.vite/deps/chunk-U2KAIMT6.js?v=b9dec547",
+        "selfMs": 50.264999999999965
+      },
+      {
+        "function": "multiplyMatrices",
+        "url": "http://127.0.0.1:5190/node_modules/.vite/deps/chunk-U2KAIMT6.js?v=b9dec547",
+        "selfMs": 39.02399999999998
+      },
+      {
+        "function": "(garbage collector)",
+        "url": "",
+        "selfMs": 20.349999999999987
+      },
+      {
+        "function": "orthogonal",
+        "url": "http://127.0.0.1:5190/src/modules/recycling82-render-batches.ts?t=1797008778466",
+        "selfMs": 16.996999999999996
+      },
+      {
+        "function": "dot",
+        "url": "http://127.0.0.1:5190/src/modules/recycling82-render-batches.ts?t=1797008778466",
+        "selfMs": 12.92
+      },
+      {
+        "function": "bounds",
+        "url": "http://127.0.0.1:5190/src/modules/recycling82-ray-candidates.ts",
+        "selfMs": 10.260000000000002
+      },
+      {
+        "function": "useProgram",
+        "url": "",
+        "selfMs": 7.902000000000003
+      },
+      {
+        "function": "setFromBufferAttribute",
+        "url": "http://127.0.0.1:5190/node_modules/.vite/deps/chunk-U2KAIMT6.js?v=b9dec547",
+        "selfMs": 7.5040000000000004
+      },
+      {
+        "function": "(anonymous)",
+        "url": "http://127.0.0.1:5190/src/modules/recycling82-ray-candidates.ts",
+        "selfMs": 6.764999999999998
+      },
+      {
+        "function": "getParameters",
+        "url": "http://127.0.0.1:5190/node_modules/.vite/deps/chunk-U2KAIMT6.js?v=b9dec547",
+        "selfMs": 6.3340000000000005
+      },
+      {
+        "function": "equals",
+        "url": "http://127.0.0.1:5190/node_modules/.vite/deps/chunk-U2KAIMT6.js?v=b9dec547",
+        "selfMs": 5.5630000000000015
+      },
+      {
+        "function": "(anonymous)",
+        "url": "http://127.0.0.1:5190/node_modules/.vite/deps/@react-three_drei.js?v=b9dec547",
+        "selfMs": 4.517
+      },
+      {
+        "function": "applyMatrix4",
+        "url": "http://127.0.0.1:5190/node_modules/.vite/deps/chunk-U2KAIMT6.js?v=b9dec547",
+        "selfMs": 4.341
+      }
+    ]
+  },
+  "build": {
+    "fullTypescript": "passed; pnpm script reached Vite",
+    "pnpmBundler": "local hardened-Node/native-Rollup Team-ID loader failure",
+    "codexNodeVite": "passed in 38.99 seconds; existing large-chunk advisory"
+  }
+}
