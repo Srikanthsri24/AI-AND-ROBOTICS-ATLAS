@@ -1,0 +1,13 @@
+Adafruit APDS9960 Breakout PCB, Rev B
+Author: Adafruit Industries
+Source: https://github.com/adafruit/Adafruit-APDS9960-Breakout-PCB
+License: Creative Commons Attribution-ShareAlike 3.0 Unported
+License text: adafruit-apds9960-revb-cc-by-sa-3.txt
+
+Atlas adaptation: centred planar board outline, mounting/header drill layout,
+SMD pad coordinates and routed traces extracted from the manufacturer's Eagle
+Rev B file. Authored 3D package heights, material appearance, optical surfaces,
+fitted header, mount and wiring are simplified teaching/reference geometry.
+The extracted layout and its board visualization adaptation are supplied under
+CC-BY-SA-3.0. This attribution concerns that board adaptation; it does not imply
+Adafruit endorsement or manufacturer-certified CAD, assembly or simulation.
